@@ -532,7 +532,7 @@ Opening comment:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[stored()_1]] - `contains` [EXTRACTED]
-- [[string_74]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[string_76]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

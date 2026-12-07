@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 110"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_40
 ---
 
 # query.cpp
@@ -86,4 +86,4 @@ Recent commits:
 - [[slice()]] - `contains` [EXTRACTED]
 - [[slice_points()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_40

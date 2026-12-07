@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L180"
+community: "Community 30"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_30
 ---
 
 # TEST()
@@ -14,45 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`CurveEdges.EveryFaceWithSuchEdgesIsEvaluated`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180): ------------------------------------------------------------------------- preparation
-- [`CurveEdges.InTrimAgreesWithTheSlowTestOrCannotTell`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:204): ----------------------------------------------------------------------------- criterion 31
-- [`CurveEdges.SideAndDistanceAgreeWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:305): ----------------------------------------------------------------------------- criterion 32
-- [`CurveEdges.AJointOnAPathsPlaneIsCountedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:466): The planes through the middle of a model, along its axes, pass through the joints between the pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
-- [`CurveEdges.ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:507)
-- [`CurveEdges.QueryTimeWithSuchEdgesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:625): --------------------------------------------------------------- reported, without a gate What a query costs on a model whose edges are B-spline curves, against the same model with its lines and circles.
+- [`Kernel.NearestPointOfASegmentAnArcAndAnEllipticalArc`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:179)
+- [`Kernel.NearestPointAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:195)
+- [`Kernel.ADirectionIsOnAStretchOrNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:225)
+- [`Kernel.RootsOfAPolynomialAreAllEnclosed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:261)
+- [`Kernel.FootPointsOfTheFiveSurfaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:423)
+- [`Kernel.FootPointsAtSpecialPositions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:441)
+- [`Kernel.NormalsAtSurfacePoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:475)
+- [`Kernel.RaysCrossSurfacesWhereTheImplicitFunctionChangesSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:505)
+- [`Kernel.ARayMayStartOnASurfaceWhenTheCallerAsks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:569): A ray that starts on a surface is refused, unless the caller asks to be told: then the crossing at the start is reported and left out of the list, and what it means is the caller's to decide (the face set looks at the face there).
 <!-- context:end -->
 
 ## Connections
-- [[ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy]] - `references` [EXTRACTED]
-- [[AJointOnAPathsPlaneIsCountedOnce]] - `references` [EXTRACTED]
-- [[CurveEdges]] - `references` [EXTRACTED]
-- [[EveryFaceWithSuchEdgesIsEvaluated]] - `references` [EXTRACTED]
-- [[InTrimAgreesWithTheSlowTestOrCannotTell]] - `references` [EXTRACTED]
-- [[QueryTimeWithSuchEdgesIsReported]] - `references` [EXTRACTED]
-- [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
-- [[as_splines()]] - `calls` [EXTRACTED]
-- [[ask_refused()]] - `calls` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
+- [[ADirectionIsOnAStretchOrNot]] - `references` [EXTRACTED]
+- [[ARayMayStartOnASurfaceWhenTheCallerAsks]] - `references` [EXTRACTED]
+- [[FootPointsAtSpecialPositions]] - `references` [EXTRACTED]
+- [[FootPointsOfTheFiveSurfaces]] - `references` [EXTRACTED]
+- [[Kernel_1]] - `references` [EXTRACTED]
+- [[NearestPointAtSpecialPositions]] - `references` [EXTRACTED]
+- [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - `references` [EXTRACTED]
+- [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
+- [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
+- [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[cases()]] - `calls` [EXTRACTED]
-- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[face_loops()]] - `calls` [INFERRED]
-- [[faces_of()]] - `calls` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()]] - `calls` [EXTRACTED]
-- [[has()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[nearest_face()]] - `calls` [INFERRED]
-- [[on_twin_surface()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[surface_point()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [INFERRED]
-- [[winding()]] - `calls` [INFERRED]
+- [[expect_foot()]] - `calls` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [INFERRED]
+- [[implicit()]] - `calls` [EXTRACTED]
+- [[kernel_test.cpp]] - `contains` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[normal_at()]] - `calls` [INFERRED]
+- [[on_stretch()]] - `calls` [INFERRED]
+- [[poly()]] - `calls` [EXTRACTED]
+- [[prepare()]] - `calls` [INFERRED]
+- [[random_case()]] - `calls` [EXTRACTED]
+- [[random_direction()_1]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_surface()]] - `calls` [EXTRACTED]
+- [[ray_hits()]] - `calls` [INFERRED]
+- [[roots()]] - `calls` [INFERRED]
+- [[to_string()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_30

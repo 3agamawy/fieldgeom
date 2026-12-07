@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 135"
-location: "L28"
+community: "Community 162"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_162
 ---
 
 # allow
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:28)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:31)
 
 ```cpp
-  // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
-  double most_error = 6.5e-4;  // the largest arithmetic error a cell may have, in mm
-  double allow = 1e-4;         // what a decision right beside a face's boundary may add, in mm
+  double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm
 ```
 <!-- context:end -->
 
 ## Connections
 - [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_162

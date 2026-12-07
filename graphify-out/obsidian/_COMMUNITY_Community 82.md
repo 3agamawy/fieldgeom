@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 17
 ---
 
 # Community 82
 
-**Members:** 23 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
-- [[CMakeLists.txt]] - document - CMakeLists.txt
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
-- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
 - [[Smoke]] - code
-- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
-- [[TEST()_26]] - code - tests/smoke_test.cpp
+- [[TEST()_25]] - code - tests/smoke_test.cpp
 - [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
-- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
-- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
-- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
 - [[Version]] - code - include/fieldgeom/version.h
 - [[VersionMatchesBuild]] - code
-- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
-- [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
+- [[harness.cpp]] - code - bench/harness.cpp
+- [[json_value.cpp]] - code - src/core/json_value.cpp
 - [[major_version]] - code - include/fieldgeom/version.h
 - [[minor_version]] - code - include/fieldgeom/version.h
 - [[patch_version]] - code - include/fieldgeom/version.h
+- [[psapi]] - concept
+- [[resource_1]] - concept
 - [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[version()]] - code - src/version.cpp
-- [[version.cpp]] - code - src/version.cpp
+- [[system_error]] - concept
 - [[version.h]] - code - include/fieldgeom/version.h
-- [[version_string()]] - code - src/version.cpp
+- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,20 +40,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 110]]
 - 7 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 174]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 175]]
+- 4 edges to [[_COMMUNITY_Community 214]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 215]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[bench_harness_test.cpp]] - degree 8, connects to 5 communities
-- [[CMakeLists.txt]] - degree 7, connects to 3 communities
-- [[smoke_test.cpp]] - degree 6, connects to 2 communities
+- [[harness.cpp]] - degree 30, connects to 9 communities
+- [[json_value.cpp]] - degree 7, connects to 5 communities
+- [[smoke_test.cpp]] - degree 6, connects to 3 communities
+- [[system_error]] - degree 5, connects to 3 communities
 - [[version.h]] - degree 6, connects to 2 communities
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 2 communities

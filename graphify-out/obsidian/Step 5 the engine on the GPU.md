@@ -53,6 +53,30 @@ tags:
 > **Not better yet.** The memory is as high as before (2.7 GB for the shaft). The points beside
 > spline and ellipse edges still go back to the processor (0.29% and 0.37% on
 > `nist_ctc_02_asme1_rc`): that is stage 2. On the fixture `wedge` 29% go back, 24.5% before.
+>
+> **Stage 2: simulations on the GPU**
+>
+> A simulation is one motion of a tool: 1,024 places over the part, seen from one of 1,000 sides. At
+> each place the tool comes down until its tip touches. The body is 32 balls: tip, shank and holder.
+> The GPU gives back one score for each simulation: the least clearance with its bound, where it is,
+> the way out, and how many places cut in.
+>
+> | Part | GPU, simulations a second | Processor, 8 of 12 threads | GPU against that |
+> |---|---|---|---|
+> | `nist_ctc_04_asme1_rd` | 3,480 | 843 | 4.1x |
+> | `t3med_double_simplex_sprocket_gt` | 4,174 | 1,030 | 4.1x |
+> | `t5hard_sprocket_U_a_orig` | 3,413 | 874 | 3.9x |
+>
+> With all 12 threads, measured before the computer was limited (`tools/gentle.ps1`):
+> `nist_ctc_04_asme1_rd` 3,446 against 1,091 (3.2x), `nist_ctc_02_asme1_rc` 1,351 against 602 (2.2x).
+> With finer paths of 16,384 places the GPU does 296 to 329 simulations a second on the three parts
+> of the table, 4.4x to 5.1x the 8 threads.
+>
+> **Correct: pass.** Both compilers pass 383 of 383 tests. The scores of the GPU and the processor
+> are the same bits in every run, with one engine and with two that share the work. In the tests 760
+> motions are held against the reference asked about every ball, and every true clearance is inside
+>
+> *… 24 more lines in the source.*
 
 Open in VS Code: [docs/reports/STEP5.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:1)
 <!-- context:end -->
@@ -60,5 +84,6 @@ Open in VS Code: [docs/reports/STEP5.md:1](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[STEP5]] - `contains` [EXTRACTED]
 - [[Stage 1 preparing a part]] - `contains` [EXTRACTED]
+- [[Stage 2 simulations on the GPU]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_206

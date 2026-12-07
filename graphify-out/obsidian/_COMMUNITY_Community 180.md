@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_3]] - code - src/brep/trim.cpp
+- [[Arc_1]] - code - src/brep/trim.cpp
 - [[Kind]] - code - src/brep/trim.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp

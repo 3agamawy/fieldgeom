@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 56"
-location: "L995"
+location: "L998"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:995](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:995)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:998](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:998)
 
 ```cpp
 // Everything, from the tables to the sides. `view` is then complete.

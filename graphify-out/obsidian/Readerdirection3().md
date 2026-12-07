@@ -47,7 +47,7 @@ bool Reader::direction3(Inst d, Vec3& out) {
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
-- [[dot-use()_1]] - `calls` [EXTRACTED]
+- [[dot-use()_2]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

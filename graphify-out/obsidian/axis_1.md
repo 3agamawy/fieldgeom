@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 148"
-location: "L39"
+community: "Community 207"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_207
 ---
 
 # axis
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:39)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:99)
 
 ```cpp
-  char axis = 'x';                    // the model axis the plane is at right angles to
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_207

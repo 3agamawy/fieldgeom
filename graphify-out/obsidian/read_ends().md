@@ -50,7 +50,7 @@ int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IV
 - [[above()]] - `calls` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[read_ends()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 

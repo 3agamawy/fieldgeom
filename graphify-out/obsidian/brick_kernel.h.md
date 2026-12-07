@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 557 lines
+File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 641 lines
 
 Recent commits:
 
+- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
@@ -56,7 +57,7 @@ Opening comment:
 // past its end (kPastStart, kPastEnd), so that the chain has no gaps. In the list of a brick such
 ```
 
-> [!abstract]- Full source (557 lines)
+> [!abstract]- Full source (641 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -146,7 +147,7 @@ Opening comment:
 >   float error;  // no feature's distance is off by more than this
 > };
 >
-> enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2 };
+> enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2, kSideOpen = 3 };
 > // Why a point is left to the reference.
 > enum Why : std::uint32_t {
 >   kOutsideCube = 0,
@@ -159,7 +160,10 @@ Opening comment:
 >   kNoSide,      // the nearest things do not agree on the side
 >   kWhys
 > };
+> // SideOpen: only between evaluate() and settle_side().
 > struct Answer {
+>   // Certified: the signed distance. Else: no surface is nearer than this, on either side, and g is
+>   // the way off the nearest thing.
 >   float value = 0.0F;
 >   float bound = 0.0F;  // of the arithmetic. The gaps of the file come on top
 >   float gx = 0.0F, gy = 0.0F, gz = 0.0F;
@@ -261,6 +265,9 @@ Opening comment:
 >   }
 > }
 >
+> // How far x is outside lo..hi, with its sign.
+> FG_HD float past(float x, float lo, float hi) { return x < lo ? x - lo : (x > hi ? x - hi : 0.0F); }
+>
 > FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
 >   Near o;
 >   o.y = {0.0F, 0.0F, 0.0F};
@@ -320,10 +327,8 @@ Opening comment:
 >     o.dist = norm(o.y);
 >     o.w = dot(o.y, v3(v + 3));
 >   } else {
->     const float dx = larger(larger(v[0] - p.x, p.x - v[3]), 0.0F);
->     const float dy = larger(larger(v[1] - p.y, p.y - v[4]), 0.0F);
->     const float dz = larger(larger(v[2] - p.z, p.z - v[5]), 0.0F);
->     o.dist = root(dx * dx + dy * dy + dz * dz);
+>     o.y = {past(p.x, v[0], v[3]), past(p.y, v[1], v[4]), past(p.z, v[2], v[5])};
+>     o.dist = norm(o.y);
 >   }
 >   return loosened(flags, o);
 > }
@@ -441,6 +446,12 @@ Opening comment:
 >   return norm(f.off * f.n + way) - size(f.off) <= allow ? kBeside : kUnsure;
 > }
 >
+> // The unit vector along g. Zero when g is.
+> FG_HD V3 along(V3 g) {
+>   const float length = norm(g);
+>   return length > 0.0F ? (1.0F / length) * g : V3{0.0F, 0.0F, 0.0F};
+> }
+>
 > FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack) {
 >   Answer o;
 >   if (cell.side == kAllRedo) {
@@ -454,6 +465,8 @@ Opening comment:
 >   float unsure = kFar;  // the nearest face whose trim float32 cannot decide
 >   float boxed = kFar;   // the nearest box with something in it that float32 cannot answer
 >   float dark = kFar;    // the nearest face that is not evaluated
+>   float open = kFar;    // the nearest of those three kinds, and the way off it
+>   V3 off_open{0.0F, 0.0F, 0.0F};
 >   std::uint32_t nearest = 0;
 >   float extra = 0.0F;
 >   V3 g{0.0F, 0.0F, 1.0F};
@@ -485,6 +498,10 @@ Opening comment:
 >         }
 >         if (told == kUnsure) {
 >           unsure = smaller(unsure, dist);
+>           if (dist < open) {
+>             open = dist;
+>             off_open = f.off * f.n;
+>           }
 >           continue;
 >         }
 >         extra = told == kBeside ? allow : extra;
@@ -496,12 +513,13 @@ Opening comment:
 >     } else {
 >       const Near n = nearby(head, v + 2, p);
 >       v += 2 + size_of(head);
->       if (kind == kRedo) {
->         boxed = smaller(boxed, n.dist);
->         continue;
->       }
->       if (kind == kDark) {
->         dark = smaller(dark, n.dist);
+>       if (kind == kRedo || kind == kDark) {
+>         float& least = kind == kRedo ? boxed : dark;
+>         least = smaller(least, n.dist);
+>         if (n.dist < open) {
+>           open = n.dist;
+>           off_open = n.y;
+>         }
 >         continue;
 >       }
 >       dist = n.dist;
@@ -524,6 +542,15 @@ Opening comment:
 >     }
 >   }
 >   const float band = 4.0F * error + extra;
+>   // What is known in any case.
+>   if (smaller(open, best) < kFar) {
+>     const V3 way = along(open < best ? off_open : g);
+>     o.value = larger(smaller(open, best) - error - extra, 0.0F);
+>     o.gx = way.x;
+>     o.gy = way.y;
+>     o.gz = way.z;
+>   }
+>   bool tie = false;
 >   if (dark < kFar) {
 >     // A face that is not evaluated may be the nearest one. The reference then promises nothing.
 >     const float limit = smaller(best, smaller(unsure, boxed)) + slack;
@@ -531,8 +558,11 @@ Opening comment:
 >       o.state = kUnknown;
 >       return o;
 >     }
->     if (dark <= limit + band) {
->       o.face = kDarkNear;  // too close to that limit to tell
+>     // Too close to that limit to tell. A box often touches the faces beside it, and then the two
+>     // are as near as each other. The distance is right all the same. The side is not certain.
+>     tie = dark <= limit + band;
+>     if (tie && dark + allow < best) {
+>       o.face = kDarkNear;
 >       return o;
 >     }
 >   }
@@ -540,22 +570,28 @@ Opening comment:
 >     o.face = boxed <= unsure ? (boxed < kFar ? kBoxNear : kNothing) : kTrimUnsure;
 >     return o;
 >   }
+>   extra = tie ? larger(extra, allow) : extra;
 >   o.face = nearest;
 >   o.bound = error + extra;
 >   float sign = 1.0F;
 >   if (cell.side != kOpen) {
 >     sign = cell.side == kInside ? -1.0F : 1.0F;
->   } else if (plus + band < minus) {
+>   } else if (!tie && plus + band < minus) {
 >     sign = 1.0F;
->   } else if (minus + band < plus) {
+>   } else if (!tie && minus + band < plus) {
 >     sign = -1.0F;
 >   } else if (best <= allow) {
 >     // On the surface as far as float32 can tell: either side, with a bound that holds both.
 >     sign = plus <= minus ? 1.0F : -1.0F;
 >     o.bound = o.bound + 2.0F * best;
 >   } else {
->     o.bound = 0.0F;
->     o.face = kNoSide;
+>     // The distance is known, and the way off the nearest feature: settle_side() goes on from here.
+>     g = along(g);
+>     o.value = best;
+>     o.gx = g.x;
+>     o.gy = g.y;
+>     o.gz = g.z;
+>     o.state = kSideOpen;
 >     return o;
 >   }
 >   o.value = sign * best;
@@ -602,6 +638,54 @@ Opening comment:
 >                  static_cast<std::uint32_t>(fz));
 > }
 >
+> // The side of a point that could not tell it: 1 outside, -1 inside, 0 not found. No surface is
+> // nearer than `at` says, so every point less far away is on the same side. The walk goes away from
+> // the nearest feature, always inside that ball, until it comes to a point that can tell. It keeps
+> // clear of the surface by more than the gaps of the file, through which it could slip. Outside the
+> // cube it is outside the solid.
+> FG_HD float side_of(const View& view, double px, double py, double pz, Answer at) {
+>   constexpr int kHops = 12;
+>   for (int hop = 0; hop < kHops; ++hop) {
+>     const float far = 0.9F * (at.value - at.bound) - 1.5F * view.slack;
+>     if (!(far > 0.0F)) {
+>       return 0.0F;
+>     }
+>     px += static_cast<double>(far * at.gx);
+>     py += static_cast<double>(far * at.gy);
+>     pz += static_cast<double>(far * at.gz);
+>     const std::uint32_t index = cell_at(view, px, py, pz);
+>     if (index == kNoCell) {
+>       return 1.0F;
+>     }
+>     const Cell& cell = view.cells[index];
+>     const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
+>                static_cast<float>(pz - cell.z)};
+>     at = evaluate(cell, view.words, p, view.allow, view.slack);
+>     if (at.state == kCertified) {
+>       return !(size(at.value) > at.bound + view.slack) ? 0.0F : (at.value > 0.0F ? 1.0F : -1.0F);
+>     }
+>   }
+>   return 0.0F;
+> }
+>
+> FG_HD Answer settle_side(const View& view, double px, double py, double pz, const Answer& from) {
+>   Answer o = from;
+>   const float side = side_of(view, px, py, pz, from);
+>   if (side == 0.0F) {
+>     o.state = kAskReference;
+>     o.face = kNoSide;
+>     o.value = larger(from.value - from.bound, 0.0F);
+>     o.bound = 0.0F;
+>     return o;
+>   }
+>   o.state = kCertified;
+>   o.value = side * from.value;
+>   o.gx = side * from.gx;
+>   o.gy = side * from.gy;
+>   o.gz = side * from.gz;
+>   return o;
+> }
+>
 > // The answer at a point of the world. Outside the cube the reference is asked.
 > FG_HD Answer lookup(const View& view, double px, double py, double pz) {
 >   const std::uint32_t at = cell_at(view, px, py, pz);
@@ -611,7 +695,8 @@ Opening comment:
 >   const Cell& cell = view.cells[at];
 >   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
 >              static_cast<float>(pz - cell.z)};
->   return evaluate(cell, view.words, p, view.allow, view.slack);
+>   const Answer o = evaluate(cell, view.words, p, view.allow, view.slack);
+>   return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
 > }
 >
 > }  // namespace fg::brep::brick
@@ -633,13 +718,15 @@ Opening comment:
 - [[View]] - `contains` [EXTRACTED]
 - [[Vote]] - `contains` [EXTRACTED]
 - [[Why]] - `contains` [EXTRACTED]
+- [[along()]] - `contains` [EXTRACTED]
 - [[brick_parts.h]] - `imports` [EXTRACTED]
+- [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_4]] - `contains` [EXTRACTED]
+- [[cross()_3]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dot()_4]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
 - [[evaluate()_2]] - `contains` [EXTRACTED]
 - [[finish_radial()]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `contains` [EXTRACTED]
@@ -649,8 +736,11 @@ Opening comment:
 - [[nearby()]] - `contains` [EXTRACTED]
 - [[norm()_4]] - `contains` [EXTRACTED]
 - [[operator+()_3]] - `contains` [EXTRACTED]
+- [[past()]] - `contains` [EXTRACTED]
 - [[radial()_1]] - `contains` [EXTRACTED]
 - [[root()_1]] - `contains` [EXTRACTED]
+- [[settle_side()]] - `contains` [EXTRACTED]
+- [[side_of()_1]] - `contains` [EXTRACTED]
 - [[size()]] - `contains` [EXTRACTED]
 - [[size_of()]] - `contains` [EXTRACTED]
 - [[size_of_face()]] - `contains` [EXTRACTED]

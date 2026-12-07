@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L183"
+location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:183](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:183)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:320)
 
 ```cpp
 struct Settings {
+  std::size_t runs = 0;  // more than none: only simulations
+  std::size_t raster = 32;
   std::size_t points = 16'000'000;
   std::size_t check = 1'000'000;
   bool only_build = false;
@@ -32,8 +34,10 @@ struct Settings {
 - [[bricks_1]] - `defines` [EXTRACTED]
 - [[check_1]] - `defines` [EXTRACTED]
 - [[only_build]] - `defines` [EXTRACTED]
-- [[points_7]] - `defines` [EXTRACTED]
+- [[points_6]] - `defines` [EXTRACTED]
+- [[raster]] - `defines` [EXTRACTED]
 - [[run()_2]] - `references` [EXTRACTED]
+- [[runs_1]] - `defines` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
 - [[size_t_11]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]

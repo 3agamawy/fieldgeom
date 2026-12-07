@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 24"
+community: "Community 96"
 location: "L1204"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_96
 ---
 
 # The web application (section 13)
@@ -44,4 +44,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:77](vscode://file/C:/Users/3agamawy/field
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_96

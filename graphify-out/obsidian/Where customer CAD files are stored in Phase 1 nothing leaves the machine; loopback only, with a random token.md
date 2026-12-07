@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 24"
+community: "Community 96"
 location: "L1285"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_96
 ---
 
 # Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token
@@ -26,4 +26,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1349](vscode://file/C:/Users/3agamawy/fie
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_96

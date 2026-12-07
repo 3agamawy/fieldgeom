@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Filler()]] - code - src/brep/bricks_build.cpp
-- [[dot-data()_1]] - code - include/fieldgeom/brep/face_set.h
-- [[BrickOptions]] - code - include/fieldgeom/brep/bricks.h
-- [[FaceSet_3]] - code
-- [[Tables_2]] - code
-- [[allow]] - code - include/fieldgeom/brep/bricks.h
-- [[brick_tables()]] - code - src/brep/bricks_build.cpp
-- [[build_bricks()]] - code - src/brep/bricks_build.cpp
-- [[cells_1]] - code - include/fieldgeom/brep/bricks.h
-- [[deepest]] - code - include/fieldgeom/brep/bricks.h
-- [[entries]] - code - include/fieldgeom/brep/bricks.h
-- [[margin]] - code - include/fieldgeom/brep/bricks.h
-- [[most_error]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr]] - code
-- [[threads]] - code - include/fieldgeom/brep/bricks.h
-- [[uint32_t_12]] - code
-- [[worth]] - code - include/fieldgeom/brep/bricks.h
+- [[dot-context_of()]] - code - src/step/reader_impl.h
+- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
+- [[dot-placement_frame()]] - code - src/step/reader_impl.h
+- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
+- [[Mapped]] - code - src/step/reader_impl.h
+- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
+- [[Transform_1]] - code
+- [[child_group]] - code - src/step/reader_impl.h
+- [[done]] - code - src/step/reader_impl.h
+- [[inverse()]] - code - include/fieldgeom/core/vec.h
+- [[item]] - code - src/step/reader_impl.h
+- [[map_4]] - code - src/step/reader_impl.h
+- [[mapped_rep]] - code - src/step/reader_impl.h
+- [[origin]] - code - src/step/reader_impl.h
+- [[parent_group]] - code - src/step/reader_impl.h
+- [[rep]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 184]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 18 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 - 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[brick_tables()]] - degree 11, connects to 4 communities
-- [[build_bricks()]] - degree 9, connects to 4 communities
-- [[dot-Filler()]] - degree 5, connects to 3 communities
-- [[BrickOptions]] - degree 13, connects to 2 communities
-- [[dot-data()_1]] - degree 3, connects to 2 communities
+- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
+- [[Mapped]] - degree 12, connects to 3 communities
+- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 3 communities
+- [[inverse()]] - degree 5, connects to 3 communities
+- [[dot-context_of()]] - degree 4, connects to 2 communities

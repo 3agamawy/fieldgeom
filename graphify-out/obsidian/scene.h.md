@@ -170,9 +170,9 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_74]] - `imports` [EXTRACTED]
+- [[string_76]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_212
 ---
 
 # vector
@@ -17,9 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `references` [EXTRACTED]
-- [[LeafTally]] - `references` [EXTRACTED]
-- [[Tally]] - `references` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
+- [[Slice]] - `references` [EXTRACTED]
+- [[Slices]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_212

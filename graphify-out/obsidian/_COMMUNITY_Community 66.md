@@ -34,14 +34,14 @@ Where its members come from:
 - [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[off_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[plan_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[radius_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[radius_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[uses_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[v0_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[v1_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[vector_62]] - code
+- [[v0_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[v1_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[vector_64]] - code
 - [[view_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[z_11]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_14]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

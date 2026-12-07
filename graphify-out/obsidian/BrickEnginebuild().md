@@ -18,7 +18,7 @@ tags:
 
 ```cpp
 std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, double&,
-                                                std::string& why) {
+                                                std::string& why, int) {
   why = "built without the CUDA toolkit";
   return nullptr;
 }
@@ -27,9 +27,9 @@ std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, doub
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[Tables_4]] - `references` [EXTRACTED]
+- [[Tables_2]] - `references` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
-- [[unique_ptr_4]] - `references` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
+- [[unique_ptr_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

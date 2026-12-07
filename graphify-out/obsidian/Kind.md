@@ -23,7 +23,7 @@ in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldg
 <!-- context:end -->
 
 ## Connections
-- [[Arc_3]] - `case_of` [EXTRACTED]
+- [[Arc_1]] - `case_of` [EXTRACTED]
 - [[Path]] - `defines` [EXTRACTED]
 - [[Ray_1]] - `case_of` [EXTRACTED]
 - [[Rim]] - `case_of` [EXTRACTED]

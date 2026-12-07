@@ -147,8 +147,8 @@ Opening comment:
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_74]] - `imports` [EXTRACTED]
+- [[string_76]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

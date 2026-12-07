@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 162"
-location: "L26"
+community: "Community 202"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_202
 ---
 
 # .create()
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::create` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:26)
+`fg::gpu::BrickEngine::create` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:35)
 
 ```cpp
-  // Takes over bricks that the processor has built.
-  static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why);
+  // Takes over bricks that the processor has built. `device` is below devices().
+  static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why,
+                                             int device = 0);
 ```
 <!-- context:end -->
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_202

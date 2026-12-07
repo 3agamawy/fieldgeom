@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 17"
-location: "L51"
+community: "Community 204"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_204
 ---
 
 # uses
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:51)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:29)
 
 ```cpp
-  std::vector<std::uint32_t> uses;
+  std::vector<std::uint32_t> uses;        // per edge
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch_1]] - `defines` [EXTRACTED]
+- [[Scratch_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_204

@@ -103,7 +103,7 @@ struct Job::Core : JobContext {
 - [[mutex_1]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 

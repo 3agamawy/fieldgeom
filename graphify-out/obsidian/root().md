@@ -17,15 +17,14 @@ tags:
 in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:20)
 
 ```cpp
-FG_HD double root(double x) { return sqrt(x); }
+FG_HD double root(double x) { return ::sqrt(x); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
-- [[sqrt()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

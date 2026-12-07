@@ -1,11 +1,11 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "document"
-community: "Community 28"
+community: "Community 2"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_2
 ---
 
 # refs/READING_LIST.md
@@ -1394,4 +1394,4 @@ Claims as worded in brief version 2.
 - [[referencesREADME]] - `references` [EXTRACTED]
 - [[refsMISSING]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_28
+#graphify/document #graphify/EXTRACTED #community/Community_2

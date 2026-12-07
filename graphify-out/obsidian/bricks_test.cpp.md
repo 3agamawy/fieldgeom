@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 233 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 455 lines
 
 Recent commits:
 
+- 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
@@ -29,7 +30,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (233 lines)
+> [!abstract]- Full source (455 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -48,6 +49,7 @@ Opening comment:
 > #include <vector>
 >
 > #include "brep_support.h"
+> #include "fieldgeom/brep/brick_score.h"
 > #include "fieldgeom/brep/bricks.h"
 > #include "fieldgeom/brep/check.h"
 > #include "fieldgeom/brep/face_set.h"
@@ -103,7 +105,10 @@ Opening comment:
 >       }
 >       continue;
 >     }
->     if (!s.lower_ok || !s.upper_ok) {
+>     // Where a face that is not evaluated is just as near, the reference says nothing. The distance
+>     // is known all the same, as long as that face is not nearer by more than the bound.
+>     if ((!s.lower_ok || !s.upper_ok) &&
+>         !(b.set->unevaluated(points[i]) >= std::fabs(a.value) - a.bound)) {
 >       fail("the reference does not know this point");
 >       continue;
 >     }
@@ -180,7 +185,7 @@ Opening comment:
 >                                "torus_piece.stp",
 >                                "sphere_bands.stp"};
 >
-> std::shared_ptr<const Bricks> bricks_of(const char* file) {
+> std::shared_ptr<const Bricks> bricks_of(const char* file, fg::brep::BrickOptions options = {}) {
 >   const fg::io::ImportResult r = import_step(file);
 >   if (r.parts.size() != 1U) {
 >     return nullptr;
@@ -188,7 +193,6 @@ Opening comment:
 >   fg::Diagnostics diagnostics;
 >   const auto set = FaceSet::build(r.parts[0].model, 0,
 >                                   r.parts[0].check.solids.at(0).measured_tolerance, diagnostics);
->   fg::brep::BrickOptions options;
 >   options.threads = std::max(1U, std::thread::hardware_concurrency());
 >   return build_bricks(set, options);
 > }
@@ -263,16 +267,237 @@ Opening comment:
 >             << " cells of " << std::size(kModels) << " parts\n";
 > }
 >
+> // A tool with a holder: a ball-nosed tip, a shank and a thick part above it.
+> std::vector<brick::Ball> tool(float size) {
+>   std::vector<brick::Ball> out;
+>   for (int i = 0; i < 8; ++i) {
+>     out.push_back({0.0F, 0.0F, 0.05F * size * (1.0F + static_cast<float>(i)), 0.05F * size});
+>   }
+>   for (int i = 0; i < 4; ++i) {
+>     out.push_back({0.02F * size * static_cast<float>(i), 0.0F, 0.6F * size, 0.12F * size});
+>   }
+>   return out;
+> }
+>
+> struct Motion {
+>   std::vector<brick::Ball> body;
+>   std::vector<brick::Pose> poses;
+>   std::size_t runs = 0;
+> };
+>
+> // Runs that start near the surface and move and turn in small steps.
+> Motion motion_of(const Bricks& b, std::uint64_t seed, std::size_t runs, int steps) {
+>   const fg::Box3 box = b.set->info().bounds;
+>   const double size = norm(box.hi - box.lo);
+>   std::mt19937_64 rng(seed);
+>   const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
+>   Motion m;
+>   m.runs = runs;
+>   m.body = tool(static_cast<float>(size));
+>   const std::vector<Vec3> starts = points_of(b, rng, static_cast<int>(runs));
+>   for (std::size_t r = 0; r < runs; ++r) {
+>     const Vec3 way = (0.002 * size) * Vec3{any(), any(), any()};
+>     double turn[4] = {any(), any(), any(), any()};
+>     const double spin[4] = {0.02 * any(), 0.02 * any(), 0.02 * any(), 0.02 * any()};
+>     for (int i = 0; i < steps; ++i) {
+>       const Vec3 at = starts[r] + static_cast<double>(i) * way;
+>       brick::Pose p{at.x, at.y, at.z, {}, static_cast<std::uint32_t>(r), 0};
+>       for (int k = 0; k < 4; ++k) {
+>         turn[k] += spin[k];
+>         p.turn[k] = static_cast<float>(turn[k]);
+>       }
+>       m.poses.push_back(p);
+>     }
+>   }
+>   return m;
+> }
+>
+> constexpr float kTolerance = 0.01F;
+>
+> // The scores against the reference asked about every ball of every pose.
+> TEST(Bricks, ScoresAreThoseOfTheReference) {
+>   std::size_t poses = 0;
+>   std::size_t open_in_all = 0;
+>   std::size_t asked = 0;
+>   std::size_t wide = 0;
+>   std::size_t runs_in_all = 0;
+>   double worst = 0.0;
+>   for (const char* file : kModels) {
+>     const auto b = bricks_of(file, fg::brep::motion_options());
+>     ASSERT_NE(b, nullptr) << file;
+>     const Motion m = motion_of(*b, kSeed + 2, full_tier() ? 400 : 40, 25);
+>     ASSERT_EQ(fg::brep::check_poses(m.body, m.poses, m.runs), "");
+>     std::vector<brick::Score> runs(m.runs);
+>     std::vector<brick::Open> open;
+>     score(*b, m.body, m.poses, kTolerance, runs, open, 4);
+>     asked += settle(*b->set, m.body, m.poses, kTolerance, runs, open, 4);
+>     open_in_all += open.size();
+>     poses += m.poses.size();
+>     runs_in_all += runs.size();
+>     for (std::size_t r = 0; r < m.runs; ++r) {
+>       double lo = 1e30;  // the true least clearance is in lo..hi
+>       double hi = 1e30;
+>       std::uint32_t gouging = 0;  // certainly
+>       std::uint32_t may = 0;      // perhaps
+>       for (const brick::Pose& p : m.poses) {
+>         if (p.run != r) {
+>           continue;
+>         }
+>         double pose_lo = 1e30;
+>         double pose_hi = 1e30;
+>         for (const brick::Ball& ball : m.body) {
+>           const double w = p.turn[0];
+>           const Vec3 v{p.turn[1], p.turn[2], p.turn[3]};
+>           const Vec3 at{ball.x, ball.y, ball.z};
+>           const Vec3 moved =
+>               Vec3{p.x, p.y, p.z} +
+>               (1.0 / (w * w + dot(v, v))) *
+>                   ((w * w - dot(v, v)) * at + (2.0 * dot(v, at)) * v + (2.0 * w) * cross(v, at));
+>           const FaceSetSample s = b->set->eval(moved);
+>           if (s.lower_ok && s.upper_ok) {
+>             pose_lo = std::min(pose_lo, s.value.lo() - ball.radius);
+>             pose_hi = std::min(pose_hi, s.value.hi() - ball.radius);
+>           } else {
+>             // Somewhere within the nearest thing it knows, on either side.
+>             const double far = std::max(std::fabs(s.value.lo()), std::fabs(s.value.hi()));
+>             pose_lo = std::min(pose_lo, -far - ball.radius);
+>             pose_hi = std::min(pose_hi, far - ball.radius);
+>           }
+>         }
+>         lo = std::min(lo, pose_lo);
+>         hi = std::min(hi, pose_hi);
+>         gouging += pose_hi < -kTolerance - 1.1e-3 ? 1 : 0;
+>         may += pose_lo < -kTolerance + 1.1e-3 ? 1 : 0;
+>       }
+>       const brick::Score& s = runs[r];
+>       const std::string where = std::string(file) + " run " + std::to_string(r);
+>       const double gap = b->slack + 1e-9;
+>       EXPECT_LE(s.at_least, hi + gap) << where;
+>       if (s.clearance < brick::kFar) {
+>         EXPECT_GE(s.clearance + s.bound, lo - gap) << where;
+>         EXPECT_LE(s.bound, 1.1e-3) << where;
+>         EXPECT_LE(s.at_least, s.clearance) << where;
+>         if (s.at_least > s.clearance - 1.1e-3) {
+>           worst = std::max(worst, s.clearance - hi);
+>           EXPECT_LE(s.clearance - s.bound, hi + gap + 1.1e-3) << where;
+>         } else {
+>           ++wide;
+>         }
+>         EXPECT_NEAR(std::hypot(s.gx, s.gy, s.gz), 1.0, 1e-4) << where;
+>       }
+>       EXPECT_LE(s.gouging, may) << where;
+>       EXPECT_GE(s.gouging + s.unsure, gouging) << where;
+>     }
+>   }
+>   std::cout << "[ measured ] " << runs_in_all << " runs, " << poses
+>             << " poses of 12 balls: " << open_in_all << " poses left open, " << asked
+>             << " asked of the reference, " << wide
+>             << " runs with a wide answer, largest difference " << worst << " mm\n";
+> }
+>
+> // The card gives the scores of the processor, bit for bit, also when two engines share the work.
+> TEST(Bricks, OneCardOrTwoGiveTheSameScores) {
+>   std::size_t poses = 0;
+>   for (const char* file : kModels) {
+>     const auto b = bricks_of(file, fg::brep::motion_options());
+>     ASSERT_NE(b, nullptr) << file;
+>     const bool big = std::string(file) == "bracket.stp";  // more than one share of the work
+>     const Motion m = motion_of(*b, kSeed + 3, 100, big ? 6000 : 50);
+>     std::string why;
+>     const auto one = fg::gpu::BrickEngine::create(*b, why);
+>     if (one == nullptr) {
+>       GTEST_SKIP() << "no graphics card: " << why;
+>     }
+>     const auto two = fg::gpu::BrickEngine::create(*b, why);
+>     ASSERT_NE(two, nullptr) << why;
+>     std::vector<brick::Score> here(m.runs);
+>     std::vector<brick::Open> open;
+>     score(*b, m.body, m.poses, kTolerance, here, open, 8);
+>     settle(*b->set, m.body, m.poses, kTolerance, here, open, 8);
+>     fg::gpu::BrickEngine* const both[] = {one.get(), two.get()};
+>     for (const std::size_t count : {std::size_t{1}, std::size_t{2}}) {
+>       std::vector<brick::Score> there(m.runs);
+>       fg::gpu::ScoreReport report;
+>       ASSERT_TRUE(fg::gpu::score(std::span(both, count), *b->set, m.body, m.poses, kTolerance,
+>                                  there, 8, report, why))
+>           << file << ": " << why;
+>       EXPECT_EQ(report.open, open.size()) << file;
+>       std::size_t different = 0;
+>       for (std::size_t r = 0; r < m.runs; ++r) {
+>         different += std::memcmp(&here[r], &there[r], sizeof(brick::Score)) != 0 ? 1 : 0;
+>       }
+>       EXPECT_EQ(different, 0U) << file << " with " << count;
+>     }
+>     poses += m.poses.size();
+>   }
+>   std::cout << "[ measured ] one engine and two give the scores of the processor: " << poses
+>             << " poses of 12 balls\n";
+> }
+>
+> // Every third pose is left out and put on the open list instead. The reference then has to bring
+> // the same scores.
+> TEST(Bricks, OpenPosesAreSettledByTheReference) {
+>   std::size_t asked = 0;
+>   for (const char* file : {"bracket.stp", "cylinder_cut.stp", "torus_piece.stp"}) {
+>     const auto b = bricks_of(file, fg::brep::motion_options());
+>     ASSERT_NE(b, nullptr) << file;
+>     const Motion m = motion_of(*b, kSeed + 4, 60, 25);
+>     std::vector<brick::Score> all(m.runs);
+>     std::vector<brick::Open> open;
+>     score(*b, m.body, m.poses, kTolerance, all, open, 4);
+>     std::vector<brick::Score> some(m.runs);
+>     open.clear();
+>     const brick::View view = b->view();
+>     for (std::uint32_t i = 0; i < m.poses.size(); ++i) {
+>       if (i % 3 == 0) {
+>         open.push_back({i, -brick::kFar, 0, i % 2 == 0 ? 1U : 0U});
+>         some[m.poses[i].run].unsure += i % 2 == 0 ? 1 : 0;
+>       } else {
+>         merge(some[m.poses[i].run],
+>               add_pose(score_pose(view, m.body.data(), static_cast<std::uint32_t>(m.body.size()),
+>                                   m.poses[i]),
+>                        i, kTolerance, false));
+>       }
+>     }
+>     asked += settle(*b->set, m.body, m.poses, kTolerance, some, open, 4);
+>     for (std::size_t r = 0; r < m.runs; ++r) {
+>       const std::string where = std::string(file) + " run " + std::to_string(r);
+>       // The bricks know no more than a range when a part of the tool is outside their cube.
+>       EXPECT_GE(some[r].clearance, all[r].at_least - 1e-3) << where;
+>       EXPECT_LE(some[r].clearance, all[r].clearance + 1e-3) << where;
+>       EXPECT_NEAR(all[r].gouging, some[r].gouging, 1) << where;  // one may be right at the limit
+>       EXPECT_LE(some[r].at_least, some[r].clearance) << where;
+>       EXPECT_GE(some[r].gouging + 100U, some[r].unsure) << where;  // a count never falls below zero
+>     }
+>   }
+>   EXPECT_EQ(asked, 1500U);
+> }
+>
+> TEST(Bricks, PosesThatMeanNothingAreRefused) {
+>   const std::vector<brick::Ball> body{{0.0F, 0.0F, 0.0F, 1.0F}};
+>   std::vector<brick::Pose> poses{{0.0, 0.0, 0.0, {1.0F, 0.0F, 0.0F, 0.0F}, 0, 0}};
+>   EXPECT_EQ(fg::brep::check_poses(body, poses, 1), "");
+>   EXPECT_NE(fg::brep::check_poses({}, poses, 1), "");
+>   EXPECT_NE(fg::brep::check_poses(body, poses, 0), "");
+>   poses[0].turn[0] = 0.0F;
+>   EXPECT_NE(fg::brep::check_poses(body, poses, 1), "");
+>   poses[0].turn[0] = 1.0F;
+>   poses[0].y = std::nan("");
+>   EXPECT_NE(fg::brep::check_poses(body, poses, 1), "");
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
 
 ## Connections
+- [[Motion]] - `contains` [EXTRACTED]
 - [[TEST()_10]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
+- [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_of()]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
@@ -284,11 +509,13 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
+- [[motion_of()]] - `contains` [EXTRACTED]
 - [[points_of()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report()]] - `contains` [EXTRACTED]
-- [[string_74]] - `imports` [EXTRACTED]
+- [[string_76]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[tool()]] - `contains` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

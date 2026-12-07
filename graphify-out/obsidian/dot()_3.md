@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 60"
-location: "L64"
+community: "Community 25"
+location: "L137"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_60
+  - graphify/INFERRED
+  - community/Community_25
 ---
 
 # dot()
@@ -14,16 +14,41 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:64)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:137)
 
 ```cpp
-inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+FG_HD float dot(V3 a, V3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[ivec.h]] - `contains` [EXTRACTED]
+- [[dot-corners()]] - `calls` [INFERRED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [INFERRED]
+- [[V3]] - `references` [EXTRACTED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[cross_edge()]] - `calls` [INFERRED]
+- [[cross_pieces()]] - `calls` [INFERRED]
+- [[crossings()]] - `calls` [INFERRED]
+- [[face_box()]] - `calls` [INFERRED]
+- [[finish_radial()]] - `calls` [EXTRACTED]
+- [[foot_of()]] - `calls` [EXTRACTED]
+- [[multiply()]] - `calls` [INFERRED]
+- [[nearby()]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
+- [[odd()]] - `calls` [INFERRED]
+- [[on_arc()]] - `calls` [INFERRED]
+- [[on_path()]] - `calls` [INFERRED]
+- [[on_stand_in()]] - `calls` [INFERRED]
+- [[prepare_torus()]] - `calls` [INFERRED]
+- [[radial()_1]] - `calls` [EXTRACTED]
+- [[read_ends()]] - `calls` [INFERRED]
+- [[short_arc()]] - `calls` [INFERRED]
+- [[side_by_nearest()]] - `calls` [INFERRED]
+- [[to_frame()]] - `calls` [INFERRED]
+- [[to_segment()]] - `calls` [INFERRED]
+- [[to_stand_in()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
+- [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/INFERRED #community/Community_25

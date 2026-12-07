@@ -35,6 +35,6 @@ bool matches(std::string_view pattern, std::string_view name) {
 - [[dot-classify()_1]] - `calls` [EXTRACTED]
 - [[SchemaSchema()]] - `calls` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

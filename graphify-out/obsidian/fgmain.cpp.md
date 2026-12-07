@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/main.cpp"
 type: "code"
-community: "Community 48"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_110
 ---
 
 # fg/main.cpp
@@ -66,8 +66,8 @@ Opening comment:
 - [[fcntl]] - `imports` [EXTRACTED]
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[io]] - `imports` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
-- [[string_74]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[main()]] - `contains` [EXTRACTED]
+- [[string_76]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_110

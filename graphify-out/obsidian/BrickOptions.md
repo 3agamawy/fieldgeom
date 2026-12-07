@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 135"
+community: "Community 162"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_162
 ---
 
 # BrickOptions
@@ -21,10 +21,13 @@ struct BrickOptions {
   double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
   // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
   double most_error = 6.5e-4;  // the largest arithmetic error a cell may have, in mm
-  double allow = 1e-4;         // what a decision right beside a face's boundary may add, in mm
-  std::uint32_t entries = 8;   // a cell with more work than this is split,
-  double worth = 3e-5;         // if its share of the cube times its work is more than this
-  int deepest = 12;            // how often the cube may be halved, at most brick::kLevels
+  // Where the surface is far away a cell may have this error per mm of distance instead, if that is
+  // more. Float32 cannot keep 0.001 mm at any distance. 0: it has to.
+  double far_error = 0.0;
+  double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm
+  std::uint32_t entries = 8;  // a cell with more work than this is split,
+  double worth = 3e-5;        // if its share of the cube times its work is more than this
+  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
   std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
   unsigned threads = 1;
 };
@@ -40,10 +43,13 @@ struct BrickOptions {
 - [[cells_1]] - `defines` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
 - [[entries]] - `defines` [EXTRACTED]
+- [[far_error]] - `defines` [EXTRACTED]
 - [[margin]] - `defines` [EXTRACTED]
 - [[most_error]] - `defines` [EXTRACTED]
-- [[threads]] - `defines` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[motion_options()]] - `references` [EXTRACTED]
+- [[simulate()]] - `references` [EXTRACTED]
+- [[threads_1]] - `defines` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_162

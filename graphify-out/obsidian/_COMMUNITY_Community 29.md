@@ -1,11 +1,11 @@
 ---
 type: community
-members: 44
+members: 31
 ---
 
 # Community 29
 
-**Members:** 44 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,50 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetData]] - code - src/brep/face_set_data.h
-- [[KnownPoint]] - code - src/brep/face_set_data.h
-- [[Nearest_6]] - code
-- [[Node_1]] - code - src/brep/face_set_data.h
-- [[PEdge]] - code - src/brep/face_set_data.h
-- [[PVertex]] - code - src/brep/face_set_data.h
-- [[TrimUse]] - code - src/brep/face_set_data.h
-- [[along]] - code - src/brep/face_set_data.h
-- [[box_9]] - code - src/brep/face_set_data.h
-- [[box_10]] - code - src/brep/face_set_data.h
-- [[boxes]] - code - src/brep/face_set_data.h
-- [[child_1]] - code - src/brep/face_set_data.h
-- [[count_6]] - code - src/brep/face_set_data.h
-- [[curves_3]] - code - src/brep/face_set_data.h
-- [[decided]] - code - src/brep/face_set_data.h
-- [[edge_3]] - code - src/brep/face_set_data.h
-- [[edges_4]] - code - src/brep/face_set_data.h
-- [[exact_4]] - code - src/brep/face_set_data.h
-- [[face_15]] - code - src/brep/face_set_data.h
-- [[faces_9]] - code - src/brep/face_set_data.h
-- [[first_4]] - code - src/brep/face_set_data.h
-- [[flip]] - code - src/brep/face_set_data.h
-- [[info_2]] - code - src/brep/face_set_data.h
-- [[inside]] - code - src/brep/face_set_data.h
-- [[nearest_on()_1]] - code - src/brep/face_set_data.h
-- [[nodes_3]] - code - src/brep/face_set_data.h
-- [[normal_4]] - code - src/brep/face_set_data.h
-- [[of_model]] - code - src/brep/face_set_data.h
-- [[order_1]] - code - src/brep/face_set_data.h
-- [[pieces_1]] - code - src/brep/face_set_data.h
-- [[point_8]] - code - src/brep/face_set_data.h
-- [[point_9]] - code - src/brep/face_set_data.h
-- [[reach_2]] - code - src/brep/face_set_data.h
-- [[ring_1]] - code - src/brep/face_set_data.h
-- [[seam]] - code - src/brep/face_set_data.h
-- [[slack_2]] - code - src/brep/face_set_data.h
-- [[st_1]] - code - src/brep/face_set_data.h
-- [[uint32_t_28]] - code
-- [[uint8_t_6]] - code
-- [[uses_3]] - code - src/brep/face_set_data.h
-- [[v0_1]] - code - src/brep/face_set_data.h
-- [[v1_1]] - code - src/brep/face_set_data.h
-- [[vector_42]] - code
-- [[vertices_3]] - code - src/brep/face_set_data.h
+- [[Ball]] - code - include/fieldgeom/brep/brick_score.h
+- [[FaceSet_9]] - code
+- [[Open]] - code - include/fieldgeom/brep/brick_score.h
+- [[Pose]] - code - include/fieldgeom/brep/brick_score.h
+- [[Runs]] - code - bench/speed_check.cpp
+- [[ask()_1]] - code - src/brep/bricks_score.cpp
+- [[body_2]] - code - bench/speed_check.cpp
+- [[check_poses()]] - code - src/brep/bricks_score.cpp
+- [[floor]] - code - include/fieldgeom/brep/brick_score.h
+- [[gouging_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[on_threads()]] - code - src/brep/bricks_score.cpp
+- [[pose_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[poses_1]] - code - bench/speed_check.cpp
+- [[radius_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[run]] - code - include/fieldgeom/brep/brick_score.h
+- [[score()_1]] - code - src/brep/bricks_score.cpp
+- [[scores]] - code - bench/speed_check.cpp
+- [[settle()_1]] - code - src/brep/bricks_score.cpp
+- [[size_t_18]] - code
+- [[span_15]] - code
+- [[string_40]] - code
+- [[turn_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[unsure_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[unused]] - code - include/fieldgeom/brep/brick_score.h
+- [[vector_46]] - code
+- [[x_13]] - code - include/fieldgeom/brep/brick_score.h
+- [[x_14]] - code - include/fieldgeom/brep/brick_score.h
+- [[y_11]] - code - include/fieldgeom/brep/brick_score.h
+- [[y_12]] - code - include/fieldgeom/brep/brick_score.h
+- [[z_11]] - code - include/fieldgeom/brep/brick_score.h
+- [[z_12]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,23 +54,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 104]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 184]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 190]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 218]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 26, connects to 8 communities
-- [[FaceSetData]] - degree 22, connects to 4 communities
-- [[Node_1]] - degree 9, connects to 3 communities
-- [[PVertex]] - degree 7, connects to 3 communities
-- [[KnownPoint]] - degree 7, connects to 3 communities
+- [[Pose]] - degree 20, connects to 8 communities
+- [[Ball]] - degree 17, connects to 7 communities
+- [[Open]] - degree 12, connects to 5 communities
+- [[settle()_1]] - degree 13, connects to 4 communities
+- [[score()_1]] - degree 12, connects to 4 communities

@@ -29,6 +29,7 @@ tags:
 - [[ElementsElements()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
 - [[aim()]] - `calls` [INFERRED]
+- [[ask()_1]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]
 - [[cylinder_foot()]] - `calls` [INFERRED]

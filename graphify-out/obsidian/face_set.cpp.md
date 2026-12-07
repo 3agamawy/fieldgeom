@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 509 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 513 lines
 
 Recent commits:
 
+- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
@@ -38,7 +39,7 @@ Opening comment:
 // its faces, and the sign comes from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (509 lines)
+> [!abstract]- Full source (513 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -368,6 +369,14 @@ Opening comment:
 >
 > Tri FaceSet::inside_by_rays(const Vec3& p) const { return by_rays(*data_, scratch_for(*data_), p); }
 >
+> double FaceSet::unevaluated(const Vec3& p) const {
+>   double least = kInf;
+>   for (const std::uint32_t index : data_->boxes) {
+>     least = std::min(least, box_distance(data_->faces[index].box, p));
+>   }
+>   return least;
+> }
+>
 > FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 >   const Data& d = *data_;
 >   FaceSetSample out;
@@ -517,11 +526,7 @@ Opening comment:
 >   }
 >
 >   // A face that is not evaluated may be nearer than everything found. Then nothing is promised.
->   double other = kInf;
->   for (const std::uint32_t index : d.boxes) {
->     other = std::min(other, box_distance(d.faces[index].box, p));
->   }
->   const bool shadowed = other <= b;
+>   const bool shadowed = unevaluated(p) <= b;
 >   out.lower_ok = out.upper_ok = d.info.closed && !shadowed;
 >   // Without an inside there is no solid whose surface the point could be the nearest of.
 >   out.has_closest = d.info.closed && !shadowed;
@@ -558,6 +563,7 @@ Opening comment:
 - [[FaceSetin_trim()]] - `contains` [EXTRACTED]
 - [[FaceSetinfo()]] - `contains` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `contains` [EXTRACTED]
+- [[FaceSetunevaluated()]] - `contains` [EXTRACTED]
 - [[Hit]] - `contains` [EXTRACTED]
 - [[Scratch_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -572,9 +578,9 @@ Opening comment:
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()]] - `contains` [EXTRACTED]
+- [[sign_of()_1]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 47"
+community: "Community 133"
 location: "L87"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # S8: an importer cannot skip an entity silently: used + ignored + reported must add up
@@ -32,7 +32,7 @@ tags:
 > | S9 | **Imported data is stored beside the project by content hash, not inside the graph** | The model file stays small and comparable as text, and revisions share data | Moderate |
 >
 
-Open in VS Code: [docs/DECISIONS.md:87](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:87)
+Open in VS Code: [docs/DECISIONS.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:88)
 
 Groups it belongs to:
 
@@ -47,4 +47,4 @@ Groups it belongs to:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `semantically_similar_to` [INFERRED]
 - [[Structure decisions (S1 to S9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_47
+#graphify/rationale #graphify/INFERRED #community/Community_133

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L388"
+location: "L391"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:388](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:388)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:391](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:391)
 
 ```cpp
 // Builds the children of the parents [p0, p1). Cells that are done go into the tree, the others
@@ -98,7 +98,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
     }
     b.item[i] = s;
 ```
-*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:385-787](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:385)*
+*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:388-790](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:388)*
 <!-- context:end -->
 
 ## Connections

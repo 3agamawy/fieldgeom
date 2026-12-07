@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 184"
-location: "L46"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:46)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:47)
 
 ```cpp
 // Every certified answer lies within its stated bound of the reference, has the right side, and
@@ -46,7 +46,10 @@ Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>&
       }
       continue;
     }
-    if (!s.lower_ok || !s.upper_ok) {
+    // Where a face that is not evaluated is just as near, the reference says nothing. The distance
+    // is known all the same, as long as that face is not nearer by more than the bound.
+    if ((!s.lower_ok || !s.upper_ok) &&
+        !(b.set->unevaluated(points[i]) >= std::fabs(a.value) - a.bound)) {
       fail("the reference does not know this point");
       continue;
     }
@@ -80,7 +83,7 @@ Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>&
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

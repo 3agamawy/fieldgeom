@@ -44,10 +44,10 @@ struct FileInfo {
 - [[originating_system]] - `defines` [EXTRACTED]
 - [[preprocessor]] - `defines` [EXTRACTED]
 - [[schemas]] - `defines` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 - [[time_stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 - [[vector_4]] - `references` [EXTRACTED]
 - [[write_file()]] - `references` [EXTRACTED]
 

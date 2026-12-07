@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | T1 | **CMake 3.24 or later, Ninja, CMake presets** | Already installed with the compiler. Presets make the MSVC and clang-cl builds one command each. 3.24 is the first version that lets a dependency be taken from the system or downloaded with one declaration | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:46)
+Open in VS Code: [docs/DECISIONS.md:47](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:47)
 <!-- context:end -->
 
 ## Connections

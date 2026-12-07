@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 115"
+community: "Community 96"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_115
+  - community/Community_96
 ---
 
 # R3: a saved view (draughting model) places nothing
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | R2 | **A part is one group of representations that describe the same shape.** Placements come from the relationship between two representations or from a mapped item, whichever the file uses | Both assembly mechanisms give the same tree. Tested on generated files of both kinds | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:139](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:139)
+Open in VS Code: [docs/DECISIONS.md:140](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:140)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:139](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_115
+#graphify/rationale #graphify/INFERRED #community/Community_96

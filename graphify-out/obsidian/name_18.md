@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 188"
-location: "L44"
+community: "Community 172"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_172
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:44)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:74)
 
 ```cpp
-  std::string_view name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Size]] - `defines` [EXTRACTED]
+- [[XSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_172

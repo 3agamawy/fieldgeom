@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 148"
+community: "Community 228"
 location: "L162"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_228
 ---
 
 # F18: the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess
@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Imported solids, scene, queries and slices, as built in step 2a
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | F11 | **`closest_point` gives a point only where the witness check certifies it** | The search that finds it elsewhere is not built. A point that is not certified would be a guess | Cheap |
+> | F17 | **The test on real files reads at most 100 files of each top folder in the quick run, evenly spaced through the sorted names, and all of them with `FG_TEST_TIER=full`. A file where the two signs disagree gives one failure with its count** | A large public set (the BenchCAD edit set, 1,496 files) took 38 s in every run, and its first bad file hid two others behind the limit of ten failures. …
 
-Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:162)
+Open in VS Code: [docs/DECISIONS.md:169](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:169)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldge
 - [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [EXTRACTED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_148
+#graphify/rationale #graphify/EXTRACTED #community/Community_228

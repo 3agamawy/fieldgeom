@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 179"
+community: "Community 68"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_68
 ---
 
 # build_scene()
@@ -31,8 +31,8 @@ std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& jo
 - [[Engineload()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_12]] - `references` [EXTRACTED]
+- [[Scene_11]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[shared_ptr_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -24,6 +24,7 @@ tags:
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
 - [[brick_parts.h]] - `imports` [EXTRACTED]
+- [[brick_score.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]

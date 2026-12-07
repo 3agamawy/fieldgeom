@@ -97,7 +97,7 @@ Opening comment:
 
 ## Connections
 - [[Array_9]] - `imports` [EXTRACTED]
-- [[Params_3]] - `contains` [EXTRACTED]
+- [[Params_1]] - `contains` [EXTRACTED]
 - [[Sample]] - `contains` [EXTRACTED]
 - [[Shape_1]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -108,7 +108,7 @@ Opening comment:
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_74]] - `imports` [EXTRACTED]
+- [[string_76]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 115"
+community: "Community 152"
 location: "L218"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_115
+  - community/Community_152
 ---
 
 # A shape file has no edges to draw: the slices then give the size of the view
@@ -48,4 +48,4 @@ function buildCreases() {
 ## Connections
 - [[H10 fg view shows a shape file as slices only]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_115
+#graphify/concept #graphify/INFERRED #community/Community_152

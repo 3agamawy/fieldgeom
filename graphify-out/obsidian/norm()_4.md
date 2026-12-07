@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L139"
+location: "L142"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:139)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:142)
 
 ```cpp
 FG_HD float norm(V3 a) { return root(dot(a, a)); }
@@ -24,15 +24,15 @@ FG_HD float norm(V3 a) { return root(dot(a, a)); }
 ## Connections
 - [[dot-corners()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [INFERRED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [INFERRED]
-- [[FaceSeteval()]] - `calls` [INFERRED]
-- [[TEST()]] - `calls` [INFERRED]
-- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
 - [[V3]] - `references` [EXTRACTED]
+- [[along()]] - `calls` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[expect_honest()]] - `calls` [INFERRED]
 - [[finish_radial()]] - `calls` [EXTRACTED]

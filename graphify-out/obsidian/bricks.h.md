@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 110"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_87
 ---
 
 # bricks.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h) · 61 lines
+File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h) · 73 lines
 
 Recent commits:
 
+- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
@@ -32,7 +33,7 @@ Opening comment:
 // point that float32 cannot answer within its bound is asked there.
 ```
 
-> [!abstract]- Full source (61 lines)
+> [!abstract]- Full source (73 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -61,13 +62,25 @@ Opening comment:
 >   double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
 >   // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
 >   double most_error = 6.5e-4;  // the largest arithmetic error a cell may have, in mm
->   double allow = 1e-4;         // what a decision right beside a face's boundary may add, in mm
->   std::uint32_t entries = 8;   // a cell with more work than this is split,
->   double worth = 3e-5;         // if its share of the cube times its work is more than this
->   int deepest = 12;            // how often the cube may be halved, at most brick::kLevels
+>   // Where the surface is far away a cell may have this error per mm of distance instead, if that is
+>   // more. Float32 cannot keep 0.001 mm at any distance. 0: it has to.
+>   double far_error = 0.0;
+>   double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm
+>   std::uint32_t entries = 8;  // a cell with more work than this is split,
+>   double worth = 3e-5;        // if its share of the cube times its work is more than this
+>   int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
 >   std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
 >   unsigned threads = 1;
 > };
+>
+> // For scores of motions (brick_score.h): a cube that has room for the tool and its holder, and an
+> // error that may grow with the distance, to 0.001 mm at 100 mm.
+> inline BrickOptions motion_options() {
+>   BrickOptions o;
+>   o.margin = 1.0;
+>   o.far_error = 1e-5;
+>   return o;
+> }
 >
 > struct Bricks {
 >   std::vector<std::uint32_t> grid;
@@ -104,14 +117,16 @@ Opening comment:
 - [[Tables_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
+- [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
-- [[span_19]] - `imports` [EXTRACTED]
+- [[motion_options()]] - `contains` [EXTRACTED]
+- [[span_21]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_87

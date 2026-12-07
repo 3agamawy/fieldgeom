@@ -28,7 +28,7 @@ FG_HD P<R> across(const P<R>& z) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[away()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]

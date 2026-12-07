@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L50"
+community: "Community 25"
+location: "L138"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - graphify/INFERRED
+  - community/Community_25
 ---
 
 # cross()
@@ -14,19 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:50](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:50)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:138)
 
-```python
-def cross(a, b):
-    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+```cpp
+FG_HD V3 cross(V3 a, V3 b) {
+  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[dot-corners()]] - `calls` [INFERRED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [INFERRED]
+- [[V3]] - `references` [EXTRACTED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[in_ruled()]] - `calls` [INFERRED]
+- [[in_sphere()]] - `calls` [INFERRED]
+- [[nearby()]] - `calls` [EXTRACTED]
+- [[on_arc()]] - `calls` [INFERRED]
+- [[on_stand_in()]] - `calls` [INFERRED]
+- [[random_frame()]] - `calls` [INFERRED]
+- [[short_arc()]] - `calls` [INFERRED]
+- [[side_by_nearest()]] - `calls` [INFERRED]
+- [[to_stand_in()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
+- [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/INFERRED #community/Community_25

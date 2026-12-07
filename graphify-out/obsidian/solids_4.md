@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 44"
-location: "L56"
+community: "Community 52"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_52
 ---
 
 # solids
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:56)
+in [[reader_impl.h]] · [src/step/reader_impl.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:81)
 
 ```cpp
-  std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
-  std::vector<SceneSolid> solids;         // in the order of the parts, then of their solids
+    Inst usage = kNoInst;  // the usage of a product whose placement this representation carries
+    std::vector<Inst> solids;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[RepInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_52

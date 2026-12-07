@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 26"
+community: "Community 24"
 location: "L97"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # N4: the CPU reference evaluates points as degenerate intervals
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N3 | **Intervals round outward with `nextafter`. The rounding mode is never changed** | No hidden global state, safe with threads and optimizers. Costs at most one extra unit in the last place per operation | Cheap, it is inside one class |
 
-Open in VS Code: [docs/DECISIONS.md:107](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:107)
+Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:108)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:107](vscode://file/C:/Users/3agamawy/fieldge
 - [[Floating point (section 6.4) float64, no fast-math, outward rounding with nextafter, degenerate intervals]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/Community_24

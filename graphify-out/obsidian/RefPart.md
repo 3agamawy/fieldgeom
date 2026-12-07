@@ -36,9 +36,9 @@ struct RefPart {
 - [[path_9]] - `defines` [EXTRACTED]
 - [[program_5]] - `defines` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
 - [[uint32_t_43]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

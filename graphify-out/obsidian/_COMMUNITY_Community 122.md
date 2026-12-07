@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 122
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[FaceSetinfo()]] - code - src/brep/face_set.cpp
 - [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
 - [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
 - [[Features_1]] - code - include/fieldgeom/brep/face_set.h
 - [[None_1]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_4]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_3]] - code - include/fieldgeom/brep/face_set.h
 - [[bound_only_1]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
 - [[closed]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_1]] - code - include/fieldgeom/brep/face_set.h
 - [[exact_1]] - code - include/fieldgeom/brep/face_set.h
-- [[face_6]] - code - include/fieldgeom/brep/face_set.h
+- [[face_7]] - code - include/fieldgeom/brep/face_set.h
 - [[faces_3]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient_1]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
@@ -35,7 +36,7 @@ Where its members come from:
 - [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
 - [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_8]] - code
+- [[uint32_t_9]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[value_2]] - code - include/fieldgeom/brep/face_set.h
@@ -48,16 +49,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[FaceSetInfo]] - degree 15, connects to 5 communities
 - [[FaceSetSample]] - degree 15, connects to 5 communities
+- [[FaceSetInfo]] - degree 15, connects to 4 communities
 - [[SignBy]] - degree 6, connects to 1 community
+- [[FaceSetinfo()]] - degree 3, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L326"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::is_open` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:326](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:326)
+`fg::brep::brick::Batch::is_open` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:329](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:329)
 
 ```cpp
   // May the surface pass through the child?
@@ -45,7 +45,7 @@ tags:
 - [[dot-pad()]] - `calls` [EXTRACTED]
 - [[dot-uses_from()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_3]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]

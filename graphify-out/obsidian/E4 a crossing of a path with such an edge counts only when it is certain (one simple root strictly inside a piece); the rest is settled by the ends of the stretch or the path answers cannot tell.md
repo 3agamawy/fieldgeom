@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 25"
+community: "Community 232"
 location: "L206"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_232
 ---
 
 # E4: a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers "cannot tell"
@@ -36,7 +36,7 @@ tags:
 > | E15 | **The test on real files counts why every face is not evaluated, by preparing each solid once more with room for all the words.** A scene keeps the words of 50 faces a file | Criterion 33 asks that no face is left out only because of an edge of these kinds. With 6,372 reasons not kept that could not be said | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:206](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:206)
+Open in VS Code: [docs/DECISIONS.md:207](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:207)
 <!-- context:end -->
 
 ## Connections
@@ -44,4 +44,4 @@ Open in VS Code: [docs/DECISIONS.md:206](vscode://file/C:/Users/3agamawy/fieldge
 - [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_25
+#graphify/rationale #graphify/EXTRACTED #community/Community_232

@@ -18,6 +18,7 @@ File [include/fieldgeom/brep/brick_parts.h](vscode://file/C:/Users/3agamawy/fiel
 
 Recent commits:
 
+- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 
 Opening comment:
@@ -56,7 +57,7 @@ Opening comment:
 >
 > namespace fg::brep::brick {
 >
-> FG_HD double root(double x) { return sqrt(x); }
+> FG_HD double root(double x) { return ::sqrt(x); }
 >
 > template <class R>
 > struct P {

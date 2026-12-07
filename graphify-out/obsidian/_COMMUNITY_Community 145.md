@@ -21,12 +21,12 @@ Where its members come from:
 - [[dot-redo()]] - code - include/fieldgeom/graph/history.h
 - [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
 - [[History]] - code - include/fieldgeom/graph/history.h
-- [[Shape_4]] - code
+- [[Shape_5]] - code
 - [[labels_]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
 - [[size_t_6]] - code
 - [[string_12]] - code
-- [[string_view_8]] - code
+- [[string_view_9]] - code
 - [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)

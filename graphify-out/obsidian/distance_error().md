@@ -25,7 +25,7 @@ FG_HD double distance_error(double H, double D, double radii) {
 
 ## Connections
 - [[dot-decide()]] - `calls` [INFERRED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[entry()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]

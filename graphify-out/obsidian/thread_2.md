@@ -19,12 +19,14 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
+- [[bricks_score.cpp]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
+- [[score.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_110

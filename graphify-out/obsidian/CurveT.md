@@ -55,11 +55,11 @@ struct CurveT {
 - [[near_to()]] - `references` [EXTRACTED]
 - [[o_3]] - `defines` [EXTRACTED]
 - [[off_2]] - `defines` [EXTRACTED]
-- [[radius_2]] - `defines` [EXTRACTED]
+- [[radius_3]] - `defines` [EXTRACTED]
 - [[span()]] - `references` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[v0_2]] - `defines` [EXTRACTED]
-- [[v1_2]] - `defines` [EXTRACTED]
-- [[z_11]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[v0_3]] - `defines` [EXTRACTED]
+- [[v1_3]] - `defines` [EXTRACTED]
+- [[z_14]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

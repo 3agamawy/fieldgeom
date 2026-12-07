@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 31
 ---
 
 # Community 33
 
-**Members:** 39 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
 - [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
 - [[Graphactive_inputs()]] - code - src/graph/graph.cpp
 - [[Graphadd()]] - code - src/graph/graph.cpp
 - [[Graphadd_face_set()]] - code - src/graph/graph.cpp
 - [[Graphadd_param()]] - code - src/graph/graph.cpp
 - [[Graphfind()]] - code - src/graph/graph.cpp
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
 - [[Graphrestore()]] - code - src/graph/graph.cpp
 - [[Graphvalidate()]] - code - src/graph/graph.cpp
 - [[Graphwith_node()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_15]] - code
+- [[Kind_12]] - code
 - [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_8]] - code
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
+- [[Node_9]] - code
 - [[args_1]] - code - src/graph/graph.cpp
 - [[check_node()]] - code - src/graph/graph.cpp
 - [[describe()_2]] - code - src/graph/graph.cpp
@@ -45,14 +39,12 @@ Where its members come from:
 - [[kind_name()]] - code - src/graph/graph.cpp
 - [[max_inputs]] - code - src/graph/graph.cpp
 - [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_21]] - code - src/graph/graph.cpp
-- [[span_11]] - code
-- [[string_37]] - code
-- [[string_view_21]] - code
+- [[name_24]] - code - src/graph/graph.cpp
+- [[span_16]] - code
+- [[string_41]] - code
+- [[string_view_19]] - code
 - [[supported]] - code - src/graph/graph.cpp
-- [[uint64_t_17]] - code
-- [[v_3]] - code - include/fieldgeom/graph/graph.h
-- [[vector_44]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,21 +54,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 21 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
 - [[graph.cpp]] - degree 27, connects to 6 communities
-- [[ParamId]] - degree 8, connects to 4 communities
+- [[Graphrestore()]] - degree 8, connects to 4 communities
 - [[check_node()]] - degree 10, connects to 3 communities
-- [[Graphrestore()]] - degree 8, connects to 3 communities
 - [[Graphvalidate()]] - degree 12, connects to 2 communities
+- [[Graphadd()]] - degree 9, connects to 2 communities

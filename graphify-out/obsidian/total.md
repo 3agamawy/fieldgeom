@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 190"
-location: "L20"
+community: "Community 28"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # total
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:20)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:23)
 
 ```cpp
   double kernel = 0.0;  // seconds on the card
@@ -25,4 +25,4 @@ in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:20](vscode://file
 ## Connections
 - [[BrickTimes]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

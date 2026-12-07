@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
-location: "L267"
+community: "Community 28"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # name_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:267)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:416](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:416)
 
 ```text
   std::string name_;
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:267](vscode://file/C:/Users/3
 ## Connections
 - [[Engine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

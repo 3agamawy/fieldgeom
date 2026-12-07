@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 60"
+community: "Brief, Phases and Plan"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Brief_Phases_and_Plan
 ---
 
 # value()
@@ -37,4 +37,4 @@ Interval value(const Interval* c, int n, double t) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

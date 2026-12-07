@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 29"
+community: "Community 25"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_25
 ---
 
 # PEdge
@@ -38,12 +38,12 @@ struct PEdge {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_10]] - `defines` [EXTRACTED]
+- [[box_8]] - `defines` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
-- [[face_15]] - `defines` [EXTRACTED]
+- [[face_17]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
 - [[middle_of()]] - `references` [EXTRACTED]
@@ -55,9 +55,9 @@ struct PEdge {
 - [[st_1]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 - [[uint32_t_28]] - `references` [EXTRACTED]
-- [[uint8_t_6]] - `references` [EXTRACTED]
+- [[uint8_t_7]] - `references` [EXTRACTED]
 - [[uses_3]] - `defines` [EXTRACTED]
-- [[v0_1]] - `defines` [EXTRACTED]
-- [[v1_1]] - `defines` [EXTRACTED]
+- [[v0_2]] - `defines` [EXTRACTED]
+- [[v1_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_25

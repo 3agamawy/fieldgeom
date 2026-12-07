@@ -117,7 +117,7 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_17]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
 - [[bytes__1]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
@@ -125,9 +125,9 @@ class Dump {
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 - [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

@@ -27,7 +27,7 @@ FG_HD R norm(const P<R>& a) {
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
 - [[dot-measure()]] - `calls` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[across()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]

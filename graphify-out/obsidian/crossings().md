@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 25"
 location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_25
 ---
 
 # crossings()
@@ -51,12 +51,12 @@ void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<
 - [[Crossing_3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[isolate()]] - `calls` [EXTRACTED]
-- [[point_at()_2]] - `calls` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_25

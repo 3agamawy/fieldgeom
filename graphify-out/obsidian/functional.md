@@ -18,6 +18,7 @@ tags:
 
 ## Connections
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
+- [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]

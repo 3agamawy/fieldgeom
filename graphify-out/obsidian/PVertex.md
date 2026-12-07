@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 29"
+community: "Community 25"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_25
 ---
 
 # PVertex
@@ -35,6 +35,6 @@ struct PVertex {
 - [[decided]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[normal_4]] - `defines` [EXTRACTED]
-- [[point_9]] - `defines` [EXTRACTED]
+- [[point_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_25

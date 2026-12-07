@@ -39,7 +39,7 @@ struct PartsT {
 - [[ends_2]] - `defines` [EXTRACTED]
 - [[faces]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 - [[uses]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

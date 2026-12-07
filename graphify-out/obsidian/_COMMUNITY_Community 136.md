@@ -24,7 +24,7 @@ Where its members come from:
 - [[originating_system_1]] - code - include/fieldgeom/step/part21.h
 - [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
 - [[schemas_1]] - code - include/fieldgeom/step/part21.h
-- [[string_10]] - code
+- [[string_9]] - code
 - [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
 - [[vector_14]] - code
 
@@ -41,5 +41,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Header]] - degree 14, connects to 2 communities
-- [[string_10]] - degree 2, connects to 1 community
+- [[string_9]] - degree 2, connects to 1 community
 - [[vector_14]] - degree 2, connects to 1 community

@@ -19,7 +19,7 @@ Where its members come from:
 - [[Place]] - code - include/fieldgeom/brep/brick_tree.h
 - [[block_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_7]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_8]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_3]] - code - include/fieldgeom/brep/brick_tree.h
@@ -28,7 +28,7 @@ Where its members come from:
 - [[use0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[y_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[z_1]] - code - include/fieldgeom/brep/brick_tree.h
 

@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | TypeScript | Apache-2.0 | the browser UI, P4 | No, build tool |
+> | nlohmann/json | MIT | the service and the project file, P4 or earlier | Yes |
 
 Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
 <!-- context:end -->

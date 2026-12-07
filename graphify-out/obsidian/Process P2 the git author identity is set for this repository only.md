@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 38"
+community: "Community 36"
 location: "L114"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_36
 ---
 
 # Process P2: the git author identity is set for this repository only
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|
 > | P1 | **Reference papers were taken only from the brief's links and legitimate open copies.** A suggestion made during the work to use a shadow library was not followed, because the brief rules it out | Brief section 11 |
 
-Open in VS Code: [docs/DECISIONS.md:124](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:124)
+Open in VS Code: [docs/DECISIONS.md:125](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:125)
 <!-- context:end -->
 
 ## Connections
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

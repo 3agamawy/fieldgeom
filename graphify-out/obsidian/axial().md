@@ -32,7 +32,7 @@ FG_HD Axial<R> axial(const P<R>& o, const P<R>& z, const P<R>& p) {
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
 - [[dot-beats_ring()]] - `calls` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]

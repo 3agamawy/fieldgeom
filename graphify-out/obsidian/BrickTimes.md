@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 190"
-location: "L18"
+community: "Community 28"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # BrickTimes
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickTimes` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:18)
+`fg::gpu::BrickTimes` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:21)
 
 ```cpp
 struct BrickTimes {
@@ -30,4 +30,4 @@ struct BrickTimes {
 - [[kernel]] - `defines` [EXTRACTED]
 - [[total]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

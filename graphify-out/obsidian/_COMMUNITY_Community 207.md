@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Community 207
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Link]] - code - src/brep/bricks_build.cpp
 - [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
-- [[axis_2]] - code - include/fieldgeom/brep/bezier.h
+- [[arc_2]] - code - src/brep/bricks_build.cpp
+- [[axis_1]] - code - include/fieldgeom/brep/bezier.h
 - [[box_5]] - code - include/fieldgeom/brep/bezier.h
 - [[centre]] - code - include/fieldgeom/brep/bezier.h
+- [[fat]] - code - src/brep/bricks_build.cpp
 - [[from]] - code - include/fieldgeom/brep/bezier.h
+- [[middle]] - code - src/brep/bricks_build.cpp
 - [[off_1]] - code - include/fieldgeom/brep/bezier.h
-- [[on_stand_in()]] - code - tests/bezier_test.cpp
-- [[radius_1]] - code - include/fieldgeom/brep/bezier.h
+- [[past_end]] - code - src/brep/bricks_build.cpp
+- [[past_start]] - code - src/brep/bricks_build.cpp
+- [[radius]] - code - include/fieldgeom/brep/bezier.h
 - [[to_1]] - code - include/fieldgeom/brep/bezier.h
 - [[turn_1]] - code - include/fieldgeom/brep/bezier.h
+- [[way]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 89]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[ShortArc]] - degree 15, connects to 6 communities
-- [[on_stand_in()]] - degree 6, connects to 3 communities
+- [[Link]] - degree 12, connects to 2 communities

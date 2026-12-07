@@ -29,8 +29,8 @@ in [[graph.cpp]] · [src/graph/graph.cpp:174](vscode://file/C:/Users/3agamawy/fi
 - [[dot-rule()]] - `calls` [EXTRACTED]
 - [[Classifier]] - `method` [EXTRACTED]
 - [[DistanceClass]] - `references` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_9]] - `references` [EXTRACTED]
 - [[no_promise()]] - `calls` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

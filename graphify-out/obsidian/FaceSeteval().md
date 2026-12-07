@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L329"
+location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:329)
+`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:337](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:337)
 
 ```cpp
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
@@ -98,7 +98,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
   if (winner == nullptr) {
 ```
-*… 99 more lines: [src/brep/face_set.cpp:329-507](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:329)*
+*… 95 more lines: [src/brep/face_set.cpp:337-511](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:337)*
 <!-- context:end -->
 
 ## Connections
@@ -106,6 +106,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
+- [[dot-unevaluated()]] - `calls` [EXTRACTED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[FaceSetQuery]] - `references` [EXTRACTED]
 - [[FaceSetSample]] - `references` [EXTRACTED]
@@ -118,10 +119,9 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[hit_face()]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[near_of()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[scratch_for()]] - `calls` [EXTRACTED]
-- [[sign_of()]] - `calls` [EXTRACTED]
+- [[sign_of()_1]] - `calls` [EXTRACTED]
 - [[vertex_sign()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

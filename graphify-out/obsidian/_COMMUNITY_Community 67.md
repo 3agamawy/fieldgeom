@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 27
 ---
 
 # Community 67
 
-**Members:** 16 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-centre()]] - code - src/mesh/surface.cpp
-- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
-- [[dot-grow()]] - code - src/mesh/surface.cpp
-- [[dot-locate()_1]] - code - src/mesh/surface.cpp
-- [[dot-look()]] - code - src/mesh/surface.cpp
-- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
-- [[dot-place()]] - code - src/mesh/surface.cpp
-- [[dot-place_corners()]] - code - src/mesh/surface.cpp
-- [[dot-run()_3]] - code - src/mesh/surface.cpp
-- [[dot-split()]] - code - src/mesh/surface.cpp
-- [[dot-step()]] - code - src/mesh/surface.cpp
-- [[int64_t_2]] - code
-- [[size_3]] - code - src/mesh/surface.cpp
-- [[uint32_t_38]] - code
-- [[unit()_5]] - code - src/mesh/surface.cpp
+- [[dot-Box()_1]] - code - tests/spline_test.cpp
+- [[dot-Ring()]] - code - tests/spline_test.cpp
+- [[dot-with()]] - code - tests/spline_test.cpp
+- [[Box]] - code - tests/spline_test.cpp
+- [[Fault]] - code - tests/spline_test.cpp
+- [[Ring]] - code - tests/spline_test.cpp
+- [[a_4]] - code - tests/spline_test.cpp
+- [[all_diagnostics()]] - code - tests/spline_test.cpp
+- [[at_6]] - code - tests/spline_test.cpp
+- [[b_3]] - code - tests/spline_test.cpp
+- [[circle()]] - code - tests/spline_test.cpp
+- [[code_3]] - code - tests/spline_test.cpp
+- [[count_at()]] - code - tests/spline_test.cpp
+- [[curve_5]] - code - tests/spline_test.cpp
+- [[curve_6]] - code - tests/spline_test.cpp
+- [[find_curve()]] - code - tests/spline_test.cpp
+- [[import_text()]] - code - tests/spline_test.cpp
+- [[name_27]] - code - tests/spline_test.cpp
+- [[read_file()_4]] - code - tests/spline_test.cpp
+- [[replace_all()]] - code - tests/spline_test.cpp
+- [[string_57]] - code
+- [[text_1]] - code - tests/spline_test.cpp
+- [[text_2]] - code - tests/spline_test.cpp
+- [[uint64_t_26]] - code
+- [[vertex_3]] - code - tests/spline_test.cpp
+- [[was]] - code - tests/spline_test.cpp
+- [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +50,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 147]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 178]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 10 edges to [[_COMMUNITY_Community 137]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 
 ## Top bridge nodes
-- [[uint32_t_38]] - degree 12, connects to 5 communities
-- [[dot-place_corners()]] - degree 7, connects to 3 communities
-- [[dot-run()_3]] - degree 9, connects to 2 communities
-- [[dot-grow()]] - degree 8, connects to 2 communities
-- [[dot-split()]] - degree 6, connects to 2 communities
+- [[count_at()]] - degree 6, connects to 4 communities
+- [[all_diagnostics()]] - degree 5, connects to 4 communities
+- [[find_curve()]] - degree 5, connects to 4 communities
+- [[Ring]] - degree 10, connects to 3 communities
+- [[circle()]] - degree 5, connects to 3 communities

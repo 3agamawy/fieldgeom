@@ -41,7 +41,7 @@ FG_HD bool beaten(const PartsT<R>& parts, const UseT<R>& u, const P<R>& c, R X) 
 ## Connections
 - [[dot-use_stays()]] - `calls` [INFERRED]
 - [[dot-vote_stays()]] - `calls` [INFERRED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]

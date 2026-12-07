@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 11
 ---
 
 # Community 168
 
-**Members:** 27 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-attr_name()]] - code - src/step/schema.h
-- [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-label()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
+- [[dot-enum_text()]] - code - src/step/reader_impl.h
+- [[dot-text()_1]] - code - src/step/reader_impl.h
 - [[dot-unit_factor()]] - code - src/step/reader_impl.h
-- [[Attr]] - code - src/step/schema.h
-- [[Context_3]] - code
-- [[Readercontext_of()]] - code - src/step/reader_units.cpp
-- [[Readerfollow()]] - code - src/step/reader.cpp
-- [[Readerfollow_item()]] - code - src/step/reader.cpp
-- [[Readerfollow_optional()]] - code - src/step/reader.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[P1.5 units and contexts]] - concept - docs/TASKS.md
 - [[Readerunit_factor()]] - code - src/step/reader_units.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
-- [[index_1]] - code - src/step/schema.h
-- [[int32_t_1]] - code
 - [[lower()]] - code - src/step/reader_units.cpp
-- [[owner_2]] - code - src/step/schema.h
 - [[reader_units.cpp]] - code - src/step/reader_units.cpp
 - [[si_exponent()]] - code - src/step/reader_units.cpp
-- [[string_24]] - code
-- [[string_view_11]] - code
+- [[string_22]] - code
 - [[string_view_12]] - code
-- [[vector_30]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,19 +34,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 69 edges to [[_COMMUNITY_Community 7]]
-- 17 edges to [[_COMMUNITY_Community 8]]
-- 10 edges to [[_COMMUNITY_Exchange-File Records]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 18 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 214]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[reader_units.cpp]] - degree 8, connects to 4 communities
-- [[dot-diag()]] - degree 30, connects to 3 communities
-- [[Attr]] - degree 13, connects to 3 communities
-- [[Readerfollow_item()]] - degree 11, connects to 3 communities
-- [[Readerfollow_optional()]] - degree 11, connects to 3 communities
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 19 communities
+- [[Readerunit_factor()]] - degree 19, connects to 3 communities
+- [[reader_units.cpp]] - degree 8, connects to 3 communities
+- [[dot-text()_1]] - degree 6, connects to 2 communities
+- [[dot-enum_text()]] - degree 3, connects to 2 communities

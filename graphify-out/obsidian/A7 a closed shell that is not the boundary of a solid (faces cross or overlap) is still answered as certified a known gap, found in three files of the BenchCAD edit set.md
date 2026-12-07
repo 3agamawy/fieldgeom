@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 150"
+community: "Community 137"
 location: "L86"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_137
 ---
 
 # A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set
@@ -27,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:86](vscode://file/C:/Users/3agamawy/fie
 - [[by_rays()]] - `conceptually_related_to` [INFERRED]
 - [[real_files_test.cpp]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_150
+#graphify/concept #graphify/EXTRACTED #community/Community_137

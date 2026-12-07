@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Brief, Phases and Plan"
 location: "L556"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/Brief_Phases_and_Plan
 ---
 
 # add_ellipse()
@@ -106,4 +106,4 @@ const char* add_ellipse(const Stretch& st, PieceCurve& out) {
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

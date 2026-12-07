@@ -36,7 +36,7 @@ struct Piece {
 - [[first_6]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
 - [[stationary()]] - `references` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

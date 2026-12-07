@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L165"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:165)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:168)
 
 ```cpp
 FG_HD Radial radial(const float* v, V3 p, bool direct) {  // v: a z R c
@@ -28,10 +28,10 @@ FG_HD Radial radial(const float* v, V3 p, bool direct) {  // v: a z R c
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[finish_radial()]] - `calls` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]

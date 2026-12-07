@@ -32,9 +32,9 @@ Where its members come from:
 - [[path_10]] - code
 - [[read_file()_5]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
-- [[string_67]] - code
+- [[string_70]] - code
 - [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_76]] - code
+- [[vector_79]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,10 +44,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 48]]
+- 6 edges to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 64]]
 

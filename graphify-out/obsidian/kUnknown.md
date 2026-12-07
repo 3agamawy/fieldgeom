@@ -17,7 +17,7 @@ tags:
 in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:89)
 
 ```cpp
-enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2 };
+enum State : std::uint32_t { kCertified = 0, kUnknown = 1, kAskReference = 2, kSideOpen = 3 };
 ```
 <!-- context:end -->
 

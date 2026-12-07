@@ -33,7 +33,7 @@ struct Foot {
 - [[apex]] - `defines` [EXTRACTED]
 - [[distance_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[normal_2]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
 - [[point_3]] - `defines` [EXTRACTED]
 - [[side_3]] - `defines` [EXTRACTED]
 

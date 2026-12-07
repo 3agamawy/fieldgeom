@@ -46,6 +46,7 @@ tags:
 > **Not better yet.** The memory is as high as before (2.7 GB for the shaft). The points beside
 > spline and ellipse edges still go back to the processor (0.29% and 0.37% on
 > `nist_ctc_02_asme1_rc`): that is stage 2. On the fixture `wedge` 29% go back, 24.5% before.
+>
 
 Open in VS Code: [docs/reports/STEP5.md:8](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:8)
 <!-- context:end -->

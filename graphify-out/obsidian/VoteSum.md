@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 120"
-location: "L123"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::VoteSum` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:123)
+`fg::brep::brick::VoteSum` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:124)
 
 ```cpp
 // What a chunk of a face's boundary says about a foot point.

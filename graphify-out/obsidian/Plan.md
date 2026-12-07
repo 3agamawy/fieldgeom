@@ -21,6 +21,7 @@ struct Plan {
   P<double> mid;  // the centre of the cube, in the world
   double half;    // half its side
   double most_error;
+  double far_error;
   double worth;
   double tolerance;
   double slack;
@@ -44,6 +45,7 @@ struct Plan {
 - [[deepest_1]] - `defines` [EXTRACTED]
 - [[entries_1]] - `defines` [EXTRACTED]
 - [[eps]] - `defines` [EXTRACTED]
+- [[far_error_1]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[half_1]] - `defines` [EXTRACTED]
 - [[half_of()]] - `references` [EXTRACTED]

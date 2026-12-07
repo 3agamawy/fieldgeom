@@ -27,10 +27,10 @@ struct Ran {
 
 ## Connections
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[code_2]] - `defines` [EXTRACTED]
+- [[code]] - `defines` [EXTRACTED]
 - [[err_2]] - `defines` [EXTRACTED]
 - [[out_2]] - `defines` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[run()]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

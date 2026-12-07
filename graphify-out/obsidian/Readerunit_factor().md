@@ -101,12 +101,12 @@ bool Reader::unit_factor(Inst unit, bool length, double& factor, std::string& na
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-unit_factor()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_1]] - `calls` [EXTRACTED]
+- [[dot-use()_2]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[lower()]] - `calls` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
 - [[si_exponent()]] - `calls` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_168

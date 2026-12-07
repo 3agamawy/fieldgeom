@@ -31,7 +31,7 @@ tags:
 ## Connections
 - [[Anchors]] - `references` [EXTRACTED]
 - [[Corners]] - `method` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

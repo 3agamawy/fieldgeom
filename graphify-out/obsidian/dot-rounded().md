@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 190"
-location: "L170"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::rounded` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:170)
+`fg::gpu::OnCard::rounded` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:175)
 
 ```text
   static std::size_t rounded(std::size_t bytes) {

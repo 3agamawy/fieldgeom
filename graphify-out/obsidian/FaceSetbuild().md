@@ -68,13 +68,13 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[FaceSet_9]] - `references` [EXTRACTED]
+- [[FaceSet_13]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_17]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

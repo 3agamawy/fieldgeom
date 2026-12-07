@@ -54,10 +54,10 @@ bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uin
 - [[dot-read()_1]] - `calls` [EXTRACTED]
 - [[Graph]] - `method` [EXTRACTED]
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - `rationale_for` [INFERRED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_9]] - `references` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

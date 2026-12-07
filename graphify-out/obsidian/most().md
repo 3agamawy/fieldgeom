@@ -25,7 +25,8 @@ FG_HD R most(R a, R b) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[dot-decide()]] - `calls` [INFERRED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]

@@ -50,7 +50,7 @@ struct Path {
 - [[outer_1]] - `defines` [EXTRACTED]
 - [[q_2]] - `defines` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
-- [[s_1]] - `defines` [EXTRACTED]
+- [[s_2]] - `defines` [EXTRACTED]
 - [[settle()]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 - [[u]] - `defines` [EXTRACTED]

@@ -35,9 +35,9 @@ struct Cell {
 - [[evaluate()_2]] - `references` [EXTRACTED]
 - [[first_3]] - `defines` [EXTRACTED]
 - [[side_2]] - `defines` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
 - [[x_7]] - `defines` [EXTRACTED]
-- [[y_6]] - `defines` [EXTRACTED]
-- [[z_7]] - `defines` [EXTRACTED]
+- [[y_5]] - `defines` [EXTRACTED]
+- [[z_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_170

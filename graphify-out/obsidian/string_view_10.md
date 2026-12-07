@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 152"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/B-rep_Topology_Types
 ---
 
 # string_view
@@ -17,15 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Parser()_1]] - `references` [EXTRACTED]
-- [[dot-expect_semicolon()]] - `references` [EXTRACTED]
-- [[dot-fail_eof()]] - `references` [EXTRACTED]
-- [[dot-intern()]] - `references` [EXTRACTED]
-- [[dot-lenient()]] - `references` [EXTRACTED]
-- [[dot-looking_at()]] - `references` [EXTRACTED]
-- [[dot-operator()()_4]] - `references` [EXTRACTED]
-- [[dot-operator()()_3]] - `references` [EXTRACTED]
-- [[dot-skip_section()]] - `references` [EXTRACTED]
-- [[parse_exchange_file()]] - `references` [EXTRACTED]
+- [[count()]] - `references` [EXTRACTED]
+- [[next_text()]] - `references` [EXTRACTED]
+- [[unbase64()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

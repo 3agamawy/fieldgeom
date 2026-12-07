@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 204"
-location: "L32"
+community: "Community 211"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_211
 ---
 
 # distance
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:32)
+in [[elements.h]] · [src/mesh/elements.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:38)
 
 ```cpp
-  Vec3 point;                // within point_error of a nearest point of the surface
-  double point_error = 0.0;  // mm
-  double distance = 0.0;     // from p to the surface, mm, never negative
+  double distance = 0.0;  // to the element, or less
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Closest]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_204
+#graphify/code #graphify/EXTRACTED #community/Community_211

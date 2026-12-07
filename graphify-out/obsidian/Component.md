@@ -38,7 +38,7 @@ struct Component {
 - [[name_5]] - `defines` [EXTRACTED]
 - [[part_1]] - `defines` [EXTRACTED]
 - [[source]] - `defines` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
 - [[vector_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_107

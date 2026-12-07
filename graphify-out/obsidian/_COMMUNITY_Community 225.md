@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 225
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Crossing]] - code - include/fieldgeom/brep/bezier.h
-- [[at_3]] - code - include/fieldgeom/brep/bezier.h
-- [[certain]] - code - include/fieldgeom/brep/bezier.h
-- [[piece_1]] - code - include/fieldgeom/brep/bezier.h
-- [[uint32_t_26]] - code
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_2]] - code - src/feature/check.cpp
+- [[covered_1]] - code - src/feature/check.cpp
+- [[has]] - code - src/feature/check.cpp
+- [[samples_5]] - code - src/feature/check.cpp
+- [[shown_1]] - code - src/feature/check.cpp
+- [[shows]] - code - src/feature/check.cpp
+- [[uint8_t_5]] - code
+- [[unknown_5]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
 
 ## Top bridge nodes
-- [[Crossing]] - degree 6, connects to 2 communities
-- [[uint32_t_26]] - degree 2, connects to 1 community
+- [[Tally]] - degree 12, connects to 1 community

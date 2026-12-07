@@ -25,7 +25,7 @@ FG_HD R least(R a, R b) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]
 

@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | R5 | **Bounding boxes hold vertices and edges: exact along lines, circles and ellipses, within a stated chord tolerance along B-splines.** Faces that can bulge beyond their edges are counted, not guessed | An honest box today. The exact box of such faces comes with the field (P2, P5) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:142](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:142)
+Open in VS Code: [docs/DECISIONS.md:143](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:143)
 <!-- context:end -->
 
 ## Connections

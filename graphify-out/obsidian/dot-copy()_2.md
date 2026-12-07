@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
-location: "L219"
+community: "Community 28"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # .copy()
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::copy` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:219](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:219)
+`fg::gpu::Engine::copy` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:304)
 
 ```text
   bool copy(brep::Bricks& out, std::string& why) override {
+    use();
     out.shape = view_;
     out.slack = view_.slack;
     out.grid = run_.copy(tree_.grid.data(), std::size_t{1} << (3 * view_.grid_level));
@@ -33,9 +34,10 @@ tags:
 ## Connections
 - [[dot-copy()_3]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

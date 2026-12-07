@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 67"
+community: "Community 9"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_9
 ---
 
 # unit()
@@ -30,4 +30,4 @@ Vec3 unit(const Vec3& v, const Vec3& otherwise) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_9

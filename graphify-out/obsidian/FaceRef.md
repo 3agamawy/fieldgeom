@@ -35,7 +35,7 @@ struct FaceRef {
 - [[number_2]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]
 - [[role_6]] - `defines` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 - [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

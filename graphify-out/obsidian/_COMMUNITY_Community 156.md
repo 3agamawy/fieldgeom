@@ -16,14 +16,14 @@ Where its members come from:
 ## Members
 - [[ExchangeFileLayer]] - code
 - [[RealFiles]] - code
-- [[TEST()_7]] - code - tests/real_files_test.cpp
+- [[TEST()_6]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
-- [[path_5]] - code
+- [[path_6]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_19]] - code
+- [[string_17]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_25]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,11 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 10, connects to 3 communities
+- [[TEST()_6]] - degree 10, connects to 4 communities
 - [[sample_files()]] - degree 5, connects to 1 community
 - [[top_folder()]] - degree 5, connects to 1 community

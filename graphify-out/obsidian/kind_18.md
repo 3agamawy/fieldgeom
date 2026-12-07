@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 45"
-location: "L66"
+community: "Community 60"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_60
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:66)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:79)
 
 ```cpp
-  RelationKind kind = RelationKind::DependsOn;
+  SurfaceKind kind = SurfaceKind::Unsupported;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Relation]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_60

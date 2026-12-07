@@ -1,0 +1,64 @@
+---
+source_file: "include/fieldgeom/brep/brick_score.h"
+type: "code"
+community: "Community 104"
+location: "L43"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_104
+---
+
+# Score
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::brep::brick::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:43)
+
+```cpp
+// The clearance of a ball is the distance of its centre less its radius: negative when it cuts in.
+// The true least clearance is between at_least and clearance + bound. The gaps of the file come on
+// top. at_least is lower than clearance - bound where a face that is not evaluated is near, or
+// where balls are outside the cube of the bricks (BrickOptions::margin).
+struct Score {
+  float clearance = kFar;  // the least that is known. kFar: none is
+  float bound = 0.0F;
+  float at_least = kFar;
+  std::uint32_t pose = kNoPose;  // where it is: which pose, which ball, which face
+  std::uint32_t ball = 0;
+  std::uint32_t face = 0;
+  float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
+  std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
+  std::uint32_t unsure = 0;               // poses that may be, which nobody can tell
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-score()_1]] - `references` [EXTRACTED]
+- [[Board]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[PoseScore]] - `references` [EXTRACTED]
+- [[Runs]] - `references` [EXTRACTED]
+- [[ask()_1]] - `references` [EXTRACTED]
+- [[at_least]] - `defines` [EXTRACTED]
+- [[ball_1]] - `defines` [EXTRACTED]
+- [[bound_1]] - `defines` [EXTRACTED]
+- [[brick_score.h]] - `contains` [EXTRACTED]
+- [[clearance]] - `defines` [EXTRACTED]
+- [[face_2]] - `defines` [EXTRACTED]
+- [[gouging]] - `defines` [EXTRACTED]
+- [[gx]] - `defines` [EXTRACTED]
+- [[gy]] - `defines` [EXTRACTED]
+- [[gz]] - `defines` [EXTRACTED]
+- [[keep_nearest()]] - `references` [EXTRACTED]
+- [[key()]] - `references` [EXTRACTED]
+- [[merge()]] - `references` [EXTRACTED]
+- [[nearer()]] - `references` [EXTRACTED]
+- [[pose_1]] - `defines` [EXTRACTED]
+- [[score_poses()]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[unsure]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_104

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Community 48"
+community: "Community 128"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_48
+  - community/Community_128
 ---
 
 # P1 tests by module
@@ -47,4 +47,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:48](vscode://file/C:/Users/3agamawy/fi
 - [[report_test.cpp]] - `implements` [INFERRED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_48
+#graphify/concept #graphify/INFERRED #community/Community_128

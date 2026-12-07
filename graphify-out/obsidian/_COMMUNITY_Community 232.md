@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 6
 ---
 
 # Community 232
 
-**Members:** 16 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[Placement_2]] - code
-- [[Shape_12]] - code
-- [[compile.cpp]] - code - src/compile/compile.cpp
-- [[finish_placement()]] - code - src/compile/compile.cpp
-- [[is_primitive()_2]] - code - src/compile/compile.cpp
-- [[leaf_eval()]] - code - src/compile/compile.cpp
-- [[leaf_range()]] - code - src/compile/compile.cpp
-- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[shape_of()_1]] - code - src/compile/compile.cpp
-- [[to_own()]] - code - src/compile/compile.cpp
-- [[to_world()_1]] - code - src/compile/compile.cpp
-- [[uint32_t_27]] - code
-- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[value_7]] - code - include/fieldgeom/compile/program.h
+- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - concept - docs/ARCHITECTURE.md
+- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - concept - docs/reports/P2.md
+- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - rationale - docs/DECISIONS.md
+- [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - rationale - docs/DECISIONS.md
+- [[E6 a torus face that is no rectangle in its two angles is tested with three rings; the rectangle reading is tried first]] - rationale - docs/DECISIONS.md
+- [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - concept - docs/specs/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,26 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 188]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[compile.cpp]] - degree 23, connects to 6 communities
-- [[to_world()_1]] - degree 9, connects to 5 communities
-- [[leaf_eval()]] - degree 13, connects to 4 communities
-- [[leaf_range()]] - degree 12, connects to 3 communities
-- [[LeafRange]] - degree 6, connects to 2 communities
+- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - degree 5, connects to 2 communities
+- [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - degree 3, connects to 1 community
+- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - degree 3, connects to 1 community
+- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - degree 2, connects to 1 community
+- [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 66
+members: 71
 ---
 
 # Exchange-File Records
 
-**Members:** 66 nodes
+**Members:** 71 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -13,15 +13,16 @@ members: 66
 Where its members come from:
 
 - [[part21.h|include/fieldgeom/step/part21.h]]: 37
-- [[reader.cpp|src/step/reader.cpp]]: 14
+- [[reader.cpp|src/step/reader.cpp]]: 18
 - names from outside the repository: 8
-- [[reader_impl.h|src/step/reader_impl.h]]: 5
+- [[reader_impl.h|src/step/reader_impl.h]]: 6
 - [[part21.cpp|src/step/part21.cpp]]: 2
 <!-- context:end -->
 
 ## Members
 - [[dot-Value()_2]] - code - include/fieldgeom/step/part21.h
 - [[dot-account()]] - code - src/step/reader_impl.h
+- [[dot-ent()]] - code - src/step/reader_impl.h
 - [[dot-enum_name()]] - code - include/fieldgeom/step/part21.h
 - [[dot-find()_3]] - code - include/fieldgeom/step/part21.h
 - [[dot-for_each_ref()]] - code - src/step/reader_impl.h
@@ -38,12 +39,17 @@ Where its members come from:
 - [[dot-type_text()]] - code - src/step/reader_impl.h
 - [[ExchangeFile]] - code - include/fieldgeom/step/part21.h
 - [[Instance]] - code - include/fieldgeom/step/part21.h
+- [[ReaderReader()]] - code - src/step/reader.cpp
 - [[Readerdiag()]] - code - src/step/reader.cpp
 - [[Readerenum_text()]] - code - src/step/reader.cpp
+- [[Readerflag()]] - code - src/step/reader.cpp
+- [[Readerget()]] - code - src/step/reader.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
 - [[Readeris_view()]] - code - src/step/reader.cpp
 - [[Readerlabel()]] - code - src/step/reader.cpp
 - [[Readerlist()]] - code - src/step/reader.cpp
 - [[Readernumber()]] - code - src/step/reader.cpp
+- [[Readerrole()]] - code - src/step/reader.cpp
 - [[Readersrc()]] - code - src/step/reader.cpp
 - [[Readertarget()]] - code - src/step/reader.cpp
 - [[Readertext()]] - code - src/step/reader.cpp
@@ -64,27 +70,26 @@ Where its members come from:
 - [[header_records]] - code - include/fieldgeom/step/part21.h
 - [[id_12]] - code - include/fieldgeom/step/part21.h
 - [[id_index]] - code - include/fieldgeom/step/part21.h
-- [[instances_1]] - code - include/fieldgeom/step/part21.h
+- [[instances_2]] - code - include/fieldgeom/step/part21.h
 - [[int64_t_1]] - code
 - [[is_step]] - code - include/fieldgeom/step/part21.h
-- [[kind_16]] - code - include/fieldgeom/step/part21.h
-- [[line_3]] - code - include/fieldgeom/step/part21.h
+- [[kind_14]] - code - include/fieldgeom/step/part21.h
+- [[line_2]] - code - include/fieldgeom/step/part21.h
 - [[lines_1]] - code - include/fieldgeom/step/part21.h
 - [[names]] - code - include/fieldgeom/step/part21.h
 - [[pair_2]] - code
-- [[read()]] - code - src/step/reader.cpp
 - [[reader.cpp]] - code - src/step/reader.cpp
 - [[record_count]] - code - include/fieldgeom/step/part21.h
 - [[records]] - code - include/fieldgeom/step/part21.h
-- [[span_12]] - code
-- [[span_13]] - code
-- [[string_39]] - code
-- [[string_view_22]] - code
+- [[span_17]] - code
+- [[span_18]] - code
+- [[string_43]] - code
+- [[string_view_20]] - code
 - [[text]] - code - include/fieldgeom/step/part21.h
 - [[to_text()]] - code - src/step/part21.cpp
 - [[type_1]] - code - include/fieldgeom/step/part21.h
-- [[uint32_t_30]] - code
-- [[uint64_t_18]] - code
+- [[uint32_t_31]] - code
+- [[uint64_t_20]] - code
 - [[values]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
@@ -95,34 +100,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 8]]
-- 17 edges to [[_COMMUNITY_Community 10]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 168]]
-- 10 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 4 edges to [[_COMMUNITY_Community 152]]
-- 4 edges to [[_COMMUNITY_Community 68]]
+- 22 edges to [[_COMMUNITY_Community 8]]
+- 19 edges to [[_COMMUNITY_Community 10]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 - 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[ExchangeFile]] - degree 44, connects to 11 communities
-- [[reader.cpp]] - degree 38, connects to 10 communities
-- [[Value]] - degree 26, connects to 7 communities
+- [[reader.cpp]] - degree 38, connects to 11 communities
+- [[ExchangeFile]] - degree 44, connects to 7 communities
 - [[Readerdiag()]] - degree 8, connects to 5 communities
-- [[read()]] - degree 6, connects to 5 communities
+- [[Value]] - degree 26, connects to 4 communities
+- [[dot-account()]] - degree 9, connects to 3 communities

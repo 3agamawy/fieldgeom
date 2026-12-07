@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 85"
-location: "L102"
+community: "Community 57"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_57
 ---
 
 # node
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:102)
+in [[history.h]] · [include/fieldgeom/graph/history.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:36)
 
 ```cpp
+struct SetSuppressed {  // "graph.suppress"
   NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[SetSuppressed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/graph.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 33"
-location: "L13"
+community: "Community 21"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_21
 ---
 
 # name
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:13)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:164)
 
 ```cpp
-  std::string_view name;
+  std::vector<Shell> shells;  // the outer shell first
+  std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindInfo]] - `defines` [EXTRACTED]
+- [[Solid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_21

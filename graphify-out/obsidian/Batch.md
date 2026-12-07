@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 39"
-location: "L147"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:147)
+`fg::brep::brick::Batch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:148](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)
 
 ```cpp
 // Where everything of one batch is. Filled step by step.
@@ -98,7 +98,7 @@ struct Batch {
     const CurveT<float>& k = parts.curves[u.curve];
     const NearT<float> n = near_to(k, u.n, f.q);
 ```
-*… 118 more lines: [include/fieldgeom/brep/brick_tree.h:146-343](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:146)*
+*… 120 more lines: [include/fieldgeom/brep/brick_tree.h:147-346](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:147)*
 <!-- context:end -->
 
 ## Connections
@@ -129,14 +129,14 @@ struct Batch {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[cell_3]] - `defines` [EXTRACTED]
 - [[exact_5]] - `defines` [EXTRACTED]
-- [[face_16]] - `defines` [EXTRACTED]
+- [[face_18]] - `defines` [EXTRACTED]
 - [[face0_1]] - `defines` [EXTRACTED]
 - [[fate_1]] - `defines` [EXTRACTED]
-- [[item]] - `defines` [EXTRACTED]
+- [[item_1]] - `defines` [EXTRACTED]
 - [[item0]] - `defines` [EXTRACTED]
 - [[item_of]] - `defines` [EXTRACTED]
 - [[keep]] - `defines` [EXTRACTED]
-- [[left_1]] - `defines` [EXTRACTED]
+- [[left]] - `defines` [EXTRACTED]
 - [[new_face]] - `defines` [EXTRACTED]
 - [[new_limit]] - `defines` [EXTRACTED]
 - [[new_lower]] - `defines` [EXTRACTED]
@@ -144,10 +144,10 @@ struct Batch {
 - [[new_vote]] - `defines` [EXTRACTED]
 - [[new_vote0]] - `defines` [EXTRACTED]
 - [[p0_2]] - `defines` [EXTRACTED]
-- [[parent_1]] - `defines` [EXTRACTED]
+- [[parent_2]] - `defines` [EXTRACTED]
 - [[parent_block]] - `defines` [EXTRACTED]
 - [[parent_upper]] - `defines` [EXTRACTED]
-- [[part_5]] - `defines` [EXTRACTED]
+- [[part_7]] - `defines` [EXTRACTED]
 - [[part0]] - `defines` [EXTRACTED]
 - [[part_of]] - `defines` [EXTRACTED]
 - [[parts_2]] - `defines` [EXTRACTED]

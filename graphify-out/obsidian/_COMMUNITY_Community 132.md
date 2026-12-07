@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 132
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-peek()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[append_real()]] - code - src/step/part21.cpp
-- [[append_utf8()]] - code - src/step/part21.cpp
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t]] - code
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[to_upper()]] - code - src/step/part21.cpp
-- [[uint32_t_10]] - code
-- [[uint64_t_8]] - code
-- [[utf8_sequence()]] - code - src/step/part21.cpp
+- [[Board]] - code - src/gpu/brick_engine.cu
+- [[Clock_1]] - code - src/gpu/brick_engine.cu
+- [[best]] - code - src/gpu/brick_engine.cu
+- [[brick_engine.cu]] - code - src/gpu/brick_engine.cu
+- [[cuda_runtime]] - concept
+- [[devices()]] - code - src/gpu/brick_engine.cu
+- [[gouging_1]] - code - src/gpu/brick_engine.cu
+- [[keep_nearest()]] - code - src/gpu/brick_engine.cu
+- [[key()]] - code - src/gpu/brick_engine.cu
+- [[low]] - code - src/gpu/brick_engine.cu
+- [[nearest_4]] - code - src/gpu/brick_engine.cu
+- [[open_3]] - code - src/gpu/brick_engine.cu
+- [[open_count]] - code - src/gpu/brick_engine.cu
+- [[open_room]] - code - src/gpu/brick_engine.cu
+- [[ordered()]] - code - src/gpu/brick_engine.cu
+- [[pinned()]] - code - src/gpu/brick_engine.cu
+- [[score_poses()]] - code - src/gpu/brick_engine.cu
+- [[step()]] - code - src/gpu/brick_engine.cu
+- [[unordered()]] - code - src/gpu/brick_engine.cu
+- [[unpin()]] - code - src/gpu/brick_engine.cu
+- [[unsure_1]] - code - src/gpu/brick_engine.cu
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,17 +44,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_Community 152]]
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Exchange-File Records]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 190]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 7 communities
-- [[dot-parse_param()]] - degree 24, connects to 2 communities
-- [[dot-read_keyword()]] - degree 15, connects to 2 communities
-- [[dot-parse_enum()]] - degree 14, connects to 2 communities
-- [[dot-parse_string()]] - degree 12, connects to 2 communities
+- [[brick_engine.cu]] - degree 27, connects to 7 communities
+- [[score_poses()]] - degree 10, connects to 4 communities
+- [[Board]] - degree 13, connects to 2 communities
+- [[keep_nearest()]] - degree 5, connects to 2 communities
+- [[key()]] - degree 5, connects to 1 community

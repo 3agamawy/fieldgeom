@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 129"
-location: "L73"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Level` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:73)
+`fg::brep::brick::Level` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:74)
 
 ```cpp
 // The cells of one level that are to be split, with their lists.
@@ -54,7 +54,7 @@ struct Level {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
 - [[cells]] - `defines` [EXTRACTED]
-- [[face_7]] - `defines` [EXTRACTED]
+- [[face_8]] - `defines` [EXTRACTED]
 - [[face0]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[place_3]] - `defines` [EXTRACTED]

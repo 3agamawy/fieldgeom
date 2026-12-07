@@ -18,7 +18,7 @@ Where its members come from:
 - [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
-- [[Plane_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
 - [[Shape_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Torus_1]] - code - include/fieldgeom/prim/primitive.h

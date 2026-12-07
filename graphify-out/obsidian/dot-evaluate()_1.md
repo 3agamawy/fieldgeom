@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 162"
-location: "L33"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::evaluate` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:33)
+`fg::gpu::BrickEngine::evaluate` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:43)
 
 ```cpp
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.

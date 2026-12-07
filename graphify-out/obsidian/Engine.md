@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
-location: "L191"
+community: "Community 28"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # Engine
@@ -14,12 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:191)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:262](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:262)
 
 ```text
 class Engine final : public BrickEngine {
  public:
-  Engine() : tree_(run_), points_(run_), answers_(run_) {}
+  explicit Engine(int device)
+      : device_(device),
+        tree_(run_),
+        points_(run_),
+        answers_(run_),
+        body_(run_),
+        poses_(run_),
+        said_(run_),
+        nearest_(run_),
+        best_(run_),
+        counts_(run_),
+        open_(run_) {
+    use();
+  }
+  ~Engine() override { use(); }
 
   bool load(const brep::Bricks& b) {
     view_ = b.view();
@@ -46,6 +60,7 @@ class Engine final : public BrickEngine {
   const std::string& why() const { return run_.why(); }
 
   bool copy(brep::Bricks& out, std::string& why) override {
+    use();
     out.shape = view_;
     out.slack = view_.slack;
     out.grid = run_.copy(tree_.grid.data(), std::size_t{1} << (3 * view_.grid_level));
@@ -58,6 +73,7 @@ class Engine final : public BrickEngine {
 
   bool evaluate(std::span<const Vec3> points, std::span<Answer> out, BrickTimes& times,
                 std::string& why) override {
+    use();
     const Clock::time_point start = Clock::now();
     times = {};
     const std::size_t n = std::min(points.size(), out.size());
@@ -81,24 +97,8 @@ class Engine final : public BrickEngine {
     return run_.ok();
   }
 
- private:
-  static constexpr std::size_t kBatch = std::size_t{1} << 22;
-
-  bool ready() {
-    cudaDeviceProp device{};
-    run_.check(cudaGetDeviceProperties(&device, 0));
-    name_ = device.name;
-    points_.resize(kBatch);
-    answers_.resize(kBatch);
-    return run_.ok();
-  }
-
-  std::string name_;
-  View view_{};
-  OnCard run_;
-  brep::brick::Tree<OnCard> tree_;
 ```
-*… 3 more lines: [src/gpu/brick_engine.cu:191-273](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:191)*
+*… 88 more lines: [src/gpu/brick_engine.cu:262-429](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:262)*
 <!-- context:end -->
 
 ## Connections
@@ -109,23 +109,38 @@ class Engine final : public BrickEngine {
 - [[dot-load()_1]] - `method` [EXTRACTED]
 - [[dot-make()]] - `method` [EXTRACTED]
 - [[dot-ready()]] - `method` [EXTRACTED]
+- [[dot-score()_1]] - `method` [EXTRACTED]
+- [[dot-use()_1]] - `method` [EXTRACTED]
 - [[dot-why()]] - `method` [EXTRACTED]
+- [[dot-~Engine()]] - `method` [EXTRACTED]
 - [[Answer]] - `references` [EXTRACTED]
 - [[Array]] - `references` [EXTRACTED]
+- [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `inherits` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
+- [[Open]] - `references` [EXTRACTED]
+- [[Pose]] - `references` [EXTRACTED]
+- [[Score]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[answers_]] - `defines` [EXTRACTED]
+- [[best_]] - `defines` [EXTRACTED]
+- [[body_]] - `defines` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[counts_]] - `defines` [EXTRACTED]
 - [[kBatch]] - `defines` [EXTRACTED]
+- [[kOpenRoom]] - `defines` [EXTRACTED]
 - [[name_]] - `defines` [EXTRACTED]
+- [[nearest_]] - `defines` [EXTRACTED]
+- [[open_]] - `defines` [EXTRACTED]
 - [[points_]] - `defines` [EXTRACTED]
-- [[run_]] - `defines` [EXTRACTED]
+- [[poses_]] - `defines` [EXTRACTED]
+- [[run__1]] - `defines` [EXTRACTED]
+- [[said_]] - `defines` [EXTRACTED]
 - [[size_t_14]] - `references` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

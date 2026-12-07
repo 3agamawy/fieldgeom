@@ -40,7 +40,7 @@ tags:
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
 - [[Corners]] - `method` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]

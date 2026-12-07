@@ -18,6 +18,7 @@ tags:
 
 ## Connections
 - [[brick_engine.h]] - `imports` [EXTRACTED]
+- [[brick_score.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]

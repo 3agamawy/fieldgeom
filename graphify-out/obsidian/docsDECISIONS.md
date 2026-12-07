@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 38"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 262 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 269 lines
 
 Recent commits:
 
+- 2026-12-07 · `10285bdf` · docs: decisions of step 5, stage 2 (G15 to G20)
+- 2026-12-07 · `730775c0` · docs: a moved or turned part keeps its fingerprint (U30)
+- 2026-12-07 · `5b153949` · docs: the fingerprint of a part is asked for (U30)
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
@@ -24,10 +27,7 @@ Recent commits:
 - 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
-- 2026-12-05 · `acdc5849` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
-- 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
-- 2026-12-05 · `2a15449e` · tests: real files in two tiers, and one failure for each file where the signs disagree
-- and 11 earlier
+- and 14 earlier
 
 ### Full text
 
@@ -71,6 +71,7 @@ From brief version 2, section 10, unless another source is named.
 | U27 | **Designs are for milling unless you say a part is made additively, 2026-12-07.** They must respect milling DFM, design for cost, and proper GD&T. Both GD&T standards are kept, ASME Y14.5 and ISO, as a choice for the user |
 | U28 | **A fixture is supplied by the user, or else the engine comes up with one together with the toolpath, 2026-12-07.** The user says what comes first, for example cost, speed or finish, and the search follows that |
 | U29 | **Force, wear and other cutting physics stay out for now and can be added later, 2026-12-07.** The brief's line stands. To keep it possible, scores are exchangeable parts of the search, and the cutting simulation keeps how much material the tool is in (`ARCHITECTURE.md`, "Engagement") |
+| U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. Not settled yet: the smallest change that counts, whether a mirrored part is another part, whether the same shape written by another CAD system is the same part, and what stands in for a face that is not evaluated. |
 
 ##### Tooling
 
@@ -293,6 +294,12 @@ commercial licence.
 | G12 | **Whether a foot point is inside a face is told by the nearest piece of the boundary, also while building.** Each cell hands its boundary pieces down to its children | The exact test of the reference walks the whole boundary. This is the rule the kernel already uses | Medium |
 | G13 | **A cell the surface does not enter is asked for its side at up to 27 points, and else takes the side of a neighbour it touches** | No surface lies between two such cells. The builder of step 4 asked the reference on the processor | Cheap |
 | G14 | **A corner where both edges run off the same way (a rounding that runs out) gets its side from the exact test, once, when the tables are filled** (`cusp_side`) | The sum of the two ways into the face is zero there. Without it 0.15% of the points of a NIST part went back, with it 0.007% | Cheap |
+| G15 | **A point that knows its distance and not its side walks away from the surface until it comes to a place that knows** (`side_of`) | No surface is nearer than the distance, so every step inside that ball stays on the same side. It keeps clear of the surface by more than the gaps of the file | Cheap |
+| G16 | **Where the box of a face that is not evaluated is just as near as the nearest face, the distance is given all the same**, with the difference in its bound | Such a box often touches the faces beside it. The reference says nothing there. The test checks the claim against the boxes themselves (`FaceSet::unevaluated`) | Cheap |
+| G17 | **A point without an answer still says how far the surface is at least** | A simulation asks for the nearest place only. So the reference is asked just where a point could be that place | Cheap |
+| G18 | **A simulation is scored on the GPU, and only the score comes back**: least clearance with its bound, where it is, the way out, and how many poses cut in (`brick_score.h`) | U26: thousands of simulations. The body is a set of balls, so a ball-nosed tip is exact and a cylinder is as good as its cover. Exact tool shapes belong to Phase 2 | Medium: the score is what a caller sees |
+| G19 | **Several GPUs take shares of the poses from one list, and the scores are merged by the least clearance, then the first pose** | The order does not matter, so one GPU, several unequal ones and the processor give the same bits. Every GPU holds the whole part | Cheap |
+| G20 | **For motions the cube is larger and the error may grow with the distance**, to 0.001 mm at 100 mm (`motion_options`) | The tool and its holder have to fit in. Float32 cannot keep 0.001 mm far from a large part: without this half of that cube had no list on `nist_ctc_04_asme1_rd`. The bound stays stated with every answer | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -304,4 +311,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_38
+#graphify/document #graphify/EXTRACTED #community/Community_36

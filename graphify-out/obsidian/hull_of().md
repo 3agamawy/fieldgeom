@@ -31,7 +31,7 @@ IVec3 hull_of(const IVec3* c, int n) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
 - [[short_arc()]] - `calls` [EXTRACTED]
 - [[way_at()]] - `calls` [EXTRACTED]
 

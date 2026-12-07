@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L204"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:204](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:204)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:210](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:210)
 
 ```cpp
 FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
@@ -76,10 +76,8 @@ FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
     o.dist = norm(o.y);
     o.w = dot(o.y, v3(v + 3));
   } else {
-    const float dx = larger(larger(v[0] - p.x, p.x - v[3]), 0.0F);
-    const float dy = larger(larger(v[1] - p.y, p.y - v[4]), 0.0F);
-    const float dz = larger(larger(v[2] - p.z, p.z - v[5]), 0.0F);
-    o.dist = root(dx * dx + dy * dy + dz * dz);
+    o.y = {past(p.x, v[0], v[3]), past(p.y, v[1], v[4]), past(p.z, v[2], v[5])};
+    o.dist = norm(o.y);
   }
   return loosened(flags, o);
 }
@@ -87,18 +85,18 @@ FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[cross()_4]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[evaluate()_2]] - `calls` [EXTRACTED]
-- [[larger()]] - `calls` [EXTRACTED]
 - [[loosened()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
+- [[past()]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
 - [[root()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [EXTRACTED]
 - [[vote()]] - `calls` [EXTRACTED]

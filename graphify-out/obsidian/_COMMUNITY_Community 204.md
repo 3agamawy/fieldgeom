@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 204
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance_5]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_2]] - code - include/fieldgeom/query/query.h
-- [[patch_5]] - code - include/fieldgeom/query/query.h
-- [[point_5]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_7]] - code - include/fieldgeom/query/query.h
+- [[dot-find()_5]] - code - src/brep/check.cpp
+- [[Scratch_2]] - code - src/brep/check.cpp
+- [[first_face]] - code - src/brep/check.cpp
+- [[forward]] - code - src/brep/check.cpp
+- [[parent_1]] - code - src/brep/check.cpp
+- [[touched_edges]] - code - src/brep/check.cpp
+- [[touched_vertices]] - code - src/brep/check.cpp
+- [[uint32_t_23]] - code
+- [[uint8_t_4]] - code
+- [[uses_2]] - code - src/brep/check.cpp
+- [[vector_37]] - code
+- [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 117]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 5 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[Scratch_2]] - degree 13, connects to 1 community

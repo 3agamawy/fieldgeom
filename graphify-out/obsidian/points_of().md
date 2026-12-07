@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 184"
-location: "L99"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:99)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:103)
 
 ```cpp
 std::vector<Vec3> points_of(const Bricks& b, std::mt19937_64& rng, int count) {
@@ -48,7 +48,8 @@ std::vector<Vec3> points_of(const Bricks& b, std::mt19937_64& rng, int count) {
 - [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[motion_of()]] - `calls` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

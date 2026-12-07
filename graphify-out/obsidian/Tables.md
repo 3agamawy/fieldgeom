@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L979"
+location: "L982"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:979](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:979)
+`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:982](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:982)
 
 ```cpp
 // A solid as tables, ready to be cut into bricks.
@@ -52,7 +52,7 @@ struct Tables {
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 - [[view_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

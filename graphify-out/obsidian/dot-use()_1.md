@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 7"
-location: "L131"
+community: "Community 28"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_28
 ---
 
 # .use()
@@ -14,39 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::use` · in [[reader_impl.h]] · [src/step/reader_impl.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:131)
+`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:404](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:404)
 
-```cpp
-  void use(Inst i) {
-    if (state_[i] == State::Unseen) state_[i] = State::Used;
-  }
+```text
+  // The card of this engine, for the thread that asks.
+  void use() { run_.check(cudaSetDevice(device_)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-read_structure()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
-- [[Reader]] - `method` [EXTRACTED]
-- [[Readeradopt()]] - `calls` [EXTRACTED]
-- [[Readerbound()]] - `calls` [EXTRACTED]
-- [[Readerbuild_part()]] - `calls` [EXTRACTED]
-- [[Readercomponent_for_group()]] - `calls` [EXTRACTED]
-- [[Readercomponent_for_product()]] - `calls` [EXTRACTED]
-- [[Readercontext_of()]] - `calls` [EXTRACTED]
-- [[Readercurve()]] - `calls` [EXTRACTED]
-- [[Readerdirection3()]] - `calls` [EXTRACTED]
-- [[Readeredge()]] - `calls` [EXTRACTED]
-- [[Readerface()]] - `calls` [EXTRACTED]
-- [[Readerframe()]] - `calls` [EXTRACTED]
-- [[Readerplacement_from_mapped_item()]] - `calls` [EXTRACTED]
-- [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
-- [[Readerpoint3()]] - `calls` [EXTRACTED]
-- [[Readerproduct_name()]] - `calls` [EXTRACTED]
-- [[Readerresolve_usage()]] - `calls` [EXTRACTED]
-- [[Readershell()]] - `calls` [EXTRACTED]
-- [[Readersolid()]] - `calls` [EXTRACTED]
-- [[Readersurface()]] - `calls` [EXTRACTED]
-- [[Readerunit_factor()]] - `calls` [EXTRACTED]
-- [[Readervertex()]] - `calls` [EXTRACTED]
+- [[dot-Engine()_1]] - `calls` [EXTRACTED]
+- [[dot-check()]] - `calls` [INFERRED]
+- [[dot-copy()_2]] - `calls` [EXTRACTED]
+- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
+- [[dot-score()_1]] - `calls` [EXTRACTED]
+- [[dot-~Engine()]] - `calls` [EXTRACTED]
+- [[Engine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_28

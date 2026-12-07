@@ -27,8 +27,8 @@ void print(const std::string& name, const Surface& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_15]] - `references` [EXTRACTED]
+- [[Surface_14]] - `references` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

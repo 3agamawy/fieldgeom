@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 38"
+community: "Community 169"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_169
 ---
 
 # R8: fg view holds its data as JSON in inert script blocks and builds all text with textContent
@@ -32,7 +32,7 @@ tags:
 > | R9 | **The reader stops after a fixed amount of work per file and says so** | A small hostile file can otherwise ask for unbounded work (one face repeated a million times) | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:134](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:134)
+Open in VS Code: [docs/DECISIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:135)
 <!-- context:end -->
 
 ## Connections
@@ -41,4 +41,4 @@ Open in VS Code: [docs/DECISIONS.md:134](vscode://file/C:/Users/3agamawy/fieldge
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [INFERRED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_38
+#graphify/rationale #graphify/INFERRED #community/Community_169

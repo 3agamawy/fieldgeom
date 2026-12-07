@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 70"
+community: "Community 67"
 location: "L697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_67
 ---
 
 # at
@@ -24,4 +24,4 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:697](vscode://file/C:/Users/3ag
 ## Connections
 - [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_67

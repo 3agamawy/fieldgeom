@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 82"
+community: "Community 214"
 location: "L56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_214
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -14,9 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-66](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-67](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/step/reader_assembly.cpp
   src/api/scene.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
@@ -35,4 +36,4 @@ fg_add_gpu(fieldgeom)
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_82
+#graphify/concept #graphify/EXTRACTED #community/Community_214

@@ -37,7 +37,7 @@ std::unique_ptr<LoadJob> Engine::load_file(const std::string& path,
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

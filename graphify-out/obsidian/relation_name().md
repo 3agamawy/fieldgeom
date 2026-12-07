@@ -37,7 +37,7 @@ std::string_view relation_name(RelationKind k) {
 - [[dot-feature()]] - `calls` [INFERRED]
 - [[RelationKind]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 - [[to_json()]] - `calls` [INFERRED]
 - [[validate()]] - `calls` [EXTRACTED]
 

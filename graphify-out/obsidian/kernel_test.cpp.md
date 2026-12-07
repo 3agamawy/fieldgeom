@@ -674,7 +674,7 @@ Opening comment:
 ## Connections
 - [[Brute]] - `contains` [EXTRACTED]
 - [[Case_3]] - `contains` [EXTRACTED]
-- [[TEST()_11]] - `contains` [EXTRACTED]
+- [[TEST()_12]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_2]] - `contains` [EXTRACTED]
 - [[brute_nearest()_1]] - `contains` [EXTRACTED]
@@ -693,9 +693,9 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[random_case()]] - `contains` [EXTRACTED]
 - [[random_direction()_1]] - `contains` [EXTRACTED]
-- [[random_frame()_1]] - `contains` [EXTRACTED]
+- [[random_frame()_2]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

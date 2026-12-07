@@ -30,11 +30,11 @@ inline IVec3 inflate(const IVec3& a, double r) {
 - [[dot-run()_2]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[TEST()]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[grown()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]
-- [[to_world()_1]] - `calls` [INFERRED]
+- [[to_world()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_91

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L192"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::H` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:192](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:192)
+`fg::brep::brick::Batch::H` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:193](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:193)
 
 ```cpp
   FG_HD float H(u32 child) const { return static_cast<float>(corner_of(plan, place[child].level)); }
@@ -25,7 +25,7 @@ tags:
 - [[dot-feet()]] - `calls` [EXTRACTED]
 - [[dot-is_open()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_3]] - `references` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]

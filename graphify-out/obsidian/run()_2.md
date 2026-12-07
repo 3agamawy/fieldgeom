@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L191"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:191)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:330](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:330)
 
 ```cpp
 bool run(const std::string& file, const Settings& settings) {
@@ -36,6 +36,9 @@ bool run(const std::string& file, const Settings& settings) {
 
   fg::brep::BrickOptions options = settings.bricks;
   options.threads = threads;
+  if (settings.runs != 0) {
+    return simulate(set, options, settings.runs, settings.raster, threads);
+  }
   const Clock::time_point first = Clock::now();
   const auto tables = brick_tables(*set, options);
   const double filling = since(first);
@@ -94,11 +97,8 @@ bool run(const std::string& file, const Settings& settings) {
     return true;
   }
 
-  bool good = true;
-  for (const bool slices : {false, true}) {
-    const std::size_t n = settings.points;
 ```
-*… 185 more lines: [bench/speed_check.cpp:191-455](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:191)*
+*… 192 more lines: [bench/speed_check.cpp:330-601](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:330)*
 <!-- context:end -->
 
 ## Connections
@@ -110,11 +110,12 @@ bool run(const std::string& file, const Settings& settings) {
 - [[brick_tables()]] - `calls` [INFERRED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[dump()]] - `calls` [EXTRACTED]
-- [[main()]] - `calls` [EXTRACTED]
+- [[main()_1]] - `calls` [EXTRACTED]
 - [[make_points()]] - `calls` [EXTRACTED]
+- [[simulate()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 - [[why_unsure()]] - `calls` [EXTRACTED]
 

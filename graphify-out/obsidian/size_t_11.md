@@ -19,6 +19,8 @@ tags:
 ## Connections
 - [[Settings]] - `references` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
+- [[make_runs()]] - `references` [EXTRACTED]
+- [[simulate()]] - `references` [EXTRACTED]
 - [[timed()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

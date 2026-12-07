@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 162"
-location: "L23"
+community: "Community 202"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_202
 ---
 
 # BrickEngine
@@ -14,21 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:23)
+`fg::gpu::BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:32)
 
 ```cpp
 class BrickEngine {
  public:
-  // Takes over bricks that the processor has built.
-  static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why);
+  // Takes over bricks that the processor has built. `device` is below devices().
+  static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why,
+                                             int device = 0);
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
-                                            std::string& why);
+                                            std::string& why, int device = 0);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
+  // As brep::score, for the poses that `take` hands out. Only the scores come back.
+  virtual bool score(std::span<const brep::brick::Ball> body,
+                     std::span<const brep::brick::Pose> poses, float tolerance,
+                     const TakePoses& take, std::span<brep::brick::Score> runs,
+                     std::vector<brep::brick::Open>& open, std::string& why) = 0;
   // The bricks, back from the card. Bricks::set is left alone.
   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
@@ -41,6 +47,7 @@ class BrickEngine {
 - [[dot-create()_1]] - `method` [EXTRACTED]
 - [[dot-device()]] - `method` [EXTRACTED]
 - [[dot-evaluate()_1]] - `method` [EXTRACTED]
+- [[dot-score()]] - `method` [EXTRACTED]
 - [[dot-~BrickEngine()]] - `method` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `method` [EXTRACTED]
 - [[BrickEnginebuild()]] - `method` [EXTRACTED]
@@ -48,5 +55,6 @@ class BrickEngine {
 - [[BrickEnginecreate()_1]] - `method` [EXTRACTED]
 - [[Engine]] - `inherits` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
+- [[score()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_202

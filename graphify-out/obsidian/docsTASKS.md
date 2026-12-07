@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 171 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 173 lines
 
 Recent commits:
 
+- 2026-12-07 · `995d6a2d` · docs: step 5 stage 2 measured
+- 2026-12-07 · `5b153949` · docs: the fingerprint of a part is asked for (U30)
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
-- 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
-- 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
-- and 14 earlier
+- and 16 earlier
 
 ### Full text
 
@@ -103,8 +103,10 @@ to show you that number, as agreed, before stage 2.**
 - [!] Criterion 38: the speed on the largest file is measured. You set the targets
 - [x] Step 4, the GPU speed check (`specs/STEP4.md`, `reports/STEP4.md`). Marks 40 and 41 pass
 - [x] Step 5, stage 1: preparing a part on the GPU
-- [!] Step 5, stage 2: the data stays on the GPU, and the leftover points are solved there
+- [x] Step 5, stage 2: simulations scored on the GPU, almost no leftover points (`reports/STEP5.md`)
 - [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
+- [ ] The fingerprint of a part (U30): every part gives its field equation. After step 5, stage 2;
+      pass marks to be agreed first
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs

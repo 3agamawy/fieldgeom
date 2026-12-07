@@ -40,7 +40,7 @@ struct FaceSetInfo {
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[FaceSetinfo()]] - `references` [EXTRACTED]
 - [[bound_only_1]] - `defines` [EXTRACTED]
-- [[bounds]] - `defines` [EXTRACTED]
+- [[bounds_1]] - `defines` [EXTRACTED]
 - [[closed]] - `defines` [EXTRACTED]
 - [[exact_1]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
@@ -48,7 +48,7 @@ struct FaceSetInfo {
 - [[id]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
 - [[tolerance_1]] - `defines` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

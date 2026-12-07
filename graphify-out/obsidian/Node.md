@@ -46,8 +46,8 @@ struct Node {
 - [[kind_5]] - `defines` [EXTRACTED]
 - [[name_10]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

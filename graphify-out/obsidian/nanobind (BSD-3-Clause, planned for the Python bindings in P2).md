@@ -15,12 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> | Component | Version | Licence | Used by | Shipped with the library |
-> |---|---|---|---|---|
-> | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
-> | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | T5 | **Benchmarks: in-house harness, JSON output** | The brief requires accuracy to be reported with speed and comparisons at equal accuracy. A result record therefore needs error and bound fields, and memory, which general harnesses do not carry | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:61](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:61)
+Open in VS Code: [docs/DECISIONS.md:51](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:51)
 <!-- context:end -->
 
 ## Connections

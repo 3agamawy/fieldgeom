@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 184"
-location: "L41"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:41)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:42)
 
 ```cpp
   double used = 0.0;         // the largest part of a stated bound that was needed

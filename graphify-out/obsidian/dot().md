@@ -27,7 +27,7 @@ FG_HD R dot(const P<R>& a, const P<R>& b) {
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
 - [[dot-offer()_1]] - `calls` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[beaten()]] - `calls` [EXTRACTED]

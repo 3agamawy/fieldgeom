@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 82"
+community: "Community 214"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_82
+  - community/Community_214
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -14,9 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-66](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-67](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
 
 ```cmake
+  src/feature/check.cpp
   src/mesh/elements.cpp
   src/mesh/surface.cpp
   src/io/source.cpp
@@ -48,4 +49,4 @@ fg_add_gpu(fieldgeom)
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_82
+#graphify/concept #graphify/INFERRED #community/Community_214

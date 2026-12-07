@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 56"
-location: "L99"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Tree` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:99)
+`fg::brep::brick::Tree` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:100)
 
 ```cpp
 template <class Exec>
@@ -55,7 +55,7 @@ struct Tree {
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
 - [[nodes_4]] - `defines` [EXTRACTED]
-- [[open_1]] - `defines` [EXTRACTED]
+- [[open_5]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]

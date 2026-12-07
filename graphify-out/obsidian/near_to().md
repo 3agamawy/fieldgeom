@@ -78,7 +78,7 @@ FG_HD NearT<R> near_to(const CurveT<R>& k, const P<R>& n, const P<R>& p) {
 - [[dot-use_stays()]] - `calls` [INFERRED]
 - [[dot-vote_stays()]] - `calls` [INFERRED]
 - [[CurveT]] - `references` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[across()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]

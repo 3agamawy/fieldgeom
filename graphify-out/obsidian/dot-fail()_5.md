@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 190"
-location: "L118"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::fail` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:118)
+`fg::gpu::OnCard::fail` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:123)
 
 ```text
   void fail(const std::string& why) {
@@ -29,6 +29,6 @@ tags:
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

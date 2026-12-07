@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 196"
-location: "L141"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Fate` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:141)
+`fg::brep::brick::Fate` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:142)
 
 ```cpp
 // What becomes of a child.

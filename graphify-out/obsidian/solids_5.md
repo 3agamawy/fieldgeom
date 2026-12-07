@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 52"
-location: "L81"
+community: "Community 60"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_60
 ---
 
 # solids
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:81)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:176)
 
 ```cpp
-    Inst usage = kNoInst;  // the usage of a product whose placement this representation carries
-    std::vector<Inst> solids;
+  std::vector<Solid> solids;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RepInfo]] - `defines` [EXTRACTED]
+- [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_60

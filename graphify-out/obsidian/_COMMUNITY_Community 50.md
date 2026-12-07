@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # Community 50
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-total()]] - code - include/fieldgeom/core/diagnostic.h
 - [[base_name()]] - code - src/io/source.cpp
 - [[box()_1]] - code - src/io/report.cpp
 - [[box_text()]] - code - src/io/report.cpp
@@ -30,8 +31,8 @@ Where its members come from:
 - [[report_text()]] - code - src/io/report.cpp
 - [[small()]] - code - src/io/report.cpp
 - [[source()]] - code - src/io/report.cpp
-- [[string_45]] - code
-- [[string_view_24]] - code
+- [[string_49]] - code
+- [[string_view_22]] - code
 - [[surface_name()]] - code - src/io/report.cpp
 - [[to_string()_3]] - code - src/brep/model.cpp
 - [[totals_of()]] - code - src/io/report.cpp
@@ -41,6 +42,7 @@ Where its members come from:
 - [[write_diagnostics()]] - code - src/io/report.cpp
 - [[write_file()]] - code - src/io/report.cpp
 - [[write_parts()_1]] - code - src/io/report.cpp
+- [[write_shell()]] - code - src/io/report.cpp
 - [[write_summary()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -51,29 +53,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 19]]
+- 13 edges to [[_COMMUNITY_Community 19]]
 - 6 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 84]]
 - 5 edges to [[_COMMUNITY_Community 76]]
 - 4 edges to [[_COMMUNITY_Community 113]]
-- 4 edges to [[_COMMUNITY_Community 84]]
 - 4 edges to [[_COMMUNITY_Community 169]]
-- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 55]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 228]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[report.cpp]] - degree 31, connects to 7 communities
-- [[report_text()]] - degree 20, connects to 6 communities
-- [[write_summary()]] - degree 10, connects to 5 communities
+- [[report.cpp]] - degree 31, connects to 6 communities
+- [[report_text()]] - degree 20, connects to 5 communities
 - [[report_json()]] - degree 15, connects to 4 communities
-- [[write_parts()_1]] - degree 11, connects to 4 communities
+- [[write_summary()]] - degree 10, connects to 4 communities
+- [[dot-total()]] - degree 7, connects to 4 communities

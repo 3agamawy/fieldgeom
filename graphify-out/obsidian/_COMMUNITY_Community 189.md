@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 189
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Shape_9]] - code
-- [[block_with_hole()]] - code - tests/feature_test.cpp
-- [[compiled()]] - code - tests/feature_test.cpp
-- [[must()]] - code - tests/feature_test.cpp
-- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
-- [[shared_ptr_11]] - code
-- [[vector_36]] - code
+- [[FaceSet_6]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_1]] - code - include/fieldgeom/api/scene.h
+- [[node_6]] - code - include/fieldgeom/api/scene.h
+- [[node_7]] - code - include/fieldgeom/api/scene.h
+- [[parent]] - code - include/fieldgeom/api/scene.h
+- [[part_5]] - code - include/fieldgeom/api/scene.h
+- [[set_3]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_14]] - code
+- [[solid_4]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 
 ## Top bridge nodes
-- [[must()]] - degree 8, connects to 4 communities
-- [[block_with_hole()]] - degree 7, connects to 4 communities
-- [[compiled()]] - degree 5, connects to 3 communities
-- [[plate_with_two_holes()]] - degree 5, connects to 2 communities
+- [[SceneSolid]] - degree 10, connects to 3 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_21]] - degree 3, connects to 1 community
+- [[shared_ptr_14]] - degree 2, connects to 1 community

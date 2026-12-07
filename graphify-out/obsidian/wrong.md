@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 184"
-location: "L38"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:38)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:39)
 
 ```cpp
   std::size_t wrong = 0;

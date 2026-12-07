@@ -31,7 +31,7 @@ struct Extent {
 
 ## Connections
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box()_1]] - `references` [EXTRACTED]
 - [[box_text()]] - `references` [EXTRACTED]
@@ -40,7 +40,7 @@ struct Extent {
 - [[faces_beyond_edges_1]] - `defines` [EXTRACTED]
 - [[grow()]] - `references` [EXTRACTED]
 - [[max_1]] - `defines` [EXTRACTED]
-- [[merge()]] - `references` [EXTRACTED]
+- [[merge()_1]] - `references` [EXTRACTED]
 - [[min_1]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
 - [[uint32_t_35]] - `references` [EXTRACTED]

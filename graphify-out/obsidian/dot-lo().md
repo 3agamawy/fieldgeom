@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 60"
+community: "Brief, Phases and Plan"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_60
+  - community/Brief_Phases_and_Plan
 ---
 
 # .lo()
@@ -43,7 +43,7 @@ tags:
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 - [[foot()_1]] - `calls` [INFERRED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
@@ -56,7 +56,7 @@ tags:
 - [[odd()]] - `calls` [INFERRED]
 - [[offset_of()]] - `calls` [INFERRED]
 - [[on_stretch()]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [INFERRED]
+- [[point_at()_1]] - `calls` [INFERRED]
 - [[point_at()]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]
 - [[possibly_less()]] - `calls` [INFERRED]
@@ -65,11 +65,11 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[side_by_nearest()]] - `calls` [INFERRED]
-- [[sign_of()_1]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
+- [[sign_of()_1]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_60
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

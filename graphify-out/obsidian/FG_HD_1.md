@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 86"
+community: "Community 11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_11
 ---
 
 # FG_HD
@@ -17,28 +17,36 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[cross()_4]] - `references` [EXTRACTED]
-- [[dot()_4]] - `references` [EXTRACTED]
-- [[evaluate()_2]] - `references` [EXTRACTED]
-- [[finish_radial()]] - `references` [EXTRACTED]
-- [[foot_of()]] - `references` [EXTRACTED]
-- [[larger()]] - `references` [EXTRACTED]
-- [[lookup()]] - `references` [EXTRACTED]
-- [[loosened()]] - `references` [EXTRACTED]
-- [[nearby()]] - `references` [EXTRACTED]
-- [[norm()_4]] - `references` [EXTRACTED]
-- [[operator+()_3]] - `references` [EXTRACTED]
-- [[radial()_1]] - `references` [EXTRACTED]
-- [[root()_1]] - `references` [EXTRACTED]
-- [[size()]] - `references` [EXTRACTED]
-- [[size_of()]] - `references` [EXTRACTED]
-- [[size_of_face()]] - `references` [EXTRACTED]
-- [[smaller()]] - `references` [EXTRACTED]
-- [[stduint32_t cell_at()]] - `references` [EXTRACTED]
-- [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[stduint32_t word()]] - `references` [EXTRACTED]
-- [[unit_of()]] - `references` [EXTRACTED]
-- [[v3()]] - `references` [EXTRACTED]
-- [[vote()]] - `references` [EXTRACTED]
+- [[dot-beats()]] - `references` [EXTRACTED]
+- [[dot-beats_box()]] - `references` [EXTRACTED]
+- [[dot-beats_ring()]] - `references` [EXTRACTED]
+- [[dot-measure()]] - `references` [EXTRACTED]
+- [[dot-offer()_1]] - `references` [EXTRACTED]
+- [[dot-put()_1]] - `references` [EXTRACTED]
+- [[dot-put_word()]] - `references` [EXTRACTED]
+- [[dot-set()]] - `references` [EXTRACTED]
+- [[dot-start()_1]] - `references` [EXTRACTED]
+- [[across()]] - `references` [EXTRACTED]
+- [[away()]] - `references` [EXTRACTED]
+- [[axial()]] - `references` [EXTRACTED]
+- [[beaten()]] - `references` [EXTRACTED]
+- [[cross()]] - `references` [EXTRACTED]
+- [[distance_error()]] - `references` [EXTRACTED]
+- [[dot()]] - `references` [EXTRACTED]
+- [[entry()]] - `references` [EXTRACTED]
+- [[face()]] - `references` [EXTRACTED]
+- [[feet_of()]] - `references` [EXTRACTED]
+- [[foot()]] - `references` [EXTRACTED]
+- [[held()]] - `references` [EXTRACTED]
+- [[least()]] - `references` [EXTRACTED]
+- [[length()]] - `references` [EXTRACTED]
+- [[most()]] - `references` [EXTRACTED]
+- [[near_to()]] - `references` [EXTRACTED]
+- [[norm()]] - `references` [EXTRACTED]
+- [[operator+()]] - `references` [EXTRACTED]
+- [[root()]] - `references` [EXTRACTED]
+- [[span()]] - `references` [EXTRACTED]
+- [[spread()]] - `references` [EXTRACTED]
+- [[times()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_11

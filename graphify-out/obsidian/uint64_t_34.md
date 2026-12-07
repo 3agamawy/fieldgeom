@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Damage Records"
+community: "Community 8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_8
 ---
 
 # uint64_t
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_2]] - `references` [EXTRACTED]
-- [[dot-size()_3]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
+- [[dot-id()_1]] - `references` [EXTRACTED]
+- [[Reader]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_8

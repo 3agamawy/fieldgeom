@@ -47,7 +47,7 @@ FG_HD void feet_of(const FaceT<R>& f, const Corners<R>& cell, const P<R>& q, R H
 ## Connections
 - [[dot-feet()]] - `calls` [INFERRED]
 - [[Corners]] - `references` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]

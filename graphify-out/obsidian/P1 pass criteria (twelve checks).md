@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 48"
+community: "Community 128"
 location: "L152"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_128
 ---
 
 # P1 pass criteria (twelve checks)
@@ -62,4 +62,4 @@ Open in VS Code: [docs/specs/P1.md:152](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 tests by module]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_48
+#graphify/concept #graphify/EXTRACTED #community/Community_128

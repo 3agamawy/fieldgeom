@@ -44,7 +44,7 @@ std::string finding(const feature::FaceCheck& c) {
 ## Connections
 - [[FaceCheck]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

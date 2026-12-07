@@ -31,7 +31,7 @@ Graph Graph::with_node(const Node& node) const {
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_9]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

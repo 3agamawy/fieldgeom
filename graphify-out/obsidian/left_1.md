@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 39"
-location: "L181"
+community: "Community 89"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_89
 ---
 
 # left
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:181)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:52)
 
 ```cpp
-  u32* left;
+  Vec3 left[2];  // at the start and the end of the stretch: the way into the face, or zero when
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Corner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_89

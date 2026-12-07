@@ -34,6 +34,8 @@ class FaceSet {
 
   const FaceSetInfo& info() const;
   FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
+  // No face that is not evaluated is nearer to p than this. Infinite when there is none.
+  double unevaluated(const Vec3& p) const;
 
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
@@ -63,13 +65,17 @@ class FaceSet {
 - [[dot-inside_by_rays()]] - `method` [EXTRACTED]
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `references` [INFERRED]
+- [[dot-unevaluated()]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
 - [[FaceSetin_trim()]] - `method` [EXTRACTED]
 - [[FaceSetinfo()]] - `method` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
+- [[FaceSetunevaluated()]] - `method` [EXTRACTED]
+- [[ask()_1]] - `references` [INFERRED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[make_runs()]] - `references` [INFERRED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 25"
+community: "Community 232"
 location: "L284"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_232
 ---
 
 # P2 criterion 31, in-trim: a surface point is on the right side of such an edge; "cannot tell" is allowed, a confident wrong answer fails
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:284](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - `references` [EXTRACTED]
 - [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_25
+#graphify/concept #graphify/EXTRACTED #community/Community_232

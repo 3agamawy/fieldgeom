@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 38"
+community: "Community 36"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_36
 ---
 
 # Process P6: entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|
 > | P5 | **Each plan item gets a spec with pass criteria in plain language before it starts, and a report with every measured number when it ends** | Brief sections 5 and 8 |
 
-Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:128)
+Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldge
 - [[entity_table.inc]] - `rationale_for` [EXTRACTED]
 - [[express_attrs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_38
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

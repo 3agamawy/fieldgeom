@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L384"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:384](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:384)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:394](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:394)
 
 ```cpp
 FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack) {
@@ -30,6 +30,8 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
   float unsure = kFar;  // the nearest face whose trim float32 cannot decide
   float boxed = kFar;   // the nearest box with something in it that float32 cannot answer
   float dark = kFar;    // the nearest face that is not evaluated
+  float open = kFar;    // the nearest of those three kinds, and the way off it
+  V3 off_open{0.0F, 0.0F, 0.0F};
   std::uint32_t nearest = 0;
   float extra = 0.0F;
   V3 g{0.0F, 0.0F, 1.0F};
@@ -61,6 +63,10 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
         }
         if (told == kUnsure) {
           unsure = smaller(unsure, dist);
+          if (dist < open) {
+            open = dist;
+            off_open = f.off * f.n;
+          }
           continue;
         }
         extra = told == kBeside ? allow : extra;
@@ -72,12 +78,13 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
     } else {
       const Near n = nearby(head, v + 2, p);
       v += 2 + size_of(head);
-      if (kind == kRedo) {
-        boxed = smaller(boxed, n.dist);
-        continue;
-      }
-      if (kind == kDark) {
-        dark = smaller(dark, n.dist);
+      if (kind == kRedo || kind == kDark) {
+        float& least = kind == kRedo ? boxed : dark;
+        least = smaller(least, n.dist);
+        if (n.dist < open) {
+          open = n.dist;
+          off_open = n.y;
+        }
         continue;
       }
       dist = n.dist;
@@ -90,27 +97,23 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
       plus = smaller(plus, dist);
     }
     if (!(w > sure)) {
-      minus = smaller(minus, dist);
-    }
-    if (dist < best) {
-      best = dist;
-      nearest = face;
-      g = y;
-      normal = up;
 ```
-*… 51 more lines: [include/fieldgeom/brep/brick_kernel.h:384-514](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:384)*
+*… 76 more lines: [include/fieldgeom/brep/brick_kernel.h:394-549](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:394)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-word()]] - `calls` [INFERRED]
 - [[Cell]] - `references` [EXTRACTED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
+- [[along()]] - `calls` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
+- [[larger()]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
+- [[side_of()_1]] - `calls` [EXTRACTED]
 - [[sides()]] - `calls` [INFERRED]
 - [[size()]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 184"
-location: "L34"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:34)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:35)
 
 ```cpp
 struct Tally {
@@ -32,7 +32,7 @@ struct Tally {
 ## Connections
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
-- [[points_8]] - `defines` [EXTRACTED]
+- [[points_7]] - `defines` [EXTRACTED]
 - [[redone]] - `defines` [EXTRACTED]
 - [[report()]] - `references` [EXTRACTED]
 - [[size_t_12]] - `references` [EXTRACTED]

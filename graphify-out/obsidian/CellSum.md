@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 120"
-location: "L118"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::CellSum` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:118)
+`fg::brep::brick::CellSum` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:119)
 
 ```cpp
 // What a child knows about the solid around its centre.

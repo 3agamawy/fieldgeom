@@ -25,7 +25,7 @@ Where its members come from:
 - [[RefPart]] - code - tests/assembly_test.cpp
 - [[Scene_16]] - code
 - [[ScenePtr]] - code - tests/assembly_test.cpp
-- [[TEST()_25]] - code - tests/assembly_test.cpp
+- [[TEST()_24]] - code - tests/assembly_test.cpp
 - [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
 - [[Truth]] - code - tests/assembly_test.cpp
 - [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
@@ -36,22 +36,22 @@ Where its members come from:
 - [[margin_1]] - code - tests/assembly_test.cpp
 - [[mt19937_64_9]] - code
 - [[names()]] - code - tests/assembly_test.cpp
-- [[nearest_8]] - code - tests/assembly_test.cpp
+- [[nearest_7]] - code - tests/assembly_test.cpp
 - [[part_9]] - code - tests/assembly_test.cpp
 - [[path_9]] - code - tests/assembly_test.cpp
 - [[program_5]] - code - tests/assembly_test.cpp
 - [[reference()]] - code - tests/assembly_test.cpp
 - [[scene_of()]] - code - tests/assembly_test.cpp
 - [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_18]] - code
-- [[size_t_20]] - code
-- [[string_58]] - code
-- [[string_59]] - code
+- [[shared_ptr_19]] - code
+- [[size_t_23]] - code
+- [[string_61]] - code
+- [[string_62]] - code
 - [[tower()]] - code - tests/assembly_test.cpp
 - [[truth()]] - code - tests/assembly_test.cpp
 - [[uint32_t_43]] - code
-- [[value_10]] - code - tests/assembly_test.cpp
-- [[vector_67]] - code
+- [[value_11]] - code - tests/assembly_test.cpp
+- [[vector_69]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,22 +65,22 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 62]]
 - 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 194]]
 - 2 edges to [[_COMMUNITY_Community 34]]
 - 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[TEST()_25]] - degree 27, connects to 9 communities
+- [[TEST()_24]] - degree 27, connects to 9 communities
 - [[import_step()]] - degree 13, connects to 6 communities
 - [[loaded()]] - degree 6, connects to 5 communities
 - [[RefPart]] - degree 13, connects to 3 communities

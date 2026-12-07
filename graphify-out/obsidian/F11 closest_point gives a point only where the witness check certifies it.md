@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 204"
+community: "Community 118"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_204
+  - community/Community_118
 ---
 
 # F11: closest_point gives a point only where the witness check certifies it
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F10 | **Queries take the compiled program, not a scene object** | There is no spatial index before P3, so a scene would only wrap the program. `ARCHITECTURE.md`, section 10, says where it returns | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:161](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:161)
+Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:162)
 <!-- context:end -->
 
 ## Connections
 - [[closest_point()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_204
+#graphify/rationale #graphify/INFERRED #community/Community_118

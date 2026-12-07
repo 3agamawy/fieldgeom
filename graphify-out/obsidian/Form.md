@@ -40,8 +40,8 @@ struct Form {
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[t0_1]] - `defines` [EXTRACTED]
 - [[t1_1]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
 - [[written]] - `defines` [EXTRACTED]
 

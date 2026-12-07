@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 152"
+community: "Community 0"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_0
 ---
 
 # .report_failure()
@@ -28,7 +28,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:211](vscode://file/C:/Users/3agamawy/f
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
+- [[uint64_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_0

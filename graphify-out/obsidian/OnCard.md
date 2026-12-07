@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 190"
-location: "L37"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:37)
+`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:42)
 
 ```text
 // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
@@ -98,7 +98,7 @@ class OnCard {
     return at;
   }
 ```
-*… 68 more lines: [src/gpu/brick_engine.cu:35-182](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:35)*
+*… 68 more lines: [src/gpu/brick_engine.cu:40-187](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:40)*
 <!-- context:end -->
 
 ## Connections
@@ -124,6 +124,6 @@ class OnCard {
 - [[kept_]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
 - [[size_t_14]] - `references` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

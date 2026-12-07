@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h) · 1,041 lines
+File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h) · 1,044 lines
 
 Recent commits:
 
+- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 
 Opening comment:
@@ -34,7 +35,7 @@ Opening comment:
 // many threads busy as the later ones.
 ```
 
-> [!abstract]- Full source (1,041 lines)
+> [!abstract]- Full source (1,044 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -69,6 +70,7 @@ Opening comment:
 >   P<double> mid;  // the centre of the cube, in the world
 >   double half;    // half its side
 >   double most_error;
+>   double far_error;
 >   double worth;
 >   double tolerance;
 >   double slack;
@@ -326,7 +328,9 @@ Opening comment:
 >     const u32 level = place[child].level;
 >     const double h = corner_of(plan, level);
 >     // Far from the solid the error comes from the distance itself, and splitting does not help.
->     const bool too_far = distance_error(0.0, cell[child].upper - 2.0 * h, 0.0) > plan.most_error;
+>     const double far = cell[child].upper - 2.0 * h;
+>     const double most_error = most(plan.most_error, plan.far_error * far);
+>     const bool too_far = distance_error(0.0, far, 0.0) > most_error;
 >     const bool may = static_cast<int>(level) < plan.deepest && !full && !too_far;
 >     // Splitting makes eight cells out of one, and is worth that only where enough points fall
 >     // into the cell and have enough work there. The shares of one level add up to its mean work,
@@ -346,7 +350,7 @@ Opening comment:
 >     }
 >     Writer w{};
 >     const bool written = size < 4000U && write(child, nullptr, w);
->     const bool good = written && w.error <= plan.most_error;
+>     const bool good = written && w.error <= most_error;
 >     // What a point of the reference costs, when one entry costs 1. Measured on 12 threads: about
 >     // 5 us against 5 ns.
 >     if (split(good ? static_cast<double>(w.cost) : 1000.0)) {
@@ -1111,6 +1115,6 @@ Opening comment:
 - [[sides()]] - `contains` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_79]] - `imports` [EXTRACTED]
+- [[vector_81]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

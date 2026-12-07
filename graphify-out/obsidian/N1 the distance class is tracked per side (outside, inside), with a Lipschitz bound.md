@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 26"
+community: "Community 24"
 location: "L94"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # N1: the distance class is tracked per side (outside, inside), with a Lipschitz bound
@@ -34,7 +34,7 @@ tags:
 > | N13 | **The in-trim test is three-valued (inside, outside, undecided), computed on intervals** | No decision near a face boundary is ever forced, and the cost of an undecided one is a known, tiny addition to the error bound | Cheap |
 > | N14 | **On the GPU, ranges may be formed from the value at the cell centre and the rate bound alone (Barbier 2025). Replacing far parts of a tree by a constant may classify cells but never answers a certified query** | Cheaper than interval kernels on the GPU with about the same pruning. The second half keeps certified results exact | Cheap, decided again with measurements in P3 |
 
-Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:104)
+Open in VS Code: [docs/DECISIONS.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:105)
 <!-- context:end -->
 
 ## Connections
@@ -42,4 +42,4 @@ Open in VS Code: [docs/DECISIONS.md:104](vscode://file/C:/Users/3agamawy/fieldge
 - [[Distance classes per side EXACT, LOWER BOUND, UNKNOWN]] - `references` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_26
+#graphify/rationale #graphify/INFERRED #community/Community_24

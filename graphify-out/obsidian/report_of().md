@@ -27,6 +27,6 @@ std::string report_of(const fg::io::ImportResult& r) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[TEST()_19]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

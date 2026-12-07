@@ -31,8 +31,8 @@ struct Pair {
 - [[both()_1]] - `references` [EXTRACTED]
 - [[compare()_1]] - `references` [EXTRACTED]
 - [[leaf_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
-- [[solid_3]] - `defines` [EXTRACTED]
+- [[shared_ptr_16]] - `references` [EXTRACTED]
+- [[solid_5]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_3]] - `defines` [EXTRACTED]
 

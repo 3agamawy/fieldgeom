@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
-location: "L275"
+community: "Community 28"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # card_there()
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:275](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:275)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:436](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:436)
 
 ```text
-static bool card_there(std::string& why) {
-  int devices = 0;
-  if (cudaGetDeviceCount(&devices) != cudaSuccess || devices == 0) {
-    why = "no graphics card that runs CUDA was found";
+static bool card_there(int device, std::string& why) {
+  if (device < 0 || device >= devices()) {
+    why = devices() == 0 ? "no graphics card that runs CUDA was found"
+                         : "there is no graphics card number " + std::to_string(device);
     return false;
   }
   return true;
@@ -32,6 +32,7 @@ static bool card_there(std::string& why) {
 - [[BrickEnginebuild()_1]] - `calls` [EXTRACTED]
 - [[BrickEnginecreate()]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[devices()]] - `calls` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

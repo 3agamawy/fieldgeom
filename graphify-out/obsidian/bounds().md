@@ -47,7 +47,7 @@ Box3 bounds(Shape s, const Params& k) {
 ## Connections
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
 - [[Shape_11]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 

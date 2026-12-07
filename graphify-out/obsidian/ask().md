@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
-location: "L184"
+community: "Community 223"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_223
 ---
 
 # ask()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:184](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:184)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:189)
 
 ```text
 __global__ void ask(View view, const double* points, Answer* out, unsigned count) {
@@ -31,4 +31,4 @@ __global__ void ask(View view, const double* points, Answer* out, unsigned count
 - [[View]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_223

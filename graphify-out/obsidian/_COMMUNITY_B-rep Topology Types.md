@@ -45,7 +45,7 @@ Where its members come from:
 - [[ViewTakesTheNumberOfSlices]] - code
 - [[ViewWritesOnePagePerModelAndAnIndex]] - code
 - [[WrongUsageIsAnErrorWithAReason]] - code
-- [[code_2]] - code - tests/cli_test.cpp
+- [[code]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[data()_1]] - code - tests/cli_test.cpp
 - [[engine_2]] - code - tests/cli_test.cpp
@@ -57,18 +57,18 @@ Where its members come from:
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
 - [[out_2]] - code - tests/cli_test.cpp
-- [[path_4]] - code
+- [[path_5]] - code
 - [[read_file()_2]] - code - tests/cli_test.cpp
-- [[run()_1]] - code - tests/cli_test.cpp
+- [[run()]] - code - tests/cli_test.cpp
 - [[scene_5]] - code - tests/cli_test.cpp
 - [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_4]] - code
+- [[shared_ptr_6]] - code
 - [[size_t_8]] - code
-- [[string_15]] - code
-- [[string_view_9]] - code
+- [[string_14]] - code
+- [[string_view_10]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[unique_ptr]] - code
-- [[vector_23]] - code
+- [[unique_ptr_1]] - code
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,9 +78,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 48]]
+- 15 edges to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 

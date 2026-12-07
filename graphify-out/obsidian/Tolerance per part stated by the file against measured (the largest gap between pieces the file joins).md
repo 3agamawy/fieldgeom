@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 26"
+community: "Community 24"
 location: "L509"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins)
@@ -50,4 +50,4 @@ function cutPlane() {
 - [[The tolerance of the file is measured on import and 2 x tau is part of every error bound]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_26
+#graphify/concept #graphify/INFERRED #community/Community_24

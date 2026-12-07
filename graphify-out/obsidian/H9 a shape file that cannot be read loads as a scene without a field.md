@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 179"
+community: "Community 68"
 location: "L176"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_179
+  - community/Community_68
 ---
 
 # H9: a shape file that cannot be read loads as a scene without a field
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The shape file, as built in step 2b
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | H2 | **A number is written in the shortest form that reads back to the same float64, and minus zero as `-0`** | Saving and loading must not move a single bit of a result (P2 criterion 23). A number that is not finite cannot be written or read | Cheap |
+> | H1 | **A shape file is the graph's own JSON in one fixed form** (`include/fieldgeom/graph/shape.h`): version, units, root, parameters, then the nodes one per line by increasing id. Writing leaves out what is empty | The same shape always gives the same bytes, so two files compare as text and a change shows as changed lines. There is no second format | Medium: files exist once people save them. T …
 
 Open in VS Code: [docs/DECISIONS.md:176](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:176)
 <!-- context:end -->
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:176](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[shape_scene()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_179
+#graphify/rationale #graphify/INFERRED #community/Community_68

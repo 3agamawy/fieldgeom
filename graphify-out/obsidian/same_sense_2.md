@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 72"
-location: "L129"
+community: "Community 21"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_21
 ---
 
 # same_sense
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:129)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:148](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:148)
 
 ```cpp
   bool same_sense = true;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:129](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_21

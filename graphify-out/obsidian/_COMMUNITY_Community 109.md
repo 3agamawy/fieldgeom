@@ -18,10 +18,10 @@ Where its members come from:
 - [[FacePoint]] - code - tests/brep_support.h
 - [[NearestFace]] - code - tests/brep_support.h
 - [[cover]] - code - tests/brep_support.h
-- [[distance_1]] - code - tests/brep_support.h
-- [[face_2]] - code - tests/brep_support.h
+- [[distance]] - code - tests/brep_support.h
 - [[face_3]] - code - tests/brep_support.h
-- [[mt19937_64_3]] - code
+- [[face_4]] - code - tests/brep_support.h
+- [[mt19937_64_2]] - code
 - [[nearest_face()]] - code - tests/brep_support.h
 - [[normal]] - code - tests/brep_support.h
 - [[on_edge]] - code - tests/brep_support.h
@@ -29,8 +29,8 @@ Where its members come from:
 - [[point_1]] - code - tests/brep_support.h
 - [[points_1]] - code - tests/brep_support.h
 - [[solid_points()]] - code - tests/brep_support.h
-- [[uint32_t_4]] - code
-- [[vector_6]] - code
+- [[uint32_t_6]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 

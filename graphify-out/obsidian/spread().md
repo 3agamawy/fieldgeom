@@ -58,7 +58,7 @@ FG_HD R spread(const FaceT<R>& f, const P<R>& c, R H, bool& round) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[away()]] - `calls` [EXTRACTED]

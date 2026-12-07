@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 51"
-location: "L78"
+community: "Community 27"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_27
 ---
 
 # path
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:78)
+in [[compile.cpp]] · [src/compile/compile.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:79)
 
 ```cpp
-  std::vector<graph::NodeId> path;
+  Interval scale{1.0};  // the product of the Scale factors above
+  std::vector<NodeId> path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[InstanceInfo]] - `defines` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_27

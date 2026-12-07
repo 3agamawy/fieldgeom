@@ -41,9 +41,9 @@ Where its members come from:
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_52]] - code
-- [[uint64_t_23]] - code
-- [[vector_61]] - code
+- [[string_56]] - code
+- [[uint64_t_25]] - code
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 

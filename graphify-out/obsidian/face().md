@@ -90,7 +90,7 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:670](vscode://file
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[curve()_1]] - `calls` [EXTRACTED]
@@ -101,6 +101,6 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:670](vscode://file
 - [[norm()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

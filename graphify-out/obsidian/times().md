@@ -27,7 +27,7 @@ FG_HD P<R> times(R s, const P<R>& a) {
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
 - [[dot-beats_ring()]] - `calls` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[across()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]

@@ -42,7 +42,7 @@ Vec3 any_perpendicular(Vec3 d) {
 - [[cross()_1]] - `calls` [INFERRED]
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]
-- [[random_frame()_1]] - `calls` [INFERRED]
+- [[random_frame()_2]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 

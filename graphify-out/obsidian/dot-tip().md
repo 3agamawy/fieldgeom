@@ -35,6 +35,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:553](vscode://file/C:/User
 ## Connections
 - [[dot-box()]] - `calls` [EXTRACTED]
 - [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-use()]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]

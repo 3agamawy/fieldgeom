@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L236"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::write` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:236](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:236)
+`fg::brep::brick::Batch::write` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:237](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:237)
 
 ```cpp
   // Writes the list of a child, or only counts (to == nullptr). False: it is too long.
@@ -76,7 +76,7 @@ tags:
 - [[dot-faces_from()]] - `calls` [EXTRACTED]
 - [[dot-uses_from()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_3]] - `references` [EXTRACTED]
 - [[Writer_1]] - `references` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]

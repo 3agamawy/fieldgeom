@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 183"
-location: "L273"
+community: "Brief, Phases and Plan"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Brief_Phases_and_Plan
 ---
 
 # s
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:273](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:273)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:29)
 
 ```cpp
-  float s;        // the signed distance to the surface, positive outside the solid
+  double s = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootF]] - `defines` [EXTRACTED]
+- [[Dir2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

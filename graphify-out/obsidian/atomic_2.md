@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 104"
+community: "Community 110"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_110
 ---
 
 # atomic
@@ -19,6 +19,8 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
+- [[bricks_score.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[score.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_104
+#graphify/concept #graphify/EXTRACTED #community/Community_110

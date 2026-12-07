@@ -43,7 +43,7 @@ Where its members come from:
 - [[random_value()]] - code - tests/interval_test.cpp
 - [[rounded_1]] - code - tests/interval_test.cpp
 - [[sign()]] - code - tests/interval_test.cpp
-- [[unit()_4]] - code - tests/interval_test.cpp
+- [[unit()_3]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,15 +53,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 60]]
+- 10 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
 - [[interval_test.cpp]] - degree 20, connects to 4 communities
-- [[TEST()_20]] - degree 24, connects to 2 communities
+- [[TEST()_20]] - degree 24, connects to 1 community
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

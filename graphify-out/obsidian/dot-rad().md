@@ -28,6 +28,7 @@ tags:
 ## Connections
 - [[dot-mid()_1]] - `calls` [EXTRACTED]
 - [[Interval]] - `method` [EXTRACTED]
+- [[ask()_1]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
 - [[evaluate_with()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]

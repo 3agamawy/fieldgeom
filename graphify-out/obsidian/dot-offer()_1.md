@@ -46,7 +46,7 @@ tags:
 ## Connections
 - [[dot-offer()_1]] - `calls` [EXTRACTED]
 - [[Anchors]] - `method` [EXTRACTED]
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 

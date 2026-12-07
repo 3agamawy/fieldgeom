@@ -25,7 +25,7 @@ def inverse(f):
 <!-- context:end -->
 
 ## Connections
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
 

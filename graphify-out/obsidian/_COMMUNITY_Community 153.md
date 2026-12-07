@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 153
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
-- [[Features_3]] - code
-- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
-- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
-- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
-- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
-- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
-- [[Shape]] - code - include/fieldgeom/graph/shape.h
-- [[features_4]] - code - include/fieldgeom/graph/shape.h
-- [[graph_2]] - code - include/fieldgeom/graph/shape.h
-- [[root_2]] - code - include/fieldgeom/graph/shape.h
+- [[dot-reported_accuracy()]] - code - bench/harness.h
+- [[Accuracy]] - code - bench/harness.h
+- [[Result]] - code - bench/harness.h
+- [[accuracy_1]] - code - bench/harness.h
+- [[bound_mm]] - code - bench/harness.h
+- [[error_mm]] - code - bench/harness.h
+- [[metrics]] - code - bench/harness.h
+- [[name_16]] - code - bench/harness.h
+- [[no_accuracy_reason]] - code - bench/harness.h
+- [[optional]] - code
+- [[repetitions]] - code - bench/harness.h
+- [[seconds_median]] - code - bench/harness.h
+- [[seconds_min]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 6 edges to [[_COMMUNITY_Community 221]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 214]]
 
 ## Top bridge nodes
-- [[Shape]] - degree 9, connects to 2 communities
-- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 2 communities
-- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - degree 4, connects to 1 community
-- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community
+- [[Result]] - degree 15, connects to 4 communities
+- [[Accuracy]] - degree 7, connects to 3 communities
+- [[optional]] - degree 5, connects to 2 communities
+- [[dot-reported_accuracy()]] - degree 4, connects to 2 communities

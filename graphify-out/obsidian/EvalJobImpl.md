@@ -62,11 +62,11 @@ struct EvalJob::Impl final : Job::Core {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
-- [[points_6]] - `defines` [EXTRACTED]
-- [[samples_4]] - `defines` [EXTRACTED]
+- [[points_5]] - `defines` [EXTRACTED]
+- [[samples_3]] - `defines` [EXTRACTED]
 - [[scene_7]] - `defines` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

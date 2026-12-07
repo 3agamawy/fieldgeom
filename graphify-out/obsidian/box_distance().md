@@ -32,6 +32,7 @@ double box_distance(const Box3& b, const Vec3& p) {
 - [[dot-tip()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
+- [[FaceSetunevaluated()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_rays()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]

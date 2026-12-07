@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 21"
-location: "L23"
+community: "Community 84"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_84
 ---
 
 # entity_id
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:23)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:30)
 
 ```cpp
-  std::uint64_t entity_id = 0;   // "#1234" in a STEP file. 0: not tied to one instance
+  std::string code;             // stable identifier, e.g. "step.syntax"
+  std::uint64_t entity_id = 0;  // 0: not about one instance
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SourceRef]] - `defines` [EXTRACTED]
+- [[Diagnostic]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_84

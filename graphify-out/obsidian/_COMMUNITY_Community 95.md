@@ -30,7 +30,7 @@ Where its members come from:
 - [[dot-vote_stays()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-votes_from()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-write()_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[FG_HD_2]] - code
+- [[FG_HD_3]] - code
 - [[Writer_1]] - code
 - [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[chunks()]] - code - include/fieldgeom/brep/brick_tree.h
@@ -49,8 +49,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 20 edges to [[_COMMUNITY_Community 11]]
 - 19 edges to [[_COMMUNITY_Community 56]]
-- 19 edges to [[_COMMUNITY_Community 11]]
 - 17 edges to [[_COMMUNITY_Community 39]]
 - 4 edges to [[_COMMUNITY_Community 129]]
 - 2 edges to [[_COMMUNITY_Community 86]]
@@ -64,5 +64,5 @@ SORT file.name ASC
 - [[u32]] - degree 29, connects to 6 communities
 - [[grow()_3]] - degree 33, connects to 5 communities
 - [[dot-feet()]] - degree 9, connects to 3 communities
+- [[dot-decide()]] - degree 10, connects to 2 communities
 - [[dot-is_open()]] - degree 10, connects to 2 communities
-- [[dot-use_stays()]] - degree 10, connects to 2 communities

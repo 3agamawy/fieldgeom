@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 129"
-location: "L44"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Place` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:44)
+`fg::brep::brick::Place` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:45)
 
 ```cpp
 struct Place {
@@ -31,7 +31,7 @@ struct Place {
 - [[centre_of()]] - `references` [EXTRACTED]
 - [[level_3]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[x_2]] - `defines` [EXTRACTED]
+- [[x_3]] - `defines` [EXTRACTED]
 - [[y_1]] - `defines` [EXTRACTED]
 - [[z_1]] - `defines` [EXTRACTED]
 

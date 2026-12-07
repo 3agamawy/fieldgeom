@@ -20,15 +20,15 @@ Where its members come from:
 - [[Mesh]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
 - [[Scene_13]] - code
-- [[Surface_15]] - code
-- [[TEST()_15]] - code - tests/mesh_test.cpp
+- [[Surface_14]] - code
+- [[TEST()_16]] - code - tests/mesh_test.cpp
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
 - [[a_2]] - code - tests/mesh_test.cpp
 - [[b_1]] - code - tests/mesh_test.cpp
-- [[c_3]] - code - tests/mesh_test.cpp
+- [[c_4]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
 - [[draw()]] - code - tests/mesh_test.cpp
@@ -40,12 +40,12 @@ Where its members come from:
 - [[print()]] - code - tests/mesh_test.cpp
 - [[scene_14]] - code - tests/mesh_test.cpp
 - [[shape()_1]] - code - tests/mesh_test.cpp
-- [[shared_ptr_15]] - code
-- [[size_t_17]] - code
-- [[string_43]] - code
-- [[surface_16]] - code - tests/mesh_test.cpp
+- [[shared_ptr_17]] - code
+- [[size_t_20]] - code
+- [[string_47]] - code
+- [[surface_15]] - code - tests/mesh_test.cpp
 - [[triangle()]] - code - tests/mesh_test.cpp
-- [[unique_ptr_7]] - code
+- [[unique_ptr_10]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -56,18 +56,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 110]]
+- 7 edges to [[_COMMUNITY_Community 110]]
+- 6 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
 - [[mesh_test.cpp]] - degree 31, connects to 4 communities
 - [[distance_to_true()]] - degree 4, connects to 2 communities
-- [[TEST()_15]] - degree 16, connects to 1 community
+- [[TEST()_16]] - degree 16, connects to 1 community
 - [[Drawn]] - degree 12, connects to 1 community
 - [[Triangle]] - degree 6, connects to 1 community

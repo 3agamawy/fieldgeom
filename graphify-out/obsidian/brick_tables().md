@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 135"
+community: "Community 89"
 location: "L718"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_89
 ---
 
 # brick_tables()
@@ -30,6 +30,7 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
   plan.mid = flat(mid);
   plan.half = 0.5 * side;
   plan.most_error = options.most_error;
+  plan.far_error = options.far_error;
   plan.worth = options.worth;
   plan.tolerance = d.info.tolerance;
   plan.slack = d.slack;
@@ -55,13 +56,13 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
 - [[dot-Filler()]] - `calls` [EXTRACTED]
 - [[dot-data()_1]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_3]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[TEST()_10]] - `calls` [INFERRED]
-- [[Tables_2]] - `references` [EXTRACTED]
+- [[Tables_4]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [INFERRED]
-- [[shared_ptr]] - `references` [EXTRACTED]
+- [[shared_ptr_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_89

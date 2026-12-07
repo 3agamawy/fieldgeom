@@ -56,7 +56,6 @@ inline Interval sqrt(const Interval& a) {
 - [[quadratic()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 - [[rho_of()]] - `calls` [INFERRED]
-- [[root()]] - `calls` [INFERRED]
 - [[sphere_value()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]

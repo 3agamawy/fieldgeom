@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 16"
+community: "Community 24"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_24
 ---
 
 # CLAUDE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 109 lines
+File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 116 lines
 
 Recent commits:
 
+- 2026-12-07 · `1540b687` · tools: gentle.ps1 runs a command with few processors and a memory cap
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
@@ -134,6 +135,13 @@ are in `docs/TASKS.md`.
 ./tools/build.ps1 -Bench -Format     # also run the benchmark harness and the format check
 ```
 
+The development computer cannot take a full load: heavy runs have made it restart. Run every build,
+test and benchmark through `tools/gentle.ps1` (few processors, a memory cap), one at a time:
+
+```powershell
+pwsh tools/gentle.ps1 pwsh -NoProfile -File tools/build.ps1
+```
+
 Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 <!-- context:end -->
 
@@ -154,4 +162,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_16
+#graphify/document #graphify/EXTRACTED #community/Community_24

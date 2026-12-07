@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 190"
-location: "L151"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::give_back` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:151)
+`fg::gpu::OnCard::give_back` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:156)
 
 ```text
   void give_back(void* p, std::size_t bytes) {

@@ -26,21 +26,21 @@ Where its members come from:
 - [[flag_1]] - code - include/fieldgeom/core/json_value.h
 - [[is_count]] - code - include/fieldgeom/core/json_value.h
 - [[items]] - code - include/fieldgeom/core/json_value.h
+- [[line_3]] - code - include/fieldgeom/core/json_value.h
 - [[line_4]] - code - include/fieldgeom/core/json_value.h
-- [[line_5]] - code - include/fieldgeom/core/json_value.h
 - [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
 - [[max_depth]] - code - include/fieldgeom/core/json_value.h
 - [[members]] - code - include/fieldgeom/core/json_value.h
-- [[message_1]] - code - include/fieldgeom/core/json_value.h
+- [[message]] - code - include/fieldgeom/core/json_value.h
 - [[number_4]] - code - include/fieldgeom/core/json_value.h
 - [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_21]] - code
-- [[string_61]] - code
+- [[size_t_24]] - code
+- [[string_64]] - code
 - [[string_view_30]] - code
 - [[text_3]] - code - include/fieldgeom/core/json_value.h
 - [[uint32_t_45]] - code
-- [[uint64_t_29]] - code
-- [[vector_70]] - code
+- [[uint64_t_32]] - code
+- [[vector_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,9 +53,9 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_Community 97]]
 - 11 edges to [[_COMMUNITY_Community 18]]
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
 - [[JsonValue]] - degree 33, connects to 5 communities

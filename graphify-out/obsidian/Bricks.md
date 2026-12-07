@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 184"
-location: "L36"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Bricks` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:36)
+`fg::brep::Bricks` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:48)
 
 ```cpp
 struct Bricks {
@@ -42,7 +42,7 @@ struct Bricks {
 - [[Bricksbytes()]] - `method` [EXTRACTED]
 - [[Bricksview()]] - `method` [EXTRACTED]
 - [[Cell_2]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[FaceSet_5]] - `references` [EXTRACTED]
 - [[TEST()_10]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
@@ -53,16 +53,19 @@ struct Bricks {
 - [[dump()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[grid_1]] - `defines` [EXTRACTED]
+- [[make_runs()]] - `references` [EXTRACTED]
+- [[motion_of()]] - `references` [EXTRACTED]
 - [[nodes_1]] - `defines` [EXTRACTED]
 - [[points_of()]] - `references` [EXTRACTED]
 - [[report()]] - `references` [EXTRACTED]
 - [[run()_2]] - `references` [INFERRED]
+- [[score()_1]] - `references` [EXTRACTED]
 - [[set_2]] - `defines` [EXTRACTED]
-- [[shape_8]] - `defines` [EXTRACTED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[shape_7]] - `defines` [EXTRACTED]
+- [[shared_ptr_12]] - `references` [EXTRACTED]
 - [[slack_1]] - `defines` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[words_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 44"
+community: "Community 179"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_44
+  - community/Community_179
 ---
 
 # F4: PatchId.face of an imported solid is the index of the face in the part's model
@@ -39,10 +39,10 @@ tags:
 > | F18 | **The view page draws a distance only between four certified samples. Elsewhere the slice is chequered, the legend counts those samples, and the read-out under the pointer calls the number a guess.** The colour scale is set by certified values alone | You saw it on your own parts on 2026-12-06: where the engine's status was "unknown", the page painted the engine's guess in the colours of a …
 >
 
-Open in VS Code: [docs/DECISIONS.md:148](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:148)
+Open in VS Code: [docs/DECISIONS.md:149](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:149)
 <!-- context:end -->
 
 ## Connections
 - [[PatchInfo]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_44
+#graphify/rationale #graphify/INFERRED #community/Community_179

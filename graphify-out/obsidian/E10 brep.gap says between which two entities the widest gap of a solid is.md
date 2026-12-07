@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | E9 | **The parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first one** (`parameter_of`) | Found by a public regression file: a vertex just before the seam was read as the start, both edges of a rim became the whole curve, and 31 points of one file had the wrong side. Our own fixture `sphere_bands_split_at_seam.stp` holds the ca …
 
-Open in VS Code: [docs/DECISIONS.md:218](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:218)
+Open in VS Code: [docs/DECISIONS.md:219](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:219)
 <!-- context:end -->
 
 ## Connections

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 160"
-location: "L129"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::FaceSum` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:129)
+`fg::brep::brick::FaceSum` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:130)
 
 ```cpp
 // A face and one child.

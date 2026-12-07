@@ -1,0 +1,118 @@
+---
+source_file: "src/gpu/score.cpp"
+type: "code"
+community: "Community 110"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_110
+---
+
+# score.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [src/gpu/score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/score.cpp) · 76 lines
+
+Recent commits:
+
+- 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
+
+Opening comment:
+
+```cpp
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+```
+
+> [!abstract]- Full source (76 lines)
+> ```cpp
+> // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+> #include <algorithm>
+> #include <atomic>
+> #include <chrono>
+> #include <thread>
+>
+> #include "fieldgeom/gpu/brick_engine.h"
+>
+> namespace fg::gpu {
+>
+> using brep::brick::Open;
+> using brep::brick::Score;
+>
+> bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+>            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
+>            float tolerance, std::vector<Score>& runs, unsigned threads, ScoreReport& report,
+>            std::string& why) {
+>   using Clock = std::chrono::steady_clock;
+>   const auto since = [](Clock::time_point from) {
+>     return std::chrono::duration<double>(Clock::now() - from).count();
+>   };
+>   const Clock::time_point start = Clock::now();
+>   report = {};
+>   why =
+>       engines.empty() ? "no graphics card was given" : brep::check_poses(body, poses, runs.size());
+>   if (!why.empty()) {
+>     return false;
+>   }
+>   constexpr std::size_t kShare = std::size_t{1} << 18;
+>   std::atomic<std::size_t> next{0};
+>   const TakePoses take = [&](std::size_t& first, std::size_t& count) {
+>     first = next.fetch_add(kShare);
+>     count = first < poses.size() ? std::min(kShare, poses.size() - first) : 0;
+>     return count != 0;
+>   };
+>   struct Part {
+>     std::vector<Score> runs;
+>     std::vector<Open> open;
+>     std::string why;
+>     bool good = false;
+>   };
+>   std::vector<Part> parts(engines.size());
+>   const auto work = [&](std::size_t i) {
+>     Part& part = parts[i];
+>     part.runs.resize(runs.size());
+>     part.good = engines[i]->score(body, poses, tolerance, take, part.runs, part.open, part.why);
+>   };
+>   std::vector<std::thread> pool;
+>   for (std::size_t i = 1; i < engines.size(); ++i) {
+>     pool.emplace_back(work, i);
+>   }
+>   work(0);
+>   for (std::thread& t : pool) {
+>     t.join();
+>   }
+>   std::fill(runs.begin(), runs.end(), Score{});
+>   std::vector<Open> open;
+>   for (const Part& part : parts) {
+>     if (!part.good) {
+>       why = part.why;  // its poses are missing
+>       return false;
+>     }
+>     for (std::size_t i = 0; i < runs.size(); ++i) {
+>       merge(runs[i], part.runs[i]);
+>     }
+>     open.insert(open.end(), part.open.begin(), part.open.end());
+>   }
+>   const Clock::time_point settling = Clock::now();
+>   report.open = open.size();
+>   report.asked = brep::settle(set, body, poses, tolerance, runs, open, threads);
+>   report.settling = since(settling);
+>   report.seconds = since(start);
+>   return true;
+> }
+>
+> }  // namespace fg::gpu
+> ```
+<!-- context:end -->
+
+## Connections
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
+- [[brick_engine.h]] - `imports` [EXTRACTED]
+- [[chrono]] - `imports` [EXTRACTED]
+- [[score()]] - `contains` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_110

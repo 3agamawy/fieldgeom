@@ -1,0 +1,99 @@
+---
+source_file: "src/gpu/brick_engine.cu"
+type: "code"
+community: "Community 190"
+location: "L342"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_190
+---
+
+# .score()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:342](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:342)
+
+```text
+  bool score(std::span<const Ball> body, std::span<const Pose> poses, float tolerance,
+             const TakePoses& take, std::span<Score> runs, std::vector<Open>& open,
+             std::string& why) override {
+    use();
+    const std::size_t n = runs.size();
+    const auto balls = static_cast<unsigned>(body.size());
+    // Short enough for Windows, which stops a card that is busy for two seconds.
+    const std::size_t most = std::clamp<std::size_t>((std::size_t{1} << 23) / balls, 256, 1U << 18);
+    run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
+    run_.put(nearest_, std::vector<Score>(n));
+    run_.put(best_, std::vector<unsigned long long>(n, ~0ULL));
+    std::vector<unsigned> counts(3 * n + 1, 0U);
+    std::fill_n(counts.begin(), n, ordered(brep::brick::kFar));
+    run_.put(counts_, counts);
+    poses_.resize(most);
+    said_.resize(most);
+    open_.resize(kOpenRoom);
+    const Board board{best_.data(),    counts_.data(), counts_.data() + n, counts_.data() + 2 * n,
+                      nearest_.data(), open_.data(),   counts_.data() + 3 * n, kOpenRoom};
+    std::size_t first = 0;
+    std::size_t count = 0;
+    while (run_.ok() && take(first, count)) {
+      for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
+        const auto some = static_cast<unsigned>(std::min(most, end - first));
+        run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
+                              cudaMemcpyHostToDevice));
+        if (!run_.ok()) {
+          break;
+        }
+        score_poses<<<(some + 127U) / 128U, 128>>>(view_, body_.data(), balls, poses_.data(), some,
+                                                  static_cast<unsigned>(first), tolerance, board,
+                                                  said_.data());
+        run_.check(cudaGetLastError());
+        keep_nearest<<<(some + 127U) / 128U, 128>>>(poses_.data(), some, board, said_.data());
+        run_.check(cudaGetLastError());
+        run_.check(cudaDeviceSynchronize());
+      }
+    }
+    counts = run_.copy(counts_.data(), counts.size());
+    const std::vector<Score> nearest = run_.copy(nearest_.data(), n);
+    const std::vector<Open> left =
+        run_.copy(open_.data(), std::min<std::size_t>(kOpenRoom, counts[3 * n]));
+    why = run_.why();
+    if (!run_.ok()) {
+      return false;
+    }
+    for (std::size_t i = 0; i < n; ++i) {
+      Score s = nearest[i];
+      s.at_least = unordered(counts[i]);
+      s.gouging = counts[n + i];
+      s.unsure = counts[2 * n + i];
+      merge(runs[i], s);
+    }
+    open.insert(open.end(), left.begin(), left.end());
+    return true;
+  }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-check()]] - `calls` [INFERRED]
+- [[dot-copy()_3]] - `calls` [INFERRED]
+- [[dot-ok()_1]] - `calls` [INFERRED]
+- [[dot-put()_2]] - `calls` [INFERRED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
+- [[dot-why()_1]] - `calls` [INFERRED]
+- [[Ball]] - `references` [EXTRACTED]
+- [[Engine]] - `method` [EXTRACTED]
+- [[Open]] - `references` [EXTRACTED]
+- [[Pose]] - `references` [EXTRACTED]
+- [[Score]] - `references` [EXTRACTED]
+- [[TakePoses]] - `references` [EXTRACTED]
+- [[merge()]] - `calls` [INFERRED]
+- [[ordered()]] - `calls` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[unordered()]] - `calls` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_190

@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/brep/brick_score.h"
+type: "code"
+community: "Community 29"
+location: "L34"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_29
+---
+
+# unused
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:34)
+
+```cpp
+  std::uint32_t unused;
+```
+<!-- context:end -->
+
+## Connections
+- [[Pose]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_29
