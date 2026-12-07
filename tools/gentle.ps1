@@ -12,7 +12,7 @@
 #>
 $ErrorActionPreference = 'Stop'
 if ($args.Count -eq 0) { throw 'Give a command to run.' }
-$processors = $env:FG_GENTLE_PROCESSORS ? [int]$env:FG_GENTLE_PROCESSORS : 4
+$processors = $env:FG_GENTLE_PROCESSORS ? [int]$env:FG_GENTLE_PROCESSORS : 8
 $gigabytes = $env:FG_GENTLE_GB ? [double]$env:FG_GENTLE_GB : 5
 
 # Always leave 3 GB for everything else.
@@ -20,10 +20,9 @@ $free = (Get-CimInstance Win32_OperatingSystem).FreePhysicalMemory / 1MB
 $gigabytes = [Math]::Min($gigabytes, $free - 3)
 if ($gigabytes -lt 1) { throw ('Only {0:n1} GB of memory is free: not started.' -f $free) }
 
-# Every second processor: one for each core.
-$all = [Environment]::ProcessorCount
-[long]$mask = 0
-for ($i = 0; $i -lt $processors; ++$i) { $mask = $mask -bor (1L -shl ((2 * $i) % $all)) }
+# The first ones, so that whole cores stay free. At least one processor is left over.
+$processors = [Math]::Max(1, [Math]::Min($processors, [Environment]::ProcessorCount - 1))
+[long]$mask = (1L -shl $processors) - 1
 
 Add-Type -TypeDefinition @'
 using System;
