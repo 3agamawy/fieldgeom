@@ -40,6 +40,7 @@ From brief version 2, section 10, unless another source is named.
 | U29 | **Force, wear and other cutting physics stay out for now and can be added later, 2026-12-07.** The brief's line stands. To keep it possible, scores are exchangeable parts of the search, and the cutting simulation keeps how much material the tool is in (`ARCHITECTURE.md`, "Engagement") |
 | U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. |
 | U31 | **The four marks for the fingerprint, agreed on 2026-12-07.** 1. The same part, moved or turned, gives the same one. 2. A change of 0.001 mm or more gives another one, and so does a mirrored part. 3. The equation gives the engine's distances within 0.001 mm. 4. A part with faces that are not evaluated is marked as incomplete. Report: `reports/FINGERPRINT.md` |
+| U32 | **A part that is designed here gives its field as one formula, straight from the design and without a STEP file, 2026-12-07.** The viewer shows it. STEP files, where the formula has to be worked out from the faces, come after |
 
 ## Tooling
 
@@ -272,3 +273,5 @@ commercial licence.
 | G22 | **The code is a hash of all numbers on a grid of 0.00020123 mm** | Two features that move 0.001 mm against each other move one of them by 0.00028 mm along an axis, so the grid sees it. No round number, so that usual sizes do not lie between two steps | A new step means new codes: the 1 in `FG1` |
 | G23 | **A symmetric part has several frames that fit: all are tried, and what most of them see counts** | Which one comes first would depend on the order in the file | Cheap |
 | G24 | **Seams of closed faces, the order in the file and its unit do not count. How a shape is cut into faces does** | The first three are ways of writing. The last would need faces to be merged, which is work on the B-rep | Cheap |
+| G25 | **The formula uses min and max of simple distances, and the engine keeps its own distances** (`graph/fingerprint.h`) | The surface and the side are the same. Away from the surface the formula can give too little. The engine can too for a design, but less often, and it says where | Cheap |
+| G26 | **The code of a design is made from its pieces, not from the faces they give, and starts with `FG1-FIELD`** | Faces would need B-rep Booleans. So the same shape made another way, or saved as STEP, has another code | Another kind of code can be added beside it |

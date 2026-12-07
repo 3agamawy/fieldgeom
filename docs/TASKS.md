@@ -74,6 +74,16 @@ to show you that number, as agreed, before stage 2.**
 - [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
 - [x] The fingerprint of a part (U30, U31): `fg fingerprint` gives its field equation and a code.
   All four marks pass (`reports/FINGERPRINT.md`)
+- [x] A part designed here as one formula, in `fg fingerprint` and `fg view` (U32)
+
+Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B11 to B13):
+
+- [ ] Exact distances for parts designed here. Due before toolpaths on them
+- [ ] Parts designed here on the GPU. Due before an AI optimises designs (U26)
+- [ ] One identity for a part, whether it was designed here or came as STEP. Due before the CAD layer
+- [ ] The one formula for STEP files, worked out from the faces
+- [ ] A mirrored fillet that Open CASCADE writes with its outline the wrong way round: correct it
+  with a warning, or keep refusing it? Your decision, because the brief rules out healing
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
