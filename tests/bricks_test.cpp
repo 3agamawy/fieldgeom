@@ -202,4 +202,32 @@ TEST(Bricks, TheGraphicsCardGivesTheSameBits) {
             << points_in_all << " points of " << std::size(kModels) << " parts\n";
 }
 
+// The card also builds the bricks, with the same steps and the same bits.
+TEST(Bricks, TheGraphicsCardBuildsTheSameBricks) {
+  std::size_t cells = 0;
+  for (const char* file : kModels) {
+    const auto here = bricks_of(file);
+    ASSERT_NE(here, nullptr) << file;
+    const auto tables = brick_tables(*here->set, {});
+    std::string why;
+    double seconds = 0.0;
+    const auto card = fg::gpu::BrickEngine::build(*tables, seconds, why);
+    if (card == nullptr) {
+      GTEST_SKIP() << "no graphics card: " << why;
+    }
+    Bricks there;
+    ASSERT_TRUE(card->copy(there, why)) << file << ": " << why;
+    const auto same = [](const auto& a, const auto& b) {
+      return a.size() == b.size() && std::memcmp(a.data(), b.data(), a.size() * sizeof(a[0])) == 0;
+    };
+    EXPECT_TRUE(same(here->grid, there.grid)) << file;
+    EXPECT_TRUE(same(here->nodes, there.nodes)) << file;
+    EXPECT_TRUE(same(here->cells, there.cells)) << file;
+    EXPECT_TRUE(same(here->words, there.words)) << file;
+    cells += here->cells.size();
+  }
+  std::cout << "[ measured ] the graphics card and the processor build the same bits: " << cells
+            << " cells of " << std::size(kModels) << " parts\n";
+}
+
 }  // namespace

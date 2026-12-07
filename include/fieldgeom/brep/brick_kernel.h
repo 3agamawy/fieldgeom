@@ -513,19 +513,9 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
   return o;
 }
 
-// The brick a point of the world is in, as its place in View::cells. kNoCell outside the cube.
-inline constexpr std::uint32_t kNoCell = 0xFFFFFFFFU;
-FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
-  const double fx = (px - view.x) * view.scale;
-  const double fy = (py - view.y) * view.scale;
-  const double fz = (pz - view.z) * view.scale;
-  const double top = static_cast<double>(1U << kLevels);
-  if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
-    return kNoCell;
-  }
-  const std::uint32_t ix = static_cast<std::uint32_t>(fx);
-  const std::uint32_t iy = static_cast<std::uint32_t>(fy);
-  const std::uint32_t iz = static_cast<std::uint32_t>(fz);
+// The brick at a place given in whole steps of the finest level, as its place in View::cells.
+FG_HD std::uint32_t cell_of(const View& view, std::uint32_t ix, std::uint32_t iy,
+                            std::uint32_t iz) {
   int shift = kLevels - view.grid_level;
   std::uint32_t at =
       view.grid[(((iz >> shift) << view.grid_level | (iy >> shift)) << view.grid_level) |
@@ -536,6 +526,20 @@ FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
                     (((iz >> shift) & 1U) << 2 | ((iy >> shift) & 1U) << 1 | ((ix >> shift) & 1U))];
   }
   return at & ~kLeafBit;
+}
+
+// The brick a point of the world is in. kNoCell outside the cube.
+inline constexpr std::uint32_t kNoCell = 0xFFFFFFFFU;
+FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
+  const double fx = (px - view.x) * view.scale;
+  const double fy = (py - view.y) * view.scale;
+  const double fz = (pz - view.z) * view.scale;
+  const double top = static_cast<double>(1U << kLevels);
+  if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
+    return kNoCell;
+  }
+  return cell_of(view, static_cast<std::uint32_t>(fx), static_cast<std::uint32_t>(fy),
+                 static_cast<std::uint32_t>(fz));
 }
 
 // The answer at a point of the world. Outside the cube the reference is asked.

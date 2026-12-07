@@ -17,6 +17,10 @@
 
 namespace fg::brep {
 
+namespace brick {
+struct Tables;
+}
+
 struct BrickOptions {
   double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
   // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
@@ -25,7 +29,7 @@ struct BrickOptions {
   std::uint32_t entries = 8;   // a cell with more work than this is split,
   double worth = 3e-5;         // if its share of the cube times its work is more than this
   int deepest = 12;            // how often the cube may be halved, at most brick::kLevels
-  std::uint32_t cells = 16'000'000;  // a last limit: each of the 64 tasks gets a sixteenth of it
+  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
   unsigned threads = 1;
 };
 
@@ -34,16 +38,16 @@ struct Bricks {
   std::vector<std::uint32_t> nodes;
   std::vector<brick::Cell> cells;
   std::vector<float> words;
-  Vec3 low;           // the low corner of the cube
-  double side = 0.0;  // and its side, a power of two
-  int grid_level = 0;
-  double allow = 0.0;
-  double slack = 0.0;  // the part of every bound that comes from the gaps of the file
+  brick::View shape{};  // all but the four arrays
+  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
   std::shared_ptr<const FaceSet> set;
 
   brick::View view() const;
   std::size_t bytes() const;
 };
+
+// The solid as the builders read it (brick_tree.h). Null as for build_bricks().
+std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options);
 
 // Null when the solid has no field to cut up: it is not closed, or a face of it has no box.
 std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,

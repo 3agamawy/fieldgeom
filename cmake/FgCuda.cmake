@@ -22,10 +22,11 @@ function(fg_add_gpu target)
     OUTPUT "${object}"
     COMMAND
       "${FG_NVCC}" -c -std=c++20 -arch=${FG_CUDA_ARCH} -O3 -fmad=false -ftz=false -prec-div=true
-      -prec-sqrt=true -Xcompiler "/MD,/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
+      -prec-sqrt=true --extended-lambda -Xcompiler "/MD,/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
       "${PROJECT_SOURCE_DIR}/include" -o "${object}" "${PROJECT_SOURCE_DIR}/src/gpu/brick_engine.cu"
     DEPENDS src/gpu/brick_engine.cu include/fieldgeom/gpu/brick_engine.h
-            include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/bricks.h
+            include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_parts.h
+            include/fieldgeom/brep/brick_tree.h include/fieldgeom/brep/bricks.h
     COMMENT "Building the graphics card part"
     VERBATIM)
   target_sources(${target} PRIVATE "${object}")

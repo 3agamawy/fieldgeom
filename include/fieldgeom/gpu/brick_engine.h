@@ -22,12 +22,18 @@ struct BrickTimes {
 
 class BrickEngine {
  public:
+  // Takes over bricks that the processor has built.
   static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why);
+  // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
+  static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
+                                            std::string& why);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
+  // The bricks, back from the card. Bricks::set is left alone.
+  virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
 
 // Memory the card reads and writes without a copy in between. Null when there is none.
