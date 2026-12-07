@@ -32,13 +32,13 @@ const char* const kUsage =
     "                  [--json]\n"
     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
     "                                    which surfaces belong to none\n"
-    "  fg fingerprint <file>...          a code for every solid of a STEP file that stays the\n"
-    "                                    same when it is moved or turned, and changes with it\n"
+    "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
+    "                                    or turned, and changes when the part does\n"
     "                 [--equation]       also the equation of its field\n"
     "                 [--check]          and whether both hold\n"
     "  fg version\n"
-    "view, probe and features take a STEP file or a shape file (the engine's own JSON); inspect\n"
-    "takes STEP. probe and features also take --set <name>=<value>: a parameter of a shape file\n"
+    "All take a STEP file or a shape file (the engine's own JSON), but inspect takes only STEP.\n"
+    "probe, features and fingerprint also take --set <name>=<value>: a parameter of a shape file\n"
     "gets a new value before the field is built (the file is not written).\n";
 
 std::string html_text(std::string_view s) {

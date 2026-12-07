@@ -8,6 +8,7 @@
 
 #include "fieldgeom/brep/model.h"
 #include "fieldgeom/core/json.h"
+#include "fieldgeom/graph/fingerprint.h"
 #include "fieldgeom/graph/graph.h"
 #include "fieldgeom/prim/primitive.h"
 #include "view.h"
@@ -157,6 +158,16 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
   JsonWriter j;
   j.begin_object();
   j.key("note").text(slices.note);
+  if (scene.import.file.format == "fieldgeom shape" && scene.program != nullptr) {
+    const graph::Fingerprint print = graph::fingerprint(scene.graph, scene.root);
+    j.key("fingerprint").begin_object();
+    j.key("code").text(print.code);
+    j.key("complete").flag(print.complete);
+    j.key("missing").text(print.missing);
+    j.key("formula").text(print.formula);
+    j.key("place").text(print.place);
+    j.end_object();
+  }
   // What the field cannot answer, as building it found.
   j.key("diagnostics").begin_array();
   for (const Diagnostic& d : scene.diagnostics.items()) {

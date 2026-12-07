@@ -1157,22 +1157,50 @@ function fieldSection(side) {
     if (!isShape) side.appendChild(el('p', 'Every solid is evaluated exactly.', 'good'));
   }
 }
-function copyButton(from) {
-  const b = el('button', 'Copy');
+function copyButton(text, label) {
+  const b = el('button', label || 'Copy');
   b.onclick = () => {
-    const range = document.createRange();
-    range.selectNodeContents(from);
-    getSelection().removeAllRanges();
-    getSelection().addRange(range);
-    b.textContent = document.execCommand('copy') ? 'Copied' : 'Press Ctrl+C';
-    setTimeout(() => { b.textContent = 'Copy'; }, 1500);
+    const box = document.createElement('textarea');
+    box.value = text;
+    document.body.appendChild(box);
+    box.select();
+    const done = document.execCommand('copy');
+    box.remove();
+    b.textContent = done ? 'Copied' : 'Not copied';
+    setTimeout(() => { b.textContent = label || 'Copy'; }, 1500);
   };
   return b;
+}
+function codeLine(parent, code) {
+  const line = el('div', null, 'print');
+  line.appendChild(el('span', code, 'mono'));
+  line.appendChild(copyButton(code));
+  parent.appendChild(line);
+}
+// A part that was designed here: one formula, straight from the design.
+function shapeFingerprint(head) {
+  const f = sliceData.fingerprint;
+  document.body.dataset.fgFingerprints = f ? 1 : 0;
+  if (!f) { head.appendChild(el('p', 'None: the shape has no field.', 'dim')); return; }
+  if (f.code) codeLine(head, f.code);
+  if (!f.complete) head.appendChild(el('p', 'Incomplete: ' + f.missing + '.', 'warn'));
+  if (f.formula) {
+    const more = fold(head, 'The part as one formula', true);
+    const oneLine = f.formula.replace(/ *#.*$/gm, '').replace(/\s+/g, ' ').replace(/\( /g, '(').replace(/ \)/g, ')').trim();
+    more.appendChild(copyButton(oneLine, 'Copy as one line'));
+    more.appendChild(el('pre', f.formula, 'mono'));
+    if (f.place) more.appendChild(el('p', 'The formula is of the part itself. On the drawing it is ' + f.place + '.'));
+    more.appendChild(el('p', 'Below 0 inside, 0 on the surface, above 0 outside. Its distances can be too small. Those on the drawing are better: where one is only a lower bound, it is chequered.', 'dim'));
+  }
 }
 // The fingerprint of every solid: its code, and the equation of its field.
 function fingerprintSection(head) {
   section(head, 'Fingerprint');
-  if (isShape) { head.appendChild(el('p', 'A shape file has none yet, only a STEP file.', 'dim')); return; }
+  if (isShape) {
+    shapeFingerprint(head);
+    head.appendChild(el('p', 'The code stays the same when the part is moved or turned, and changes when the part does.', 'dim'));
+    return;
+  }
   const prints = [];
   model.parts.forEach((p, i) => p.fingerprints.forEach((f, k) => prints.push(
       { f, name: 'Part ' + (i + 1) + (p.name ? ' "' + p.name + '"' : '') + (p.fingerprints.length > 1 ? ', solid ' + (k + 1) : '') })));
@@ -1181,14 +1209,11 @@ function fingerprintSection(head) {
   const box = prints.length > 2 ? fold(head, plural(prints.length, 'solid', 'solids') + ', one fingerprint each', false) : head;
   prints.forEach(({ f, name }) => {
     if (prints.length > 1) box.appendChild(el('div', name, 'dim'));
-    const line = el('div', null, 'print'), code = el('span', f.code, 'mono');
-    line.appendChild(code);
-    line.appendChild(copyButton(code));
-    box.appendChild(line);
+    codeLine(box, f.code);
     if (!f.complete) box.appendChild(el('p', 'Incomplete: ' + f.missing + '. The code does not stand for the whole part.', 'warn'));
-    const more = fold(box, 'The equation of its field', false), text = el('pre', f.equation, 'mono');
-    more.appendChild(copyButton(text));
-    more.appendChild(text);
+    const more = fold(box, 'The equation of its field', false);
+    more.appendChild(copyButton(f.equation));
+    more.appendChild(el('pre', f.equation, 'mono'));
   });
   head.appendChild(el('p', 'Stays the same when the part is moved or turned, and changes when the part does.', 'dim'));
 }
