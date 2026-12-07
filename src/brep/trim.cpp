@@ -307,14 +307,25 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
 }
 
 // Does the path cross the face's boundary an odd number of times?
+//
+// On a face with many edges, whole groups of them are left out by the box around the group: when
+// the box is clear of the path's plane, or no point of it can be on the path. An edge in such a
+// box adds nothing to the count. Its ends are in the box too, so they are certainly on the side
+// the box is on, also for the neighbouring edges that are looked at.
 Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
   int count = 0;
-  for (const TrimUse& use : f.trim) {
-    if (!cross_edge(d, d.edges[use.edge], path, count)) {
-      return Tri::Maybe;
+  const auto clear = [&](const Box3& b) {
+    if (f.nodes.empty()) {
+      return false;  // with few edges the edges themselves are as quick to ask
     }
-  }
-  return (count & 1) != 0 ? Tri::Yes : Tri::No;
+    const IVec3 box(b);
+    const Interval side = dot(box - path.a, path.m);
+    return side.lo() > 0.0 || side.hi() < 0.0 || on_path(path, box) == Tri::No;
+  };
+  const bool told = for_edges(d.edges, f, clear, [&](std::uint32_t i) {
+    return cross_edge(d, d.edges[f.trim[i].edge], path, count);
+  });
+  return !told ? Tri::Maybe : ((count & 1) != 0 ? Tri::Yes : Tri::No);
 }
 
 // Three directions that no part is likely to have an edge along: 0.7, 2.3 and 4.1 radians.

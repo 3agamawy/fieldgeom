@@ -58,6 +58,15 @@ struct PEdge {
   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
   std::uint8_t uses = 0;
   bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
+  Box3 box;           // contains the stretch and the two vertex points
+};
+
+// A node of a hierarchy of boxes: over the faces of the solid, or over the edges of one face.
+struct Node {
+  Box3 box;
+  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
+  std::uint32_t first = 0;                        // leaf: its items are order[first .. first+count)
+  std::uint32_t count = 0;
 };
 
 // One use of an edge by a loop of a face.
@@ -89,14 +98,51 @@ struct PFace {
   Stretch around;
   Stretch tube;
   Box3 box;
+  // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
+  // by one. nodes[0] is the root, and `order` holds positions in `trim`.
+  std::vector<Node> nodes;
+  std::vector<std::uint32_t> order;
 };
+// A face with more edges than this gets a hierarchy over them.
+inline constexpr std::size_t kFlatTrim = 12;
 
-struct Node {
-  Box3 box;
-  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
-  std::uint32_t first = 0;                        // leaf: its faces are order[first .. first+count)
-  std::uint32_t count = 0;
-};
+// Calls `visit` with the position in f.trim of every edge that `skip` does not rule out by its
+// box. `skip` is asked about the boxes of the hierarchy and then about each edge's own box, so
+// the edges visited are the same with and without a hierarchy as long as a box that is skipped
+// holds no box that is not. `visit` returns false to stop, and then so does this.
+template <class Skip, class Visit>
+bool for_edges(const std::vector<PEdge>& edges, const PFace& f, const Skip& skip,
+               const Visit& visit) {
+  const auto one = [&](std::uint32_t i) { return skip(edges[f.trim[i].edge].box) || visit(i); };
+  if (f.nodes.empty()) {
+    for (std::uint32_t i = 0; i < f.trim.size(); ++i) {
+      if (!one(i)) {
+        return false;
+      }
+    }
+    return true;
+  }
+  std::uint32_t stack[64];  // the hierarchy halves its items at every level: 32 levels at most
+  int depth = 0;
+  stack[depth++] = 0;
+  while (depth > 0) {
+    const Node& node = f.nodes[stack[--depth]];
+    if (skip(node.box)) {
+      continue;
+    }
+    if (node.child[0] != kNoIndex) {
+      stack[depth++] = node.child[1];
+      stack[depth++] = node.child[0];
+      continue;
+    }
+    for (std::uint32_t i = 0; i < node.count; ++i) {
+      if (!one(f.order[node.first + i])) {
+        return false;
+      }
+    }
+  }
+  return true;
+}
 
 struct FaceSet::Data {
   FaceSetInfo info;
