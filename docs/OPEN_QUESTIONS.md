@@ -184,6 +184,36 @@ item starts" and "do P1 to P6 in order without waiting for me between items".
   they have to depart from it. You can change any criterion at any time.
 - If you prefer to confirm each one: say so, and I stop before every item with its spec.
 
+**B5 to B9: what the CAD and CAM layers (Phase 4) will need from the engine.** Raised 2026-12-06,
+when you asked what the engine must consider now. Not needed for step 3. None blocks Phase 1.
+Each is due at the item named, so that nothing built before it has to be redone.
+
+**B5. A true distance next to openings: the Exact mode. Due before C1 (Phase 2).** A part written
+as block minus cutters gives only a lower bound next to an opening, and says so (bound-only; the
+witness interactive, page 14). Viewing and inside or outside are unaffected. A tool offset, a
+clearance or a gouge check needs the true distance there. ARCHITECTURE 6.2 plans it as
+`Certify::Exact`, a search for the true nearest point when the witness check fails.
+
+**B6. Updating after an edit. Due when the brick cache is designed (P3).** Nothing yet says what
+is recomputed when one feature changes. For interactive design only the region the edit touches
+should be, so the cache needs to know which bricks a node can affect. Cheap to design into the
+cache, costly to add after it.
+
+**B7. Faces that touch or coincide. Due before the CAD layer (M7), cheap at any time.** Parts
+stacked face to face, as designers do, leave two surfaces in one place, and the engine refuses to
+certify such a tie (the RC chassis showed it on 2026-12-06; sinking the parts 1 mm into each other
+cleared it). The CAD layer needs a rule, such as joining coplanar faces when a union is built.
+
+**B8. Names for edges and corners, not only faces. Due before curve tracing (M5) and drawings
+(Q4).** Dimensions, chamfers, fillets and inspected features point at edges. Identity today is per
+face. An edge can be named as the pair of faces that meet there, which should be written into the
+identity scheme before anything refers to edges.
+
+**B9. Attributes on faces and features. Due before the CAD application (Q1) and inspection (Q5).**
+Tolerances, surface finish, material and thread data. The shape file holds names only. Its format
+is versioned, so they can be added later with a migration; leaving room for them earlier makes
+that migration trivial.
+
 ## C. Product questions that do not block Phase 1
 
 **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
@@ -214,6 +244,11 @@ made in the Phase 4 CAD application can therefore leave it only as a mesh, a dra
 Local edits of imported geometry (move a face, remove a fillet) are also unavailable. Both follow
 from decisions already made. Recorded here so they are a choice and not a surprise. No action
 needed now.
+
+- Seen on 2026-12-06: a shape file can be rebuilt, node by node, in an outside kernel and written
+  as STEP from there. A script did that for the RC chassis with CadQuery (Open CASCADE), outside
+  the repo, and the two agreed at 20,000 points. A product route of that kind would change the
+  brief's rule and is your decision, at the latest before Q1.
 
 **C3. NanoVDB licence (the brief asked for a report before anything is built on it).** The OpenVDB
 repository, which contains NanoVDB, carries the Apache License 2.0, read from the repository on
