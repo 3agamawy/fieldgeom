@@ -141,8 +141,9 @@ numbers it quotes are measured.
   face, its STEP entity and its assembly occurrence, and a certified error bound. `fg view` gains
   slices through the field. Faces that cannot be evaluated yet answer as bounds and say why.
 - **2b. The shape file.** A part can be written directly as a field: a JSON file that holds the
-  field graph (boxes, cylinders, cones, tori, profiles, revolves; union, difference, offset) with
-  named parameters. `--set name=value` changes a parameter before the field is built.
+  field graph (planes, spheres, boxes, cylinders, capsules, cones, tori; moves and rotations;
+  union, intersection, difference, offset) with named parameters. Profiles and revolves are
+  reserved in the format and not accepted yet. `--set name=value` changes a parameter before the field is built.
 - **2c. The feature layer.** Holes, pockets, slots, bosses and 21 more kinds are declared with
   named faces and datums. Edits are commands with undo. After each edit the engine works out from
   the field what became of every feature: "ok", "changed" (a hole that now breaks out of the part)
