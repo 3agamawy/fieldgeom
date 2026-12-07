@@ -50,11 +50,11 @@ def surf_project(s, p):
 - [[add()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[unit()_3]] - `calls` [EXTRACTED]
 

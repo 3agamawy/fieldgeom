@@ -33,15 +33,12 @@ struct PEdge {
 <!-- context:end -->
 
 ## Connections
-- [[dot-beats()]] - `references` [EXTRACTED]
-- [[dot-curve()_1]] - `references` [EXTRACTED]
 - [[dot-end_point()]] - `references` [EXTRACTED]
 - [[dot-has_ends()]] - `references` [EXTRACTED]
-- [[dot-st_way()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_9]] - `defines` [EXTRACTED]
+- [[box_10]] - `defines` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
@@ -55,11 +52,11 @@ struct PEdge {
 - [[plain()]] - `references` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
 - [[seam]] - `defines` [EXTRACTED]
-- [[st_2]] - `defines` [EXTRACTED]
+- [[st_1]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
 - [[uint32_t_28]] - `references` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
-- [[uses_1]] - `defines` [EXTRACTED]
+- [[uint8_t_6]] - `references` [EXTRACTED]
+- [[uses_3]] - `defines` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]
 

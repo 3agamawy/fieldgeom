@@ -38,7 +38,7 @@ class ByteSource {
 - [[dot-name()]] - `method` [EXTRACTED]
 - [[dot-probe()_2]] - `references` [EXTRACTED]
 - [[dot-probe()_1]] - `references` [EXTRACTED]
-- [[dot-read()_1]] - `references` [EXTRACTED]
+- [[dot-read()_2]] - `references` [EXTRACTED]
 - [[dot-read_at()]] - `method` [EXTRACTED]
 - [[dot-size()]] - `method` [EXTRACTED]
 - [[dot-~ByteSource()]] - `method` [EXTRACTED]
@@ -50,7 +50,7 @@ class ByteSource {
 - [[LoadJobImpl]] - `references` [EXTRACTED]
 - [[MemorySource]] - `inherits` [EXTRACTED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
-- [[TEST()_22]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `references` [EXTRACTED]
 - [[read_all()]] - `references` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 

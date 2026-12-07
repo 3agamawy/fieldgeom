@@ -23,11 +23,9 @@ tags:
 
 ## Connections
 - [[dot-add_leaf()]] - `calls` [INFERRED]
-- [[dot-boundary()]] - `calls` [INFERRED]
 - [[dot-corners()]] - `calls` [INFERRED]
-- [[dot-edge_entry()]] - `calls` [INFERRED]
+- [[dot-edge_entries()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[dot-narrow()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

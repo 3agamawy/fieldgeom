@@ -15,8 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> Planned, not in use yet. Licences were read from each project's repository through the GitHub API
-> on 2026-12-03. Versions are pinned when each is adopted.
+> | Component | Version | Licence | Used by | Shipped with the library |
+> |---|---|---|---|---|
+> | GoogleTest | 1.18.0 (release archive, SHA-256 `6e3191c1...37d8b5`, full value in `tests/CMakeLists.txt`) | BSD-3-Clause | tests only | No |
+> | pypdf | 7.2.0, in the local `.venv` | BSD-3-Clause | reading the reference PDFs | No |
 
 Open in VS Code: [docs/DECISIONS.md:61](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:61)
 <!-- context:end -->

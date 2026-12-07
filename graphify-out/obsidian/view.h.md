@@ -117,9 +117,9 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 

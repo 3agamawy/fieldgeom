@@ -1,0 +1,56 @@
+---
+source_file: "docs/reports/STEP5.md"
+type: "document"
+community: "Community 206"
+location: "L8"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Community_206
+---
+
+# Stage 1: preparing a part
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[STEP5|docs/reports/STEP5.md]] › Step 5: the engine on the GPU
+> **Stage 1: preparing a part**
+>
+> Seconds to cut a part into bricks, GTX 1080 against i7-8700K.
+>
+> | Part (faces) | Before, 12 threads | Now, 12 threads | Now, GPU | GPU against before | GPU against now |
+> |---|---|---|---|---|---|
+> | `nist_ctc_04_asme1_rd` (517) | 9.9 | 1.20 | 0.34 | 29x | 3.5x |
+> | `nist_ctc_02_asme1_rc` (663) | 20.5 | 3.62 | 0.96 | 21x | 3.8x |
+> | `t5hard_sprocket_U_a_orig` (2,924) | 8.2 | 1.20 | 0.32 | 25x | 3.7x |
+> | `t3med_double_simplex_sprocket_gt` (1,626) | 7.0 | 0.96 | 0.26 | 27x | 3.8x |
+> | `grooved_shaft` (753) | 63.0 | 11.96 | 1.57 | 40x | 7.6x |
+>
+> GPU times are the middle one of three. Both run the same steps and build the same bits. Still on
+> the processor, and not in the table: reading the file and setting up its faces (0.04 to 0.24 s) and
+> filling the tables for the GPU (0.01 to 0.26 s).
+>
+> **Correct and precise: pass.** Both compilers pass 379 of 379 tests. 0 wrong in 2,000,000 checked points of these five parts, and the
+> largest stated error is 0.00065 mm. Then 150 more public parts, every ninth of the
+> public folders: 9 have no field to cut up (a face without a box, or not closed), and the other 141
+> gave 0 wrong in 281 runs of 20,000 checked points, the same bits on both, and a largest stated error
+> of 0.00057 mm. (One run of the 282 hit the time limit in the slow reference.) Half of these parts
+> are prepared in 0.02 s or less on the GPU, the slowest in 0.39 s.
+>
+> **What limits it.** The work is spread over about 20 small steps, and none takes more than a fifth
+> of the time. The two steps in float64 take 17% (measured on `nist_ctc_04_asme1_rd`). About a fifth
+> there is the processor handing out steps, which a better GPU will not shrink much. How a newer GPU
+> does is not measured.
+>
+> **Not better yet.** The memory is as high as before (2.7 GB for the shaft). The points beside
+> spline and ellipse edges still go back to the processor (0.29% and 0.37% on
+> `nist_ctc_02_asme1_rc`): that is stage 2. On the fixture `wedge` 29% go back, 24.5% before.
+
+Open in VS Code: [docs/reports/STEP5.md:8](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:8)
+<!-- context:end -->
+
+## Connections
+- [[Step 5 the engine on the GPU]] - `contains` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Community_206

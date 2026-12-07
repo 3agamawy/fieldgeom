@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 16
 ---
 
 # Community 124
 
-**Members:** 20 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,25 +15,21 @@ Where its members come from:
 
 ## Members
 - [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
 - [[Node]] - code - include/fieldgeom/graph/graph.h
 - [[Param]] - code - include/fieldgeom/graph/graph.h
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
 - [[args]] - code - include/fieldgeom/graph/graph.h
 - [[id_1]] - code - include/fieldgeom/graph/graph.h
 - [[id_2]] - code - include/fieldgeom/graph/graph.h
 - [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_4]] - code - include/fieldgeom/graph/graph.h
-- [[name_8]] - code - include/fieldgeom/graph/graph.h
-- [[name_9]] - code - include/fieldgeom/graph/graph.h
+- [[kind_5]] - code - include/fieldgeom/graph/graph.h
+- [[name_10]] - code - include/fieldgeom/graph/graph.h
+- [[name_11]] - code - include/fieldgeom/graph/graph.h
 - [[resources]] - code - include/fieldgeom/graph/graph.h
 - [[span_3]] - code
-- [[string_7]] - code
+- [[string_6]] - code
 - [[suppressed]] - code - include/fieldgeom/graph/graph.h
-- [[v_1]] - code - include/fieldgeom/graph/graph.h
 - [[value_3]] - code - include/fieldgeom/graph/graph.h
-- [[vector_14]] - code
+- [[vector_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,18 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
 - [[Node]] - degree 16, connects to 5 communities
 - [[Param]] - degree 11, connects to 5 communities
-- [[ParamId]] - degree 8, connects to 4 communities
-- [[Graphfind_param()]] - degree 4, connects to 2 communities
 - [[dot-nodes()]] - degree 4, connects to 2 communities
+- [[span_3]] - degree 2, connects to 1 community
+- [[vector_11]] - degree 2, connects to 1 community

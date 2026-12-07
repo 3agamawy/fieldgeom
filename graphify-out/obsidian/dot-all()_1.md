@@ -1,0 +1,61 @@
+---
+source_file: "src/brep/bricks_build.cpp"
+type: "code"
+community: "Community 89"
+location: "L249"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_89
+---
+
+# .all()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:249)
+
+```cpp
+  void all() {
+    first_.assign(d_.edges.size(), kNoIndex);
+    chains_.resize(d_.edges.size());
+    for (const std::uint32_t index : d_.exact) {
+      for (const TrimUse& u : d_.faces[index].trim) {
+        if (first_[u.edge] == kNoIndex) {
+          edge(u.edge);
+        }
+      }
+    }
+    Points points;
+    for (std::uint32_t i = 0; i < d_.edges.size(); ++i) {
+      if (first_[i] != kNoIndex) {
+        edge_entries(i, points);
+      }
+    }
+    for (const Point& p : points.all) {
+      t_.entries.push_back(point(p));
+    }
+    for (const std::uint32_t index : d_.exact) {
+      face(d_.faces[index]);
+    }
+    for (const std::uint32_t index : d_.boxes) {
+      t_.entries.push_back(
+          use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
+    }
+    for_float32();
+  }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-box()]] - `calls` [EXTRACTED]
+- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge_entries()]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-for_float32()]] - `calls` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[dot-use()]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_89

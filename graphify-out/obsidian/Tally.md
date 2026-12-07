@@ -40,8 +40,8 @@ struct Tally {
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
 - [[uint32_t_23]] - `references` [EXTRACTED]
-- [[uint8_t_4]] - `references` [EXTRACTED]
-- [[unknown_4]] - `defines` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
+- [[unknown_5]] - `defines` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

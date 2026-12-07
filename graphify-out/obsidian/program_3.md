@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 34"
-location: "L120"
+community: "Community 44"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_44
 ---
 
 # program
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:120](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:120)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:59)
 
 ```cpp
-  std::shared_ptr<const fg::compile::Program> program;
+  // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
+  std::shared_ptr<const compile::Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_44

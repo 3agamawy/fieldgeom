@@ -1,0 +1,36 @@
+---
+source_file: "src/brep/bricks_build.cpp"
+type: "code"
+community: "Community 89"
+location: "L242"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_89
+---
+
+# flat()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:242](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:242)
+
+```cpp
+brick::P<double> flat(const Vec3& v) { return {v.x, v.y, v.z}; }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-link()_1]] - `calls` [EXTRACTED]
+- [[dot-use()]] - `calls` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[Point]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[brick_tables()]] - `calls` [EXTRACTED]
+- [[bricks_build.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_89

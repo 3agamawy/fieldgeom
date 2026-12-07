@@ -1,0 +1,33 @@
+---
+source_file: "src/gpu/brick_engine.cu"
+type: "code"
+community: "Community 190"
+location: "L28"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_190
+---
+
+# step()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:28)
+
+```text
+template <class F>
+__global__ void step(F f, unsigned n) {
+  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+  if (i < n) {
+    f(i);
+  }
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_190

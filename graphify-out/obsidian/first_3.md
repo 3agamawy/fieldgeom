@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 223"
-location: "L27"
+community: "Community 170"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_170
 ---
 
 # first
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:27)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:83)
 
-```text
-  cudaError_t first = cudaSuccess;
+```cpp
+  double x, y, z;       // the centre
+  std::uint32_t first;  // where its list starts, in words
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Check]] - `defines` [EXTRACTED]
+- [[Cell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_170

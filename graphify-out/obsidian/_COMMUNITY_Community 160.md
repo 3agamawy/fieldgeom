@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 10
 ---
 
 # Community 160
 
-**Members:** 15 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[Model_7]] - code
-- [[curve_1]] - code - tests/spline_test.cpp
-- [[edge_2]] - code - tests/spline_test.cpp
-- [[frame_1]] - code - include/fieldgeom/brep/model.h
-- [[kind_8]] - code - include/fieldgeom/brep/model.h
-- [[model_8]] - code - tests/spline_test.cpp
-- [[one_edge()]] - code - tests/spline_test.cpp
-- [[one_spline_edge()]] - code - tests/spline_test.cpp
-- [[parameter_of()]] - code - src/brep/check.cpp
-- [[params_1]] - code - include/fieldgeom/brep/model.h
-- [[point_at()_1]] - code - src/brep/check.cpp
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
+- [[FaceSum]] - code - include/fieldgeom/brep/brick_tree.h
+- [[limit]] - code - include/fieldgeom/brep/brick_tree.h
+- [[lower]] - code - include/fieldgeom/brep/brick_tree.h
+- [[lowest_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[ok]] - code - include/fieldgeom/brep/brick_tree.h
+- [[own]] - code - include/fieldgeom/brep/brick_tree.h
+- [[q]] - code - include/fieldgeom/brep/brick_tree.h
+- [[told]] - code - include/fieldgeom/brep/brick_tree.h
+- [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[wide]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,21 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Expected Part Data]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 18, connects to 7 communities
-- [[Found]] - degree 8, connects to 3 communities
-- [[one_edge()]] - degree 5, connects to 2 communities
-- [[one_spline_edge()]] - degree 5, connects to 2 communities
-- [[parameter_of()]] - degree 3, connects to 2 communities
+- [[FaceSum]] - degree 13, connects to 4 communities

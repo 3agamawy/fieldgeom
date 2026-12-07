@@ -1,12 +1,11 @@
 ---
-source_file: "bench/speed_check.cpp"
-type: "code"
-community: "Community 162"
-location: "L184"
+source_file: ""
+type: "concept"
+community: "Community 40"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_40
 ---
 
 # check
@@ -14,14 +13,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:184](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:184)
-
-```cpp
-  std::size_t check = 1'000'000;
-```
+`<check>`, a header or library from outside this repository, included by the files in the connections below.
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[brepcheck.cpp]] - `imports` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[kernel_test.cpp]] - `imports` [EXTRACTED]
+- [[tessellate.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/concept #graphify/EXTRACTED #community/Community_40

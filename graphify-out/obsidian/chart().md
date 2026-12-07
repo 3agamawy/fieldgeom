@@ -47,7 +47,7 @@ inline bool chart(const brep::Surface& s, Vec3 p, double& u, double& v) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_11]] - `references` [EXTRACTED]
+- [[Surface_12]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]

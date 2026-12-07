@@ -35,6 +35,6 @@ std::shared_ptr<const Program> build(const Graph& g, NodeId root) {
 - [[TEST()_13]] - `calls` [EXTRACTED]
 - [[compile()]] - `calls` [INFERRED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

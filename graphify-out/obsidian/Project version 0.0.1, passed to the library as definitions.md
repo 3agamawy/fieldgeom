@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 135"
+community: "Community 82"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_135
+  - community/Community_82
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -48,4 +48,4 @@ fg_add_gpu(fieldgeom)
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_135
+#graphify/concept #graphify/INFERRED #community/Community_82

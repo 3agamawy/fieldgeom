@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 87"
+type: "code"
+community: "Community 21"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_21
 ---
 
 # array
@@ -17,14 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[brepmodel.h]] - `imports` [EXTRACTED]
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[mesh_test.cpp]] - `imports` [EXTRACTED]
-- [[primitive.h]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[schema.h]] - `imports` [EXTRACTED]
-- [[sha256.h]] - `imports` [EXTRACTED]
-- [[shape.cpp]] - `imports` [EXTRACTED]
-- [[surface.cpp]] - `imports` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Surface]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_21

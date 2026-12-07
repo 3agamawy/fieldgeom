@@ -68,7 +68,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:276](vscode://file/C:/Users/3agam
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Node_7]] - `references` [EXTRACTED]
-- [[Params_2]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[number()_3]] - `calls` [EXTRACTED]
 - [[sizes_of()]] - `calls` [EXTRACTED]

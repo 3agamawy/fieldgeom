@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 97"
-location: "L176"
+community: "Community 76"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_76
 ---
 
 # solids
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:176)
+in [[report.h]] · [include/fieldgeom/io/report.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:29)
 
 ```cpp
-  std::vector<Solid> solids;
+  std::vector<std::vector<brep::Extent>> solids;  // [part][solid], in the part's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_76

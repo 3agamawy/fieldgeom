@@ -38,7 +38,7 @@ IVec3 aim(const Interval& x, const Interval& y, const Interval& z) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
-- [[foot()]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

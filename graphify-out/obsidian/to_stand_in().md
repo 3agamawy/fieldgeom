@@ -40,9 +40,9 @@ double to_stand_in(const fg::brep::ShortArc& arc, const Vec3& p) {
 - [[TEST()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[cross()_3]] - `calls` [INFERRED]
-- [[dot()_3]] - `calls` [INFERRED]
-- [[norm()_3]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[to_segment()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

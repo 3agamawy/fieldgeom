@@ -1,0 +1,135 @@
+---
+source_file: "src/brep/bricks_build.cpp"
+type: "code"
+community: "Community 41"
+location: "L601"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_41
+---
+
+# OnThreads
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:601](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:601)
+
+```cpp
+// Runs the steps of brick_tree.h on the processor's threads.
+class OnThreads {
+ public:
+  template <class T>
+  class Array {
+   public:
+    explicit Array(OnThreads&) {}
+    T* data() { return v_.data(); }
+    const T* data() const { return v_.data(); }
+    T* resize(std::size_t n) { return grow(n); }
+    T* grow(std::size_t n) {
+      if (n > v_.size()) {
+        v_.resize(n);
+      }
+      return v_.data();
+    }
+    std::vector<T>& all() { return v_; }
+
+   private:
+    std::vector<T> v_;
+  };
+
+  explicit OnThreads(unsigned threads) {
+    for (unsigned i = 1; i < threads; ++i) {
+      pool_.emplace_back([this] { wait_for_work(); });
+    }
+  }
+  OnThreads(const OnThreads&) = delete;
+  OnThreads& operator=(const OnThreads&) = delete;
+  ~OnThreads() {
+    {
+      const std::lock_guard lock(mutex_);
+      stop_ = true;
+    }
+    start_.notify_all();
+    for (std::thread& t : pool_) {
+      t.join();
+    }
+  }
+
+  template <class F>
+  void operator()(std::uint32_t n, const F& f) {
+    const std::uint32_t grain =
+        std::max<std::uint32_t>(1, n / (16 * static_cast<std::uint32_t>(pool_.size() + 1)));
+    std::atomic<std::uint64_t> next{0};
+    const auto work = [&] {
+      for (std::uint64_t at = next.fetch_add(grain); at < n; at = next.fetch_add(grain)) {
+        for (std::uint64_t i = at; i < std::min<std::uint64_t>(n, at + grain); ++i) {
+          f(static_cast<std::uint32_t>(i));
+        }
+      }
+    };
+    if (pool_.empty() || n < 2) {
+      work();
+      return;
+    }
+    const std::function<void()> job = work;
+    {
+      const std::lock_guard lock(mutex_);
+      job_ = &job;
+      busy_ = pool_.size();
+      ++round_;
+    }
+    start_.notify_all();
+    work();
+    std::unique_lock lock(mutex_);
+    done_.wait(lock, [&] { return busy_ == 0; });
+  }
+
+  template <class T>
+  T read(const T* at) const {
+    return *at;
+  }
+  template <class T>
+  std::vector<T> copy(const T* at, std::size_t n) const {
+    return std::vector<T>(at, at + n);
+  }
+  template <class T>
+  const T* put(Array<T>& to, const std::vector<T>& from) const {
+    to.all() = from;
+```
+*… 35 more lines: [src/brep/bricks_build.cpp:600-714](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:600)*
+<!-- context:end -->
+
+## Connections
+- [[dot-Array()_1]] - `references` [EXTRACTED]
+- [[dot-OnThreads()]] - `method` [EXTRACTED]
+- [[dot-copy()_1]] - `method` [EXTRACTED]
+- [[dot-fail()_3]] - `method` [EXTRACTED]
+- [[dot-ok()]] - `method` [EXTRACTED]
+- [[dot-operator=()]] - `method` [EXTRACTED]
+- [[dot-put()]] - `method` [EXTRACTED]
+- [[dot-read()]] - `method` [EXTRACTED]
+- [[dot-wait_for_work()]] - `method` [EXTRACTED]
+- [[dot-~OnThreads()]] - `method` [EXTRACTED]
+- [[Array_1]] - `contains` [EXTRACTED]
+- [[bricks_build.cpp]] - `contains` [EXTRACTED]
+- [[busy_]] - `defines` [EXTRACTED]
+- [[condition_variable]] - `references` [EXTRACTED]
+- [[done_]] - `defines` [EXTRACTED]
+- [[function]] - `references` [EXTRACTED]
+- [[job_]] - `defines` [EXTRACTED]
+- [[mutex]] - `references` [EXTRACTED]
+- [[mutex_]] - `defines` [EXTRACTED]
+- [[pool_]] - `defines` [EXTRACTED]
+- [[round_]] - `defines` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
+- [[start_]] - `defines` [EXTRACTED]
+- [[stop_]] - `defines` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
+- [[thread]] - `references` [EXTRACTED]
+- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
+- [[why_]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -18,8 +18,8 @@ Where its members come from:
 - [[dot-interpret_header()]] - code - src/step/part21.cpp
 - [[dot-link()]] - code - src/step/part21.cpp
 - [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-operator()()_3]] - code - src/step/part21.cpp
 - [[dot-operator()()_4]] - code - src/step/part21.cpp
-- [[dot-operator()()_5]] - code - src/step/part21.cpp
 - [[dot-string_param()]] - code - src/step/part21.cpp
 - [[Header_1]] - code - src/step/part21.cpp
 - [[Mode]] - code - src/step/part21.cpp
@@ -62,14 +62,13 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Exchange-File Records]]
 - 2 edges to [[_COMMUNITY_Community 179]]
 - 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[Parser_1]] - degree 74, connects to 8 communities
+- [[Parser_1]] - degree 74, connects to 7 communities
 - [[dot-Parser()_1]] - degree 6, connects to 4 communities
 - [[dot-list_param()]] - degree 7, connects to 3 communities
 - [[ParseLimits]] - degree 6, connects to 3 communities

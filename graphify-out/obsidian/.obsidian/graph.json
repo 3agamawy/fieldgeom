@@ -64,20 +64,6 @@
       }
     },
     {
-      "query": "tag:#community/Expected_Part_Data",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
-      }
-    },
-    {
-      "query": "tag:#community/File_Header",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/Expected_Geometry_Data",
       "color": {
         "a": 1,

@@ -49,7 +49,7 @@ Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
 - [[Path]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[for_edges()]] - `calls` [INFERRED]
 - [[in_plane()]] - `calls` [EXTRACTED]
 - [[in_ruled()]] - `calls` [EXTRACTED]

@@ -53,14 +53,13 @@ SORT file.name ASC
 - 76 edges to [[_COMMUNITY_Community 152]]
 - 21 edges to [[_COMMUNITY_Community 0]]
 - 5 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 8 communities
+- [[part21.cpp]] - degree 52, connects to 7 communities
 - [[dot-parse_param()]] - degree 24, connects to 2 communities
 - [[dot-read_keyword()]] - degree 15, connects to 2 communities
 - [[dot-parse_enum()]] - degree 14, connects to 2 communities

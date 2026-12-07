@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[ExchangeFileLayer]] - code
 - [[RealFiles]] - code
-- [[TEST()_6]] - code - tests/real_files_test.cpp
+- [[TEST()_7]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
 - [[path_5]] - code
@@ -33,12 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 10, connects to 4 communities
+- [[TEST()_7]] - degree 10, connects to 3 communities
 - [[sample_files()]] - degree 5, connects to 1 community
 - [[top_folder()]] - degree 5, connects to 1 community

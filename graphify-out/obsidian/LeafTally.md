@@ -28,10 +28,10 @@ struct LeafTally {
 - [[dot-sampled_leaf()]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
-- [[faces_5]] - `defines` [EXTRACTED]
+- [[faces_6]] - `defines` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
 - [[sampled]] - `defines` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

@@ -30,6 +30,6 @@ T number_at(const std::vector<unsigned char>& bytes, std::size_t index) {
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_8]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

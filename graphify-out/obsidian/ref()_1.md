@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 91"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_91
 ---
 
 # ref()
@@ -27,6 +27,6 @@ std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); 
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_91

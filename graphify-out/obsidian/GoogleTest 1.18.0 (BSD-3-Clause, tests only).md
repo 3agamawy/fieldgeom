@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | T2 | **MSVC is the primary compiler, clang-cl the second** | Both are installed. Two front ends catch non-portable code and differing warnings early. No GCC is installed (see `ENVIRONMENT.md`) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:42)
+Open in VS Code: [docs/DECISIONS.md:47](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:47)
 <!-- context:end -->
 
 ## Connections

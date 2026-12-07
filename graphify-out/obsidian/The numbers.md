@@ -30,6 +30,8 @@ tags:
 >
 > "Bricks on the CPU" is without the points that go back. The last column counts them on both sides.
 >
+> The build times below are those of step 4. Step 5 replaced the builder (`STEP5.md`).
+>
 > | Part | Build | Memory | Back to the reference | Largest stated error | Gaps in the file |
 > |---|---|---|---|---|---|
 > | `nist_ctc_04_asme1_rd` | 9.9 s | 334 MB | 0.009% / 0.012% | 6.5e-4 mm | 2.9e-4 mm |

@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 104"
-location: "L59"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:59)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:56)
 
 ```cpp
 // One short piece of an edge that is no line and no circle.
@@ -31,8 +31,7 @@ struct Link {
 
 ## Connections
 - [[dot-link()_1]] - `references` [EXTRACTED]
-- [[dot-out_of_reach()]] - `references` [EXTRACTED]
-- [[Shared]] - `references` [EXTRACTED]
+- [[Filler]] - `references` [EXTRACTED]
 - [[ShortArc]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[arc_2]] - `defines` [EXTRACTED]

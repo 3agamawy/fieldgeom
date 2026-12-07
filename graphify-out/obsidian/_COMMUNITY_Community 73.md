@@ -17,9 +17,9 @@ Where its members come from:
 - [[Instr]] - code - include/fieldgeom/compile/program.h
 - [[Leaf_4]] - code - include/fieldgeom/compile/program.h
 - [[LeafSample]] - code - include/fieldgeom/compile/program.h
-- [[Max_1]] - code - include/fieldgeom/compile/program.h
+- [[Max_2]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_1]] - code - include/fieldgeom/compile/program.h
+- [[Min_2]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
@@ -28,17 +28,17 @@ Where its members come from:
 - [[b_4]] - code - include/fieldgeom/compile/program.h
 - [[c_6]] - code - include/fieldgeom/compile/program.h
 - [[closest_4]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
-- [[face_21]] - code - include/fieldgeom/compile/program.h
+- [[codes()_2]] - code - tests/compile_test.cpp
+- [[face_22]] - code - include/fieldgeom/compile/program.h
 - [[gradient_4]] - code - include/fieldgeom/compile/program.h
 - [[has_closest_2]] - code - include/fieldgeom/compile/program.h
 - [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[op_1]] - code - include/fieldgeom/compile/program.h
 - [[ops()]] - code - tests/compile_test.cpp
-- [[string_61]] - code
-- [[uint32_t_43]] - code
+- [[string_57]] - code
+- [[uint32_t_42]] - code
 - [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_10]] - code - include/fieldgeom/compile/program.h
+- [[value_9]] - code - include/fieldgeom/compile/program.h
 - [[vector_65]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -49,20 +49,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_File Header]]
-- 3 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 51]]
 - 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
 - [[LeafSample]] - degree 14, connects to 6 communities
 - [[Instr]] - degree 9, connects to 3 communities
-- [[codes()_1]] - degree 5, connects to 3 communities
+- [[codes()_2]] - degree 5, connects to 3 communities
 - [[ops()]] - degree 5, connects to 3 communities
 - [[Op]] - degree 11, connects to 2 communities

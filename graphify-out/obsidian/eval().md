@@ -41,11 +41,11 @@ Sample eval(Shape s, const Params& k, const IVec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_2]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
 - [[Sample_8]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
-- [[foot()_1]] - `calls` [EXTRACTED]
+- [[foot()_2]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

@@ -28,7 +28,7 @@ struct CoEdge {
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[edge_3]] - `defines` [EXTRACTED]
+- [[edge_2]] - `defines` [EXTRACTED]
 - [[reversed_1]] - `defines` [EXTRACTED]
 - [[uint32_t_24]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]

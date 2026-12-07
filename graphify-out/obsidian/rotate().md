@@ -5,7 +5,7 @@ community: "Community 154"
 location: "L53"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_154
 ---
 
@@ -23,10 +23,6 @@ constexpr Vec3 rotate(const Frame3& f, Vec3 v) { return v.x * f.x + v.y * f.y + 
 <!-- context:end -->
 
 ## Connections
-- [[dot-axis()]] - `calls` [INFERRED]
-- [[dot-beats()]] - `calls` [INFERRED]
-- [[dot-beats_ring()]] - `calls` [INFERRED]
-- [[dot-feet_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [INFERRED]
@@ -35,4 +31,4 @@ constexpr Vec3 rotate(const Frame3& f, Vec3 v) { return v.x * f.x + v.y * f.y + 
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_154

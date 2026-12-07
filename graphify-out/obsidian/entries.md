@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 104"
-location: "L25"
+community: "Community 135"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_135
 ---
 
 # entries
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:25)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:29)
 
 ```cpp
   // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
@@ -27,4 +27,4 @@ in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:25](vscode://file/C:/Users/3
 ## Connections
 - [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_135

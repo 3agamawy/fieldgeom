@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 149"
+community: "Community 148"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_148
 ---
 
 # base64()
@@ -37,9 +37,9 @@ std::string base64(const std::vector<unsigned char>& bytes) {
 <!-- context:end -->
 
 ## Connections
-- [[string_15]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_148

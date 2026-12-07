@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_2]] - code - include/fieldgeom/brep/kernel.h
-- [[point_2]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_3]] - code
+- [[distance_4]] - code - include/fieldgeom/brep/kernel.h
+- [[point_4]] - code - include/fieldgeom/brep/kernel.h
+- [[uint8_t_4]] - code
 - [[where]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)

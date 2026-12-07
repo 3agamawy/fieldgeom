@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 184"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_184
 ---
 
 # bricks_of()
@@ -38,6 +38,6 @@ std::shared_ptr<const Bricks> bricks_of(const char* file) {
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
+- [[shared_ptr_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_184

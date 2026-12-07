@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 195"
+community: "Community 154"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_154
 ---
 
 # Seen
@@ -30,11 +30,11 @@ struct Seen {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[distance_4]] - `defines` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
-- [[normal_2]] - `defines` [EXTRACTED]
-- [[point_3]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
+- [[point_2]] - `defines` [EXTRACTED]
 - [[radius]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_154

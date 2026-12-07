@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 136"
-location: "L79"
+community: "Community 107"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_107
 ---
 
 # time_stamp
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:79)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:103)
 
 ```cpp
   std::string time_stamp;
@@ -22,6 +22,6 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:79](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[Header]] - `defines` [EXTRACTED]
+- [[FileInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_107

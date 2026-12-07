@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 120"
-location: "L949"
+community: "Community 170"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_170
 ---
 
 # words
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:949](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:949)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:118)
 
 ```cpp
-  std::vector<float> words;
+  const float* words;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Task]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_170

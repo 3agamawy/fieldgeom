@@ -27,7 +27,7 @@ tags:
 - [[Param]] - `references` [EXTRACTED]
 - [[edited()]] - `calls` [INFERRED]
 - [[span_3]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `calls` [INFERRED]
+- [[to_json()]] - `calls` [INFERRED]
 - [[write_json()_1]] - `calls` [INFERRED]
 - [[write_text()_1]] - `calls` [INFERRED]
 

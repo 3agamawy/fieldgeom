@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 32"
-location: "L978"
+community: "Community 89"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_89
 ---
 
 # .add()
@@ -14,24 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:978](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:978)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:290)
 
-```python
-    def add(self, text):
-        self.items.append([self.next, text])
-        self.next += 1
-        return self.next - 1
+```cpp
+    void add(std::uint32_t vertex, const Vec3& x, const Vec3& normal, std::uint32_t name,
+             std::uint32_t by) {
+      std::vector<std::size_t>& here = at[vertex];
+      auto same = std::find_if(here.begin(), here.end(),
+                               [&](std::size_t i) { return norm(all[i].x - x) < brick::kSame; });
+      if (same == here.end()) {
+        here.push_back(all.size());
+        all.push_back({x, normal, name, {}});
+        same = here.end() - 1;
+      }
+      if (by != kNoIndex) {
+        all[*same].by.push_back(by);
+      }
+    }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `calls` [EXTRACTED]
-- [[dot-context()]] - `calls` [EXTRACTED]
-- [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [EXTRACTED]
-- [[dot-product()]] - `calls` [EXTRACTED]
-- [[dot-reserve()]] - `calls` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
+- [[Points]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_89

@@ -30,7 +30,6 @@ Where its members come from:
 - [[NonStandardFormsAreAcceptedAndCounted]] - code
 - [[NotAStepFile]] - code
 - [[Numbers]] - code
-- [[Parsed]] - code - tests/part21_test.cpp
 - [[Part21]] - code
 - [[ProgressIsReportedAndCancellationStopsTheWork]] - code
 - [[ReferencesForwardBackwardAndUndefined]] - code
@@ -43,9 +42,10 @@ Where its members come from:
 - [[TheEffectNamesTheLinesThatWereSkipped]] - code
 - [[TruncatedFiles]] - code
 - [[UserDefinedKeyword]] - code
-- [[diags_1]] - code - tests/part21_test.cpp
-- [[file_3]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
+- [[all_messages()]] - code - tests/part21_test.cpp
+- [[dump()_1]] - code - tests/part21_test.cpp
+- [[many_instances()]] - code - tests/part21_test.cpp
+- [[string_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,15 +55,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Exchange-File Records]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[TEST()_18]] - degree 36, connects to 2 communities
-- [[parse()]] - degree 4, connects to 2 communities
+- [[TEST()_18]] - degree 36, connects to 4 communities
+- [[all_messages()]] - degree 5, connects to 3 communities
+- [[string_51]] - degree 6, connects to 2 communities
+- [[dump()_1]] - degree 4, connects to 2 communities
 - [[Numbers]] - degree 3, connects to 2 communities

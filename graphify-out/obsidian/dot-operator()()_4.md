@@ -2,7 +2,7 @@
 source_file: "src/step/part21.cpp"
 type: "code"
 community: "Community 0"
-location: "L38"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,18 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:38)
+in [[part21.cpp]] · [src/step/part21.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:44)
 
 ```cpp
-  std::size_t operator()(std::string_view s) const noexcept {
-    return std::hash<std::string_view>{}(s);
-  }
+  bool operator()(std::string_view a, std::string_view b) const noexcept { return a == b; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NameHash]] - `method` [EXTRACTED]
-- [[size_t]] - `references` [EXTRACTED]
+- [[NameEq]] - `method` [EXTRACTED]
 - [[string_view_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

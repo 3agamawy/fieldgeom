@@ -36,7 +36,7 @@ class ImporterRegistry {
 - [[dot-find()]] - `method` [EXTRACTED]
 - [[dot-importers()]] - `references` [EXTRACTED]
 - [[dot-list()]] - `method` [EXTRACTED]
-- [[dot-read()_1]] - `references` [EXTRACTED]
+- [[dot-read()_2]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `references` [INFERRED]
 - [[Importer]] - `references` [EXTRACTED]
@@ -47,6 +47,6 @@ class ImporterRegistry {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[importers_]] - `defines` [EXTRACTED]
 - [[unique_ptr_10]] - `references` [EXTRACTED]
-- [[vector_74]] - `references` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

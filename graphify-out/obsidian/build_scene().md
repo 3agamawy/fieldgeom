@@ -33,6 +33,6 @@ std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& jo
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Scene_12]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_179

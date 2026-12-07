@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 202"
+community: "Community 162"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_162
 ---
 
 # BrickEngine
@@ -19,24 +19,34 @@ tags:
 ```cpp
 class BrickEngine {
  public:
+  // Takes over bricks that the processor has built.
   static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why);
+  // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
+  static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
+                                            std::string& why);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
+  // The bricks, back from the card. Bricks::set is left alone.
+  virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-copy()]] - `method` [EXTRACTED]
 - [[dot-create()_1]] - `method` [EXTRACTED]
 - [[dot-device()]] - `method` [EXTRACTED]
 - [[dot-evaluate()_1]] - `method` [EXTRACTED]
 - [[dot-~BrickEngine()]] - `method` [EXTRACTED]
+- [[BrickEnginebuild()_1]] - `method` [EXTRACTED]
+- [[BrickEnginebuild()]] - `method` [EXTRACTED]
 - [[BrickEnginecreate()]] - `method` [EXTRACTED]
 - [[BrickEnginecreate()_1]] - `method` [EXTRACTED]
 - [[Engine]] - `inherits` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_162

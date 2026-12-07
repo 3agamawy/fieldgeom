@@ -822,7 +822,7 @@ Opening comment:
 - [[codes()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[dump()]] - `contains` [EXTRACTED]
+- [[dump()_1]] - `contains` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[first()]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
@@ -831,9 +831,9 @@ Opening comment:
 - [[many_instances()]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

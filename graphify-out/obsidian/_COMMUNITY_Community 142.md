@@ -24,7 +24,7 @@ Where its members come from:
 - [[importer.cpp]] - code - src/io/importer.cpp
 - [[measure()]] - code - src/io/report.cpp
 - [[to_string()_2]] - code - src/io/importer.cpp
-- [[uint64_t_11]] - code
+- [[uint64_t_10]] - code
 - [[visit()]] - code - src/io/importer.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -36,12 +36,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
 - [[visit()]] - degree 7, connects to 3 communities

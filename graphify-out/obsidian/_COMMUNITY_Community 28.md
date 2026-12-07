@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 44
 ---
 
 # Community 28
 
-**Members:** 54 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,60 +14,50 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - concept - docs/OPEN_QUESTIONS.md
-- [[A2 which CAD systems and STEP exporters do the customers use]] - concept - docs/OPEN_QUESTIONS.md
-- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
-- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
-- [[B4 pass criteria for P3 to P6 go on without waiting while they stay within the test plan]] - concept - docs/OPEN_QUESTIONS.md
-- [[C1 where does the GPU run for customers Four options workstation, hosted, on-site server, WebGPU]] - concept - docs/OPEN_QUESTIONS.md
-- [[C3 the NanoVDB licence is Apache 2.0; nothing is built on it]] - concept - docs/OPEN_QUESTIONS.md
-- [[C5 matching faces between two exports of the same part]] - concept - docs/OPEN_QUESTIONS.md
-- [[Consumer cards run float64 at 132 to 164 speed; the H200 runs it at half speed and could run the float64 reference directly]] - rationale - docs/interactives/w09-gpu-generations.html
-- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
+- [[Added after the second pass]] - concept - docs/refs/READING_LIST.md
+- [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
+- [[An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it]] - rationale - docs/ARCHITECTURE.md
+- [[Barbier et al. 2025 Lipschitz Pruning of primitive-based SDFs]] - paper - docs/refs/READING_LIST.md
+- [[Brief section 4, claim by claim confirmed, confirmed in part, or narrowed]] - concept - docs/refs/READING_LIST.md
+- [[Bálint, Valasek, Gergó 2019 Operations on Signed Distance Functions]] - paper - docs/refs/READING_LIST.md
+- [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - concept - docs/ARCHITECTURE.md
 - [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - concept - docs/OPEN_QUESTIONS.md
 - [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
-- [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
-- [[Deliberately left open (section 16)]] - concept - docs/ARCHITECTURE.md
-- [[Drawing generation views from patch-id changes, sections as 2D fields, dimensions attached by PatchId]] - concept - docs/ARCHITECTURE.md
-- [[Equal accuracy needs a definition before the voxel baseline is built]] - concept - docs/refs/READING_LIST.md
-- [[F15 the test on real files prints one line per folder under samples, never a line per file]] - rationale - docs/DECISIONS.md
-- [[GATE 1 stop after P6 for the review of Phase 1]] - concept - docs/PROJECT_BRIEF.md
+- [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
+- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
+- [[Hart 1996 Sphere Tracing]] - paper - docs/refs/READING_LIST.md
 - [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P3 nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Hook P6 the census of real files and the data to match faces between two exports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
+- [[Kabaldin, Shatagin 2020 AI and cyberphysical machining systems]] - paper - docs/refs/READING_LIST.md
 - [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
-- [[Large models one mesh per part, coarse first and refined as jobs, binary transfer by content hash]] - concept - docs/ARCHITECTURE.md
-- [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
+- [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
 - [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
+- [[Mass properties as enclosures computed from ranges]] - concept - docs/ARCHITECTURE.md
+- [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - concept - docs/ARCHITECTURE.md
+- [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - rationale - docs/DECISIONS.md
+- [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not adopted for values replacing far-away parts of the tree by a constant]] - rationale - docs/ARCHITECTURE.md
 - [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
-- [[Outline of the checks for P3 to P6 (not criteria yet)]] - concept - docs/specs/TEST_PLAN.md
-- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
-- [[P6 hardening on real files]] - concept - docs/PROJECT_BRIEF.md
-- [[Platform a web application; the service runs locally in Phase 1]] - rationale - docs/PROJECT_BRIEF.md
-- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
-- [[Question for the user parametric feature history, API-first, or both]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - rationale - docs/DECISIONS.md
-- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
-- [[The web application (section 13)]] - concept - docs/ARCHITECTURE.md
-- [[U11 the three thesis-check definitions are settled before gate G1]] - rationale - docs/DECISIONS.md
+- [[Not obtained yet four documents]] - concept - research/references/README.md
+- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
+- [[Ranges (section 6.3) the leaf's own range intersected with the centre value plus or minus the rate bound]] - concept - docs/ARCHITECTURE.md
+- [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
+- [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
+- [[Repository layout]] - concept - README.md
+- [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - concept - docs/refs/MISSING.md
+- [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - paper - docs/refs/READING_LIST.md
+- [[Second pass (brief version 2) what was asked and what was done]] - concept - docs/refs/READING_LIST.md
+- [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
+- [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
-- [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
-- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
-- [[U17 the view index calls a file without a solid no solid, not failed]] - rationale - docs/DECISIONS.md
-- [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - rationale - docs/DECISIONS.md
-- [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
-- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
-- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
-- [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
-- [[U9 the platform is a web application]] - rationale - docs/DECISIONS.md
-- [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - concept - docs/ARCHITECTURE.md
-- [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - concept - docs/ARCHITECTURE.md
-- [[Where the GPU runs for customers is not decided]] - concept - docs/PROJECT_BRIEF.md
-- [[docsOPEN_QUESTIONS]] - document - docs/OPEN_QUESTIONS.md
+- [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
 - [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
+- [[referencesREADME]] - document - research/references/README.md
+- [[refsMISSING]] - paper - docs/refs/MISSING.md
+- [[refsREADING_LIST]] - document - docs/refs/READING_LIST.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,27 +67,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 106]]
+- 39 edges to [[_COMMUNITY_Community 2]]
 - 11 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 26]]
-- 10 edges to [[_COMMUNITY_Community 96]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 2 edges to [[_COMMUNITY_Community 43]]
+- 8 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 43]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 216]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[docsOPEN_QUESTIONS]] - degree 19, connects to 8 communities
-- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 6 communities
-- [[P6 hardening on real files]] - degree 11, connects to 5 communities
-- [[Outline of the checks for P3 to P6 (not criteria yet)]] - degree 6, connects to 4 communities
-- [[M7 CAD modeling layer]] - degree 19, connects to 3 communities
+- [[Repository layout]] - degree 6, connects to 5 communities
+- [[M7 CAD modeling layer]] - degree 19, connects to 4 communities
+- [[refsREADING_LIST]] - degree 14, connects to 3 communities
+- [[Barbier et al. 2025 Lipschitz Pruning of primitive-based SDFs]] - degree 11, connects to 3 communities
+- [[Hart 1996 Sphere Tracing]] - degree 8, connects to 3 communities

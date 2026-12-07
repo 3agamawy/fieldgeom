@@ -19,7 +19,7 @@ Where its members come from:
 - [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
 - [[Report]] - code - apps/fg/features.cpp
 - [[Scene_15]] - code
-- [[Shape_10]] - code
+- [[Shape_13]] - code
 - [[Status_8]] - code
 - [[count_of()]] - code - apps/fg/features.cpp
 - [[counted]] - code - apps/fg/features.cpp
@@ -34,13 +34,13 @@ Where its members come from:
 - [[label()]] - code - apps/fg/features.cpp
 - [[node_text()_1]] - code - apps/fg/features.cpp
 - [[references]] - code - apps/fg/features.cpp
-- [[size_t_21]] - code
+- [[size_t_18]] - code
 - [[spaced()]] - code - apps/fg/features.cpp
 - [[states]] - code - apps/fg/features.cpp
-- [[string_53]] - code
-- [[string_view_27]] - code
+- [[string_46]] - code
+- [[string_view_25]] - code
 - [[text_of()_3]] - code - apps/fg/features.cpp
-- [[vector_54]] - code
+- [[vector_53]] - code
 - [[write_json()_1]] - code - apps/fg/features.cpp
 - [[write_text()_1]] - code - apps/fg/features.cpp
 
@@ -53,26 +53,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[features.cpp]] - degree 28, connects to 6 communities
+- [[features.cpp]] - degree 28, connects to 7 communities
 - [[dot-params()]] - degree 7, connects to 4 communities
 - [[features()]] - degree 9, connects to 3 communities
 - [[write_text()_1]] - degree 15, connects to 2 communities

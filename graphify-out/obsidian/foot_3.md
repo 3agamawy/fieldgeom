@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 120"
-location: "L1118"
+community: "Community 17"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_17
 ---
 
 # foot
@@ -14,16 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:1118](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:1118)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:35)
 
 ```cpp
-    Foot foot;
+  std::uint32_t face = 0;  // index into Data::faces
+  double reach = 0.0;      // a lower bound of the distance to the face's box
+  Foot foot;               // the nearest point of the whole surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-narrow()]] - `calls` [EXTRACTED]
-- [[Seen_2]] - `defines` [EXTRACTED]
+- [[FaceSetin_trim()]] - `calls` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
+- [[by_rays()]] - `calls` [EXTRACTED]
+- [[hit_face()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 89"
-location: "L49"
+community: "Community 11"
+location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_11
 ---
 
 # distance_error()
@@ -14,21 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:49)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:544](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:544)
 
 ```cpp
-double distance_error(double H, double D, double radii) {
-  return kU * (70.0 * H + 12.0 * (D + radii));
+FG_HD double distance_error(double H, double D, double radii) {
+  return kUnit * (70.0 * H + 12.0 * (D + radii));
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-edge_entry()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[dot-visit()]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
+- [[dot-decide()]] - `calls` [INFERRED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[entry()]] - `calls` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_11

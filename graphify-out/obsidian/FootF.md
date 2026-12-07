@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 183"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_183
 ---
 
 # FootF
@@ -32,12 +32,12 @@ struct FootF {
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[n_3]] - `defines` [EXTRACTED]
-- [[off_1]] - `defines` [EXTRACTED]
-- [[s_2]] - `defines` [EXTRACTED]
+- [[n_4]] - `defines` [EXTRACTED]
+- [[off]] - `defines` [EXTRACTED]
+- [[s]] - `defines` [EXTRACTED]
 - [[sense_1]] - `defines` [EXTRACTED]
 - [[stretch_2]] - `defines` [EXTRACTED]
-- [[valid_2]] - `defines` [EXTRACTED]
+- [[valid]] - `defines` [EXTRACTED]
 - [[vote()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_183

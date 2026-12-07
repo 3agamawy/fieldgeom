@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 104"
-location: "L272"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:272)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:99)
 
 ```cpp
 std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
@@ -24,6 +24,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
     std::uint32_t use;
     int end;
     Vec3 left;
+    Vec3 way;  // along the edge, away from the corner
   };
   std::vector<End> ends;
   for (std::uint32_t i = 0; i < f.trim.size(); ++i) {
@@ -43,7 +44,8 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
         const double len = std::hypot(at.c, at.s);
         grows = unit((-e.st.a * at.s / len) * e.st.frame.x + (e.st.b * at.c / len) * e.st.frame.y);
       }
-      ends.push_back({end == 0 ? e.v0 : e.v1, i, end, left_of(f, f.trim[i].along, x, grows)});
+      ends.push_back({end == 0 ? e.v0 : e.v1, i, end, left_of(f, f.trim[i].along, x, grows),
+                      end == 0 ? grows : -grows});
     }
   }
   std::sort(ends.begin(), ends.end(), [](const End& a, const End& b) {
@@ -60,7 +62,9 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
     Vec3 sum;
     if (j - i == 2 && norm(ends[i].left) > 0.5 && norm(ends[i + 1].left) > 0.5) {
       sum = ends[i].left + ends[i + 1].left;
-      sum = norm(sum) > 1e-2 ? unit(sum) : Vec3{};
+      sum = norm(sum) > 1e-2 ? unit(sum)
+                             : cusp_side(d, f, d.vertices[ends[i].vertex].point,
+                                         unit(ends[i].way + ends[i + 1].way));
     }
     for (; i < j; ++i) {
       out[ends[i].use].left[ends[i].end] = sum;
@@ -72,17 +76,17 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[Corner]] - `references` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[build_bricks()]] - `calls` [EXTRACTED]
+- [[cusp_side()]] - `calls` [EXTRACTED]
 - [[grows_at()]] - `calls` [EXTRACTED]
 - [[left_of()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [INFERRED]
 - [[plain()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

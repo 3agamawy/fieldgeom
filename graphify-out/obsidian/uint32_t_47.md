@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 86"
+community: "Community 89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_89
 ---
 
 # uint32_t
@@ -17,14 +17,15 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `references` [EXTRACTED]
-- [[Cell]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
-- [[foot_of()]] - `references` [EXTRACTED]
-- [[loosened()]] - `references` [EXTRACTED]
-- [[nearby()]] - `references` [EXTRACTED]
-- [[size_of()]] - `references` [EXTRACTED]
-- [[size_of_face()]] - `references` [EXTRACTED]
-- [[vote()]] - `references` [EXTRACTED]
+- [[dot-add()_4]] - `references` [EXTRACTED]
+- [[dot-add()_5]] - `references` [EXTRACTED]
+- [[dot-box()]] - `references` [EXTRACTED]
+- [[dot-edge()_2]] - `references` [EXTRACTED]
+- [[dot-edge_entries()]] - `references` [EXTRACTED]
+- [[dot-operator=()]] - `references` [EXTRACTED]
+- [[dot-use()]] - `references` [EXTRACTED]
+- [[Filler]] - `references` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[Points]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_89

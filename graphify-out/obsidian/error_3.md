@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 89"
-location: "L445"
+community: "Community 93"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_93
 ---
 
 # error
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:445](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:445)
+in [[harness.cpp]] · [bench/harness.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:93)
 
 ```cpp
-  double error = 0.0;
+  std::string error;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Encoder]] - `defines` [EXTRACTED]
+- [[ParseOutcome]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_93

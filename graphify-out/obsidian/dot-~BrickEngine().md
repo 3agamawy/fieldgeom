@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 202"
-location: "L26"
+community: "Community 162"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_162
 ---
 
 # .~BrickEngine()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::~BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:26)
+`fg::gpu::BrickEngine::~BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:30)
 
 ```cpp
   virtual ~BrickEngine() = default;
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_162

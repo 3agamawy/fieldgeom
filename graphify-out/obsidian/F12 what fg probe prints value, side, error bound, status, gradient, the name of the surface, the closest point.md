@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F11 | **`closest_point` gives a point only where the witness check certifies it** | The search that finds it elsewhere is not built. A point that is not certified would be a guess | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:157](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:157)
+Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:162)
 <!-- context:end -->
 
 ## Connections

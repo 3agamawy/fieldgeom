@@ -32,8 +32,8 @@ struct XV3 {
 - [[is_zero()]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `references` [EXTRACTED]
-- [[x_1]] - `defines` [EXTRACTED]
-- [[y]] - `defines` [EXTRACTED]
-- [[z]] - `defines` [EXTRACTED]
+- [[x_3]] - `defines` [EXTRACTED]
+- [[y_2]] - `defines` [EXTRACTED]
+- [[z_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

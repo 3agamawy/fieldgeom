@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L737"
+location: "L468"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,92 +14,107 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:737](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:737)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:468](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:468)
 
 ```cpp
-  bool face(const FaceRef& ref, const Lists& lists, double H) {
-    const PFace& f = d_.faces[ref.face];
+  void face(const PFace& f) {
     const SurfaceGeom& g = f.g;
-    const double sense = d_.flip * f.sense;
-    const std::size_t at = words.size();
-    const Vec3 l = to_local(g.frame, c_);
-    double radii = 0.0;
-    std::uint32_t kind = brick::kPlane;
-    std::uint32_t flags = 0;
-    head(0, 0, 0, f.model_face);
-    put_word(0);
+    brick::FaceT<double> o{};
+    o.name = f.model_face;
+    o.sense = d_.flip * f.sense;
+    o.lo = flat(f.box.lo - mid_);
+    o.hi = flat(f.box.hi - mid_);
+    o.z = flat(g.frame.z);
+    o.r = g.r;
+    o.big = g.big;
+    // Along a plane or an axis the origin may lie anywhere. The nearest place keeps numbers small.
+    Vec3 at = g.frame.origin - mid_;
+    const double up = dot(at, g.frame.z);
     switch (g.kind) {
       case SurfaceKind::Plane:
-        put(sense * g.frame.z);
-        put(sense * l.z);
+        o.kind = brick::kPlane;
+        at = up * g.frame.z;
         break;
       case SurfaceKind::Cylinder:
-        kind = brick::kCylinder;
-        flags = axis(g.frame, g.r, c_, H, true, radii);
-        put(sense);
+        o.kind = brick::kCylinder;
+        at = at - up * g.frame.z;
         break;
       case SurfaceKind::Sphere:
-        kind = brick::kSphere;
-        flags = axis(g.frame, g.r, c_, H, false, radii);
-        put(sense);
+        o.kind = brick::kSphere;
         break;
-      case SurfaceKind::Cone: {
-        kind = brick::kCone;
-        const double rho = std::hypot(l.x, l.y);
-        const double c1 = 1.0 / std::sqrt(1.0 + g.k * g.k);
-        const double s1 = g.k * c1;
-        const double up = l.z + g.r / g.k;
-        const double along = rho * s1 + up * c1;
-        flags = axis(g.frame, rho, c_, H, true, radii);
-        put(sense);
-        put(rho * c1 - up * s1);
-        put(along);
-        put(c1);
-        put(s1);
-        if (along <= H * (1.0 + 1e-6)) {
-          apex(f, sense);
-        }
+      case SurfaceKind::Cone:
+        o.kind = brick::kCone;
+        o.c1 = 1.0 / std::sqrt(1.0 + g.k * g.k);
+        o.s1 = g.k * o.c1;
+        o.tip = g.r / g.k * o.c1;
         break;
-      }
       default:
-        kind = brick::kTorus;
-        flags = axis(g.frame, g.big, c_, H, true, radii);
-        put(sense);
-        put(l.z);
-        put(g.r);
-        radii += g.r;
+        o.kind = brick::kTorus;
         break;
     }
-    error = std::max(error, distance_error(H, D_, radii));
-    cost += kind == brick::kPlane ? 1 : 2;
-    std::uint32_t votes = 0;
-    if (!ref.in && !f.trim.empty()) {
-      const std::size_t from = words.size();
-      if (!boundary(f, s_.corners[ref.face], lists, H, radii, votes)) {
-        return false;
+    o.o = flat(at);
+    const std::vector<Corner> corners = corners_of(d_, f);
+    const auto first = static_cast<std::uint32_t>(t_.uses.size());
+    Points points;
+    for (std::uint32_t i = 0; i < f.trim.size(); ++i) {
+      const bool along = f.trim[i].along;
+      const std::uint32_t index = f.trim[i].edge;
+      const PEdge& e = d_.edges[index];
+      if (plain(e)) {
+        use(first_[index],
+            normal_of(e.st, [&](const Vec3& x) { return left_of(f, along, x, grows_at(e.st, x)); }),
+            0);
       }
-      const auto length = static_cast<std::uint32_t>(words.size() - from);
-      std::memcpy(&words[at + 2], &length, 4);
-      cost += (votes + 1) / 2;
+      // What the nearest point x' of a link says is what a point x of the edge says that lies
+      // within `off` of x' on the same part of the edge: the two ways into the face are within
+      // kTurn of each other, and the two points within `off`, which tauA holds. And x is at most
+      // 2 off farther from the foot than the nearest point of the whole boundary, so both tell the
+      // same side unless two pieces of the boundary pass that close to each other, and then the
+      // votes disagree and the point is redone.
+      for (std::uint32_t k = 0; k < chains_[index].size(); ++k) {
+        const Link& l = chains_[index][k];
+        Vec3 n;
+        if (l.arc.off < kInf) {
+          n = left_of(f, along, l.middle, l.way);
+          if (l.arc.radius > 0.0) {
+            n = {dot(n, unit(l.middle - l.arc.centre)), dot(n, l.arc.axis), 0.0};
+          }
+        }
+        use(first_[index] + k, n, 0);
+      }
+      for (const int end : {0, 1}) {
+        if (has_ends(e)) {
+          points.add(end == 0 ? e.v0 : e.v1, end_point(e, end), corners[i].left[end], 0,
+                     plain(e) ? first_[index] << 1 | static_cast<std::uint32_t>(end) : kNoIndex);
+        }
+      }
     }
-    const std::uint32_t full = kind | flags << 4 | votes << 16;
-    std::memcpy(&words[at], &full, 4);
-    return true;
-  }
+    for (const Point& p : points.all) {
+      point(p);
+    }
+    o.first = first;
+    o.count = static_cast<std::uint32_t>(t_.uses.size()) - first;
+    t_.faces.push_back(o);
+    if (g.kind == SurfaceKind::Cone) {
+      tip(f, o.sense);
 ```
+*… 2 more lines: [src/brep/bricks_build.cpp:468-549](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:468)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-apex()]] - `calls` [EXTRACTED]
-- [[dot-axis()]] - `calls` [EXTRACTED]
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-head()]] - `calls` [EXTRACTED]
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[dot-put_word()]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
-- [[Encoder]] - `method` [EXTRACTED]
-- [[FaceRef_1]] - `references` [EXTRACTED]
-- [[Lists]] - `references` [EXTRACTED]
-- [[distance_error()]] - `calls` [EXTRACTED]
+- [[dot-all()_1]] - `calls` [EXTRACTED]
+- [[dot-end_point()]] - `calls` [EXTRACTED]
+- [[dot-has_ends()]] - `calls` [EXTRACTED]
+- [[dot-normal_of()]] - `calls` [EXTRACTED]
+- [[dot-tip()]] - `calls` [EXTRACTED]
+- [[dot-use()]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
+- [[corners_of()]] - `calls` [EXTRACTED]
+- [[flat()]] - `calls` [EXTRACTED]
+- [[grows_at()]] - `calls` [EXTRACTED]
+- [[left_of()]] - `calls` [EXTRACTED]
+- [[plain()]] - `calls` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

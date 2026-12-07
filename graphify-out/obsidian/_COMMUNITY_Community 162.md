@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Community 162
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Clock]] - code - bench/speed_check.cpp
-- [[FileSourceFileSource()]] - code - src/io/source.cpp
-- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
+- [[dot-build()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-copy()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-create()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-device()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-evaluate()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[Settings]] - code - bench/speed_check.cpp
 - [[bricks_1]] - code - bench/speed_check.cpp
-- [[check_2]] - code - bench/speed_check.cpp
-- [[cstring]] - concept
-- [[dump()_1]] - code - bench/speed_check.cpp
+- [[check_1]] - code - bench/speed_check.cpp
+- [[dump()]] - code - bench/speed_check.cpp
 - [[main()]] - code - bench/speed_check.cpp
 - [[make_points()]] - code - bench/speed_check.cpp
-- [[points_4]] - code - bench/speed_check.cpp
-- [[run()_3]] - code - bench/speed_check.cpp
+- [[only_build]] - code - bench/speed_check.cpp
+- [[points_7]] - code - bench/speed_check.cpp
+- [[run()_2]] - code - bench/speed_check.cpp
 - [[show_gaps]] - code - bench/speed_check.cpp
 - [[since()]] - code - bench/speed_check.cpp
 - [[size_t_11]] - code
-- [[source.cpp]] - code - src/io/source.cpp
-- [[speed_check.cpp]] - code - bench/speed_check.cpp
 - [[string_22]] - code
-- [[string_23]] - code
 - [[time_point]] - code
 - [[timed()]] - code - bench/speed_check.cpp
-- [[vector_27]] - code
+- [[vector_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,27 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 104]]
+- 8 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 190]]
 - 2 edges to [[_COMMUNITY_Community 184]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 170]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 213]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 202]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[speed_check.cpp]] - degree 24, connects to 7 communities
-- [[source.cpp]] - degree 12, connects to 7 communities
-- [[cstring]] - degree 11, connects to 6 communities
-- [[run()_3]] - degree 11, connects to 3 communities
-- [[make_points()]] - degree 6, connects to 2 communities
+- [[run()_2]] - degree 15, connects to 4 communities
+- [[BrickEngine]] - degree 12, connects to 3 communities
+- [[make_points()]] - degree 6, connects to 3 communities
+- [[dump()]] - degree 4, connects to 3 communities
+- [[Settings]] - degree 9, connects to 2 communities

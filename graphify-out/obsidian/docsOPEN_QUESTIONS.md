@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Community 28"
+community: "Community 96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_96
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 313 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 317 lines
 
 Recent commits:
 
+- 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `bc95b2c7` · docs: open questions on the toolpath format and on output without G-code
 - 2026-12-06 · `ab08e2f4` · docs: what the CAD and CAM layers will need from the engine (B5 to B9, C2)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `6660b26d` · docs: A8, what is not evaluated yet besides B-splines, measured on the public files
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
 - 2026-12-05 · `7a264aad` · docs: A7, a closed shell that is not the boundary of a solid
-- 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
-- and 8 earlier
+- and 9 earlier
 
 ### Full text
 
@@ -315,6 +315,10 @@ case. None of this is measured. What a yes would change in the brief: "controlle
 listed as not planned, and so is "error compensation", which correcting a path after probing would
 be. 3D printing is not in the brief at all.
 
+**C7. Reading GD&T from STEP files.** AP242 files can hold tolerances and datums, and the reader does
+not take them today. When should it? Due when Q1 is planned at the latest. The rest of this question
+was answered on 2026-12-07 (`DECISIONS.md`, U27 to U29).
+
 **C5. Matching faces between two exports of the same part.** When a customer revises a part and
 exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 exporting system (question A2). I will report what your files contain after P6.
@@ -367,4 +371,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_28
+#graphify/document #graphify/EXTRACTED #community/Community_96

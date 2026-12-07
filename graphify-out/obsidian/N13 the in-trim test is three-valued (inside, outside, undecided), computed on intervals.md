@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | N12 | **A face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume. Results that could depend on it report status unknown** | Real files load and are exact where they can be. Nothing is dropped or guessed | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:111)
+Open in VS Code: [docs/DECISIONS.md:116](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:116)
 <!-- context:end -->
 
 ## Connections

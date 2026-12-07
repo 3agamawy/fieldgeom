@@ -19,18 +19,18 @@ Where its members come from:
 - [[Coverage]] - code - include/fieldgeom/feature/check.h
 - [[Missing_2]] - code - include/fieldgeom/feature/check.h
 - [[NotChecked]] - code - include/fieldgeom/feature/check.h
-- [[Ok_1]] - code - include/fieldgeom/feature/check.h
+- [[Ok_3]] - code - include/fieldgeom/feature/check.h
 - [[State_1]] - code - include/fieldgeom/feature/check.h
 - [[Status]] - code - include/fieldgeom/feature/check.h
 - [[Waiting_2]] - code - include/fieldgeom/feature/check.h
-- [[faces_12]] - code - include/fieldgeom/feature/check.h
+- [[faces_14]] - code - include/fieldgeom/feature/check.h
 - [[feature_6]] - code - include/fieldgeom/feature/check.h
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_6]] - code - include/fieldgeom/feature/check.h
-- [[string_67]] - code
+- [[string_65]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_75]] - code
+- [[vector_74]] - code
 - [[what_1]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 

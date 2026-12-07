@@ -17,27 +17,27 @@ Where its members come from:
 - [[ModelExtent]] - code - include/fieldgeom/io/report.h
 - [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
 - [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
-- [[Transform_3]] - code
+- [[Transform_4]] - code
 - [[ViewStats]] - code - apps/fg/view.h
 - [[chord_tolerance]] - code - apps/fg/view.h
 - [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
 - [[complete_3]] - code - include/fieldgeom/io/report.h
-- [[edges_5]] - code - apps/fg/view.h
+- [[edges_6]] - code - apps/fg/view.h
 - [[edges_not_drawn]] - code - apps/fg/view.h
 - [[html_text()_1]] - code - apps/fg/view.cpp
-- [[instances_3]] - code - apps/fg/view.h
+- [[instances_4]] - code - apps/fg/view.h
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[segments]] - code - apps/fg/view.h
-- [[solids_6]] - code - include/fieldgeom/io/report.h
-- [[string_64]] - code
-- [[string_view_31]] - code
+- [[solids_7]] - code - include/fieldgeom/io/report.h
+- [[string_60]] - code
+- [[string_view_29]] - code
 - [[tight]] - code - include/fieldgeom/io/report.h
 - [[total_1]] - code - include/fieldgeom/io/report.h
 - [[uint64_t_26]] - code
 - [[uint64_t_27]] - code
-- [[vector_67]] - code
+- [[vector_68]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -50,19 +50,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 50]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 6 communities
+- [[view_page()]] - degree 12, connects to 5 communities
 - [[ModelExtent]] - degree 18, connects to 4 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
 - [[matrix()]] - degree 4, connects to 2 communities

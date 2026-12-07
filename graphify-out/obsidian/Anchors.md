@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 217"
-location: "L80"
+community: "Community 120"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_120
 ---
 
 # Anchors
@@ -14,19 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:80)
+`fg::brep::brick::Anchors` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:132)
 
 ```cpp
-// The few different points nearest to a place, out of many that are offered.
+// A point of the solid, or of a boundary, near some place.
+template <class R>
 struct Anchors {
   static constexpr int kMost = 4;
-  Vec3 x[kMost];
-  double far[kMost] = {};
-  int count = 0;
+  P<R> x[kMost];
+  R far[kMost];
+  R err[kMost];
+  int count;
 
-  void offer(double distance, const Vec3& point) {
+  FG_HD void offer(R distance, const P<R>& point, R error, R same) {
     for (int i = 0; i < count; ++i) {
-      if (norm(x[i] - point) < kSame) {
+      const P<R> d = x[i] - point;
+      if (dot(d, d) < same * same) {
         return;
       }
     }
@@ -40,24 +43,33 @@ struct Anchors {
     for (; i > 0 && far[i - 1] > distance; --i) {
       x[i] = x[i - 1];
       far[i] = far[i - 1];
+      err[i] = err[i - 1];
     }
     x[i] = point;
     far[i] = distance;
+    err[i] = error;
+  }
+  FG_HD void offer(const Anchors& o, R same) {
+    for (int i = 0; i < o.count; ++i) {
+      offer(o.far[i], o.x[i], o.err[i], same);
+    }
   }
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-feet_of()]] - `references` [EXTRACTED]
 - [[dot-measure()]] - `references` [EXTRACTED]
 - [[dot-offer()_1]] - `method` [EXTRACTED]
-- [[Task]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[count_4]] - `defines` [EXTRACTED]
+- [[Batch]] - `references` [EXTRACTED]
+- [[CellSum]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[VoteSum]] - `references` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[count_1]] - `defines` [EXTRACTED]
+- [[err]] - `defines` [EXTRACTED]
 - [[far]] - `defines` [EXTRACTED]
 - [[kMost]] - `defines` [EXTRACTED]
-- [[x_8]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_120

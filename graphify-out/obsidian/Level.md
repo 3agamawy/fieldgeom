@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 19"
-location: "L41"
+community: "Community 129"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_129
 ---
 
 # Level
@@ -14,19 +14,55 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonWriter::Level` · in [[json.h]] · [include/fieldgeom/core/json.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:41)
+`fg::brep::brick::Level` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:73)
 
 ```cpp
-  struct Level {
-    bool one_line = false;
-    bool empty = true;
-  };
+// The cells of one level that are to be split, with their lists.
+template <class Exec>
+struct Level {
+  template <class T>
+  using Array = typename Exec::template Array<T>;
+  explicit Level(Exec& run)
+      : place(run),
+        upper(run),
+        block(run),
+        face0(run),
+        use0(run),
+        face(run),
+        vote0(run),
+        vote(run),
+        use(run) {}
+
+  Array<Place> place;
+  Array<float> upper;      // the solid is at most this far from the centre
+  Array<u32> block;        // where the entries of its eight children are, in eights
+  Array<u32> face0, use0;  // where its lists start, with one more at the end
+  Array<u32> face;         // index, with kInBit
+  Array<u32> vote0;        // by face of the list: where its votes start, with one more at the end
+  Array<u32> vote;
+  Array<u32> use;
+  u32 cells = 0;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `contains` [EXTRACTED]
-- [[empty]] - `defines` [EXTRACTED]
-- [[one_line]] - `defines` [EXTRACTED]
+- [[dot-Level()]] - `method` [EXTRACTED]
+- [[Array_9]] - `references` [EXTRACTED]
+- [[Place]] - `references` [EXTRACTED]
+- [[block_1]] - `defines` [EXTRACTED]
+- [[brick_tree.h]] - `contains` [EXTRACTED]
+- [[build_tree()]] - `references` [EXTRACTED]
+- [[cells]] - `defines` [EXTRACTED]
+- [[face_7]] - `defines` [EXTRACTED]
+- [[face0]] - `defines` [EXTRACTED]
+- [[grow()_3]] - `references` [EXTRACTED]
+- [[place_3]] - `defines` [EXTRACTED]
+- [[u32]] - `references` [EXTRACTED]
+- [[upper_2]] - `defines` [EXTRACTED]
+- [[use]] - `defines` [EXTRACTED]
+- [[use0]] - `defines` [EXTRACTED]
+- [[vote_1]] - `defines` [EXTRACTED]
+- [[vote0]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_129

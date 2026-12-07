@@ -128,18 +128,18 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Array_9]] - `imports` [EXTRACTED]
 - [[Attr]] - `contains` [EXTRACTED]
 - [[Ent]] - `contains` [EXTRACTED]
 - [[EntityInfo]] - `contains` [EXTRACTED]
 - [[Role]] - `contains` [EXTRACTED]
 - [[Schema]] - `contains` [EXTRACTED]
-- [[array_7]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[unordered_map_3]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

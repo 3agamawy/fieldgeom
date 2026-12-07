@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 22
 ---
 
 # Community 13
 
-**Members:** 28 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,24 +24,18 @@ Where its members come from:
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
 - [[Sample_3]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
-- [[Shape_5]] - code
 - [[Status_4]] - code
 - [[TEST()_2]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
 - [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - code
-- [[block_with_hole()]] - code - tests/feature_test.cpp
-- [[compiled()]] - code - tests/feature_test.cpp
 - [[data()]] - code - tests/feature_test.cpp
-- [[must()]] - code - tests/feature_test.cpp
-- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
+- [[how]] - code - include/fieldgeom/graph/feature.h
 - [[same_bits()]] - code - tests/feature_test.cpp
-- [[shared_ptr_1]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_10]] - code
+- [[string_8]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,19 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
 - [[TEST()_2]] - degree 27, connects to 6 communities
-- [[must()]] - degree 8, connects to 3 communities
-- [[block_with_hole()]] - degree 7, connects to 3 communities
-- [[compiled()]] - degree 5, connects to 2 communities
-- [[plate_with_two_holes()]] - degree 5, connects to 1 community
+- [[text_of()]] - degree 4, connects to 1 community
+- [[data()]] - degree 3, connects to 1 community
+- [[same_bits()]] - degree 3, connects to 1 community
+- [[status_of()]] - degree 3, connects to 1 community

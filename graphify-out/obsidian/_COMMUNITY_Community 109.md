@@ -18,19 +18,19 @@ Where its members come from:
 - [[FacePoint]] - code - tests/brep_support.h
 - [[NearestFace]] - code - tests/brep_support.h
 - [[cover]] - code - tests/brep_support.h
-- [[distance]] - code - tests/brep_support.h
+- [[distance_1]] - code - tests/brep_support.h
 - [[face_2]] - code - tests/brep_support.h
 - [[face_3]] - code - tests/brep_support.h
-- [[mt19937_64_1]] - code
+- [[mt19937_64_3]] - code
 - [[nearest_face()]] - code - tests/brep_support.h
 - [[normal]] - code - tests/brep_support.h
 - [[on_edge]] - code - tests/brep_support.h
 - [[other]] - code - tests/brep_support.h
-- [[point]] - code - tests/brep_support.h
-- [[points]] - code - tests/brep_support.h
+- [[point_1]] - code - tests/brep_support.h
+- [[points_1]] - code - tests/brep_support.h
 - [[solid_points()]] - code - tests/brep_support.h
-- [[uint32_t_5]] - code
-- [[vector_7]] - code
+- [[uint32_t_4]] - code
+- [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,17 +43,16 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 194]]
 - 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 154]]
 - 3 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[solid_points()]] - degree 14, connects to 10 communities
+- [[solid_points()]] - degree 14, connects to 9 communities
 - [[FaceCloud]] - degree 11, connects to 5 communities
 - [[nearest_face()]] - degree 6, connects to 4 communities
 - [[FacePoint]] - degree 9, connects to 3 communities

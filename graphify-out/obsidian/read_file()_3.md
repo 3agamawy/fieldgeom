@@ -27,7 +27,7 @@ std::string read_file(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 - [[string_20]] - `references` [EXTRACTED]
 

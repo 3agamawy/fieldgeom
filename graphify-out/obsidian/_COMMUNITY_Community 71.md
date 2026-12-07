@@ -32,14 +32,14 @@ Where its members come from:
 - [[NullContextNeverCancels]] - code
 - [[SeverityNames]] - code
 - [[StandardExamples]] - code
-- [[TEST()_22]] - code - tests/core_test.cpp
+- [[TEST()_23]] - code - tests/core_test.cpp
 - [[bytes_of()]] - code - tests/core_test.cpp
-- [[mt19937_64_9]] - code
+- [[mt19937_64_8]] - code
 - [[random_vec()]] - code - tests/core_test.cpp
-- [[span_14]] - code
-- [[string_60]] - code
+- [[span_15]] - code
+- [[string_56]] - code
 - [[uint8_t_7]] - code
-- [[uniform()_1]] - code - tests/core_test.cpp
+- [[uniform()]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,17 +50,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[TEST()_22]] - degree 31, connects to 9 communities
+- [[TEST()_23]] - degree 31, connects to 8 communities
 - [[random_vec()]] - degree 5, connects to 2 communities
 - [[bytes_of()]] - degree 5, connects to 1 community
-- [[uniform()_1]] - degree 4, connects to 1 community
+- [[uniform()]] - degree 4, connects to 1 community

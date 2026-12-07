@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 6"
 location: "L687"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_6
 ---
 
 # point_at()
@@ -71,6 +71,6 @@ IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
 - [[middle_of()]] - `calls` [INFERRED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]
 - [[restricted()]] - `calls` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_6

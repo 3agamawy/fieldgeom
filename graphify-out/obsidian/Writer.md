@@ -103,7 +103,7 @@ class Writer:
 
 ## Connections
 - [[dot-__init__()_2]] - `method` [EXTRACTED]
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-add()_6]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
 - [[dot-direction()]] - `method` [EXTRACTED]
@@ -112,7 +112,7 @@ class Writer:
 - [[dot-point()]] - `method` [EXTRACTED]
 - [[dot-product()]] - `method` [EXTRACTED]
 - [[dot-reserve()]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-set()_1]] - `method` [EXTRACTED]
 - [[dot-text()_2]] - `method` [EXTRACTED]
 - [[Collects the instances of one file. One instance per line, so lines are known.]] - `rationale_for` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

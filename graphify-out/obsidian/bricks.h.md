@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h) · 57 lines
+File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h) · 61 lines
 
 Recent commits:
 
+- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
@@ -31,7 +32,7 @@ Opening comment:
 // point that float32 cannot answer within its bound is asked there.
 ```
 
-> [!abstract]- Full source (57 lines)
+> [!abstract]- Full source (61 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -52,6 +53,10 @@ Opening comment:
 >
 > namespace fg::brep {
 >
+> namespace brick {
+> struct Tables;
+> }
+>
 > struct BrickOptions {
 >   double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
 >   // No answer's bound is more than most_error + 3 allow: below 0.001 mm, the pass mark of step 4.
@@ -60,7 +65,7 @@ Opening comment:
 >   std::uint32_t entries = 8;   // a cell with more work than this is split,
 >   double worth = 3e-5;         // if its share of the cube times its work is more than this
 >   int deepest = 12;            // how often the cube may be halved, at most brick::kLevels
->   std::uint32_t cells = 16'000'000;  // a last limit: each of the 64 tasks gets a sixteenth of it
+>   std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
 >   unsigned threads = 1;
 > };
 >
@@ -69,16 +74,16 @@ Opening comment:
 >   std::vector<std::uint32_t> nodes;
 >   std::vector<brick::Cell> cells;
 >   std::vector<float> words;
->   Vec3 low;           // the low corner of the cube
->   double side = 0.0;  // and its side, a power of two
->   int grid_level = 0;
->   double allow = 0.0;
->   double slack = 0.0;  // the part of every bound that comes from the gaps of the file
+>   brick::View shape{};  // all but the four arrays
+>   double slack = 0.0;   // the part of every bound that comes from the gaps of the file
 >   std::shared_ptr<const FaceSet> set;
 >
 >   brick::View view() const;
 >   std::size_t bytes() const;
 > };
+>
+> // The solid as the builders read it (brick_tree.h). Null as for build_bricks().
+> std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options);
 >
 > // Null when the solid has no field to cut up: it is not closed, or a face of it has no box.
 > std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
@@ -96,6 +101,7 @@ Opening comment:
 ## Connections
 - [[BrickOptions]] - `contains` [EXTRACTED]
 - [[Bricks]] - `contains` [EXTRACTED]
+- [[Tables_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
@@ -103,9 +109,9 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
-- [[span_18]] - `imports` [EXTRACTED]
+- [[span_19]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

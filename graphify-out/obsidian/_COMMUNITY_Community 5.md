@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 63
 ---
 
 # Community 5
 
-**Members:** 64 nodes
+**Members:** 63 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -36,7 +36,6 @@ Where its members come from:
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 - [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
 - [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
-- [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
 - [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
 - [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
 - [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
@@ -87,21 +86,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 106]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 26]]
+- 12 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 26]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
+- [[Field throughout view, machining and inspection all query the one field graph, which keeps face ids and the error bound]] - degree 6, connects to 3 communities
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
-- [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - degree 5, connects to 2 communities
 - [[interactivesREADME]] - degree 5, connects to 2 communities

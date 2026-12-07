@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 86"
-location: "L138"
+community: "Community 11"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_11
 ---
 
 # root()
@@ -14,18 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:138)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:20)
 
 ```cpp
-FG_HD float root(float x) { return sqrtf(x); }
+FG_HD double root(double x) { return sqrt(x); }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[FG_HD]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[foot_of()]] - `calls` [EXTRACTED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[length()]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
+- [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 147
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,12 +24,13 @@ Where its members come from:
 - [[Memory]] - code - src/mesh/surface.cpp
 - [[Sample_5]] - code
 - [[certified_]] - code - src/mesh/surface.cpp
-- [[index_2]] - code - src/mesh/surface.cpp
+- [[index]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
 - [[samples_2]] - code - src/mesh/surface.cpp
 - [[size_t_7]] - code
 - [[span_6]] - code
 - [[unordered_map_2]] - code
+- [[vector_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +40,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 154]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 9]]
 - 2 edges to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
 - [[Field]] - degree 12, connects to 4 communities
-- [[dot-ask()]] - degree 8, connects to 3 communities
+- [[vector_19]] - degree 9, connects to 3 communities
+- [[unordered_map_2]] - degree 4, connects to 3 communities
 - [[Memory]] - degree 9, connects to 2 communities
-- [[dot-upper()]] - degree 5, connects to 2 communities
-- [[dot-project()]] - degree 4, connects to 2 communities
+- [[dot-ask()]] - degree 8, connects to 2 communities

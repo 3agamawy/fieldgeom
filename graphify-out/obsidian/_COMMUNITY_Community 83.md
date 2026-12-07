@@ -17,7 +17,7 @@ Where its members come from:
 - [[dot-Job()]] - code - include/fieldgeom/api/engine.h
 - [[dot-cancel()]] - code - include/fieldgeom/api/engine.h
 - [[dot-failure()]] - code - include/fieldgeom/api/engine.h
-- [[dot-operator=()]] - code - include/fieldgeom/api/engine.h
+- [[dot-operator=()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-progress()]] - code - include/fieldgeom/api/engine.h
 - [[dot-samples()]] - code - include/fieldgeom/api/engine.h
 - [[dot-scene()]] - code - include/fieldgeom/api/engine.h
@@ -32,7 +32,7 @@ Where its members come from:
 - [[LoadJob]] - code - include/fieldgeom/api/engine.h
 - [[Sample_12]] - code
 - [[core_]] - code - include/fieldgeom/api/engine.h
-- [[span_15]] - code
+- [[span_16]] - code
 
 ## Live Query (requires Dataview plugin)
 

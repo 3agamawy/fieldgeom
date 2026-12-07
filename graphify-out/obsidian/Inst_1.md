@@ -27,7 +27,7 @@ using Inst = std::uint32_t;  // index into ExchangeFile::instances
 - [[dot-principal()]] - `references` [EXTRACTED]
 - [[dot-remember()]] - `references` [EXTRACTED]
 - [[dot-reported()]] - `references` [EXTRACTED]
-- [[dot-use()]] - `references` [EXTRACTED]
+- [[dot-use()_1]] - `references` [EXTRACTED]
 - [[Group]] - `references` [EXTRACTED]
 - [[Mapped]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]

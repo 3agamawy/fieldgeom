@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L182"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:182](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:182)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:183](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:183)
 
 ```cpp
 struct Settings {
   std::size_t points = 16'000'000;
   std::size_t check = 1'000'000;
+  bool only_build = false;
   bool show_gaps = false;  // also print the points that are right only within the file's gaps
   fg::brep::BrickOptions bricks;
 };
@@ -29,9 +30,10 @@ struct Settings {
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[bricks_1]] - `defines` [EXTRACTED]
-- [[check_2]] - `defines` [EXTRACTED]
-- [[points_4]] - `defines` [EXTRACTED]
-- [[run()_3]] - `references` [EXTRACTED]
+- [[check_1]] - `defines` [EXTRACTED]
+- [[only_build]] - `defines` [EXTRACTED]
+- [[points_7]] - `defines` [EXTRACTED]
+- [[run()_2]] - `references` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
 - [[size_t_11]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]

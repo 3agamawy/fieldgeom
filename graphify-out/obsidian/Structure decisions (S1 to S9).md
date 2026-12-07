@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | Component | Licence | Planned for | Reaches customers |
 > |---|---|---|---|
-> | Node.js with npm | not checked yet | running the UI build tools, P4. Needs your approval to install | No |
+> | TypeScript | Apache-2.0 | the browser UI, P4 | No, build tool |
 
 Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
 <!-- context:end -->

@@ -95,7 +95,7 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[arc_between()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
 

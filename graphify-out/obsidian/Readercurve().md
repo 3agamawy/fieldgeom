@@ -118,11 +118,11 @@ std::uint32_t Reader::curve(Inst edge) {
 - [[dot-spline()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()]] - `calls` [EXTRACTED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L64"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:64)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:65)
 
 ```cpp
 // Points in the box of the solid and a fifth of its size around it: anywhere, or as the pixels of
@@ -50,9 +50,9 @@ std::vector<Vec3> make_points(const fg::Box3& box, std::size_t n, bool slices) {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[size_t_11]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 48"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_40
 ---
 
 # oracle_test.cpp
@@ -352,9 +352,9 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[read_file()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_18]] - `imports` [EXTRACTED]
+- [[span_19]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_40

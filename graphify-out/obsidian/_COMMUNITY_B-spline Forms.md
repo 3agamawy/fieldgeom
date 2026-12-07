@@ -36,7 +36,7 @@ Where its members come from:
 - [[exact_sqrt()]] - code - tests/interval_test.cpp
 - [[exact_sum()]] - code - tests/interval_test.cpp
 - [[interval_test.cpp]] - code - tests/interval_test.cpp
-- [[mt19937_64_8]] - code
+- [[mt19937_64_7]] - code
 - [[one_step_wide()]] - code - tests/interval_test.cpp
 - [[pick()]] - code - tests/interval_test.cpp
 - [[random_interval()]] - code - tests/interval_test.cpp
@@ -56,8 +56,8 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
 - [[interval_test.cpp]] - degree 20, connects to 4 communities

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Seen]] - code - src/mesh/elements.h
-- [[distance_4]] - code - src/mesh/elements.h
-- [[normal_2]] - code - src/mesh/elements.h
-- [[point_3]] - code - src/mesh/elements.h
-- [[radius]] - code - src/mesh/elements.h
-- [[toward]] - code - src/mesh/elements.h
+- [[FootT]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dist]] - code - include/fieldgeom/brep/brick_parts.h
+- [[ok_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[q_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[rho]] - code - include/fieldgeom/brep/brick_parts.h
+- [[stretch_3]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[Seen]] - degree 7, connects to 2 communities
+- [[FootT]] - degree 8, connects to 1 community

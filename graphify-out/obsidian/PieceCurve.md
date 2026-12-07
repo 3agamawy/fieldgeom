@@ -44,7 +44,7 @@ struct PieceCurve {
 - [[add_spline()]] - `references` [EXTRACTED]
 - [[append()]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_12]] - `defines` [EXTRACTED]
+- [[box_13]] - `defines` [EXTRACTED]
 - [[crossings()]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[end_of()_1]] - `references` [EXTRACTED]
@@ -56,7 +56,7 @@ struct PieceCurve {
 - [[start_of()_1]] - `references` [EXTRACTED]
 - [[travel_at()]] - `references` [EXTRACTED]
 - [[vector_57]] - `references` [EXTRACTED]
-- [[w]] - `defines` [EXTRACTED]
+- [[w_2]] - `defines` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[xyz]] - `defines` [EXTRACTED]
 

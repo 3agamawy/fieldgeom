@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 48"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_40
 ---
 
 # feature_test.cpp
@@ -862,8 +862,8 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()]] - `contains` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_40

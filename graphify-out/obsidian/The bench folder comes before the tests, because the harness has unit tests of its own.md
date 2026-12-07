@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 135"
+community: "Community 82"
 location: "L56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_82
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -35,4 +35,4 @@ fg_add_gpu(fieldgeom)
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_135
+#graphify/concept #graphify/EXTRACTED #community/Community_82

@@ -45,30 +45,30 @@ Where its members come from:
 - [[ViewTakesTheNumberOfSlices]] - code
 - [[ViewWritesOnePagePerModelAndAnIndex]] - code
 - [[WrongUsageIsAnErrorWithAReason]] - code
-- [[code]] - code - tests/cli_test.cpp
+- [[code_2]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[data()_1]] - code - tests/cli_test.cpp
 - [[engine_2]] - code - tests/cli_test.cpp
-- [[err]] - code - tests/cli_test.cpp
+- [[err_2]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[json_number()]] - code - tests/cli_test.cpp
 - [[load()]] - code - tests/cli_test.cpp
 - [[load_path()]] - code - tests/cli_test.cpp
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
-- [[out_1]] - code - tests/cli_test.cpp
+- [[out_2]] - code - tests/cli_test.cpp
 - [[path_4]] - code
 - [[read_file()_2]] - code - tests/cli_test.cpp
-- [[run()_2]] - code - tests/cli_test.cpp
+- [[run()_1]] - code - tests/cli_test.cpp
 - [[scene_5]] - code - tests/cli_test.cpp
 - [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_5]] - code
+- [[shared_ptr_4]] - code
 - [[size_t_8]] - code
-- [[string_16]] - code
+- [[string_15]] - code
 - [[string_view_9]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[unique_ptr_1]] - code
-- [[vector_24]] - code
+- [[unique_ptr]] - code
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 

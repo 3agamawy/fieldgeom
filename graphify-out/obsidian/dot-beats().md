@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 154"
-location: "L134"
+community: "Community 11"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_11
 ---
 
 # .beats()
@@ -14,11 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:134)
+`fg::brep::brick::Corners::beats` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:417](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:417)
 
 ```cpp
-  // Is something with these distances at the corners never the nearest in the cell?
-  bool beats(const double (&lower)[8]) const {
+  FG_HD bool beats(const R (&lower)[8], R pad) const {
     for (int i = 0; i < anchors; ++i) {
       bool all = true;
       for (int k = 0; k < 8 && all; ++k) {
@@ -35,14 +34,19 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:134](vscode://file/C:/User
 
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
+- [[dot-beats_box()]] - `calls` [EXTRACTED]
 - [[dot-beats_ring()]] - `calls` [EXTRACTED]
-- [[Box3]] - `references` [EXTRACTED]
 - [[Corners]] - `method` [EXTRACTED]
-- [[PEdge]] - `references` [EXTRACTED]
-- [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
-- [[norm()_3]] - `calls` [INFERRED]
-- [[rotate()]] - `calls` [INFERRED]
+- [[CurveT]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[FaceT]] - `references` [EXTRACTED]
+- [[FootT]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[axial()]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
+- [[held()]] - `calls` [EXTRACTED]
+- [[length()]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
+- [[times()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_11

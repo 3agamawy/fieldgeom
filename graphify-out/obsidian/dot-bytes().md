@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 184"
-location: "L45"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Bricks::bytes` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:45)
+`fg::brep::Bricks::bytes` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:46)
 
 ```cpp
   std::size_t bytes() const;

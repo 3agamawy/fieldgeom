@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 154"
-location: "L116"
+community: "Community 54"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_54
 ---
 
 # .start()
@@ -14,21 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:116)
+`fg::api::Job::Core::start` · in [[engine.cpp]] · [src/api/engine.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:78)
 
 ```cpp
-  // The box about c with the half sides a, b and d.
-  void start(const Vec3& c, const Vec3& a, const Vec3& b, const Vec3& d) {
-    for (int k = 0; k < 8; ++k) {
-      at[k] = c + ((k & 1) != 0 ? a : -a) + ((k & 2) != 0 ? b : -b) + ((k & 4) != 0 ? d : -d);
-    }
+  // Runs `work` on the job's own thread. It says how the job ended, and what it throws fails
+  // the job and nothing else.
+  template <typename Work>
+  void start(const char* what, Work work) {
+    thread = std::thread([this, what, work = std::move(work)]() mutable {
+      {
+        const std::lock_guard<std::mutex> lock(mutex);
+        progress.state = JobState::Running;
+      }
+      JobState end = JobState::Cancelled;
+      try {
+        if (!cancelled()) end = work();
+      } catch (const std::exception& e) {
+        failure = std::string("the ") + what + " stopped: " + e.what();
+        end = JobState::Failed;
+      }
+      finish(end);
+    });
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[Corners]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
+- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[JobCore]] - `method` [EXTRACTED]
+- [[thread_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_54

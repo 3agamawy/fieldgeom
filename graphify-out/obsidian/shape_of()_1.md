@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 232"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_232
 ---
 
 # shape_of()
@@ -24,9 +24,9 @@ prim::Shape shape_of(LeafKind k) { return static_cast<prim::Shape>(k); }
 ## Connections
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_232

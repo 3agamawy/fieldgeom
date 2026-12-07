@@ -24,7 +24,7 @@ FG_HD V3 unit_of(const Radial& o) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Radial]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]

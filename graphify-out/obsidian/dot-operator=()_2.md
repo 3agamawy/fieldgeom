@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Damage Records"
-location: "L47"
+community: "Community 17"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_17
 ---
 
 # .operator=()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::FileSource::operator=` · in [[source.h]] · [include/fieldgeom/io/source.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:47)
+`fg::brep::FaceSet::operator=` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:81)
 
 ```cpp
-  FileSource& operator=(const FileSource&) = delete;
+  FaceSet& operator=(const FaceSet&) = delete;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FileSource]] - `method` [EXTRACTED]
+- [[FaceSet_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_17

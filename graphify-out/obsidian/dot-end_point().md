@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L663"
+location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:663](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:663)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:339](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:339)
 
 ```cpp
   Vec3 end_point(const PEdge& e, int end) const {
@@ -28,12 +28,10 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:663](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-edge_entry()]] - `calls` [EXTRACTED]
-- [[Encoder]] - `method` [EXTRACTED]
+- [[dot-edge_entries()]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[end_of()_1]] - `calls` [INFERRED]
-- [[start_of()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

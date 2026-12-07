@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 43"
+community: "Community 36"
 location: "L66"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_36
 ---
 
 # GoogleTest cases are discovered by CTest and labelled unit
@@ -27,4 +27,4 @@ foreach(case "box:0" "assembly_nauo:0" "box_bspline:0" "box_missing_face:2")
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_36

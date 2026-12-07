@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/reports/STEP4.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP4.md) · 58 lines
+File [docs/reports/STEP4.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP4.md) · 60 lines
 
 Recent commits:
 
+- 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 
 ### Full text
@@ -48,6 +49,8 @@ cell: scattered / slices.
 | `grooved_shaft` (753) | 0.051 / 0.050 | 4.46 / 5.02 | 17.3 / 330.4 | 16.2 / 141.0 | 16.2 / 139.4 | 3.6x / 27.8x |
 
 "Bricks on the CPU" is without the points that go back. The last column counts them on both sides.
+
+The build times below are those of step 4. Step 5 replaced the builder (`STEP5.md`).
 
 | Part | Build | Memory | Back to the reference | Largest stated error | Gaps in the file |
 |---|---|---|---|---|---|

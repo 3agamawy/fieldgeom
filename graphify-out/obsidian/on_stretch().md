@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 60"
+community: "Brief, Phases and Plan"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Brief_Phases_and_Plan
 ---
 
 # on_stretch()
@@ -43,7 +43,6 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-curve()_1]] - `calls` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
@@ -56,4 +55,4 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 113"
-location: "L16"
+community: "Community 106"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_106
 ---
 
 # faces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:16)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:124)
 
 ```cpp
-  std::uint64_t faces = 0, edges = 0, vertices = 0, faces_not_exact = 0;
+  const FaceT<R>* faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Totals]] - `defines` [EXTRACTED]
+- [[PartsT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_106

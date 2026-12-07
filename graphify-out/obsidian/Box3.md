@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 6"
+community: "Community 27"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_27
 ---
 
 # Box3
@@ -40,14 +40,13 @@ struct Box3 {
 
 ## Connections
 - [[dot-IVec3()]] - `references` [EXTRACTED]
-- [[dot-beats()]] - `references` [EXTRACTED]
-- [[dot-box()_1]] - `references` [EXTRACTED]
+- [[dot-add()_5]] - `references` [EXTRACTED]
+- [[dot-box()]] - `references` [EXTRACTED]
 - [[dot-box()_2]] - `references` [EXTRACTED]
 - [[dot-contains()]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `references` [EXTRACTED]
 - [[dot-everything()]] - `method` [EXTRACTED]
 - [[dot-is_finite()]] - `method` [EXTRACTED]
-- [[dot-numbers_of_box()]] - `references` [EXTRACTED]
 - [[dot-range()_1]] - `references` [EXTRACTED]
 - [[dot-world_box()]] - `references` [EXTRACTED]
 - [[Case_1]] - `references` [EXTRACTED]
@@ -87,4 +86,4 @@ struct Box3 {
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_27

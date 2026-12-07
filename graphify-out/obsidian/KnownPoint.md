@@ -31,8 +31,8 @@ struct KnownPoint {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[inside]] - `defines` [EXTRACTED]
-- [[point_6]] - `defines` [EXTRACTED]
+- [[point_8]] - `defines` [EXTRACTED]
 - [[ring_1]] - `defines` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
+- [[uint8_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

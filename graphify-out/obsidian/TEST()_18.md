@@ -77,7 +77,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[UserDefinedKeyword]] - `references` [EXTRACTED]
 - [[all_messages()]] - `calls` [EXTRACTED]
 - [[codes()]] - `calls` [EXTRACTED]
-- [[dump()]] - `calls` [EXTRACTED]
+- [[dump()_1]] - `calls` [EXTRACTED]
 - [[first()]] - `calls` [EXTRACTED]
 - [[many_instances()]] - `calls` [EXTRACTED]
 - [[parse()]] - `calls` [EXTRACTED]

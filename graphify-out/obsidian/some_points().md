@@ -35,6 +35,6 @@ std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_23]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 184"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_184
 ---
 
 # compare()
@@ -80,7 +80,7 @@ Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>&
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_184

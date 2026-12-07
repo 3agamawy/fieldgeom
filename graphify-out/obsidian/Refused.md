@@ -31,10 +31,10 @@ struct Refused {
 ## Connections
 - [[ask_refused()]] - `references` [EXTRACTED]
 - [[bound_only_3]] - `defines` [EXTRACTED]
-- [[certified_2]] - `defines` [EXTRACTED]
+- [[certified_1]] - `defines` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[said]] - `defines` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 - [[uint32_t_29]] - `references` [EXTRACTED]
 - [[unbounded_1]] - `defines` [EXTRACTED]
 - [[wrong_1]] - `defines` [EXTRACTED]

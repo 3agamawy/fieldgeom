@@ -116,10 +116,10 @@ std::uint32_t Reader::surface(Inst face) {
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[dot-surface_box()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()]] - `calls` [EXTRACTED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

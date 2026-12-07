@@ -30,6 +30,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:326](vscode://file/C:/Users/3agamawy
 - [[dot-place()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

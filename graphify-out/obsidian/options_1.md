@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 104"
-location: "L70"
+community: "Community 159"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_159
 ---
 
 # options
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:70)
+in [[engine.cpp]] · [src/api/engine.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:169)
 
 ```cpp
-  BrickOptions options;
+  eval::EvalOptions options;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shared]] - `defines` [EXTRACTED]
+- [[EvalJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_159

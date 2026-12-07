@@ -27,7 +27,7 @@ struct Resolved {
 ## Connections
 - [[FaceOrigin]] - `references` [EXTRACTED]
 - [[Found_1]] - `references` [EXTRACTED]
-- [[faces_10]] - `defines` [EXTRACTED]
+- [[faces_13]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[how]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 91"
 location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_91
 ---
 
 # Builder
@@ -104,19 +104,19 @@ struct Builder {
 ## Connections
 - [[dot-bound_only()]] - `method` [EXTRACTED]
 - [[dot-corners()]] - `method` [EXTRACTED]
-- [[dot-edge()_2]] - `method` [EXTRACTED]
+- [[dot-edge()_3]] - `method` [EXTRACTED]
 - [[dot-hierarchies()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
 - [[dot-run()_2]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_10]] - `references` [EXTRACTED]
+- [[Model_18]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_91

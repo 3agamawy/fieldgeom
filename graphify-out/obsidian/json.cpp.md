@@ -266,7 +266,7 @@ Recent commits:
 - [[JsonWritertake()]] - `contains` [EXTRACTED]
 - [[JsonWritertext()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
-- [[append_string()_1]] - `contains` [EXTRACTED]
+- [[append_string()]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]

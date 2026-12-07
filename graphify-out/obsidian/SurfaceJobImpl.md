@@ -44,13 +44,13 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[dot-run()_6]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[Scene_6]] - `references` [EXTRACTED]
-- [[Surface_8]] - `references` [EXTRACTED]
+- [[Surface_9]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[options_4]] - `defines` [EXTRACTED]
+- [[options_2]] - `defines` [EXTRACTED]
 - [[scene_9]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[surface_9]] - `defines` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[surface_10]] - `defines` [EXTRACTED]
 - [[threads_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

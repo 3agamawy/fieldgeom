@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 120"
-location: "L1123"
+community: "Community 160"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_160
 ---
 
 # lower
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:1123](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:1123)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:131)
 
 ```cpp
-    double lower;
+  P<float> q;    // the foot of the centre
+  float lower;   // the face is at least this far
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kept]] - `defines` [EXTRACTED]
+- [[FaceSum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_160

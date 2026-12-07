@@ -25,12 +25,12 @@ Where its members come from:
 - [[Expect]] - code - include/fieldgeom/graph/feature.h
 - [[Features_7]] - code
 - [[Found_3]] - code
-- [[Frame_4]] - code - include/fieldgeom/graph/feature.h
+- [[Frame_5]] - code - include/fieldgeom/graph/feature.h
 - [[None_3]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
 - [[Plane_4]] - code - include/fieldgeom/graph/feature.h
-- [[Point_8]] - code - include/fieldgeom/graph/feature.h
+- [[Point_10]] - code - include/fieldgeom/graph/feature.h
 - [[RelationKind]] - code - include/fieldgeom/graph/feature.h
 - [[Ring_2]] - code - include/fieldgeom/graph/feature.h
 - [[Some]] - code - include/fieldgeom/graph/feature.h
@@ -47,11 +47,11 @@ Where its members come from:
 - [[reaches()]] - code - src/graph/feature.cpp
 - [[relation_name()]] - code - src/graph/feature.cpp
 - [[resolve()]] - code - src/graph/feature.cpp
-- [[string_51]] - code
-- [[string_view_26]] - code
+- [[string_44]] - code
+- [[string_view_23]] - code
 - [[uint64_t_20]] - code
 - [[validate()]] - code - src/graph/feature.cpp
-- [[vector_51]] - code
+- [[vector_49]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,24 +61,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 45]]
 - 6 edges to [[_COMMUNITY_Community 80]]
 - 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 87]]
 - 5 edges to [[_COMMUNITY_Community 18]]
 - 3 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[feature.cpp]] - degree 24, connects to 9 communities
+- [[feature.cpp]] - degree 24, connects to 8 communities
 - [[validate()]] - degree 13, connects to 5 communities
 - [[Expect]] - degree 9, connects to 4 communities
 - [[resolve()]] - degree 7, connects to 3 communities

@@ -78,7 +78,7 @@ bool Reader::shell(Inst s, bool is_void, brep::Solid& solid) {
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()]] - `calls` [EXTRACTED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Solid_7]] - `references` [EXTRACTED]

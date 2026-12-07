@@ -29,7 +29,7 @@ Frame3 random_frame(std::mt19937_64& rng, double reach) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[TEST()]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[cross()_3]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
 - [[mt19937_64]] - `references` [EXTRACTED]
 - [[parabola_ref()]] - `calls` [EXTRACTED]

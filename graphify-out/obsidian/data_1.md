@@ -22,18 +22,18 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 <!-- context:end -->
 
 ## Connections
-- [[dot-data()]] - `references` [EXTRACTED]
+- [[dot-Filler()]] - `references` [EXTRACTED]
+- [[dot-data()_1]] - `references` [EXTRACTED]
 - [[Builder_1]] - `references` [EXTRACTED]
-- [[Encoder]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [EXTRACTED]
+- [[Filler]] - `references` [EXTRACTED]
 - [[Mode]] - `case_of` [EXTRACTED]
-- [[Shared]] - `references` [EXTRACTED]
-- [[Task]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
+- [[cusp_side()]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[finish_hit()]] - `references` [EXTRACTED]

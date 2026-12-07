@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 21"
-location: "L135"
+community: "Community 29"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_29
 ---
 
 # edge
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:135)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:74)
 
 ```cpp
   std::uint32_t edge = kNoIndex;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:135](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[CoEdge]] - `defines` [EXTRACTED]
+- [[TrimUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_29

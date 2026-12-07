@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 201"
+community: "Community 184"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_201
+  - community/Community_184
 ---
 
 # points_of()
@@ -48,7 +48,7 @@ std::vector<Vec3> points_of(const Bricks& b, std::mt19937_64& rng, int count) {
 - [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[mt19937_64_6]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_201
+#graphify/code #graphify/EXTRACTED #community/Community_184

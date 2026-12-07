@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 32"
-location: "L986"
+community: "Community 106"
+location: "L563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_106
 ---
 
 # .set()
@@ -14,19 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:986](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:986)
+`fg::brep::brick::Sink::set` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:563](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:563)
 
-```python
-    def set(self, i, text):
-        for item in self.items:
-            if item[0] == i:
-                item[1] = text
-                return
-        raise KeyError(i)
+```cpp
+  FG_HD void set(std::uint32_t at, std::uint32_t w) {
+    if (to != nullptr) {
+      std::memcpy(to + at, &w, 4);
+    }
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Writer]] - `method` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[Sink]] - `method` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_106

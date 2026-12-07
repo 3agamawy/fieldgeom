@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 122"
+community: "Community 17"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_17
 ---
 
 # FaceSet
@@ -55,13 +55,13 @@ class FaceSet {
 ## Connections
 - [[dot-FaceSet()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
-- [[dot-data()]] - `method` [EXTRACTED]
+- [[dot-data()_1]] - `method` [EXTRACTED]
 - [[dot-eval()]] - `method` [EXTRACTED]
 - [[dot-face_set()]] - `references` [INFERRED]
 - [[dot-in_trim()]] - `method` [EXTRACTED]
 - [[dot-info()]] - `method` [EXTRACTED]
 - [[dot-inside_by_rays()]] - `method` [EXTRACTED]
-- [[dot-operator=()_1]] - `method` [EXTRACTED]
+- [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `references` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [INFERRED]
@@ -70,6 +70,6 @@ class FaceSet {
 - [[FaceSetinfo()]] - `method` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_17

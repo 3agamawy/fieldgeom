@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L660"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:660](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:660)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:336](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:336)
 
 ```cpp
   static bool has_ends(const PEdge& e) {
@@ -24,9 +24,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:660](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-edge_entry()]] - `calls` [EXTRACTED]
-- [[Encoder]] - `method` [EXTRACTED]
+- [[dot-edge_entries()]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

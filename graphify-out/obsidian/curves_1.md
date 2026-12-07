@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 29"
-location: "L151"
+community: "Community 126"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_126
 ---
 
 # curves
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:151)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:85)
 
 ```cpp
-  std::vector<PieceCurve> curves;       // the edges that are no line, circle or ellipse
+  std::vector<XGeo> curves, surfaces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[XPart]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_126

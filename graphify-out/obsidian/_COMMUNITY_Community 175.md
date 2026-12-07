@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[edited()]] - code - apps/fg/model.cpp
 - [[load_model()]] - code - apps/fg/model.cpp
-- [[string_29]] - code
+- [[string_25]] - code
 - [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_33]] - code
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 110]]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 16
 ---
 
 # Community 140
 
-**Members:** 12 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body]] - code - bench/harness.h
-- [[function]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_13]] - code - bench/harness.h
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[run()_1]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
-- [[uint64_t_10]] - code
+- [[FaceT]] - code - include/fieldgeom/brep/brick_parts.h
+- [[big]] - code - include/fieldgeom/brep/brick_parts.h
+- [[c1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[count_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[first_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_10]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_15]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[r]] - code - include/fieldgeom/brep/brick_parts.h
+- [[s1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[sense]] - code - include/fieldgeom/brep/brick_parts.h
+- [[tip]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_4]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +39,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 163]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 150]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 5 communities
-- [[run()_1]] - degree 8, connects to 4 communities
-- [[Registry]] - degree 8, connects to 3 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[is_selected()]] - degree 4, connects to 2 communities
+- [[FaceT]] - degree 25, connects to 4 communities

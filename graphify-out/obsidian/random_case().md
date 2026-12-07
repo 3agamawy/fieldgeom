@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 212"
+community: "Community 108"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_108
 ---
 
 # random_case()
@@ -37,8 +37,8 @@ Case random_case(std::mt19937_64& rng, CurveKind kind) {
 - [[TEST()_11]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
-- [[random_frame()_2]] - `calls` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[mt19937_64_1]] - `references` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_108

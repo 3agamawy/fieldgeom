@@ -44,10 +44,8 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-apex()]] - `calls` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[dot-narrow()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]

@@ -18,7 +18,7 @@ Where its members come from:
 - [[Certify]] - code - include/fieldgeom/eval/evaluator.h
 - [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
 - [[Exact_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[Kind_10]] - code
+- [[Kind_11]] - code
 - [[None_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[Sample_7]] - code
 - [[Size]] - code - src/compile/compile.cpp
@@ -27,11 +27,11 @@ Where its members come from:
 - [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
 - [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
 - [[gradient_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[name_16]] - code - src/compile/compile.cpp
+- [[name_18]] - code - src/compile/compile.cpp
 - [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_8]] - code
-- [[string_view_17]] - code
-- [[uint32_t_21]] - code
+- [[span_9]] - code
+- [[string_view_16]] - code
+- [[uint32_t_22]] - code
 - [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -42,20 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 51]]
 - 2 edges to [[_COMMUNITY_Community 159]]
 - 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 232]]
+- 2 edges to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
 - [[EvalOptions]] - degree 13, connects to 4 communities
-- [[dot-eval()_2]] - degree 6, connects to 3 communities
 - [[Certify]] - degree 6, connects to 2 communities
+- [[dot-eval()_2]] - degree 6, connects to 2 communities
+- [[sizes_of()]] - degree 5, connects to 2 communities
 - [[Size]] - degree 5, connects to 1 community
-- [[sizes_of()]] - degree 5, connects to 1 community

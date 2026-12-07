@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 8
 ---
 
 # Community 163
 
-**Members:** 15 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_2]] - code - bench/harness.h
-- [[dot-metric()]] - code - bench/harness.h
-- [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()]] - code - bench/harness.cpp
-- [[function_2]] - code
-- [[int64_t_1]] - code
-- [[main()_1]] - code - bench/main.cpp
-- [[probe_model()]] - code - bench/main.cpp
-- [[string_24]] - code
-- [[string_view_11]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[vector_28]] - code
+- [[Box_1]] - code - tests/report_test.cpp
+- [[Transform_1]] - code - include/fieldgeom/core/vec.h
+- [[max]] - code - tests/report_test.cpp
+- [[min]] - code - tests/report_test.cpp
+- [[placed_2]] - code - tests/report_test.cpp
+- [[uint32_t_17]] - code
+- [[uint64_t_14]] - code
+- [[walk()]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 198]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 5 communities
-- [[probe_model()]] - degree 6, connects to 2 communities
-- [[dot-add()_2]] - degree 5, connects to 2 communities
-- [[dot-metric()]] - degree 4, connects to 2 communities
-- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[walk()]] - degree 8, connects to 3 communities
+- [[Box_1]] - degree 7, connects to 2 communities
+- [[Transform_1]] - degree 4, connects to 2 communities

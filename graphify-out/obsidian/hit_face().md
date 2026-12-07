@@ -45,9 +45,9 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_5]] - `calls` [EXTRACTED]
+- [[foot_3]] - `calls` [EXTRACTED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[try_edges()]] - `calls` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

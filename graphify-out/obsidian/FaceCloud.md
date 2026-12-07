@@ -33,8 +33,8 @@ struct FaceCloud {
 - [[cover]] - `defines` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
-- [[points]] - `defines` [EXTRACTED]
+- [[points_1]] - `defines` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

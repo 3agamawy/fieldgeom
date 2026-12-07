@@ -40,7 +40,7 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Model_13]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[high()_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "File Header"
-location: "L86"
+community: "Community 76"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/File_Header
+  - community/Community_76
 ---
 
 # instances
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:86)
+in [[view.h]] · [apps/fg/view.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:29)
 
 ```cpp
-  std::vector<InstanceInfo> instances;
+  std::uint64_t edges_not_drawn = 0;  // listed in the page and shown as a chord between ends
+  std::uint64_t segments = 0;         // straight pieces, of all parts, each part counted once
+  std::uint64_t instances = 0;        // how often a part is placed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Program]] - `defines` [EXTRACTED]
+- [[ViewStats]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/File_Header
+#graphify/code #graphify/EXTRACTED #community/Community_76

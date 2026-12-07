@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[part21.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]

@@ -23,7 +23,7 @@ Where its members come from:
 - [[open]] - code - include/fieldgeom/mesh/surface.h
 - [[patch_3]] - code - include/fieldgeom/mesh/surface.h
 - [[patches]] - code - include/fieldgeom/mesh/surface.h
-- [[points_1]] - code - include/fieldgeom/mesh/surface.h
+- [[points_2]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
 - [[string_5]] - code
@@ -31,7 +31,7 @@ Where its members come from:
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles]] - code - include/fieldgeom/mesh/surface.h
 - [[uint64_t_6]] - code
-- [[vector_12]] - code
+- [[vector_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 110]]
 

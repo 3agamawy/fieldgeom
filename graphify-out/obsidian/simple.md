@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L105"
+community: "Community 6"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_6
 ---
 
 # simple
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:105)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:124)
 
 ```cpp
-  bool simple = false;  // exactly one root lies in x, and the polynomial changes sign there
+  // Exactly one root lies strictly between lo and hi, and the polynomial changes sign there.
+  // Otherwise the place may hold any number of roots, or none.
+  bool simple = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Root]] - `defines` [EXTRACTED]
+- [[Zero]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_6

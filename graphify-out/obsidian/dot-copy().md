@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 190"
-location: "L99"
+community: "Community 162"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_162
 ---
 
 # .copy()
@@ -14,24 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:99)
+`fg::gpu::BrickEngine::copy` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:36)
 
-```text
-  template <class T>
-  static void copy(Check& check, T*& to, const std::vector<T>& from) {
-    const std::size_t bytes = std::max<std::size_t>(1, from.size()) * sizeof(T);
-    check(cudaMalloc(&to, bytes));
-    if (check.ok() && !from.empty()) {
-      check(cudaMemcpy(to, from.data(), from.size() * sizeof(T), cudaMemcpyHostToDevice));
-    }
-  }
+```cpp
+  // The bricks, back from the card. Bricks::set is left alone.
+  virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-load()_1]] - `calls` [EXTRACTED]
-- [[Check]] - `references` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[BrickEngine]] - `method` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_162

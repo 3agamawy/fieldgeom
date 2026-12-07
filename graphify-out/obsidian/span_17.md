@@ -1,12 +1,11 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 183"
-location: "L125"
+community: "Damage Records"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Damage_Records
 ---
 
 # span
@@ -14,14 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:125](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:125)
-
-```cpp
-  double span = 0.0;
-```
+`std::span` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Case_3]] - `defines` [EXTRACTED]
+- [[FileSourceread_at()]] - `references` [EXTRACTED]
+- [[MemorySourceread_at()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Damage_Records

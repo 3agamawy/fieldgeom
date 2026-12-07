@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Damage Records"
-location: "L49"
+community: "Community 190"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Damage_Records
+  - community/Community_190
 ---
 
 # .ok()
@@ -14,14 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::FileSource::ok` · in [[source.h]] · [include/fieldgeom/io/source.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:49)
+`fg::gpu::OnCard::ok` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:116](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:116)
 
-```cpp
-  bool ok() const noexcept { return file_ != nullptr; }
+```text
+  bool ok() const { return why_.empty(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FileSource]] - `method` [EXTRACTED]
+- [[dot-copy()_3]] - `calls` [EXTRACTED]
+- [[dot-copy()_2]] - `calls` [INFERRED]
+- [[dot-empty()]] - `calls` [EXTRACTED]
+- [[dot-evaluate()_2]] - `calls` [INFERRED]
+- [[dot-fail()_5]] - `calls` [EXTRACTED]
+- [[dot-grow()_2]] - `calls` [INFERRED]
+- [[dot-operator=()_4]] - `calls` [EXTRACTED]
+- [[dot-put()_2]] - `calls` [EXTRACTED]
+- [[dot-ready()]] - `calls` [INFERRED]
+- [[dot-take()_2]] - `calls` [EXTRACTED]
+- [[OnCard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Damage_Records
+#graphify/code #graphify/EXTRACTED #community/Community_190

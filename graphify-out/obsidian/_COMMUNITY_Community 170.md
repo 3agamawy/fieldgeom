@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 170
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Bricksview()]] - code - src/brep/bricks_build.cpp
 - [[Cell]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[View]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[allow_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[cells_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[count_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[error_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[first_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[count_4]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[error_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[first_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid_level]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[nodes_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[nodes]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[scale_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[side_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[slack]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[why_unsure()]] - code - bench/speed_check.cpp
-- [[words_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_5]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_6]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_5]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_5]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[words]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_7]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_8]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_7]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_7]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_8]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,16 +44,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 162]]
+- 8 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 190]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[View]] - degree 20, connects to 3 communities
-- [[why_unsure()]] - degree 4, connects to 2 communities
-- [[Bricksview()]] - degree 3, connects to 2 communities
+- [[View]] - degree 25, connects to 6 communities
+- [[why_unsure()]] - degree 4, connects to 3 communities
 - [[Cell]] - degree 11, connects to 1 community

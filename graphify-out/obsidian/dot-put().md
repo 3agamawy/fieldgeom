@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L487"
+community: "Community 41"
+location: "L678"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_41
 ---
 
 # .put()
@@ -14,23 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:487](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:487)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:678](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:678)
 
 ```cpp
-  void put(double v) { words.push_back(static_cast<float>(v)); }
+  template <class T>
+  const T* put(Array<T>& to, const std::vector<T>& from) const {
+    to.all() = from;
+    return to.data();
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-axis()]] - `calls` [EXTRACTED]
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-curve()_1]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[dot-numbers_of_box()]] - `calls` [EXTRACTED]
-- [[dot-put()]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
-- [[Encoder]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
+- [[Array_1]] - `references` [EXTRACTED]
+- [[OnThreads]] - `method` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_41

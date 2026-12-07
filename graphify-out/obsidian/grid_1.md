@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 184"
-location: "L33"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:33)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:37)
 
 ```cpp
   std::vector<std::uint32_t> grid;

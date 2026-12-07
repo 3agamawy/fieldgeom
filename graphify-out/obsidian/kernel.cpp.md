@@ -717,7 +717,7 @@ Opening comment:
 - [[end_of()]] - `contains` [EXTRACTED]
 - [[ends_of()]] - `contains` [EXTRACTED]
 - [[extent()]] - `contains` [EXTRACTED]
-- [[foot()]] - `contains` [EXTRACTED]
+- [[foot()_1]] - `contains` [EXTRACTED]
 - [[from_frame()]] - `contains` [EXTRACTED]
 - [[horner()]] - `contains` [EXTRACTED]
 - [[horner_slope()]] - `contains` [EXTRACTED]

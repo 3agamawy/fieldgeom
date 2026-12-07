@@ -115,7 +115,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box_distance()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_5]] - `calls` [EXTRACTED]
+- [[foot_3]] - `calls` [EXTRACTED]
 - [[for_edges()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]

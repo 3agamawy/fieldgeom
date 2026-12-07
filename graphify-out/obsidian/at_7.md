@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Expected Part Data"
-location: "L697"
+community: "Community 89"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Part_Data
+  - community/Community_89
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:697](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:697)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:288](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:288)
 
 ```cpp
-  std::uint64_t at;  // the instance that reports it. 0: the curve
+    std::unordered_map<std::uint32_t, std::vector<std::size_t>> at;  // by vertex
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[Points]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Part_Data
+#graphify/code #graphify/EXTRACTED #community/Community_89

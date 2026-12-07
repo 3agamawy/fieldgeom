@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 42
 ---
 
 # Community 16
 
-**Members:** 35 nodes
+**Members:** 42 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,11 +15,16 @@ Where its members come from:
 
 ## Members
 - [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
+- [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
 - [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
+- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
+- [[CLAUDE]] - document - CLAUDE.md
 - [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
 - [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
+- [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
 - [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
 - [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
 - [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
 - [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
@@ -42,9 +47,11 @@ Where its members come from:
 - [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
 - [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
 - [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[docsARCHITECTURE]] - document - docs/ARCHITECTURE.md
 - [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
 - [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
 - [[docsTASKS]] - document - docs/TASKS.md
@@ -58,24 +65,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 2]]
+- 15 edges to [[_COMMUNITY_Community 24]]
+- 15 edges to [[_COMMUNITY_Community 96]]
+- 12 edges to [[_COMMUNITY_Community 2]]
 - 11 edges to [[_COMMUNITY_Community 28]]
-- 9 edges to [[_COMMUNITY_Community 106]]
-- 8 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 9 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[docsPROJECT_BRIEF]] - degree 18, connects to 6 communities
+- [[docsPROJECT_BRIEF]] - degree 18, connects to 8 communities
+- [[docsARCHITECTURE]] - degree 20, connects to 7 communities
+- [[CLAUDE]] - degree 15, connects to 5 communities
 - [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
-- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 4 communities
-- [[docsTASKS]] - degree 9, connects to 4 communities
-- [[archivePROJECT_BRIEF_v1]] - degree 9, connects to 3 communities
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 205"
+community: "Community 190"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_205
+  - community/Community_190
 ---
 
 # Answer
@@ -30,16 +30,16 @@ struct Answer {
 ## Connections
 - [[dot-evaluate()_2]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
+- [[ask()]] - `references` [EXTRACTED]
 - [[bound_1]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
-- [[face_12]] - `defines` [EXTRACTED]
+- [[face_11]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
-- [[run()_4]] - `references` [EXTRACTED]
-- [[state_4]] - `defines` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
+- [[state_3]] - `defines` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 - [[value_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_205
+#graphify/code #graphify/EXTRACTED #community/Community_190

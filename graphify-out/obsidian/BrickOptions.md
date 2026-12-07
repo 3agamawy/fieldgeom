@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 104"
-location: "L20"
+community: "Community 135"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_135
 ---
 
 # BrickOptions
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BrickOptions` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:20)
+`fg::brep::BrickOptions` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:24)
 
 ```cpp
 struct BrickOptions {
@@ -25,7 +25,7 @@ struct BrickOptions {
   std::uint32_t entries = 8;   // a cell with more work than this is split,
   double worth = 3e-5;         // if its share of the cube times its work is more than this
   int deepest = 12;            // how often the cube may be halved, at most brick::kLevels
-  std::uint32_t cells = 16'000'000;  // a last limit: each of the 64 tasks gets a sixteenth of it
+  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
   unsigned threads = 1;
 };
 ```
@@ -33,17 +33,17 @@ struct BrickOptions {
 
 ## Connections
 - [[Settings]] - `references` [EXTRACTED]
-- [[Shared]] - `references` [EXTRACTED]
 - [[allow]] - `defines` [EXTRACTED]
+- [[brick_tables()]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells]] - `defines` [EXTRACTED]
+- [[cells_1]] - `defines` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
 - [[entries]] - `defines` [EXTRACTED]
 - [[margin]] - `defines` [EXTRACTED]
 - [[most_error]] - `defines` [EXTRACTED]
 - [[threads]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_135

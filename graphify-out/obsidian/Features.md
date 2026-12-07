@@ -33,7 +33,7 @@ struct Features {
 <!-- context:end -->
 
 ## Connections
-- [[dot-empty()]] - `method` [EXTRACTED]
+- [[dot-empty()_1]] - `method` [EXTRACTED]
 - [[dot-find()_1]] - `method` [EXTRACTED]
 - [[dot-find_datum()]] - `method` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
@@ -43,7 +43,7 @@ struct Features {
 - [[datums]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[feature_text()]] - `references` [INFERRED]
-- [[list_3]] - `defines` [EXTRACTED]
+- [[list_2]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [INFERRED]
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]

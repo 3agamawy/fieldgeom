@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 83"
-location: "L55"
+community: "Community 41"
+location: "L628"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_41
 ---
 
 # .operator=()
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::operator=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:55)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:628](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:628)
 
 ```cpp
-  Job& operator=(const Job&) = delete;
+  OnThreads& operator=(const OnThreads&) = delete;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Job]] - `method` [EXTRACTED]
+- [[OnThreads]] - `method` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_41

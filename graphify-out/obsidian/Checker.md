@@ -109,7 +109,7 @@ class Checker {
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Shape_10]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[leaves_]] - `defines` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
@@ -117,7 +117,7 @@ class Checker {
 - [[program_]] - `defines` [EXTRACTED]
 - [[tallies_]] - `defines` [EXTRACTED]
 - [[uint32_t_23]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

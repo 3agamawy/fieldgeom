@@ -54,7 +54,7 @@ struct Surface {
 - [[open]] - `defines` [EXTRACTED]
 - [[patch_3]] - `defines` [EXTRACTED]
 - [[patches]] - `defines` [EXTRACTED]
-- [[points_1]] - `defines` [EXTRACTED]
+- [[points_2]] - `defines` [EXTRACTED]
 - [[probed]] - `defines` [EXTRACTED]
 - [[smallest_cell]] - `defines` [EXTRACTED]
 - [[string_5]] - `references` [EXTRACTED]
@@ -62,8 +62,8 @@ struct Surface {
 - [[suspect]] - `defines` [EXTRACTED]
 - [[tolerance]] - `defines` [EXTRACTED]
 - [[triangles]] - `defines` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_121

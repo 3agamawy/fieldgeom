@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 95"
+community: "Community 79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_79
 ---
 
 # pair
@@ -20,6 +20,6 @@ tags:
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Ref]] - `references` [EXTRACTED]
 - [[kinds()_1]] - `references` [EXTRACTED]
-- [[sides()]] - `references` [EXTRACTED]
+- [[sides()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_79

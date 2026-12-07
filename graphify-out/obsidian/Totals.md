@@ -33,7 +33,7 @@ struct Totals {
 - [[edges]] - `defines` [EXTRACTED]
 - [[edges_by_kind]] - `defines` [EXTRACTED]
 - [[edges_not_measured]] - `defines` [EXTRACTED]
-- [[faces]] - `defines` [EXTRACTED]
+- [[faces_1]] - `defines` [EXTRACTED]
 - [[faces_beyond_edges]] - `defines` [EXTRACTED]
 - [[faces_by_kind]] - `defines` [EXTRACTED]
 - [[faces_not_exact]] - `defines` [EXTRACTED]

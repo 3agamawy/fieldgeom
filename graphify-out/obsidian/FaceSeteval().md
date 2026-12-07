@@ -118,7 +118,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[hit_face()]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[near_of()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[scratch_for()]] - `calls` [EXTRACTED]
 - [[sign_of()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 38"
+community: "Community 28"
 location: "L237"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_28
 ---
 
 # Repository layout
@@ -31,4 +31,4 @@ Open in VS Code: [README.md:293](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[specsP1]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_38
+#graphify/concept #graphify/EXTRACTED #community/Community_28

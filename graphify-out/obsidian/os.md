@@ -18,7 +18,7 @@ tags:
 
 ## Connections
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_64

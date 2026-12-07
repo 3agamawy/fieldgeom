@@ -22,6 +22,6 @@ in [[json.h]] · [include/fieldgeom/core/json.h:43](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Level]] - `defines` [EXTRACTED]
+- [[Level_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

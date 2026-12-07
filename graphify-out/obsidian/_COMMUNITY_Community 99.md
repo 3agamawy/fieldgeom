@@ -32,12 +32,12 @@ Where its members come from:
 - [[g_3]] - code - include/fieldgeom/compile/program.h
 - [[identity_1]] - code - include/fieldgeom/compile/program.h
 - [[instance_2]] - code - include/fieldgeom/compile/program.h
-- [[kind_20]] - code - include/fieldgeom/compile/program.h
+- [[kind_22]] - code - include/fieldgeom/compile/program.h
 - [[params_4]] - code - include/fieldgeom/compile/program.h
-- [[place_2]] - code - include/fieldgeom/compile/program.h
+- [[place_5]] - code - include/fieldgeom/compile/program.h
 - [[resource]] - code - include/fieldgeom/compile/program.h
 - [[source_12]] - code - include/fieldgeom/compile/program.h
-- [[stretch_3]] - code - include/fieldgeom/compile/program.h
+- [[stretch_4]] - code - include/fieldgeom/compile/program.h
 - [[to_local_1]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
@@ -48,15 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 232]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_File Header]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
 - [[Leaf]] - degree 15, connects to 6 communities

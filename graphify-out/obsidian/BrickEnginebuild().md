@@ -1,0 +1,35 @@
+---
+source_file: "src/gpu/brick_engine_none.cpp"
+type: "code"
+community: "Community 202"
+location: "L10"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_202
+---
+
+# BrickEngine::build()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::gpu::BrickEngine::build` · in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:10](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:10)
+
+```cpp
+std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, double&,
+                                                std::string& why) {
+  why = "built without the CUDA toolkit";
+  return nullptr;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[BrickEngine]] - `method` [EXTRACTED]
+- [[Tables_4]] - `references` [EXTRACTED]
+- [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_202

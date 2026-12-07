@@ -29,9 +29,7 @@ double box_distance(const Box3& b, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [INFERRED]
-- [[dot-narrow()]] - `calls` [INFERRED]
-- [[dot-out_of_reach()]] - `calls` [INFERRED]
+- [[dot-tip()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

@@ -19,12 +19,12 @@ Where its members come from:
 - [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
 - [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Surface_10]] - code
+- [[Surface_11]] - code
 - [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
 - [[extract()]] - code - src/mesh/surface.cpp
 - [[max_cells]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance_3]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_15]] - code
+- [[uint32_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,7 +34,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_File Header]]
+- 4 edges to [[_COMMUNITY_Community 51]]
 - 3 edges to [[_COMMUNITY_Community 9]]
 - 3 edges to [[_COMMUNITY_Community 179]]
 - 2 edges to [[_COMMUNITY_Community 159]]
@@ -43,8 +43,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 121]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 
 ## Top bridge nodes
 - [[Evaluator]] - degree 10, connects to 4 communities

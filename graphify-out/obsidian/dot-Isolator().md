@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 6"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_6
 ---
 
 # .Isolator()
@@ -27,4 +27,4 @@ in [[bezier.cpp]] · [src/brep/bezier.cpp:135](vscode://file/C:/Users/3agamawy/f
 - [[isolate()]] - `calls` [EXTRACTED]
 - [[vector_58]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_6

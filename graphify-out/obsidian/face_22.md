@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 89"
-location: "L481"
+community: "Community 73"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_73
 ---
 
 # face
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:481](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:481)
+in [[program.h]] · [include/fieldgeom/compile/program.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:104)
 
 ```cpp
-    std::uint32_t face;
+  Vec3 gradient;  // unit vector in world axes
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[End]] - `defines` [EXTRACTED]
+- [[LeafSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_73

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 217"
-location: "L124"
+community: "Community 120"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_120
 ---
 
 # .measure()
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:124)
+`fg::brep::brick::Corners::measure` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:409](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:409)
 
 ```cpp
-  void measure(const Anchors& from, double pad_) {
-    pad = pad_;
+  FG_HD void measure(const Anchors<R>& from) {
     anchors = from.count;
     for (int i = 0; i < anchors; ++i) {
       for (int k = 0; k < 8; ++k) {
-        upper[i][k] = norm(at[k] - from.x[i]);
+        upper[i][k] = norm(at[k] - from.x[i]) + from.err[i];
       }
     }
   }
@@ -32,6 +31,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:124](vscode://file/C:/User
 ## Connections
 - [[Anchors]] - `references` [EXTRACTED]
 - [[Corners]] - `method` [EXTRACTED]
-- [[norm()_3]] - `calls` [INFERRED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_120

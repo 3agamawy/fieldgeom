@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 190"
-location: "L111"
+community: "Community 9"
+location: "L789"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_9
 ---
 
 # cells_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:111](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:111)
+in [[surface.cpp]] · [src/mesh/surface.cpp:789](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:789)
 
-```text
-  Cell* cells_ = nullptr;
+```cpp
+  std::vector<Cell> cells_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `defines` [EXTRACTED]
+- [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -36,7 +36,7 @@ int face_count(Shape s) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
 - [[face_name()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 

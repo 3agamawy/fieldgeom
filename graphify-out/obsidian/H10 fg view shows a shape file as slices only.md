@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 129"
+community: "Community 115"
 location: "L177"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_129
+  - community/Community_115
 ---
 
 # H10: fg view shows a shape file as slices only
@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › The shape file, as built in step 2b
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | H8 | **There is no checksum.** A changed digit gives another valid shape | The file is meant to be read, edited and compared by people. Measured: of 20,000 copies with one random damage, 19,645 were refused, 355 read as a whole shape, 211 of them a different one | Cheap to add later as an optional member |
+> | H3 | **The reader refuses everything it does not know**: an unknown member, kind, version or unit, a missing or wrongly typed member, a name used twice, an id that points at nothing. Each has its own diagnostic code (`shape.*`), all faults that can be named are reported together, and nothing of a refused file is used | Never fail silently. A file from a later version must not be read as somethin …
 
 Open in VS Code: [docs/DECISIONS.md:177](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:177)
 <!-- context:end -->
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:177](vscode://file/C:/Users/3agamawy/fieldge
 - [[A shape file has no edges to draw the slices then give the size of the view]] - `references` [INFERRED]
 - [[view()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_129
+#graphify/rationale #graphify/INFERRED #community/Community_115

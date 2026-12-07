@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/gpu/brick_engine_none.cpp"
 type: "code"
-community: "Community 214"
-location: "L132"
+community: "Community 202"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_202
 ---
 
 # pinned()
@@ -14,18 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:132](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:132)
+in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:15)
 
-```text
-void* pinned(std::size_t bytes) {
-  void* p = nullptr;
-  return cudaMallocHost(&p, bytes) == cudaSuccess ? p : nullptr;
-}
+```cpp
+void* pinned(std::size_t) { return nullptr; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
+- [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_202

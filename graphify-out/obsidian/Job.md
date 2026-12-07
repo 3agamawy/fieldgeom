@@ -44,7 +44,7 @@ class Job {
 - [[dot-Job()]] - `method` [EXTRACTED]
 - [[dot-cancel()]] - `method` [EXTRACTED]
 - [[dot-failure()]] - `method` [EXTRACTED]
-- [[dot-operator=()]] - `method` [EXTRACTED]
+- [[dot-operator=()_1]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-wait()]] - `method` [EXTRACTED]
 - [[Core_1]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 89"
-location: "L493"
+community: "Community 106"
+location: "L568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_106
 ---
 
 # .put_word()
@@ -14,24 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:493](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:493)
+`fg::brep::brick::Sink::put_word` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:568](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:568)
 
 ```cpp
-  void put_word(std::uint32_t w) {
-    float f;
-    std::memcpy(&f, &w, 4);
-    words.push_back(f);
-  }
+  FG_HD void put_word(std::uint32_t w) { set(size++, w); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [EXTRACTED]
-- [[dot-curve()_1]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[dot-head()]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[Encoder]] - `method` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[Sink]] - `method` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_106

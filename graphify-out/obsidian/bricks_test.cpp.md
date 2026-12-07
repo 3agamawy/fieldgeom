@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 205 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 233 lines
 
 Recent commits:
 
+- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
@@ -28,7 +29,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (205 lines)
+> [!abstract]- Full source (233 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -234,6 +235,34 @@ Opening comment:
 >             << points_in_all << " points of " << std::size(kModels) << " parts\n";
 > }
 >
+> // The card also builds the bricks, with the same steps and the same bits.
+> TEST(Bricks, TheGraphicsCardBuildsTheSameBricks) {
+>   std::size_t cells = 0;
+>   for (const char* file : kModels) {
+>     const auto here = bricks_of(file);
+>     ASSERT_NE(here, nullptr) << file;
+>     const auto tables = brick_tables(*here->set, {});
+>     std::string why;
+>     double seconds = 0.0;
+>     const auto card = fg::gpu::BrickEngine::build(*tables, seconds, why);
+>     if (card == nullptr) {
+>       GTEST_SKIP() << "no graphics card: " << why;
+>     }
+>     Bricks there;
+>     ASSERT_TRUE(card->copy(there, why)) << file << ": " << why;
+>     const auto same = [](const auto& a, const auto& b) {
+>       return a.size() == b.size() && std::memcmp(a.data(), b.data(), a.size() * sizeof(a[0])) == 0;
+>     };
+>     EXPECT_TRUE(same(here->grid, there.grid)) << file;
+>     EXPECT_TRUE(same(here->nodes, there.nodes)) << file;
+>     EXPECT_TRUE(same(here->cells, there.cells)) << file;
+>     EXPECT_TRUE(same(here->words, there.words)) << file;
+>     cells += here->cells.size();
+>   }
+>   std::cout << "[ measured ] the graphics card and the processor build the same bits: " << cells
+>             << " cells of " << std::size(kModels) << " parts\n";
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
@@ -246,7 +275,7 @@ Opening comment:
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_of()]] - `contains` [EXTRACTED]
-- [[check_3]] - `imports` [EXTRACTED]
+- [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -258,8 +287,8 @@ Opening comment:
 - [[points_of()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report()]] - `contains` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

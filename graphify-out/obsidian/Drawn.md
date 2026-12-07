@@ -35,7 +35,7 @@ struct Drawn {
 - [[farthest_true_point()]] - `references` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[scene_14]] - `defines` [EXTRACTED]
-- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
 - [[surface_16]] - `defines` [EXTRACTED]
 - [[unique_ptr_7]] - `references` [EXTRACTED]
 

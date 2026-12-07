@@ -156,10 +156,10 @@ Opening comment:
 - [[fgmodel.cpp]] - `imports` [EXTRACTED]
 - [[history.cpp]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_18]] - `imports` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[span_19]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[string_view_32]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

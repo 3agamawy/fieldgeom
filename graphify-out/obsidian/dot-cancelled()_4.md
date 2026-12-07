@@ -22,10 +22,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-read()_1]] - `calls` [EXTRACTED]
+- [[dot-read()_2]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[dot-run()_6]] - `calls` [EXTRACTED]
-- [[dot-start()_1]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

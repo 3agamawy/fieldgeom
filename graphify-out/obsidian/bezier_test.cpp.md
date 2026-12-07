@@ -1034,10 +1034,10 @@ Opening comment:
 - [[sample()]] - `contains` [EXTRACTED]
 - [[spline_at()]] - `contains` [EXTRACTED]
 - [[spline_ref()]] - `contains` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[to_segment()]] - `contains` [EXTRACTED]
 - [[to_stand_in()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

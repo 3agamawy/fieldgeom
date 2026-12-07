@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 104"
-location: "L325"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:325)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:156)
 
 ```cpp
 // How fast the normal of a surface may turn within L of a point of it, in radians per mm.

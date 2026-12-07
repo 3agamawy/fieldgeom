@@ -29,7 +29,7 @@ struct TrimUse {
 - [[dot-read_loops()]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[along]] - `defines` [EXTRACTED]
-- [[edge_4]] - `defines` [EXTRACTED]
+- [[edge_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[uint32_t_28]] - `references` [EXTRACTED]
 

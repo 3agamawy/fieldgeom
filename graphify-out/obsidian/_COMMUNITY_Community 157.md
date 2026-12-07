@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[ReaderFuzz]] - code
-- [[TEST()_7]] - code - tests/reader_fuzz_test.cpp
+- [[TEST()_8]] - code - tests/reader_fuzz_test.cpp
 - [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
 - [[below()]] - code - tests/reader_fuzz_test.cpp
 - [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[mt19937_64_3]] - code
+- [[mt19937_64_5]] - code
 - [[read_file()_3]] - code - tests/reader_fuzz_test.cpp
 - [[size_t_10]] - code
 - [[string_20]] - code
@@ -32,11 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 6, connects to 2 communities
+- [[TEST()_8]] - degree 6, connects to 2 communities
 - [[corrupt()]] - degree 5, connects to 1 community
 - [[below()]] - degree 4, connects to 1 community
 - [[read_file()_3]] - degree 3, connects to 1 community

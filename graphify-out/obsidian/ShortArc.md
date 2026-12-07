@@ -42,11 +42,11 @@ struct ShortArc {
 - [[box_5]] - `defines` [EXTRACTED]
 - [[centre]] - `defines` [EXTRACTED]
 - [[from]] - `defines` [EXTRACTED]
-- [[off]] - `defines` [EXTRACTED]
+- [[off_1]] - `defines` [EXTRACTED]
 - [[on_stand_in()]] - `references` [EXTRACTED]
 - [[radius_1]] - `defines` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
-- [[to]] - `defines` [EXTRACTED]
+- [[to_1]] - `defines` [EXTRACTED]
 - [[to_stand_in()]] - `references` [EXTRACTED]
 - [[turn_1]] - `defines` [EXTRACTED]
 

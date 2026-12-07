@@ -33,7 +33,7 @@ bool History::apply(std::span<const Command> commands, std::string_view label, D
 <!-- context:end -->
 
 ## Connections
-- [[dot-head()_1]] - `calls` [EXTRACTED]
+- [[dot-head()]] - `calls` [EXTRACTED]
 - [[Command]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[History]] - `method` [EXTRACTED]

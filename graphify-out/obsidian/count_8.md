@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 89"
-location: "L443"
+community: "Community 62"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_62
 ---
 
 # count
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:443](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:443)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:88)
 
 ```cpp
-  std::uint32_t count = 0;
+  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
+  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
+  std::uint64_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Encoder]] - `defines` [EXTRACTED]
+- [[CensusEntry]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_62

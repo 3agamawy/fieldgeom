@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 91"
 location: "L612"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_91
 ---
 
 # .read_loops()
@@ -58,13 +58,13 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:612](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Face_9]] - `references` [EXTRACTED]
+- [[Face_23]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[string_66]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_91

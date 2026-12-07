@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 106"
+community: "Community 26"
 location: "L35"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_106
+  - community/Community_26
 ---
 
 # Spatial cache behind an interface (uniform octree or hash grid first)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:35](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
 - [[Technical requirements (brief section 3)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_106
+#graphify/concept #graphify/INFERRED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 162"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_110
 ---
 
 # speed_check.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 454 lines
+File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 485 lines
 
 Recent commits:
 
+- 2026-12-07 · `77440ce1` · bench: fg_speed_check times the build on both, and compares the bits
 - 2026-12-07 · `986ce8b6` · bench: fg_speed_check, the graphics card against all cores at the same error
 
 Opening comment:
@@ -36,10 +37,10 @@ Opening comment:
 // and that time counts against them.
 //
 //   fg_speed_check [--points n] [--check n] [--entries n] [--worth x] [--deepest n]
-//                  [--show-gaps] <file.stp> ...
+//                  [--only-build] [--show-gaps] <file.stp> ...
 ```
 
-> [!abstract]- Full source (454 lines)
+> [!abstract]- Full source (485 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -54,13 +55,14 @@ Opening comment:
 > // and that time counts against them.
 > //
 > //   fg_speed_check [--points n] [--check n] [--entries n] [--worth x] [--deepest n]
-> //                  [--show-gaps] <file.stp> ...
+> //                  [--only-build] [--show-gaps] <file.stp> ...
 > #include <algorithm>
 > #include <chrono>
 > #include <cmath>
 > #include <cstdio>
 > #include <cstdlib>
 > #include <cstring>
+> #include <memory>
 > #include <random>
 > #include <string>
 > #include <thread>
@@ -225,6 +227,7 @@ Opening comment:
 > struct Settings {
 >   std::size_t points = 16'000'000;
 >   std::size_t check = 1'000'000;
+>   bool only_build = false;
 >   bool show_gaps = false;  // also print the points that are right only within the file's gaps
 >   fg::brep::BrickOptions bricks;
 > };
@@ -232,6 +235,7 @@ Opening comment:
 > bool run(const std::string& file, const Settings& settings) {
 >   const unsigned threads = std::max(1U, std::thread::hardware_concurrency());
 >   const auto engine = fg::api::Engine::create();
+>   const Clock::time_point opened = Clock::now();
 >   const auto load = engine->load_file(file);
 >   const auto name = file.substr(file.find_last_of("/\\") + 1);
 >   if (load->wait() != fg::api::JobState::Succeeded || load->scene() == nullptr ||
@@ -239,6 +243,7 @@ Opening comment:
 >     std::printf("%s: no solid (%s)\n", name.c_str(), load->failure().c_str());
 >     return false;
 >   }
+>   const double reading = since(opened);
 >   const std::shared_ptr<const FaceSet> set = load->scene()->solids[0].set;
 >   const fg::brep::FaceSetInfo& info = set->info();
 >   std::printf("\n%s: %zu solid(s), the first has %u faces, %u of them not evaluated\n",
@@ -246,13 +251,16 @@ Opening comment:
 >
 >   fg::brep::BrickOptions options = settings.bricks;
 >   options.threads = threads;
+>   const Clock::time_point first = Clock::now();
+>   const auto tables = brick_tables(*set, options);
+>   const double filling = since(first);
 >   const Clock::time_point start = Clock::now();
 >   const std::shared_ptr<const fg::brep::Bricks> bricks = build_bricks(set, options);
 >   if (bricks == nullptr) {
 >     std::printf("  the solid has no field to cut up\n");
 >     return false;
 >   }
->   const double took = since(start);
+>   const double took = since(start) - filling;
 >   std::size_t redo_cells = 0;
 >   double part_of_cube[3][brick::kLevels + 1] = {};  // by reason and level
 >   for (const brick::Cell& c : bricks->cells) {
@@ -261,8 +269,10 @@ Opening comment:
 >       part_of_cube[c.first][c.count] += std::ldexp(1.0, -3 * static_cast<int>(c.count));
 >     }
 >   }
->   std::printf("  bricks: %.2f s to build, %zu cells (%zu left to the reference), %.1f MB\n", took,
->               bricks->cells.size(), redo_cells, bricks->bytes() / 1048576.0);
+>   std::printf("  bricks: %zu cells (%zu left to the reference), %.1f MB\n", bricks->cells.size(),
+>               redo_cells, bricks->bytes() / 1048576.0);
+>   std::printf("    reading the file %.3f s, tables %.3f s, building on %u threads %.3f s\n",
+>               reading, filling, threads, took);
 >   for (const brick::Reason reason : {brick::kTooLong, brick::kTooCoarse}) {
 >     for (int level = 0; level <= brick::kLevels; ++level) {
 >       if (part_of_cube[reason][level] > 0.0) {
@@ -274,9 +284,29 @@ Opening comment:
 >   }
 >   std::fflush(stdout);
 >   std::string why;
->   const auto card = fg::gpu::BrickEngine::create(*bricks, why);
+>   double seconds[3] = {};
+>   std::unique_ptr<fg::gpu::BrickEngine> card;
+>   for (double& s : seconds) {
+>     card.reset();
+>     card = fg::gpu::BrickEngine::build(*tables, s, why);
+>   }
 >   if (card == nullptr) {
 >     std::printf("  no graphics card: %s\n", why.c_str());
+>   } else {
+>     fg::brep::Bricks there;
+>     const auto same = [](const auto& a, const auto& b) {
+>       return a.size() == b.size() && std::memcmp(a.data(), b.data(), a.size() * sizeof(a[0])) == 0;
+>     };
+>     const bool equal = card->copy(there, why) && same(bricks->grid, there.grid) &&
+>                        same(bricks->nodes, there.nodes) && same(bricks->cells, there.cells) &&
+>                        same(bricks->words, there.words);
+>     std::sort(seconds, seconds + 3);
+>     std::printf("    building on the card %.3f s (middle of 3, %.3f to %.3f), %.1fx. %s\n",
+>                 seconds[1], seconds[0], seconds[2], took / seconds[1],
+>                 equal ? "The same bits" : "DIFFERENT BITS");
+>   }
+>   if (settings.only_build) {
+>     return true;
 >   }
 >
 >   bool good = true;
@@ -482,6 +512,8 @@ Opening comment:
 >       settings.check = std::max<std::size_t>(1, number());
 >     } else if (arg == "--entries") {
 >       settings.bricks.entries = static_cast<std::uint32_t>(number());
+>     } else if (arg == "--only-build") {
+>       settings.only_build = true;
 >     } else if (arg == "--show-gaps") {
 >       settings.show_gaps = true;
 >     } else if (arg == "--worth") {
@@ -510,18 +542,19 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dump()_1]] - `contains` [EXTRACTED]
+- [[dump()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[main()]] - `contains` [EXTRACTED]
 - [[make_points()]] - `contains` [EXTRACTED]
+- [[memory_1]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 - [[why_unsure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_110

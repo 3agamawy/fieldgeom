@@ -22,11 +22,11 @@ Where its members come from:
 - [[is_zero()]] - code - tests/reader_test.cpp
 - [[map]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_11]] - code
+- [[vector_15]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_1]] - code - tests/reader_test.cpp
-- [[y]] - code - tests/reader_test.cpp
-- [[z]] - code - tests/reader_test.cpp
+- [[x_3]] - code - tests/reader_test.cpp
+- [[y_2]] - code - tests/reader_test.cpp
+- [[z_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +38,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 48]]
 - 4 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 172]]
 - 2 edges to [[_COMMUNITY_Community 139]]
 - 2 edges to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
 - [[expect_part()]] - degree 10, connects to 6 communities
+- [[vector_15]] - degree 9, connects to 5 communities
 - [[XV3]] - degree 10, connects to 4 communities
-- [[expect_geometry()]] - degree 9, connects to 4 communities
+- [[expect_geometry()]] - degree 9, connects to 3 communities
 - [[expect_vec()]] - degree 8, connects to 3 communities
-- [[by_entity()]] - degree 7, connects to 2 communities

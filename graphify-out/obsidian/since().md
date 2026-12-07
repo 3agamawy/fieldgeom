@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L39"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:39)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:40)
 
 ```cpp
 double since(Clock::time_point from) {
@@ -24,7 +24,7 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[time_point]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]

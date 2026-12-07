@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 215"
+community: "Community 31"
 location: "L238"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_31
 ---
 
 # Criterion 28 passes: on eight models every face is in a feature or unrecognised, none in both and none in neither
@@ -26,4 +26,4 @@ Open in VS Code: [docs/reports/P2.md:238](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[feature_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_215
+#graphify/concept #graphify/EXTRACTED #community/Community_31

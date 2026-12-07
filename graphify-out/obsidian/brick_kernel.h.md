@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 553 lines
+File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 557 lines
 
 Recent commits:
 
+- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
@@ -55,7 +56,7 @@ Opening comment:
 // past its end (kPastStart, kPastEnd), so that the chain has no gaps. In the list of a brick such
 ```
 
-> [!abstract]- Full source (553 lines)
+> [!abstract]- Full source (557 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -572,19 +573,9 @@ Opening comment:
 >   return o;
 > }
 >
-> // The brick a point of the world is in, as its place in View::cells. kNoCell outside the cube.
-> inline constexpr std::uint32_t kNoCell = 0xFFFFFFFFU;
-> FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
->   const double fx = (px - view.x) * view.scale;
->   const double fy = (py - view.y) * view.scale;
->   const double fz = (pz - view.z) * view.scale;
->   const double top = static_cast<double>(1U << kLevels);
->   if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
->     return kNoCell;
->   }
->   const std::uint32_t ix = static_cast<std::uint32_t>(fx);
->   const std::uint32_t iy = static_cast<std::uint32_t>(fy);
->   const std::uint32_t iz = static_cast<std::uint32_t>(fz);
+> // The brick at a place given in whole steps of the finest level, as its place in View::cells.
+> FG_HD std::uint32_t cell_of(const View& view, std::uint32_t ix, std::uint32_t iy,
+>                             std::uint32_t iz) {
 >   int shift = kLevels - view.grid_level;
 >   std::uint32_t at =
 >       view.grid[(((iz >> shift) << view.grid_level | (iy >> shift)) << view.grid_level) |
@@ -595,6 +586,20 @@ Opening comment:
 >                     (((iz >> shift) & 1U) << 2 | ((iy >> shift) & 1U) << 1 | ((ix >> shift) & 1U))];
 >   }
 >   return at & ~kLeafBit;
+> }
+>
+> // The brick a point of the world is in. kNoCell outside the cube.
+> inline constexpr std::uint32_t kNoCell = 0xFFFFFFFFU;
+> FG_HD std::uint32_t cell_at(const View& view, double px, double py, double pz) {
+>   const double fx = (px - view.x) * view.scale;
+>   const double fy = (py - view.y) * view.scale;
+>   const double fz = (pz - view.z) * view.scale;
+>   const double top = static_cast<double>(1U << kLevels);
+>   if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
+>     return kNoCell;
+>   }
+>   return cell_of(view, static_cast<std::uint32_t>(fx), static_cast<std::uint32_t>(fy),
+>                  static_cast<std::uint32_t>(fz));
 > }
 >
 > // The answer at a point of the world. Outside the cube the reference is asked.
@@ -628,12 +633,13 @@ Opening comment:
 - [[View]] - `contains` [EXTRACTED]
 - [[Vote]] - `contains` [EXTRACTED]
 - [[Why]] - `contains` [EXTRACTED]
+- [[brick_parts.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_3]] - `contains` [EXTRACTED]
+- [[cross()_4]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dot()_3]] - `contains` [EXTRACTED]
+- [[dot()_4]] - `contains` [EXTRACTED]
 - [[evaluate()_2]] - `contains` [EXTRACTED]
 - [[finish_radial()]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `contains` [EXTRACTED]
@@ -641,15 +647,16 @@ Opening comment:
 - [[lookup()]] - `contains` [EXTRACTED]
 - [[loosened()]] - `contains` [EXTRACTED]
 - [[nearby()]] - `contains` [EXTRACTED]
-- [[norm()_3]] - `contains` [EXTRACTED]
-- [[operator+()_2]] - `contains` [EXTRACTED]
+- [[norm()_4]] - `contains` [EXTRACTED]
+- [[operator+()_3]] - `contains` [EXTRACTED]
 - [[radial()_1]] - `contains` [EXTRACTED]
-- [[root()]] - `contains` [EXTRACTED]
+- [[root()_1]] - `contains` [EXTRACTED]
 - [[size()]] - `contains` [EXTRACTED]
 - [[size_of()]] - `contains` [EXTRACTED]
 - [[size_of_face()]] - `contains` [EXTRACTED]
 - [[smaller()]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `contains` [EXTRACTED]
+- [[stduint32_t cell_of()]] - `contains` [EXTRACTED]
 - [[stduint32_t word()]] - `contains` [EXTRACTED]
 - [[unit_of()]] - `contains` [EXTRACTED]
 - [[v3()]] - `contains` [EXTRACTED]

@@ -733,9 +733,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Array_9]] - `imports` [EXTRACTED]
 - [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - `rationale_for` [INFERRED]
 - [[GeneratedFile]] - `contains` [EXTRACTED]
-- [[Model_9]] - `imports` [EXTRACTED]
+- [[Model_7]] - `imports` [EXTRACTED]
 - [[P1 criterion 3 geometry within one unit in the last place]] - `implements` [INFERRED]
 - [[P1 criterion 4 units (the mm, inch and metre models agree)]] - `implements` [INFERRED]
 - [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - `implements` [INFERRED]
@@ -759,7 +760,6 @@ Opening comment:
 - [[XV3]] - `contains` [EXTRACTED]
 - [[XVertex]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[array_7]] - `imports` [EXTRACTED]
 - [[by_entity()]] - `contains` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -789,9 +789,9 @@ Opening comment:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_surface()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_78]] - `imports` [EXTRACTED]
+- [[vector_79]] - `imports` [EXTRACTED]
 - [[with_spline_surface()]] - `contains` [EXTRACTED]
 - [[within_ulp()]] - `contains` [EXTRACTED]
 

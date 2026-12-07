@@ -55,7 +55,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Exchange-File Records]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
 - [[parse_exchange_file()]] - degree 8, connects to 5 communities

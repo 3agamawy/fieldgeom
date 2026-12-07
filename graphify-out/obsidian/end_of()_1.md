@@ -25,7 +25,6 @@ IVec3 end_of(const PieceCurve& c) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-end_point()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[TEST()]] - `calls` [INFERRED]

@@ -471,7 +471,7 @@ Recent commits:
 - [[Scratch_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
-- [[check_3]] - `imports` [EXTRACTED]
+- [[check_2]] - `imports` [EXTRACTED]
 - [[check()]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -482,7 +482,7 @@ Recent commits:
 - [[planar_area()]] - `contains` [EXTRACTED]
 - [[point_at()_1]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_73]] - `imports` [EXTRACTED]
+- [[string_74]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 

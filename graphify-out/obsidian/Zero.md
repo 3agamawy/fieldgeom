@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 6"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_6
 ---
 
 # Zero
@@ -37,6 +37,6 @@ struct Zero {
 - [[hi_3]] - `defines` [EXTRACTED]
 - [[isolate()]] - `references` [EXTRACTED]
 - [[lo_3]] - `defines` [EXTRACTED]
-- [[simple_1]] - `defines` [EXTRACTED]
+- [[simple]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_6

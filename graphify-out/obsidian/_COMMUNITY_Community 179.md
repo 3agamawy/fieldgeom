@@ -35,8 +35,8 @@ Where its members come from:
 - [[occurrence()]] - code - src/api/scene.cpp
 - [[path_text()]] - code - src/api/scene.cpp
 - [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_9]] - code
-- [[string_30]] - code
+- [[shared_ptr_8]] - code
+- [[string_26]] - code
 - [[string_view_13]] - code
 - [[string_view_14]] - code
 - [[to_]] - code - src/api/engine.cpp
@@ -50,30 +50,31 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 87]]
 - 5 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 110]]
 - 3 edges to [[_COMMUNITY_Community 171]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
 - 2 edges to [[_COMMUNITY_Community 44]]
 - 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Exchange-File Records]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 32, connects to 16 communities
+- [[JobContext]] - degree 32, connects to 17 communities
 - [[build_scene()]] - degree 6, connects to 3 communities
 - [[describe()]] - degree 4, connects to 3 communities
 - [[shape_scene()]] - degree 10, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 33
 ---
 
 # Community 41
 
-**Members:** 36 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,42 +14,39 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACircleOrEllipseEdgeStaysWithinTheChordTolerance]] - code
-- [[AClosedEdgeOnACurveThatDoesNotCloseIsReportedAndDrawnAlongTheWholeCurve]] - code
-- [[AClosedEdgeStartsAtItsVertexAndGoesOnceAroundItsCurve]] - code
-- [[ACurveThatCannotBeReadIsReportedAndItsEdgeIsKept]] - code
-- [[ACurveWhoseDataDoNotFitTogetherGivesTheOriginAndIsNotDrawn]] - code
-- [[ALineEdgeIsItsTwoEnds]] - code
-- [[ARationalCurveOfDegreeTwoIsAnExactQuarterCircle]] - code
-- [[ASplineEdgeStaysWithinTheChordTolerance]] - code
-- [[AnEdgeOverTheStartOfAClosedCurveGoesAround]] - code
-- [[AnEdgeRunsFromItsFirstParameterToItsSecondAlsoDownwardsAndInside]] - code
-- [[AnEdgeWithoutACurveThatCanBeEvaluatedIsNotDrawn]] - code
-- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
-- [[ClosedMeansThatTheCurveEndsWhereItStarts]] - code
-- [[CountsTheFacesThatCanReachBeyondTheirEdges]] - code
-- [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
-- [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
-- [[IncludesASplineEdgeThatLeavesTheBox]] - code
-- [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
-- [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
-- [[Polyline]] - code
-- [[Spline_1]] - code
-- [[SplineReader]] - code
-- [[TEST()_14]] - code - tests/spline_test.cpp
-- [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
-- [[by_definition()]] - code - tests/spline_test.cpp
-- [[cubic()]] - code - tests/spline_test.cpp
-- [[degree_1]] - code - include/fieldgeom/brep/model.h
-- [[distance_to_polyline()]] - code - tests/spline_test.cpp
-- [[distance_to_segment()]] - code - tests/spline_test.cpp
-- [[high()]] - code - tests/spline_test.cpp
-- [[knots_1]] - code - include/fieldgeom/brep/model.h
-- [[low()]] - code - tests/spline_test.cpp
-- [[points_8]] - code - include/fieldgeom/brep/model.h
-- [[quarter()]] - code - tests/spline_test.cpp
-- [[uniform()]] - code - tests/spline_test.cpp
-- [[weights_1]] - code - include/fieldgeom/brep/model.h
+- [[dot-Array()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[dot-all()]] - code - src/brep/bricks_build.cpp
+- [[dot-copy()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-data()]] - code - src/brep/bricks_build.cpp
+- [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
+- [[dot-grow()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-ok()]] - code - src/brep/bricks_build.cpp
+- [[dot-operator=()]] - code - src/brep/bricks_build.cpp
+- [[dot-put()]] - code - src/brep/bricks_build.cpp
+- [[dot-read()]] - code - src/brep/bricks_build.cpp
+- [[dot-resize()]] - code - src/brep/bricks_build.cpp
+- [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
+- [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[Array_1]] - code - src/brep/bricks_build.cpp
+- [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
+- [[Bricksview()]] - code - src/brep/bricks_build.cpp
+- [[OnThreads]] - code - src/brep/bricks_build.cpp
+- [[busy_]] - code - src/brep/bricks_build.cpp
+- [[condition_variable]] - code
+- [[done_]] - code - src/brep/bricks_build.cpp
+- [[job_]] - code - src/brep/bricks_build.cpp
+- [[mutex_]] - code - src/brep/bricks_build.cpp
+- [[pool_]] - code - src/brep/bricks_build.cpp
+- [[round_]] - code - src/brep/bricks_build.cpp
+- [[size_t_16]] - code
+- [[start_]] - code - src/brep/bricks_build.cpp
+- [[stop_]] - code - src/brep/bricks_build.cpp
+- [[string_40]] - code
+- [[uint64_t_19]] - code
+- [[v_]] - code - src/brep/bricks_build.cpp
+- [[vector_46]] - code
+- [[why_]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,23 +56,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 48]]
-- 8 edges to [[_COMMUNITY_Community 72]]
-- 7 edges to [[_COMMUNITY_Expected Part Data]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 160]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 89]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 34, connects to 10 communities
-- [[TEST()_14]] - degree 41, connects to 5 communities
-- [[by_definition()]] - degree 7, connects to 3 communities
-- [[distance_to_polyline()]] - degree 5, connects to 3 communities
-- [[distance_to_segment()]] - degree 4, connects to 2 communities
+- [[OnThreads]] - degree 29, connects to 3 communities
+- [[Bricksview()]] - degree 4, connects to 3 communities
+- [[vector_46]] - degree 10, connects to 2 communities
+- [[Bricksbytes()]] - degree 3, connects to 2 communities
+- [[size_t_16]] - degree 6, connects to 1 community

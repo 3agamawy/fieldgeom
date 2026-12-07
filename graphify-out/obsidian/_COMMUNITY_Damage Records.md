@@ -21,8 +21,8 @@ Where its members come from:
 - [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
 - [[dot-name()_1]] - code - include/fieldgeom/io/source.h
 - [[dot-name()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_5]] - code - include/fieldgeom/io/source.h
 - [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
 - [[dot-read_at()_2]] - code - include/fieldgeom/io/source.h
 - [[dot-size()_2]] - code - include/fieldgeom/io/source.h
@@ -34,8 +34,8 @@ Where its members come from:
 - [[bytes__2]] - code - include/fieldgeom/io/source.h
 - [[file_]] - code - include/fieldgeom/io/source.h
 - [[size_t_25]] - code
-- [[span_16]] - code
-- [[string_70]] - code
+- [[span_17]] - code
+- [[string_71]] - code
 - [[uint64_t_34]] - code
 - [[uint64_t_35]] - code
 
@@ -47,10 +47,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 68]]
 - 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
 - [[FileSource]] - degree 13, connects to 3 communities

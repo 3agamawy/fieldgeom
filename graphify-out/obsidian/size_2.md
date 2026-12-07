@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 67"
-location: "L144"
+community: "Community 108"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_108
 ---
 
 # size
@@ -14,20 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:144](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:144)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:114)
 
 ```cpp
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
+  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
+  double size = 1.0;               // roughly how far the stretch reaches
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check_triangles()]] - `calls` [EXTRACTED]
-- [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-grow()]] - `calls` [EXTRACTED]
-- [[dot-make_triangles()]] - `calls` [EXTRACTED]
-- [[dot-place_corners()]] - `calls` [EXTRACTED]
-- [[dot-split()]] - `calls` [EXTRACTED]
-- [[Cell_1]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_108

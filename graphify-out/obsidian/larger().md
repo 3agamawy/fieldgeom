@@ -22,8 +22,9 @@ FG_HD float larger(float a, float b) { return a < b ? b : a; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[grow()_3]] - `calls` [INFERRED]
 - [[nearby()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

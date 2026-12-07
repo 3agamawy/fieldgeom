@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 106"
+community: "Community 16"
 location: "L26"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_16
 ---
 
 # U15: GATE 0 passed on 2026-12-03; "approved" covers ARCHITECTURE and the P1 and P2 pass criteria
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:26](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[specsP1]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_106
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

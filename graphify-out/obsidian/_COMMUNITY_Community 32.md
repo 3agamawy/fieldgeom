@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-add()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_6]] - code - tools/gen_step_fixtures.py
 - [[dot-close()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-context()]] - code - tools/gen_step_fixtures.py
 - [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
@@ -27,7 +27,7 @@ Where its members come from:
 - [[dot-point()]] - code - tools/gen_step_fixtures.py
 - [[dot-product()]] - code - tools/gen_step_fixtures.py
 - [[dot-reserve()]] - code - tools/gen_step_fixtures.py
-- [[dot-set()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-text()_2]] - code - tools/gen_step_fixtures.py
 - [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
 - [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py

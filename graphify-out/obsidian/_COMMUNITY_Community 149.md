@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 149
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_3]] - code
-- [[Surface_7]] - code
-- [[base64()]] - code - apps/fg/view_slices.cpp
-- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
-- [[put()]] - code - apps/fg/view_slices.cpp
-- [[put_f32()]] - code - apps/fg/view_slices.cpp
-- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
-- [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_4]] - code
-- [[string_15]] - code
-- [[vector_23]] - code
-- [[vector()_1]] - code - apps/fg/view_slices.cpp
-- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
+- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
+- [[code_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[effect]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
+- [[line_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[message]] - code - include/fieldgeom/core/diagnostic.h
+- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[uint32_t_13]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,19 +34,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 161]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[view_slices_json()]] - degree 16, connects to 7 communities
-- [[evaluate_slices()]] - degree 7, connects to 4 communities
-- [[vector()_1]] - degree 4, connects to 3 communities
-- [[put()]] - degree 6, connects to 1 community
-- [[base64()]] - degree 4, connects to 1 community
+- [[dot-items()]] - degree 20, connects to 15 communities
+- [[Diagnostic]] - degree 25, connects to 9 communities
+- [[vector_22]] - degree 2, connects to 1 community

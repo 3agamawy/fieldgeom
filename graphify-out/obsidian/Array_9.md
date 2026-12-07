@@ -1,0 +1,32 @@
+---
+source_file: ""
+type: "code"
+community: "Community 87"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_87
+---
+
+# Array
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+<!-- context:end -->
+
+## Connections
+- [[Level]] - `references` [EXTRACTED]
+- [[Tree]] - `references` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
+- [[graph.h]] - `imports` [EXTRACTED]
+- [[mesh_test.cpp]] - `imports` [EXTRACTED]
+- [[primitive.h]] - `imports` [EXTRACTED]
+- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[schema.h]] - `imports` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
+- [[shape.cpp]] - `imports` [EXTRACTED]
+- [[surface.cpp]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_87

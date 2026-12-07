@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 145"
+community: "Community 167"
 location: "L230"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_167
 ---
 
 # Part 2d: edges that are B-spline curves, hyperbolas or parabolas; a face with such an edge is evaluated like any other; B-spline surfaces and swept surfaces wait for P5
@@ -71,4 +71,4 @@ Open in VS Code: [docs/specs/P2.md:230](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Part 2d edges on B-spline curves, hyperbolas and parabolas; 364 of 364 tests pass on both compilers; criteria 30 to 35 pass]] - `references` [EXTRACTED]
 - [[U20 B-spline edge curves are their own step right after step 2, behind its own gate and before step 3]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_145
+#graphify/concept #graphify/EXTRACTED #community/Community_167

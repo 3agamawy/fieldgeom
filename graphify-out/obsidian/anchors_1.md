@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 154"
-location: "L112"
+community: "Community 11"
+location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_11
 ---
 
 # anchors
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:112)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:397](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:397)
 
 ```cpp
-  int anchors = 0;
+  int anchors;
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Corners]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_11

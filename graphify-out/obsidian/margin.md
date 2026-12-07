@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 104"
-location: "L21"
+community: "Community 135"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_135
 ---
 
 # margin
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:21)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:25)
 
 ```cpp
   double margin = 0.25;  // how far the cube reaches past the solid, as a part of its size
@@ -24,4 +24,4 @@ in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:21](vscode://file/C:/Users/3
 ## Connections
 - [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_135

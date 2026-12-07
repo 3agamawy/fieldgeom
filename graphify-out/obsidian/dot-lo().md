@@ -22,9 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-boundary()]] - `calls` [INFERRED]
 - [[dot-box()_2]] - `calls` [INFERRED]
-- [[dot-narrow()]] - `calls` [INFERRED]
 - [[dot-offer()]] - `calls` [INFERRED]
 - [[dot-one_root()]] - `calls` [INFERRED]
 - [[dot-range()_1]] - `calls` [INFERRED]
@@ -44,13 +42,13 @@ tags:
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
-- [[foot()]] - `calls` [INFERRED]
+- [[foot()_1]] - `calls` [INFERRED]
 - [[hull()_1]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()]] - `calls` [INFERRED]
+- [[make_stretch()_1]] - `calls` [INFERRED]
 - [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]

@@ -40,7 +40,7 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 
 ## Connections
 - [[Face_14]] - `references` [EXTRACTED]
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_exact()]] - `calls` [EXTRACTED]

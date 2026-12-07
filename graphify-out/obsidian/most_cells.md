@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 120"
-location: "L950"
+community: "Community 56"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_56
 ---
 
 # most_cells
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:950](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:950)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:39)
 
 ```cpp
-  std::uint32_t most_cells = 0;
+  u32 most_cells;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Task]] - `defines` [EXTRACTED]
+- [[Plan]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_56

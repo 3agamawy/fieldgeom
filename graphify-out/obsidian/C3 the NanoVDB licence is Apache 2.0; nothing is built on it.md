@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 28"
+community: "Community 2"
 location: "L175"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_2
 ---
 
 # C3: the NanoVDB licence is Apache 2.0; nothing is built on it
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:175](vscode://file/C:/Users/3agamawy/fi
 - [[OpenVDB with NanoVDB (Apache-2.0, a candidate compared with a hash grid at gate G1)]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_2

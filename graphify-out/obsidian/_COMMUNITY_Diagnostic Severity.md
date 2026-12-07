@@ -41,9 +41,9 @@ Where its members come from:
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_57]] - code
+- [[string_52]] - code
 - [[uint64_t_23]] - code
-- [[vector_60]] - code
+- [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,9 +53,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 

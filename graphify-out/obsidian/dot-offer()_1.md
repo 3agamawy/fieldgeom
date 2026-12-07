@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 217"
-location: "L86"
+community: "Community 11"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_11
 ---
 
 # .offer()
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:86)
+`fg::brep::brick::Anchors::offer` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:139)
 
 ```cpp
-  void offer(double distance, const Vec3& point) {
+  FG_HD void offer(R distance, const P<R>& point, R error, R same) {
     for (int i = 0; i < count; ++i) {
-      if (norm(x[i] - point) < kSame) {
+      const P<R> d = x[i] - point;
+      if (dot(d, d) < same * same) {
         return;
       }
     }
@@ -33,16 +34,20 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:86](vscode://file/C:/Users
     for (; i > 0 && far[i - 1] > distance; --i) {
       x[i] = x[i - 1];
       far[i] = far[i - 1];
+      err[i] = err[i - 1];
     }
     x[i] = point;
     far[i] = distance;
+    err[i] = error;
   }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-offer()_1]] - `calls` [EXTRACTED]
 - [[Anchors]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_3]] - `calls` [INFERRED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_11

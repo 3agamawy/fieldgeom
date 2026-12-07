@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 162"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_40
 ---
 
 # cstring
@@ -18,7 +18,6 @@ tags:
 
 ## Connections
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
@@ -29,4 +28,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_162
+#graphify/concept #graphify/EXTRACTED #community/Community_40

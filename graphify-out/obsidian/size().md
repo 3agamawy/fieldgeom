@@ -22,7 +22,7 @@ FG_HD float size(float x) { return x < 0.0F ? -x : x; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]

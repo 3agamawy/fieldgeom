@@ -15,15 +15,14 @@ Where its members come from:
 
 ## Members
 - [[dot-attr()]] - code - src/step/schema.h
-- [[dot-attr_name()]] - code - src/step/schema.h
 - [[dot-classify()_1]] - code - src/step/schema.h
+- [[dot-ent()]] - code - src/step/reader_impl.h
 - [[dot-find()_4]] - code - src/step/schema.h
 - [[dot-get()_2]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
 - [[dot-is_a()]] - code - src/step/schema.h
 - [[dot-offset()]] - code - src/step/schema.h
 - [[dot-principal()]] - code - src/step/reader_impl.h
-- [[Attr]] - code - src/step/schema.h
 - [[AttrsAttrs()]] - code - src/step/reader.cpp
 - [[Deferred]] - code - src/step/schema.h
 - [[Ent]] - code - src/step/schema.h
@@ -33,7 +32,10 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
+- [[ReaderReader()]] - code - src/step/reader.cpp
+- [[Readerget()]] - code - src/step/reader.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
+- [[Readerrole()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -41,19 +43,17 @@ Where its members come from:
 - [[Unknown]] - code - src/step/schema.h
 - [[Unsupported]] - code - src/step/schema.h
 - [[ancestors]] - code - src/step/schema.h
-- [[array]] - code
+- [[array_2]] - code
 - [[attrs_1]] - code - src/step/schema.h
 - [[attrs_2]] - code - src/step/schema.cpp
 - [[by_name_]] - code - src/step/schema.h
 - [[entities_]] - code - src/step/schema.h
-- [[index]] - code - src/step/schema.h
 - [[label]] - code - src/step/schema.h
 - [[label_1]] - code - src/step/schema.cpp
 - [[layout]] - code - src/step/schema.h
 - [[matches()]] - code - src/step/schema.cpp
 - [[name]] - code - src/step/schema.h
 - [[name_1]] - code - src/step/schema.cpp
-- [[owner_1]] - code - src/step/schema.h
 - [[pair_1]] - code
 - [[pattern]] - code - src/step/schema.cpp
 - [[role_1]] - code - src/step/schema.h
@@ -80,18 +80,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Exchange-File Records]]
-- 9 edges to [[_COMMUNITY_Community 7]]
+- 17 edges to [[_COMMUNITY_Exchange-File Records]]
+- 8 edges to [[_COMMUNITY_Community 168]]
+- 7 edges to [[_COMMUNITY_Community 8]]
 - 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
+- [[Schema]] - degree 19, connects to 4 communities
 - [[schema.cpp]] - degree 16, connects to 4 communities
-- [[Attr]] - degree 13, connects to 4 communities
-- [[Schema]] - degree 19, connects to 3 communities
+- [[Readerget()]] - degree 9, connects to 4 communities
+- [[Readerrole()]] - degree 8, connects to 4 communities
 - [[Ent]] - degree 14, connects to 3 communities
-- [[Readerunusable()]] - degree 9, connects to 3 communities

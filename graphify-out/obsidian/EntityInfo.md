@@ -37,7 +37,7 @@ struct EntityInfo {
 - [[Role]] - `references` [EXTRACTED]
 - [[Schema]] - `references` [EXTRACTED]
 - [[ancestors]] - `defines` [EXTRACTED]
-- [[array]] - `references` [EXTRACTED]
+- [[array_2]] - `references` [EXTRACTED]
 - [[attrs_1]] - `defines` [EXTRACTED]
 - [[label]] - `defines` [EXTRACTED]
 - [[layout]] - `defines` [EXTRACTED]

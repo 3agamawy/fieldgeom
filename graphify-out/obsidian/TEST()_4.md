@@ -42,7 +42,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
 - [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[codes()_1]] - `calls` [EXTRACTED]
+- [[codes()_2]] - `calls` [EXTRACTED]
 - [[compile()]] - `calls` [INFERRED]
 - [[compile_test.cpp]] - `contains` [EXTRACTED]
 - [[ops()]] - `calls` [EXTRACTED]

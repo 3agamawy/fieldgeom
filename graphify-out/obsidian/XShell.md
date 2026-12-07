@@ -33,9 +33,9 @@ struct XShell {
 - [[closed_1]] - `defines` [EXTRACTED]
 - [[e]] - `defines` [EXTRACTED]
 - [[f]] - `defines` [EXTRACTED]
-- [[faces_4]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[genus]] - `defines` [EXTRACTED]
-- [[id_5]] - `defines` [EXTRACTED]
+- [[id_6]] - `defines` [EXTRACTED]
 - [[is_void]] - `defines` [EXTRACTED]
 - [[l]] - `defines` [EXTRACTED]
 - [[misoriented]] - `defines` [EXTRACTED]
@@ -44,7 +44,7 @@ struct XShell {
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_11]] - `references` [EXTRACTED]
 - [[uint64_t_7]] - `references` [EXTRACTED]
-- [[v_2]] - `defines` [EXTRACTED]
+- [[v_1]] - `defines` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_134

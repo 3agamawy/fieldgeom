@@ -18,8 +18,8 @@ Where its members come from:
 - [[Scene_10]] - code
 - [[edits]] - code - apps/fg/model.h
 - [[scene_11]] - code - apps/fg/model.h
-- [[shared_ptr_8]] - code
-- [[string_25]] - code
+- [[shared_ptr_7]] - code
+- [[string_23]] - code
 - [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)

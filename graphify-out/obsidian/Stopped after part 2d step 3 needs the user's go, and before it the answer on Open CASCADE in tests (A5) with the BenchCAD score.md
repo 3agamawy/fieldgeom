@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsTASKS|docs/TASKS.md]] › Task list
 > **2026-12-07: step 4, the GPU speed check, is measured** (`reports/STEP4.md`). Correct and precise:
 > pass. Speed with everything counted: 1.9x to 3.6x on scattered points and 1.7x to 27.8x on slices,
-> against all 12 threads. **Stopped here for your decision on what comes next.**
+> against all 12 threads.
 
 Open in VS Code: [docs/TASKS.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md:54)
 <!-- context:end -->

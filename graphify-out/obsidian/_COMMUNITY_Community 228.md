@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Face_14]] - code
-- [[Model_11]] - code
+- [[Model_8]] - code
 - [[brepmodel.cpp]] - code - src/brep/model.cpp
 - [[is_conic()]] - code - include/fieldgeom/brep/model.h
 - [[is_exact()]] - code - src/brep/model.cpp
@@ -28,12 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
 - [[is_conic()]] - degree 5, connects to 4 communities

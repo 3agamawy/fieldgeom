@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 223"
-location: "L28"
+community: "Community 41"
+location: "L682"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_41
 ---
 
 # .ok()
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:28)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:682](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:682)
 
-```text
-  bool ok() const { return first == cudaSuccess; }
+```cpp
+  bool ok() const { return why_.empty(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_3]] - `calls` [EXTRACTED]
-- [[Check]] - `method` [EXTRACTED]
+- [[OnThreads]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_41

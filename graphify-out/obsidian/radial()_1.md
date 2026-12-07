@@ -28,10 +28,10 @@ FG_HD Radial radial(const float* v, V3 p, bool direct) {  // v: a z R c
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[dot()_3]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [EXTRACTED]
 - [[finish_radial()]] - `calls` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]

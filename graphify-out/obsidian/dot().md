@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 154"
-location: "L23"
+community: "Community 11"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_11
 ---
 
 # dot()
@@ -14,20 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:23)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:39)
 
 ```cpp
-constexpr double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+template <class R>
+FG_HD R dot(const P<R>& a, const P<R>& b) {
+  return a.x * b.x + a.y * b.y + a.z * b.z;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
-- [[inverse()_1]] - `calls` [EXTRACTED]
-- [[make_frame()]] - `calls` [INFERRED]
+- [[dot-beats()]] - `calls` [EXTRACTED]
+- [[dot-offer()_1]] - `calls` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[axial()]] - `calls` [EXTRACTED]
+- [[beaten()]] - `calls` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[curve()_1]] - `calls` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
+- [[feet_of()]] - `calls` [EXTRACTED]
+- [[foot()]] - `calls` [EXTRACTED]
+- [[near_to()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
-- [[orthonormality_error()]] - `calls` [INFERRED]
-- [[to_local()]] - `calls` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[span()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_11

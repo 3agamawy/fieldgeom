@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/brep/brick_tree.h"
+type: "code"
+community: "Community 66"
+location: "L983"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_66
+---
+
+# uses
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:983](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:983)
+
+```cpp
+  std::vector<UseT<double>> uses;
+```
+<!-- context:end -->
+
+## Connections
+- [[Tables]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_66

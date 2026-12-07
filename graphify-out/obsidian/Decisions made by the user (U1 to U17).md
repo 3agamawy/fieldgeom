@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 28"
+community: "Community 43"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_43
 ---
 
 # Decisions made by the user (U1 to U17)
@@ -45,6 +45,11 @@ tags:
 > | U22 | **Part 2d started and its pass criteria 30 to 35 confirmed, 2026-12-06** (`specs/P2.md`, sections 11 and 12). Hyperbola and parabola edges are read in it together with the B-spline edge curves. Meshes, sheets and wireframe wait until a part of yours needs one (`OPEN_QUESTIONS.md`, A8). You also allowed me to read, from the view pages of your two own files, the shares of slice samples by st …
 > | U23 | **Step 3 started, with a shaded 3D view for shape files added to it, 2026-12-06** (`specs/P2.md`, section 13). Its pass criteria 36 to 39 were given to you that day, and you started the step without changing them. The targets of criterion 38 are set with you from the numbers measured in the step |
 > | U24 | **Step 4 started, 2026-12-06.** You approved the CUDA download and the pass marks 40 to 42 (`specs/STEP4.md`), and that I go straight through to the speed result. This answers B1 and ends U10 |
+> | U25 | **The heavy work moves to the GPU before the web viewer is built, 2026-12-07.** In three stages (`reports/STEP5.md`): preparing a part, keeping the data on the GPU and solving the leftover points there, then `fg view` and `fg probe`. The processor keeps reading the file, giving the GPU its work, single points, and the exact reference that judges the GPU. Not covered: shape files, the shade …
+> | U26 | **What the GPU work is for: an AI that optimises toolpaths and designs by running thousands of simulations quickly, 2026-12-07.** So the measure is simulations a second, and the work must be able to spread over many GPUs. The time for one part is not the measure |
+> | U27 | **Designs are for milling unless you say a part is made additively, 2026-12-07.** They must respect milling DFM, design for cost, and proper GD&T. Both GD&T standards are kept, ASME Y14.5 and ISO, as a choice for the user |
+> | U28 | **A fixture is supplied by the user, or else the engine comes up with one together with the toolpath, 2026-12-07.** The user says what comes first, for example cost, speed or finish, and the search follows that |
+> | U29 | **Force, wear and other cutting physics stay out for now and can be added later, 2026-12-07.** The brief's line stands. To keep it possible, scores are exchangeable parts of the search, and the cutting simulation keeps how much material the tool is in (`ARCHITECTURE.md`, "Engagement") |
 >
 
 Open in VS Code: [docs/DECISIONS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:6)
@@ -70,4 +75,4 @@ Open in VS Code: [docs/DECISIONS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[U9 the platform is a web application]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_43

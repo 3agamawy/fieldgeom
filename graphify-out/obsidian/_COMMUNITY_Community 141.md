@@ -15,15 +15,15 @@ Where its members come from:
 
 ## Members
 - [[Named]] - code - apps/fg/probe.cpp
-- [[Node_3]] - code
-- [[face_7]] - code - apps/fg/probe.cpp
+- [[Node_4]] - code
+- [[face_8]] - code - apps/fg/probe.cpp
 - [[feature_1]] - code - apps/fg/probe.cpp
 - [[info_1]] - code - apps/fg/probe.cpp
-- [[node_4]] - code - apps/fg/probe.cpp
+- [[node_5]] - code - apps/fg/probe.cpp
 - [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
+- [[owner_1]] - code - apps/fg/probe.cpp
 - [[part_3]] - code - apps/fg/probe.cpp
-- [[surface_6]] - code - apps/fg/probe.cpp
+- [[surface_7]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,8 +37,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
 - [[Named]] - degree 17, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 184"
-location: "L38"
+community: "Community 196"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_196
 ---
 
 # side
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:38)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:142)
 
 ```cpp
-  Vec3 low;           // the low corner of the cube
-  double side = 0.0;  // and its side, a power of two
+  u32 split, words, count, side;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[Fate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_196

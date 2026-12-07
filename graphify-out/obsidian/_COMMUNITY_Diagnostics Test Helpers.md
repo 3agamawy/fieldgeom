@@ -36,19 +36,19 @@ Where its members come from:
 - [[bspline_surface()]] - code - tools/gen_step_fixtures.py
 - [[check_solid()]] - code - tools/gen_step_fixtures.py
 - [[circle_as_spline()]] - code - tools/gen_step_fixtures.py
-- [[cross()_2]] - code - tools/gen_step_fixtures.py
+- [[cross()_3]] - code - tools/gen_step_fixtures.py
 - [[curve_param()]] - code - tools/gen_step_fixtures.py
 - [[curve_point()]] - code - tools/gen_step_fixtures.py
 - [[curve_tangent()]] - code - tools/gen_step_fixtures.py
 - [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_1]] - code - tools/gen_step_fixtures.py
+- [[dot()_2]] - code - tools/gen_step_fixtures.py
 - [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
 - [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
-- [[inverse()]] - code - tools/gen_step_fixtures.py
+- [[inverse()_1]] - code - tools/gen_step_fixtures.py
 - [[make_frame()_1]] - code - tools/gen_step_fixtures.py
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_2]] - code - tools/gen_step_fixtures.py
+- [[norm()_3]] - code - tools/gen_step_fixtures.py
 - [[point_line_distance()]] - code - tools/gen_step_fixtures.py
 - [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
@@ -71,10 +71,10 @@ SORT file.name ASC
 - 17 edges to [[_COMMUNITY_Expected Geometry Data]]
 - 6 edges to [[_COMMUNITY_Community 219]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
 - [[gen_step_fixtures.py]] - degree 75, connects to 8 communities

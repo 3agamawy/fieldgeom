@@ -41,10 +41,10 @@ bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerframe()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()]] - `calls` [INFERRED]
-- [[dot()]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[is_finite()]] - `calls` [INFERRED]
-- [[norm()]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_154

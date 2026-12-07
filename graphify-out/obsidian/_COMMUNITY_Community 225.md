@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Crossing]] - code - include/fieldgeom/brep/bezier.h
-- [[at_4]] - code - include/fieldgeom/brep/bezier.h
+- [[at_3]] - code - include/fieldgeom/brep/bezier.h
 - [[certain]] - code - include/fieldgeom/brep/bezier.h
 - [[piece_1]] - code - include/fieldgeom/brep/bezier.h
 - [[uint32_t_26]] - code

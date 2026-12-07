@@ -26,7 +26,7 @@ tags:
 
 ## Connections
 - [[Diagnostics]] - `defines` [EXTRACTED]
-- [[kept_2]] - `defines` [EXTRACTED]
+- [[kept_1]] - `defines` [EXTRACTED]
 - [[total_3]] - `defines` [EXTRACTED]
 - [[uint64_t_32]] - `references` [EXTRACTED]
 

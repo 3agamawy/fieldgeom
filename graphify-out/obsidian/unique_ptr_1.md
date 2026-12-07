@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_159
 ---
 
 # unique_ptr
@@ -17,6 +17,20 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `references` [EXTRACTED]
+- [[Enginecreate()]] - `references` [EXTRACTED]
+- [[Engineevaluate()]] - `references` [EXTRACTED]
+- [[Engineimport()]] - `references` [EXTRACTED]
+- [[Engineimport_file()]] - `references` [EXTRACTED]
+- [[Engineload()]] - `references` [EXTRACTED]
+- [[Engineload_file()]] - `references` [EXTRACTED]
+- [[Enginesurface()]] - `references` [EXTRACTED]
+- [[EvalJobEvalJob()]] - `references` [EXTRACTED]
+- [[ImportJobImpl]] - `references` [EXTRACTED]
+- [[ImportJobImportJob()]] - `references` [EXTRACTED]
+- [[ImporterRegistryadd()]] - `references` [EXTRACTED]
+- [[JobJob()]] - `references` [EXTRACTED]
+- [[LoadJobImpl]] - `references` [EXTRACTED]
+- [[LoadJobLoadJob()]] - `references` [EXTRACTED]
+- [[SurfaceJobSurfaceJob()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_159

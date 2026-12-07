@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 130
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,14 +18,13 @@ Where its members come from:
 - [[Scene_2]] - code
 - [[name()]] - code - apps/fg/probe.cpp
 - [[number()_1]] - code - apps/fg/probe.cpp
-- [[optional]] - code
 - [[probe()_1]] - code - apps/fg/probe.cpp
 - [[read_points()]] - code - apps/fg/probe.cpp
 - [[side_of()]] - code - apps/fg/probe.cpp
-- [[string_11]] - code
-- [[string_view_7]] - code
+- [[string_9]] - code
+- [[string_view_6]] - code
 - [[text_of()_1]] - code - apps/fg/probe.cpp
-- [[vector_19]] - code
+- [[vector_13]] - code
 - [[vector()]] - code - apps/fg/probe.cpp
 - [[write_json()]] - code - apps/fg/probe.cpp
 - [[write_text()]] - code - apps/fg/probe.cpp
@@ -38,21 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 93]]
+- 9 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 154]]
 - 3 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 204]]
 - 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
 - [[probe()_1]] - degree 11, connects to 5 communities
-- [[write_json()]] - degree 11, connects to 4 communities
+- [[write_json()]] - degree 11, connects to 5 communities
+- [[write_text()]] - degree 11, connects to 4 communities
 - [[name()]] - degree 8, connects to 4 communities
-- [[write_text()]] - degree 11, connects to 3 communities
 - [[vector()]] - degree 4, connects to 3 communities

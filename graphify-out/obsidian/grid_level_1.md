@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 184"
-location: "L39"
+community: "Community 56"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_56
 ---
 
 # grid_level
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:39)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:114)
 
 ```cpp
-  Vec3 low;           // the low corner of the cube
-  double side = 0.0;  // and its side, a power of two
   int grid_level = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[Tree]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_56

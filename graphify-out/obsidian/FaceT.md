@@ -1,0 +1,64 @@
+---
+source_file: "include/fieldgeom/brep/brick_parts.h"
+type: "code"
+community: "Community 140"
+location: "L109"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_140
+---
+
+# FaceT
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::brep::brick::FaceT` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:109)
+
+```cpp
+template <class R>
+struct FaceT {
+  P<R> o, z;
+  P<R> lo, hi;  // a box around it
+  R r, big;
+  R c1, s1, tip;  // a cone: r at o, the cosine and sine of its half angle, how far o is past the
+                  // plane of the tip, times c1
+  R sense;
+  R err;
+  std::uint32_t kind;
+  std::uint32_t name;
+  std::uint32_t first;  // its boundary, in PartsT::uses
+  std::uint32_t count;  // none: the face is the whole surface
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-beats()]] - `references` [EXTRACTED]
+- [[dot-feet()]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[PartsT]] - `references` [EXTRACTED]
+- [[Tables]] - `references` [EXTRACTED]
+- [[big]] - `defines` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[c1]] - `defines` [EXTRACTED]
+- [[count_2]] - `defines` [EXTRACTED]
+- [[err_1]] - `defines` [EXTRACTED]
+- [[feet_of()]] - `references` [EXTRACTED]
+- [[first_1]] - `defines` [EXTRACTED]
+- [[foot()]] - `references` [EXTRACTED]
+- [[hi_1]] - `defines` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
+- [[lo_1]] - `defines` [EXTRACTED]
+- [[name_15]] - `defines` [EXTRACTED]
+- [[o_1]] - `defines` [EXTRACTED]
+- [[r]] - `defines` [EXTRACTED]
+- [[s1]] - `defines` [EXTRACTED]
+- [[sense]] - `defines` [EXTRACTED]
+- [[spread()]] - `references` [EXTRACTED]
+- [[tip]] - `defines` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[z_4]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_140

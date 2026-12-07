@@ -2,7 +2,7 @@
 source_file: "docs/reports/STEP4.md"
 type: "document"
 community: "Community 224"
-location: "L36"
+location: "L38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -27,7 +27,7 @@ tags:
 >   give a distance in the bricks but do not tell the side.
 >
 
-Open in VS Code: [docs/reports/STEP4.md:36](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP4.md:36)
+Open in VS Code: [docs/reports/STEP4.md:38](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP4.md:38)
 <!-- context:end -->
 
 ## Connections

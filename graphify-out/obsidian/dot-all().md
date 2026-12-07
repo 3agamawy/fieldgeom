@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 140"
-location: "L56"
+community: "Community 41"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_41
 ---
 
 # .all()
@@ -14,18 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::bench::Registry::all` · in [[harness.h]] · [bench/harness.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:56)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:616](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:616)
 
 ```cpp
-  const std::vector<Benchmark>& all() const { return benchmarks_; }
+    std::vector<T>& all() { return v_; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Benchmark]] - `references` [EXTRACTED]
-- [[Registry]] - `method` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
-- [[run_benchmarks()]] - `calls` [INFERRED]
-- [[vector_76]] - `references` [EXTRACTED]
+- [[Array_1]] - `method` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_41

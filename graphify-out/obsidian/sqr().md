@@ -53,7 +53,7 @@ inline Interval sqr(const Interval& a) {
 - [[down()]] - `calls` [EXTRACTED]
 - [[extent()]] - `calls` [INFERRED]
 - [[finish_placement()]] - `calls` [INFERRED]
-- [[foot()]] - `calls` [INFERRED]
+- [[foot()_1]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[is()]] - `calls` [EXTRACTED]

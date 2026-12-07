@@ -61,7 +61,7 @@ struct NodeId {
 - [[box_between()]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
-- [[codes()_2]] - `references` [EXTRACTED]
+- [[codes()_1]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[combine()]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
@@ -82,10 +82,10 @@ struct NodeId {
 - [[random_part()]] - `references` [EXTRACTED]
 - [[random_tree()]] - `references` [EXTRACTED]
 - [[reaches()]] - `references` [EXTRACTED]
-- [[sides()]] - `references` [EXTRACTED]
+- [[sides()_1]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
 - [[uint64_t_9]] - `references` [EXTRACTED]
-- [[v_3]] - `defines` [EXTRACTED]
+- [[v_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

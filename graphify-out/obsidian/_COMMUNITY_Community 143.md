@@ -22,8 +22,8 @@ Where its members come from:
 - [[Omitted]] - code - include/fieldgeom/step/part21.h
 - [[Other_1]] - code - include/fieldgeom/step/part21.h
 - [[Real]] - code - include/fieldgeom/step/part21.h
-- [[Ref_3]] - code - include/fieldgeom/step/part21.h
-- [[String_71]] - code - include/fieldgeom/step/part21.h
+- [[Ref_1]] - code - include/fieldgeom/step/part21.h
+- [[String_72]] - code - include/fieldgeom/step/part21.h
 - [[Typed]] - code - include/fieldgeom/step/part21.h
 - [[ValueKind]] - code - include/fieldgeom/step/part21.h
 

@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L44"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:44)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:45)
 
 ```cpp
 template <class Work>
@@ -39,7 +39,7 @@ double timed(unsigned threads, std::size_t n, const Work& work) {
 <!-- context:end -->
 
 ## Connections
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
 - [[size_t_11]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]

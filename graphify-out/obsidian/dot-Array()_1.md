@@ -1,0 +1,28 @@
+---
+source_file: "src/brep/bricks_build.cpp"
+type: "code"
+community: "Community 41"
+location: "L606"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_41
+---
+
+# .Array()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:606](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:606)
+
+```cpp
+    explicit Array(OnThreads&) {}
+```
+<!-- context:end -->
+
+## Connections
+- [[Array_1]] - `method` [EXTRACTED]
+- [[OnThreads]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 89"
-location: "L247"
+community: "Community 76"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_76
 ---
 
 # edges
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:247)
+in [[view.h]] · [apps/fg/view.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:26)
 
 ```cpp
-  std::vector<std::uint32_t> edges;
+  double chord_tolerance = 0.0;       // mm: curved edges are drawn within this of the curve
+  std::uint64_t edges = 0;            // of all parts, each counted once
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Lists]] - `defines` [EXTRACTED]
+- [[ViewStats]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_76

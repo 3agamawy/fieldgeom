@@ -29,8 +29,8 @@ Where its members come from:
 - [[expand()]] - code - tools/gen_step_fixtures.py
 - [[find()]] - code - tools/gen_step_fixtures.py
 - [[flag()]] - code - tools/gen_step_fixtures.py
-- [[frame_of()]] - code - tools/gen_step_fixtures.py
-- [[grow()_2]] - code - tools/gen_step_fixtures.py
+- [[frame_of()_1]] - code - tools/gen_step_fixtures.py
+- [[grow()_1]] - code - tools/gen_step_fixtures.py
 - [[lengths()]] - code - tools/gen_step_fixtures.py
 - [[open_shell()]] - code - tools/gen_step_fixtures.py
 - [[pcurve()]] - code - tools/gen_step_fixtures.py

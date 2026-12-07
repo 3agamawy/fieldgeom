@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 7"
-location: "L131"
+community: "Community 89"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_89
 ---
 
 # .use()
@@ -14,39 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::use` · in [[reader_impl.h]] · [src/step/reader_impl.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:131)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:317)
 
 ```cpp
-  void use(Inst i) {
-    if (state_[i] == State::Unseen) state_[i] = State::Used;
+  std::uint32_t use(std::uint32_t curve, const Vec3& n, std::uint32_t name) {
+    brick::UseT<double> u{};
+    u.n = flat(n);
+    u.curve = curve;
+    u.name = name;
+    t_.uses.push_back(u);
+    return static_cast<std::uint32_t>(t_.uses.size() - 1);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-read_structure()]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
-- [[Reader]] - `method` [EXTRACTED]
-- [[Readeradopt()]] - `calls` [EXTRACTED]
-- [[Readerbound()]] - `calls` [EXTRACTED]
-- [[Readerbuild_part()]] - `calls` [EXTRACTED]
-- [[Readercomponent_for_group()]] - `calls` [EXTRACTED]
-- [[Readercomponent_for_product()]] - `calls` [EXTRACTED]
-- [[Readercontext_of()]] - `calls` [EXTRACTED]
-- [[Readercurve()]] - `calls` [EXTRACTED]
-- [[Readerdirection3()]] - `calls` [EXTRACTED]
-- [[Readeredge()]] - `calls` [EXTRACTED]
-- [[Readerface()]] - `calls` [EXTRACTED]
-- [[Readerframe()]] - `calls` [EXTRACTED]
-- [[Readerplacement_from_mapped_item()]] - `calls` [EXTRACTED]
-- [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
-- [[Readerpoint3()]] - `calls` [EXTRACTED]
-- [[Readerproduct_name()]] - `calls` [EXTRACTED]
-- [[Readerresolve_usage()]] - `calls` [EXTRACTED]
-- [[Readershell()]] - `calls` [EXTRACTED]
-- [[Readersolid()]] - `calls` [EXTRACTED]
-- [[Readersurface()]] - `calls` [EXTRACTED]
-- [[Readerunit_factor()]] - `calls` [EXTRACTED]
-- [[Readervertex()]] - `calls` [EXTRACTED]
+- [[dot-all()_1]] - `calls` [EXTRACTED]
+- [[dot-edge_entries()]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-tip()]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
+- [[Point]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[flat()]] - `calls` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_89

@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/brep/brick_tree.h"
+type: "code"
+community: "Community 39"
+location: "L175"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_39
+---
+
+# rim
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:175)
+
+```cpp
+  Anchors<float>* rim;  // the points of the face's boundary nearest to q
+```
+<!-- context:end -->
+
+## Connections
+- [[Batch]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_39

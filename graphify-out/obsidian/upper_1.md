@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 89"
-location: "L249"
+community: "Community 120"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_120
 ---
 
 # upper
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:249)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:120)
 
 ```cpp
-  double upper = kInf;  // the distance from the centre to the solid is at most this
+  float upper;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Lists]] - `defines` [EXTRACTED]
+- [[CellSum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_120
