@@ -10,9 +10,11 @@ adaptive grid is kept only as a cache derived from the analytic fields.
 The aim is one kernel for design, machining and inspection: the same field graph that defines a
 part is what gets machined, simulated and measured.
 
-**Status:** early development. The first step of Phase 1 is done: the STEP reader (P1) and a
-command-line tool, `fg`, that inspects a STEP file and writes a 3D outline view of it. The
-conversion to distance fields (P2) has not started, so the engine does not produce a field yet.
+**Status:** early development, on the CPU. Steps 1 and 2 of Phase 1 are done. The engine reads a
+STEP file (P1), turns each solid into a distance field with a certified error bound, and answers
+queries on it: `fg probe` at any point, slices in `fg view`. Parts can also be written directly as
+fields, in the engine's own shape file, with named parameters and features that check themselves.
+Faces on B-spline surfaces are not converted yet (P5), and nothing runs on the GPU yet (P3).
 
 ## Why fields, and why on the GPU
 
@@ -82,8 +84,9 @@ field, every stage asks the same function, so there is one copy of the geometry 
 translate. That is why fieldgeom uses fields from design to inspection. The values shown are
 typical examples, not measurements.
 
-All eleven interactives, with their explanations, are on one page:
-[fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/).
+All fourteen interactives, with their explanations, are on one page:
+[fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/). The last three show
+what step 2 built and what its tests measured.
 
 ## Step 1, done: reading and viewing STEP
 
@@ -97,8 +100,8 @@ All eleven interactives, with their explanations, are on one page:
 - **The engine API** (`fg::api::Engine`) runs an import as a cancellable job with progress. `fg` is
   a client of it, as every later UI will be.
 
-What it does not do yet: there is no distance field, faces on B-spline surfaces are counted and
-reported but not converted, and no independent reader has cross-checked the results.
+What it did not do at the end of step 1: there was no distance field yet, and faces on B-spline
+surfaces were counted and reported but not converted. Step 2 below added the field.
 
 Measured in December 2026, with details in [`docs/reports/P1.md`](docs/reports/P1.md): 184 tests
 pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
@@ -111,7 +114,7 @@ because they lie on a B-spline surface or have a B-spline edge.
 
 Step 1 reads a solid as exact faces. Step 2 turns that solid into one building block of the field,
 the face-set leaf, and searches its faces through a bounding volume hierarchy (BVH). The two
-interactives show that design. Neither is built yet.
+interactives show that design. Both were built in step 2.
 
 [![A probe point measured against the five faces of a plate with a hole](docs/interactives/img/face-set.png)](https://3agamawy.github.io/fieldgeom/interactives/#face-set)
 
@@ -124,6 +127,48 @@ face it came from.
 **The BVH.** The faces are grouped into nested boxes. A query skips every box that is farther away
 than the closest face found so far, so it measures a handful of faces and still returns exactly
 the same answer.
+
+## Step 2, done: files and shapes as fields
+
+[![Step 2 in four tabs: a slice through an imported part with its nearest face, the shape file, the feature layer, and curved edges](docs/interactives/img/step2.png)](https://3agamawy.github.io/fieldgeom/interactives/#step2)
+
+The interactive walks through the four parts of step 2, one tab each. It is drawn in 2D, and the
+numbers it quotes are measured.
+
+- **2a. An imported solid as a field.** Each solid of a STEP file becomes a face-set leaf: the
+  distance to every face as the file states it, the nearest kept, the sign from that face, and the
+  face's number attached. `fg probe model.stp x y z` gives the distance, inside or outside, the
+  face, its STEP entity and its assembly occurrence, and a certified error bound. `fg view` gains
+  slices through the field. Faces that cannot be evaluated yet answer as bounds and say why.
+- **2b. The shape file.** A part can be written directly as a field: a JSON file that holds the
+  field graph (boxes, cylinders, cones, tori, profiles, revolves; union, difference, offset) with
+  named parameters. `--set name=value` changes a parameter before the field is built.
+- **2c. The feature layer.** Holes, pockets, slots, bosses and 21 more kinds are declared with
+  named faces and datums. Edits are commands with undo. After each edit the engine works out from
+  the field what became of every feature: "ok", "changed" (a hole that now breaks out of the part)
+  or "broken", with a remedy. `fg features` reports them.
+- **2d. Curved edges.** Faces whose edges are B-spline curves, hyperbolas or parabolas are
+  evaluated exactly, using only add, subtract, multiply, divide and square root, so the answers are
+  the same on every platform.
+
+Measured, with details in [`docs/reports/P2.md`](docs/reports/P2.md):
+
+- **Error bounds:** the largest on the test models is 1.87e-12 mm. A wider bound comes from a
+  file's own gaps, which are measured and added.
+- **Sign:** 0 disagreements with an independent ray count on 1,588 public STEP files (NIST,
+  STEPcode, SolidCraft and the BenchCAD edit set, none of them in this repository). Certified
+  points per folder: benchcad 91.6%, nist 99.3%, solidcraft 86.4%, stepcode-data 50.0%. The rest
+  lies next to B-spline surfaces, which are read in P5.
+- **Against Open CASCADE:** on the 745 before/after pairs of the BenchCAD edit set, 26,956,671
+  points were classified by both. They disagreed at 19. Each was checked by hand against the
+  part's own geometry, and each was an error of Open CASCADE's. Open CASCADE was used in a test
+  script only. It is not part of fieldgeom.
+- **Build:** 366 of 366 tests pass on MSVC and clang-cl, and both compilers give the same bits.
+
+[Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
+and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)
+(a field written as block minus cutters is only a lower bound next to an opening; the engine says
+so and never calls it exact).
 
 ## Design principles
 
@@ -152,8 +197,9 @@ at each step, it is being built in this order (details in
 | Step | What it delivers | Status |
 |---|---|---|
 | **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
-| **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | the project is here |
-| **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices coloured by distance and by face, then an error-bound heat map | not started |
+| **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
+| **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([report](docs/reports/P2.md)) |
+| **Gate** | Step 3 starts on the owner's word | the project is here |
 | **3. Finish the view** | Legend, layout, and speed on the largest file | |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
 
@@ -168,10 +214,10 @@ hardening on real files (P6), and the Python bindings.
 |---|---|---|
 | P0 | Repository, build, test runner, benchmark harness | done |
 | P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([report](docs/reports/P1.md)) |
-| P2 | B-rep to field: the CPU float64 reference with error bounds | |
+| P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([report](docs/reports/P2.md)) |
 | P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | |
 | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
-| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | |
+| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | edges on B-spline curves done in step 2; the surfaces not started |
 | P6 | Hardening on real files and larger assemblies | |
 | Gate 1 | Review of Phase 1 | |
 
@@ -228,6 +274,16 @@ After a build, on one of the generated test models:
 ```powershell
 ./build/default/apps/fg.exe inspect tests/data/step/bracket.stp   # the report, as text
 ./build/default/apps/fg.exe view tests/data/step/bracket.stp      # writes out/view/bracket.stp.html
+./build/default/apps/fg.exe probe tests/data/step/bracket.stp 10 5 3   # distance, side, face, bound
+```
+
+A part written directly as a field, with a hole declared as a feature:
+
+```powershell
+$shape = "tests/data/shape/block_with_hole_feature.shape.json"
+./build/default/apps/fg.exe features $shape                       # each feature and its state
+./build/default/apps/fg.exe features $shape --set hole_diameter=35   # the hole now breaks out
+./build/default/apps/fg.exe probe $shape 0 0 0 --set hole_diameter=20
 ```
 
 Open the written page in a browser. `fg view` takes several files at once and then also writes an
@@ -238,13 +294,13 @@ errors, and 1 when it could not be read at all.
 
 | Path | Contents |
 |---|---|
-| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, engine API |
+| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, face-set fields, field graph and shape file, feature layer, evaluator, engine API |
 | `apps/fg/` | the `fg` command-line tool and the page that `fg view` writes |
-| `tests/` | unit tests, and generated STEP test files in `tests/data/step/` |
+| `tests/` | unit tests; generated STEP test files in `tests/data/step/`, example shape files in `tests/data/shape/` |
 | `bench/` | benchmark harness |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
-| `docs/interactives/` | the interactive explainer pages shown above, and their pictures |
+| `docs/interactives/` | the interactive pages shown above (explainers, step 2, test results), and their pictures |
 | `research/references/` | the list of the papers the design draws on, each with a link to where it can be read; the PDF files themselves are not in the repository |
 
 ## Documents
