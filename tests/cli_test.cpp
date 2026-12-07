@@ -127,6 +127,28 @@ std::string json_number(double v) {
   return text;
 }
 
+TEST(Cli, FingerprintPrintsTheCodeAndTheEquation) {
+  Ran r = run({"fingerprint", data("box.stp"), data("box_metre.stp"), "--check"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_EQ(count(r.out, "  checked, "), 2U) << r.out;
+  const std::string code = r.out.substr(r.out.find("FG1-"), 39);
+  EXPECT_EQ(count(r.out, code), 2U) << r.out;
+
+  r = run({"fingerprint", data("box.stp"), "--equation"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_GE(count(r.out, code), 2U) << r.out;  // on the line of the solid and in the equation
+
+  r = run({"fingerprint", data("box_missing_face.stp"), "--check"});
+  EXPECT_EQ(r.code, 2) << r.out << r.err;
+  EXPECT_NE(r.out.find("FG1-PART-"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("INCOMPLETE: "), std::string::npos) << r.out;
+  EXPECT_EQ(count(r.out, "  checked, "), 0U) << r.out;
+
+  EXPECT_EQ(run({"fingerprint"}).code, 1);
+  EXPECT_EQ(run({"fingerprint", data("box.stp"), "--what"}).code, 1);
+  EXPECT_EQ(run({"fingerprint", data("no_such_file.stp")}).code, 1);
+}
+
 TEST(Cli, ProbeSaysWhatTheFieldIsAtAPoint) {
   // box.stp is the box from (0, 0, 0) to (40, 30.5, 12.7): this point is 3 mm off its face x = 0.
   Ran r = run({"probe", data("box.stp"), "-3", "10", "5"});

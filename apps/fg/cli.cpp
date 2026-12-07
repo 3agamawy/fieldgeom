@@ -13,6 +13,7 @@
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/version.h"
+#include "fingerprint.h"
 #include "probe.h"
 #include "view.h"
 
@@ -31,6 +32,10 @@ const char* const kUsage =
     "                  [--json]\n"
     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
     "                                    which surfaces belong to none\n"
+    "  fg fingerprint <file>...          a code for every solid of a STEP file that stays the\n"
+    "                                    same when it is moved or turned, and changes with it\n"
+    "                 [--equation]       also the equation of its field\n"
+    "                 [--check]          and whether both hold\n"
     "  fg version\n"
     "view, probe and features take a STEP file or a shape file (the engine's own JSON); inspect\n"
     "takes STEP. probe and features also take --set <name>=<value>: a parameter of a shape file\n"
@@ -333,6 +338,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "view") return view(args, out, err);
   if (args[0] == "probe") return probe(args, out, err);
   if (args[0] == "features") return features(args, out, err);
+  if (args[0] == "fingerprint") return fingerprint(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }
