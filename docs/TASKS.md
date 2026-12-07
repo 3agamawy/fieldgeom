@@ -72,6 +72,8 @@ to show you that number, as agreed, before stage 2.**
 - [x] Step 5, stage 1: preparing a part on the GPU
 - [!] Step 5, stage 2: the data stays on the GPU, and the leftover points are solved there
 - [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
+- [ ] The fingerprint of a part (U30): every part gives its field equation. After step 5, stage 2;
+      pass marks to be agreed first
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
