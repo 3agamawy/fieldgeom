@@ -214,6 +214,13 @@ Tolerances, surface finish, material and thread data. The shape file holds names
 is versioned, so they can be added later with a migration; leaving room for them earlier makes
 that migration trivial.
 
+**B10. What the toolpath format keeps. Due before C3, which defines it. You asked on 2026-12-06 to
+be reminded then.** G-code is to be one output of the toolpath and not its form, so the format has
+to keep what G-code loses. The plan already keeps arcs as arcs and the tool axis as a direction
+(`PRODUCT_ROADMAP.md`, section 3). Proposal: also keep smooth curves as curves, the speed along
+them, and which surface of the field each stretch belongs to, with G-code written from that. See
+C6 for what it makes possible.
+
 ## C. Product questions that do not block Phase 1
 
 **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
@@ -258,6 +265,22 @@ the choice is yours then.
 **C4. The Mazak machine (for Q3, later).** Which control options the VARIAXIS 630-5X with the M640M
 has, and two or three programs that run on it today, will be needed when the post-processor is
 planned. Nothing is needed now.
+
+**C6. Driving machines without G-code. Due when Q3 is planned. You asked on 2026-12-06 to be
+reminded then.** You asked whether a design that is a 3D field all the way through needs G-code at
+the end. Bought machines do: their control takes nothing else from us. The other cases:
+
+- Our own CNC controllers: send the motion itself, as smooth curves of tool position, tool angle
+  and speed over time. The field knows how much material the tool is in at each moment, so speed
+  can be planned ahead.
+- Printers that cure or jet whole layers (resin, inkjet): they take an image per layer, and a layer
+  is a slice of the field. No mesh and no G-code in between.
+- Filament printers: still a path, with walls and infill taken from the field.
+
+Emergency stop, limits and servo control stay in a real-time controller on the machine in every
+case. None of this is measured. What a yes would change in the brief: "controller firmware" is
+listed as not planned, and so is "error compensation", which correcting a path after probing would
+be. 3D printing is not in the brief at all.
 
 **C5. Matching faces between two exports of the same part.** When a customer revises a part and
 exports again, entity ids change. Whether faces can be matched by names in the file depends on the
