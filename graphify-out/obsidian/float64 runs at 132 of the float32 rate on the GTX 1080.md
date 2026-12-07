@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w06-cpu-gpu-fields.html"
 type: "concept"
-community: "Community 28"
+community: "Community 24"
 location: "L88"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_28
+  - community/Community_24
 ---
 
 # float64 runs at 1/32 of the float32 rate on the GTX 1080
@@ -35,4 +35,4 @@ run();
 - [[Local coordinate frame per brick for FP32 precision on the GPU]] - `conceptually_related_to` [INFERRED]
 - [[interactivesw06-cpu-gpu-fields.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_28
+#graphify/concept #graphify/INFERRED #community/Community_24

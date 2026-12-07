@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "Community 24"
+community: "Community 16"
 location: "L10"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_16
 ---
 
 # Version 1: a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7
@@ -25,4 +25,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:10](vscode://file/C:/Users/3a
 - [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_16

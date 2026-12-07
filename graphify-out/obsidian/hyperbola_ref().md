@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 167"
+community: "Community 108"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_108
 ---
 
 # hyperbola_ref()
@@ -43,8 +43,8 @@ Ref hyperbola_ref(std::mt19937_64& rng) {
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
-- [[random_frame()_1]] - `calls` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
+- [[random_frame()]] - `calls` [EXTRACTED]
 - [[sample()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_108

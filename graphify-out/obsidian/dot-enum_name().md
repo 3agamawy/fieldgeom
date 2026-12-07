@@ -27,6 +27,6 @@ tags:
 - [[Readerenum_text()]] - `calls` [INFERRED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [INFERRED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 106"
+community: "Community 107"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_107
 ---
 
 # Occurrence
@@ -36,11 +36,11 @@ struct Occurrence {
 - [[Transform_1]] - `references` [EXTRACTED]
 - [[component_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_4]] - `defines` [EXTRACTED]
+- [[name_7]] - `defines` [EXTRACTED]
 - [[names()]] - `references` [EXTRACTED]
-- [[source]] - `defines` [EXTRACTED]
+- [[source_1]] - `defines` [EXTRACTED]
 - [[string_1]] - `references` [EXTRACTED]
 - [[to_parent]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_107

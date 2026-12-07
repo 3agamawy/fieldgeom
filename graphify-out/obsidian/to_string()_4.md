@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/importer.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 62"
-location: "L5"
+community: "Community 54"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_54
 ---
 
 # to_string()
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
+in [[engine.cpp]] · [src/api/engine.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:17)
 
 ```cpp
-const char* to_string(Treatment t) noexcept {
-  switch (t) {
-    case Treatment::Read:
-      return "read";
-    case Treatment::Ignored:
-      return "ignored";
-    case Treatment::Deferred:
-      return "deferred";
-    case Treatment::Unsupported:
-      return "unsupported";
-    case Treatment::Unknown:
-      return "unknown";
+const char* to_string(JobState s) noexcept {
+  switch (s) {
+    case JobState::Queued:
+      return "queued";
+    case JobState::Running:
+      return "running";
+    case JobState::Succeeded:
+      return "succeeded";
+    case JobState::Failed:
+      return "failed";
+    case JobState::Cancelled:
+      return "cancelled";
   }
   return "unknown";
 }
@@ -36,7 +36,11 @@ const char* to_string(Treatment t) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Treatment]] - `references` [EXTRACTED]
-- [[importer.cpp]] - `contains` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[JobState]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
+- [[engine.cpp]] - `contains` [EXTRACTED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 28"
+community: "Community 24"
 location: "L71"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_24
 ---
 
 # Caution: any measured speedup is a GTX 1080 number, a generation NVIDIA no longer develops for
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:71](vscode://file/C:/Users/3agamawy/fieldg
 - [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_24

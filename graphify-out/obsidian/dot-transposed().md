@@ -29,6 +29,6 @@ tags:
 - [[IAffine]] - `method` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [INFERRED]
-- [[to_world()]] - `calls` [INFERRED]
+- [[to_world()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

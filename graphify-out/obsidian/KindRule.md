@@ -36,6 +36,6 @@ struct KindRule {
 - [[needs_source]] - `defines` [EXTRACTED]
 - [[roles]] - `defines` [EXTRACTED]
 - [[span_4]] - `references` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

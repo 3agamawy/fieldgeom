@@ -71,7 +71,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[solid_points()]] - `calls` [INFERRED]
 - [[surface_point()]] - `calls` [INFERRED]
 - [[to_boundary()]] - `calls` [INFERRED]
-- [[to_string()_2]] - `calls` [INFERRED]
+- [[to_string()_3]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [INFERRED]
 - [[winding()]] - `calls` [INFERRED]
 

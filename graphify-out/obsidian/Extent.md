@@ -31,7 +31,7 @@ struct Extent {
 
 ## Connections
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `references` [EXTRACTED]
+- [[TEST()_13]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box()_1]] - `references` [EXTRACTED]
 - [[box_text()]] - `references` [EXTRACTED]
@@ -43,7 +43,7 @@ struct Extent {
 - [[merge()]] - `references` [EXTRACTED]
 - [[min_1]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[valid_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

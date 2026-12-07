@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 141"
+community: "Diagnostics Counts"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Diagnostics_Counts
 ---
 
 # Pair
@@ -28,12 +28,12 @@ struct Pair {
 ## Connections
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[both()]] - `references` [EXTRACTED]
+- [[both()_1]] - `references` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
-- [[leaf_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[solid_3]] - `defines` [EXTRACTED]
+- [[leaf_3]] - `defines` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[solid_4]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[twin_1]] - `defines` [EXTRACTED]
+- [[twin_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

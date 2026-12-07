@@ -17,12 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-Dump()]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
-- [[edge_box()]] - `references` [EXTRACTED]
-- [[face_box()]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[is_exact()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 17"
+community: "Brief, Phases and Plan"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Brief_Phases_and_Plan
 ---
 
 # Interval
@@ -88,7 +88,7 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
@@ -113,7 +113,7 @@ class Interval {
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
 - [[multiply()]] - `references` [EXTRACTED]
-- [[norm()]] - `references` [EXTRACTED]
+- [[norm()_1]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]
@@ -142,4 +142,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

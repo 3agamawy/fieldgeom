@@ -1,11 +1,11 @@
 ---
 type: community
-members: 88
+members: 91
 ---
 
 # Community 0
 
-**Members:** 88 nodes
+**Members:** 91 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -59,11 +59,14 @@ Where its members come from:
 - [[dot-string_param()]] - code - src/step/part21.cpp
 - [[ExchangeFilefind()]] - code - src/step/part21.cpp
 - [[Header_1]] - code - src/step/part21.cpp
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
 - [[Mode]] - code - src/step/part21.cpp
 - [[NameEq]] - code - src/step/part21.cpp
 - [[NameHash]] - code - src/step/part21.cpp
 - [[ParseLimits]] - code - include/fieldgeom/step/part21.h
 - [[Parser_1]] - code - src/step/part21.cpp
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
 - [[append_real()]] - code - src/step/part21.cpp
 - [[append_utf8()]] - code - src/step/part21.cpp
 - [[begin_]] - code - src/step/part21.cpp
@@ -111,20 +114,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Exchange-File Records]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 15 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
+- [[part21.cpp]] - degree 52, connects to 6 communities
 - [[Parser_1]] - degree 74, connects to 5 communities
-- [[part21.cpp]] - degree 52, connects to 5 communities
-- [[parse_exchange_file()]] - degree 8, connects to 3 communities
+- [[parse_exchange_file()]] - degree 8, connects to 4 communities
 - [[dot-Parser()_1]] - degree 6, connects to 3 communities
 - [[ParseLimits]] - degree 6, connects to 2 communities

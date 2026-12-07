@@ -28,12 +28,12 @@ Where its members come from:
 - [[NormalsAtSurfacePoints]] - code
 - [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
 - [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[Surface_12]] - code
 - [[Surface_13]] - code
+- [[Surface_14]] - code
 - [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
 - [[Sweep_3]] - code
 - [[TEST()_10]] - code - tests/kernel_test.cpp
-- [[at()_1]] - code - tests/kernel_test.cpp
+- [[at()_2]] - code - tests/kernel_test.cpp
 - [[big_1]] - code - include/fieldgeom/brep/kernel.h
 - [[brute_nearest()_1]] - code - tests/kernel_test.cpp
 - [[cone_distance()]] - code - tests/kernel_test.cpp
@@ -43,9 +43,9 @@ Where its members come from:
 - [[frame_2]] - code - include/fieldgeom/brep/kernel.h
 - [[implicit()]] - code - tests/kernel_test.cpp
 - [[k]] - code - include/fieldgeom/brep/kernel.h
-- [[kind_8]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_9]] - code - include/fieldgeom/brep/kernel.h
 - [[make_stretch()]] - code - tests/kernel_test.cpp
-- [[mt19937_64_5]] - code
+- [[mt19937_64_4]] - code
 - [[poly()]] - code - tests/kernel_test.cpp
 - [[prepare()]] - code - src/brep/kernel.cpp
 - [[r]] - code - include/fieldgeom/brep/kernel.h
@@ -59,7 +59,7 @@ Where its members come from:
 - [[sweep_of()]] - code - tests/kernel_test.cpp
 - [[t_1]] - code - tests/kernel_test.cpp
 - [[t0_4]] - code - tests/kernel_test.cpp
-- [[vector_37]] - code
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,24 +69,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 86]]
-- 14 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 9 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 155]]
+- 21 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 16 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 108]]
 - 4 edges to [[_COMMUNITY_Community 94]]
 - 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[SurfaceGeom]] - degree 19, connects to 7 communities
-- [[expect_foot()]] - degree 14, connects to 6 communities
-- [[TEST()_10]] - degree 29, connects to 5 communities
-- [[expect_nearest()]] - degree 11, connects to 5 communities
-- [[random_frame()_2]] - degree 8, connects to 4 communities
+- [[SurfaceGeom]] - degree 19, connects to 6 communities
+- [[expect_foot()]] - degree 14, connects to 5 communities
+- [[TEST()_10]] - degree 29, connects to 4 communities
+- [[expect_nearest()]] - degree 11, connects to 4 communities
+- [[make_stretch()]] - degree 7, connects to 4 communities

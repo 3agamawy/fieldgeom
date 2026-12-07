@@ -35,11 +35,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 163]]
-- 3 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
+- [[Options]] - degree 11, connects to 5 communities
 - [[parse_arguments()]] - degree 3, connects to 2 communities
 - [[ParseOutcome]] - degree 7, connects to 1 community

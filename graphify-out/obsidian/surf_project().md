@@ -50,12 +50,12 @@ def surf_project(s, p):
 - [[add()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

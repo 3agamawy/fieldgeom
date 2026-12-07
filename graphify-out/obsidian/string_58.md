@@ -17,8 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[names()]] - `references` [EXTRACTED]
-- [[part_twin()]] - `references` [EXTRACTED]
-- [[scene_of()]] - `references` [EXTRACTED]
+- [[Readerdiag()]] - `references` [EXTRACTED]
+- [[Readerlabel()]] - `references` [EXTRACTED]
+- [[Readertype_text()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

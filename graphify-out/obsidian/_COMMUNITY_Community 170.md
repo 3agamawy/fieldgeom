@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 170
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FaceSet()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-build()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-eval()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-in_trim()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-info()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-inside_by_rays()]] - code - include/fieldgeom/brep/face_set.h
-- [[dot-operator=()_1]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSet_1]] - code - include/fieldgeom/brep/face_set.h
-- [[data_]] - code - include/fieldgeom/brep/face_set.h
-- [[unique_ptr_1]] - code
+- [[NearEdges]] - code - src/brep/face_set_build.cpp
+- [[Nearest_4]] - code
+- [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
+- [[near_1]] - code - src/brep/face_set_build.cpp
+- [[only]] - code - include/fieldgeom/brep/bezier.h
+- [[way]] - code - include/fieldgeom/brep/bezier.h
+- [[ways]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,12 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[FaceSet_1]] - degree 18, connects to 6 communities
+- [[PieceTangent]] - degree 6, connects to 3 communities
+- [[NearEdges]] - degree 7, connects to 2 communities

@@ -28,6 +28,6 @@ std::string face_text(const FaceName& n) {
 - [[dot-of()_1]] - `calls` [EXTRACTED]
 - [[FaceName]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

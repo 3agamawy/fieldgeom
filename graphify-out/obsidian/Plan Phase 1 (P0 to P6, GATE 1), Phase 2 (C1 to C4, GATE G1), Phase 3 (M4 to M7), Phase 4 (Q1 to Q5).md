@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v2_step_first_draft.md"
 type: "concept"
-community: "Community 24"
+community: "Community 16"
 location: "L53"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_24
+  - community/Community_16
 ---
 
 # Plan: Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v2_step_first_draft.md:53](vscode:/
 - [[Phase 4 the CADCAM product, built last]] - `semantically_similar_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_24
+#graphify/concept #graphify/INFERRED #community/Community_16

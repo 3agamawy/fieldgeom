@@ -50,7 +50,7 @@ Shape plate_with_two_holes() {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_3]] - `references` [EXTRACTED]
+- [[Shape_5]] - `references` [EXTRACTED]
 - [[TEST()_2]] - `calls` [EXTRACTED]
 - [[block_with_hole()]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]

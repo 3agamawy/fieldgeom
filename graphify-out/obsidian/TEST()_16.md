@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 46"
-location: "L194"
+community: "Community 58"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_58
 ---
 
 # TEST()
@@ -14,34 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194): Criterion 39, on the two shapes it names and on the smallest one.
-- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:224): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
-- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:232): Normals point out of the material: a short step along one is outside, against it inside.
-- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:245)
-- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:255): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
-- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:262)
+- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
+- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
+- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
+- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
+- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
+- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
+- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
+- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
+- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
+- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
 <!-- context:end -->
 
 ## Connections
-- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
-- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [INFERRED]
-- [[Mesh]] - `references` [EXTRACTED]
-- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
-- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
-- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
-- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
-- [[draw()]] - `calls` [EXTRACTED]
-- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
-- [[farthest_true_point()]] - `calls` [EXTRACTED]
-- [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[open_sides()]] - `calls` [EXTRACTED]
-- [[shape()_1]] - `calls` [EXTRACTED]
-- [[triangle()]] - `calls` [EXTRACTED]
-- [[volume()]] - `calls` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
+- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
+- [[JsonReader]] - `references` [EXTRACTED]
+- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
+- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
+- [[bits()]] - `calls` [EXTRACTED]
+- [[block_with_hole()_2]] - `calls` [EXTRACTED]
+- [[edited()_1]] - `calls` [EXTRACTED]
+- [[one_of_everything()]] - `calls` [EXTRACTED]
+- [[points()]] - `calls` [EXTRACTED]
+- [[same_bits()_1]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[stored()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_58

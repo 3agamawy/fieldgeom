@@ -39,8 +39,8 @@ Where its members come from:
 - [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[make_importer()]] - code - src/step/reader.cpp
 - [[read_all()]] - code - src/io/source.cpp
-- [[unique_ptr_5]] - code
 - [[unique_ptr_6]] - code
+- [[unique_ptr_7]] - code
 - [[vector_56]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -51,29 +51,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 88]]
-- 7 edges to [[_COMMUNITY_Community 179]]
+- 10 edges to [[_COMMUNITY_Community 159]]
+- 7 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 179]]
 - 3 edges to [[_COMMUNITY_Damage Records]]
 - 3 edges to [[_COMMUNITY_Community 54]]
 - 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 107]]
 - 2 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[ByteSource]] - degree 20, connects to 7 communities
-- [[Engineload()]] - degree 12, connects to 4 communities
+- [[ByteSource]] - degree 20, connects to 6 communities
+- [[Engineload()]] - degree 12, connects to 5 communities
+- [[dot-import()_3]] - degree 9, connects to 5 communities
 - [[dot-read()_1]] - degree 10, connects to 4 communities
-- [[dot-import()_3]] - degree 9, connects to 4 communities
 - [[ImporterRegistry]] - degree 16, connects to 3 communities

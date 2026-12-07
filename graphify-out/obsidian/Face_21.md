@@ -17,9 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-bound_only()]] - `references` [EXTRACTED]
-- [[dot-corners()]] - `references` [EXTRACTED]
-- [[dot-read_loops()]] - `references` [EXTRACTED]
-- [[face_box()]] - `references` [EXTRACTED]
+- [[is_exact()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

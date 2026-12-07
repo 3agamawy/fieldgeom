@@ -37,7 +37,7 @@ const std::vector<std::unique_ptr<Case>>& cases() {
 - [[TEST()_11]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[make_case()]] - `calls` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

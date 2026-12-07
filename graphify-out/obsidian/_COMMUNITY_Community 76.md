@@ -30,12 +30,12 @@ Where its members come from:
 - [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[segments]] - code - apps/fg/view.h
 - [[solids_6]] - code - include/fieldgeom/io/report.h
-- [[string_56]] - code
-- [[string_view_30]] - code
+- [[string_57]] - code
+- [[string_view_28]] - code
 - [[tight]] - code - include/fieldgeom/io/report.h
-- [[total]] - code - include/fieldgeom/io/report.h
+- [[total_1]] - code - include/fieldgeom/io/report.h
+- [[uint64_t_27]] - code
 - [[uint64_t_28]] - code
-- [[uint64_t_29]] - code
 - [[vector_62]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
@@ -51,9 +51,10 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 50]]
 - 5 edges to [[_COMMUNITY_Community 48]]
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 142]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 162]]

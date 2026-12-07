@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 17"
+community: "Brief, Phases and Plan"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Brief_Phases_and_Plan
 ---
 
 # above()
@@ -40,4 +40,4 @@ bool above(const Interval& g, bool& unsure) {
 - [[read_ends()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

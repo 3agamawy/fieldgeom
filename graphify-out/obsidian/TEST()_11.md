@@ -36,7 +36,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
 - [[as_splines()]] - `calls` [EXTRACTED]
 - [[ask_refused()]] - `calls` [EXTRACTED]
-- [[at()_2]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[cases()]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]

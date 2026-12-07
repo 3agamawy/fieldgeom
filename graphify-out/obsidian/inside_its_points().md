@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 91"
 location: "L609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_91
 ---
 
 # inside_its_points()
@@ -27,4 +27,4 @@ bool inside_its_points(const BSplineCurve& c) { return refuse(c, true) == nullpt
 - [[edge_box()]] - `calls` [INFERRED]
 - [[refuse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_91

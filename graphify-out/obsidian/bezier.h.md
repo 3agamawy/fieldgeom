@@ -134,7 +134,7 @@ Opening comment:
 - [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - `rationale_for` [INFERRED]
 - [[Crossing]] - `contains` [EXTRACTED]
 - [[E1 an edge on a B-spline curve, hyperbola or parabola is held as Bezier pieces whose control points are small boxes round the exact ones; nothing is fitted]] - `rationale_for` [INFERRED]
-- [[Model_10]] - `imports` [EXTRACTED]
+- [[Model_8]] - `imports` [EXTRACTED]
 - [[Piece]] - `contains` [EXTRACTED]
 - [[PieceCurve]] - `contains` [EXTRACTED]
 - [[PieceTangent]] - `contains` [EXTRACTED]

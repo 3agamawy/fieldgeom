@@ -44,10 +44,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 86]]
+- 7 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes

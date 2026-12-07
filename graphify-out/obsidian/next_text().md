@@ -33,7 +33,7 @@ std::string_view next_text(std::string_view json, std::string_view key, std::siz
 ## Connections
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
-- [[string_view_8]] - `references` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
+- [[string_view_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Truth]] - code - tests/assembly_test.cpp
 - [[margin]] - code - tests/assembly_test.cpp
-- [[nearest_4]] - code - tests/assembly_test.cpp
+- [[nearest_5]] - code - tests/assembly_test.cpp
 - [[second]] - code - tests/assembly_test.cpp
-- [[size_t_12]] - code
+- [[size_t_14]] - code
 - [[value_6]] - code - tests/assembly_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Truth]] - degree 7, connects to 2 communities

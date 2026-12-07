@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 11"
+community: "Community 152"
 location: "L132"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_11
+  - community/Community_152
 ---
 
 # R6: the JSON report has a fixed layout and is compared byte for byte with a stored copy
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:136](vscode://file/C:/Users/3agamawy/fieldge
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[report_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_11
+#graphify/rationale #graphify/INFERRED #community/Community_152

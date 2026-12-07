@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 111"
+community: "Community 157"
 location: "L57"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_111
+  - community/Community_157
 ---
 
 # .has_errors()
@@ -24,11 +24,11 @@ tags:
 ## Connections
 - [[dot-total()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_111
+#graphify/code #graphify/INFERRED #community/Community_157

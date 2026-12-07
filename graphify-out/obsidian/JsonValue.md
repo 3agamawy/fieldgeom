@@ -66,8 +66,8 @@ struct JsonValue {
 - [[parse_json()]] - `references` [EXTRACTED]
 - [[string_60]] - `references` [EXTRACTED]
 - [[text_3]] - `defines` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 - [[uint64_t_33]] - `references` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

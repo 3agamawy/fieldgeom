@@ -34,8 +34,8 @@ struct Slot {
 - [[dot-push()_1]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[at_2]] - `defines` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
+- [[box_6]] - `defines` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

@@ -44,8 +44,8 @@ struct Header {
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[preprocessor_version]] - `defines` [EXTRACTED]
 - [[schemas_1]] - `defines` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
 - [[time_stamp_1]] - `defines` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_136

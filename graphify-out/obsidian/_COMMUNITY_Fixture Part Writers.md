@@ -25,7 +25,7 @@ Where its members come from:
 - [[Expect]] - code - include/fieldgeom/graph/feature.h
 - [[Found_3]] - code
 - [[Frame_3]] - code - include/fieldgeom/graph/feature.h
-- [[None_2]] - code - include/fieldgeom/graph/feature.h
+- [[None_3]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
 - [[Plane_4]] - code - include/fieldgeom/graph/feature.h
@@ -42,8 +42,8 @@ Where its members come from:
 - [[kind_rule()]] - code - src/graph/feature.cpp
 - [[relation_name()]] - code - src/graph/feature.cpp
 - [[string_43]] - code
-- [[string_view_20]] - code
-- [[uint64_t_22]] - code
+- [[string_view_22]] - code
+- [[uint64_t_21]] - code
 - [[validate()]] - code - src/graph/feature.cpp
 - [[vector_44]] - code
 
@@ -65,7 +65,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
 - [[validate()]] - degree 13, connects to 6 communities

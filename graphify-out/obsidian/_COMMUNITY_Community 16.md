@@ -15,42 +15,42 @@ Where its members come from:
 
 ## Members
 - [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
+- [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
+- [[An independent check against Open CASCADE in tests only discussed and deferred]] - concept - docs/COST_PLAN.md
 - [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
-- [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - concept - docs/OPEN_QUESTIONS.md
-- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
-- [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
-- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
-- [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
-- [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
-- [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
-- [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
+- [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
+- [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
 - [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
-- [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
-- [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - concept - docs/ARCHITECTURE.md
-- [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not obtained yet four documents]] - concept - research/references/README.md
+- [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
+- [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
+- [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
-- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
+- [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
+- [[P0 repo, build, test runner, benchmark harness (was M0)]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 1 STEP in, SDF engine, see it]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 3 deeper engine]] - concept - docs/PROJECT_BRIEF.md
+- [[Phase 4 the CADCAM product, built last]] - concept - docs/PROJECT_BRIEF.md
+- [[Plan Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5)]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[Q1.1 Feature tree]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
-- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
-- [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
-- [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
-- [[Repository layout]] - concept - README.md
-- [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
-- [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
-- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
-- [[referencesREADME]] - document - research/references/README.md
+- [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[archivePROJECT_BRIEF_v1]] - document - docs/archive/PROJECT_BRIEF_v1.md
+- [[archivePROJECT_BRIEF_v2_step_first_draft]] - document - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
+- [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
+- [[docsTASKS]] - document - docs/TASKS.md
+- [[specsM0]] - document - docs/specs/M0.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,20 +60,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 9 edges to [[_COMMUNITY_Community 47]]
-- 9 edges to [[_COMMUNITY_Community 38]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 16 edges to [[_COMMUNITY_Community 24]]
+- 12 edges to [[_COMMUNITY_Community 28]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[M7 CAD modeling layer]] - degree 19, connects to 5 communities
-- [[Repository layout]] - degree 6, connects to 4 communities
-- [[Reference documents and reading rules (brief section 11)]] - degree 20, connects to 3 communities
-- [[Mesh extraction dual contouring over boundary cells, with a patch id on every triangle]] - degree 7, connects to 3 communities
-- [[Q4 drawings and 2D import]] - degree 6, connects to 3 communities
+- [[docsPROJECT_BRIEF]] - degree 18, connects to 6 communities
+- [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
+- [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 5 communities
+- [[archivePROJECT_BRIEF_v2_step_first_draft]] - degree 8, connects to 4 communities
+- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - degree 8, connects to 4 communities

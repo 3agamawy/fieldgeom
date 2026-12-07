@@ -39,7 +39,7 @@ struct SliceRequest {
 - [[query.h]] - `contains` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[slice_points()]] - `references` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 - [[width]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_119

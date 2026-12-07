@@ -30,6 +30,6 @@ std::string at(const Loaded& l, Vec3 p) {
 - [[TEST()_22]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

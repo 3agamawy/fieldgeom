@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 11"
+community: "Community 96"
 location: "L59"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_96
 ---
 
 # P1: STEP reader (own, read-only)
@@ -63,4 +63,4 @@ Groups it belongs to:
 - [[reportsP1]] - `references` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_96

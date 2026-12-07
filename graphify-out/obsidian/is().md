@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 17"
+community: "Brief, Phases and Plan"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Brief_Phases_and_Plan
 ---
 
 # is()
@@ -30,4 +30,4 @@ constexpr bool is(const Interval& a, double x) { return a.lo() == x && a.hi() ==
 - [[operator-()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

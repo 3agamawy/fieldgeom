@@ -187,7 +187,7 @@ Opening comment:
 - [[PVertex]] - `contains` [EXTRACTED]
 - [[TrimUse]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
-- [[both()_1]] - `contains` [EXTRACTED]
+- [[both()]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]

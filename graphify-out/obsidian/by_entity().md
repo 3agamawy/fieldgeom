@@ -31,8 +31,8 @@ std::map<std::uint64_t, std::uint32_t> by_entity(const std::vector<T>& items) {
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 - [[uint64_t_10]] - `references` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

@@ -28,7 +28,7 @@ struct Benchmark {
 - [[dot-all()]] - `references` [EXTRACTED]
 - [[Registry]] - `references` [EXTRACTED]
 - [[body]] - `defines` [EXTRACTED]
-- [[function]] - `references` [EXTRACTED]
+- [[function_1]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `references` [EXTRACTED]
 - [[name_14]] - `defines` [EXTRACTED]

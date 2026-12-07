@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 173"
+community: "Expected Geometry Data"
 location: "L1339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Expected_Geometry_Data
 ---
 
 # frame12()
@@ -27,4 +27,4 @@ def frame12(f):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[hx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

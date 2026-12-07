@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 117"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_117
 ---
 
 # steps_along()
@@ -31,11 +31,11 @@ int steps_along(const Model& m, const Edge& e) noexcept {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_117

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 16"
+community: "Community 2"
 location: "L569"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_2
 ---
 
 # Kurfess et al.: Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)
@@ -31,4 +31,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:569](vscode://file/C:/Users/3agamawy
 - [[Priority B papers]] - `references` [EXTRACTED]
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_16
+#graphify/paper #graphify/EXTRACTED #community/Community_2

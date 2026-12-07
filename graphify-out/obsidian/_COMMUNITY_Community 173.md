@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
+- [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
+- [[code_3]] - code - include/fieldgeom/core/diagnostic.h
+- [[kept]] - code - include/fieldgeom/core/diagnostic.h
+- [[string_28]] - code
+- [[total]] - code - include/fieldgeom/core/diagnostic.h
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[dump_part()]] - degree 6, connects to 1 community
-- [[hx()]] - degree 5, connects to 1 community
-- [[dump_geo()]] - degree 4, connects to 1 community
-- [[dot-file()]] - degree 4, connects to 1 community
-- [[vec3()]] - degree 4, connects to 1 community
+- [[CodeCount]] - degree 7, connects to 2 communities
+- [[Diagnosticsby_code()]] - degree 4, connects to 2 communities
+- [[string_28]] - degree 3, connects to 2 communities

@@ -48,7 +48,7 @@ struct Scratch {
 - [[parent_2]] - `defines` [EXTRACTED]
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 - [[uint8_t_6]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
 - [[vector_55]] - `references` [EXTRACTED]

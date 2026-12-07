@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # File Header
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -13,18 +13,20 @@ members: 23
 Where its members come from:
 
 - [[program.h|include/fieldgeom/compile/program.h]]: 13
-- [[reference.cpp|src/eval/reference.cpp]]: 5
-- names from outside the repository: 4
+- [[reference.cpp|src/eval/reference.cpp]]: 6
+- names from outside the repository: 5
 - [[compile.cpp|src/compile/compile.cpp]]: 1
 <!-- context:end -->
 
 ## Members
 - [[dot-Reference()]] - code - src/eval/reference.cpp
+- [[dot-eval()_2]] - code - src/eval/reference.cpp
 - [[Compiled]] - code - include/fieldgeom/compile/program.h
 - [[FaceSet]] - code - include/fieldgeom/compile/program.h
 - [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
 - [[Program]] - code - include/fieldgeom/compile/program.h
 - [[Reference]] - code - src/eval/reference.cpp
+- [[Sample_12]] - code
 - [[bounds_1]] - code - include/fieldgeom/compile/program.h
 - [[compile()]] - code - src/compile/compile.cpp
 - [[diagnostics_6]] - code - include/fieldgeom/compile/program.h
@@ -36,11 +38,11 @@ Where its members come from:
 - [[program_5]] - code - include/fieldgeom/compile/program.h
 - [[program__1]] - code - src/eval/reference.cpp
 - [[root_class]] - code - include/fieldgeom/compile/program.h
-- [[shared_ptr_13]] - code
 - [[shared_ptr_14]] - code
+- [[shared_ptr_15]] - code
 - [[tape]] - code - include/fieldgeom/compile/program.h
 - [[threads_]] - code - src/eval/reference.cpp
-- [[unique_ptr_7]] - code
+- [[unique_ptr_8]] - code
 - [[vector_64]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -51,17 +53,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 8 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Fixture Solid Builders]]
 - 5 edges to [[_COMMUNITY_Community 14]]
 - 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 188]]
 - 4 edges to [[_COMMUNITY_Community 171]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 188]]
-- 2 edges to [[_COMMUNITY_Community 119]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 44]]
@@ -69,17 +72,17 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 
 ## Top bridge nodes
-- [[Program]] - degree 50, connects to 21 communities
-- [[Reference]] - degree 9, connects to 4 communities
+- [[Program]] - degree 50, connects to 23 communities
 - [[compile()]] - degree 7, connects to 4 communities
+- [[dot-eval()_2]] - degree 6, connects to 4 communities
 - [[Compiled]] - degree 9, connects to 3 communities
-- [[InstanceInfo]] - degree 5, connects to 2 communities
+- [[Reference]] - degree 9, connects to 3 communities

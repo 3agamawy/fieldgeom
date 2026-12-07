@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 4
 ---
 
 # Community 184
 
-**Members:** 9 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_2]] - code - src/feature/check.cpp
-- [[covered_1]] - code - src/feature/check.cpp
-- [[has]] - code - src/feature/check.cpp
-- [[samples_3]] - code - src/feature/check.cpp
-- [[shown_1]] - code - src/feature/check.cpp
-- [[shows]] - code - src/feature/check.cpp
-- [[uint8_t_3]] - code
-- [[unknown_3]] - code - src/feature/check.cpp
+- [[Determinism]] - code
+- [[TEST()_9]] - code - tests/determinism_test.cpp
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[update_wanted()]] - code - tests/determinism_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Tally]] - degree 12, connects to 1 community
+- [[TEST()_9]] - degree 5, connects to 2 communities
+- [[update_wanted()]] - degree 2, connects to 1 community

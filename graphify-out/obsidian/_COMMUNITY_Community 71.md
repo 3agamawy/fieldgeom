@@ -34,7 +34,7 @@ Where its members come from:
 - [[StandardExamples]] - code
 - [[TEST()_21]] - code - tests/core_test.cpp
 - [[bytes_of()]] - code - tests/core_test.cpp
-- [[mt19937_64_7]] - code
+- [[mt19937_64_6]] - code
 - [[random_vec()]] - code - tests/core_test.cpp
 - [[span_13]] - code
 - [[string_54]] - code
@@ -50,17 +50,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[TEST()_21]] - degree 31, connects to 9 communities
+- [[TEST()_21]] - degree 31, connects to 8 communities
 - [[random_vec()]] - degree 5, connects to 2 communities
 - [[bytes_of()]] - degree 5, connects to 1 community
 - [[uniform()_1]] - degree 4, connects to 1 community

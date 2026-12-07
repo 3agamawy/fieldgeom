@@ -31,7 +31,7 @@ struct JsonLimits {
 - [[max_bytes_1]] - `defines` [EXTRACTED]
 - [[max_depth]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[size_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

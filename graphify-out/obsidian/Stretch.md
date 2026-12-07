@@ -43,7 +43,7 @@ struct Stretch {
 - [[Sweep]] - `references` [EXTRACTED]
 - [[a]] - `defines` [EXTRACTED]
 - [[arc_between()]] - `references` [EXTRACTED]
-- [[at()_1]] - `references` [EXTRACTED]
+- [[at()_2]] - `references` [EXTRACTED]
 - [[b]] - `defines` [EXTRACTED]
 - [[box_of()]] - `references` [EXTRACTED]
 - [[brute_nearest()_1]] - `references` [EXTRACTED]

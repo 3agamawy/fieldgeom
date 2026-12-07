@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 28"
+community: "Community 24"
 location: "L8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_24
 ---
 
 # P2 goal: turn the B-rep data into a signed distance field on the CPU in float64, with a rigorous error bound, identity and status
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:12](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[CPU float64 reference first; the GPU must match it within the stated bound]] - `references` [INFERRED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_24

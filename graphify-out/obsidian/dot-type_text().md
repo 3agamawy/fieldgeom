@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Exchange-File Records"
+community: "Community 86"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_86
 ---
 
 # .type_text()
@@ -27,4 +27,4 @@ tags:
 - [[Readerdiag()]] - `calls` [EXTRACTED]
 - [[Readerlabel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_86

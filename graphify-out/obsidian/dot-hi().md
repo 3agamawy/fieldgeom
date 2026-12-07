@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 17"
+community: "Brief, Phases and Plan"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_17
+  - community/Brief_Phases_and_Plan
 ---
 
 # .hi()
@@ -32,7 +32,7 @@ tags:
 - [[FaceSetbuild()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
 - [[certainly_less()]] - `calls` [INFERRED]
@@ -72,4 +72,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_17
+#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

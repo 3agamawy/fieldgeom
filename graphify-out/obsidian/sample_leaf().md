@@ -103,6 +103,6 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
 - [[finite()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
 - [[is_primitive()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

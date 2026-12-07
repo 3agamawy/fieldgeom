@@ -79,7 +79,7 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [INFERRED]
+- [[make_frame()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

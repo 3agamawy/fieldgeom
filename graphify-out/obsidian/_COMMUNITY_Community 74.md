@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 74
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -25,7 +25,7 @@ Where its members come from:
 - [[EveryTestModelIsPreparedInFull]] - code
 - [[FaceSet_6]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_17]] - code
+- [[Model_16]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
 - [[TEST()_22]] - code - tests/face_set_test.cpp
@@ -36,8 +36,10 @@ Where its members come from:
 - [[full_tier()]] - code - tests/brep_support.h
 - [[half_width()_1]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
+- [[mt19937_64_7]] - code
 - [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[uint64_t_27]] - code
+- [[solid_points()]] - code - tests/brep_support.h
+- [[uint64_t_26]] - code
 - [[vector_60]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -48,24 +50,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 154]]
-- 6 edges to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 158]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
 - [[TEST()_22]] - degree 38, connects to 9 communities
+- [[solid_points()]] - degree 14, connects to 8 communities
 - [[full_tier()]] - degree 7, connects to 5 communities
-- [[expect_honest()]] - degree 11, connects to 4 communities
+- [[expect_honest()]] - degree 11, connects to 3 communities
 - [[magnitude()]] - degree 4, connects to 2 communities
-- [[half_width()_1]] - degree 3, connects to 2 communities

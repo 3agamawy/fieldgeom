@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 96"
+community: "Community 38"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_38
 ---
 
 # re
@@ -21,4 +21,4 @@ tags:
 - [[express_attrs.py]] - `imports` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_96
+#graphify/concept #graphify/EXTRACTED #community/Community_38

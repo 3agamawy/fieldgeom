@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 791 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 793 lines
 
 Recent commits:
 
+- 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- and 1 earlier
 
 Opening comment:
 
@@ -35,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (791 lines)
+> [!abstract]- Full source (793 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -688,8 +689,10 @@ Opening comment:
 >   const std::string page = read_file(dir / "box.stp.html");
 >   EXPECT_EQ(count(page, "\"axis\": "), 6u);
 >   EXPECT_EQ(page.find("FG_SLICES"), std::string::npos);
->   // The page draws a distance only where the engine certified one (DECISIONS F18).
->   EXPECT_NE(page.find("not certified, so no distance is drawn"), std::string::npos);
+>   // The page draws a distance plainly only where the engine certified one (DECISIONS F18). Where
+>   // only the side is known it draws the side, chequered, and grey where not even that (V7).
+>   EXPECT_NE(page.find("the distance is only a lower bound"), std::string::npos);
+>   EXPECT_NE(page.find("not certified, and the side is not known either"), std::string::npos);
 >
 >   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
 >   EXPECT_EQ(r.code, 0) << r.err;

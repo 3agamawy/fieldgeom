@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Diagnostics Test Helpers"
+community: "Expected Geometry Data"
 location: "L216"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Diagnostics_Test_Helpers
+  - community/Expected_Geometry_Data
 ---
 
 # E14: the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:216](vscode://file/C:/Users/3agamawy/fieldge
 - [[gen_step_fixtures.py]] - `rationale_for` [INFERRED]
 - [[reader_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Diagnostics_Test_Helpers
+#graphify/rationale #graphify/INFERRED #community/Expected_Geometry_Data

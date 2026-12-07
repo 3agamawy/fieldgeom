@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Community 62
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,24 +16,25 @@ Where its members come from:
 ## Members
 - [[Accounting]] - code - include/fieldgeom/io/importer.h
 - [[CensusEntry]] - code - include/fieldgeom/io/importer.h
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_4]] - code - include/fieldgeom/io/importer.h
+- [[ImportResult]] - code - include/fieldgeom/io/importer.h
 - [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_4]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_2]] - code - include/fieldgeom/io/importer.h
+- [[accounting_1]] - code - include/fieldgeom/io/importer.h
+- [[assembly_1]] - code - include/fieldgeom/io/importer.h
+- [[cancelled_3]] - code - include/fieldgeom/io/importer.h
+- [[census]] - code - include/fieldgeom/io/importer.h
 - [[count_3]] - code - include/fieldgeom/io/importer.h
-- [[ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[diagnostics_5]] - code - include/fieldgeom/io/importer.h
+- [[file_4]] - code - include/fieldgeom/io/importer.h
 - [[ignored_3]] - code - include/fieldgeom/io/importer.h
+- [[ignored_4]] - code - include/fieldgeom/io/importer.h
 - [[instances_2]] - code - include/fieldgeom/io/importer.h
-- [[kind_13]] - code - include/fieldgeom/io/importer.h
+- [[kind_14]] - code - include/fieldgeom/io/importer.h
+- [[parts_2]] - code - include/fieldgeom/io/importer.h
 - [[reported_1]] - code - include/fieldgeom/io/importer.h
 - [[reported_2]] - code - include/fieldgeom/io/importer.h
-- [[to_string()_4]] - code - src/io/importer.cpp
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_24]] - code
+- [[uint64_t_23]] - code
 - [[used_1]] - code - include/fieldgeom/io/importer.h
 - [[used_2]] - code - include/fieldgeom/io/importer.h
 
@@ -45,17 +46,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Expected Part Data]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 102]]
 - 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 179]]
 - 2 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
+- [[ImportResult]] - degree 53, connects to 26 communities
 - [[CensusEntry]] - degree 14, connects to 4 communities
-- [[Accounting]] - degree 9, connects to 3 communities
-- [[uint64_t_24]] - degree 4, connects to 2 communities
+- [[Accounting]] - degree 9, connects to 2 communities
+- [[uint64_t_23]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities
-- [[Treatment]] - degree 8, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 186
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[XDiag]] - code - tests/reader_test.cpp
-- [[code_2]] - code - tests/reader_test.cpp
-- [[id_11]] - code - tests/reader_test.cpp
-- [[line_1]] - code - tests/reader_test.cpp
-- [[n_2]] - code - tests/reader_test.cpp
+- [[Range]] - code - include/fieldgeom/eval/evaluator.h
+- [[hi_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[lo_2]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[XDiag]] - degree 8, connects to 4 communities
+- [[Range]] - degree 4, connects to 2 communities

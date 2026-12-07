@@ -17,9 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[block_with_hole()]] - `references` [EXTRACTED]
-- [[compiled()]] - `references` [EXTRACTED]
-- [[must()]] - `references` [EXTRACTED]
-- [[plate_with_two_holes()]] - `references` [EXTRACTED]
+- [[dot-head()]] - `references` [EXTRACTED]
+- [[History]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

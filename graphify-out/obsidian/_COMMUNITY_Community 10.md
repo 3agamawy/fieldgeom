@@ -1,11 +1,11 @@
 ---
 type: community
-members: 53
+members: 52
 ---
 
 # Community 10
 
-**Members:** 53 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,6 +20,7 @@ Where its members come from:
 - [[dot-get()_2]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
 - [[dot-is_a()]] - code - src/step/schema.h
+- [[dot-offset()]] - code - src/step/schema.h
 - [[dot-principal()]] - code - src/step/reader_impl.h
 - [[AttrsAttrs()]] - code - src/step/reader.cpp
 - [[Deferred]] - code - src/step/schema.h
@@ -30,8 +31,6 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
-- [[Readeris()]] - code - src/step/reader.cpp
-- [[Readerrole()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -76,18 +75,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Exchange-File Records]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Exchange-File Records]]
+- 6 edges to [[_COMMUNITY_Community 86]]
 - 5 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 6 communities
-- [[Schema]] - degree 19, connects to 5 communities
+- [[Schema]] - degree 19, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
 - [[Ent]] - degree 14, connects to 4 communities
-- [[Readerrole()]] - degree 8, connects to 3 communities
-- [[Readeris()]] - degree 7, connects to 3 communities
+- [[Role]] - degree 10, connects to 2 communities
+- [[dot-principal()]] - degree 3, connects to 2 communities

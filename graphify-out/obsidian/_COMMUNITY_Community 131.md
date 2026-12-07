@@ -27,7 +27,7 @@ Where its members come from:
 - [[roles]] - code - include/fieldgeom/graph/feature.h
 - [[span_4]] - code
 - [[span_5]] - code
-- [[string_view_7]] - code
+- [[string_view_9]] - code
 
 ## Live Query (requires Dataview plugin)
 

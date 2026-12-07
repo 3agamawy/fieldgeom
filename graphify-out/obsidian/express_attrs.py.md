@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 96"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_38
 ---
 
 # express_attrs.py
@@ -280,12 +280,12 @@ The schema files are not part of this repository (see docs/refs/express/ and doc
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 - [[cmd_check()]] - `contains` [EXTRACTED]
 - [[cmd_show()]] - `contains` [EXTRACTED]
-- [[describe()_3]] - `contains` [EXTRACTED]
+- [[describe()_2]] - `contains` [EXTRACTED]
 - [[full_order()]] - `contains` [EXTRACTED]
-- [[main()_6]] - `contains` [EXTRACTED]
+- [[main()_1]] - `contains` [EXTRACTED]
 - [[parse_schema()]] - `contains` [EXTRACTED]
 - [[re]] - `imports` [EXTRACTED]
 - [[strip_comments()]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_38

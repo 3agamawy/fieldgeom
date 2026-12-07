@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 79
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -37,6 +37,7 @@ Where its members come from:
 - [[outside]] - code - include/fieldgeom/core/distance_class.h
 - [[size_t_17]] - code
 - [[to_string()_5]] - code - include/fieldgeom/core/distance_class.h
+- [[uint64_t_30]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -51,7 +52,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_File Header]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 

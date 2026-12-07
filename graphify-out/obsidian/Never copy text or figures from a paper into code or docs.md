@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 2"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_16
+  - community/Community_2
 ---
 
 # Never copy text or figures from a paper into code or docs
@@ -31,4 +31,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:135](vscode://file/C:/Users/3agamawy/fie
 - [[Reference documents and reading rules (brief section 11)]] - `references` [EXTRACTED]
 - [[The PDF files stay on the project's computer and git ignores them]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_16
+#graphify/rationale #graphify/INFERRED #community/Community_2

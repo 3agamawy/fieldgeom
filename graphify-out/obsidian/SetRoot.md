@@ -28,6 +28,6 @@ struct SetRoot {  // "graph.set_root"
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[root_6]] - `defines` [EXTRACTED]
+- [[root_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

@@ -61,10 +61,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:557](vscode://file/C:/
 - [[dot-edge()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Face_21]] - `references` [EXTRACTED]
+- [[Face_20]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[string_62]] - `references` [EXTRACTED]
 - [[uint32_t_45]] - `references` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 45"
-location: "L80"
+community: "Community 60"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_60
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:80)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:87)
 
 ```cpp
-    graph::FaceOrigin face;
+  std::uint32_t part = 0;   // index into ImportResult::parts
+  std::uint32_t solid = 0;  // index into the part's Model::solids
+  std::uint32_t face = 0;   // index into the part's Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face_1]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_60

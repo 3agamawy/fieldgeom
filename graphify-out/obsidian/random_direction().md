@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 167"
+community: "Community 108"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_108
 ---
 
 # random_direction()
@@ -33,9 +33,9 @@ Vec3 random_direction(std::mt19937_64& rng) {
 - [[TEST()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
 - [[query_point()]] - `calls` [EXTRACTED]
-- [[random_frame()_1]] - `calls` [EXTRACTED]
+- [[random_frame()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_108

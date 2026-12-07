@@ -38,7 +38,7 @@ Where its members come from:
 - [[side]] - code - src/mesh/elements.h
 - [[size_t_2]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
-- [[uint32_t_1]] - code
+- [[uint32_t_2]] - code
 - [[v]] - code - src/mesh/elements.h
 - [[vector_3]] - code
 
@@ -50,8 +50,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_File Header]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 22]]

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 36"
+community: "Community 38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_38
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 236 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 237 lines
 
 Recent commits:
 
+- 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
 - 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `2a15449e` · tests: real files in two tiers, and one failure for each file where the signs disagree
 - 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
-- 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
-- and 8 earlier
+- and 9 earlier
 
 ### Full text
 
@@ -266,6 +266,7 @@ commercial licence.
 | V3 | **The drawing is checked while it is made, and cells around a point beyond the tolerance are split again.** What is still beyond it is drawn striped red and counted | The tolerance on the page is then a result and not a hope | Cheap |
 | V4 | **Where no distance is certified, an upper bound comes from a point certainly inside and a point certainly outside, close together** | On edges and where faces coincide the engine certifies nothing. Without this rule the chassis was split into 500,852 triangles, with it 60,230 | Cheap |
 | V5 | **One slice is picked, and two buttons act on it: "Field" shows the field on the whole slice, "Cross-section" cuts the shaded part open there.** Every page opens with the field on and nothing cut. The half that a cross-section takes away is fixed when it is switched on (the half facing the viewer) and changes only with "Flip side". Replaces the first rule of step 3 (2026-12-06), where a slice cut the shaded part open and was painted on the cut only | The user could not tell when the field would show: it showed around the part only with the shaded surface off, and shape pages opened without it. And the cut followed the camera, so the part changed sides when it was turned past the slice | Cheap |
+| V7 | **Where a sample is not certified but its side is known, the slice shows the side: chequered blue inside, chequered brown outside.** The tone follows the value where it is a lower bound, and is one flat tone where no distance is promised. Grey chequer is left for samples whose side is not known. Narrows F18: a distance is still drawn plainly, with contour lines, only between four certified samples. You agreed on 2026-12-06 | The engine promises the side in every status (`eval/evaluator.h`), and the page hid it: the root of a boss on the test cube was grey though it is certainly material. The pattern keeps a lower bound from being read as a distance | Cheap |
 | V6 | **The left column is one piece that scrolls: name, legend, report. The read-out has a place of its own, and the part is centred in what the panels leave free. In a window narrower than 900 px the column stands under the drawing.** The page reports its own overlapping panels, load time and frame time (`tools/check_view.sh`) | At 1280 x 720 the legend covered the part and hid the read-out. Pinned under the report it then cut the report off at a different line in each state, which read as a page that was not complete | Cheap |
 <!-- context:end -->
 
@@ -278,4 +279,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_38

@@ -27,9 +27,9 @@ def div(a, s):
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
 - [[spline_point()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

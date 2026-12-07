@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Diagnostics Test Helpers"
 location: "L1113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Diagnostics_Test_Helpers
 ---
 
 # frame_of()
@@ -26,6 +26,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1113](vscode://file/C
 
 ## Connections
 - [[emit_solid()]] - `contains` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

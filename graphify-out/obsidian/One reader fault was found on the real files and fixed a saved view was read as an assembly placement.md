@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P1.md"
 type: "concept"
-community: "Community 11"
+community: "Community 38"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_38
 ---
 
 # One reader fault was found on the real files and fixed: a saved view was read as an assembly placement
@@ -25,4 +25,4 @@ Open in VS Code: [docs/reports/P1.md:48](vscode://file/C:/Users/3agamawy/fieldge
 - [[R3 a saved view (draughting model) places nothing]] - `semantically_similar_to` [INFERRED]
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_38

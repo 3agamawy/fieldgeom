@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 179"
+community: "Community 60"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_60
 ---
 
 # .Builder()
@@ -24,6 +24,6 @@ in [[scene.cpp]] · [src/api/scene.cpp:23](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_9]] - `references` [EXTRACTED]
+- [[Scene_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_60

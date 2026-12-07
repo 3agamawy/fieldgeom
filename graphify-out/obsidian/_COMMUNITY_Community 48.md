@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 50
 ---
 
 # Community 48
 
-**Members:** 42 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,8 +15,12 @@ Where its members come from:
 
 ## Members
 - [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
+- [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - concept - docs/OPEN_QUESTIONS.md
+- [[E12 the test on real files reports two widest bounds of all certified points, and of those whose side is known too]] - rationale - docs/DECISIONS.md
+- [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - rationale - docs/DECISIONS.md
 - [[Measured in December 2026 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings]] - concept - README.md
 - [[P1 criterion 10 determinism across runs, thread counts and compilers]] - concept - docs/specs/P1.md
+- [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
 - [[P1 criterion 1 exchange-file parsing]] - concept - docs/specs/P1.md
 - [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - concept - docs/specs/P1.md
 - [[P1 criterion 3 geometry within one unit in the last place]] - concept - docs/specs/P1.md
@@ -28,32 +32,36 @@ Where its members come from:
 - [[P1 pass criteria (twelve checks)]] - concept - docs/specs/P1.md
 - [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - concept - docs/reports/P1.md
 - [[P1 tests by module]] - concept - docs/specs/TEST_PLAN.md
+- [[P2 criterion 22 on real files the normal rule agrees with ray parity]] - concept - docs/specs/P2.md
+- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
+- [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - concept - docs/reports/P2.md
+- [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - rationale - docs/specs/TEST_PLAN.md
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
-- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
-- [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - concept - README.md
-- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
+- [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
+- [[brep_support.h]] - code - tests/brep_support.h
 - [[cctype]] - concept
-- [[cli.h]] - code - apps/fg/cli.h
 - [[cli_test.cpp]] - code - tests/cli_test.cpp
 - [[cstdio]] - concept
-- [[fcntl]] - concept
-- [[fgmain.cpp]] - code - apps/fg/main.cpp
+- [[cstdlib]] - concept
 - [[fgmodel.cpp]] - code - apps/fg/model.cpp
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - concept - tests/CMakeLists.txt
+- [[filesystem]] - concept
 - [[fstream]] - concept
 - [[importer.h]] - code - include/fieldgeom/io/importer.h
-- [[io]] - concept
 - [[job.h]] - code - include/fieldgeom/core/job.h
-- [[main()_1]] - code - apps/fg/main.cpp
+- [[json.h]] - code - include/fieldgeom/core/json.h
+- [[oracle_test.cpp]] - code - tests/oracle_test.cpp
 - [[part21_test.cpp]] - code - tests/part21_test.cpp
 - [[reader.h]] - code - include/fieldgeom/step/reader.h
 - [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
 - [[reader_test.cpp]] - code - tests/reader_test.cpp
+- [[real_files_test.cpp]] - code - tests/real_files_test.cpp
 - [[report.h]] - code - include/fieldgeom/io/report.h
 - [[report_test.cpp]] - code - tests/report_test.cpp
 - [[source.h]] - code - include/fieldgeom/io/source.h
 - [[spline_test.cpp]] - code - tests/spline_test.cpp
 - [[sstream]] - concept
+- [[string_view_32]] - concept
 - [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
 - [[view.cpp]] - code - apps/fg/view.cpp
 
@@ -65,73 +73,86 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 87]]
-- 39 edges to [[_COMMUNITY_Community 86]]
-- 36 edges to [[_COMMUNITY_Community 40]]
+- 98 edges to [[_COMMUNITY_Community 40]]
+- 47 edges to [[_COMMUNITY_Community 87]]
+- 20 edges to [[_COMMUNITY_Community 31]]
 - 15 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 12 edges to [[_COMMUNITY_Community 104]]
-- 12 edges to [[_COMMUNITY_Community 31]]
+- 14 edges to [[_COMMUNITY_Community 109]]
+- 12 edges to [[_COMMUNITY_Community 82]]
 - 11 edges to [[_COMMUNITY_Community 41]]
-- 9 edges to [[_COMMUNITY_Expected Part Data]]
-- 9 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Expected Part Data]]
+- 9 edges to [[_COMMUNITY_Community 14]]
 - 8 edges to [[_COMMUNITY_Community 102]]
 - 8 edges to [[_COMMUNITY_Community 138]]
+- 7 edges to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 114]]
 - 6 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 38]]
 - 5 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 114]]
 - 5 edges to [[_COMMUNITY_Community 128]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 106]]
-- 4 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 169]]
 - 4 edges to [[_COMMUNITY_Community 125]]
-- 4 edges to [[_COMMUNITY_Community 157]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 180]]
 - 4 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 157]]
 - 3 edges to [[_COMMUNITY_Community 62]]
 - 3 edges to [[_COMMUNITY_Community 127]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 156]]
 - 3 edges to [[_COMMUNITY_Community 175]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 112]]
 - 2 edges to [[_COMMUNITY_Community 55]]
 - 2 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 179]]
 - 2 edges to [[_COMMUNITY_Community 68]]
 - 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 161]]
+- 2 edges to [[_COMMUNITY_Community 134]]
 - 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Exchange-File Records]]
 - 2 edges to [[_COMMUNITY_Community 163]]
-- 2 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Community 165]]
 - 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 156]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 188]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[reader_test.cpp]] - degree 61, connects to 18 communities
-- [[importer.h]] - degree 39, connects to 12 communities
-- [[cstdio]] - degree 15, connects to 11 communities
-- [[spline_test.cpp]] - degree 41, connects to 8 communities
-- [[job.h]] - degree 19, connects to 8 communities
+- [[reader_test.cpp]] - degree 61, connects to 16 communities
+- [[brep_support.h]] - degree 46, connects to 10 communities
+- [[cstdio]] - degree 15, connects to 10 communities
+- [[importer.h]] - degree 39, connects to 9 communities
+- [[real_files_test.cpp]] - degree 42, connects to 7 communities

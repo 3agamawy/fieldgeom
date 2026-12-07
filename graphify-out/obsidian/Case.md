@@ -38,6 +38,6 @@ struct Case {
 - [[query_points()]] - `references` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
 - [[shape_14]] - `defines` [EXTRACTED]
-- [[size_2]] - `defines` [EXTRACTED]
+- [[size_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

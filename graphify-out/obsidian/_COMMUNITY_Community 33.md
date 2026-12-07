@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 31
 ---
 
 # Community 33
 
-**Members:** 35 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
 - [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
 - [[Graphactive_inputs()]] - code - src/graph/graph.cpp
 - [[Graphadd()]] - code - src/graph/graph.cpp
 - [[Graphadd_face_set()]] - code - src/graph/graph.cpp
@@ -26,14 +24,13 @@ Where its members come from:
 - [[Graphrestore()]] - code - src/graph/graph.cpp
 - [[Graphvalidate()]] - code - src/graph/graph.cpp
 - [[Graphwith_node()]] - code - src/graph/graph.cpp
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_9]] - code
+- [[Kind_10]] - code
 - [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_7]] - code
+- [[Node_9]] - code
 - [[args_1]] - code - src/graph/graph.cpp
 - [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_2]] - code - src/graph/graph.cpp
+- [[describe()_1]] - code - src/graph/graph.cpp
 - [[error()]] - code - src/graph/graph.cpp
 - [[graph.cpp]] - code - src/graph/graph.cpp
 - [[info()]] - code - src/graph/graph.cpp
@@ -42,13 +39,12 @@ Where its members come from:
 - [[kind_name()]] - code - src/graph/graph.cpp
 - [[max_inputs]] - code - src/graph/graph.cpp
 - [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_19]] - code - src/graph/graph.cpp
-- [[span_7]] - code
-- [[string_35]] - code
-- [[string_view_18]] - code
+- [[name_20]] - code - src/graph/graph.cpp
+- [[span_10]] - code
+- [[string_38]] - code
+- [[string_view_20]] - code
 - [[supported]] - code - src/graph/graph.cpp
-- [[uint64_t_19]] - code
-- [[vector_38]] - code
+- [[vector_41]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,20 +54,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 14]]
+- 21 edges to [[_COMMUNITY_Community 14]]
 - 8 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 124]]
+- 6 edges to [[_COMMUNITY_Community 124]]
 - 3 edges to [[_COMMUNITY_Community 84]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
 - [[graph.cpp]] - degree 27, connects to 6 communities
+- [[Graphrestore()]] - degree 8, connects to 4 communities
 - [[check_node()]] - degree 10, connects to 3 communities
-- [[Graphrestore()]] - degree 8, connects to 3 communities
 - [[Graphvalidate()]] - degree 12, connects to 2 communities
 - [[Graphadd()]] - degree 9, connects to 2 communities

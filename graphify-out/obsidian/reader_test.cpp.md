@@ -735,7 +735,7 @@ Opening comment:
 ## Connections
 - [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - `rationale_for` [INFERRED]
 - [[GeneratedFile]] - `contains` [EXTRACTED]
-- [[Model_7]] - `imports` [EXTRACTED]
+- [[Model_2]] - `imports` [EXTRACTED]
 - [[P1 criterion 3 geometry within one unit in the last place]] - `implements` [INFERRED]
 - [[P1 criterion 4 units (the mm, inch and metre models agree)]] - `implements` [INFERRED]
 - [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - `implements` [INFERRED]

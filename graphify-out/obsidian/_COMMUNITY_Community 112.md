@@ -21,7 +21,7 @@ Where its members come from:
 - [[check]] - code - include/fieldgeom/io/importer.h
 - [[length_name]] - code - include/fieldgeom/io/importer.h
 - [[length_to_mm]] - code - include/fieldgeom/io/importer.h
-- [[model_2]] - code - include/fieldgeom/io/importer.h
+- [[model_3]] - code - include/fieldgeom/io/importer.h
 - [[name_8]] - code - include/fieldgeom/io/importer.h
 - [[source_2]] - code - include/fieldgeom/io/importer.h
 - [[stated]] - code - include/fieldgeom/io/importer.h
@@ -38,14 +38,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 107]]
 - 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[Part]] - degree 16, connects to 9 communities
+- [[Part]] - degree 16, connects to 8 communities
 - [[Units]] - degree 8, connects to 2 communities

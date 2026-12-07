@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 120"
+community: "Community 145"
 location: "L318"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_145
 ---
 
 # Part 2d: edges on B-spline curves, hyperbolas and parabolas; 364 of 364 tests pass on both compilers; criteria 30 to 35 pass
@@ -85,4 +85,4 @@ Open in VS Code: [docs/reports/P2.md:318](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2d is done (2026-12-06) a face whose edges are B-spline curves, hyperbolas or parabolas is evaluated like any other; criteria 30 to 35 pass on both compilers; certified points on the 1,5_e6ff0681]] - `references` [EXTRACTED]
 - [[Part 2d edges that are B-spline curves, hyperbolas or parabolas; a face with such an edge is evaluated like any other; B-spline surfaces and swept surfaces wait for P5]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_120
+#graphify/concept #graphify/EXTRACTED #community/Community_145

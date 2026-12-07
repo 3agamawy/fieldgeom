@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 56"
+community: "Community 69"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_69
 ---
 
 # Cloud
@@ -29,9 +29,9 @@ struct Cloud {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cover_1]] - `defines` [EXTRACTED]
 - [[nearest()]] - `references` [EXTRACTED]
-- [[points_7]] - `defines` [EXTRACTED]
+- [[points_8]] - `defines` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
 - [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_69

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 120"
+community: "Community 145"
 location: "L31"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_145
 ---
 
 # U20: B-spline edge curves are their own step right after step 2, behind its own gate and before step 3
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:31](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Stopped after part 2c for the user's go on part 2d, the B-spline edge curves, which have their own gate]] - `references` [EXTRACTED]
 - [[U22 part 2d started and its pass criteria 30 to 35 confirmed on 2026-12-06; hyperbola and parabola edges are read in it together with the B-spline edge curves]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_120
+#graphify/rationale #graphify/EXTRACTED #community/Community_145

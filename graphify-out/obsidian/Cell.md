@@ -29,15 +29,15 @@ struct Cell {
 
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
-- [[child]] - `defines` [EXTRACTED]
+- [[child_1]] - `defines` [EXTRACTED]
 - [[live]] - `defines` [EXTRACTED]
-- [[near_1]] - `defines` [EXTRACTED]
+- [[near_2]] - `defines` [EXTRACTED]
 - [[near_count]] - `defines` [EXTRACTED]
-- [[size_3]] - `defines` [EXTRACTED]
+- [[size_2]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
-- [[y_2]] - `defines` [EXTRACTED]
-- [[z_2]] - `defines` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[x_5]] - `defines` [EXTRACTED]
+- [[y_4]] - `defines` [EXTRACTED]
+- [[z_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

@@ -34,13 +34,13 @@ Where its members come from:
 - [[message_1]] - code - include/fieldgeom/core/json_value.h
 - [[number_4]] - code - include/fieldgeom/core/json_value.h
 - [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_19]] - code
+- [[size_t_18]] - code
 - [[string_60]] - code
-- [[string_view_31]] - code
+- [[string_view_30]] - code
 - [[text_3]] - code - include/fieldgeom/core/json_value.h
-- [[uint32_t_43]] - code
+- [[uint32_t_44]] - code
 - [[uint64_t_33]] - code
-- [[vector_68]] - code
+- [[vector_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,7 +53,7 @@ SORT file.name ASC
 - 11 edges to [[_COMMUNITY_Community 110]]
 - 11 edges to [[_COMMUNITY_Community 18]]
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 
@@ -62,4 +62,4 @@ SORT file.name ASC
 - [[parse_json()]] - degree 8, connects to 3 communities
 - [[JsonError]] - degree 9, connects to 2 communities
 - [[JsonLimits]] - degree 8, connects to 2 communities
-- [[string_view_31]] - degree 5, connects to 1 community
+- [[string_view_30]] - degree 5, connects to 1 community

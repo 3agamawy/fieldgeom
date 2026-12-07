@@ -29,7 +29,7 @@ enum class Tri : std::uint8_t { No, Yes, Maybe };
 - [[Maybe]] - `case_of` [EXTRACTED]
 - [[No]] - `case_of` [EXTRACTED]
 - [[Yes]] - `case_of` [EXTRACTED]
-- [[both()_1]] - `references` [EXTRACTED]
+- [[both()]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]

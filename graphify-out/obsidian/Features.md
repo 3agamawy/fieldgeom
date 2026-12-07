@@ -48,7 +48,7 @@ struct Features {
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [INFERRED]
-- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
 - [[vector_65]] - `references` [EXTRACTED]
 

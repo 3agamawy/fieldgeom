@@ -33,7 +33,7 @@ inline std::vector<Case> cases() {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[vector_57]] - `references` [EXTRACTED]
 

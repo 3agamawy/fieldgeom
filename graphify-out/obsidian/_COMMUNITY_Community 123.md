@@ -20,7 +20,7 @@ Where its members come from:
 - [[IAffine]] - code - include/fieldgeom/core/ivec.h
 - [[Placement]] - code - include/fieldgeom/compile/program.h
 - [[back]] - code - include/fieldgeom/compile/program.h
-- [[c_1]] - code - include/fieldgeom/core/ivec.h
+- [[c_2]] - code - include/fieldgeom/core/ivec.h
 - [[g]] - code - include/fieldgeom/compile/program.h
 - [[identity]] - code - include/fieldgeom/compile/program.h
 - [[m_1]] - code - include/fieldgeom/core/ivec.h
@@ -41,12 +41,11 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 27]]
 - 4 edges to [[_COMMUNITY_Community 22]]
 - 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 2 edges to [[_COMMUNITY_Community 188]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
 
 ## Top bridge nodes

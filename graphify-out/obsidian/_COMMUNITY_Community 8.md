@@ -1,11 +1,11 @@
 ---
 type: community
-members: 57
+members: 58
 ---
 
 # Community 8
 
-**Members:** 57 nodes
+**Members:** 58 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,6 +19,7 @@ Where its members come from:
 - [[dot-bound()]] - code - src/step/reader_impl.h
 - [[dot-build_part()]] - code - src/step/reader_impl.h
 - [[dot-component_for_group()]] - code - src/step/reader_impl.h
+- [[dot-component_for_product()]] - code - src/step/reader_impl.h
 - [[dot-curve()]] - code - src/step/reader_impl.h
 - [[dot-edge()]] - code - src/step/reader_impl.h
 - [[dot-enum_text()]] - code - src/step/reader_impl.h
@@ -37,10 +38,10 @@ Where its members come from:
 - [[dot-resolve_usage()]] - code - src/step/reader_impl.h
 - [[dot-scan_items()]] - code - src/step/reader_impl.h
 - [[dot-set_range()]] - code - src/step/reader_impl.h
+- [[dot-shell()]] - code - src/step/reader_impl.h
 - [[dot-spline()]] - code - src/step/reader_impl.h
 - [[dot-surface()_2]] - code - src/step/reader_impl.h
 - [[dot-surface_box()]] - code - src/step/reader_impl.h
-- [[dot-text()_1]] - code - src/step/reader_impl.h
 - [[Reader]] - code - src/step/reader_impl.h
 - [[Readerflag()]] - code - src/step/reader.cpp
 - [[Readermissing_face()]] - code - src/step/reader_topology.cpp
@@ -80,29 +81,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 66 edges to [[_COMMUNITY_Community 7]]
-- 31 edges to [[_COMMUNITY_Community 39]]
-- 22 edges to [[_COMMUNITY_Exchange-File Records]]
+- 71 edges to [[_COMMUNITY_Community 7]]
+- 21 edges to [[_COMMUNITY_Exchange-File Records]]
+- 18 edges to [[_COMMUNITY_Community 39]]
+- 9 edges to [[_COMMUNITY_Community 86]]
 - 7 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 189]]
 - 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[Reader]] - degree 169, connects to 18 communities
+- [[Reader]] - degree 169, connects to 19 communities
 - [[dot-read_structure()]] - degree 26, connects to 3 communities
-- [[dot-text()_1]] - degree 6, connects to 2 communities
+- [[dot-component_for_product()]] - degree 4, connects to 2 communities
 - [[Readermissing_face()]] - degree 4, connects to 2 communities
 - [[Readerflag()]] - degree 4, connects to 1 community

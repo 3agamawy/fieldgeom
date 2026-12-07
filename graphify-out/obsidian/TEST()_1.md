@@ -38,7 +38,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
 - [[expect_accounting()]] - `calls` [EXTRACTED]
 - [[import()]] - `calls` [EXTRACTED]
-- [[near_1]] - `calls` [INFERRED]
+- [[near_2]] - `calls` [INFERRED]
 - [[read_file()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[spline_surface()]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 146
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -25,6 +25,10 @@ Where its members come from:
 - [[SuppressedInputsOfABooleanAreLeftOut]] - code
 - [[TEST()_4]] - code - tests/compile_test.cpp
 - [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
+- [[codes()_1]] - code - tests/compile_test.cpp
+- [[ops()]] - code - tests/compile_test.cpp
+- [[string_16]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +38,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_File Header]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 155]]
 - 1 edge to [[_COMMUNITY_Community 85]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_File Header]]
 
 ## Top bridge nodes
 - [[TEST()_4]] - degree 19, connects to 6 communities
+- [[ops()]] - degree 5, connects to 3 communities
+- [[codes()_1]] - degree 5, connects to 2 communities

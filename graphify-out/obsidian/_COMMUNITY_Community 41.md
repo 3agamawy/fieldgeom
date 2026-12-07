@@ -31,13 +31,13 @@ Where its members come from:
 - [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
 - [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
 - [[IncludesASplineEdgeThatLeavesTheBox]] - code
-- [[Model_14]] - code
+- [[Model_11]] - code
 - [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
 - [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
 - [[Polyline]] - code
 - [[Spline]] - code
 - [[SplineReader]] - code
-- [[TEST()_14]] - code - tests/spline_test.cpp
+- [[TEST()_13]] - code - tests/spline_test.cpp
 - [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
 - [[by_definition()]] - code - tests/spline_test.cpp
 - [[cubic()]] - code - tests/spline_test.cpp
@@ -64,23 +64,22 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 48]]
 - 8 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Expected Part Data]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Expected Part Data]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 108]]
 - 3 edges to [[_COMMUNITY_Community 127]]
 - 2 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 167]]
 - 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 160]]
-- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
 - [[BSplineCurve]] - degree 34, connects to 11 communities
-- [[TEST()_14]] - degree 41, connects to 5 communities
+- [[TEST()_13]] - degree 41, connects to 4 communities
 - [[by_definition()]] - degree 7, connects to 3 communities
 - [[distance_to_polyline()]] - degree 5, connects to 3 communities
 - [[one_edge()]] - degree 5, connects to 2 communities

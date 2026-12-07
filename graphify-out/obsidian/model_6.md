@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 141"
-location: "L42"
+community: "Community 158"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_158
 ---
 
 # model
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:42)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:51)
 
 ```cpp
   const fg::brep::Model* model = nullptr;
@@ -22,6 +22,6 @@ in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:42](vscode://file/C:/Us
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_158

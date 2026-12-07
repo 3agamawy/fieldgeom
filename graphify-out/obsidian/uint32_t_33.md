@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[point_at()_1]] - `references` [EXTRACTED]
+- [[Crossing]] - `references` [EXTRACTED]
+- [[Piece]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

@@ -32,7 +32,7 @@ struct XV3 {
 - [[is_zero()]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `references` [EXTRACTED]
-- [[x]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
 - [[y]] - `defines` [EXTRACTED]
 - [[z]] - `defines` [EXTRACTED]
 

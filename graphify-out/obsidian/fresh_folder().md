@@ -30,6 +30,6 @@ fs::path fresh_folder(const std::string& name) {
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[path_4]] - `references` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

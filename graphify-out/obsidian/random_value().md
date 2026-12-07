@@ -29,9 +29,9 @@ double random_value(std::mt19937_64& rng) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[random_interval()]] - `calls` [EXTRACTED]
 - [[unit()_3]] - `calls` [EXTRACTED]
 

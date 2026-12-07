@@ -28,9 +28,9 @@ Where its members come from:
 - [[dot-small()]] - code - src/graph/shape.cpp
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
-- [[Node_5]] - code
+- [[Node_7]] - code
 - [[Reader_1]] - code - src/graph/shape.cpp
-- [[Shape_4]] - code
+- [[Shape_6]] - code
 - [[from_json()]] - code - src/graph/shape.cpp
 - [[hex_to()]] - code - src/graph/shape.cpp
 - [[initializer_list]] - code
@@ -38,12 +38,12 @@ Where its members come from:
 - [[looks_like_shape()]] - code - src/graph/shape.cpp
 - [[node_lines_]] - code - src/graph/shape.cpp
 - [[ok_]] - code - src/graph/shape.cpp
-- [[string_27]] - code
-- [[string_view_13]] - code
+- [[string_30]] - code
+- [[string_view_15]] - code
 - [[type_name()]] - code - src/graph/shape.cpp
-- [[uint32_t_16]] - code
-- [[uint64_t_15]] - code
-- [[vector_31]] - code
+- [[uint32_t_19]] - code
+- [[uint64_t_16]] - code
+- [[vector_34]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,11 +55,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 89]]
 - 6 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 111]]
+- 5 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 104]]
 - 3 edges to [[_COMMUNITY_Community 33]]
 - 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 197]]
 - 2 edges to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 45]]

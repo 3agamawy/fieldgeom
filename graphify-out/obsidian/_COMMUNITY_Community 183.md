@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[Full]] - code - include/fieldgeom/brep/kernel.h
 - [[Half]] - code - include/fieldgeom/brep/kernel.h
-- [[Major_1]] - code - include/fieldgeom/brep/kernel.h
-- [[Minor_1]] - code - include/fieldgeom/brep/kernel.h
+- [[Major]] - code - include/fieldgeom/brep/kernel.h
+- [[Minor]] - code - include/fieldgeom/brep/kernel.h
 - [[Sweep]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)

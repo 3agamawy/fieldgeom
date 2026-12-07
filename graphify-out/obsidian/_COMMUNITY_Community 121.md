@@ -21,17 +21,17 @@ Where its members come from:
 - [[normals]] - code - include/fieldgeom/mesh/surface.h
 - [[note_1]] - code - include/fieldgeom/mesh/surface.h
 - [[open]] - code - include/fieldgeom/mesh/surface.h
-- [[patch_4]] - code - include/fieldgeom/mesh/surface.h
+- [[patch_3]] - code - include/fieldgeom/mesh/surface.h
 - [[patches]] - code - include/fieldgeom/mesh/surface.h
 - [[points_1]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_5]] - code
+- [[string_7]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles]] - code - include/fieldgeom/mesh/surface.h
-- [[uint64_t_7]] - code
-- [[vector_7]] - code
+- [[uint64_t_8]] - code
+- [[vector_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 

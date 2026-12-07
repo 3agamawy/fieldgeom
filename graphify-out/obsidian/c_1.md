@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 123"
-location: "L109"
+community: "Brief, Phases and Plan"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Brief_Phases_and_Plan
 ---
 
 # c
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:109)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:28)
 
 ```cpp
-  IVec3 c{};
+  double c = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IAffine]] - `defines` [EXTRACTED]
+- [[Dir2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan

@@ -32,6 +32,6 @@ std::vector<std::string> model_names() {
 - [[TEST()_25]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 - [[string_63]] - `references` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

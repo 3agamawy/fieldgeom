@@ -40,7 +40,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[NormalsAtSurfacePoints]] - `references` [EXTRACTED]
 - [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - `references` [EXTRACTED]
 - [[RootsOfAPolynomialAreAllEnclosed]] - `references` [EXTRACTED]
-- [[at()_1]] - `calls` [EXTRACTED]
+- [[at()_2]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[expect_nearest()]] - `calls` [EXTRACTED]
@@ -58,6 +58,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[random_surface()]] - `calls` [EXTRACTED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
-- [[to_string()_3]] - `calls` [INFERRED]
+- [[to_string()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

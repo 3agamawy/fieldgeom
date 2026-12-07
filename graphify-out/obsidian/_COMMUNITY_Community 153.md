@@ -23,8 +23,8 @@ Where its members come from:
 - [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
 - [[Shape]] - code - include/fieldgeom/graph/shape.h
 - [[features_5]] - code - include/fieldgeom/graph/shape.h
-- [[graph_2]] - code - include/fieldgeom/graph/shape.h
-- [[root_2]] - code - include/fieldgeom/graph/shape.h
+- [[graph_1]] - code - include/fieldgeom/graph/shape.h
+- [[root_1]] - code - include/fieldgeom/graph/shape.h
 
 ## Live Query (requires Dataview plugin)
 

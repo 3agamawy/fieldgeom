@@ -25,8 +25,8 @@ enum class Sweep : std::uint8_t { Minor, Half, Major, Full };  // less than half
 ## Connections
 - [[Full]] - `case_of` [EXTRACTED]
 - [[Half]] - `case_of` [EXTRACTED]
-- [[Major_1]] - `case_of` [EXTRACTED]
-- [[Minor_1]] - `case_of` [EXTRACTED]
+- [[Major]] - `case_of` [EXTRACTED]
+- [[Minor]] - `case_of` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 56"
-location: "L177"
+community: "Community 6"
+location: "L465"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:177)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:465](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:465)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::size_t points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cloud]] - `defines` [EXTRACTED]
+- [[Undo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

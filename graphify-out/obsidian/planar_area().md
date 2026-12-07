@@ -62,8 +62,8 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_5]] - `references` [EXTRACTED]
-- [[Model_3]] - `references` [EXTRACTED]
+- [[Face_6]] - `references` [EXTRACTED]
+- [[Model_4]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]

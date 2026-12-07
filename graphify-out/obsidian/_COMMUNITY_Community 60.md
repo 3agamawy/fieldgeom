@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 17
 ---
 
 # Community 60
 
-**Members:** 28 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
-- [[dot-at()_1]] - code - include/fieldgeom/graph/history.h
-- [[dot-head()]] - code - include/fieldgeom/graph/history.h
-- [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
-- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
-- [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
-- [[Apply]] - code - src/graph/history.cpp
-- [[Command]] - code - include/fieldgeom/graph/history.h
-- [[History]] - code - include/fieldgeom/graph/history.h
-- [[HistoryHistory()]] - code - src/graph/history.cpp
-- [[Historyapply()]] - code - src/graph/history.cpp
-- [[Historyredo()]] - code - src/graph/history.cpp
-- [[Historyundo()]] - code - src/graph/history.cpp
-- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
-- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
-- [[Shape_12]] - code
-- [[Shape_13]] - code
-- [[apply()]] - code - src/graph/history.cpp
-- [[history.cpp]] - code - src/graph/history.cpp
-- [[labels_]] - code - include/fieldgeom/graph/history.h
-- [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_16]] - code
-- [[span_11]] - code
-- [[string_50]] - code
-- [[string_view_24]] - code
-- [[string_view_25]] - code
-- [[type_of()]] - code - src/graph/history.cpp
+- [[dot-Builder()_1]] - code - src/api/scene.cpp
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[Scene_15]] - code
+- [[describe()_3]] - code - src/api/scene.cpp
+- [[face_16]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[known_2]] - code - include/fieldgeom/api/scene.h
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[part_7]] - code - include/fieldgeom/api/scene.h
+- [[path_7]] - code - include/fieldgeom/api/scene.h
+- [[path_text()]] - code - src/api/scene.cpp
+- [[resources()]] - code - src/api/scene.cpp
+- [[root_6]] - code - include/fieldgeom/api/scene.h
+- [[solid_6]] - code - include/fieldgeom/api/scene.h
+- [[string_49]] - code
 - [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -51,20 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 5 communities
-- [[History]] - degree 18, connects to 3 communities
-- [[apply()]] - degree 9, connects to 3 communities
-- [[Command]] - degree 5, connects to 2 communities
-- [[Historyapply()]] - degree 9, connects to 1 community
+- [[PatchInfo]] - degree 14, connects to 3 communities
+- [[Scene_15]] - degree 7, connects to 2 communities
+- [[describe()_3]] - degree 4, connects to 2 communities
+- [[dot-Builder()_1]] - degree 3, connects to 2 communities
+- [[resources()]] - degree 3, connects to 2 communities

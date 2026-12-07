@@ -47,6 +47,6 @@ enum class CurveKind : std::uint8_t {
 - [[is_exact()_1]] - `references` [EXTRACTED]
 - [[make_stretch()]] - `references` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `references` [EXTRACTED]
+- [[to_string()_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

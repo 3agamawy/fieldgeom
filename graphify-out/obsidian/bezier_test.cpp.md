@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 167"
+community: "Community 108"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_108
 ---
 
 # bezier_test.cpp
@@ -803,7 +803,7 @@ Opening comment:
 - [[query_point()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_direction()]] - `contains` [EXTRACTED]
-- [[random_frame()_1]] - `contains` [EXTRACTED]
+- [[random_frame()]] - `contains` [EXTRACTED]
 - [[random_spline()]] - `contains` [EXTRACTED]
 - [[sample()]] - `contains` [EXTRACTED]
 - [[spline_at()]] - `contains` [EXTRACTED]
@@ -812,4 +812,4 @@ Opening comment:
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_73]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_108
