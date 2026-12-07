@@ -52,7 +52,11 @@ scrolls as one piece. You gave your go on step 4 the same day. The targets of cr
 
 **2026-12-07: step 4, the GPU speed check, is measured** (`reports/STEP4.md`). Correct and precise:
 pass. Speed with everything counted: 1.9x to 3.6x on scattered points and 1.7x to 27.8x on slices,
-against all 12 threads. **Stopped here for your decision on what comes next.**
+against all 12 threads.
+
+**2026-12-07, later: step 5, the engine on the GPU** (`DECISIONS.md`, U25; `reports/STEP5.md`).
+Stage 1 is built: preparing a part takes 0.26 to 1.6 s on the GPU (7 to 63 s before). **Stopped here
+to show you that number, as agreed, before stage 2.**
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -65,6 +69,9 @@ against all 12 threads. **Stopped here for your decision on what comes next.**
   `reports/STEP3.md`). Criteria 36, 37 and 39 pass
 - [!] Criterion 38: the speed on the largest file is measured. You set the targets
 - [x] Step 4, the GPU speed check (`specs/STEP4.md`, `reports/STEP4.md`). Marks 40 and 41 pass
+- [x] Step 5, stage 1: preparing a part on the GPU
+- [!] Step 5, stage 2: the data stays on the GPU, and the leftover points are solved there
+- [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs

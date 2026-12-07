@@ -282,6 +282,10 @@ case. None of this is measured. What a yes would change in the brief: "controlle
 listed as not planned, and so is "error compensation", which correcting a path after probing would
 be. 3D printing is not in the brief at all.
 
+**C7. Reading GD&T from STEP files.** AP242 files can hold tolerances and datums, and the reader does
+not take them today. When should it? Due when Q1 is planned at the latest. The rest of this question
+was answered on 2026-12-07 (`DECISIONS.md`, U27 to U29).
+
 **C5. Matching faces between two exports of the same part.** When a customer revises a part and
 exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 exporting system (question A2). I will report what your files contain after P6.
