@@ -665,10 +665,22 @@ function boundColour(b) {  // from 1e-15 mm (dark blue) to 1e-3 mm and more (red
 // How many samples of a slice are not certified.
 const notCertified = (s) => s.status.reduce((n, st) => n + (st !== 0 ? 1 : 0), 0);
 const CHEQUER = (px, py) => (((px >> 2) + (py >> 2)) % 2 ? [96, 98, 106] : [70, 72, 80]);
+// The side of the surface a sample is on, from its value and its bound: 1 outside, -1 inside, 0 on
+// the surface within the bound, null when it is not known. The read-out and the picture both use
+// it, so they cannot disagree.
+function sideAt(s, k) {
+  const v = s.value[k], b = s.bound[k];
+  return v > b ? 1 : v < -b ? -1 : Number.isFinite(b) ? 0 : null;
+}
 // The picture of one slice in one layer, as RGBA bytes. Distances and bounds are drawn four
 // pixels to a cell and interpolated between the samples; faces and statuses one pixel a sample.
-// A distance is drawn only between four certified samples. A value that is not certified is the
-// engine's guess, and a guess painted in the colours of an answer would be read as one.
+// A distance is drawn plainly, with its contour lines, only between four certified samples.
+// Between samples that are not all certified but whose side is known, the side is drawn in its
+// colour and chequered: inside is still blue and outside still brown, and the pattern says that
+// the distance is only a lower bound. With a sample of status "unknown" among them no distance
+// is promised at all, so the blue or brown is one flat tone. Where the side is not known the
+// chequer is grey. A guess painted like an answer would be read as one. The engine promises the
+// side in every status (include/fieldgeom/eval/evaluator.h).
 function paintSlice(s, layer) {
   const smooth = layer === 'distance' || layer === 'bound';
   const up = smooth ? 4 : 1;
@@ -683,7 +695,15 @@ function paintSlice(s, layer) {
       const near = fy < 0.5 ? (fx < 0.5 ? k00 : k10) : (fx < 0.5 ? k01 : k11);
       let c;
       if (layer === 'distance' && (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11])) {
-        c = CHEQUER(px, py);
+        if (sideAt(s, k00) === null || sideAt(s, k10) === null || sideAt(s, k01) === null || sideAt(s, k11) === null) {
+          c = CHEQUER(px, py);
+        } else {
+          const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
+                    (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
+          const flat = (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11]) > 1;
+          const tone = flat ? mix(...(d < 0 ? INSIDE : OUTSIDE), 0.5) : distanceColour(d);
+          c = mix(tone, [20, 23, 28], ((px >> 2) + (py >> 2)) % 2 ? 0.5 : 0.12);
+        }
       } else if (layer === 'distance') {
         const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
                   (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
@@ -777,9 +797,19 @@ function buildSliceLegend() {
                [0, 0.25, 0.5, 0.75, 1].map((t) => fmt(Number((deepest + t * span).toPrecision(3)))), 'mm');
     }
     box.appendChild(el('div', 'Blue: inside the material (negative). White: the surface, 0 mm. Brown: outside.'));
-    const open = notCertified(s);
-    if (open > 0) {
-      swatch(box, [96, 98, 106], 'chequered: not certified, so no distance is drawn. ' + open + ' of ' +
+    // Samples that are not certified: those whose side is known all the same, and the rest.
+    let sided = 0, flat = 0, blind = 0;
+    s.status.forEach((st, k) => { if (st !== 0) { if (sideAt(s, k) === null) blind += 1; else if (st === 1) sided += 1; else flat += 1; } });
+    if (sided > 0) {
+      swatch(box, mix(INSIDE[0], INSIDE[1], 0.5), 'chequered blue or brown: inside or outside for certain, but the distance is only a lower bound. ' +
+                                                  'The surface is at least as far as the colour says. ' + sided + ' of ' + s.status.length + ' samples of this slice');
+    }
+    if (flat > 0) {
+      swatch(box, mix(OUTSIDE[0], OUTSIDE[1], 0.5), 'chequered in one flat blue or brown: inside or outside for certain, and no distance is known. ' +
+                                                    flat + ' of ' + s.status.length + ' samples of this slice');
+    }
+    if (blind > 0) {
+      swatch(box, [96, 98, 106], 'chequered grey: not certified, and the side is not known either. ' + blind + ' of ' +
                                  s.status.length + ' samples of this slice');
     }
     box.appendChild(el('div', 'A line every ' + fmt(sliceStep) + ' mm. Between samples the picture is interpolated.', 'dim'));
@@ -950,7 +980,9 @@ function showProbe(hit) {
   const row = (name, text, cls) => { const tr = el('tr'); tr.appendChild(el('th', name)); tr.appendChild(el('td', text, cls)); t.appendChild(tr); };
   row('Field shown', LAYER[sliceView.layer]);
   row('Point', vec(p) + ' mm');
-  row(st === 0 ? 'Distance' : 'Distance (a guess)', String(v) + ' mm' + (v > b ? ', outside' : v < -b ? ', inside' : Number.isFinite(b) ? ', on the surface within the bound' : ', side not known'), 'mono');
+  const where = sideAt(s, k);
+  row(st === 0 ? 'Distance' : st === 1 ? 'Distance (at least)' : 'Distance (a guess)',
+      String(v) + ' mm' + (where === 1 ? ', outside' : where === -1 ? ', inside' : where === 0 ? ', on the surface within the bound' : ', side not known'), 'mono');
   row('Error bound', Number.isFinite(b) ? b.toExponential(2) + ' mm' : 'none');
   row('Status', STATUS[st], st === 0 ? 'good' : st === 1 ? 'warn' : 'dim');
   if (patch && patch.kind) {  // a primitive of the graph, not an imported solid

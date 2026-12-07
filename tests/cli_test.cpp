@@ -649,8 +649,10 @@ TEST(Cli, ViewTakesTheNumberOfSlices) {
   const std::string page = read_file(dir / "box.stp.html");
   EXPECT_EQ(count(page, "\"axis\": "), 6u);
   EXPECT_EQ(page.find("FG_SLICES"), std::string::npos);
-  // The page draws a distance only where the engine certified one (DECISIONS F18).
-  EXPECT_NE(page.find("not certified, so no distance is drawn"), std::string::npos);
+  // The page draws a distance plainly only where the engine certified one (DECISIONS F18). Where
+  // only the side is known it draws the side, chequered, and grey where not even that (V7).
+  EXPECT_NE(page.find("the distance is only a lower bound"), std::string::npos);
+  EXPECT_NE(page.find("not certified, and the side is not known either"), std::string::npos);
 
   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
   EXPECT_EQ(r.code, 0) << r.err;
