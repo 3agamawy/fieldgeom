@@ -106,4 +106,11 @@ are in `docs/TASKS.md`.
 ./tools/build.ps1 -Bench -Format     # also run the benchmark harness and the format check
 ```
 
+The development computer cannot take a full load: heavy runs have made it restart. Run every build,
+test and benchmark through `tools/gentle.ps1` (few processors, a memory cap), one at a time:
+
+```powershell
+pwsh tools/gentle.ps1 pwsh -NoProfile -File tools/build.ps1
+```
+
 Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
