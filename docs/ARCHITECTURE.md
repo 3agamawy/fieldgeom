@@ -877,6 +877,9 @@ computed in float64 when the brick is built, which the GPU adds to every `error_
 The P3 pass criterion is that every GPU result lies within the stated bound of the CPU reference
 result for the same point. What bound FP32 can hold on real parts is a P3 measurement, not a claim.
 
+Built in step 4 for one solid (`brep/bricks.h`, `gpu/brick_engine.h`): measured on five public
+parts, every stated bound is below 0.001 mm (`reports/STEP4.md`; `DECISIONS.md`, G1 to G9).
+
 ## 8. Sweeps (Phase 2)
 
 ```cpp

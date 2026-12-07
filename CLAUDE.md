@@ -95,8 +95,8 @@ are in `docs/TASKS.md`.
 - Reference PDFs live in `docs/refs/` and are never committed. Never copy their text or figures into
   code or docs. Download from open sources only, never from shadow libraries.
 - Keep the spatial structure, the swept-volume method and all GPU code behind interfaces.
-- Do not install anything without asking. CUDA and Node.js are not installed. The user is asked
-  about CUDA when P3 is next and about Node.js when P4 is next.
+- Do not install anything without asking. CUDA 12.6.2 is approved and unpacked in `D:\cuda-12.6.2`.
+  Node.js is not installed: the user is asked about it when P4 is next.
 
 ## Build and test (Windows, MSVC)
 

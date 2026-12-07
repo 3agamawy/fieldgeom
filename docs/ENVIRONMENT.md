@@ -16,7 +16,7 @@ the command shown, unless it is marked "from vendor documentation".
 | VRAM | 8192 MiB total. 2282 MiB was already in use by desktop applications when measured | `nvidia-smi --query-gpu=memory.total,memory.used` |
 | Compute capability | 6.1 | `nvidia-smi --query-gpu=compute_cap` |
 | Highest CUDA version the driver supports | 12.6 | header line of `nvidia-smi` |
-| CUDA Toolkit / nvcc | **Not installed** (no `nvcc`, no `CUDA_PATH`, no toolkit directory) | `Get-Command nvcc`, `$env:CUDA_PATH` |
+| CUDA Toolkit / nvcc | 12.6.2, unpacked to `D:\cuda-12.6.2` (335 MB) on 2026-12-06. Not installed into Windows | `D:\cuda-12.6.2\bin\nvcc.exe --version` |
 | C++ compiler | MSVC 19.37.32825 for x64 (toolset 14.37.32822), from Visual Studio Build Tools 2022 version 17.7.5 | `vswhere`, `cl` |
 | Second compiler | clang-cl 16.0.5 (bundled with Build Tools, targets the MSVC ABI) | `clang-cl --version` |
 | GCC / MinGW | Not installed | searched PATH and the usual install folders |
@@ -45,7 +45,6 @@ capability 6.1 and the installed driver supports CUDA up to 12.6.
 
 | Missing | Needed for | Size | Action |
 |---|---|---|---|
-| CUDA Toolkit (nvcc, headers, runtime libraries) | P3 (GPU evaluation). Not needed for P1 or P2 | Large (multi-GB installer) | **Needs your approval.** Not installed until you say so. I will ask again when P3 is next. See the next section for which version |
 | Node.js with npm | P4 (building and testing the browser UI). Not needed for P1 to P3, and not needed to run the engine or its service | Not checked | **Needs your approval.** Not installed until you say so. I will ask when P4 is next |
 | GCC or another non-MSVC compiler | Nothing yet. A second compiler family would catch portability problems early | Medium | Optional. clang-cl is already available as a second front end |
 | Python packages for bindings and tests (nanobind, numpy, pytest) | The Python bindings, from P2 on | Small | Will go in the project-local `.venv`, not a global Python |
@@ -55,8 +54,12 @@ One small thing was installed, inside the project only: a Python virtual environ
 
 ## CUDA Toolkit: which version, and two cautions
 
-These points are from NVIDIA documentation. They were not verified on this machine because no
-toolkit is installed.
+**What is there now:** the compiler, the headers and the runtime library of CUDA 12.6.2, unpacked
+from NVIDIA's own zip files to `D:\cuda-12.6.2`. No installer ran, and the driver was not touched.
+To remove it, delete the folder: the build then leaves the graphics card part out. `tools/build.ps1`
+finds it there, and `FG_CUDA_ROOT` names another place.
+
+The points below are from NVIDIA documentation, from before the toolkit was there.
 
 - **The toolkit must be a 12.x release.** NVIDIA removed offline compilation and library support
   for the Maxwell, Pascal and Volta architectures (compute capability below 7.5) in CUDA 13.0. The
@@ -73,9 +76,8 @@ toolkit is installed.
   is handled: the check names this GTX 1080 and the i7-8700K, and whether a newer card is also
   tested is decided before G1 (brief section 10, C2).
 
-I could not confirm from the sources I found which MSVC versions CUDA 12.6 accepts as host compiler.
-MSVC 19.37 (Visual Studio 2022 17.7) is older than the toolkit, so it is expected to be accepted,
-but that is unverified until the toolkit is installed.
+MSVC 19.37 (Visual Studio 2022 17.7) works as the host compiler of CUDA 12.6.2: verified on this
+machine in step 4.
 
 ## GPU backend plan
 

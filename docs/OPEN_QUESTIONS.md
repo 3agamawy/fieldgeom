@@ -159,8 +159,8 @@ points of the part 2d tests never lay on that plane, so they did not see it.
 
 ## B. Needed before a later item can start
 
-**B1. CUDA Toolkit, before P3.** The brief says to ask again when P3 is next. Asking now only so
-that you can answer early.
+**B1. CUDA Toolkit, before P3. Answered: yes, 2026-12-06** (`DECISIONS.md`, U24). It is unpacked
+to `D:\cuda-12.6.2` (`ENVIRONMENT.md`). The question as it was asked:
 
 - What: CUDA 12.6 Update 1 or 2, which fits the installed driver, installed to D: or E:. A
   multi-gigabyte download from NVIDIA. Details in `ENVIRONMENT.md`.

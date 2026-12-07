@@ -48,7 +48,11 @@ check against Open CASCADE ran (A5) and two fixes followed (E16, E17).
 **2026-12-06, later: step 3 is built** (`reports/STEP3.md`). Shape files are drawn as a shaded part.
 After your first use the controls of the slice changed (`DECISIONS.md`, V5 and V6): a "Field"
 button, a "Cross-section" button whose cut no longer follows the camera, and a left column that
-scrolls as one piece. **Stopped here for your targets on criterion 38 and your go on step 4.**
+scrolls as one piece. You gave your go on step 4 the same day. The targets of criterion 38 are open.
+
+**2026-12-07: step 4, the GPU speed check, is measured** (`reports/STEP4.md`). Correct and precise:
+pass. Speed with everything counted: 1.9x to 3.6x on scattered points and 1.7x to 27.8x on slices,
+against all 12 threads. **Stopped here for your decision on what comes next.**
 
 - [x] Confirm pass criteria 23 to 29
 - [x] 2a. P2 slimmed, with slices (`reports/P2.md`)
@@ -60,7 +64,7 @@ scrolls as one piece. **Stopped here for your targets on criterion 38 and your g
 - [x] Step 3: finish the view. Started and built on 2026-12-06 (`DECISIONS.md`, U23; report:
   `reports/STEP3.md`). Criteria 36, 37 and 39 pass
 - [!] Criterion 38: the speed on the largest file is measured. You set the targets
-- [!] Step 4, the GPU speed check: needs your go and the CUDA install (B1)
+- [x] Step 4, the GPU speed check (`specs/STEP4.md`, `reports/STEP4.md`). Marks 40 and 41 pass
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
@@ -76,7 +80,8 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
-- [!] CUDA install, needed before P3 (B1). Node.js install, needed before P4 (B2)
+- [x] CUDA (B1): approved and unpacked on 2026-12-06
+- [!] Node.js install, needed before P4 (B2)
 
 None of these blocks P1 or P2.
 
@@ -129,7 +134,8 @@ None of these blocks P1 or P2.
   - [x] 2b. Fields without STEP: the shape file (criteria 23 and 24)
   - [x] 2c. Feature layer (criteria 25 to 29)
   - [ ] Python bindings (criterion 19): deferred until you say go
-- [!] P3. GPU evaluation. Needs the CUDA install approved first
+- [~] P3. GPU evaluation. Step 4 built the bricks and the card for one solid. Not yet in the engine
+  API, `fg view` or `fg probe`
 - [!] P4. Upload and viewer. Needs the Node.js install approved first
 - [ ] P5. Freeform faces
 - [ ] P6. Hardening on real files
