@@ -11,13 +11,14 @@
 // and that time counts against them.
 //
 //   fg_speed_check [--points n] [--check n] [--entries n] [--worth x] [--deepest n]
-//                  [--show-gaps] <file.stp> ...
+//                  [--only-build] [--show-gaps] <file.stp> ...
 #include <algorithm>
 #include <chrono>
 #include <cmath>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <memory>
 #include <random>
 #include <string>
 #include <thread>
@@ -182,6 +183,7 @@ int why_unsure(const brick::View& view, const Vec3& at) {
 struct Settings {
   std::size_t points = 16'000'000;
   std::size_t check = 1'000'000;
+  bool only_build = false;
   bool show_gaps = false;  // also print the points that are right only within the file's gaps
   fg::brep::BrickOptions bricks;
 };
@@ -189,6 +191,7 @@ struct Settings {
 bool run(const std::string& file, const Settings& settings) {
   const unsigned threads = std::max(1U, std::thread::hardware_concurrency());
   const auto engine = fg::api::Engine::create();
+  const Clock::time_point opened = Clock::now();
   const auto load = engine->load_file(file);
   const auto name = file.substr(file.find_last_of("/\\") + 1);
   if (load->wait() != fg::api::JobState::Succeeded || load->scene() == nullptr ||
@@ -196,6 +199,7 @@ bool run(const std::string& file, const Settings& settings) {
     std::printf("%s: no solid (%s)\n", name.c_str(), load->failure().c_str());
     return false;
   }
+  const double reading = since(opened);
   const std::shared_ptr<const FaceSet> set = load->scene()->solids[0].set;
   const fg::brep::FaceSetInfo& info = set->info();
   std::printf("\n%s: %zu solid(s), the first has %u faces, %u of them not evaluated\n",
@@ -203,13 +207,16 @@ bool run(const std::string& file, const Settings& settings) {
 
   fg::brep::BrickOptions options = settings.bricks;
   options.threads = threads;
+  const Clock::time_point first = Clock::now();
+  const auto tables = brick_tables(*set, options);
+  const double filling = since(first);
   const Clock::time_point start = Clock::now();
   const std::shared_ptr<const fg::brep::Bricks> bricks = build_bricks(set, options);
   if (bricks == nullptr) {
     std::printf("  the solid has no field to cut up\n");
     return false;
   }
-  const double took = since(start);
+  const double took = since(start) - filling;
   std::size_t redo_cells = 0;
   double part_of_cube[3][brick::kLevels + 1] = {};  // by reason and level
   for (const brick::Cell& c : bricks->cells) {
@@ -218,8 +225,10 @@ bool run(const std::string& file, const Settings& settings) {
       part_of_cube[c.first][c.count] += std::ldexp(1.0, -3 * static_cast<int>(c.count));
     }
   }
-  std::printf("  bricks: %.2f s to build, %zu cells (%zu left to the reference), %.1f MB\n", took,
-              bricks->cells.size(), redo_cells, bricks->bytes() / 1048576.0);
+  std::printf("  bricks: %zu cells (%zu left to the reference), %.1f MB\n", bricks->cells.size(),
+              redo_cells, bricks->bytes() / 1048576.0);
+  std::printf("    reading the file %.3f s, tables %.3f s, building on %u threads %.3f s\n",
+              reading, filling, threads, took);
   for (const brick::Reason reason : {brick::kTooLong, brick::kTooCoarse}) {
     for (int level = 0; level <= brick::kLevels; ++level) {
       if (part_of_cube[reason][level] > 0.0) {
@@ -231,9 +240,29 @@ bool run(const std::string& file, const Settings& settings) {
   }
   std::fflush(stdout);
   std::string why;
-  const auto card = fg::gpu::BrickEngine::create(*bricks, why);
+  double seconds[3] = {};
+  std::unique_ptr<fg::gpu::BrickEngine> card;
+  for (double& s : seconds) {
+    card.reset();
+    card = fg::gpu::BrickEngine::build(*tables, s, why);
+  }
   if (card == nullptr) {
     std::printf("  no graphics card: %s\n", why.c_str());
+  } else {
+    fg::brep::Bricks there;
+    const auto same = [](const auto& a, const auto& b) {
+      return a.size() == b.size() && std::memcmp(a.data(), b.data(), a.size() * sizeof(a[0])) == 0;
+    };
+    const bool equal = card->copy(there, why) && same(bricks->grid, there.grid) &&
+                       same(bricks->nodes, there.nodes) && same(bricks->cells, there.cells) &&
+                       same(bricks->words, there.words);
+    std::sort(seconds, seconds + 3);
+    std::printf("    building on the card %.3f s (middle of 3, %.3f to %.3f), %.1fx. %s\n",
+                seconds[1], seconds[0], seconds[2], took / seconds[1],
+                equal ? "The same bits" : "DIFFERENT BITS");
+  }
+  if (settings.only_build) {
+    return true;
   }
 
   bool good = true;
@@ -439,6 +468,8 @@ int main(int argc, char** argv) {
       settings.check = std::max<std::size_t>(1, number());
     } else if (arg == "--entries") {
       settings.bricks.entries = static_cast<std::uint32_t>(number());
+    } else if (arg == "--only-build") {
+      settings.only_build = true;
     } else if (arg == "--show-gaps") {
       settings.show_gaps = true;
     } else if (arg == "--worth") {
