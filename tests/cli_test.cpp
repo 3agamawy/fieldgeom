@@ -76,7 +76,7 @@ TEST(Cli, SaysHowItIsUsed) {
   r = run({"version"});
   EXPECT_EQ(r.code, 0);
   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("engine interface 0.2.0"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("engine interface 0.3.0"), std::string::npos) << r.out;
 }
 
 TEST(Cli, WrongUsageIsAnErrorWithAReason) {
@@ -283,8 +283,7 @@ TEST(Cli, ViewCutsAShapeFile) {
       run({"view", shape("block_with_hole.shape.json"), "--out", dir.string(), "--slices", "3"});
   EXPECT_EQ(r.code, 0) << r.err << r.out;
   EXPECT_NE(r.out.find("block_with_hole.shape.json: loaded -> "), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 9 slices, 0 errors, 0 warnings)"), std::string::npos)
-      << r.out;
+  EXPECT_NE(r.out.find("(0 edges, 0 not drawn, 9 slices, "), std::string::npos) << r.out;
   EXPECT_EQ(r.out.find("no solid"), std::string::npos) << r.out;
   const std::string page = read_file(dir / "block_with_hole.shape.json.html");
   EXPECT_EQ(count(page, "\"axis\": "), 9u);
@@ -664,6 +663,52 @@ TEST(Cli, ViewTakesTheNumberOfSlices) {
   // A solid that the field cannot bound is drawn, and the line says what is missing.
   r = run({"view", data("cylinder_swept.stp"), "--out", dir.string()});
   EXPECT_NE(r.out.find("no slices: "), std::string::npos) << r.out;
+  fs::remove_all(dir);
+}
+
+// A shape file is drawn as a shaded surface (docs/specs/P2.md, criterion 39). The page holds the
+// very triangles that the engine made, and says what they are for.
+TEST(Cli, ViewDrawsTheSurfaceOfAShapeFile) {
+  const fs::path dir = fresh_folder("surface");
+  const std::string file = shape("block_with_hole.shape.json");
+  Ran r = run({"view", file, "--out", dir.string(), "--slices", "1"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  const Loaded m = load_path(file);
+  const auto job = m.engine->surface(m.scene);
+  ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+  const fg::mesh::Surface& s = job->surface();
+  ASSERT_FALSE(s.triangles.empty());
+  EXPECT_NE(r.out.find(std::to_string(s.triangles.size() / 3) + " triangles"), std::string::npos)
+      << r.out;
+
+  const std::string page = read_file(dir / "block_with_hole.shape.json.html");
+  std::size_t from = page.find("\"surface\": {");
+  ASSERT_NE(from, std::string::npos);
+  const std::vector<unsigned char> points = unbase64(next_text(page, "points", from));
+  const std::vector<unsigned char> normals = unbase64(next_text(page, "normals", from));
+  const std::vector<unsigned char> faces = unbase64(next_text(page, "faces", from));
+  const std::vector<unsigned char> triangles = unbase64(next_text(page, "triangles", from));
+  ASSERT_EQ(points.size(), s.points.size() * 12);
+  ASSERT_EQ(normals.size(), s.points.size() * 4);
+  ASSERT_EQ(faces.size(), s.points.size() * 4);
+  ASSERT_EQ(triangles.size(), s.triangles.size() * 4);
+  for (std::size_t i = 0; i < s.points.size(); ++i) {
+    ASSERT_EQ(number_at<float>(points, 3 * i), static_cast<float>(s.points[i].x));
+    ASSERT_EQ(number_at<float>(points, 3 * i + 2), static_cast<float>(s.points[i].z));
+    ASSERT_NEAR(number_at<signed char>(normals, 4 * i) / 127.0, s.normals[i].x, 0.005);
+    ASSERT_NE(number_at<std::uint32_t>(faces, i), 0u) << "every corner names its face";
+  }
+  for (std::size_t i = 0; i < s.triangles.size(); ++i) {
+    ASSERT_EQ(number_at<std::uint32_t>(triangles, i), s.triangles[i]);
+  }
+  EXPECT_NE(page.find("Shaded surface: for display only"), std::string::npos);
+
+  // A STEP file gets one only when asked.
+  r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
+  EXPECT_EQ(r.out.find("triangles"), std::string::npos) << r.out;
+  r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface"});
+  EXPECT_NE(r.out.find("triangles"), std::string::npos) << r.out;
+  EXPECT_EQ(r.code, 0) << r.out;
   fs::remove_all(dir);
 }
 

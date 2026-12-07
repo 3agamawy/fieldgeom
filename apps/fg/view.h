@@ -16,6 +16,7 @@
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/io/report.h"
+#include "fieldgeom/mesh/surface.h"
 #include "fieldgeom/query/query.h"
 
 namespace fg::cli {
@@ -52,8 +53,10 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
                      Slices& slices, std::string& why);
 // The slices as the page holds them. Every value is stored with all its bits (little-endian
 // float64 in base64), the error bounds as float32 rounded up, and each sample's surface as an
-// index into a table that names the part, the face and the occurrence.
-std::string view_slices_json(const api::Scene& scene, const Slices& slices);
+// index into a table that names the part, the face and the occurrence. With `surface`, also the
+// drawn surface of the shape: its corners as float32, for display only.
+std::string view_slices_json(const api::Scene& scene, const Slices& slices,
+                             const mesh::Surface* surface = nullptr);
 
 // The whole page. `slices_json` is what view_slices_json gave, or "null" for a page without.
 std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats,

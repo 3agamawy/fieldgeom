@@ -9,6 +9,7 @@
 #include "fieldgeom/brep/model.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/graph/graph.h"
+#include "fieldgeom/prim/primitive.h"
 #include "view.h"
 
 namespace fg::cli {
@@ -41,6 +42,12 @@ void put(std::vector<unsigned char>& out, Bits bits) {
 void put_f64(std::vector<unsigned char>& out, double v) {
   std::uint64_t bits = 0;
   std::memcpy(&bits, &v, sizeof bits);
+  put(out, bits);
+}
+void put_f32(std::vector<unsigned char>& out, double v) {
+  const float f = static_cast<float>(v);
+  std::uint32_t bits = 0;
+  std::memcpy(&bits, &f, sizeof bits);
   put(out, bits);
 }
 // As a float32 that is not below the number: a bound stays a bound.
@@ -132,7 +139,8 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
   return true;
 }
 
-std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
+std::string view_slices_json(const api::Scene& scene, const Slices& slices,
+                             const mesh::Surface* surface) {
   // Every surface a sample names, once. Entry 0 stands for "none".
   using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
   std::map<Key, std::uint32_t> index;
@@ -195,6 +203,44 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
   }
   j.end_array();
 
+  // The drawn surface. Its faces are numbered in the same table as those of the slices, so that a
+  // face has one colour in both.
+  j.key("surface");
+  if (surface == nullptr) {
+    j.null();
+  } else {
+    std::vector<unsigned char> point;
+    std::vector<unsigned char> normal;
+    std::vector<unsigned char> patch;
+    std::vector<unsigned char> triangle;
+    for (std::size_t i = 0; i < surface->points.size(); ++i) {
+      const Vec3& p = surface->points[i];
+      const Vec3& n = surface->normals[i];
+      for (const double v : {p.x, p.y, p.z}) put_f32(point, v);
+      // Four signed bytes, the last one empty: enough for light and shadow.
+      for (const double v : {n.x, n.y, n.z, 0.0}) {
+        normal.push_back(static_cast<unsigned char>(std::lround(127.0 * v) & 0xff));
+      }
+      put(patch, index_of(surface->patches[surface->patch[i]]));
+    }
+    for (const std::uint32_t t : surface->triangles) put(triangle, t);
+    j.begin_object();
+    j.key("note").text(surface->note);
+    j.key("tolerance").number(surface->tolerance);
+    j.key("smallest_cell").number(surface->smallest_cell);
+    j.key("probed").count(surface->probed);
+    j.key("farthest").number(surface->farthest);
+    j.key("no_bound").count(surface->no_bound);
+    j.key("open").count(surface->open);
+    j.key("suspect").count(surface->suspect);
+    j.key("limited").flag(surface->limited);
+    j.key("points").text(base64(point));
+    j.key("normals").text(base64(normal));
+    j.key("faces").text(base64(patch));
+    j.key("triangles").text(base64(triangle));
+    j.end_object();
+  }
+
   j.key("patches").begin_array();
   j.null();
   for (const eval::PatchId& p : patches) {
@@ -211,6 +257,21 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices) {
       j.key("kind").text(graph::kind_name(node->kind));
       j.key("name").text(node->name);
       j.key("face").count(p.face);
+      // The side as a person calls it, and the node that puts it there.
+      const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
+      j.key("side").text(
+          primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
+                    : "face " + std::to_string(p.face));
+      std::string path;
+      if (p.instance < scene.program->instances.size()) {
+        for (const graph::NodeId id : scene.program->instances[p.instance].path) {
+          const graph::Node* placing = scene.graph.find(id);
+          if (placing == nullptr) continue;
+          path += (path.empty() ? "" : " / ") +
+                  (placing->name.empty() ? "node " + std::to_string(id.v) : placing->name);
+        }
+      }
+      j.key("path").text(path);
       j.end_object();
       continue;
     }
