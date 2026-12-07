@@ -48,7 +48,7 @@ FG_HD int span(const CurveT<R>& k, const P<R>& c, R X) {
 - [[P]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[curve()_1]] - `calls` [EXTRACTED]
+- [[curve()]] - `calls` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

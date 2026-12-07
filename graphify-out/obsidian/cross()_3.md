@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 25"
+community: "Community 232"
 location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_25
+  - community/Community_232
 ---
 
 # cross()
@@ -26,7 +26,7 @@ FG_HD V3 cross(V3 a, V3 b) {
 ## Connections
 - [[dot-corners()]] - `calls` [INFERRED]
 - [[FG_HD_2]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[in_ruled()]] - `calls` [INFERRED]
@@ -41,4 +41,4 @@ FG_HD V3 cross(V3 a, V3 b) {
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_25
+#graphify/code #graphify/INFERRED #community/Community_232

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 24"
+community: "Community 16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_16
 ---
 
 # docs/ARCHITECTURE.md
@@ -1590,4 +1590,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_24
+#graphify/document #graphify/EXTRACTED #community/Community_16

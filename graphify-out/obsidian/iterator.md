@@ -18,5 +18,6 @@ tags:
 
 ## Connections
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_40

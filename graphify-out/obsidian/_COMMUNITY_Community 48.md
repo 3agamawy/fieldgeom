@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 48
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,6 +23,7 @@ Where its members come from:
 - [[bit]] - concept
 - [[sha256.cpp]] - code - src/core/sha256.cpp
 - [[shape_test.cpp]] - code - tests/shape_test.cpp
+- [[sstream]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,18 +33,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 5 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 58]]
+- 8 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 156]]
 
 ## Top bridge nodes
-- [[shape_test.cpp]] - degree 27, connects to 6 communities
-- [[sha256.cpp]] - degree 9, connects to 3 communities
+- [[sstream]] - degree 12, connects to 6 communities
+- [[shape_test.cpp]] - degree 27, connects to 5 communities
+- [[sha256.cpp]] - degree 9, connects to 4 communities
 - [[bit]] - degree 4, connects to 2 communities
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - degree 4, connects to 1 community

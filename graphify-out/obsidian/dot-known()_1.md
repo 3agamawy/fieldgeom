@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 151"
 location: "L970"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # .known()
@@ -29,8 +29,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:970](vscode://file/C:/
 - [[dot-edge()_1]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

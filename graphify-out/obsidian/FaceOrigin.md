@@ -33,11 +33,11 @@ struct FaceOrigin {
 - [[FaceName]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Resolved]] - `references` [EXTRACTED]
-- [[face_20]] - `defines` [EXTRACTED]
+- [[face_22]] - `defines` [EXTRACTED]
 - [[face_text()_1]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[node_12]] - `defines` [EXTRACTED]
 - [[owner_of()]] - `references` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

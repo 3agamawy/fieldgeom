@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 27
 ---
 
 # Community 108
 
-**Members:** 17 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[between()]] - code - tests/prim_support.h
-- [[bezier_test.cpp]] - code - tests/bezier_test.cpp
-- [[curve()]] - code - tests/bezier_test.cpp
-- [[hyperbola_ref()]] - code - tests/bezier_test.cpp
-- [[mt19937_64]] - code
-- [[mt19937_64_1]] - code
-- [[parabola_ref()]] - code - tests/bezier_test.cpp
-- [[query_point()]] - code - tests/bezier_test.cpp
-- [[random_direction()]] - code - tests/bezier_test.cpp
-- [[random_frame()]] - code - tests/bezier_test.cpp
-- [[random_point()]] - code - tests/prim_support.h
-- [[random_spline()]] - code - tests/bezier_test.cpp
-- [[random_turn()]] - code - tests/bezier_test.cpp
-- [[sample()]] - code - tests/bezier_test.cpp
-- [[spline_at()]] - code - tests/bezier_test.cpp
-- [[spline_ref()]] - code - tests/bezier_test.cpp
-- [[unit()]] - code - tests/prim_support.h
+- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
+- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
+- [[abs()]] - code - include/fieldgeom/core/interval.h
+- [[box_of()]] - code - src/brep/kernel.cpp
+- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[down()]] - code - include/fieldgeom/core/interval.h
+- [[extent()]] - code - src/brep/kernel.cpp
+- [[inflate()]] - code - include/fieldgeom/core/ivec.h
+- [[interval.h]] - code - include/fieldgeom/core/interval.h
+- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
+- [[max()]] - code - include/fieldgeom/core/interval.h
+- [[min()]] - code - include/fieldgeom/core/interval.h
+- [[normal_at()]] - code - src/brep/kernel.cpp
+- [[operator-()]] - code - include/fieldgeom/core/interval.h
+- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[product()]] - code - include/fieldgeom/core/interval.h
+- [[rad()]] - code - include/fieldgeom/core/ivec.h
+- [[range()]] - code - src/prim/primitive.cpp
+- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[sqr()]] - code - include/fieldgeom/core/interval.h
+- [[sqrt()]] - code - include/fieldgeom/core/interval.h
+- [[stretch_box()]] - code - src/brep/face_set_build.cpp
+- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[up()]] - code - include/fieldgeom/core/interval.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,33 +50,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 141]]
-- 9 edges to [[_COMMUNITY_Community 173]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 155]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 233]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 42 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 17 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 91]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 145]]
+- 6 edges to [[_COMMUNITY_Community 232]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[between()]] - degree 28, connects to 11 communities
-- [[random_point()]] - degree 19, connects to 11 communities
-- [[bezier_test.cpp]] - degree 32, connects to 10 communities
-- [[random_frame()]] - degree 10, connects to 3 communities
-- [[query_point()]] - degree 8, connects to 3 communities
+- [[inflate()]] - degree 10, connects to 7 communities
+- [[sqr()]] - degree 40, connects to 6 communities
+- [[sqrt()]] - degree 33, connects to 6 communities
+- [[normal_at()]] - degree 15, connects to 6 communities
+- [[interval.h]] - degree 27, connects to 5 communities

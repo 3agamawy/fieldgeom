@@ -17,7 +17,7 @@ Where its members come from:
 - [[Broken]] - code - include/fieldgeom/feature/check.h
 - [[Changed]] - code - include/fieldgeom/feature/check.h
 - [[Coverage]] - code - include/fieldgeom/feature/check.h
-- [[Missing_2]] - code - include/fieldgeom/feature/check.h
+- [[Missing_3]] - code - include/fieldgeom/feature/check.h
 - [[NotChecked]] - code - include/fieldgeom/feature/check.h
 - [[Ok_3]] - code - include/fieldgeom/feature/check.h
 - [[State_1]] - code - include/fieldgeom/feature/check.h
@@ -28,9 +28,9 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_6]] - code - include/fieldgeom/feature/check.h
-- [[string_68]] - code
+- [[string_75]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_77]] - code
+- [[vector_81]] - code
 - [[what_1]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 

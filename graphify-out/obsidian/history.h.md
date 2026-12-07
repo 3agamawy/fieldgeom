@@ -157,9 +157,9 @@ Opening comment:
 - [[history.cpp]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[span_21]] - `imports` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
-- [[string_view_32]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
+- [[string_view_33]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

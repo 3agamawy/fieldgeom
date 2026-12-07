@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 18"
+community: "Community 68"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_18
+  - community/Community_68
 ---
 
 # H5: a shape file is told by its content (it starts with a brace), not by its name
@@ -31,11 +31,11 @@ tags:
 > | H10 | **`fg view` shows a shape file as slices only, and the page's model tables stay empty** | Agreed in `specs/P2.md` (2b): a shaded picture needs meshing (P4). The tree of the shape comes with the feature layer (2c) | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:172)
+Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:173)
 <!-- context:end -->
 
 ## Connections
 - [[Engineload()]] - `rationale_for` [INFERRED]
 - [[looks_like_shape()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_18
+#graphify/rationale #graphify/INFERRED #community/Community_68

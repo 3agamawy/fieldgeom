@@ -26,7 +26,7 @@ struct Case {
 <!-- context:end -->
 
 ## Connections
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
 - [[Shape_17]] - `references` [EXTRACTED]
 - [[at()_4]] - `references` [EXTRACTED]
 - [[cases()_1]] - `references` [EXTRACTED]

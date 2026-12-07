@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 132
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Board]] - code - src/gpu/brick_engine.cu
-- [[Clock_1]] - code - src/gpu/brick_engine.cu
-- [[best]] - code - src/gpu/brick_engine.cu
-- [[brick_engine.cu]] - code - src/gpu/brick_engine.cu
-- [[cuda_runtime]] - concept
-- [[devices()]] - code - src/gpu/brick_engine.cu
-- [[gouging_1]] - code - src/gpu/brick_engine.cu
-- [[keep_nearest()]] - code - src/gpu/brick_engine.cu
-- [[key()]] - code - src/gpu/brick_engine.cu
-- [[low]] - code - src/gpu/brick_engine.cu
-- [[nearest_4]] - code - src/gpu/brick_engine.cu
-- [[open_3]] - code - src/gpu/brick_engine.cu
-- [[open_count]] - code - src/gpu/brick_engine.cu
-- [[open_room]] - code - src/gpu/brick_engine.cu
-- [[ordered()]] - code - src/gpu/brick_engine.cu
-- [[pinned()]] - code - src/gpu/brick_engine.cu
-- [[score_poses()]] - code - src/gpu/brick_engine.cu
-- [[step()]] - code - src/gpu/brick_engine.cu
-- [[unordered()]] - code - src/gpu/brick_engine.cu
-- [[unpin()]] - code - src/gpu/brick_engine.cu
-- [[unsure_1]] - code - src/gpu/brick_engine.cu
+- [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
+- [[Kind_7]] - code
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[Placement_2]] - code
+- [[Shape_6]] - code
+- [[Size]] - code - src/compile/compile.cpp
+- [[compile.cpp]] - code - src/compile/compile.cpp
+- [[finish_placement()]] - code - src/compile/compile.cpp
+- [[intersection()]] - code - src/compile/compile.cpp
+- [[is_primitive()]] - code - src/compile/compile.cpp
+- [[leaf_eval()]] - code - src/compile/compile.cpp
+- [[leaf_range()]] - code - src/compile/compile.cpp
+- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[name_14]] - code - src/compile/compile.cpp
+- [[shape_of()]] - code - src/compile/compile.cpp
+- [[sizes_of()]] - code - src/compile/compile.cpp
+- [[span_7]] - code
+- [[string_view_6]] - code
+- [[to_own()]] - code - src/compile/compile.cpp
+- [[to_world()]] - code - src/compile/compile.cpp
+- [[uint32_t_12]] - code
+- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[value_4]] - code - include/fieldgeom/compile/program.h
+- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,21 +47,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 104]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 190]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 15 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[brick_engine.cu]] - degree 27, connects to 7 communities
-- [[score_poses()]] - degree 10, connects to 4 communities
-- [[Board]] - degree 13, connects to 2 communities
-- [[keep_nearest()]] - degree 5, connects to 2 communities
-- [[key()]] - degree 5, connects to 1 community
+- [[compile.cpp]] - degree 23, connects to 6 communities
+- [[leaf_eval()]] - degree 13, connects to 5 communities
+- [[to_world()]] - degree 9, connects to 5 communities
+- [[leaf_range()]] - degree 12, connects to 4 communities
+- [[LeafRange]] - degree 6, connects to 2 communities

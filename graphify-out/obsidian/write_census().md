@@ -46,6 +46,6 @@ void write_census(JsonWriter& j, const ImportResult& r) {
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_json()]] - `calls` [EXTRACTED]
-- [[to_string()_3]] - `calls` [INFERRED]
+- [[to_string()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

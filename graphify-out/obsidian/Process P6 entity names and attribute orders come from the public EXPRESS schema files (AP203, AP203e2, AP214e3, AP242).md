@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 36"
+community: "Community 38"
 location: "L118"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_38
 ---
 
 # Process P6: entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)
@@ -16,12 +16,12 @@ tags:
 
 **Why:** The ISO text is paywalled; a table that a script can check does not depend on memory
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
-> | # | Decision | Why |
-> |---|---|---|
-> | P5 | **Each plan item gets a spec with pass criteria in plain language before it starts, and a report with every measured number when it ends** | Brief sections 5 and 8 |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | N12 | **A face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume. Results that could depend on it report status unknown** | Real files load and are exact where they can be. Nothing is dropped or guessed | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
+Open in VS Code: [docs/DECISIONS.md:118](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:118)
 <!-- context:end -->
 
 ## Connections
@@ -33,4 +33,4 @@ Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldge
 - [[entity_table.inc]] - `rationale_for` [EXTRACTED]
 - [[express_attrs.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_36
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 41"
+community: "Community 89"
 location: "L619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_89
 ---
 
 # v_
@@ -24,4 +24,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:619](vscode://file/C:/User
 ## Connections
 - [[Array_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_89

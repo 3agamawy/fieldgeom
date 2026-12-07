@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "B-rep Topology Types"
-location: "L514"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:514](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:514)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:536](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:536)
 
 ```cpp
 struct Loaded {
@@ -25,10 +25,10 @@ struct Loaded {
 <!-- context:end -->
 
 ## Connections
-- [[Engine_1]] - `references` [EXTRACTED]
+- [[Engine_2]] - `references` [EXTRACTED]
 - [[Scene_4]] - `references` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[engine_2]] - `defines` [EXTRACTED]
+- [[engine_3]] - `defines` [EXTRACTED]
 - [[load()]] - `references` [EXTRACTED]
 - [[load_path()]] - `references` [EXTRACTED]
 - [[scene_5]] - `defines` [EXTRACTED]

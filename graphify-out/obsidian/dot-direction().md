@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 32"
-location: "L1010"
+community: "Community 41"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_41
 ---
 
 # .direction()
@@ -14,18 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1010](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1010)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:87)
 
-```python
-    def direction(self, d):
-        return self.add("DIRECTION('',(%s,%s,%s))" % tuple(real(c) for c in d))
+```cpp
+  // A direction counts by how far it reaches at the far end of the part.
+  void direction(Vec3 d) { vector(reach_ * turned(d)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
-- [[real()]] - `calls` [EXTRACTED]
+- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[dot-turned()]] - `calls` [EXTRACTED]
+- [[dot-vector()_1]] - `calls` [EXTRACTED]
+- [[Counter]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -52,7 +52,7 @@ struct Tables {
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
-- [[view_2]] - `defines` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
+- [[view_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

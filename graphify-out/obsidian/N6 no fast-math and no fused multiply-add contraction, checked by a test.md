@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 24"
+community: "Community 26"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # N6: no fast-math and no fused multiply-add contraction, checked by a test
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S8 | **An importer cannot skip an entity silently: every instance is used, ignored by a stated rule, or reported, and the three counts must add up** | The brief's "never fail silently", enforced by a test instead of by care | Cheap |
+> | N5 | **Kernels use only correctly rounded operations (add, subtract, multiply, divide, square root)** | Makes results reproducible across compilers and makes interval enclosures simple to prove. Trigonometry is confined to building transforms | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:99)
+Open in VS Code: [docs/DECISIONS.md:111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:111)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:99](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[N5 kernels use only correctly rounded operations]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_24
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

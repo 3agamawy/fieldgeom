@@ -46,8 +46,8 @@ enum class SurfaceKind : std::uint8_t {
 - [[Unsupported_4]] - `case_of` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_frame()]] - `references` [EXTRACTED]
-- [[is_exact()]] - `references` [EXTRACTED]
+- [[is_exact()_1]] - `references` [EXTRACTED]
 - [[random_surface()]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `references` [EXTRACTED]
+- [[to_string()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

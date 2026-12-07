@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 96"
+community: "Community 47"
 location: "L184"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_47
 ---
 
 # C5: matching faces between two exports of the same part
@@ -34,4 +34,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:288](vscode://file/C:/Users/3agamawy/fi
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_96
+#graphify/concept #graphify/EXTRACTED #community/Community_47

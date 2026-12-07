@@ -123,6 +123,6 @@ std::uint32_t Reader::curve(Inst edge) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

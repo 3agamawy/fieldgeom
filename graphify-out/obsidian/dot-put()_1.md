@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 106"
-location: "L552"
+community: "Community 41"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_41
 ---
 
 # .put()
@@ -14,22 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Sink::put` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:552](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:552)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:77)
 
 ```cpp
-  FG_HD void put(double v) {
-    if (to != nullptr) {
-      to[size] = static_cast<float>(v);
-    }
-    ++size;
-  }
+  void put(std::int64_t v) { to_->push_back(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-put()_1]] - `calls` [EXTRACTED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
-- [[P]] - `references` [EXTRACTED]
-- [[Sink]] - `method` [EXTRACTED]
+- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
+- [[dot-length()]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[Counter]] - `method` [EXTRACTED]
+- [[int64_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_41

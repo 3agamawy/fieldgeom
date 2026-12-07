@@ -58,7 +58,7 @@ struct Score {
 - [[nearer()]] - `references` [EXTRACTED]
 - [[pose_1]] - `defines` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 - [[unsure]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

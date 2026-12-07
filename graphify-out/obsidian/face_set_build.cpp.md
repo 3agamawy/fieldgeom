@@ -1166,7 +1166,7 @@ Opening comment:
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[grow()_2]] - `contains` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[make_stretch()]] - `contains` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
@@ -1175,8 +1175,8 @@ Opening comment:
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `contains` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
-- [[string_view_32]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
+- [[string_view_33]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

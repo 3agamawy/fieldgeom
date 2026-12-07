@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 793 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 815 lines
 
 Recent commits:
 
+- 2026-12-07 · `8a876e34` · fg fingerprint
 - 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (793 lines)
+> [!abstract]- Full source (815 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -165,6 +165,28 @@ Opening comment:
 >   std::string text = w.take();
 >   while (!text.empty() && (text.back() == '\n' || text.back() == '\r')) text.pop_back();
 >   return text;
+> }
+>
+> TEST(Cli, FingerprintPrintsTheCodeAndTheEquation) {
+>   Ran r = run({"fingerprint", data("box.stp"), data("box_metre.stp"), "--check"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_EQ(count(r.out, "  checked, "), 2U) << r.out;
+>   const std::string code = r.out.substr(r.out.find("FG1-"), 39);
+>   EXPECT_EQ(count(r.out, code), 2U) << r.out;
+>
+>   r = run({"fingerprint", data("box.stp"), "--equation"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_GE(count(r.out, code), 2U) << r.out;  // on the line of the solid and in the equation
+>
+>   r = run({"fingerprint", data("box_missing_face.stp"), "--check"});
+>   EXPECT_EQ(r.code, 2) << r.out << r.err;
+>   EXPECT_NE(r.out.find("FG1-PART-"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("INCOMPLETE: "), std::string::npos) << r.out;
+>   EXPECT_EQ(count(r.out, "  checked, "), 0U) << r.out;
+>
+>   EXPECT_EQ(run({"fingerprint"}).code, 1);
+>   EXPECT_EQ(run({"fingerprint", data("box.stp"), "--what"}).code, 1);
+>   EXPECT_EQ(run({"fingerprint", data("no_such_file.stp")}).code, 1);
 > }
 >
 > TEST(Cli, ProbeSaysWhatTheFieldIsAtAPoint) {
@@ -867,9 +889,9 @@ Opening comment:
 - [[run()]] - `contains` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

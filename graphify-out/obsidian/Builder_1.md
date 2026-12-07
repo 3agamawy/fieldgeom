@@ -104,19 +104,19 @@ struct Builder {
 ## Connections
 - [[dot-bound_only()]] - `method` [EXTRACTED]
 - [[dot-corners()]] - `method` [EXTRACTED]
-- [[dot-edge()_3]] - `method` [EXTRACTED]
+- [[dot-edge()_4]] - `method` [EXTRACTED]
 - [[dot-hierarchies()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
 - [[dot-run()_2]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
-- [[vector_78]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

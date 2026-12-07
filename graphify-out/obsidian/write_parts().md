@@ -144,7 +144,7 @@ def write_parts(out):
 - [[truncate()]] - `indirect_call` [INFERRED]
 - [[unbalance()]] - `contains` [EXTRACTED]
 - [[unbalanced_diags()]] - `contains` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 - [[unknown()]] - `indirect_call` [INFERRED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_spline()]] - `calls` [EXTRACTED]

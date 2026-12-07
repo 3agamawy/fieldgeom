@@ -26,8 +26,8 @@ fg::io::ImportResult import_text(const std::string& text) {
 ## Connections
 - [[dot-Ring()]] - `calls` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

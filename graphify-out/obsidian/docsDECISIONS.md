@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 36"
+community: "Community 3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_3
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 269 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 274 lines
 
 Recent commits:
 
+- 2026-12-07 · `bd8d11b1` · Docs: the fingerprint, its four marks and what was measured
 - 2026-12-07 · `10285bdf` · docs: decisions of step 5, stage 2 (G15 to G20)
 - 2026-12-07 · `730775c0` · docs: a moved or turned part keeps its fingerprint (U30)
 - 2026-12-07 · `5b153949` · docs: the fingerprint of a part is asked for (U30)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
 - 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
-- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
-- and 14 earlier
+- and 15 earlier
 
 ### Full text
 
@@ -71,7 +71,8 @@ From brief version 2, section 10, unless another source is named.
 | U27 | **Designs are for milling unless you say a part is made additively, 2026-12-07.** They must respect milling DFM, design for cost, and proper GD&T. Both GD&T standards are kept, ASME Y14.5 and ISO, as a choice for the user |
 | U28 | **A fixture is supplied by the user, or else the engine comes up with one together with the toolpath, 2026-12-07.** The user says what comes first, for example cost, speed or finish, and the search follows that |
 | U29 | **Force, wear and other cutting physics stay out for now and can be added later, 2026-12-07.** The brief's line stands. To keep it possible, scores are exchangeable parts of the search, and the cutting simulation keeps how much material the tool is in (`ARCHITECTURE.md`, "Engagement") |
-| U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. Not settled yet: the smallest change that counts, whether a mirrored part is another part, whether the same shape written by another CAD system is the same part, and what stands in for a face that is not evaluated. |
+| U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. |
+| U31 | **The four marks for the fingerprint, agreed on 2026-12-07.** 1. The same part, moved or turned, gives the same one. 2. A change of 0.001 mm or more gives another one, and so does a mirrored part. 3. The equation gives the engine's distances within 0.001 mm. 4. A part with faces that are not evaluated is marked as incomplete. Report: `reports/FINGERPRINT.md` |
 
 ##### Tooling
 
@@ -300,6 +301,10 @@ commercial licence.
 | G18 | **A simulation is scored on the GPU, and only the score comes back**: least clearance with its bound, where it is, the way out, and how many poses cut in (`brick_score.h`) | U26: thousands of simulations. The body is a set of balls, so a ball-nosed tip is exact and a cylinder is as good as its cover. Exact tool shapes belong to Phase 2 | Medium: the score is what a caller sees |
 | G19 | **Several GPUs take shares of the poses from one list, and the scores are merged by the least clearance, then the first pose** | The order does not matter, so one GPU, several unequal ones and the processor give the same bits. Every GPU holds the whole part | Cheap |
 | G20 | **For motions the cube is larger and the error may grow with the distance**, to 0.001 mm at 100 mm (`motion_options`) | The tool and its holder have to fit in. Float32 cannot keep 0.001 mm far from a large part: without this half of that cube had no list on `nist_ctc_04_asme1_rd`. The bound stays stated with every answer | Cheap |
+| G21 | **The equation is the faces, edges and corners with their formulas, in a frame that the part gives**: origin at the mean of its points, axes from its own directions (`fingerprint.h`) | One formula of min and max would be another field wherever faces meet at an inner edge. This text gives the engine's field back, and a person can read it | Cheap: the format has a version |
+| G22 | **The code is a hash of all numbers on a grid of 0.00020123 mm** | Two features that move 0.001 mm against each other move one of them by 0.00028 mm along an axis, so the grid sees it. No round number, so that usual sizes do not lie between two steps | A new step means new codes: the 1 in `FG1` |
+| G23 | **A symmetric part has several frames that fit: all are tried, and what most of them see counts** | Which one comes first would depend on the order in the file | Cheap |
+| G24 | **Seams of closed faces, the order in the file and its unit do not count. How a shape is cut into faces does** | The first three are ways of writing. The last would need faces to be merged, which is work on the B-rep | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -311,4 +316,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_3

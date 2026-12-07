@@ -1,0 +1,32 @@
+---
+source_file: "src/brep/fingerprint_text.cpp"
+type: "code"
+community: "Community 78"
+location: "L47"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_78
+---
+
+# mm()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:47)
+
+```cpp
+std::string mm(double v) { return number(v, 1e6); }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-number()_2]] - `calls` [EXTRACTED]
+- [[edge_text()]] - `calls` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
+- [[surface_text()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_78

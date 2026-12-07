@@ -102,10 +102,10 @@ bool Reader::placement_from_relationship(Inst rr, std::uint32_t child_group,
 - [[dot-use()_2]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Transform_1]] - `references` [EXTRACTED]
+- [[Transform_2]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [INFERRED]
 - [[inverse()]] - `calls` [INFERRED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

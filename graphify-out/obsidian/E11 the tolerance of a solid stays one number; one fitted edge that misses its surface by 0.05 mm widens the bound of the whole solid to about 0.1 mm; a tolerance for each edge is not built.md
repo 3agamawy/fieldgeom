@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Edges on B-spline curves, hyperbolas and parabolas, as built in part 2d
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | E3 | **A B-spline curve is evaluated up to degree 16** (`kMaxCurveDegree`). Above it, and when a weight is not positive, a knot decreases or the data is missing, the edge is refused with its own reason | The intervals widen with the degree, and the kernel is tested up to degree 11 (criterion 30). A curve that is refused is said, never guessed | Cheap: one constant, and the test's range with it |
+> | E10 | **`brep.gap` says between which two entities the widest gap is** | A solid's tolerance is its widest gap. In real files that is often one fitted curve that misses its surface, and the file's line numbers show which | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:213](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:213)
+Open in VS Code: [docs/DECISIONS.md:221](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:221)
 <!-- context:end -->
 
 ## Connections

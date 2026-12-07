@@ -58,10 +58,10 @@ struct BSplineCurve {
 - [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

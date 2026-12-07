@@ -106,7 +106,7 @@ ShortArc short_arc(const PieceCurve& c, std::uint32_t index, double t0, double t
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[ShortArc]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `calls` [INFERRED]
 - [[cross()_3]] - `calls` [INFERRED]
@@ -118,6 +118,6 @@ ShortArc short_arc(const PieceCurve& c, std::uint32_t index, double t0, double t
 - [[restricted()]] - `calls` [EXTRACTED]
 - [[split()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

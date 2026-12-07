@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 147
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-ask()]] - code - src/mesh/surface.cpp
 - [[dot-operator()()_1]] - code - src/mesh/surface.cpp
 - [[dot-project()]] - code - src/mesh/surface.cpp
+- [[dot-size_of()]] - code - src/mesh/surface.cpp
 - [[dot-upper()]] - code - src/mesh/surface.cpp
 - [[Certify]] - code - include/fieldgeom/eval/evaluator.h
 - [[Exact_2]] - code - include/fieldgeom/eval/evaluator.h
@@ -29,11 +30,11 @@ Where its members come from:
 - [[certified_]] - code - src/mesh/surface.cpp
 - [[index_1]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
-- [[samples_2]] - code - src/mesh/surface.cpp
-- [[size_t_7]] - code
-- [[span_7]] - code
+- [[samples_1]] - code - src/mesh/surface.cpp
+- [[size_t_6]] - code
+- [[span_8]] - code
 - [[unordered_map_2]] - code
-- [[vector_19]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,14 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 154]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 
@@ -58,5 +59,5 @@ SORT file.name ASC
 - [[Field]] - degree 12, connects to 4 communities
 - [[unordered_map_2]] - degree 4, connects to 3 communities
 - [[Memory]] - degree 9, connects to 2 communities
-- [[vector_19]] - degree 9, connects to 2 communities
+- [[vector_22]] - degree 9, connects to 2 communities
 - [[Certify]] - degree 6, connects to 2 communities

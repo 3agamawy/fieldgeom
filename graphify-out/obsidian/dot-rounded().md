@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
+community: "Community 28"
 location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # .rounded()
@@ -32,8 +32,8 @@ tags:
 
 ## Connections
 - [[dot-give_back()]] - `calls` [EXTRACTED]
-- [[dot-take()_2]] - `calls` [EXTRACTED]
+- [[dot-take()_3]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

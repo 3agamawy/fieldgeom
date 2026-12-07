@@ -29,7 +29,7 @@ fs::path fresh_folder(const std::string& name) {
 ## Connections
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_5]] - `references` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[path_6]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "B-rep Topology Types"
-location: "L476"
+location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:476](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:476)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:498)
 
 ```cpp
 // ------------------------------------------------------------------------------ slices
@@ -46,7 +46,7 @@ std::vector<unsigned char> unbase64(std::string_view text) {
 ## Connections
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

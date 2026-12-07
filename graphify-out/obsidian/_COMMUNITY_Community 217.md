@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Community 217
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_6]] - code - include/fieldgeom/compile/program.h
-- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
-- [[Cone_2]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_7]] - code - include/fieldgeom/compile/program.h
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_3]] - code - include/fieldgeom/compile/program.h
-- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
-- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_3]] - code - include/fieldgeom/compile/program.h
-- [[Torus_2]] - code - include/fieldgeom/compile/program.h
+- [[Hand]] - code - tests/prim_test.cpp
+- [[Shape_10]] - code
+- [[k]] - code - tests/prim_test.cpp
+- [[p_4]] - code - tests/prim_test.cpp
+- [[shape_11]] - code - tests/prim_test.cpp
+- [[value_7]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,10 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Fixture Solid Builders]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[LeafKind]] - degree 17, connects to 4 communities
+- [[Hand]] - degree 8, connects to 3 communities

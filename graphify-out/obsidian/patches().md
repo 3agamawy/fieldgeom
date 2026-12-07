@@ -71,6 +71,6 @@ inline std::vector<Patch> patches(const Case& c) {
 - [[sample_surface()]] - `calls` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[turned()_1]] - `calls` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

@@ -14,9 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-67](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
 
 ```cmake
+  src/eval/reference.cpp
+  src/query/query.cpp
   src/feature/check.cpp
   src/mesh/elements.cpp
   src/mesh/surface.cpp
@@ -40,7 +42,6 @@ target_compile_definitions(
           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 fg_set_compiler_flags(fieldgeom)
 include(cmake/FgCuda.cmake)
-fg_add_gpu(fieldgeom)
 ```
 <!-- context:end -->
 

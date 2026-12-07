@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 234
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_6]] - code - include/fieldgeom/api/engine.h
-- [[uint16_t_1]] - code
+- [[Context_2]] - code - src/step/reader_impl.h
+- [[Units_5]] - code
+- [[stated_2]] - code - src/step/reader_impl.h
+- [[units_4]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[ApiVersion]] - degree 7, connects to 2 communities
-- [[dot-version()]] - degree 2, connects to 1 community
+- [[Context_2]] - degree 4, connects to 1 community

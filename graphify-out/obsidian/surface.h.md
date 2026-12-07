@@ -113,10 +113,10 @@ Opening comment:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

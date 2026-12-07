@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
+community: "Community 104"
 location: "L471"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_104
 ---
 
 # unpin()
@@ -24,4 +24,4 @@ void unpin(void* memory) { cudaFreeHost(memory); }
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_104

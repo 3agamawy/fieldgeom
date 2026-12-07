@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/diagnostic.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 84"
-location: "L32"
+community: "Exchange-File Records"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Exchange-File_Records
 ---
 
 # line
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:32)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:69)
 
 ```cpp
-  std::uint64_t entity_id = 0;  // 0: not about one instance
-  std::string entity_type;      // may be empty
-  std::uint32_t line = 0;       // line in the file, from 1. 0: unknown
+  std::uint32_t line = 0;          // the line its "#id" stands on, from 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostic]] - `defines` [EXTRACTED]
+- [[Instance]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records

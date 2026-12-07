@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 6"
 location: "L52"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_6
 ---
 
 # .box()
@@ -29,4 +29,4 @@ tags:
 - [[add_box()]] - `calls` [INFERRED]
 - [[short_arc()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/INFERRED #community/Community_6

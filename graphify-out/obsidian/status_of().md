@@ -30,7 +30,7 @@ const fg::feature::Status& status_of(const std::vector<fg::feature::Status>& all
 <!-- context:end -->
 
 ## Connections
-- [[Status_5]] - `references` [EXTRACTED]
+- [[Status_4]] - `references` [EXTRACTED]
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 

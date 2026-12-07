@@ -480,9 +480,9 @@ Recent commits:
 - [[numeric]] - `imports` [EXTRACTED]
 - [[parameter_of()]] - `contains` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
-- [[point_at()_2]] - `contains` [EXTRACTED]
+- [[point_at()_1]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 

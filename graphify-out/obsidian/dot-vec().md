@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 151"
 location: "L927"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # .vec()
@@ -28,10 +28,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:927](vscode://file/C:/
 ## Connections
 - [[dot-edge()_1]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

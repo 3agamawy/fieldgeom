@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 43"
+community: "Community 16"
 location: "L94"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_16
 ---
 
 # Working agreements (brief section 8)
@@ -30,4 +30,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:94](vscode://file/C:/Users/3agamawy/fiel
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_16

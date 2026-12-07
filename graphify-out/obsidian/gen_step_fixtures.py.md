@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Expected Geometry Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Expected_Geometry_Data
 ---
 
 # gen_step_fixtures.py
@@ -1987,11 +1987,11 @@ converting that file to millimetres.
 - [[torus_piece_solid()]] - `contains` [EXTRACTED]
 - [[torus_solid()]] - `contains` [EXTRACTED]
 - [[tw()]] - `contains` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
 - [[write_assembly()]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 24"
+community: "Community 26"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_26
 ---
 
 # N5: kernels use only correctly rounded operations
@@ -16,12 +16,12 @@ tags:
 
 **Why:** Reproducible across compilers, with simple interval enclosures
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | N4 | **The CPU reference evaluates points as degenerate intervals** | The reported error bound is then rigorous. A faster plain-float64 path can be added later and tested against it | Cheap |
+> | S6 | **Every change to a project is a command that produces a new immutable revision. Undo and redo move between revisions** | No inverse operations to write and get wrong. The history is also a script and a recovery journal | Expensive once commands exist |
 
-Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:109)
+Open in VS Code: [docs/DECISIONS.md:98](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:98)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldge
 - [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_24
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

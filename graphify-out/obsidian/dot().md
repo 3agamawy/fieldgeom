@@ -32,7 +32,7 @@ FG_HD R dot(const P<R>& a, const P<R>& b) {
 - [[axial()]] - `calls` [EXTRACTED]
 - [[beaten()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[curve()_1]] - `calls` [EXTRACTED]
+- [[curve()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[feet_of()]] - `calls` [EXTRACTED]
 - [[foot()]] - `calls` [EXTRACTED]

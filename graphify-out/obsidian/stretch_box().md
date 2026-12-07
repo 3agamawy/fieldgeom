@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 108"
 location: "L146"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_108
 ---
 
 # stretch_box()
@@ -50,4 +50,4 @@ Box3 stretch_box(const Stretch& st) {
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/Community_108

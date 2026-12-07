@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 91"
-location: "L987"
+community: "Community 41"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_41
 ---
 
 # .surface()
@@ -14,37 +14,54 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:987](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:987)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:94)
 
 ```cpp
-  void surface(std::uint32_t index) {
-    if (!known(index < m_.surfaces.size())) {
+  void surface(const Surface& s, double sense) {
+    const Frame3& f = s.frame;
+    put(static_cast<std::int64_t>(s.kind));
+    if (!is_exact(s.kind)) return;
+    if (s.kind == SurfaceKind::Plane) {
+      direction(sense * f.z);
+      length(sense * dot(f.origin - frame_->origin, f.z));
       return;
     }
-    const Surface& s = m_.surfaces[index];
-    u8(static_cast<std::uint8_t>(s.kind));
-    frame(s.frame);
-    for (const double p : s.params) {
-      f64(p);
+    put(sense > 0.0 ? 1 : 0);
+    if (s.kind == SurfaceKind::Sphere) {
+      point(f.origin);
+      length(s.params[0]);
+      return;
     }
-    flag(s.boxed);
-    if (s.boxed) {
-      vec(s.box.lo);
-      vec(s.box.hi);
+    if (s.kind == SurfaceKind::Torus) {
+      two_way(f.z, reach_);
+      point(f.origin);
+      length(s.params[0]);
+      length(s.params[1]);
+      return;
+    }
+    // The file may name any point of an axis. This is the one nearest to the part's own origin.
+    const double along = dot(frame_->origin - f.origin, f.z);
+    point(f.origin + along * f.z);
+    if (s.kind == SurfaceKind::Cylinder) {
+      two_way(f.z, reach_);
+      length(s.params[0]);
+    } else {  // a cone grows along z
+      direction(f.z);
+      length(s.params[0] + along * std::tan(s.params[1]));
+      length(reach_ * std::tan(s.params[1]));
     }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-frame()_1]] - `calls` [EXTRACTED]
-- [[dot-known()_1]] - `calls` [EXTRACTED]
-- [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-u8()]] - `calls` [EXTRACTED]
-- [[dot-vec()]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[dot-direction()]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
+- [[dot-length()]] - `calls` [EXTRACTED]
+- [[dot-point()]] - `calls` [EXTRACTED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
+- [[dot-two_way()]] - `calls` [EXTRACTED]
+- [[Counter]] - `method` [EXTRACTED]
+- [[Surface_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_41

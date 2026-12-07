@@ -76,7 +76,7 @@ FG_HD FootF foot_of(std::uint32_t head, const float* v, V3 p) {
 - [[radial()_1]] - `calls` [EXTRACTED]
 - [[root()_1]] - `calls` [EXTRACTED]
 - [[size()]] - `calls` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [EXTRACTED]
 

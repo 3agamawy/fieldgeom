@@ -30,7 +30,7 @@ Where its members come from:
 - [[beaten()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[brick_parts.h]] - code - include/fieldgeom/brep/brick_parts.h
 - [[cross()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[curve()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[curve()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[distance_error()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[entry()]] - code - include/fieldgeom/brep/brick_parts.h

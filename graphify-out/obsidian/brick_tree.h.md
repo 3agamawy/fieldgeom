@@ -1115,6 +1115,6 @@ Opening comment:
 - [[sides()]] - `contains` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "rationale"
-community: "Community 168"
+community: "Community 173"
 location: "L15"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_173
 ---
 
 # One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which
@@ -42,8 +42,8 @@ add_library(
   src/brep/bezier.cpp
   src/brep/trim.cpp
   src/brep/face_set_build.cpp
-  src/brep/face_set.cpp
-  src/brep/bricks_build.cpp
+  src/brep/fingerprint.cpp
+  src/brep/fingerprint_text.cpp
 ```
 
 Groups it belongs to:
@@ -79,4 +79,4 @@ Groups it belongs to:
 - [[vec.cpp]] - `references` [EXTRACTED]
 - [[version.cpp]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_168
+#graphify/rationale #graphify/EXTRACTED #community/Community_173

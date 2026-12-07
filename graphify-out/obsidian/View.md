@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 170"
+community: "Community 86"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_86
 ---
 
 # View
@@ -37,30 +37,31 @@ struct View {
 - [[Bricksview()]] - `references` [EXTRACTED]
 - [[Cell]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
+- [[TEST()_5]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[allow_1]] - `defines` [EXTRACTED]
 - [[ask()]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
-- [[cells_2]] - `defines` [EXTRACTED]
-- [[grid]] - `defines` [EXTRACTED]
-- [[grid_level]] - `defines` [EXTRACTED]
+- [[cells_5]] - `defines` [EXTRACTED]
+- [[grid_2]] - `defines` [EXTRACTED]
+- [[grid_level_1]] - `defines` [EXTRACTED]
 - [[lookup()]] - `references` [EXTRACTED]
-- [[nodes]] - `defines` [EXTRACTED]
-- [[scale_1]] - `defines` [EXTRACTED]
+- [[nodes_4]] - `defines` [EXTRACTED]
+- [[scale_3]] - `defines` [EXTRACTED]
 - [[score_pose()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
-- [[slack]] - `defines` [EXTRACTED]
+- [[slack_3]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 - [[why_unsure()]] - `references` [EXTRACTED]
-- [[words]] - `defines` [EXTRACTED]
-- [[x_8]] - `defines` [EXTRACTED]
-- [[y_6]] - `defines` [EXTRACTED]
-- [[z_7]] - `defines` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
+- [[x_15]] - `defines` [EXTRACTED]
+- [[y_13]] - `defines` [EXTRACTED]
+- [[z_14]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_86

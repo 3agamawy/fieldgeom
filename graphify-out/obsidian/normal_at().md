@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 108"
 location: "L422"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_108
 ---
 
 # normal_at()
@@ -80,4 +80,4 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 - [[sqrt()]] - `calls` [INFERRED]
 - [[turned()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/INFERRED #community/Community_108

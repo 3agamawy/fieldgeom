@@ -556,11 +556,11 @@ Opening comment:
 ## Connections
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
-- [[TEST()_15]] - `contains` [EXTRACTED]
+- [[TEST()_16]] - `contains` [EXTRACTED]
 - [[Tally_1]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[both()_1]] - `contains` [EXTRACTED]
+- [[both()]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()_1]] - `contains` [EXTRACTED]
@@ -576,7 +576,7 @@ Opening comment:
 - [[placed()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -17,7 +17,7 @@ Where its members come from:
 - [[FootF]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[n_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[off]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[s_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[s]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[sense_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stretch_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[valid]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -30,8 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 3 edges to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[FootF]] - degree 9, connects to 2 communities
+- [[FootF]] - degree 9, connects to 1 community

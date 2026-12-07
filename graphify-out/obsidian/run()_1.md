@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 152"
-location: "L320"
+location: "L325"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:320)
+in [[cli.cpp]] · [apps/fg/cli.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:325)
 
 ```cpp
 int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -33,6 +33,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "view") return view(args, out, err);
   if (args[0] == "probe") return probe(args, out, err);
   if (args[0] == "features") return features(args, out, err);
+  if (args[0] == "fingerprint") return fingerprint(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }
@@ -41,9 +42,10 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 

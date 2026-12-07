@@ -126,8 +126,8 @@ Opening comment:
 - [[score.cpp]] - `imports` [EXTRACTED]
 - [[span_21]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

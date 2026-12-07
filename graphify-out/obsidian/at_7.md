@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 69"
-location: "L108"
+community: "Community 89"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_89
 ---
 
 # at
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:288](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:288)
 
 ```cpp
-  std::function<Vec3(double, double)> at;
+    std::unordered_map<std::uint32_t, std::vector<std::size_t>> at;  // by vertex
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patch]] - `defines` [EXTRACTED]
-- [[query_points()]] - `calls` [EXTRACTED]
-- [[sample_surface()]] - `calls` [EXTRACTED]
+- [[Points]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_89

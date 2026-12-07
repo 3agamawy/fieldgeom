@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L578"
+community: "Community 89"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_89
 ---
 
 # .edge()
@@ -14,50 +14,57 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:578](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:578)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:348)
 
 ```cpp
-  // The prepared edge for a model edge, made on first use.
-  std::uint32_t edge(std::uint32_t model_edge) {
-    if (edge_of[model_edge] != kNoIndex) {
-      return edge_of[model_edge];
-    }
-    const Edge& e = m.edges[model_edge];
-    PEdge pe;
-    const char* why = nullptr;
-    if (e.curve >= m.curves.size()) {
-      why = "has no curve";
-    } else if (e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
-      why = "lacks a vertex";
-    } else if (is_exact(m.curves[e.curve].kind)) {
-      if (!make_stretch(m, e, pe.st)) {
-        why = "has no length on its curve, or the curve's numbers describe none";
+  // The curves of an edge.
+  void edge(std::uint32_t index) {
+    const PEdge& e = d_.edges[index];
+    first_[index] = static_cast<std::uint32_t>(t_.curves.size());
+    if (!plain(e)) {
+      chains_[index] = chain_of(d_, e);
+      for (const Link& k : chains_[index]) {
+        link(k);
       }
+      return;
+    }
+    const Stretch& st = e.st;
+    brick::CurveT<double> k{};
+    if (st.kind == CurveKind::Line) {
+      k.kind = brick::kLine;
+      k.o = flat(st.frame.origin + st.t0 * st.frame.x - mid_);
+      k.z = flat(st.frame.x);
+      k.len = st.t1 - st.t0;
     } else {
-      PieceCurve curve;
-      why = pieces_of(m, e, curve);
-      if (why == nullptr) {
-        pe.pieces = static_cast<std::uint32_t>(d.curves.size());
-        d.curves.push_back(std::move(curve));
-      }
+      k.kind = brick::kCircle;
+      k.flags = st.sweep == Sweep::Full    ? 0U
+                : st.sweep == Sweep::Minor ? static_cast<std::uint32_t>(brick::kArcMinor)
+                : st.sweep == Sweep::Half  ? static_cast<std::uint32_t>(brick::kArcHalf)
+                                           : static_cast<std::uint32_t>(brick::kArcMajor);
+      k.o = flat(st.frame.origin - mid_);
+      k.z = flat(st.frame.z);
+      k.radius = st.a;
+      const auto way = [&](const Dir2& t) { return unit(t.c * st.frame.x + t.s * st.frame.y); };
+      const Vec3 centre = st.frame.origin - mid_;
+      k.n0 = flat(cross(st.frame.z, way(st.d0)));
+      k.v0 = flat(centre + st.a * way(st.d0));
+      k.n1 = flat(cross(way(st.d1), st.frame.z));
+      k.v1 = flat(centre + st.a * way(st.d1));
     }
-    if (why == nullptr) {
-      pe.v0 = e.same_sense ? e.v0 : e.v1;
-      pe.v1 = e.same_sense ? e.v1 : e.v0;
-    }
-    d.edges.push_back(pe);
-    edge_why.push_back(why);
-    edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
-    return edge_of[model_edge];
+    add(k, e.box);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-read_loops()]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[pieces_of()]] - `calls` [INFERRED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-all()_1]] - `calls` [EXTRACTED]
+- [[dot-link()_1]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
+- [[chain_of()]] - `calls` [EXTRACTED]
+- [[flat()]] - `calls` [EXTRACTED]
+- [[plain()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[unit()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_89

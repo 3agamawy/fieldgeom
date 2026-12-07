@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 39"
-location: "L181"
+community: "Community 44"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_44
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:181)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:35)
 
 ```cpp
-  VoteSum* part;
+  std::uint32_t part = 0;   // index into ImportResult::parts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[SceneSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_44

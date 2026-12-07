@@ -26,7 +26,7 @@ constexpr bool possibly_less(const Interval& a, const Interval& b) { return a.lo
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan

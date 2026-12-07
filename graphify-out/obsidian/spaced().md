@@ -27,8 +27,8 @@ std::string spaced(std::string_view name) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

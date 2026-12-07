@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 162"
-location: "L36"
+community: "Community 159"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_159
 ---
 
 # threads
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:36)
+in [[engine.cpp]] · [src/api/engine.cpp:209](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:209)
 
 ```cpp
-  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
-  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
   unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_159

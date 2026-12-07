@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 196"
-location: "L144"
+community: "Community 215"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_215
 ---
 
 # error
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
+in [[harness.cpp]] · [bench/harness.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:93)
 
 ```cpp
-  float error;
+  std::string error;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fate]] - `defines` [EXTRACTED]
+- [[ParseOutcome]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_215

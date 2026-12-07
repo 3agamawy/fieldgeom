@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
+community: "Community 28"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # .resize()
@@ -31,8 +31,8 @@ tags:
 
 ## Connections
 - [[dot-give_back()]] - `calls` [INFERRED]
-- [[dot-take()_1]] - `calls` [EXTRACTED]
+- [[dot-take()_2]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

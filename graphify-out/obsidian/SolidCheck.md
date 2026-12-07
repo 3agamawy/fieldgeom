@@ -43,8 +43,8 @@ struct SolidCheck {
 - [[faces_by_kind_1]] - `defines` [EXTRACTED]
 - [[measured_tolerance_2]] - `defines` [EXTRACTED]
 - [[shells_3]] - `defines` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

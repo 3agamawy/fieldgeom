@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 154
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-see()]] - code - src/mesh/elements.h
-- [[Seen_2]] - code
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[Vec3]] - code - include/fieldgeom/core/vec.h
+- [[dot-frame()_1]] - code - src/brep/fingerprint_text.cpp
+- [[Frame3]] - code - include/fieldgeom/core/vec.h
 - [[any_perpendicular()]] - code - src/core/vec.cpp
-- [[at()]] - code - src/mesh/elements.cpp
-- [[cover_1]] - code - tests/scene_support.h
+- [[any_place()]] - code - tests/fingerprint_test.cpp
+- [[compose()]] - code - include/fieldgeom/core/vec.h
 - [[cross()_1]] - code - include/fieldgeom/core/vec.h
-- [[dot()_2]] - code - include/fieldgeom/core/vec.h
-- [[evaluate()]] - code - src/brep/bricks_build.cpp
-- [[grown]] - code - tests/scene_support.h
+- [[dot()_1]] - code - include/fieldgeom/core/vec.h
+- [[inverse()]] - code - include/fieldgeom/core/vec.h
 - [[is_finite()]] - code - include/fieldgeom/core/vec.h
 - [[make_frame()]] - code - src/core/vec.cpp
-- [[nearest()]] - code - tests/scene_support.h
 - [[norm()_1]] - code - include/fieldgeom/core/vec.h
-- [[operator+()_2]] - code - include/fieldgeom/core/vec.h
+- [[origin]] - code - include/fieldgeom/core/vec.h
 - [[orthonormality_error()]] - code - src/core/vec.cpp
-- [[points_4]] - code - tests/scene_support.h
-- [[span_9]] - code
+- [[placed()]] - code - tests/solid_leaf_test.cpp
+- [[rotate()]] - code - include/fieldgeom/core/vec.h
 - [[to_local()]] - code - include/fieldgeom/core/vec.h
-- [[unit()_1]] - code - src/mesh/elements.cpp
+- [[to_world()_1]] - code - include/fieldgeom/core/vec.h
+- [[turn()]] - code - src/brep/face_set_data.h
+- [[vec.cpp]] - code - src/core/vec.cpp
 - [[x_6]] - code - include/fieldgeom/core/vec.h
 - [[y_4]] - code - include/fieldgeom/core/vec.h
 - [[z_5]] - code - include/fieldgeom/core/vec.h
@@ -47,76 +45,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 30]]
-- 14 edges to [[_COMMUNITY_Community 89]]
 - 12 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 69]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 72]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 194]]
-- 5 edges to [[_COMMUNITY_Community 130]]
-- 5 edges to [[_COMMUNITY_Community 147]]
-- 5 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 184]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 216]]
+- 12 edges to [[_COMMUNITY_Community 145]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 186]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 229]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 155]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Vec3]] - degree 199, connects to 63 communities
-- [[any_perpendicular()]] - degree 8, connects to 5 communities
-- [[dot-see()]] - degree 9, connects to 4 communities
-- [[SurfaceCloud]] - degree 8, connects to 3 communities
-- [[make_frame()]] - degree 8, connects to 3 communities
+- [[Frame3]] - degree 49, connects to 23 communities
+- [[any_perpendicular()]] - degree 11, connects to 7 communities
+- [[rotate()]] - degree 7, connects to 5 communities
+- [[compose()]] - degree 8, connects to 4 communities
+- [[make_frame()]] - degree 11, connects to 3 communities

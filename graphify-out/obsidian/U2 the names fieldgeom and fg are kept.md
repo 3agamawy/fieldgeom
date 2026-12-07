@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 96"
+community: "Community 24"
 location: "L13"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_24
 ---
 
 # U2: the names fieldgeom and fg are kept
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:13](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Decisions made by the user (U1 to U17)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_96
+#graphify/rationale #graphify/EXTRACTED #community/Community_24

@@ -22,7 +22,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-beats_ring()]] - `references` [EXTRACTED]
 - [[dot-measure()]] - `references` [EXTRACTED]
 - [[dot-offer()_1]] - `references` [EXTRACTED]
-- [[dot-put()_1]] - `references` [EXTRACTED]
+- [[dot-put()_2]] - `references` [EXTRACTED]
 - [[dot-put_word()]] - `references` [EXTRACTED]
 - [[dot-set()]] - `references` [EXTRACTED]
 - [[dot-start()_1]] - `references` [EXTRACTED]

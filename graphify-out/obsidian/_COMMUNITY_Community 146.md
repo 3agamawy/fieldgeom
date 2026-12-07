@@ -23,7 +23,7 @@ Where its members come from:
 - [[RefusesAFrameThatIsNotRigid]] - code
 - [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
 - [[SuppressedInputsOfABooleanAreLeftOut]] - code
-- [[TEST()_3]] - code - tests/compile_test.cpp
+- [[TEST()_4]] - code - tests/compile_test.cpp
 - [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -34,13 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 19, connects to 7 communities
+- [[TEST()_4]] - degree 19, connects to 6 communities

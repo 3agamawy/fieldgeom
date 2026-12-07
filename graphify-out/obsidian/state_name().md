@@ -40,6 +40,6 @@ std::string_view state_name(State s) {
 ## Connections
 - [[State_3]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

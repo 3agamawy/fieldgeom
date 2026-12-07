@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:339](vscode://file/C:
 
 ## Connections
 - [[dot-e()]] - `calls` [EXTRACTED]
-- [[dot-line()]] - `calls` [EXTRACTED]
+- [[dot-line()_1]] - `calls` [EXTRACTED]
 - [[A straight edge from v0 to v1.]] - `rationale_for` [EXTRACTED]
 - [[Solid_2]] - `method` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [INFERRED]
@@ -38,7 +38,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:339](vscode://file/C:
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[torus_piece_solid()]] - `calls` [INFERRED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_23

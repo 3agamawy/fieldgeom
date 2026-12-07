@@ -20,6 +20,7 @@ tags:
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]

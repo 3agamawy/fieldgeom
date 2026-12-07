@@ -388,10 +388,10 @@ Opening comment:
 - [[frame_of()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[has_kind()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[kernel_sizes()]] - `contains` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
-- [[nearest()]] - `contains` [EXTRACTED]
+- [[nearest()_1]] - `contains` [EXTRACTED]
 - [[placed_primitives()]] - `contains` [EXTRACTED]
 - [[plain_field()]] - `contains` [EXTRACTED]
 - [[plain_value()]] - `contains` [EXTRACTED]
@@ -403,6 +403,6 @@ Opening comment:
 - [[random_tree()]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

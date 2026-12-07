@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
+community: "Community 147"
 location: "L640"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_147
 ---
 
 # .size_of()
@@ -24,6 +24,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:640](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_147

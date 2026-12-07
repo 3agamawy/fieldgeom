@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 79 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 81 lines
 
 Recent commits:
 
+- 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
 - 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
-- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
-- and 11 earlier
+- and 12 earlier
 
-> [!abstract]- Full source (79 lines)
+> [!abstract]- Full source (81 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -68,6 +68,8 @@ Recent commits:
 >   src/brep/bezier.cpp
 >   src/brep/trim.cpp
 >   src/brep/face_set_build.cpp
+>   src/brep/fingerprint.cpp
+>   src/brep/fingerprint_text.cpp
 >   src/brep/face_set.cpp
 >   src/brep/bricks_build.cpp
 >   src/brep/bricks_score.cpp

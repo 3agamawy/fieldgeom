@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F1 | **A bound-only face is kept as one box. For a B-spline surface it is the box of its control points, and the surface's numbers are not validated before P5** | A lower bound that holds today. P5 replaces the box by the evaluated face | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:153](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:153)
+Open in VS Code: [docs/DECISIONS.md:154](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:154)
 <!-- context:end -->
 
 ## Connections

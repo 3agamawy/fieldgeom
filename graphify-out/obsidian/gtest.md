@@ -30,6 +30,7 @@ tags:
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[graph_test.cpp]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]

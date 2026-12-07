@@ -37,10 +37,10 @@ Where its members come from:
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
 - [[pieces_4]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_6]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_38]] - code
+- [[solids_7]] - code - include/fieldgeom/brep/check.h
+- [[uint32_t_43]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_62]] - code
+- [[vector_68]] - code
 - [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -51,12 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[ModelCheck]] - degree 11, connects to 4 communities

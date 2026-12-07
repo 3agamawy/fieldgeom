@@ -1,8 +1,8 @@
 ---
-source_file: "src/brep/model.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 94"
-location: "L49"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,35 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.cpp]] · [src/brep/model.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:49)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:70)
 
 ```cpp
-bool is_exact(const Model& m, const Face& f) noexcept {
-  if (!f.complete || f.surface >= m.surfaces.size()) return false;
-  if (!is_exact(m.surfaces[f.surface].kind)) return false;
-  for (const Loop& loop : f.loops) {
-    for (const CoEdge& ce : loop.coedges) {
-      if (ce.edge >= m.edges.size()) return false;
-      const Edge& e = m.edges[ce.edge];
-      if (e.curve >= m.curves.size()) return false;
-      const Curve& c = m.curves[e.curve];
-      if (is_conic(c.kind)) continue;
-      // A B-spline curve is evaluated when its numbers were read and its degree is in range.
-      if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return false;
-      const std::uint32_t degree = m.splines[c.spline].degree;
-      if (degree < 1 || degree > kMaxCurveDegree) return false;
-    }
-  }
-  return true;
-}
+constexpr bool is_exact(SurfaceKind k) noexcept { return k <= SurfaceKind::Torus; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face_24]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
-- [[brepmodel.cpp]] - `contains` [EXTRACTED]
-- [[is_conic()]] - `calls` [INFERRED]
-- [[is_exact()_1]] - `calls` [EXTRACTED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[brepmodel.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

@@ -33,14 +33,14 @@ struct Ball {
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
 - [[radius_2]] - `defines` [EXTRACTED]
-- [[score()_1]] - `references` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
+- [[score()_1]] - `references` [EXTRACTED]
 - [[score_pose()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
 - [[tool()]] - `references` [EXTRACTED]
-- [[x_13]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
-- [[z_11]] - `defines` [EXTRACTED]
+- [[x_12]] - `defines` [EXTRACTED]
+- [[y_9]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

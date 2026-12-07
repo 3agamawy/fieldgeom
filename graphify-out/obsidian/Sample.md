@@ -34,7 +34,7 @@ struct Sample {
 - [[face_11]] - `defines` [EXTRACTED]
 - [[gradient_2]] - `defines` [EXTRACTED]
 - [[primitive.h]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[value_4]] - `defines` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

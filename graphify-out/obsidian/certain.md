@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 6"
+community: "Community 221"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_221
 ---
 
 # certain
@@ -26,4 +26,4 @@ in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:82](vscode://file/C:/Users/3
 ## Connections
 - [[Crossing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_221

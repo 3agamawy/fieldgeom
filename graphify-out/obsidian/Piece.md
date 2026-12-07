@@ -31,12 +31,12 @@ struct Piece {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[add_box()]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_12]] - `defines` [EXTRACTED]
+- [[box_13]] - `defines` [EXTRACTED]
 - [[degree_1]] - `defines` [EXTRACTED]
 - [[first_6]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
 - [[stationary()]] - `references` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

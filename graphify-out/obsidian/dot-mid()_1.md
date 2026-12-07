@@ -31,6 +31,7 @@ tags:
 - [[aim()]] - `calls` [INFERRED]
 - [[ask()_1]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
+- [[check()_1]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]
 - [[cylinder_foot()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]

@@ -309,7 +309,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_26]] - `contains` [EXTRACTED]
+- [[TEST()_27]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()_2]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -321,7 +321,7 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[sides()_1]] - `contains` [EXTRACTED]
 - [[sphere()]] - `contains` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

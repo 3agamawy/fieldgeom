@@ -31,6 +31,6 @@ struct RawClass {
 - [[pattern]] - `defines` [EXTRACTED]
 - [[role_3]] - `defines` [EXTRACTED]
 - [[schema.cpp]] - `contains` [EXTRACTED]
-- [[string_view_3]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

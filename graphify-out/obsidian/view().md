@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 152"
-location: "L130"
+location: "L135"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:130)
+in [[cli.cpp]] · [apps/fg/cli.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:135)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -98,7 +98,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       slices.note = "the slices could not be evaluated: " + why;
     }
 ```
-*… 107 more lines: [apps/fg/cli.cpp:130-316](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:130)*
+*… 107 more lines: [apps/fg/cli.cpp:135-321](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:135)*
 <!-- context:end -->
 
 ## Connections
@@ -115,8 +115,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[plan_slices()]] - `calls` [INFERRED]
 - [[run()_1]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

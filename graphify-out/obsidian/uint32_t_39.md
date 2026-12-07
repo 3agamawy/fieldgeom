@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 7"
+community: "Community 51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_51
 ---
 
 # uint32_t
@@ -17,12 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readeradd_occurrence()]] - `references` [EXTRACTED]
-- [[Readeradopt()]] - `references` [EXTRACTED]
-- [[Readerbuild_part()]] - `references` [EXTRACTED]
-- [[Readercomponent_for_group()]] - `references` [EXTRACTED]
-- [[Readercomponent_for_product()]] - `references` [EXTRACTED]
-- [[Readerplacement_from_relationship()]] - `references` [EXTRACTED]
-- [[pair_key()]] - `references` [EXTRACTED]
+- [[Slot_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_51

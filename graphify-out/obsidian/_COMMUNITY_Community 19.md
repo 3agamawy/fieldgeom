@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 50
 ---
 
 # Community 19
 
-**Members:** 47 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -49,18 +49,21 @@ Where its members come from:
 - [[JsonWritersingle()]] - code - src/core/json.cpp
 - [[JsonWritertake()]] - code - src/core/json.cpp
 - [[JsonWritertext()]] - code - src/core/json.cpp
+- [[Level_1]] - code - include/fieldgeom/core/json.h
 - [[after_key_]] - code - include/fieldgeom/core/json.h
 - [[append_string()]] - code - src/core/json.cpp
+- [[empty]] - code - include/fieldgeom/core/json.h
 - [[json.cpp]] - code - src/core/json.cpp
 - [[json_string()]] - code - src/core/json.cpp
 - [[levels_]] - code - include/fieldgeom/core/json.h
+- [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out_]] - code - include/fieldgeom/core/json.h
-- [[size_t_13]] - code
-- [[string_26]] - code
-- [[string_27]] - code
-- [[string_view_14]] - code
+- [[size_t_14]] - code
+- [[string_32]] - code
+- [[string_33]] - code
+- [[string_view_13]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_34]] - code
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,16 +75,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 50]]
 - 3 edges to [[_COMMUNITY_Community 130]]
-- 3 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 76]]
 - 2 edges to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 243]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[JsonWriter]] - degree 64, connects to 9 communities
-- [[json.cpp]] - degree 24, connects to 3 communities
+- [[JsonWriter]] - degree 64, connects to 8 communities
+- [[json.cpp]] - degree 24, connects to 4 communities

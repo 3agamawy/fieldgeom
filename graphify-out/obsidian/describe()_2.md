@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/graph.cpp"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 33"
-location: "L39"
+community: "Community 38"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_38
 ---
 
 # describe()
@@ -14,25 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.cpp]] · [src/graph/graph.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:39)
+in [[express_attrs.py]] · [tools/express_attrs.py:111](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:111)
 
-```cpp
-std::string describe(const Node& n) {
-  std::string s = std::string(kind_name(n.kind)) + " #" + std::to_string(n.id.v);
-  if (!n.name.empty()) {
-    s += " \"" + n.name + "\"";
-  }
-  return s;
-}
+```python
+def describe(entities, name):
+    ent = entities.get(name)
+    if ent is None:
+        return None
+    return {
+        'supertypes': list(ent.supertypes),
+        'own': [a + ('?' if opt else '') for a, opt, _ in ent.own],
+        'types': [t for _, _, t in ent.own],
+        'full': [a for _, a in full_order(entities, name)],
+        'derived': sorted(set(ent.derived)),
+    }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_9]] - `references` [EXTRACTED]
-- [[check_node()]] - `calls` [EXTRACTED]
-- [[graph.cpp]] - `contains` [EXTRACTED]
-- [[kind_name()]] - `calls` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[cmd_show()]] - `calls` [EXTRACTED]
+- [[express_attrs.py]] - `contains` [EXTRACTED]
+- [[full_order()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_38

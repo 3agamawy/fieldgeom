@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 35
 ---
 
 # Community 9
 
-**Members:** 36 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,12 +24,10 @@ Where its members come from:
 - [[dot-place()]] - code - src/mesh/surface.cpp
 - [[dot-place_corners()]] - code - src/mesh/surface.cpp
 - [[dot-run()_3]] - code - src/mesh/surface.cpp
-- [[dot-size_of()]] - code - src/mesh/surface.cpp
 - [[dot-split()]] - code - src/mesh/surface.cpp
 - [[dot-step()]] - code - src/mesh/surface.cpp
 - [[dot-write()]] - code - src/mesh/surface.cpp
 - [[Builder]] - code - src/mesh/surface.cpp
-- [[Surface_17]] - code
 - [[cell_of_]] - code - src/mesh/surface.cpp
 - [[cells_]] - code - src/mesh/surface.cpp
 - [[corner_of_]] - code - src/mesh/surface.cpp
@@ -45,8 +43,9 @@ Where its members come from:
 - [[out__1]] - code - src/mesh/surface.cpp
 - [[sheets_]] - code - src/mesh/surface.cpp
 - [[size_4]] - code - src/mesh/surface.cpp
+- [[steps()]] - code - src/brep/fingerprint.cpp
 - [[triangles_]] - code - src/mesh/surface.cpp
-- [[uint32_t_48]] - code
+- [[uint32_t_53]] - code
 - [[unit()_5]] - code - src/mesh/surface.cpp
 - [[unit_]] - code - src/mesh/surface.cpp
 - [[units_]] - code - src/mesh/surface.cpp
@@ -59,19 +58,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 147]]
-- 4 edges to [[_COMMUNITY_Community 154]]
+- 9 edges to [[_COMMUNITY_Community 147]]
+- 4 edges to [[_COMMUNITY_Community 171]]
+- 4 edges to [[_COMMUNITY_Community 17]]
 - 4 edges to [[_COMMUNITY_Community 178]]
-- 3 edges to [[_COMMUNITY_Community 171]]
 - 3 edges to [[_COMMUNITY_Community 187]]
 - 3 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
 - [[Builder]] - degree 45, connects to 9 communities
-- [[uint32_t_48]] - degree 12, connects to 4 communities
+- [[uint32_t_53]] - degree 12, connects to 4 communities
+- [[dot-place_corners()]] - degree 7, connects to 2 communities
 - [[unit()_5]] - degree 4, connects to 2 communities
-- [[dot-grow()]] - degree 8, connects to 1 community
-- [[dot-place_corners()]] - degree 7, connects to 1 community
+- [[steps()]] - degree 3, connects to 2 communities

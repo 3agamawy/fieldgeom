@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 190"
-location: "L78"
+community: "Community 78"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_78
 ---
 
 # .take()
@@ -14,22 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:78)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:130)
 
-```text
-    void take(std::size_t want, std::size_t need) {
-      std::size_t bytes = want * sizeof(T);
-      data_ = static_cast<T*>(run_->take(bytes, need * sizeof(T)));
-      room_ = data_ == nullptr ? 0 : bytes / sizeof(T);
-    }
+```cpp
+  bool take(std::string_view word) {
+    skip();
+    if (!s_.starts_with(word)) return false;
+    s_.remove_prefix(word.size());
+    return true;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()_2]] - `calls` [EXTRACTED]
-- [[dot-resize()_1]] - `calls` [EXTRACTED]
-- [[dot-take()_2]] - `calls` [INFERRED]
-- [[Array]] - `method` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[dot-list()_2]] - `calls` [EXTRACTED]
+- [[dot-need()]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Line]] - `method` [EXTRACTED]
+- [[string_view_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_78

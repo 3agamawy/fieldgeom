@@ -40,13 +40,13 @@ class Geo:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
 - [[dot-circle()]] - `calls` [EXTRACTED]
 - [[dot-cone()]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]
 - [[dot-ellipse()]] - `calls` [EXTRACTED]
 - [[dot-hyperbola()]] - `calls` [EXTRACTED]
-- [[dot-line()]] - `calls` [EXTRACTED]
+- [[dot-line()_1]] - `calls` [EXTRACTED]
 - [[dot-parabola()]] - `calls` [EXTRACTED]
 - [[dot-plane()]] - `calls` [EXTRACTED]
 - [[dot-sphere()]] - `calls` [EXTRACTED]

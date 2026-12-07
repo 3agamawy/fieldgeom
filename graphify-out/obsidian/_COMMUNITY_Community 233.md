@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Turn]] - code - tests/bezier_test.cpp
-- [[angle_1]] - code - tests/bezier_test.cpp
-- [[st]] - code - tests/bezier_test.cpp
-- [[u0]] - code - tests/bezier_test.cpp
+- [[Face_16]] - code
+- [[Model_15]] - code
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[is_exact()]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Turn]] - degree 6, connects to 2 communities
+- [[brepmodel.cpp]] - degree 4, connects to 3 communities
+- [[is_exact()]] - degree 6, connects to 1 community

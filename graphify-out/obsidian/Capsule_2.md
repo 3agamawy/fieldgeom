@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 217"
+community: "Fixture Solid Builders"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Fixture_Solid_Builders
 ---
 
 # Capsule
@@ -24,4 +24,4 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:33](vscode://file/C:/Us
 ## Connections
 - [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

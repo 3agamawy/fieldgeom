@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 6"
-location: "L79"
+community: "Community 67"
+location: "L697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_67
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:79)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:697](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:697)
 
 ```cpp
-  IVec3 at;  // contains the place
+  std::uint64_t at;  // the instance that reports it. 0: the curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crossing]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_67

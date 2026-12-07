@@ -1,18 +1,18 @@
 ---
 type: community
-members: 52
+members: 53
 ---
 
 # B-rep Topology Types
 
-**Members:** 52 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 32
+- names from outside the repository: 33
 - [[cli_test.cpp|tests/cli_test.cpp]]: 20
 <!-- context:end -->
 
@@ -20,9 +20,11 @@ Where its members come from:
 - [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
 - [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
 - [[Cli]] - code
+- [[Engine_2]] - code
 - [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
 - [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
 - [[FeaturesSaysWhatAnEditDidToAFeature]] - code
+- [[FingerprintPrintsTheCodeAndTheEquation]] - code
 - [[InspectSaysWhatIsInAFile]] - code
 - [[Loaded_1]] - code - tests/cli_test.cpp
 - [[NamesFromAFileCannotBreakThePage]] - code
@@ -38,7 +40,6 @@ Where its members come from:
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
 - [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
-- [[View_1]] - code
 - [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
 - [[ViewCutsAShapeFile]] - code
 - [[ViewDrawsTheSurfaceOfAShapeFile]] - code
@@ -48,7 +49,7 @@ Where its members come from:
 - [[code]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_2]] - code - tests/cli_test.cpp
+- [[engine_3]] - code - tests/cli_test.cpp
 - [[err_2]] - code - tests/cli_test.cpp
 - [[fresh_folder()]] - code - tests/cli_test.cpp
 - [[json_number()]] - code - tests/cli_test.cpp
@@ -57,18 +58,18 @@ Where its members come from:
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
 - [[out_2]] - code - tests/cli_test.cpp
-- [[path_5]] - code
+- [[path_6]] - code
 - [[read_file()_2]] - code - tests/cli_test.cpp
 - [[run()]] - code - tests/cli_test.cpp
 - [[scene_5]] - code - tests/cli_test.cpp
 - [[shape()]] - code - tests/cli_test.cpp
 - [[shared_ptr_6]] - code
-- [[size_t_8]] - code
-- [[string_14]] - code
-- [[string_view_10]] - code
+- [[size_t_7]] - code
+- [[string_15]] - code
+- [[string_view_8]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
 - [[unique_ptr_1]] - code
-- [[vector_21]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,13 +81,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[TEST()_5]] - degree 39, connects to 2 communities
-- [[Loaded_1]] - degree 9, connects to 2 communities
+- [[TEST()_5]] - degree 40, connects to 3 communities
 - [[count()]] - degree 5, connects to 2 communities
 - [[json_number()]] - degree 4, connects to 2 communities
+- [[Loaded_1]] - degree 9, connects to 1 community
 - [[Ran]] - degree 6, connects to 1 community

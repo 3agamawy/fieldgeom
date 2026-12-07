@@ -28,13 +28,13 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:306](vscode://file/C:/User
 
 ## Connections
 - [[dot-box()]] - `calls` [EXTRACTED]
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Point]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

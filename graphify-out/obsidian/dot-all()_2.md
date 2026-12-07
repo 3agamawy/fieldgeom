@@ -26,6 +26,6 @@ tags:
 - [[Registry]] - `method` [EXTRACTED]
 - [[run()_3]] - `calls` [INFERRED]
 - [[run_benchmarks()]] - `calls` [INFERRED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

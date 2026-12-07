@@ -1,8 +1,8 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "tests/smoke_test.cpp"
 type: "code"
 community: "Community 137"
-location: "L202"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,20 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202)
+in [[smoke_test.cpp]] · [tests/smoke_test.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`OutsideCheck.TheStoredShapeFilesAreThePartsBuiltHere`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202): The stored shape files are the ones built above. To write them again run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`OutsideCheck.VolumesAgreeWithSolidCraftsWithinFourStandardErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:228)
+- [`Smoke.VersionMatchesBuild`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
 <!-- context:end -->
 
 ## Connections
-- [[OutsideCheck]] - `references` [EXTRACTED]
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - `references` [EXTRACTED]
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - `references` [EXTRACTED]
-- [[file_of()]] - `calls` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[Smoke]] - `references` [EXTRACTED]
+- [[VersionMatchesBuild]] - `references` [EXTRACTED]
+- [[smoke_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

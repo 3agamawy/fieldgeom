@@ -23,7 +23,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-read()_2]] - `calls` [INFERRED]
+- [[dot-read()_3]] - `calls` [INFERRED]
 - [[Importer]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

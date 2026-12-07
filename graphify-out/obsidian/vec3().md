@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 219"
+community: "Expected Geometry Data"
 location: "L1335"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Expected_Geometry_Data
 ---
 
 # vec3()
@@ -28,4 +28,4 @@ def vec3(v):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[hx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

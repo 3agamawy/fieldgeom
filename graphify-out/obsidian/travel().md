@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 91"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_91
 ---
 
 # travel()
@@ -47,4 +47,4 @@ Vec3 travel(const FaceSet::Data& d, const PEdge& e, bool at_end, bool along) {
 - [[norm()_4]] - `calls` [INFERRED]
 - [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_91

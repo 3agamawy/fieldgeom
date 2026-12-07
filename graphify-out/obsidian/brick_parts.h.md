@@ -802,7 +802,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cross()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
-- [[curve()_1]] - `contains` [EXTRACTED]
+- [[curve()]] - `contains` [EXTRACTED]
 - [[distance_error()]] - `contains` [EXTRACTED]
 - [[dot()]] - `contains` [EXTRACTED]
 - [[entry()]] - `contains` [EXTRACTED]

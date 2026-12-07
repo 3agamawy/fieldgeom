@@ -27,11 +27,11 @@ struct Cloud {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cover_2]] - `defines` [EXTRACTED]
-- [[nearest()_1]] - `references` [EXTRACTED]
-- [[points_11]] - `defines` [EXTRACTED]
+- [[cover_1]] - `defines` [EXTRACTED]
+- [[nearest()]] - `references` [EXTRACTED]
+- [[points_10]] - `defines` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

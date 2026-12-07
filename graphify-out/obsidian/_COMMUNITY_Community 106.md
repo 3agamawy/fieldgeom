@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-put()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dot-put()_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-put_word()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-set()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[PartsT]] - code - include/fieldgeom/brep/brick_parts.h
@@ -30,7 +30,7 @@ Where its members come from:
 - [[name_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
-- [[uint32_t_4]] - code
+- [[uint32_t_3]] - code
 - [[uses]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
@@ -50,7 +50,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[PartsT]] - degree 13, connects to 6 communities
-- [[uint32_t_4]] - degree 9, connects to 3 communities
+- [[uint32_t_3]] - degree 9, connects to 3 communities
 - [[UseT]] - degree 12, connects to 2 communities
 - [[Sink]] - degree 7, connects to 1 community
-- [[dot-put()_1]] - degree 5, connects to 1 community
+- [[dot-put()_2]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 30"
+community: "Community 154"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_154
 ---
 
 # Frame3
@@ -30,9 +30,13 @@ struct Frame3 {
 <!-- context:end -->
 
 ## Connections
+- [[dot-face()_3]] - `references` [EXTRACTED]
 - [[dot-frame()_1]] - `references` [EXTRACTED]
+- [[dot-frame()_2]] - `references` [EXTRACTED]
 - [[Arc]] - `references` [EXTRACTED]
+- [[Counter]] - `references` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
+- [[Fingerprint]] - `references` [EXTRACTED]
 - [[Placed_1]] - `references` [EXTRACTED]
 - [[Readerframe()]] - `references` [EXTRACTED]
 - [[Readerplacement_frame()]] - `references` [EXTRACTED]
@@ -40,21 +44,25 @@ struct Frame3 {
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `references` [EXTRACTED]
+- [[TEST()_24]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
 - [[add_hyperbola()]] - `references` [EXTRACTED]
 - [[add_parabola()]] - `references` [EXTRACTED]
+- [[any_place()]] - `references` [EXTRACTED]
+- [[code_of()_1]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[compose()]] - `references` [EXTRACTED]
 - [[frame_of()]] - `references` [EXTRACTED]
 - [[from_frame()]] - `references` [EXTRACTED]
+- [[in_frame()]] - `references` [EXTRACTED]
 - [[inverse()]] - `references` [EXTRACTED]
 - [[local()]] - `references` [EXTRACTED]
 - [[make_frame()]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
-- [[origin_1]] - `defines` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[origin]] - `defines` [EXTRACTED]
 - [[orthonormality_error()]] - `references` [EXTRACTED]
+- [[own_frame()]] - `references` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]
 - [[placed()]] - `references` [EXTRACTED]
 - [[random_frame()]] - `references` [EXTRACTED]
@@ -68,8 +76,8 @@ struct Frame3 {
 - [[turned()]] - `references` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 - [[world_to_frame()]] - `references` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_13]] - `defines` [EXTRACTED]
-- [[z_13]] - `defines` [EXTRACTED]
+- [[x_6]] - `defines` [EXTRACTED]
+- [[y_4]] - `defines` [EXTRACTED]
+- [[z_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_154

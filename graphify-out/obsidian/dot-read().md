@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 41"
-location: "L670"
+community: "Community 78"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_78
 ---
 
 # .read()
@@ -14,17 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:670](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:670)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:183](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:183)
 
 ```cpp
   template <class T>
-  T read(const T* at) const {
-    return *at;
+  void read(T& v) {
+    skip();
+    const auto r = std::from_chars(s_.data(), s_.data() + s_.size(), v);
+    good_ = good_ && r.ec == std::errc();
+    if (good_) s_.remove_prefix(static_cast<std::size_t>(r.ptr - s_.data()));
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `method` [EXTRACTED]
+- [[dot-index()]] - `calls` [EXTRACTED]
+- [[dot-number()_2]] - `calls` [EXTRACTED]
+- [[dot-skip()]] - `calls` [EXTRACTED]
+- [[Line]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_78

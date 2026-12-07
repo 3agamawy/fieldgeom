@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 60"
-location: "L92"
+community: "Community 45"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_45
 ---
 
 # kind
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:92)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:74)
 
 ```cpp
-  CurveKind kind = CurveKind::Unsupported;
+  std::string name;             // for people: "H1"
+  std::string kind;             // a kind of the catalogue below: "hole"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `defines` [EXTRACTED]
+- [[Feature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_45

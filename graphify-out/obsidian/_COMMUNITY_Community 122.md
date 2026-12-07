@@ -36,7 +36,7 @@ Where its members come from:
 - [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
 - [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_9]] - code
+- [[uint32_t_10]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[value_2]] - code - include/fieldgeom/brep/face_set.h
@@ -49,17 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 15, connects to 5 communities
 - [[FaceSetInfo]] - degree 15, connects to 4 communities
+- [[FaceSetSample]] - degree 15, connects to 4 communities
 - [[SignBy]] - degree 6, connects to 1 community
 - [[FaceSetinfo()]] - degree 3, connects to 1 community

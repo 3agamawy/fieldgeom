@@ -58,13 +58,13 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:612](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
+- [[dot-edge()_4]] - `calls` [EXTRACTED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Face_23]] - `references` [EXTRACTED]
+- [[Face_26]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
-- [[vector_78]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

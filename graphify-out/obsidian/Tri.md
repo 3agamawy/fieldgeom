@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 25"
+community: "Community 232"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_232
 ---
 
 # Tri
@@ -29,7 +29,7 @@ enum class Tri : std::uint8_t { No, Yes, Maybe };
 - [[Maybe]] - `case_of` [EXTRACTED]
 - [[No]] - `case_of` [EXTRACTED]
 - [[Yes]] - `case_of` [EXTRACTED]
-- [[both()]] - `references` [EXTRACTED]
+- [[both()_1]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
@@ -45,4 +45,4 @@ enum class Tri : std::uint8_t { No, Yes, Maybe };
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_232

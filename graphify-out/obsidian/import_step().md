@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 75"
+community: "Diagnostics Counts"
 location: "L41"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_75
+  - community/Diagnostics_Counts
 ---
 
 # import_step()
@@ -28,17 +28,19 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [INFERRED]
-- [[TEST()_13]] - `calls` [INFERRED]
-- [[TEST()_23]] - `calls` [INFERRED]
-- [[TEST()_15]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_25]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[bricks_of()]] - `calls` [INFERRED]
 - [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
 - [[make_case()]] - `calls` [INFERRED]
+- [[model_of()]] - `calls` [INFERRED]
 - [[scene_of()]] - `calls` [INFERRED]
-- [[string_62]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 - [[tower()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_75
+#graphify/code #graphify/INFERRED #community/Diagnostics_Counts

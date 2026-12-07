@@ -250,7 +250,7 @@ Opening comment:
 - [[nearer()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[span_21]] - `imports` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

@@ -27,8 +27,8 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1013](vscode://file/C
 
 ## Connections
 - [[dot-add()_6]] - `calls` [EXTRACTED]
-- [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [EXTRACTED]
+- [[dot-direction()_1]] - `calls` [EXTRACTED]
+- [[dot-point()_1]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

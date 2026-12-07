@@ -33,11 +33,11 @@ FG_HD void merge(Score& a, const Score& b) {
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[nearer()]] - `calls` [EXTRACTED]
-- [[score()_1]] - `calls` [INFERRED]
 - [[score()]] - `calls` [INFERRED]
+- [[score()_1]] - `calls` [INFERRED]
 - [[settle()_1]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 

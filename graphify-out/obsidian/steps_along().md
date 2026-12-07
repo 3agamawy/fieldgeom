@@ -31,7 +31,7 @@ int steps_along(const Model& m, const Edge& e) noexcept {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model_12]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [INFERRED]

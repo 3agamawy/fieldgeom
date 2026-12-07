@@ -18,6 +18,7 @@ tags:
 
 ## Connections
 - [[cli.cpp]] - `imports` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[json_value.cpp]] - `imports` [EXTRACTED]
 - [[part21.cpp]] - `imports` [EXTRACTED]

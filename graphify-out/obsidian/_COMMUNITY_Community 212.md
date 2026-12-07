@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample_7]] - code
+- [[Sample_6]] - code
 - [[Slice]] - code - apps/fg/view.h
 - [[Slices]] - code - apps/fg/view.h
 - [[at_2]] - code - apps/fg/view.h
@@ -22,9 +22,9 @@ Where its members come from:
 - [[list_1]] - code - apps/fg/view.h
 - [[note_2]] - code - apps/fg/view.h
 - [[request]] - code - apps/fg/view.h
-- [[samples_4]] - code - apps/fg/view.h
-- [[string_31]] - code
-- [[vector_39]] - code
+- [[samples_5]] - code - apps/fg/view.h
+- [[string_37]] - code
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 

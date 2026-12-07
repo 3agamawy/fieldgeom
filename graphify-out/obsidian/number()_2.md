@@ -26,9 +26,9 @@ std::string number(double x) {
 <!-- context:end -->
 
 ## Connections
-- [[check()_2]] - `calls` [EXTRACTED]
+- [[check()_3]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[size_error()]] - `calls` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

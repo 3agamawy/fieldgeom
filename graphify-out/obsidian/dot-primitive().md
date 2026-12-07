@@ -53,8 +53,8 @@ in [[compile.cpp]] · [src/compile/compile.cpp:319](vscode://file/C:/Users/3agam
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Node_8]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
-- [[describe()_1]] - `calls` [EXTRACTED]
+- [[describe()]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
-- [[shape_of()_1]] - `calls` [EXTRACTED]
+- [[shape_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

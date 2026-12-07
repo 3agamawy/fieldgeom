@@ -114,7 +114,7 @@ class Solid:
 - [[dot-ends()]] - `method` [EXTRACTED]
 - [[dot-f()]] - `method` [EXTRACTED]
 - [[dot-hyperbola()]] - `method` [EXTRACTED]
-- [[dot-line()]] - `method` [EXTRACTED]
+- [[dot-line()_1]] - `method` [EXTRACTED]
 - [[dot-parabola()]] - `method` [EXTRACTED]
 - [[dot-plane()]] - `method` [EXTRACTED]
 - [[dot-range_of()]] - `method` [EXTRACTED]

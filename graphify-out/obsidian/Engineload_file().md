@@ -31,13 +31,13 @@ std::unique_ptr<LoadJob> Engine::load_file(const std::string& path,
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_4]] - `calls` [EXTRACTED]
+- [[dot-fail()_5]] - `calls` [EXTRACTED]
 - [[dot-load()]] - `calls` [EXTRACTED]
 - [[Engine_1]] - `method` [EXTRACTED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_67]] - `references` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 - [[unique_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

@@ -31,7 +31,7 @@ struct Seen {
 - [[TestImporter]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[atomic]] - `references` [EXTRACTED]
-- [[cancelled]] - `defines` [EXTRACTED]
+- [[cancelled_1]] - `defines` [EXTRACTED]
 - [[finished]] - `defines` [EXTRACTED]
 - [[promise]] - `references` [EXTRACTED]
 - [[started]] - `defines` [EXTRACTED]

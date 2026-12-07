@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w01-stack.html"
 type: "concept"
-community: "Community 24"
+community: "Community 47"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_24
+  - community/Community_47
 ---
 
 # fieldgeom column: STEP read-only and STL, faces become field leaves, an analytic field graph, batch f(p) with distance, face id and bound, Booleans are min and max, a GPU brick cache with a certified bound, queries on the field itself
@@ -24,4 +24,4 @@ No single passage matches; the whole file is on [[interactivesw01-stack.html|doc
 - [[Source of truth analytic composite fields]] - `references` [INFERRED]
 - [[interactivesw01-stack.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_24
+#graphify/concept #graphify/INFERRED #community/Community_47

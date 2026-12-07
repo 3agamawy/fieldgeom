@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 89"
-location: "L348"
+community: "Community 41"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_41
 ---
 
 # .edge()
@@ -14,57 +14,63 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:348)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:130)
 
 ```cpp
-  // The curves of an edge.
-  void edge(std::uint32_t index) {
-    const PEdge& e = d_.edges[index];
-    first_[index] = static_cast<std::uint32_t>(t_.curves.size());
-    if (!plain(e)) {
-      chains_[index] = chain_of(d_, e);
-      for (const Link& k : chains_[index]) {
-        link(k);
+  // As the loop runs it.
+  void edge(const Edge& e, bool reversed) {
+    const Curve none;
+    const Curve& c = e.curve < m_.curves.size() ? m_.curves[e.curve] : none;
+    const bool up = e.same_sense != reversed;
+    put(static_cast<std::int64_t>(c.kind));
+    if (e.v0 != e.v1 && e.v0 < m_.vertices.size() && e.v1 < m_.vertices.size()) {
+      point(m_.vertices[reversed ? e.v1 : e.v0].point);
+      point(m_.vertices[reversed ? e.v0 : e.v1].point);
+    }
+    if (c.kind == CurveKind::Line) return;
+    if (is_conic(c.kind)) {
+      point(c.frame.origin);
+      direction((up ? 1.0 : -1.0) * c.frame.z);
+      length(c.params[0]);
+      if (c.kind == CurveKind::Ellipse) {
+        length(c.params[1]);
+        two_way(c.frame.x, c.params[0] - c.params[1]);  // a circle has no long axis
+      } else if (c.kind != CurveKind::Circle) {
+        length(c.params[1]);
+        direction(c.frame.x);
       }
-      return;
+    } else if (has_data(m_, c)) {
+      const BSplineCurve& b = m_.splines[c.spline];
+      const std::size_t n = b.points.size();
+      put(b.degree);
+      for (std::size_t i = 0; i < n; ++i) point(b.points[up ? i : n - 1 - i]);
+      if (!b.weights.empty()) {
+        const double most = *std::max_element(b.weights.begin(), b.weights.end());
+        for (std::size_t i = 0; i < n; ++i) {
+          length(reach_ * b.weights[up ? i : n - 1 - i] / most);
+        }
+      }
+      const std::size_t k = b.knots.size();
+      const double lo = b.knots.front();
+      const double hi = b.knots.back();
+      for (std::size_t i = 0; i < k; ++i) {
+        length(reach_ * (up ? b.knots[i] - lo : hi - b.knots[k - 1 - i]) / (hi - lo));
+      }
     }
-    const Stretch& st = e.st;
-    brick::CurveT<double> k{};
-    if (st.kind == CurveKind::Line) {
-      k.kind = brick::kLine;
-      k.o = flat(st.frame.origin + st.t0 * st.frame.x - mid_);
-      k.z = flat(st.frame.x);
-      k.len = st.t1 - st.t0;
-    } else {
-      k.kind = brick::kCircle;
-      k.flags = st.sweep == Sweep::Full    ? 0U
-                : st.sweep == Sweep::Minor ? static_cast<std::uint32_t>(brick::kArcMinor)
-                : st.sweep == Sweep::Half  ? static_cast<std::uint32_t>(brick::kArcHalf)
-                                           : static_cast<std::uint32_t>(brick::kArcMajor);
-      k.o = flat(st.frame.origin - mid_);
-      k.z = flat(st.frame.z);
-      k.radius = st.a;
-      const auto way = [&](const Dir2& t) { return unit(t.c * st.frame.x + t.s * st.frame.y); };
-      const Vec3 centre = st.frame.origin - mid_;
-      k.n0 = flat(cross(st.frame.z, way(st.d0)));
-      k.v0 = flat(centre + st.a * way(st.d0));
-      k.n1 = flat(cross(way(st.d1), st.frame.z));
-      k.v1 = flat(centre + st.a * way(st.d1));
-    }
-    add(k, e.box);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
-- [[dot-all()_1]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[Filler]] - `method` [EXTRACTED]
-- [[chain_of()]] - `calls` [EXTRACTED]
-- [[flat()]] - `calls` [EXTRACTED]
-- [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[dot-direction()]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
+- [[dot-length()]] - `calls` [EXTRACTED]
+- [[dot-point()]] - `calls` [EXTRACTED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
+- [[dot-two_way()]] - `calls` [EXTRACTED]
+- [[Counter]] - `method` [EXTRACTED]
+- [[Edge]] - `references` [EXTRACTED]
+- [[has_data()]] - `calls` [EXTRACTED]
+- [[is_conic()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_41

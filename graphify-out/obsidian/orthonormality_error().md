@@ -29,7 +29,7 @@ double orthonormality_error(const Frame3& f) {
 ## Connections
 - [[dot-transform_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 

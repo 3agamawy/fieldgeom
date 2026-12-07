@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 218"
+community: "Community 29"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_29
 ---
 
 # ScoreReport
@@ -30,9 +30,9 @@ struct ScoreReport {
 - [[asked]] - `defines` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
 - [[open_4]] - `defines` [EXTRACTED]
-- [[score()]] - `references` [EXTRACTED]
+- [[score()_1]] - `references` [EXTRACTED]
 - [[seconds]] - `defines` [EXTRACTED]
 - [[settling]] - `defines` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
+- [[size_t_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -33,10 +33,10 @@ std::shared_ptr<const Bricks> bricks_of(const char* file, fg::brep::BrickOptions
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

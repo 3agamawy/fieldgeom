@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 97"
+community: "Community 18"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_18
 ---
 
 # Parser
@@ -109,7 +109,7 @@ class Parser {
 - [[dot-fail()_2]] - `method` [EXTRACTED]
 - [[dot-hex4()]] - `method` [EXTRACTED]
 - [[dot-more()]] - `method` [EXTRACTED]
-- [[dot-number()_2]] - `method` [EXTRACTED]
+- [[dot-number()_3]] - `method` [EXTRACTED]
 - [[dot-object()]] - `method` [EXTRACTED]
 - [[dot-peek()_1]] - `method` [EXTRACTED]
 - [[dot-skip_space()_1]] - `method` [EXTRACTED]
@@ -123,9 +123,9 @@ class Parser {
 - [[json_value.cpp]] - `contains` [EXTRACTED]
 - [[line__1]] - `defines` [EXTRACTED]
 - [[line_start__1]] - `defines` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
-- [[string_view_30]] - `references` [EXTRACTED]
+- [[size_t_12]] - `references` [EXTRACTED]
+- [[string_view_11]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_18

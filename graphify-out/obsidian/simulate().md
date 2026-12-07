@@ -88,14 +88,14 @@ bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions 
 
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_3]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[make_runs()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `calls` [INFERRED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[shared_ptr_10]] - `references` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 

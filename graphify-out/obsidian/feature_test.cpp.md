@@ -862,8 +862,8 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()]] - `contains` [EXTRACTED]
-- [[string_76]] - `imports` [EXTRACTED]
+- [[string_81]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
-- [[vector_81]] - `imports` [EXTRACTED]
+- [[vector_84]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

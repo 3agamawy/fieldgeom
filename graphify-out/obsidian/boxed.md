@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 25"
-location: "L88"
+community: "Community 197"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_197
 ---
 
 # boxed
@@ -14,15 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:88)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:87)
 
 ```cpp
-  bool exact = false;  // evaluated. Otherwise only the box counts
-  bool boxed = false;  // `box` contains the whole face
+  // For a surface that is not evaluated: a box that holds the whole surface, when the importer
+  // could establish one. A B-spline surface lies inside the box of its control points as long
+  // as every weight is positive. Without a box nothing says how far the surface reaches.
+  bool boxed = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_197

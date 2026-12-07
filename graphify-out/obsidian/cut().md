@@ -61,10 +61,11 @@ bool cut(const At& at, bool straight, double s0, double s1, double tol, std::vec
 <!-- context:end -->
 
 ## Connections
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[distance_to_chord()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

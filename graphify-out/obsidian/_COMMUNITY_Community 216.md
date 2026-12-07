@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 7
 ---
 
 # Community 216
 
-**Members:** 11 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Determinism]] - code
-- [[Status_7]] - code
-- [[TEST()_11]] - code - tests/determinism_test.cpp
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()]] - code - tests/determinism_test.cpp
-- [[put()_1]] - code - tests/determinism_test.cpp
-- [[string_32]] - code
-- [[uint64_t_18]] - code
-- [[update_wanted()]] - code - tests/determinism_test.cpp
-- [[vector_40]] - code
+- [[dot-Parser()_1]] - code - src/step/part21.cpp
+- [[dot-operator()()_4]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
+- [[max_nesting]] - code - include/fieldgeom/step/part21.h
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[string_view_16]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 116]]
+- 6 edges to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[put()_1]] - degree 9, connects to 4 communities
-- [[digest_of()]] - degree 7, connects to 3 communities
-- [[points_around()]] - degree 6, connects to 3 communities
-- [[TEST()_11]] - degree 5, connects to 1 community
-- [[update_wanted()]] - degree 2, connects to 1 community
+- [[parse_exchange_file()]] - degree 8, connects to 5 communities
+- [[dot-Parser()_1]] - degree 6, connects to 4 communities
+- [[string_view_16]] - degree 10, connects to 3 communities
+- [[ParseLimits]] - degree 6, connects to 3 communities
+- [[NameEq]] - degree 3, connects to 2 communities

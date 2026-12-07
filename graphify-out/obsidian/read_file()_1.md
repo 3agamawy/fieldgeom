@@ -1,8 +1,8 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "tests/report_test.cpp"
 type: "code"
 community: "Community 137"
-location: "L193"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,22 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:193](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:193)
+in [[report_test.cpp]] · [tests/report_test.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:30)
 
 ```cpp
-std::string read_file(const std::filesystem::path& path) {
+bool read_file(const fs::path& path, std::string& out) {
   std::ifstream in(path, std::ios::binary);
+  if (!in) return false;
   std::ostringstream all;
   all << in.rdbuf();
-  return all.str();
+  out = all.str();
+  return true;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_2]] - `calls` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[path_1]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[path_4]] - `references` [EXTRACTED]
+- [[read_model()]] - `calls` [EXTRACTED]
+- [[report_test.cpp]] - `contains` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

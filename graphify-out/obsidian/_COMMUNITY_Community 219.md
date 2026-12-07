@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 219
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_38]] - code
+- [[text_of()_2]] - code - apps/fg/model.cpp
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +28,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 145]]
 
 ## Top bridge nodes
-- [[dump_part()]] - degree 6, connects to 1 community
-- [[hx()]] - degree 5, connects to 1 community
-- [[dump_geo()]] - degree 4, connects to 1 community
-- [[dot-file()]] - degree 4, connects to 1 community
-- [[vec3()]] - degree 4, connects to 1 community
+- [[load_model()]] - degree 9, connects to 6 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()_2]] - degree 3, connects to 1 community

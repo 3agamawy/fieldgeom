@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 200"
+community: "Community 60"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_60
 ---
 
 # Edge
@@ -36,26 +36,29 @@ struct Edge {
 <!-- context:end -->
 
 ## Connections
+- [[dot-edge()_2]] - `references` [EXTRACTED]
 - [[Found]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[Readerset_range()]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[conic_polyline()]] - `references` [EXTRACTED]
-- [[curve_3]] - `defines` [EXTRACTED]
+- [[curve_4]] - `defines` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[edge_text()]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[pieces_of()]] - `references` [EXTRACTED]
 - [[point_on()]] - `references` [EXTRACTED]
-- [[same_sense_1]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
+- [[read_spline()]] - `references` [EXTRACTED]
+- [[same_sense_2]] - `defines` [EXTRACTED]
+- [[source_10]] - `defines` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[steps_along()]] - `references` [EXTRACTED]
-- [[t0_3]] - `defines` [EXTRACTED]
-- [[t1_3]] - `defines` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[v0_1]] - `defines` [EXTRACTED]
-- [[v1_1]] - `defines` [EXTRACTED]
+- [[t0_5]] - `defines` [EXTRACTED]
+- [[t1_4]] - `defines` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[v0_2]] - `defines` [EXTRACTED]
+- [[v1_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_60

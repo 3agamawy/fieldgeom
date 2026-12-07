@@ -23,12 +23,12 @@ Where its members come from:
 - [[err_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[faces_12]] - code - include/fieldgeom/brep/brick_tree.h
 - [[faces32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[fat_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[fat]] - code - include/fieldgeom/brep/brick_parts.h
 - [[flags]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[kind_20]] - code - include/fieldgeom/brep/brick_parts.h
 - [[len]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
@@ -39,9 +39,9 @@ Where its members come from:
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
 - [[v0_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v1_3]] - code - include/fieldgeom/brep/brick_parts.h
-- [[vector_64]] - code
-- [[view_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[z_14]] - code - include/fieldgeom/brep/brick_parts.h
+- [[vector_70]] - code
+- [[view_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[z_12]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,7 +54,7 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 11]]
 - 3 edges to [[_COMMUNITY_Community 106]]
 - 3 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 89]]

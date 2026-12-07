@@ -40,9 +40,9 @@ Where its members come from:
 - [[node_16]] - code - include/fieldgeom/graph/history.h
 - [[node_17]] - code - include/fieldgeom/graph/history.h
 - [[root_6]] - code - include/fieldgeom/graph/history.h
-- [[string_53]] - code
+- [[string_58]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_10]] - code - include/fieldgeom/graph/history.h
+- [[value_9]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 

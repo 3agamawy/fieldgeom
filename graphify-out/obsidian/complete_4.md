@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Community 79"
-location: "L20"
+community: "Community 50"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_50
 ---
 
 # complete
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:20)
+in [[report.h]] · [include/fieldgeom/io/report.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:37)
 
 ```cpp
-  double lipschitz = 1.0;  // the field changes by at most this much per mm
-  bool complete = true;    // false when part of the boundary is known only by a bounding volume
+  bool complete = true;  // false: the assembly has more nodes than were visited
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DistanceClass]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_50

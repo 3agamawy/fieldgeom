@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 36"
+community: "Community 3"
 location: "L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_3
 ---
 
 # B2: Node.js with npm install, before P4
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:170](vscode://file/C:/Users/3agamawy/fi
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_3

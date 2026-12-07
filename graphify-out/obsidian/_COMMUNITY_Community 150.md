@@ -28,7 +28,7 @@ Where its members come from:
 - [[make_importer()]] - code - src/step/reader.cpp
 - [[unique_ptr_2]] - code
 - [[unique_ptr_3]] - code
-- [[vector_22]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,15 +40,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 68]]
 - 4 edges to [[_COMMUNITY_Community 159]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
-- [[ImporterRegistry]] - degree 16, connects to 4 communities
+- [[ImporterRegistry]] - degree 16, connects to 5 communities
 - [[Importer]] - degree 11, connects to 4 communities
 - [[make_importer()]] - degree 3, connects to 1 community
 - [[dot-import()_1]] - degree 2, connects to 1 community

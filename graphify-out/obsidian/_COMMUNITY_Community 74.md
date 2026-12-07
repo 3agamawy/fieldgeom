@@ -25,12 +25,12 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_12]] - code
+- [[FaceSet_13]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_15]] - code
+- [[Model_21]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
-- [[TEST()_23]] - code - tests/face_set_test.cpp
+- [[TEST()_25]] - code - tests/face_set_test.cpp
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
@@ -53,22 +53,21 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 158]]
 - 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
 - 2 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_23]] - degree 39, connects to 9 communities
+- [[TEST()_25]] - degree 39, connects to 8 communities
+- [[full_tier()]] - degree 9, connects to 7 communities
 - [[expect_honest()]] - degree 12, connects to 6 communities
-- [[full_tier()]] - degree 8, connects to 6 communities
 - [[magnitude()]] - degree 4, connects to 2 communities
 - [[half_width()_1]] - degree 3, connects to 2 communities

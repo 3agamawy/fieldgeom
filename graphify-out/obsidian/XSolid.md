@@ -36,11 +36,11 @@ struct XSolid {
 - [[box_max]] - `defines` [EXTRACTED]
 - [[box_min]] - `defines` [EXTRACTED]
 - [[has_box]] - `defines` [EXTRACTED]
-- [[id_10]] - `defines` [EXTRACTED]
-- [[name_18]] - `defines` [EXTRACTED]
+- [[id_9]] - `defines` [EXTRACTED]
+- [[name_20]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[shells_1]] - `defines` [EXTRACTED]
-- [[uint64_t_9]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_172

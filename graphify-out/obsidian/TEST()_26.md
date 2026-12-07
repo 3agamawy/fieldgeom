@@ -1,12 +1,12 @@
 ---
-source_file: "tests/graph_test.cpp"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 85"
-location: "L53"
+community: "Community 75"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_75
 ---
 
 # TEST()
@@ -14,41 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
-- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
-- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
-- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
-- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
-- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
-- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
-- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
-- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
-- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
+- [`Assembly.EachSolidIsStoredOnceAndPlacedByItsOccurrences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157): ----------------------------------------------------------------------------- structure Three solids, nine placements: the file's parts are stored once and placed by Transform nodes, and the leaves of the program are the placed parts of the importer's own walk.
+- [`Assembly.ClearPointsAreCertifiedAndContactsAreBoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:194): ------------------------------------------------------------------- criteria 12 and 18 Where the nearest part's closest point is clear of the other parts the result is certified, equals the smallest part distance and names the right occurrence. Where that point lies on or in another part the result is bound-only. No result of any status says more than is true.
+- [`Scene.APartAloneIsItsSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:271): --------------------------------------------------------------------------- one part A file with one part and no assembly: the field is the solid itself, placed by nothing.
+- [`Scene.WhatASolidCannotAnswerIsInTheDiagnostics`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:310): ----------------------------------------------------------------- what cannot be answered The scene is built whatever the solids are like, and says what they cannot answer.
+- [`Scene.AnImportWithoutASolidHasNoProgram`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:333): An import without a solid has no field, and the scene says so.
+- [`Scene.AnAssemblyThatExpandsBeyondTheLimitIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:365): A file can place far more solids than it has lines. The solid is stored once whatever the number of placements, and beyond the limit no field is built and the scene says so.
+- [`Scene.AnAssemblyThatBreaksItsPromisesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:388): Importers promise an assembly without cycles and with every part in a component. A scene does not rely on it: what it cannot follow it leaves out, and it says so.
+- [`Scene.TheCycleFileGivesTheAssemblyWithoutTheCycle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:421): The file with a component that uses itself: the reader reports the cycle and leaves the use out, and the field is the rest of the assembly.
+- [`Scene.ACancelledJobBuildsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:431): A cancelled job publishes nothing.
+- [`Scene.BuildingTwiceGivesTheSameField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:440): The same file gives the same graph, the same program and the same answers every time.
 <!-- context:end -->
 
 ## Connections
-- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
-- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
-- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
-- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
-- [[box()_2]] - `calls` [EXTRACTED]
-- [[codes()_2]] - `calls` [EXTRACTED]
-- [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[has()_1]] - `calls` [EXTRACTED]
-- [[kinds()_1]] - `calls` [EXTRACTED]
-- [[sides()_1]] - `calls` [EXTRACTED]
-- [[sphere()]] - `calls` [EXTRACTED]
+- [[dot-fail()_5]] - `calls` [INFERRED]
+- [[ACancelledJobBuildsNothing]] - `references` [EXTRACTED]
+- [[APartAloneIsItsSolid]] - `references` [EXTRACTED]
+- [[AnAssemblyThatBreaksItsPromisesIsReported]] - `references` [EXTRACTED]
+- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - `references` [EXTRACTED]
+- [[AnImportWithoutASolidHasNoProgram]] - `references` [EXTRACTED]
+- [[Assembly]] - `references` [EXTRACTED]
+- [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
+- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
+- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
+- [[Scene_15]] - `references` [EXTRACTED]
+- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
+- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
+- [[assembly_points()]] - `calls` [EXTRACTED]
+- [[assembly_test.cpp]] - `contains` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[face_cloud()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[names()]] - `calls` [EXTRACTED]
+- [[reference()]] - `calls` [EXTRACTED]
+- [[scene_of()]] - `calls` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[to_string()_2]] - `calls` [INFERRED]
+- [[tower()]] - `calls` [EXTRACTED]
+- [[truth()]] - `calls` [EXTRACTED]
+- [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_75

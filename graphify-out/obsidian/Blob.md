@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 236"
+community: "Community 103"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_103
 ---
 
 # Blob
@@ -26,4 +26,4 @@ in [[elements.h]] · [src/mesh/elements.h:25](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Kind_3]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_103

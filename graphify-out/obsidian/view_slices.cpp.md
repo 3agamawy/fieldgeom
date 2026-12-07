@@ -332,7 +332,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_6]] - `imports` [EXTRACTED]
+- [[Model_12]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

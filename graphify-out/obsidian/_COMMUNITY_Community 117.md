@@ -27,7 +27,7 @@ Where its members come from:
 - [[planar_area()]] - code - src/brep/check.cpp
 - [[ref()]] - code - src/brep/check.cpp
 - [[steps_along()]] - code - src/brep/tessellate.cpp
-- [[string_3]] - code
+- [[string_2]] - code
 - [[valid()]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,28 +38,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 72]]
 - 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 61]]
 - 2 edges to [[_COMMUNITY_Community 84]]
 - 2 edges to [[_COMMUNITY_Community 204]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
 - [[brepcheck.cpp]] - degree 19, connects to 6 communities
-- [[check()]] - degree 15, connects to 5 communities
+- [[check()]] - degree 15, connects to 6 communities
 - [[check_shell()]] - degree 9, connects to 4 communities
-- [[steps_along()]] - degree 7, connects to 4 communities
+- [[steps_along()]] - degree 7, connects to 3 communities
 - [[distance_to()]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 44"
-location: "L63"
+community: "Community 34"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_34
 ---
 
 # diagnostics
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:63)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:118)
 
 ```cpp
-  // What building the field found, after the import's own diagnostics: face_set.* for what a
-  // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
-  // scene.part_not_placed, scene.bad_occurrence.
-  Diagnostics diagnostics;
+  fg::Diagnostics diagnostics;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_34

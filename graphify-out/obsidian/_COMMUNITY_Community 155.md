@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 155
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Scene_1]] - code - tests/scene_support.h
 - [[SceneOptions]] - code - tests/scene_support.h
 - [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_3]] - code
+- [[graph_1]] - code - tests/scene_support.h
+- [[mt19937_64_2]] - code
 - [[offsets]] - code - tests/scene_support.h
 - [[planes]] - code - tests/scene_support.h
 - [[random_frame()_1]] - code - tests/scene_support.h
 - [[random_part()]] - code - tests/scene_support.h
 - [[random_scene()]] - code - tests/scene_support.h
 - [[random_tree()]] - code - tests/scene_support.h
+- [[root_1]] - code - tests/scene_support.h
 - [[scales]] - code - tests/scene_support.h
 
 ## Live Query (requires Dataview plugin)
@@ -33,10 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 
@@ -44,5 +47,5 @@ SORT file.name ASC
 - [[random_part()]] - degree 10, connects to 4 communities
 - [[random_tree()]] - degree 10, connects to 3 communities
 - [[random_frame()_1]] - degree 6, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
-- [[SceneOptions]] - degree 7, connects to 1 community
+- [[Scene_1]] - degree 6, connects to 2 communities
+- [[random_scene()]] - degree 5, connects to 2 communities

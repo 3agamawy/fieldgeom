@@ -50,7 +50,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/User
 
 ## Connections
 - [[dot-box()]] - `calls` [EXTRACTED]
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-for_float32()]] - `calls` [EXTRACTED]

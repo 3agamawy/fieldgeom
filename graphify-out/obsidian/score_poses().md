@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
+community: "Community 104"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_104
 ---
 
 # score_poses()
@@ -61,4 +61,4 @@ __global__ void score_poses(View view, const Ball* body, unsigned balls, const P
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[score_pose()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_104

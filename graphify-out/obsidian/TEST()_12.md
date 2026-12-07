@@ -47,7 +47,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[foot()_1]] - `calls` [INFERRED]
 - [[implicit()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[on_stretch()]] - `calls` [INFERRED]
 - [[poly()]] - `calls` [EXTRACTED]
@@ -58,6 +58,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[random_surface()]] - `calls` [EXTRACTED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
-- [[to_string()_4]] - `calls` [INFERRED]
+- [[to_string()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

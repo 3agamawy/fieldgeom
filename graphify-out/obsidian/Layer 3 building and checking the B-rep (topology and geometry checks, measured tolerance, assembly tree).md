@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 24"
+community: "Community 96"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_24
+  - community/Community_96
 ---
 
 # Layer 3: building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)
@@ -43,4 +43,4 @@ Groups it belongs to:
 - [[check()]] - `implements` [INFERRED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_24
+#graphify/concept #graphify/INFERRED #community/Community_96

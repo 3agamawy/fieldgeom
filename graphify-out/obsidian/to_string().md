@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/diagnostic.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 111"
-location: "L7"
+community: "Community 118"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_118
 ---
 
 # to_string()
@@ -14,25 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.cpp]] · [src/core/diagnostic.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/diagnostic.cpp:7)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:27)
 
 ```cpp
-const char* to_string(Severity s) noexcept {
+constexpr const char* to_string(Status s) {
   switch (s) {
-    case Severity::Info:
-      return "info";
-    case Severity::Warning:
-      return "warning";
-    case Severity::Error:
-      return "error";
+    case Status::Certified:
+      return "certified";
+    case Status::BoundOnly:
+      return "bound-only";
+    case Status::Unknown:
+      return "unknown";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Severity]] - `references` [EXTRACTED]
-- [[diagnostic.cpp]] - `contains` [EXTRACTED]
+- [[Status_1]] - `references` [EXTRACTED]
+- [[evaluator.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_118

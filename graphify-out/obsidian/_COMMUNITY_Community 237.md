@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 5
 ---
 
 # Community 237
 
-**Members:** 6 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,11 +15,10 @@ Where its members come from:
 
 ## Members
 - [[XDiag]] - code - tests/reader_test.cpp
-- [[code_2]] - code - tests/reader_test.cpp
-- [[id_11]] - code - tests/reader_test.cpp
-- [[line_1]] - code - tests/reader_test.cpp
+- [[code_3]] - code - tests/reader_test.cpp
+- [[id_10]] - code - tests/reader_test.cpp
+- [[line_4]] - code - tests/reader_test.cpp
 - [[n_4]] - code - tests/reader_test.cpp
-- [[uint32_t_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +28,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[XDiag]] - degree 8, connects to 3 communities
-- [[uint32_t_27]] - degree 3, connects to 2 communities
+- [[XDiag]] - degree 8, connects to 4 communities

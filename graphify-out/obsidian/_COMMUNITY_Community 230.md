@@ -21,7 +21,7 @@ Where its members come from:
 - [[hole]] - code - tests/face_set_test.cpp
 - [[kHalf]] - code - tests/face_set_test.cpp
 - [[kSides]] - code - tests/face_set_test.cpp
-- [[vector_43]] - code
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Star]] - degree 10, connects to 3 communities
 - [[dot-distance()]] - degree 2, connects to 1 community
-- [[vector_43]] - degree 2, connects to 1 community
+- [[vector_45]] - degree 2, connects to 1 community

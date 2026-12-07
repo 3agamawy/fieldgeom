@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 121"
-location: "L39"
+community: "Community 178"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_178
 ---
 
 # patch
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:39)
+in [[surface.cpp]] · [src/mesh/surface.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:163)
 
 ```cpp
-  std::vector<Vec3> normals;             // unit vectors, out of the material
-  std::vector<std::uint32_t> patch;      // an index into `patches`
+  eval::PatchId patch;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
+- [[Crossing_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_178

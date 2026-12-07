@@ -32,8 +32,8 @@ def real(x):
 
 ## Connections
 - [[dot-context()]] - `calls` [EXTRACTED]
-- [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [EXTRACTED]
+- [[dot-direction()_1]] - `calls` [EXTRACTED]
+- [[dot-point()_1]] - `calls` [EXTRACTED]
 - [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - `rationale_for` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[extrusion()]] - `calls` [EXTRACTED]

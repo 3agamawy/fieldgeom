@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Fixture Solid Builders"
+community: "Community 40"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Fixture_Solid_Builders
+  - community/Community_40
 ---
 
 # L5: "not checked" is a state of its own and is never reported as ok
@@ -36,10 +36,10 @@ tags:
 > | L15 | **A new module, `feature`** (`fg::feature`), above `eval` and beside `query` in the layering | Working out a state needs the compiled field. The records themselves stay in `graph`, which knows nothing about evaluation | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:187](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:187)
+Open in VS Code: [docs/DECISIONS.md:188](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:188)
 <!-- context:end -->
 
 ## Connections
 - [[featurecheck.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Fixture_Solid_Builders
+#graphify/rationale #graphify/INFERRED #community/Community_40

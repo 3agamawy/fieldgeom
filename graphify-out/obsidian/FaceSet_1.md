@@ -74,6 +74,7 @@ class FaceSet {
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[FaceSetunevaluated()]] - `method` [EXTRACTED]
 - [[ask()_1]] - `references` [INFERRED]
+- [[check()_1]] - `references` [INFERRED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `references` [INFERRED]
 - [[unique_ptr_5]] - `references` [EXTRACTED]

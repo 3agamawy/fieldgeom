@@ -21,13 +21,13 @@ Where its members come from:
 - [[height]] - code - include/fieldgeom/query/query.h
 - [[nx]] - code - include/fieldgeom/query/query.h
 - [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_1]] - code - include/fieldgeom/query/query.h
+- [[plane_2]] - code - include/fieldgeom/query/query.h
 - [[probe()]] - code - src/query/query.cpp
 - [[slice()]] - code - src/query/query.cpp
 - [[slice_points()]] - code - src/query/query.cpp
 - [[span_1]] - code
-- [[uint32_t_8]] - code
-- [[vector_7]] - code
+- [[uint32_t_9]] - code
+- [[vector_9]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 
 ## Live Query (requires Dataview plugin)
@@ -38,12 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 145]]
 - 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 188]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes

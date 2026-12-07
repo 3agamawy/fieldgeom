@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
+community: "Community 104"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_104
 ---
 
 # key()
@@ -30,4 +30,4 @@ __device__ inline unsigned long long key(const Score& s) {
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[score_poses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_104

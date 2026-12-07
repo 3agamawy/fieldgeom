@@ -1,0 +1,57 @@
+---
+source_file: "src/brep/fingerprint_text.cpp"
+type: "code"
+community: "Community 78"
+location: "L193"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_78
+---
+
+# read_spline()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:193](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:193)
+
+```cpp
+void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
+  BSplineCurve b;
+  const double degree = line.number("degree=");
+  const std::vector<double> t = line.list("t=");
+  b.knots = line.list("knots=");
+  if (line.take("weights=")) b.weights = line.list("");
+  const std::vector<double> p = line.list("points=");
+  const std::size_t n = p.size() / 3;
+  if (!line.good() || !(degree >= 1.0 && degree <= kMaxCurveDegree) ||
+      degree != std::floor(degree) || t.size() != 2 || t[0] == t[1] || p.size() % 3 != 0 ||
+      static_cast<double>(n) <= degree ||
+      b.knots.size() != n + static_cast<std::size_t>(degree) + 1 ||
+      (!b.weights.empty() && b.weights.size() != n) ||
+      !std::is_sorted(b.knots.begin(), b.knots.end()) || !(b.knots.front() < b.knots.back()) ||
+      std::any_of(b.weights.begin(), b.weights.end(), [](double w) { return !(w > 0.0); })) {
+    return line.fail();
+  }
+  b.degree = static_cast<std::uint32_t>(degree);
+  for (std::size_t i = 0; i < n; ++i) b.points.push_back({p[3 * i], p[3 * i + 1], p[3 * i + 2]});
+  c.kind = CurveKind::BSpline;
+  c.spline = static_cast<std::uint32_t>(m.splines.size());
+  m.splines.push_back(std::move(b));
+  e.t0 = t[0];
+  e.t1 = t[1];
+  e.same_sense = t[1] > t[0];
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[Curve]] - `references` [EXTRACTED]
+- [[Edge]] - `references` [EXTRACTED]
+- [[Line]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[read_edge()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_78

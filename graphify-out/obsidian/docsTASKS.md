@@ -17,6 +17,7 @@ File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) ·
 
 Recent commits:
 
+- 2026-12-07 · `bd8d11b1` · Docs: the fingerprint, its four marks and what was measured
 - 2026-12-07 · `995d6a2d` · docs: step 5 stage 2 measured
 - 2026-12-07 · `5b153949` · docs: the fingerprint of a part is asked for (U30)
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
-- 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
-- and 16 earlier
+- and 17 earlier
 
 ### Full text
 
@@ -105,8 +105,8 @@ to show you that number, as agreed, before stage 2.**
 - [x] Step 5, stage 1: preparing a part on the GPU
 - [x] Step 5, stage 2: simulations scored on the GPU, almost no leftover points (`reports/STEP5.md`)
 - [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
-- [ ] The fingerprint of a part (U30): every part gives its field equation. After step 5, stage 2;
-      pass marks to be agreed first
+- [x] The fingerprint of a part (U30, U31): `fg fingerprint` gives its field equation and a code.
+  All four marks pass (`reports/FINGERPRINT.md`)
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs

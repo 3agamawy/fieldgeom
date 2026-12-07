@@ -23,7 +23,7 @@ brick::P<double> flat(const Vec3& v) { return {v.x, v.y, v.z}; }
 
 ## Connections
 - [[dot-add()_5]] - `calls` [EXTRACTED]
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[dot-use()]] - `calls` [EXTRACTED]

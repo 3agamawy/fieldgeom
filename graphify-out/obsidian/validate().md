@@ -102,9 +102,9 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-read()_1]] - `calls` [INFERRED]
+- [[dot-read()_2]] - `calls` [INFERRED]
 - [[Diagnostic]] - `references` [EXTRACTED]
-- [[Features_8]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[apply()]] - `calls` [INFERRED]
@@ -114,6 +114,6 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[kind_rule()]] - `calls` [EXTRACTED]
 - [[relation_name()]] - `calls` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -19,7 +19,7 @@ Where its members come from:
 - [[Seen_1]] - code - tests/api_test.cpp
 - [[TestImporter]] - code - tests/api_test.cpp
 - [[atomic]] - code
-- [[cancelled]] - code - tests/api_test.cpp
+- [[cancelled_1]] - code - tests/api_test.cpp
 - [[finished]] - code - tests/api_test.cpp
 - [[ioImporter]] - code
 - [[promise]] - code

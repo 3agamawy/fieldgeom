@@ -38,11 +38,14 @@ bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-frame()_1]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerframe()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[any_place()]] - `calls` [INFERRED]
+- [[check()_1]] - `calls` [INFERRED]
 - [[cross()_1]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[is_finite()]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]

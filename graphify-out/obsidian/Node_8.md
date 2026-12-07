@@ -22,6 +22,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-primitive()]] - `references` [EXTRACTED]
 - [[dot-sizes()]] - `references` [EXTRACTED]
 - [[dot-transform_of()]] - `references` [EXTRACTED]
-- [[describe()_1]] - `references` [EXTRACTED]
+- [[describe()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

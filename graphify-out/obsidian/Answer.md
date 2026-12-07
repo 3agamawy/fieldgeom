@@ -44,7 +44,7 @@ struct Answer {
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
 - [[state_4]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[value_7]] - `defines` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[value_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

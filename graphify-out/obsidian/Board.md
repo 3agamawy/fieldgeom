@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
+community: "Community 104"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_104
 ---
 
 # Board
@@ -39,11 +39,11 @@ struct Board {
 - [[gouging_1]] - `defines` [EXTRACTED]
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[low]] - `defines` [EXTRACTED]
-- [[nearest_4]] - `defines` [EXTRACTED]
-- [[open_3]] - `defines` [EXTRACTED]
+- [[nearest_2]] - `defines` [EXTRACTED]
+- [[open_2]] - `defines` [EXTRACTED]
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[unsure_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_104

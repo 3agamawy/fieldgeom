@@ -77,6 +77,6 @@ Score ask(const FaceSet& set, std::span<const Ball> body, const Pose& pose, cons
 - [[Score]] - `references` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
-- [[span_15]] - `references` [EXTRACTED]
+- [[span_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

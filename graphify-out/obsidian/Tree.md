@@ -40,7 +40,7 @@ struct Tree {
 
 ## Connections
 - [[dot-Tree()]] - `method` [EXTRACTED]
-- [[Array_9]] - `references` [EXTRACTED]
+- [[Array_8]] - `references` [EXTRACTED]
 - [[Cell_4]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[Place]] - `references` [EXTRACTED]
@@ -49,17 +49,17 @@ struct Tree {
 - [[build_all()]] - `references` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
 - [[cell_count]] - `defines` [EXTRACTED]
-- [[cells_5]] - `defines` [EXTRACTED]
-- [[grid_2]] - `defines` [EXTRACTED]
-- [[grid_level_1]] - `defines` [EXTRACTED]
+- [[cells_4]] - `defines` [EXTRACTED]
+- [[grid_1]] - `defines` [EXTRACTED]
+- [[grid_level]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
-- [[nodes_4]] - `defines` [EXTRACTED]
+- [[nodes_3]] - `defines` [EXTRACTED]
 - [[open_5]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[word_count]] - `defines` [EXTRACTED]
-- [[words_3]] - `defines` [EXTRACTED]
+- [[words_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

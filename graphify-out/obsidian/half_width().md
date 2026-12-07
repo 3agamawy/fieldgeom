@@ -23,7 +23,7 @@ double half_width(const Interval& v) { return 0.5 * (v.hi() - v.lo()); }
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

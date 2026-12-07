@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 197
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Near]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[Radial]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[V3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[dist_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[m_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[operator+()_3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[r_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[rho_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[up]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[w]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_10]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_8]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_9]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_9]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[array_7]] - code
+- [[box_5]] - code - include/fieldgeom/brep/model.h
+- [[boxed]] - code - include/fieldgeom/brep/model.h
+- [[frame_3]] - code - include/fieldgeom/brep/model.h
+- [[kind_12]] - code - include/fieldgeom/brep/model.h
+- [[params_1]] - code - include/fieldgeom/brep/model.h
+- [[source_5]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +31,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 
 ## Top bridge nodes
-- [[V3]] - degree 18, connects to 3 communities
-- [[Radial]] - degree 7, connects to 1 community
-- [[Near]] - degree 6, connects to 1 community
-- [[operator+()_3]] - degree 3, connects to 1 community
+- [[Surface]] - degree 13, connects to 6 communities
+- [[array_7]] - degree 2, connects to 1 community

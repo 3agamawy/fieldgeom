@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 190"
-location: "L123"
+community: "Community 88"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_88
 ---
 
 # .fail()
@@ -14,21 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::fail` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:123)
+`fg::api::Job::Core::fail` · in [[engine.cpp]] · [src/api/engine.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:70)
 
-```text
-  void fail(const std::string& why) {
-    if (ok()) {
-      why_ = why;
-    }
+```cpp
+  // For a job that has failed before it started, so that the caller has one way to learn of
+  // every failure.
+  void fail(std::string why) {
+    failure = std::move(why);
+    finish(JobState::Failed);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-ok()_1]] - `calls` [EXTRACTED]
-- [[OnCard]] - `method` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[Engineimport_file()]] - `calls` [EXTRACTED]
+- [[Engineload_file()]] - `calls` [EXTRACTED]
+- [[JobCore]] - `method` [EXTRACTED]
+- [[TEST()_26]] - `calls` [INFERRED]
+- [[string_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_88

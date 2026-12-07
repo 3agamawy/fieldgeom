@@ -25,7 +25,7 @@ Vec3 unit(const Vec3& v) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 24
 ---
 
 # Community 142
 
-**Members:** 12 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_1]] - code - include/fieldgeom/io/importer.h
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_3]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[function]] - code
-- [[importer.cpp]] - code - src/io/importer.cpp
-- [[measure()]] - code - src/io/report.cpp
-- [[to_string()_2]] - code - src/io/importer.cpp
-- [[uint64_t_10]] - code
-- [[visit()]] - code - src/io/importer.cpp
+- [[dot-at_end()]] - code - src/step/part21.cpp
+- [[dot-bump()]] - code - src/step/part21.cpp
+- [[dot-cur()]] - code - src/step/part21.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-fail()]] - code - src/step/part21.cpp
+- [[dot-fail_eof()]] - code - src/step/part21.cpp
+- [[dot-fail_expected()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-parse_data_section()]] - code - src/step/part21.cpp
+- [[dot-parse_header()]] - code - src/step/part21.cpp
+- [[dot-parse_instance()]] - code - src/step/part21.cpp
+- [[dot-parse_list_body()]] - code - src/step/part21.cpp
+- [[dot-parse_number()]] - code - src/step/part21.cpp
+- [[dot-parse_param()]] - code - src/step/part21.cpp
+- [[dot-parse_record()]] - code - src/step/part21.cpp
+- [[dot-parse_string()]] - code - src/step/part21.cpp
+- [[dot-peek()]] - code - src/step/part21.cpp
+- [[dot-push()]] - code - src/step/part21.cpp
+- [[dot-read_uint()]] - code - src/step/part21.cpp
+- [[dot-resync()]] - code - src/step/part21.cpp
+- [[dot-shown()]] - code - src/step/part21.cpp
+- [[dot-skip_comment()]] - code - src/step/part21.cpp
+- [[dot-skip_space()]] - code - src/step/part21.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +47,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 72 edges to [[_COMMUNITY_Community 111]]
+- 29 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Exchange-File Records]]
+- 3 edges to [[_COMMUNITY_Community 216]]
 
 ## Top bridge nodes
-- [[visit()]] - degree 7, connects to 3 communities
-- [[measure()]] - degree 4, connects to 3 communities
-- [[Treatment]] - degree 8, connects to 2 communities
-- [[importer.cpp]] - degree 4, connects to 2 communities
+- [[dot-lenient()]] - degree 8, connects to 4 communities
+- [[dot-fail()]] - degree 12, connects to 3 communities
+- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
+- [[dot-shown()]] - degree 10, connects to 3 communities
+- [[dot-fail_expected()]] - degree 8, connects to 3 communities

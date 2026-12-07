@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 23
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -25,7 +25,7 @@ Where its members come from:
 - [[dot-ellipse()]] - code - tools/gen_step_fixtures.py
 - [[dot-f()]] - code - tools/gen_step_fixtures.py
 - [[dot-hyperbola()]] - code - tools/gen_step_fixtures.py
-- [[dot-line()]] - code - tools/gen_step_fixtures.py
+- [[dot-line()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-parabola()]] - code - tools/gen_step_fixtures.py
 - [[dot-plane()]] - code - tools/gen_step_fixtures.py
 - [[dot-seg()]] - code - tools/gen_step_fixtures.py
@@ -56,6 +56,7 @@ Where its members come from:
 - [[neg()]] - code - tools/gen_step_fixtures.py
 - [[point()]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
+- [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_geo()]] - code - tools/gen_step_fixtures.py
@@ -71,15 +72,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 67 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 48 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 22 edges to [[_COMMUNITY_Expected Geometry Data]]
 - 20 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
 - 2 edges to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 192]]
 
 ## Top bridge nodes
 - [[Solid_2]] - degree 38, connects to 3 communities
-- [[box_solid()]] - degree 11, connects to 3 communities
-- [[dot-e()]] - degree 20, connects to 2 communities
-- [[cut_cone_solid()]] - degree 17, connects to 2 communities
-- [[torus_piece_solid()]] - degree 17, connects to 2 communities
+- [[cut_cone_solid()]] - degree 17, connects to 3 communities
+- [[torus_piece_solid()]] - degree 17, connects to 3 communities
+- [[cross_hole_solid()]] - degree 16, connects to 3 communities
+- [[neg()]] - degree 16, connects to 3 communities

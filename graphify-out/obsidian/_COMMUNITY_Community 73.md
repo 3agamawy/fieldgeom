@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 22
 ---
 
 # Community 73
 
-**Members:** 18 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
 - [[Leaf_4]] - code - include/fieldgeom/compile/program.h
+- [[LeafSample]] - code - include/fieldgeom/compile/program.h
 - [[Max_2]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
 - [[Min_2]] - code - include/fieldgeom/compile/program.h
@@ -25,13 +26,16 @@ Where its members come from:
 - [[Op]] - code - include/fieldgeom/compile/program.h
 - [[a_5]] - code - include/fieldgeom/compile/program.h
 - [[b_4]] - code - include/fieldgeom/compile/program.h
-- [[c_6]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
+- [[c_4]] - code - include/fieldgeom/compile/program.h
+- [[closest_4]] - code - include/fieldgeom/compile/program.h
+- [[face_24]] - code - include/fieldgeom/compile/program.h
+- [[gradient_4]] - code - include/fieldgeom/compile/program.h
+- [[has_closest_2]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[op_1]] - code - include/fieldgeom/compile/program.h
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_60]] - code
-- [[uint32_t_42]] - code
-- [[vector_68]] - code
+- [[uint32_t_45]] - code
+- [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
+- [[value_10]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,17 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 2 edges to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 229]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
+- [[LeafSample]] - degree 14, connects to 6 communities
+- [[Op]] - degree 11, connects to 3 communities
 - [[Instr]] - degree 9, connects to 3 communities
-- [[codes()_1]] - degree 5, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
-- [[Op]] - degree 11, connects to 2 communities
-- [[uint32_t_42]] - degree 3, connects to 2 communities
+- [[uint32_t_45]] - degree 3, connects to 1 community

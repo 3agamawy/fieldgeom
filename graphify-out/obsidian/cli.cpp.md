@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 110"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_82
 ---
 
 # cli.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 340 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 346 lines
 
 Recent commits:
 
+- 2026-12-07 · `8a876e34` · fg fingerprint
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
@@ -26,7 +27,7 @@ Recent commits:
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (340 lines)
+> [!abstract]- Full source (346 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -43,6 +44,7 @@ Recent commits:
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/io/report.h"
 > #include "fieldgeom/version.h"
+> #include "fingerprint.h"
 > #include "probe.h"
 > #include "view.h"
 >
@@ -61,6 +63,10 @@ Recent commits:
 >     "                  [--json]\n"
 >     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
 >     "                                    which surfaces belong to none\n"
+>     "  fg fingerprint <file>...          a code for every solid of a STEP file that stays the\n"
+>     "                                    same when it is moved or turned, and changes with it\n"
+>     "                 [--equation]       also the equation of its field\n"
+>     "                 [--check]          and whether both hold\n"
 >     "  fg version\n"
 >     "view, probe and features take a STEP file or a shape file (the engine's own JSON); inspect\n"
 >     "takes STEP. probe and features also take --set <name>=<value>: a parameter of a shape file\n"
@@ -363,6 +369,7 @@ Recent commits:
 >   if (args[0] == "view") return view(args, out, err);
 >   if (args[0] == "probe") return probe(args, out, err);
 >   if (args[0] == "features") return features(args, out, err);
+>   if (args[0] == "fingerprint") return fingerprint(args, out, err);
 >   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
 >   return 1;
 > }
@@ -379,6 +386,7 @@ Recent commits:
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[features.h]] - `imports` [EXTRACTED]
+- [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[html_text()]] - `contains` [EXTRACTED]
@@ -395,4 +403,4 @@ Recent commits:
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_82

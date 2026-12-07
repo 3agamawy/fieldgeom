@@ -20,10 +20,10 @@ Where its members come from:
 - [[count_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[first]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_9]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_15]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_11]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_16]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[r]] - code - include/fieldgeom/brep/brick_parts.h
 - [[s1]] - code - include/fieldgeom/brep/brick_parts.h

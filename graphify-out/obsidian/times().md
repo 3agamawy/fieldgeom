@@ -32,7 +32,7 @@ FG_HD P<R> times(R s, const P<R>& a) {
 - [[across()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[curve()_1]] - `calls` [EXTRACTED]
+- [[curve()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[feet_of()]] - `calls` [EXTRACTED]
 - [[foot()]] - `calls` [EXTRACTED]

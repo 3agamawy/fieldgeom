@@ -1,11 +1,11 @@
 ---
 type: community
-members: 55
+members: 53
 ---
 
 # Community 22
 
-**Members:** 55 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_leaf()]] - code - src/mesh/elements.h
 - [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
 - [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
 - [[dot-foot()]] - code - src/prim/primitive.cpp
 - [[dot-mid()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-mid()_1]] - code - include/fieldgeom/core/interval.h
 - [[dot-rad()]] - code - include/fieldgeom/core/interval.h
-- [[ElementsElements()]] - code - src/mesh/elements.cpp
 - [[Foot_1]] - code - src/prim/primitive.cpp
 - [[IVec3]] - code - include/fieldgeom/core/ivec.h
 - [[Nearest_1]] - code - src/prim/primitive.cpp
-- [[Params_1]] - code - include/fieldgeom/prim/primitive.h
-- [[Sample_8]] - code
-- [[Shape_11]] - code
+- [[Params_3]] - code - include/fieldgeom/prim/primitive.h
+- [[Sample_7]] - code
+- [[Shape_13]] - code
 - [[any_]] - code - src/prim/primitive.cpp
 - [[bounds()]] - code - src/prim/primitive.cpp
 - [[box_foot()]] - code - src/prim/primitive.cpp
 - [[capsule_foot()]] - code - src/prim/primitive.cpp
-- [[check()_2]] - code - src/prim/primitive.cpp
+- [[check()_3]] - code - src/prim/primitive.cpp
 - [[clamp()]] - code - include/fieldgeom/core/ivec.h
 - [[cone_foot()]] - code - src/prim/primitive.cpp
 - [[cross()_2]] - code - include/fieldgeom/core/ivec.h
 - [[cylinder_foot()]] - code - src/prim/primitive.cpp
 - [[direction()]] - code - include/fieldgeom/core/ivec.h
+- [[dot()_2]] - code - include/fieldgeom/core/ivec.h
 - [[eval()]] - code - src/prim/primitive.cpp
 - [[face_14]] - code - src/prim/primitive.cpp
 - [[face_count()_1]] - code - src/prim/primitive.cpp
@@ -52,6 +51,7 @@ Where its members come from:
 - [[normal_3]] - code - src/prim/primitive.cpp
 - [[number()_2]] - code - src/prim/primitive.cpp
 - [[offer_cap()]] - code - src/prim/primitive.cpp
+- [[operator+()_2]] - code - include/fieldgeom/core/ivec.h
 - [[param_count()]] - code - src/prim/primitive.cpp
 - [[plane_foot()]] - code - src/prim/primitive.cpp
 - [[point_6]] - code - src/prim/primitive.cpp
@@ -60,15 +60,13 @@ Where its members come from:
 - [[rho_of()]] - code - src/prim/primitive.cpp
 - [[size_error()]] - code - src/prim/primitive.cpp
 - [[sphere_foot()]] - code - src/prim/primitive.cpp
-- [[sqr_norm()]] - code - include/fieldgeom/core/ivec.h
-- [[string_34]] - code
+- [[string_39]] - code
 - [[string_view_17]] - code
 - [[torus_foot()]] - code - src/prim/primitive.cpp
-- [[uint32_t_25]] - code
-- [[uint32_t_26]] - code
-- [[x_12]] - code - include/fieldgeom/core/ivec.h
-- [[y_10]] - code - include/fieldgeom/core/ivec.h
-- [[z_10]] - code - include/fieldgeom/core/ivec.h
+- [[uint32_t_31]] - code
+- [[x_11]] - code - include/fieldgeom/core/ivec.h
+- [[y_8]] - code - include/fieldgeom/core/ivec.h
+- [[z_9]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,41 +76,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 24 edges to [[_COMMUNITY_Community 25]]
-- 15 edges to [[_COMMUNITY_Community 27]]
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 33 edges to [[_COMMUNITY_Brief, Phases and Plan]]
+- 22 edges to [[_COMMUNITY_Community 232]]
+- 17 edges to [[_COMMUNITY_Community 108]]
+- 12 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 145]]
+- 8 edges to [[_COMMUNITY_Community 91]]
+- 7 edges to [[_COMMUNITY_Community 132]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 103]]
 - 2 edges to [[_COMMUNITY_Community 89]]
 - 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 176]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 221]]
 - 1 edge to [[_COMMUNITY_Community 177]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 229]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 182]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[IVec3]] - degree 93, connects to 16 communities
+- [[IVec3]] - degree 93, connects to 20 communities
 - [[dot-mid()]] - degree 21, connects to 9 communities
-- [[Params_1]] - degree 20, connects to 7 communities
-- [[direction()]] - degree 19, connects to 5 communities
-- [[primitive.cpp]] - degree 30, connects to 4 communities
+- [[Params_3]] - degree 20, connects to 8 communities
+- [[direction()]] - degree 19, connects to 6 communities
+- [[dot-mid()_1]] - degree 17, connects to 6 communities

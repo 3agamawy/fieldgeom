@@ -19,7 +19,7 @@ Where its members come from:
 - [[lower]] - code - include/fieldgeom/brep/brick_tree.h
 - [[lowest_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[ok]] - code - include/fieldgeom/brep/brick_tree.h
-- [[own]] - code - include/fieldgeom/brep/brick_tree.h
+- [[own_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[q]] - code - include/fieldgeom/brep/brick_tree.h
 - [[told]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h

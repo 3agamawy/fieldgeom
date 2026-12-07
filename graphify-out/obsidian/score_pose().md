@@ -98,15 +98,15 @@ FG_HD PoseScore score_pose(const View& view, const Ball* body, std::uint32_t bal
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [INFERRED]
 - [[lookup()]] - `calls` [INFERRED]
-- [[score()_1]] - `calls` [INFERRED]
+- [[score()]] - `calls` [INFERRED]
 - [[score_poses()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_86

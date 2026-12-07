@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 137"
+community: "Community 156"
 location: "L286"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_156
 ---
 
 # P2 criterion 33, real files: 0 sign disagreements, every fully certified file still is, no face left out only because of an edge of these kinds
@@ -27,4 +27,4 @@ Open in VS Code: [docs/specs/P2.md:286](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - `references` [EXTRACTED]
 - [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_137
+#graphify/concept #graphify/EXTRACTED #community/Community_156

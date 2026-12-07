@@ -32,6 +32,6 @@ struct Case {
 - [[random_case()]] - `references` [EXTRACTED]
 - [[span_20]] - `defines` [EXTRACTED]
 - [[st_2]] - `defines` [EXTRACTED]
-- [[t0_4]] - `defines` [EXTRACTED]
+- [[t0_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

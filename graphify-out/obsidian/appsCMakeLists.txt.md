@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "Community 133"
+community: "Community 82"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_82
 ---
 
 # apps/CMakeLists.txt
@@ -17,6 +17,7 @@ File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeL
 
 Recent commits:
 
+- 2026-12-07 · `8a876e34` · fg fingerprint
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
@@ -45,7 +46,7 @@ Opening comment:
 >   COMMENT "Embedding the page of fg view"
 >   VERBATIM)
 >
-> add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/model.cpp fg/probe.cpp fg/view.cpp
+> add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/view.cpp
 >                           fg/view_slices.cpp ${FG_VIEW_INC})
 > target_include_directories(
 >   fg_cli
@@ -66,4 +67,4 @@ Opening comment:
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_133
+#graphify/document #graphify/EXTRACTED #community/Community_82

@@ -46,7 +46,7 @@ FG_HD bool beaten(const PartsT<R>& parts, const UseT<R>& u, const P<R>& c, R X) 
 - [[PartsT]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[curve()_1]] - `calls` [EXTRACTED]
+- [[curve()]] - `calls` [EXTRACTED]
 - [[dot()]] - `calls` [EXTRACTED]
 - [[span()]] - `calls` [EXTRACTED]
 

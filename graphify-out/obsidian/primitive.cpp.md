@@ -442,7 +442,7 @@ Opening comment:
 - [[bounds()]] - `contains` [EXTRACTED]
 - [[box_foot()]] - `contains` [EXTRACTED]
 - [[capsule_foot()]] - `contains` [EXTRACTED]
-- [[check()_2]] - `contains` [EXTRACTED]
+- [[check()_3]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_foot()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]

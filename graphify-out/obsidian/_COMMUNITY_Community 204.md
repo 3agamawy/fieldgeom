@@ -18,13 +18,13 @@ Where its members come from:
 - [[Scratch_2]] - code - src/brep/check.cpp
 - [[first_face]] - code - src/brep/check.cpp
 - [[forward]] - code - src/brep/check.cpp
-- [[parent_1]] - code - src/brep/check.cpp
+- [[parent]] - code - src/brep/check.cpp
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_23]] - code
-- [[uint8_t_4]] - code
+- [[uint32_t_29]] - code
+- [[uint8_t_6]] - code
 - [[uses_2]] - code - src/brep/check.cpp
-- [[vector_37]] - code
+- [[vector_41]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)

@@ -25,7 +25,7 @@ std::string text_of(const fg::feature::Status& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Status_5]] - `references` [EXTRACTED]
+- [[Status_4]] - `references` [EXTRACTED]
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]

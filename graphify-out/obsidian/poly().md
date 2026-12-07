@@ -30,6 +30,6 @@ double poly(const std::vector<double>& c, double x) {
 ## Connections
 - [[TEST()_12]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

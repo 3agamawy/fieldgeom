@@ -31,13 +31,13 @@ struct Cell {
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[count_4]] - `defines` [EXTRACTED]
-- [[error_1]] - `defines` [EXTRACTED]
+- [[error]] - `defines` [EXTRACTED]
 - [[evaluate()_2]] - `references` [EXTRACTED]
 - [[first_3]] - `defines` [EXTRACTED]
 - [[side_2]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[x_7]] - `defines` [EXTRACTED]
-- [[y_5]] - `defines` [EXTRACTED]
-- [[z_6]] - `defines` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[x_8]] - `defines` [EXTRACTED]
+- [[y_6]] - `defines` [EXTRACTED]
+- [[z_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_170

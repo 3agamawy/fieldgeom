@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 196"
-location: "L143"
+community: "Community 18"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_18
 ---
 
 # count
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:143)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:24)
 
 ```cpp
-  u32 split, words, count, side;
+  double number = 0.0;           // Number
+  bool is_count = false;         // Number: written as plain digits that fit 64 bits, as an id is
+  std::uint64_t count = 0;       // the digits, when is_count
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fate]] - `defines` [EXTRACTED]
+- [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_18

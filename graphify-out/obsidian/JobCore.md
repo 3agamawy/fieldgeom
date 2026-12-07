@@ -89,9 +89,9 @@ struct Job::Core : JobContext {
 
 ## Connections
 - [[dot-cancelled()_4]] - `method` [EXTRACTED]
-- [[dot-fail()_4]] - `method` [EXTRACTED]
+- [[dot-fail()_5]] - `method` [EXTRACTED]
 - [[dot-finish()_2]] - `method` [EXTRACTED]
-- [[dot-read()_2]] - `method` [EXTRACTED]
+- [[dot-read()_3]] - `method` [EXTRACTED]
 - [[dot-report()_4]] - `method` [EXTRACTED]
 - [[dot-start()]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
@@ -103,7 +103,7 @@ struct Job::Core : JobContext {
 - [[mutex_1]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[string_67]] - `references` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 - [[thread_1]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 

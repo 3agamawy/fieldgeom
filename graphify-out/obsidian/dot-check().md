@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
+community: "Community 28"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # .check()
@@ -28,16 +28,16 @@ tags:
 ## Connections
 - [[dot-copy()_3]] - `calls` [EXTRACTED]
 - [[dot-evaluate()_2]] - `calls` [INFERRED]
-- [[dot-fail()_5]] - `calls` [EXTRACTED]
+- [[dot-fail()_6]] - `calls` [EXTRACTED]
 - [[dot-grow()_2]] - `calls` [INFERRED]
 - [[dot-make()]] - `calls` [INFERRED]
 - [[dot-operator=()_4]] - `calls` [EXTRACTED]
-- [[dot-put()_2]] - `calls` [EXTRACTED]
+- [[dot-put()_3]] - `calls` [EXTRACTED]
 - [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [INFERRED]
-- [[dot-take()_2]] - `calls` [EXTRACTED]
+- [[dot-take()_3]] - `calls` [EXTRACTED]
 - [[dot-use()_1]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
 - [[cudaError_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28

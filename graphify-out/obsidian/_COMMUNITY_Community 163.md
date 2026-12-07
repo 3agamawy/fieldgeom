@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 17
 ---
 
 # Community 163
 
-**Members:** 8 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_1]] - code - tests/report_test.cpp
-- [[Transform_2]] - code - include/fieldgeom/core/vec.h
-- [[max]] - code - tests/report_test.cpp
-- [[min]] - code - tests/report_test.cpp
-- [[placed_2]] - code - tests/report_test.cpp
-- [[uint32_t_14]] - code
-- [[uint64_t_13]] - code
-- [[walk()]] - code - tests/report_test.cpp
+- [[ADamagedTextDoesNoHarm]] - code
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - code
+- [[AMovedOrTurnedPartKeepsIt]] - code
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - code
+- [[APartThatIsNotAllThereSaysSo]] - code
+- [[DifferentPartsHaveDifferentOnes]] - code
+- [[EveryNumberOfThePartCounts]] - code
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
+- [[Model_8]] - code
+- [[TEST()_9]] - code - tests/fingerprint_test.cpp
+- [[TheEquationGivesTheDistancesOfTheEngine]] - code
+- [[TheWayOfWritingDoesNotMatter]] - code
+- [[code_of()]] - code - tests/fingerprint_test.cpp
+- [[mirrored()]] - code - tests/fingerprint_test.cpp
+- [[model_of()]] - code - tests/fingerprint_test.cpp
+- [[stretched()]] - code - tests/fingerprint_test.cpp
+- [[string_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +40,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[walk()]] - degree 8, connects to 3 communities
-- [[Box_1]] - degree 7, connects to 2 communities
-- [[Transform_2]] - degree 4, connects to 2 communities
+- [[TEST()_9]] - degree 22, connects to 8 communities
+- [[model_of()]] - degree 6, connects to 2 communities
+- [[stretched()]] - degree 4, connects to 2 communities
+- [[code_of()]] - degree 4, connects to 1 community
+- [[mirrored()]] - degree 3, connects to 1 community

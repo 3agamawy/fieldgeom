@@ -66,7 +66,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Face_23]] - `references` [EXTRACTED]
+- [[Face_26]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cross()_3]] - `calls` [INFERRED]
@@ -74,6 +74,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/
 - [[norm()_4]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_78]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

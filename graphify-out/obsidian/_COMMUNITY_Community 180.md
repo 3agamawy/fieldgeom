@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_1]] - code - src/brep/trim.cpp
+- [[Arc_2]] - code - src/brep/trim.cpp
 - [[Kind]] - code - src/brep/trim.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 232]]
 
 ## Top bridge nodes
 - [[Kind]] - degree 6, connects to 1 community

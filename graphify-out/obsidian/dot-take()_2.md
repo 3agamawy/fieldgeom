@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 190"
-location: "L136"
+community: "Community 28"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_28
 ---
 
 # .take()
@@ -14,41 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:136)
+`fg::gpu::OnCard::Array::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:78)
 
 ```text
-  // Taking memory from the card is slow, so small pieces are kept for the next one who asks.
-  // `bytes`: what is wanted, and then what was given. `least`: what will do.
-  void* take(std::size_t& bytes, std::size_t least) {
-    if (!ok()) {
-      return nullptr;
+    void take(std::size_t want, std::size_t need) {
+      std::size_t bytes = want * sizeof(T);
+      data_ = static_cast<T*>(run_->take(bytes, need * sizeof(T)));
+      room_ = data_ == nullptr ? 0 : bytes / sizeof(T);
     }
-    bytes = rounded(bytes);
-    const auto kept = kept_.find(bytes);
-    if (kept != kept_.end()) {
-      void* p = kept->second;
-      kept_.erase(kept);
-      return p;
-    }
-    void* p = nullptr;
-    if (cudaMalloc(&p, bytes) == cudaSuccess) {
-      return p;
-    }
-    empty();
-    bytes = rounded(least);
-    check(cudaMalloc(&p, bytes));
-    return ok() ? p : nullptr;
-  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-empty()]] - `calls` [EXTRACTED]
-- [[dot-ok()_1]] - `calls` [EXTRACTED]
-- [[dot-rounded()]] - `calls` [EXTRACTED]
-- [[dot-take()_1]] - `calls` [INFERRED]
-- [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
+- [[dot-grow()_2]] - `calls` [EXTRACTED]
+- [[dot-resize()_1]] - `calls` [EXTRACTED]
+- [[dot-take()_3]] - `calls` [INFERRED]
+- [[Array]] - `method` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_28
