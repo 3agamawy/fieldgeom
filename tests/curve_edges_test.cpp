@@ -458,6 +458,52 @@ bool has(const std::string& text, const std::string& part) {
   return text.find(part) != std::string::npos;
 }
 
+// The planes through the middle of a model, along its axes, pass through the joints between the
+// pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the
+// plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such
+// a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found
+// after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
+TEST(CurveEdges, AJointOnAPathsPlaneIsCountedOnce) {
+  const int n = full_tier() ? 120 : 40;
+  for (const auto& made : cases()) {
+    const Case& c = *made;
+    const Box3& b = c.box;
+    const Vec3 mid = 0.5 * (b.lo + b.hi);
+    const Vec3 size = b.hi - b.lo;
+    // A bound well clear of what the file's own gaps allow is a path that could not decide.
+    const double allowed = 4.0 * c.tolerance + 1e-9;
+    int wide = 0;
+    double widest = 0.0;
+    for (int axis = 0; axis < 3; ++axis) {
+      for (int i = 0; i < n; ++i) {
+        for (int j = 0; j < n; ++j) {
+          // A little beyond the box on every side, so the outside is asked too.
+          const double u = -0.6 + 1.2 * (i + 0.5) / n;
+          const double v = -0.6 + 1.2 * (j + 0.5) / n;
+          Vec3 p = mid;
+          if (axis == 0) {
+            p = Vec3{mid.x, mid.y + u * size.y, mid.z + v * size.z};
+          } else if (axis == 1) {
+            p = Vec3{mid.x + u * size.x, mid.y, mid.z + v * size.z};
+          } else {
+            p = Vec3{mid.x + u * size.x, mid.y + v * size.y, mid.z};
+          }
+          const FaceSetSample s = c.set->eval(p);
+          if (!(s.lower_ok && s.upper_ok)) {
+            continue;
+          }
+          const double w = half_width(s.value);
+          widest = std::max(widest, w);
+          if (w > allowed && ++wide <= 3) {
+            ADD_FAILURE() << "a bound of " << w << " mm" << at(c, p);
+          }
+        }
+      }
+    }
+    EXPECT_EQ(wide, 0) << c.name << ", widest " << widest << " mm";
+  }
+}
+
 TEST(CurveEdges, ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy) {
   // The ball whose upper circle is a B-spline curve, written in four ways that cannot be
   // evaluated. The reader names what is wrong, and the two faces that use the circle are kept

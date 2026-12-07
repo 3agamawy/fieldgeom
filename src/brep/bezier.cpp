@@ -820,7 +820,7 @@ void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<
     }
     isolate(height, n, zeros);
     for (const Zero& z : zeros) {
-      out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple});
+      out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple, index});
     }
   }
 }

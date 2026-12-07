@@ -78,6 +78,7 @@ struct Crossing {
   // Exactly one crossing lies there, strictly inside a piece, and the curve passes through the
   // plane. Otherwise the place may hold any number of crossings, or none.
   bool certain = false;
+  std::uint32_t piece = 0;  // the piece it was found on
 };
 // Where the stretch meets the plane through `a` with normal `m`: places that together contain
 // every point of the stretch that lies in the plane.
