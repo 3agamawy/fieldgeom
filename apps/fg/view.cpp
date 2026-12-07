@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <vector>
 
+#include "fieldgeom/brep/fingerprint.h"
 #include "fieldgeom/brep/tessellate.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/core/vec.h"
@@ -58,6 +59,17 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
     const brep::Model& m = part.model;
     j.begin_object();
     j.key("name").text(part.name);
+    j.key("fingerprints").begin_array();  // one per solid
+    for (std::uint32_t s = 0; s < m.solids.size(); ++s) {
+      const brep::Fingerprint print = brep::fingerprint(m, s);
+      j.begin_object(true);
+      j.key("code").text(print.code);
+      j.key("complete").flag(print.complete);
+      j.key("missing").text(print.missing);
+      j.key("equation").text(print.equation);
+      j.end_object();
+    }
+    j.end_array();
     j.key("faces").begin_array();
     for (const brep::Face& f : m.faces) {
       const brep::SurfaceKind kind = f.surface < m.surfaces.size() ? m.surfaces[f.surface].kind

@@ -13,6 +13,7 @@
 
 #include "cli.h"
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/brep/fingerprint.h"
 #include "fieldgeom/core/json.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/query/query.h"
@@ -764,6 +765,19 @@ TEST(View, ThePageHoldsTheReportAndTheEdges) {
   // Offline: the page loads nothing.
   for (const char* loads : {"http://", "https://", " src=", "@import", "url("}) {
     EXPECT_EQ(page.find(loads), std::string::npos) << loads;
+  }
+}
+
+TEST(View, ThePageHoldsTheFingerprintOfEverySolid) {
+  for (const char* file : {"box.stp", "box_missing_face.stp"}) {
+    const fg::io::ImportResult r =
+        fg::step::read(read_file(data(file)), file, fg::null_job_context());
+    ASSERT_EQ(r.parts.size(), 1u);
+    const fg::brep::Fingerprint print = fg::brep::fingerprint(r.parts[0].model, 0);
+    fg::cli::ViewStats stats;
+    const std::string page = fg::cli::view_page(r, fg::io::measure(r), stats);
+    EXPECT_EQ(count(page, "{\"code\": \"" + print.code + "\""), 1u) << file;
+    EXPECT_EQ(print.complete, std::string(file) == "box.stp");
   }
 }
 

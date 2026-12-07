@@ -34,6 +34,11 @@
   td.long { overflow-wrap: anywhere; }
   .mono { font-family: Consolas, "Cascadia Mono", monospace; font-size: 12px; }
   details { margin: 4px 0; } summary { cursor: pointer; color: var(--accent); }
+  .print { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+  .print .mono { user-select: all; font-size: 11.5px; overflow-wrap: anywhere; }
+  .print button { padding: 1px 8px; font-size: 12px; }
+  pre { margin: 6px 0; padding: 8px; max-height: 320px; overflow: auto; background: #14171c;
+        border: 1px solid var(--line); border-radius: 4px; }
   .item { padding: 4px 0; border-bottom: 1px solid var(--line); }
   .link { color: var(--accent); cursor: pointer; text-decoration: underline; }
   #bar { position: absolute; left: 12px; top: 12px; right: 12px; display: flex; flex-wrap: wrap;
@@ -1152,6 +1157,41 @@ function fieldSection(side) {
     if (!isShape) side.appendChild(el('p', 'Every solid is evaluated exactly.', 'good'));
   }
 }
+function copyButton(from) {
+  const b = el('button', 'Copy');
+  b.onclick = () => {
+    const range = document.createRange();
+    range.selectNodeContents(from);
+    getSelection().removeAllRanges();
+    getSelection().addRange(range);
+    b.textContent = document.execCommand('copy') ? 'Copied' : 'Press Ctrl+C';
+    setTimeout(() => { b.textContent = 'Copy'; }, 1500);
+  };
+  return b;
+}
+// The fingerprint of every solid: its code, and the equation of its field.
+function fingerprintSection(head) {
+  section(head, 'Fingerprint');
+  if (isShape) { head.appendChild(el('p', 'A shape file has none yet, only a STEP file.', 'dim')); return; }
+  const prints = [];
+  model.parts.forEach((p, i) => p.fingerprints.forEach((f, k) => prints.push(
+      { f, name: 'Part ' + (i + 1) + (p.name ? ' "' + p.name + '"' : '') + (p.fingerprints.length > 1 ? ', solid ' + (k + 1) : '') })));
+  document.body.dataset.fgFingerprints = prints.length;
+  if (prints.length === 0) { head.appendChild(el('p', 'None: the file has no solid.', 'dim')); return; }
+  const box = prints.length > 2 ? fold(head, plural(prints.length, 'solid', 'solids') + ', one fingerprint each', false) : head;
+  prints.forEach(({ f, name }) => {
+    if (prints.length > 1) box.appendChild(el('div', name, 'dim'));
+    const line = el('div', null, 'print'), code = el('span', f.code, 'mono');
+    line.appendChild(code);
+    line.appendChild(copyButton(code));
+    box.appendChild(line);
+    if (!f.complete) box.appendChild(el('p', 'Incomplete: ' + f.missing + '. The code does not stand for the whole part.', 'warn'));
+    const more = fold(box, 'The equation of its field', false), text = el('pre', f.equation, 'mono');
+    more.appendChild(copyButton(text));
+    more.appendChild(text);
+  });
+  head.appendChild(el('p', 'Stays the same when the part is moved or turned, and changes when the part does.', 'dim'));
+}
 function surfaceSection(side) {
   if (!sliceData.surface) return;
   section(side, 'Shaded surface');
@@ -1188,6 +1228,7 @@ function buildReport() {
                : ['Read without errors or warnings', 'good'];
   head.appendChild(el('p', status[0], status[1]));
   if (!f.complete) head.appendChild(el('p', 'The file is not complete: its end was not reached in good order.', 'bad'));
+  fingerprintSection(head);
   surfaceSection(side);
   if (isShape) {  // the rest is about STEP
     fieldSection(side);
