@@ -180,7 +180,146 @@ int why_unsure(const brick::View& view, const Vec3& at) {
   return why;
 }
 
+// Simulations: each run is a finishing pass over the part with a ball-nosed tool, seen from another
+// side. At each place of a raster the tool comes down along its axis until it touches. The score
+// tells whether the shank or the holder hits the part.
+struct Runs {
+  std::vector<brick::Ball> body;
+  std::vector<brick::Pose> poses;
+  std::vector<brick::Score> scores;
+};
+Runs make_runs(const fg::brep::Bricks& bricks, std::size_t runs, std::size_t raster,
+               unsigned threads) {
+  Runs out;
+  const fg::Box3 box = bricks.set->info().bounds;
+  const double size = norm(box.hi - box.lo);
+  const Vec3 mid = 0.5 * (box.lo + box.hi);
+  // A 6 mm tool for a part of 100 mm, 7.5 diameters out of a holder 4 times as thick.
+  const double r = 0.03 * size;
+  const auto add = [&](double up, double radius) {
+    out.body.push_back({0.0F, 0.0F, static_cast<float>(up), static_cast<float>(radius)});
+  };
+  for (int i = 0; i < 24; ++i) {
+    add(r * (1.0 + 0.6 * i), r);
+  }
+  for (int i = 0; i < 8; ++i) {
+    add(r * (19.0 + 2.5 * i), 4.0 * r);
+  }
+  out.scores.resize(runs);
+  out.poses.resize(runs * raster * raster);
+  const brick::View view = bricks.view();
+  timed(threads, runs, [&](std::size_t k) {
+    // The sides are spread evenly over the upper half of a sphere.
+    const double up = 1.0 - (static_cast<double>(k) + 0.5) / static_cast<double>(runs);
+    const double turn = 2.399963229728653 * static_cast<double>(k);
+    const double flat = std::sqrt(1.0 - up * up);
+    const Vec3 axis{flat * std::cos(turn), flat * std::sin(turn), up};
+    // The turn that takes z to the axis.
+    const double q[4] = {1.0 + axis.z, -axis.y, axis.x, 0.0};
+    const Vec3 side =
+        cross(axis, std::fabs(axis.x) < 0.7 ? Vec3{1.0, 0.0, 0.0} : Vec3{0.0, 1.0, 0.0});
+    const Vec3 a = (1.0 / norm(side)) * side;
+    const Vec3 b = cross(axis, a);
+    for (std::size_t i = 0; i < raster * raster; ++i) {
+      const double u = (static_cast<double>(i / raster) + 0.5) / static_cast<double>(raster) - 0.5;
+      const double v = (static_cast<double>(i % raster) + 0.5) / static_cast<double>(raster) - 0.5;
+      Vec3 p = mid + (0.7 * size * u) * a + (0.7 * size * v) * b + (0.6 * size) * axis;
+      double down = 0.0;
+      for (int hop = 0; hop < 64 && down < 1.2 * size; ++hop) {
+        const brick::Answer at = brick::lookup(view, p.x, p.y, p.z);
+        double far = static_cast<double>(at.value) - r;
+        if (at.state != brick::kCertified) {
+          far = std::max(far, 0.01 * size);
+        }
+        if (far < 1e-3) {
+          break;
+        }
+        p = p - far * axis;
+        down += far;
+      }
+      p = p - r * axis;  // the body starts at the tip
+      out.poses[k * raster * raster + i] = {
+          p.x,
+          p.y,
+          p.z,
+          {static_cast<float>(q[0]), static_cast<float>(q[1]), static_cast<float>(q[2]), 0.0F},
+          static_cast<std::uint32_t>(k),
+          0};
+    }
+  });
+  return out;
+}
+
+bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions options,
+              std::size_t runs, std::size_t raster, unsigned threads) {
+  constexpr float kTolerance = 0.01F;
+  options.margin = fg::brep::motion_options().margin;
+  options.far_error = fg::brep::motion_options().far_error;
+  const Clock::time_point start = Clock::now();
+  const auto bricks = build_bricks(set, options);
+  const double build = since(start);
+  if (bricks == nullptr) {
+    return true;
+  }
+  Runs r = make_runs(*bricks, runs, raster, threads);
+  const double balls = static_cast<double>(r.body.size() * r.poses.size());
+  std::printf(
+      "  %zu simulations of %zu tool places, %zu balls: %.0f million distances. %.1f MB of "
+      "bricks, built in %.2f s\n",
+      runs, raster * raster, r.body.size(), balls / 1e6, bricks->bytes() / 1048576.0, build);
+  std::vector<brick::Open> open;
+  std::size_t asked = 0;
+  const double here = timed(1, 1, [&](std::size_t) {
+    score(*bricks, r.body, r.poses, kTolerance, r.scores, open, threads);
+    asked = settle(*set, r.body, r.poses, kTolerance, r.scores, open, threads);
+  });
+  std::printf("    processor, %u threads  %9.1f simulations/s  %8.1f million distances/s\n",
+              threads, static_cast<double>(runs) / here, balls / here / 1e6);
+  std::vector<std::unique_ptr<fg::gpu::BrickEngine>> cards;
+  std::vector<fg::gpu::BrickEngine*> all;
+  std::string why;
+  for (int device = 0; device < fg::gpu::devices(); ++device) {
+    cards.push_back(fg::gpu::BrickEngine::create(*bricks, why, device));
+    if (cards.back() == nullptr) {
+      std::printf("    card %d: %s\n", device, why.c_str());
+      return false;
+    }
+    all.push_back(cards.back().get());
+  }
+  if (all.empty()) {
+    return true;
+  }
+  std::vector<brick::Score> there(runs);
+  fg::gpu::ScoreReport report;
+  for (int round = 0; round < 2; ++round) {  // the first one also makes room on the card
+    if (!fg::gpu::score(all, *set, r.body, r.poses, kTolerance, there, threads, report, why)) {
+      std::printf("    failed: %s\n", why.c_str());
+      return false;
+    }
+  }
+  std::size_t different = 0;
+  std::size_t hit = 0;
+  std::size_t wide = 0;
+  for (std::size_t i = 0; i < runs; ++i) {
+    different += std::memcmp(&r.scores[i], &there[i], sizeof(brick::Score)) != 0 ? 1 : 0;
+    hit += there[i].gouging != 0 ? 1 : 0;
+    wide += there[i].at_least < there[i].clearance - 2e-3F ? 1 : 0;
+  }
+  std::printf(
+      "    %zu card(s)              %9.1f simulations/s  %8.1f million distances/s  %.1fx, "
+      "different scores %zu\n",
+      all.size(), static_cast<double>(runs) / report.seconds, balls / report.seconds / 1e6,
+      here / report.seconds, different);
+  std::printf(
+      "    of %.3f s, %.3f s asking the reference: %zu of %zu open poses (processor: %zu). "
+      "%zu simulations hit the part, %zu have a wide answer\n",
+      report.seconds, report.settling, report.asked, report.open, asked, hit, wide);
+  return different == 0;
+}
+
 struct Settings {
+  std::size_t runs = 0;  // more than none: only simulations
+  std::size_t raster = 32;
   std::size_t points = 16'000'000;
   std::size_t check = 1'000'000;
   bool only_build = false;
@@ -207,6 +346,9 @@ bool run(const std::string& file, const Settings& settings) {
 
   fg::brep::BrickOptions options = settings.bricks;
   options.threads = threads;
+  if (settings.runs != 0) {
+    return simulate(set, options, settings.runs, settings.raster, threads);
+  }
   const Clock::time_point first = Clock::now();
   const auto tables = brick_tables(*set, options);
   const double filling = since(first);
@@ -354,7 +496,11 @@ bool run(const std::string& file, const Settings& settings) {
         return;
       }
       const FaceSetSample s = set->eval(made[i]);
-      const bool knows = s.lower_ok && s.upper_ok;
+      // Beside a face that is not evaluated and is just as near, the distance is known all the
+      // same.
+      const bool knows =
+          (s.lower_ok && s.upper_ok) || (a.state == brick::kCertified &&
+                                         set->unevaluated(made[i]) >= std::fabs(a.value) - a.bound);
       if (a.state == brick::kUnknown || !knows) {
         wrong[k] = (a.state == brick::kUnknown) == knows ? 1 : 0;
         return;
@@ -462,7 +608,11 @@ int main(int argc, char** argv) {
   for (int i = 1; i < argc; ++i) {
     const std::string arg = argv[i];
     const auto number = [&] { return i + 1 < argc ? std::strtoull(argv[++i], nullptr, 10) : 0ULL; };
-    if (arg == "--points") {
+    if (arg == "--runs") {
+      settings.runs = number();
+    } else if (arg == "--raster") {
+      settings.raster = std::max<std::size_t>(1, number());
+    } else if (arg == "--points") {
       settings.points = std::max<std::size_t>(100'000, number());
     } else if (arg == "--check") {
       settings.check = std::max<std::size_t>(1, number());
@@ -472,6 +622,8 @@ int main(int argc, char** argv) {
       settings.only_build = true;
     } else if (arg == "--show-gaps") {
       settings.show_gaps = true;
+    } else if (arg == "--margin") {
+      settings.bricks.margin = i + 1 < argc ? std::strtod(argv[++i], nullptr) : 0.0;
     } else if (arg == "--worth") {
       settings.bricks.worth = i + 1 < argc ? std::strtod(argv[++i], nullptr) : 0.0;
     } else if (arg == "--deepest") {

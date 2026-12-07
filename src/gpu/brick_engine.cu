@@ -10,13 +10,18 @@
 #include <string>
 #include <vector>
 
+#include "fieldgeom/brep/brick_score.h"
 #include "fieldgeom/brep/brick_tree.h"
 #include "fieldgeom/gpu/brick_engine.h"
 
 namespace fg::gpu {
 
 using brep::brick::Answer;
+using brep::brick::Ball;
 using brep::brick::Cell;
+using brep::brick::Open;
+using brep::brick::Pose;
+using brep::brick::Score;
 using brep::brick::View;
 using Clock = std::chrono::steady_clock;
 
@@ -188,9 +193,89 @@ __global__ void ask(View view, const double* points, Answer* out, unsigned count
   }
 }
 
+// The scores of all runs while they are being worked out.
+struct Board {
+  unsigned long long* best;  // key() of the nearest pose of each run
+  unsigned* low;             // Score::at_least, as ordered()
+  unsigned* gouging;
+  unsigned* unsure;
+  Score* nearest;  // what the nearest pose says
+  Open* open;
+  unsigned* open_count;
+  unsigned open_room;
+};
+
+// Numbers in the order of the floats.
+__host__ __device__ inline unsigned ordered(float x) {
+  const unsigned u = brep::brick::word(&x);
+  return (u >> 31) != 0U ? ~u : u | 0x80000000U;
+}
+__host__ __device__ inline float unordered(unsigned u) {
+  u = (u >> 31) != 0U ? u & 0x7FFFFFFFU : ~u;
+  float x;
+  std::memcpy(&x, &u, 4);
+  return x;
+}
+__device__ inline unsigned long long key(const Score& s) {
+  return (static_cast<unsigned long long>(ordered(s.clearance)) << 32) | s.pose;
+}
+
+__global__ void score_poses(View view, const Ball* body, unsigned balls, const Pose* poses,
+                            unsigned n, unsigned first, float tolerance, Board board, Score* said) {
+  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+  if (i >= n) {
+    return;
+  }
+  const unsigned run = poses[i].run;
+  const brep::brick::PoseScore o = score_pose(view, body, balls, poses[i]);
+  unsigned slot = board.open_room;
+  if (is_open(o)) {
+    slot = atomicAdd(board.open_count, 1U);
+  }
+  const bool listed = slot < board.open_room;
+  const Score s = add_pose(o, first + i, tolerance, listed);
+  if (listed) {
+    board.open[slot] = {first + i, o.open, s.gouging, s.unsure};
+  }
+  said[i] = s;
+  if (s.pose != brep::brick::kNoPose) {
+    atomicMin(board.best + run, key(s));
+  }
+  atomicMin(board.low + run, ordered(s.at_least));
+  if (s.gouging != 0U) {
+    atomicAdd(board.gouging + run, 1U);
+  }
+  if (s.unsure != 0U) {
+    atomicAdd(board.unsure + run, 1U);
+  }
+}
+
+// Keeps what the nearest pose of each run says, if it is one of these.
+__global__ void keep_nearest(const Pose* poses, unsigned n, Board board, const Score* said) {
+  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+  if (i < n && said[i].pose != brep::brick::kNoPose &&
+      board.best[poses[i].run] == key(said[i])) {
+    board.nearest[poses[i].run] = said[i];
+  }
+}
+
 class Engine final : public BrickEngine {
  public:
-  Engine() : tree_(run_), points_(run_), answers_(run_) {}
+  explicit Engine(int device)
+      : device_(device),
+        tree_(run_),
+        points_(run_),
+        answers_(run_),
+        body_(run_),
+        poses_(run_),
+        said_(run_),
+        nearest_(run_),
+        best_(run_),
+        counts_(run_),
+        open_(run_) {
+    use();
+  }
+  ~Engine() override { use(); }
 
   bool load(const brep::Bricks& b) {
     view_ = b.view();
@@ -217,6 +302,7 @@ class Engine final : public BrickEngine {
   const std::string& why() const { return run_.why(); }
 
   bool copy(brep::Bricks& out, std::string& why) override {
+    use();
     out.shape = view_;
     out.slack = view_.slack;
     out.grid = run_.copy(tree_.grid.data(), std::size_t{1} << (3 * view_.grid_level));
@@ -229,6 +315,7 @@ class Engine final : public BrickEngine {
 
   bool evaluate(std::span<const Vec3> points, std::span<Answer> out, BrickTimes& times,
                 std::string& why) override {
+    use();
     const Clock::time_point start = Clock::now();
     times = {};
     const std::size_t n = std::min(points.size(), out.size());
@@ -252,51 +339,126 @@ class Engine final : public BrickEngine {
     return run_.ok();
   }
 
+  bool score(std::span<const Ball> body, std::span<const Pose> poses, float tolerance,
+             const TakePoses& take, std::span<Score> runs, std::vector<Open>& open,
+             std::string& why) override {
+    use();
+    const std::size_t n = runs.size();
+    const auto balls = static_cast<unsigned>(body.size());
+    // Short enough for Windows, which stops a card that is busy for two seconds.
+    const std::size_t most = std::clamp<std::size_t>((std::size_t{1} << 23) / balls, 256, 1U << 18);
+    run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
+    run_.put(nearest_, std::vector<Score>(n));
+    run_.put(best_, std::vector<unsigned long long>(n, ~0ULL));
+    std::vector<unsigned> counts(3 * n + 1, 0U);
+    std::fill_n(counts.begin(), n, ordered(brep::brick::kFar));
+    run_.put(counts_, counts);
+    poses_.resize(most);
+    said_.resize(most);
+    open_.resize(kOpenRoom);
+    const Board board{best_.data(),    counts_.data(), counts_.data() + n, counts_.data() + 2 * n,
+                      nearest_.data(), open_.data(),   counts_.data() + 3 * n, kOpenRoom};
+    std::size_t first = 0;
+    std::size_t count = 0;
+    while (run_.ok() && take(first, count)) {
+      for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
+        const auto some = static_cast<unsigned>(std::min(most, end - first));
+        run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
+                              cudaMemcpyHostToDevice));
+        if (!run_.ok()) {
+          break;
+        }
+        score_poses<<<(some + 127U) / 128U, 128>>>(view_, body_.data(), balls, poses_.data(), some,
+                                                  static_cast<unsigned>(first), tolerance, board,
+                                                  said_.data());
+        run_.check(cudaGetLastError());
+        keep_nearest<<<(some + 127U) / 128U, 128>>>(poses_.data(), some, board, said_.data());
+        run_.check(cudaGetLastError());
+        run_.check(cudaDeviceSynchronize());
+      }
+    }
+    counts = run_.copy(counts_.data(), counts.size());
+    const std::vector<Score> nearest = run_.copy(nearest_.data(), n);
+    const std::vector<Open> left =
+        run_.copy(open_.data(), std::min<std::size_t>(kOpenRoom, counts[3 * n]));
+    why = run_.why();
+    if (!run_.ok()) {
+      return false;
+    }
+    for (std::size_t i = 0; i < n; ++i) {
+      Score s = nearest[i];
+      s.at_least = unordered(counts[i]);
+      s.gouging = counts[n + i];
+      s.unsure = counts[2 * n + i];
+      merge(runs[i], s);
+    }
+    open.insert(open.end(), left.begin(), left.end());
+    return true;
+  }
+
  private:
   static constexpr std::size_t kBatch = std::size_t{1} << 22;
+  static constexpr unsigned kOpenRoom = 1U << 20;
+
+  // The card of this engine, for the thread that asks.
+  void use() { run_.check(cudaSetDevice(device_)); }
 
   bool ready() {
     cudaDeviceProp device{};
-    run_.check(cudaGetDeviceProperties(&device, 0));
+    run_.check(cudaGetDeviceProperties(&device, device_));
     name_ = device.name;
     points_.resize(kBatch);
     answers_.resize(kBatch);
     return run_.ok();
   }
 
+  int device_;
   std::string name_;
   View view_{};
   OnCard run_;
   brep::brick::Tree<OnCard> tree_;
   OnCard::Array<Vec3> points_;
   OnCard::Array<Answer> answers_;
+  OnCard::Array<Ball> body_;
+  OnCard::Array<Pose> poses_;
+  OnCard::Array<Score> said_;
+  OnCard::Array<Score> nearest_;
+  OnCard::Array<unsigned long long> best_;
+  OnCard::Array<unsigned> counts_;
+  OnCard::Array<Open> open_;
 };
 
-static bool card_there(std::string& why) {
-  int devices = 0;
-  if (cudaGetDeviceCount(&devices) != cudaSuccess || devices == 0) {
-    why = "no graphics card that runs CUDA was found";
+int devices() {
+  int count = 0;
+  return cudaGetDeviceCount(&count) == cudaSuccess ? count : 0;
+}
+
+static bool card_there(int device, std::string& why) {
+  if (device < 0 || device >= devices()) {
+    why = devices() == 0 ? "no graphics card that runs CUDA was found"
+                         : "there is no graphics card number " + std::to_string(device);
     return false;
   }
   return true;
 }
 
-std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std::string& why) {
-  if (!card_there(why)) {
+std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std::string& why,
+                                                 int device) {
+  if (!card_there(device, why)) {
     return nullptr;
   }
-  auto engine = std::make_unique<Engine>();
+  auto engine = std::make_unique<Engine>(device);
   const bool good = engine->load(bricks);
   why = engine->why();
   return good ? std::move(engine) : nullptr;
 }
 
 std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& tables, double& seconds,
-                                                std::string& why) {
-  if (!card_there(why)) {
+                                                std::string& why, int device) {
+  if (!card_there(device, why)) {
     return nullptr;
   }
-  auto engine = std::make_unique<Engine>();
+  auto engine = std::make_unique<Engine>(device);
   const bool good = engine->make(tables, seconds);
   why = engine->why();
   return good ? std::move(engine) : nullptr;

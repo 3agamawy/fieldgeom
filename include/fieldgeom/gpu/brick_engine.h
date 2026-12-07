@@ -6,10 +6,13 @@
 #pragma once
 
 #include <cstddef>
+#include <functional>
 #include <memory>
 #include <span>
 #include <string>
+#include <vector>
 
+#include "fieldgeom/brep/brick_score.h"
 #include "fieldgeom/brep/bricks.h"
 #include "fieldgeom/core/vec.h"
 
@@ -20,21 +23,48 @@ struct BrickTimes {
   double total = 0.0;   // seconds with both transfers
 };
 
+// Hands out the next poses to score: where they start and how many. False: there are none left.
+using TakePoses = std::function<bool(std::size_t& first, std::size_t& count)>;
+
+// How many graphics cards there are.
+int devices();
+
 class BrickEngine {
  public:
-  // Takes over bricks that the processor has built.
-  static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why);
+  // Takes over bricks that the processor has built. `device` is below devices().
+  static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why,
+                                             int device = 0);
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
-                                            std::string& why);
+                                            std::string& why, int device = 0);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
+  // As brep::score, for the poses that `take` hands out. Only the scores come back.
+  virtual bool score(std::span<const brep::brick::Ball> body,
+                     std::span<const brep::brick::Pose> poses, float tolerance,
+                     const TakePoses& take, std::span<brep::brick::Score> runs,
+                     std::vector<brep::brick::Open>& open, std::string& why) = 0;
   // The bricks, back from the card. Bricks::set is left alone.
   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
+
+struct ScoreReport {
+  std::size_t open = 0;   // poses with a ball that only the reference can answer
+  std::size_t asked = 0;  // those it was asked about, because they can change a score
+  double seconds = 0.0;   // in all
+  double settling = 0.0;  // of that, asking the reference
+};
+
+// Scores all poses on all engines at once: one for each card, each with the bricks of the same
+// solid. A card that is done takes the next poses, so a faster one does more. The scores do not
+// depend on how many there are. `set` is the solid itself, for what is left over.
+bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+           std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
+           float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,
+           ScoreReport& report, std::string& why);
 
 // Memory the card reads and writes without a copy in between. Null when there is none.
 void* pinned(std::size_t bytes);

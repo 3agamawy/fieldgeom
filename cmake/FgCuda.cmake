@@ -8,6 +8,7 @@ set(FG_CUDA_ROOT "$ENV{FG_CUDA_ROOT}" CACHE PATH "Folder of a CUDA 12 toolkit (h
 set(FG_CUDA_ARCH sm_61 CACHE STRING "The oldest graphics card generation to build for")
 
 function(fg_add_gpu target)
+  target_sources(${target} PRIVATE src/gpu/score.cpp)
   find_program(FG_NVCC nvcc HINTS "${FG_CUDA_ROOT}/bin" NO_DEFAULT_PATH)
   if(NOT FG_CUDA_ROOT OR NOT FG_NVCC OR NOT MSVC)
     message(STATUS "fieldgeom: no CUDA toolkit, the graphics card part is left out")
@@ -26,7 +27,8 @@ function(fg_add_gpu target)
       "${PROJECT_SOURCE_DIR}/include" -o "${object}" "${PROJECT_SOURCE_DIR}/src/gpu/brick_engine.cu"
     DEPENDS src/gpu/brick_engine.cu include/fieldgeom/gpu/brick_engine.h
             include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_parts.h
-            include/fieldgeom/brep/brick_tree.h include/fieldgeom/brep/bricks.h
+            include/fieldgeom/brep/brick_score.h include/fieldgeom/brep/brick_tree.h
+            include/fieldgeom/brep/bricks.h
     COMMENT "Building the graphics card part"
     VERBATIM)
   target_sources(${target} PRIVATE "${object}")
