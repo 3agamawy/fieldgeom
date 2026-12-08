@@ -1,0 +1,60 @@
+---
+source_file: "src/graph/fingerprint.cpp"
+type: "code"
+community: "Community 24"
+location: "L21"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_24
+---
+
+# Term
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:21)
+
+```cpp
+struct Term {
+  Op op = Op::Leaf;
+  Kind kind = Kind::Union;
+  std::string name;
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  std::array<double, 3> size{};  // radii and half lengths
+  double by = 0.0;               // Grow: the field minus this
+  ResourceId solid;
+  std::vector<Term> in;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-build()_2]] - `references` [EXTRACTED]
+- [[dot-count()_2]] - `references` [EXTRACTED]
+- [[dot-gather()]] - `references` [EXTRACTED]
+- [[dot-is_sum()]] - `references` [EXTRACTED]
+- [[dot-leaf()]] - `references` [EXTRACTED]
+- [[dot-leaf()_1]] - `references` [EXTRACTED]
+- [[dot-write()]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[Kind_13]] - `references` [EXTRACTED]
+- [[Op]] - `references` [EXTRACTED]
+- [[ResourceId]] - `references` [EXTRACTED]
+- [[array_7]] - `references` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
+- [[by_2]] - `defines` [EXTRACTED]
+- [[collect()]] - `references` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[in_2]] - `defines` [EXTRACTED]
+- [[kind_14]] - `defines` [EXTRACTED]
+- [[name_24]] - `defines` [EXTRACTED]
+- [[op_2]] - `defines` [EXTRACTED]
+- [[points_of()]] - `references` [EXTRACTED]
+- [[size_3]] - `defines` [EXTRACTED]
+- [[solid_4]] - `defines` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_24

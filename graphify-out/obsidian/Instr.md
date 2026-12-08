@@ -28,13 +28,13 @@ struct Instr {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[Op]] - `references` [EXTRACTED]
+- [[Op_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[a_5]] - `defines` [EXTRACTED]
 - [[b_4]] - `defines` [EXTRACTED]
-- [[c_4]] - `defines` [EXTRACTED]
-- [[op_1]] - `defines` [EXTRACTED]
+- [[c_6]] - `defines` [EXTRACTED]
+- [[op_3]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_73

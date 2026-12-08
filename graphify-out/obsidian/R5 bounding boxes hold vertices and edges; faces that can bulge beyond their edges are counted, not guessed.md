@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 225"
+community: "Community 133"
 location: "L131"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_133
 ---
 
 # R5: bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
-> | # | Decision | Why |
-> |---|---|---|
-> | P6 | **The STEP reader's knowledge of entity names and attribute orders comes from the public EXPRESS long-form schema files of AP203, AP203 edition 2, AP214 edition 3 and AP242, as distributed in the STEPcode repository** (downloaded 2026-12-03 into `docs/refs/express/`, not committed). `tools/express_attrs.py` extracts the orders and checks `src/step/entity_table.inc` against all four: 135 ent …
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | R4 | **B-spline curves of edges are read as data, for drawing and measuring only.** The edge stays "not exact yet" with a warning until P5 | The edge view and the bounding box need them now. Nothing in the field model depends on them yet | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:131](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:131)
+Open in VS Code: [docs/DECISIONS.md:144](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:144)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:131](vscode://file/C:/Users/3agamawy/fieldge
 - [[The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges]] - `semantically_similar_to` [INFERRED]
 - [[extent_of()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_225
+#graphify/rationale #graphify/INFERRED #community/Community_133

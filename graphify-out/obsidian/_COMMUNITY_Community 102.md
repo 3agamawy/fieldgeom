@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Community 102
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[GeneratedFile]] - code - tests/reader_test.cpp
+- [[ReadsAsWritten]] - code
+- [[TEST_P()]] - code - tests/reader_test.cpp
 - [[TestParamInfo]] - code
 - [[XFile]] - code - tests/reader_test.cpp
 - [[diags]] - code - tests/reader_test.cpp
 - [[exact_codes]] - code - tests/reader_test.cpp
+- [[expect_accounting()]] - code - tests/reader_test.cpp
+- [[expect_assembly()]] - code - tests/reader_test.cpp
+- [[expect_diagnostics()]] - code - tests/reader_test.cpp
 - [[expected_files()]] - code - tests/reader_test.cpp
 - [[file_label()]] - code - tests/reader_test.cpp
-- [[group_1]] - code - tests/reader_test.cpp
+- [[group_2]] - code - tests/reader_test.cpp
 - [[instances]] - code - tests/reader_test.cpp
-- [[name_3]] - code - tests/reader_test.cpp
+- [[name_4]] - code - tests/reader_test.cpp
 - [[occurrences]] - code - tests/reader_test.cpp
 - [[parts]] - code - tests/reader_test.cpp
 - [[size_t_1]] - code
-- [[vector_3]] - code
+- [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,18 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 128]]
+- 8 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 135]]
 - 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 172]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 237]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 16, connects to 6 communities
-- [[vector_3]] - degree 9, connects to 5 communities
+- [[XFile]] - degree 16, connects to 5 communities
+- [[expect_diagnostics()]] - degree 6, connects to 4 communities
+- [[TEST_P()]] - degree 9, connects to 3 communities
+- [[expect_accounting()]] - degree 4, connects to 3 communities
 - [[expected_files()]] - degree 5, connects to 2 communities
-- [[file_label()]] - degree 5, connects to 2 communities

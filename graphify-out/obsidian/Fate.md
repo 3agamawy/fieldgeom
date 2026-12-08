@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 196"
-location: "L142"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Fate` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:142)
+`fg::brep::brick::Fate` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:143)
 
 ```cpp
 // What becomes of a child.
@@ -28,11 +28,11 @@ struct Fate {
 ## Connections
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[count_6]] - `defines` [EXTRACTED]
-- [[error_1]] - `defines` [EXTRACTED]
+- [[count_8]] - `defines` [EXTRACTED]
+- [[error_3]] - `defines` [EXTRACTED]
 - [[side_4]] - `defines` [EXTRACTED]
 - [[split]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[words_1]] - `defines` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

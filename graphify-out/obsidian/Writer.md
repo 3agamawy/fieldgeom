@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 32"
-location: "L958"
+community: "Community 24"
+location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_24
 ---
 
 # Writer
@@ -14,110 +14,101 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:958](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:958)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:292](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:292)
 
-```python
-class Writer:
-    """Collects the instances of one file. One instance per line, so lines are known."""
+```cpp
+struct Writer {
+  std::string out;
+  bool no_cone = false;  // a cone that is grown: its rounded corners have no short formula
 
-    def __init__(self, title, ap='AP214'):
-        self.title, self.ap = title, ap
-        self.items = []
-        self.next = 10
-        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
-                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
-                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
-                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
-        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
-        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
-        if ap == 'AP203':
-            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
-        else:
-            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
+  // A leaf or an offset is a sum: it needs brackets behind a minus.
+  static bool is_sum(const Term& t, bool exact) {
+    if (t.op == Op::Grow) return true;
+    if (t.op != Op::Leaf) return false;
+    return exact || !(t.kind == Kind::Box || t.kind == Kind::Cylinder || t.kind == Kind::Cone);
+  }
 
-    def add(self, text):
-        self.items.append([self.next, text])
-        self.next += 1
-        return self.next - 1
+  std::string leaf(const Term& t, bool exact) {
+    const Frame3& f = t.at;
+    const auto& s = t.size;
+    const auto beyond = [&](Vec3 d, double half) {
+      return "abs(" + along(d, f.origin, true) + ")" + plus(-half);
+    };
+    switch (t.kind) {
+      case Kind::Plane:
+        return along(f.z, f.origin, false);
+      case Kind::Sphere:
+        return "sqrt(" + squared(along({1, 0, 0}, f.origin, true)) + " + " +
+               squared(along({0, 1, 0}, f.origin, true)) + " + " +
+               squared(along({0, 0, 1}, f.origin, true)) + ")" + plus(-s[0]);
+      case Kind::Box:
+        return most({beyond(f.x, s[0]), beyond(f.y, s[1]), beyond(f.z, s[2])}, exact);
+      case Kind::Cylinder:
+        return most({from_axis(f) + plus(-s[0]), beyond(f.z, s[1])}, exact);
+      case Kind::Capsule:
+        return "sqrt(" + squared(from_axis(f)) + " + max(" + beyond(f.z, s[1]) + ", 0)^2)" +
+               plus(-s[0]);
+      case Kind::Cone: {
+        no_cone = no_cone || exact;
+        const double k = 0.5 * (s[1] - s[0]) / s[2];
+        const std::string slope = number(std::fabs(k), 1e12);
+        const std::string side = "(" + from_axis(f) + (k > 0.0 ? " - " : " + ") +
+                                 (slope == "1" ? "(" : slope + "*(") + along(f.z, f.origin, false) +
+                                 ")" + plus(-0.5 * (s[0] + s[1])) + ")/" +
+                                 number(std::sqrt(1.0 + k * k), 1e12);
+        return most({side, beyond(f.z, s[2])}, false);
+      }
+      case Kind::Torus:
+        return "sqrt((" + from_axis(f) + plus(-s[0]) + ")^2 + " +
+               squared(along(f.z, f.origin, true)) + ")" + plus(-s[1]);
+      default:
+        return "0";
+    }
+  }
 
-    def reserve(self):
-        return self.add(None)
+  static std::string comment(const std::string& name) {
+    if (name.empty()) return "\n";
+    std::string clean = name;
+    for (char& c : clean) c = static_cast<unsigned char>(c) < 0x20 ? ' ' : c;
+    return "  # " + clean + "\n";
+  }
 
-    def set(self, i, text):
-        for item in self.items:
-            if item[0] == i:
-                item[1] = text
-                return
-        raise KeyError(i)
-
-    def line_of(self, i):
-        first = self.head.count('\n') + 1
-        for k, item in enumerate(self.items):
-            if item[0] == i:
-                return first + k
-        raise KeyError(i)
-
-    def data_lines(self):
-        return ['#%d=%s;' % (i, t) for (i, t) in self.items]
-
-    def text(self):
-        return self.head + '\n'.join(self.data_lines()) + '\nENDSEC;\nEND-ISO-10303-21;\n'
-
-    # -- small entities
-    def point(self, p, scale=1.0):
-        return self.add("CARTESIAN_POINT('',(%s,%s,%s))" % tuple(real(c / scale) for c in p))
-
-    def direction(self, d):
-        return self.add("DIRECTION('',(%s,%s,%s))" % tuple(real(c) for c in d))
-
-    def placement(self, o, axis, ref, scale=1.0, omit=''):
-        p = self.point(o, scale)
-        a = '$' if omit == 'both' else '#%d' % self.direction(axis)
-        r = '$' if omit in ('both', 'ref') else '#%d' % self.direction(ref)
-        return self.add("AXIS2_PLACEMENT_3D('',#%d,%s,%s)" % (p, a, r))
-
-    def context(self, u, uncertainty=1e-6):
-        mm = "(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT(.MILLI.,.METRE.))"
-        if u.length == 'mm':
-            lu = self.add(mm)
-        elif u.length == 'm':
-            lu = self.add("(LENGTH_UNIT()NAMED_UNIT(*)SI_UNIT($,.METRE.))")
-        else:
-            base = self.add(mm)
-            dim = self.add("DIMENSIONAL_EXPONENTS(1.,0.,0.,0.,0.,0.,0.)")
-            m = self.add("LENGTH_MEASURE_WITH_UNIT(LENGTH_MEASURE(25.4),#%d)" % base)
-            lu = self.add("(CONVERSION_BASED_UNIT('INCH',#%d)LENGTH_UNIT()NAMED_UNIT(#%d))" % (m, dim))
-        rad = "(NAMED_UNIT(*)PLANE_ANGLE_UNIT()SI_UNIT($,.RADIAN.))"
-        if u.angle == 'rad':
-            au = self.add(rad)
-        else:
-            base = self.add(rad)
-            dim = self.add("DIMENSIONAL_EXPONENTS(0.,0.,0.,0.,0.,0.,0.)")
-            m = self.add("PLANE_ANGLE_MEASURE_WITH_UNIT(PLANE_ANGLE_MEASURE(%s),#%d)" %
-                         (real(u.ang), base))
+  // `exact`: an offset above needs the true distance, not only the side.
+  void write(const Term& t, const std::string& before, const std::string& after, std::size_t indent,
+             const std::string& outer_name, bool exact) {
+    const std::string& name = outer_name.empty() ? t.name : outer_name;
+    const Term* in = t.in.empty() ? nullptr : &t.in[0];
+    if ((t.op == Op::Min || t.op == Op::Max) && t.in.size() == 1) {
+      // Looked through, with what is behind a minus kept in brackets.
+      return write(*in, before + "(", ")" + after, indent, name, exact);
+    }
+    if (t.op == Op::Negate) {
+      if (in->op == Op::Negate) return write(in->in[0], before, after, indent, name, exact);
+      const bool sum = is_sum(*in, exact);
+      return write(*in, before + (sum ? "-(" : "-"), (sum ? ")" : "") + after, indent, name, exact);
+    }
+    if (t.op == Op::Grow) return write(*in, before, plus(-t.by) + after, indent, name, true);
+    if (t.op == Op::Leaf) {
+      out += std::string(indent, ' ') + before + leaf(t, exact) + after + comment(name);
+      return;
+    }
+    out += std::string(indent, ' ') + before + (t.op == Op::Min ? "min(" : "max(") + comment(name);
+    for (std::size_t i = 0; i < t.in.size(); ++i) {
+      write(t.in[i], "", i + 1 < t.in.size() ? "," : "", indent + 2, "", exact);
+    }
+    out += std::string(indent, ' ') + ")" + after + "\n";
 ```
-*… 23 more lines: [tools/gen_step_fixtures.py:958-1060](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:958)*
+*… 2 more lines: [src/graph/fingerprint.cpp:292-373](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:292)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_3]] - `method` [EXTRACTED]
-- [[dot-add()_6]] - `method` [EXTRACTED]
-- [[dot-context()]] - `method` [EXTRACTED]
-- [[dot-data_lines()]] - `method` [EXTRACTED]
-- [[dot-direction()_1]] - `method` [EXTRACTED]
-- [[dot-line_of()]] - `method` [EXTRACTED]
-- [[dot-placement()]] - `method` [EXTRACTED]
-- [[dot-point()_1]] - `method` [EXTRACTED]
-- [[dot-product()]] - `method` [EXTRACTED]
-- [[dot-reserve()]] - `method` [EXTRACTED]
-- [[dot-set()_1]] - `method` [EXTRACTED]
-- [[dot-text()_2]] - `method` [EXTRACTED]
-- [[Collects the instances of one file. One instance per line, so lines are known.]] - `rationale_for` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[single()]] - `calls` [EXTRACTED]
-- [[single_unbalanced()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[dot-comment()]] - `method` [EXTRACTED]
+- [[dot-is_sum()]] - `method` [EXTRACTED]
+- [[dot-leaf()_1]] - `method` [EXTRACTED]
+- [[dot-write()]] - `method` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[no_cone]] - `defines` [EXTRACTED]
+- [[out_3]] - `defines` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_24

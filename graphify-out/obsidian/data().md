@@ -25,6 +25,6 @@ std::string data(const std::string& name) { return std::string(FG_TEST_DATA_DIR)
 ## Connections
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 184"
-location: "L40"
+community: "Community 159"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_159
 ---
 
 # used
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:40)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:47)
 
 ```cpp
-  double used = 0.0;         // the largest part of a stated bound that was needed
+  bool used = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_2]] - `defines` [EXTRACTED]
+- [[GpuUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_159

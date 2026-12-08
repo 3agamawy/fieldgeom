@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 206
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[STEP5]] - document - docs/reports/STEP5.md
 - [[Stage 1 preparing a part]] - document - docs/reports/STEP5.md
 - [[Stage 2 simulations on the GPU]] - document - docs/reports/STEP5.md
+- [[Stage 3 the commands, and every solid of a file]] - document - docs/reports/STEP5.md
 - [[Step 5 the engine on the GPU]] - document - docs/reports/STEP5.md
 
 ## Live Query (requires Dataview plugin)

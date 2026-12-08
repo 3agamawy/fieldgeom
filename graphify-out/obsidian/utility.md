@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 82"
+community: "Community 87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_87
 ---
 
 # utility
@@ -25,6 +25,8 @@ tags:
 - [[feature.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[history.cpp]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
@@ -37,4 +39,4 @@ tags:
 - [[source.cpp]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_82
+#graphify/concept #graphify/EXTRACTED #community/Community_87

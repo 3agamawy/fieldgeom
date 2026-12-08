@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "rationale"
-community: "Community 26"
+community: "Community 43"
 location: "L35"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_43
 ---
 
 # The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:35](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - `references` [EXTRACTED]
 - [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/Community_43

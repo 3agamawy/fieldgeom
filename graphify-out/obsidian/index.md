@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 10"
-location: "L44"
+community: "Community 147"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_147
 ---
 
 # index
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:44)
+in [[surface.cpp]] · [src/mesh/surface.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:136)
 
 ```cpp
-  std::uint16_t index = 0;
+    std::unordered_map<Vec3, std::uint32_t, Hash> index;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Attr]] - `defines` [EXTRACTED]
+- [[Memory]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_147

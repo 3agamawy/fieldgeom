@@ -31,11 +31,11 @@ struct FacePoint {
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[face_3]] - `defines` [EXTRACTED]
+- [[face_2]] - `defines` [EXTRACTED]
 - [[normal]] - `defines` [EXTRACTED]
 - [[on_edge]] - `defines` [EXTRACTED]
-- [[point_1]] - `defines` [EXTRACTED]
+- [[point_2]] - `defines` [EXTRACTED]
 - [[surface_point()]] - `references` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

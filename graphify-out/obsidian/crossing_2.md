@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 178"
-location: "L776"
+community: "Community 116"
+location: "L793"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_116
 ---
 
 # crossing
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:776](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:776)
+in [[surface.cpp]] · [src/mesh/surface.cpp:793](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:793)
 
 ```cpp
     std::array<std::uint32_t, 3> c;  // corners
@@ -25,4 +25,4 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:776](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Triangle_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_116

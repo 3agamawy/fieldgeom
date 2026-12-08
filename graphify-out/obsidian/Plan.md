@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 56"
-location: "L30"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Plan` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:30)
+`fg::brep::brick::Plan` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:31)
 
 ```cpp
 struct Plan {
@@ -49,13 +49,13 @@ struct Plan {
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[half_1]] - `defines` [EXTRACTED]
 - [[half_of()]] - `references` [EXTRACTED]
-- [[mid]] - `defines` [EXTRACTED]
+- [[mid_1]] - `defines` [EXTRACTED]
 - [[most_cells]] - `defines` [EXTRACTED]
 - [[most_error_1]] - `defines` [EXTRACTED]
 - [[same_2]] - `defines` [EXTRACTED]
-- [[sides()]] - `references` [EXTRACTED]
-- [[slack_2]] - `defines` [EXTRACTED]
-- [[tolerance_5]] - `defines` [EXTRACTED]
+- [[sides()_1]] - `references` [EXTRACTED]
+- [[slack_5]] - `defines` [EXTRACTED]
+- [[tolerance_4]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[worth_1]] - `defines` [EXTRACTED]
 

@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 24"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_24
 ---
 
 # Numbers
@@ -13,12 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:17)
+
+```cpp
+using Numbers = std::vector<std::int64_t>;
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_19]] - `references` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
+- [[dot-count()_2]] - `references` [EXTRACTED]
+- [[dot-gather()]] - `references` [EXTRACTED]
+- [[dot-leaf()]] - `references` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_24

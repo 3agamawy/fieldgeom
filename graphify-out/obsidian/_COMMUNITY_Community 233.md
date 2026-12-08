@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 233
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_16]] - code
-- [[Model_15]] - code
-- [[brepmodel.cpp]] - code - src/brep/model.cpp
-- [[is_exact()]] - code - src/brep/model.cpp
+- [[Fingerprint_1]] - code - include/fieldgeom/graph/fingerprint.h
+- [[code_4]] - code - include/fieldgeom/graph/fingerprint.h
+- [[complete_3]] - code - include/fieldgeom/graph/fingerprint.h
+- [[formula_1]] - code - include/fieldgeom/graph/fingerprint.h
+- [[missing_1]] - code - include/fieldgeom/graph/fingerprint.h
+- [[place_7]] - code - include/fieldgeom/graph/fingerprint.h
+- [[string_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[brepmodel.cpp]] - degree 4, connects to 3 communities
-- [[is_exact()]] - degree 6, connects to 1 community
+- [[Fingerprint_1]] - degree 7, connects to 1 community

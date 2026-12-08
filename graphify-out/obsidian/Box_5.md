@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 197"
-location: "L88"
+community: "Community 207"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_207
 ---
 
 # box
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:88)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:100)
 
 ```cpp
-  Box3 box;
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+  Box3 box;   // contains the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_207

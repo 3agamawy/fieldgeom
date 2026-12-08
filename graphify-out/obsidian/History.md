@@ -44,7 +44,7 @@ class History {
 
 ## Connections
 - [[dot-apply()]] - `method` [EXTRACTED]
-- [[dot-at()_1]] - `method` [EXTRACTED]
+- [[dot-at()_2]] - `method` [EXTRACTED]
 - [[dot-head()]] - `method` [EXTRACTED]
 - [[dot-label()_1]] - `method` [EXTRACTED]
 - [[dot-redo()]] - `method` [EXTRACTED]
@@ -58,8 +58,8 @@ class History {
 - [[history.h]] - `contains` [EXTRACTED]
 - [[labels_]] - `defines` [EXTRACTED]
 - [[revisions_]] - `defines` [EXTRACTED]
-- [[size_t_3]] - `references` [EXTRACTED]
+- [[size_t_4]] - `references` [EXTRACTED]
 - [[string_4]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

@@ -30,9 +30,9 @@ struct SceneOccurrence {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[child_2]] - `defines` [EXTRACTED]
-- [[node_10]] - `defines` [EXTRACTED]
+- [[node_11]] - `defines` [EXTRACTED]
 - [[parent_2]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

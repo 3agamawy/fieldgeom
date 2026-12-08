@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 148"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_87
 ---
 
 # view_slices.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 298 lines
+File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 314 lines
 
 Recent commits:
 
+- 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
+- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
@@ -28,7 +30,7 @@ Opening comment:
 // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 ```
 
-> [!abstract]- Full source (298 lines)
+> [!abstract]- Full source (314 lines)
 > ```cpp
 > // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 > #include <algorithm>
@@ -40,6 +42,7 @@ Opening comment:
 >
 > #include "fieldgeom/brep/model.h"
 > #include "fieldgeom/core/json.h"
+> #include "fieldgeom/graph/fingerprint.h"
 > #include "fieldgeom/graph/graph.h"
 > #include "fieldgeom/prim/primitive.h"
 > #include "view.h"
@@ -154,7 +157,12 @@ Opening comment:
 >     all.insert(all.end(), points.begin(), points.end());
 >   }
 >   if (all.empty()) return true;
->   const auto job = engine.evaluate(scene, std::move(all));
+>   // One solid is quick with every bit. The time for several is the sum of theirs, so there the
+>   // GPU may answer, if the engine has one. Every point shows its own bound.
+>   eval::EvalOptions options;
+>   const bool several = scene->program != nullptr && scene->program->leaves.size() > 1;
+>   options.within_mm = several ? 0.001 : 0.0;
+>   const auto job = engine.evaluate(scene, std::move(all), options);
 >   const api::JobState state = job->wait();
 >   if (state != api::JobState::Succeeded) {
 >     why = state == api::JobState::Failed ? job->failure() : "cancelled";
@@ -189,6 +197,16 @@ Opening comment:
 >   JsonWriter j;
 >   j.begin_object();
 >   j.key("note").text(slices.note);
+>   if (scene.import.file.format == "fieldgeom shape" && scene.program != nullptr) {
+>     const graph::Fingerprint print = graph::fingerprint(scene.graph, scene.root);
+>     j.key("fingerprint").begin_object();
+>     j.key("code").text(print.code);
+>     j.key("complete").flag(print.complete);
+>     j.key("missing").text(print.missing);
+>     j.key("formula").text(print.formula);
+>     j.key("place").text(print.place);
+>     j.end_object();
+>   }
 >   // What the field cannot answer, as building it found.
 >   j.key("diagnostics").begin_array();
 >   for (const Diagnostic& d : scene.diagnostics.items()) {
@@ -332,13 +350,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_12]] - `imports` [EXTRACTED]
+- [[Model_21]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluate_slices()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
+- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
@@ -353,4 +372,4 @@ Opening comment:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_87

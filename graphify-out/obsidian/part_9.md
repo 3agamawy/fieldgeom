@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 75"
-location: "L55"
+community: "Community 44"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_44
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:55)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:35)
 
 ```cpp
-  std::uint32_t part = 0;
+  std::uint32_t part = 0;   // index into ImportResult::parts
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[SceneSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_44

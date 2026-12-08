@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 22"
+community: "Fixture Solid Builders"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Fixture_Solid_Builders
 ---
 
 # string_view
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[face_name()]] - `references` [EXTRACTED]
-- [[name()_1]] - `references` [EXTRACTED]
-- [[size_error()]] - `references` [EXTRACTED]
+- [[state_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

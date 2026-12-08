@@ -24,7 +24,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1003](vscode://file/C
 
 ## Connections
 - [[dot-data_lines()]] - `calls` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 - [[single()]] - `calls` [INFERRED]
 - [[single_unbalanced()]] - `calls` [INFERRED]
 - [[write_assembly()]] - `calls` [INFERRED]

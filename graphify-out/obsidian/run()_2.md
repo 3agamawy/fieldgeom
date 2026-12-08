@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L330"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:330](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:330)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:332](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:332)
 
 ```cpp
 bool run(const std::string& file, const Settings& settings) {
@@ -98,7 +98,7 @@ bool run(const std::string& file, const Settings& settings) {
   }
 
 ```
-*… 192 more lines: [bench/speed_check.cpp:330-601](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:330)*
+*… 192 more lines: [bench/speed_check.cpp:332-603](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:332)*
 <!-- context:end -->
 
 ## Connections
@@ -109,13 +109,13 @@ bool run(const std::string& file, const Settings& settings) {
 - [[Settings]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [INFERRED]
 - [[build_bricks()]] - `calls` [INFERRED]
-- [[dump()]] - `calls` [EXTRACTED]
-- [[main()]] - `calls` [EXTRACTED]
+- [[dump()_1]] - `calls` [EXTRACTED]
+- [[main()_1]] - `calls` [EXTRACTED]
 - [[make_points()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 - [[why_unsure()]] - `calls` [EXTRACTED]
 

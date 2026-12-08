@@ -52,7 +52,7 @@ inline Interval sqrt(const Interval& a) {
 - [[norm()_2]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[plane_value()]] - `calls` [INFERRED]
-- [[point_at()]] - `calls` [INFERRED]
+- [[point_at()_2]] - `calls` [INFERRED]
 - [[quadratic()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 - [[rho_of()]] - `calls` [INFERRED]

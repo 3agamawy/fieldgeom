@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 155
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Scene_1]] - code - tests/scene_support.h
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[graph_1]] - code - tests/scene_support.h
-- [[mt19937_64_2]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_1]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[root_1]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[OwnVectors]] - code - include/fieldgeom/core/own_frame.h
+- [[Pointer]] - code - include/fieldgeom/core/own_frame.h
+- [[fingerprint_code()]] - code - src/core/own_frame.cpp
+- [[int64_t_1]] - code
+- [[origin_1]] - code - include/fieldgeom/core/own_frame.h
+- [[pointers]] - code - include/fieldgeom/core/own_frame.h
+- [[reach_1]] - code - include/fieldgeom/core/own_frame.h
+- [[set_origin()]] - code - src/core/own_frame.cpp
+- [[smallest_group()]] - code - src/core/own_frame.cpp
+- [[span_13]] - code
+- [[spare]] - code - include/fieldgeom/core/own_frame.h
+- [[steps()]] - code - src/core/own_frame.cpp
+- [[string_23]] - code
+- [[tag]] - code - include/fieldgeom/core/own_frame.h
+- [[v_4]] - code - include/fieldgeom/core/own_frame.h
+- [[vector_28]] - code
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,16 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[random_part()]] - degree 10, connects to 4 communities
-- [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_frame()_1]] - degree 6, connects to 3 communities
-- [[Scene_1]] - degree 6, connects to 2 communities
-- [[random_scene()]] - degree 5, connects to 2 communities
+- [[OwnVectors]] - degree 13, connects to 5 communities
+- [[set_origin()]] - degree 7, connects to 5 communities
+- [[fingerprint_code()]] - degree 8, connects to 4 communities
+- [[smallest_group()]] - degree 5, connects to 3 communities
+- [[Pointer]] - degree 5, connects to 2 communities

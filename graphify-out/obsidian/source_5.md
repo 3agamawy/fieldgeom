@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 197"
-location: "L83"
+community: "Community 200"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_200
 ---
 
 # source
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:83)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:98)
 
 ```cpp
   SourceRef source;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:83](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_200

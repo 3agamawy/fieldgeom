@@ -35,6 +35,6 @@ inline std::vector<Case> cases() {
 - [[Case]] - `references` [EXTRACTED]
 - [[TEST()_22]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

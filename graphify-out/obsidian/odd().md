@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 232"
+community: "Community 12"
 location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_12
 ---
 
 # odd()
@@ -44,12 +44,12 @@ Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[for_edges()]] - `calls` [INFERRED]
 - [[in_plane()]] - `calls` [EXTRACTED]
 - [[in_ruled()]] - `calls` [EXTRACTED]
@@ -59,4 +59,4 @@ Tri odd(const FaceSet::Data& d, const PFace& f, const Path& path) {
 - [[torus_to_ring()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_12

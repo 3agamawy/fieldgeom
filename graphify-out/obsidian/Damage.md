@@ -30,14 +30,14 @@ struct Damage {
 
 ## Connections
 - [[code_1]] - `defines` [EXTRACTED]
-- [[data]] - `defines` [EXTRACTED]
+- [[data_1]] - `defines` [EXTRACTED]
 - [[id_7]] - `defines` [EXTRACTED]
 - [[line_1]] - `defines` [EXTRACTED]
-- [[name_19]] - `defines` [EXTRACTED]
+- [[name_18]] - `defines` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[remain]] - `defines` [EXTRACTED]
 - [[uint32_t_17]] - `references` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[uint64_t_13]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_161

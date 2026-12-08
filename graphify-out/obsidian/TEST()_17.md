@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 46"
-location: "L194"
+community: "Community 48"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_48
 ---
 
 # TEST()
@@ -14,34 +14,51 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:166)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194): Criterion 39, on the two shapes it names and on the smallest one.
-- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:224): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
-- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:232): Normals point out of the material: a short step along one is outside, against it inside.
-- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:245)
-- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:255): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
-- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:262)
+- [`Bricks.EveryAnswerIsWithinItsBoundOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:166)
+- [`Bricks.TheSecondLookIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:180): Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h). Only those points, held against the reference.
+- [`Bricks.TheGraphicsCardGivesTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:211): The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a computer without one, and in a build without the CUDA toolkit.
+- [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:240): The card also builds the bricks, with the same steps and the same bits.
+- [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:398): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
+- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:461): A tool against several solids, a part and its fixture: the least clearance to any of them.
+- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:523): The scores against the reference asked about every ball of every pose.
+- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:604): The card gives the scores of the processor, bit for bit, also when two engines share the work.
+- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:645): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
+- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:682)
 <!-- context:end -->
 
 ## Connections
-- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
-- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [INFERRED]
-- [[Mesh]] - `references` [EXTRACTED]
-- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
-- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
-- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
-- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
-- [[draw()]] - `calls` [EXTRACTED]
-- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
-- [[farthest_true_point()]] - `calls` [EXTRACTED]
-- [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[open_sides()]] - `calls` [EXTRACTED]
-- [[shape()_1]] - `calls` [EXTRACTED]
-- [[triangle()]] - `calls` [EXTRACTED]
-- [[volume()]] - `calls` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
+- [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
+- [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
+- [[OpenPosesAreSettledByTheReference]] - `references` [EXTRACTED]
+- [[PosesThatMeanNothingAreRefused]] - `references` [EXTRACTED]
+- [[ScoresAreThoseOfTheReference]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreAnsweredAsOne]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreScoredAsOne]] - `references` [EXTRACTED]
+- [[TheGraphicsCardBuildsTheSameBricks]] - `references` [EXTRACTED]
+- [[TheGraphicsCardGivesTheSameBits]] - `references` [EXTRACTED]
+- [[TheSecondLookIsRight]] - `references` [EXTRACTED]
+- [[add_pose()]] - `calls` [INFERRED]
+- [[brick_tables()]] - `calls` [INFERRED]
+- [[bricks_of()]] - `calls` [EXTRACTED]
+- [[bricks_test.cpp]] - `contains` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[full_score()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[groups()]] - `calls` [EXTRACTED]
+- [[may_look_again()]] - `calls` [INFERRED]
+- [[merge()]] - `calls` [INFERRED]
+- [[motion_of()]] - `calls` [EXTRACTED]
+- [[placed_9]] - `calls` [EXTRACTED]
+- [[points_of()_1]] - `calls` [EXTRACTED]
+- [[report()]] - `calls` [EXTRACTED]
+- [[settle()_1]] - `calls` [INFERRED]
+- [[stand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_48

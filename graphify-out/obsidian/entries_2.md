@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L992"
+location: "L993"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:992](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:992)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:993](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:993)
 
 ```cpp
   std::vector<u32> entries;  // the uses that a cell may list

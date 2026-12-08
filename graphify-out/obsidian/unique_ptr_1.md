@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_124
 ---
 
 # unique_ptr
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Loaded_1]] - `references` [EXTRACTED]
+- [[impl_]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_124

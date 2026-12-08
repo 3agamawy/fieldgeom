@@ -30,7 +30,7 @@ struct ViewStats {
 
 ## Connections
 - [[The page writes its counts and status into data attributes of the body for checks from outside]] - `conceptually_related_to` [INFERRED]
-- [[chord_tolerance_1]] - `defines` [EXTRACTED]
+- [[chord_tolerance]] - `defines` [EXTRACTED]
 - [[edges_6]] - `defines` [EXTRACTED]
 - [[edges_not_drawn]] - `defines` [EXTRACTED]
 - [[instances_4]] - `defines` [EXTRACTED]

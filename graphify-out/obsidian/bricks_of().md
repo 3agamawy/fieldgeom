@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 48"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_48
 ---
 
 # bricks_of()
@@ -33,10 +33,12 @@ std::shared_ptr<const Bricks> bricks_of(const char* file, fg::brep::BrickOptions
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
+- [[groups()]] - `calls` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[shared_ptr_15]] - `references` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[stand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_48

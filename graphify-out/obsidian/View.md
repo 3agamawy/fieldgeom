@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
-location: "L117"
+community: "Community 170"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_170
 ---
 
 # View
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::View` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:117)
+`fg::brep::brick::View` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:119)
 
 ```cpp
 inline constexpr int kLevels = 20;  // a coordinate is a whole number below 2^kLevels
+struct Fine;                        // brick_fine.h
 struct View {
   const std::uint32_t* grid;
   const std::uint32_t* nodes;
@@ -26,8 +27,9 @@ struct View {
   double x, y, z;  // the low corner of the whole cube
   double scale;    // 2^kLevels over its side
   int grid_level;
-  float allow;  // how much a decision beside a boundary may add to an error, in mm
-  float slack;  // how far off the file's own gaps may make a distance, in mm
+  float allow;       // how much a decision beside a boundary may add to an error, in mm
+  float slack;       // how far off the file's own gaps may make a distance, in mm
+  const Fine* fine;  // for a second look in float64. Null: there is none
 };
 ```
 <!-- context:end -->
@@ -37,31 +39,35 @@ struct View {
 - [[Bricksview()]] - `references` [EXTRACTED]
 - [[Cell]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
+- [[Fine_1]] - `references` [EXTRACTED]
+- [[Placed_2]] - `references` [EXTRACTED]
+- [[Solids]] - `references` [EXTRACTED]
 - [[TEST()_5]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[allow_1]] - `defines` [EXTRACTED]
-- [[ask()]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
-- [[cells_5]] - `defines` [EXTRACTED]
-- [[grid_2]] - `defines` [EXTRACTED]
+- [[cells_4]] - `defines` [EXTRACTED]
+- [[fine_3]] - `defines` [EXTRACTED]
+- [[grid_1]] - `defines` [EXTRACTED]
 - [[grid_level_1]] - `defines` [EXTRACTED]
-- [[lookup()]] - `references` [EXTRACTED]
-- [[nodes_4]] - `defines` [EXTRACTED]
-- [[scale_3]] - `defines` [EXTRACTED]
-- [[score_pose()]] - `references` [EXTRACTED]
-- [[score_poses()]] - `references` [EXTRACTED]
+- [[lookup()_1]] - `references` [EXTRACTED]
+- [[may_look_again()]] - `references` [EXTRACTED]
+- [[nodes_1]] - `defines` [EXTRACTED]
+- [[placed()_2]] - `references` [EXTRACTED]
+- [[scale_1]] - `defines` [EXTRACTED]
+- [[second_look()]] - `references` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[sides()]] - `references` [EXTRACTED]
-- [[slack_3]] - `defines` [EXTRACTED]
+- [[sides()_1]] - `references` [EXTRACTED]
+- [[slack_1]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 - [[why_unsure()]] - `references` [EXTRACTED]
-- [[words_3]] - `defines` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_13]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[words_1]] - `defines` [EXTRACTED]
+- [[x_10]] - `defines` [EXTRACTED]
+- [[y_7]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_170

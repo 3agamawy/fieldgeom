@@ -31,7 +31,7 @@ bool round_edges(const FaceSet::Data& d, const PFace& f) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]

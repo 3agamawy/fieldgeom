@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/scene.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 77"
-location: "L143"
+community: "Community 24"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_24
 ---
 
 # .count()
@@ -14,45 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:143)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:156)
 
 ```cpp
-  // How many placed solids the field would have. A file can make the expanded tree far larger
-  // than itself, and every placed solid is a leaf of the program.
-  bool count() {
-    std::uint64_t total = 0;
-    for (const std::uint32_t c : order_) {
-      const io::Component& component = *at(c);
-      std::uint64_t n = 0;
-      if (component.part >= 0 &&
-          static_cast<std::size_t>(component.part) < s_.import.parts.size()) {
-        n = s_.import.parts[static_cast<std::size_t>(component.part)].model.solids.size();
-      }
-      for (const io::Occurrence& o : component.children) {
-        if (usable(c, o)) n = add_capped(n, placed_[o.component]);
-      }
-      placed_[c] = n;
+  // `sign` times the field of `t`, minus `grow`.
+  Numbers count(const Term& t, int sign, double grow) const {
+    if (t.op == Op::Negate) return count(t.in[0], -sign, grow);
+    if (t.op == Op::Grow) return count(t.in[0], sign, grow + sign * t.by);
+    if (t.op == Op::Leaf) return leaf(t, sign, grow);
+    if (t.in.size() == 1) return count(t.in[0], sign, grow);
+    const bool least = (t.op == Op::Min) == (sign > 0);
+    std::vector<Numbers> parts;
+    gather(t, sign, grow, least, parts);
+    std::sort(parts.begin(), parts.end());
+    Numbers out{least ? -1 : -2, static_cast<std::int64_t>(parts.size())};
+    for (const Numbers& p : parts) {
+      out.push_back(static_cast<std::int64_t>(p.size()));
+      out.insert(out.end(), p.begin(), p.end());
     }
-    for (const std::uint32_t r : s_.import.assembly.roots) {
-      if (at(r) != nullptr) total = add_capped(total, placed_[r]);
-    }
-    if (total <= kMaxPlacedSolids) return true;
-    s_.diagnostics.add(
-        Severity::Error, "scene.too_many_placements", SourceRef{}, 0,
-        "the assembly places " +
-            (total >= kCountLimit ? std::string("more than 4e18") : std::to_string(total)) +
-            " solids, and the limit is " + std::to_string(kMaxPlacedSolids),
-        "no field is built for this import");
-    return false;
+    return out;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()]] - `calls` [EXTRACTED]
-- [[dot-run()_4]] - `calls` [EXTRACTED]
-- [[dot-usable()]] - `calls` [EXTRACTED]
-- [[Builder_2]] - `method` [EXTRACTED]
-- [[add_capped()]] - `calls` [EXTRACTED]
+- [[dot-count()_2]] - `calls` [EXTRACTED]
+- [[dot-gather()]] - `calls` [EXTRACTED]
+- [[dot-leaf()]] - `calls` [EXTRACTED]
+- [[Counter_1]] - `method` [EXTRACTED]
+- [[Numbers]] - `references` [EXTRACTED]
+- [[Term]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_24

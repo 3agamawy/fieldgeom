@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 96"
+community: "Community 38"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_96
+  - community/Community_38
 ---
 
 # The tests are told where samples/ and the test data live
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
 
 ```cmake
   determinism_test.cpp
   report_test.cpp
+  shape_fingerprint_test.cpp
   shape_test.cpp
   feature_test.cpp
   fingerprint_test.cpp
@@ -49,4 +50,4 @@ endif()
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_96
+#graphify/concept #graphify/INFERRED #community/Community_38

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 7"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_7
 ---
 
 # Reader::edge()
@@ -61,7 +61,7 @@ std::uint32_t Reader::edge(Inst e) {
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-flag()_1]] - `calls` [EXTRACTED]
 - [[dot-follow()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-remember()]] - `calls` [EXTRACTED]
@@ -69,11 +69,11 @@ std::uint32_t Reader::edge(Inst e) {
 - [[dot-set_range()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[dot-vertex()]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_7

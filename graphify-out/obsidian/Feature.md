@@ -49,13 +49,13 @@ struct Feature {
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[id_13]] - `defines` [EXTRACTED]
 - [[inputs_1]] - `defines` [EXTRACTED]
-- [[kind_17]] - `defines` [EXTRACTED]
+- [[kind_18]] - `defines` [EXTRACTED]
 - [[makers]] - `defines` [EXTRACTED]
-- [[name_26]] - `defines` [EXTRACTED]
+- [[name_28]] - `defines` [EXTRACTED]
 - [[note_3]] - `defines` [EXTRACTED]
 - [[relations]] - `defines` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 - [[suppressed_1]] - `defines` [EXTRACTED]
-- [[vector_77]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

@@ -24,10 +24,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-tip()]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[by_rays()]] - `calls` [INFERRED]
-- [[cusp_side()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_17

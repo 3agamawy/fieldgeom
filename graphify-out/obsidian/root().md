@@ -22,7 +22,7 @@ FG_HD double root(double x) { return ::sqrt(x); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]

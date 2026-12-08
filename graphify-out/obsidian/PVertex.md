@@ -34,7 +34,7 @@ struct PVertex {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[decided]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[normal_4]] - `defines` [EXTRACTED]
+- [[normal_5]] - `defines` [EXTRACTED]
 - [[point_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

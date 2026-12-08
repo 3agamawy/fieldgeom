@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L610"
+location: "L621"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:610](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:610)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:621](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:621)
 
 ```cpp
 FG_HD Answer settle_side(const View& view, double px, double py, double pz, const Answer& from) {
@@ -39,11 +39,12 @@ FG_HD Answer settle_side(const View& view, double px, double py, double pz, cons
 
 ## Connections
 - [[Answer]] - `references` [EXTRACTED]
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [EXTRACTED]
-- [[lookup()]] - `calls` [EXTRACTED]
+- [[lookup()_1]] - `calls` [EXTRACTED]
+- [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

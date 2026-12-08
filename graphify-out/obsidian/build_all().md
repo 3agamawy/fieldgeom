@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
-location: "L998"
+community: "Community 129"
+location: "L1006"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_129
 ---
 
 # build_all()
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:998](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:998)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1006](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1006)
 
 ```cpp
-// Everything, from the tables to the sides. `view` is then complete.
+// Everything, from the tables to the sides. `view` is then complete, but for View::fine.
 template <class Exec>
 void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
   typename Exec::template Array<FaceT<float>> faces32(run);
@@ -75,6 +75,6 @@ void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[build_tree()]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [EXTRACTED]
+- [[sides()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_129

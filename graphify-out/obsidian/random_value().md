@@ -31,8 +31,8 @@ double random_value(std::mt19937_64& rng) {
 ## Connections
 - [[TEST()_21]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
+- [[mt19937_64_10]] - `references` [EXTRACTED]
 - [[random_interval()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

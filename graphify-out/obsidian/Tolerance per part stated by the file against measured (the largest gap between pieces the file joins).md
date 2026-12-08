@@ -17,6 +17,11 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:509-533](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:509)
 
 ```html
+  surface.colour = new Uint8Array(surface.patch.length * 4);
+  surface.colourBuffer = attribute(2, surface.colour, 4, gl.UNSIGNED_BYTE, gl.DYNAMIC_DRAW);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, surface.index, gl.STATIC_DRAW);
+  gl.bindVertexArray(null);
 }
 const PLAIN = [178, 188, 200];
 function colourSurface(mode) {
@@ -37,11 +42,6 @@ function colourSurface(mode) {
 // not be looked at from behind.
 const cutting = () => Boolean(sliceView.section && sliceView.plane && surface && surface.visible);
 const towardsViewer = (n) => n[0] * cam.rot[6] + n[1] * cam.rot[7] + n[2] * cam.rot[8];
-function cutPlane() {
-  const s = sliceView.plane;
-  if (!cutting()) return [0, 0, 0, 1];
-  const n = cross(s.u, s.v).map((c) => c * sliceView.side);
-  return [...n, n[0] * s.origin[0] + n[1] * s.origin[1] + n[2] * s.origin[2]];
 ```
 <!-- context:end -->
 

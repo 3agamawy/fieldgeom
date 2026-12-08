@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Crossing]] - code - include/fieldgeom/brep/bezier.h
-- [[at_3]] - code - include/fieldgeom/brep/bezier.h
+- [[at_4]] - code - include/fieldgeom/brep/bezier.h
 - [[certain]] - code - include/fieldgeom/brep/bezier.h
 - [[piece_1]] - code - include/fieldgeom/brep/bezier.h
-- [[uint32_t_32]] - code
+- [[uint32_t_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +29,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[Crossing]] - degree 6, connects to 2 communities
-- [[uint32_t_32]] - degree 2, connects to 1 community
+- [[uint32_t_31]] - degree 2, connects to 1 community

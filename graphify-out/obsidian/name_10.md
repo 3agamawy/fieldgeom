@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 124"
-location: "L90"
+community: "Community 132"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_132
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:90)
+in [[compile.cpp]] · [src/compile/compile.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:44)
 
 ```cpp
-  std::string name;  // optional, for people
+  std::string_view name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node]] - `defines` [EXTRACTED]
+- [[Size]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_132

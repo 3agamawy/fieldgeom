@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 91"
+community: "Community 78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_78
 ---
 
 # Face
@@ -17,10 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-bound_only()]] - `references` [EXTRACTED]
-- [[dot-corners()]] - `references` [EXTRACTED]
-- [[dot-read_loops()]] - `references` [EXTRACTED]
-- [[Named]] - `references` [EXTRACTED]
-- [[face_box()]] - `references` [EXTRACTED]
+- [[surface_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_78

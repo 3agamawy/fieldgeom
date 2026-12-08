@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L219"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:219](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:219)
+in [[probe.cpp]] · [apps/fg/probe.cpp:225](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:225)
 
 ```cpp
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -26,11 +26,14 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   std::string points_file;
   bool from_file = false;
   bool json = false;
+  bool gpu = false;
   std::vector<std::string> numbers;
   std::vector<std::string> sets;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--json") {
       json = true;
+    } else if (args[i] == "--gpu") {
+      gpu = true;
     } else if (args[i] == "--set") {
       if (i + 1 == args.size()) return usage("--set takes name=value");
       sets.push_back(args[++i]);
@@ -62,7 +65,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     points.push_back({v[0], v[1], v[2]});
   }
 
-  const auto engine = api::Engine::create();
+  // Many points are split over the processors. No result depends on it.
+  api::EngineConfig config;
+  config.threads = from_file ? std::max(1U, std::thread::hardware_concurrency()) : 1U;
+  config.gpu = gpu;
+  const auto engine = api::Engine::create(config);
   const std::shared_ptr<const api::Scene> scene =
       load_model(*engine, file, sets, "fg probe", err).scene;
   if (scene == nullptr) return 1;
@@ -79,7 +86,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     return 2;
   }
 
-  const auto job = engine->evaluate(scene, points);
+  eval::EvalOptions options;
+  options.within_mm = gpu ? kGpuWithin : 0.0;
+  const auto job = engine->evaluate(scene, points, options);
   const api::JobState evaluated = job->wait();
   if (evaluated != api::JobState::Succeeded) {
     err += "fg probe: " +
@@ -87,18 +96,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     return 1;
   }
   const std::span<const eval::Sample> samples = job->samples();
-  // The nearest surface point is given for a single point only: it costs a second evaluation.
-  std::optional<query::Closest> closest;
-  if (!from_file) closest = query::closest_point(*scene->program, points[0]);
-
-  if (json) {
-    JsonWriter w;
-    w.begin_object();
-    w.key("file").text(scene->import.file.name);
-    w.key("units").text("mm");
-    w.key("sign").text("negative inside");
+  if (const api::GpuUse& use = job->gpu(); gpu) {
 ```
-*… 14 more lines: [apps/fg/probe.cpp:219-312](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:219)*
+*… 28 more lines: [apps/fg/probe.cpp:225-332](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:225)*
 <!-- context:end -->
 
 ## Connections
@@ -109,7 +109,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[number()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[vector_16]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]

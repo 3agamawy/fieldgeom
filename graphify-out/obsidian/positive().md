@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 232"
+community: "Community 22"
 location: "L32"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_232
+  - community/Community_22
 ---
 
 # positive()
@@ -32,4 +32,4 @@ inline Tri positive(const Interval& v) {
 - [[on_arc()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_232
+#graphify/code #graphify/INFERRED #community/Community_22

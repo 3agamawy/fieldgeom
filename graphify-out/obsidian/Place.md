@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 129"
-location: "L45"
+community: "Community 245"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_245
 ---
 
 # Place
@@ -14,25 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Place` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:45)
+`fg::gpu::Place` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:35)
 
 ```cpp
+// Solid number `solid` of a list, in a place: `at` is its own frame in the world, `box` its box in
+// that frame. The same solid may stand in many places.
 struct Place {
-  u32 x, y, z, level;
+  std::uint32_t solid = 0;
+  Frame3 at;
+  Box3 box;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `references` [EXTRACTED]
-- [[Level]] - `references` [EXTRACTED]
-- [[Tree]] - `references` [EXTRACTED]
-- [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[centre_of()]] - `references` [EXTRACTED]
-- [[level_3]] - `defines` [EXTRACTED]
-- [[u32]] - `references` [EXTRACTED]
-- [[x_3]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
+- [[box_6]] - `defines` [EXTRACTED]
+- [[brick_engine.h]] - `contains` [EXTRACTED]
+- [[solid_5]] - `defines` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_245

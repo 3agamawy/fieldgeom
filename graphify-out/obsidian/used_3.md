@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
 community: "Community 62"
-location: "L89"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:89)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:110)
 
 ```cpp
-  std::uint64_t used = 0;      // read into the result
+  std::uint64_t used = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[Accounting]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 22
 ---
 
 # Community 136
 
-**Members:** 13 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Header]] - code - include/fieldgeom/step/part21.h
-- [[author]] - code - include/fieldgeom/step/part21.h
-- [[authorization]] - code - include/fieldgeom/step/part21.h
-- [[description]] - code - include/fieldgeom/step/part21.h
-- [[implementation_level]] - code - include/fieldgeom/step/part21.h
-- [[name_15]] - code - include/fieldgeom/step/part21.h
-- [[organization]] - code - include/fieldgeom/step/part21.h
-- [[originating_system_1]] - code - include/fieldgeom/step/part21.h
-- [[preprocessor_version]] - code - include/fieldgeom/step/part21.h
-- [[schemas_1]] - code - include/fieldgeom/step/part21.h
+- [[dot-Formula()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-at()_1]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-atom()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-now()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-power()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-product()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-sum()]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-take()_1]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-word()]] - code - tests/shape_fingerprint_test.cpp
+- [[Formula]] - code - tests/shape_fingerprint_test.cpp
+- [[Part_1]] - code - tests/shape_fingerprint_test.cpp
+- [[everything()]] - code - tests/shape_fingerprint_test.cpp
+- [[graph_1]] - code - tests/shape_fingerprint_test.cpp
+- [[i_]] - code - tests/shape_fingerprint_test.cpp
+- [[p__1]] - code - tests/shape_fingerprint_test.cpp
+- [[part_of()]] - code - tests/shape_fingerprint_test.cpp
+- [[parts()]] - code - tests/shape_fingerprint_test.cpp
+- [[root_1]] - code - tests/shape_fingerprint_test.cpp
+- [[size_t_7]] - code
 - [[string_10]] - code
-- [[time_stamp_1]] - code - include/fieldgeom/step/part21.h
-- [[vector_17]] - code
+- [[text_]] - code - tests/shape_fingerprint_test.cpp
+- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +45,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 163]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[Header]] - degree 14, connects to 2 communities
-- [[string_10]] - degree 2, connects to 1 community
-- [[vector_17]] - degree 2, connects to 1 community
+- [[parts()]] - degree 8, connects to 3 communities
+- [[Formula]] - degree 16, connects to 2 communities
+- [[Part_1]] - degree 8, connects to 2 communities
+- [[part_of()]] - degree 5, connects to 2 communities
+- [[everything()]] - degree 4, connects to 2 communities

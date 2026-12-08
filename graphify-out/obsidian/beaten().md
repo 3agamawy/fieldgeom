@@ -41,13 +41,13 @@ FG_HD bool beaten(const PartsT<R>& parts, const UseT<R>& u, const P<R>& c, R X) 
 ## Connections
 - [[dot-use_stays()]] - `calls` [INFERRED]
 - [[dot-vote_stays()]] - `calls` [INFERRED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 - [[span()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

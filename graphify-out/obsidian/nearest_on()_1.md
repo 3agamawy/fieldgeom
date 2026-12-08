@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 25"
+community: "Community 171"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_171
 ---
 
 # nearest_on()
@@ -25,11 +25,11 @@ inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p)
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[Nearest_5]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[nearest_on()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_171

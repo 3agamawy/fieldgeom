@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
-location: "L948"
+community: "Community 129"
+location: "L949"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_129
 ---
 
 # build_tree()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:948](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:948)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:949](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:949)
 
 ```cpp
 // `root`: one cell, the whole cube, with everything in its lists.
@@ -64,4 +64,4 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
 - [[grow()_3]] - `calls` [EXTRACTED]
 - [[lay_out()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_129

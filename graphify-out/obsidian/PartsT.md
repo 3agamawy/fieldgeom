@@ -31,6 +31,7 @@ struct PartsT {
 - [[Batch]] - `references` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
+- [[Fine]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[beaten()]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
@@ -38,8 +39,9 @@ struct PartsT {
 - [[curves]] - `defines` [EXTRACTED]
 - [[ends_2]] - `defines` [EXTRACTED]
 - [[faces]] - `defines` [EXTRACTED]
+- [[fine_of()]] - `references` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 - [[uses]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

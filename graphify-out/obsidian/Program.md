@@ -29,10 +29,13 @@ struct Program {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `references` [EXTRACTED]
+- [[dot-Builder()_1]] - `references` [EXTRACTED]
 - [[dot-Checker()]] - `references` [EXTRACTED]
+- [[dot-Chosen()]] - `references` [EXTRACTED]
 - [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[dot-Reference()]] - `references` [EXTRACTED]
+- [[dot-create()_1]] - `references` [EXTRACTED]
+- [[dot-get()_1]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Case_1]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
@@ -41,6 +44,7 @@ struct Program {
 - [[Elements]] - `references` [EXTRACTED]
 - [[ElementsElements()]] - `references` [EXTRACTED]
 - [[FaceSet]] - `references` [EXTRACTED]
+- [[GpuKeeper]] - `references` [EXTRACTED]
 - [[InstanceInfo]] - `references` [EXTRACTED]
 - [[Instr]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
@@ -63,6 +67,7 @@ struct Program {
 - [[face_count()]] - `references` [EXTRACTED]
 - [[face_sets]] - `defines` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
+- [[impl_]] - `references` [EXTRACTED]
 - [[instances_1]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]
 - [[leaf_range()]] - `references` [EXTRACTED]
@@ -77,7 +82,7 @@ struct Program {
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

@@ -26,6 +26,7 @@ struct Answer {
   float gx = 0.0F, gy = 0.0F, gz = 0.0F;
   std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
   std::uint32_t state = kAskReference;
+  std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
 };
 ```
 <!-- context:end -->
@@ -33,18 +34,21 @@ struct Answer {
 ## Connections
 - [[dot-evaluate()_2]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
+- [[answer_at()]] - `references` [EXTRACTED]
 - [[ask()]] - `references` [EXTRACTED]
 - [[bound_2]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[face_15]] - `defines` [EXTRACTED]
-- [[gx_1]] - `defines` [EXTRACTED]
-- [[gy_1]] - `defines` [EXTRACTED]
-- [[gz_1]] - `defines` [EXTRACTED]
+- [[gx]] - `defines` [EXTRACTED]
+- [[gy]] - `defines` [EXTRACTED]
+- [[gz]] - `defines` [EXTRACTED]
+- [[may_look_again()]] - `references` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
+- [[solid_3]] - `defines` [EXTRACTED]
 - [[state_4]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
-- [[value_8]] - `defines` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[value_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

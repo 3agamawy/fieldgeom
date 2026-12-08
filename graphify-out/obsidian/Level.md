@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 129"
-location: "L74"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Level` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:74)
+`fg::brep::brick::Level` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:75)
 
 ```cpp
 // The cells of one level that are to be split, with their lists.
@@ -48,19 +48,19 @@ struct Level {
 
 ## Connections
 - [[dot-Level()]] - `method` [EXTRACTED]
-- [[Array_8]] - `references` [EXTRACTED]
-- [[Place]] - `references` [EXTRACTED]
+- [[Array_10]] - `references` [EXTRACTED]
+- [[Place_1]] - `references` [EXTRACTED]
 - [[block_1]] - `defines` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
-- [[cells]] - `defines` [EXTRACTED]
+- [[cells_1]] - `defines` [EXTRACTED]
 - [[face_8]] - `defines` [EXTRACTED]
 - [[face0]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
-- [[place_3]] - `defines` [EXTRACTED]
+- [[place_4]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[upper_2]] - `defines` [EXTRACTED]
-- [[use]] - `defines` [EXTRACTED]
+- [[use_1]] - `defines` [EXTRACTED]
 - [[use0]] - `defines` [EXTRACTED]
 - [[vote_1]] - `defines` [EXTRACTED]
 - [[vote0]] - `defines` [EXTRACTED]

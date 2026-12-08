@@ -1,0 +1,37 @@
+---
+source_file: "src/gpu/brick_engine.cu"
+type: "code"
+community: "Community 28"
+location: "L514"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_28
+---
+
+# .none_again()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::gpu::Engine::none_again` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:514](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:514)
+
+```text
+  // An empty list with room for `most`.
+  Again none_again(std::size_t most) {
+    again_.resize(most);
+    run_.put(again_count_, std::vector<unsigned>{0U});
+    return {again_.data(), again_count_.data()};
+  }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
+- [[dot-put()_3]] - `calls` [INFERRED]
+- [[dot-score()_1]] - `calls` [EXTRACTED]
+- [[Again]] - `references` [EXTRACTED]
+- [[Engine]] - `method` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_28

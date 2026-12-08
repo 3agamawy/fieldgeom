@@ -304,13 +304,13 @@ Opening comment:
 - [[TEST()_4]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[codes()]] - `contains` [EXTRACTED]
+- [[codes()_1]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[ops()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

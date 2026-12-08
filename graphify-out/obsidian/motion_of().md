@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 184"
-location: "L255"
+community: "Community 48"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_48
 ---
 
 # motion_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:255](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:255)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:286](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:286)
 
 ```cpp
 // Runs that start near the surface and move and turn in small steps.
@@ -49,11 +49,12 @@ Motion motion_of(const Bricks& b, std::uint64_t seed, std::size_t runs, int step
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Motion]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[points_of()]] - `calls` [EXTRACTED]
-- [[size_t_13]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[points_of()_1]] - `calls` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
 - [[tool()]] - `calls` [EXTRACTED]
-- [[uint64_t_16]] - `references` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_48

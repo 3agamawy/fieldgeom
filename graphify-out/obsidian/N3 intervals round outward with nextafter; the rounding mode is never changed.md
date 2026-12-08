@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N2 | **Tape instructions are whole primitives, not arithmetic operations** | Identity, closest point, class and tight ranges are properties of primitives | Expensive after M1 |
 
-Open in VS Code: [docs/DECISIONS.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:108)
+Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:109)
 <!-- context:end -->
 
 ## Connections

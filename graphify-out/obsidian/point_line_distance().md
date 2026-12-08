@@ -24,7 +24,7 @@ def point_line_distance(p, a, d):
 <!-- context:end -->
 
 ## Connections
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[norm()_3]] - `calls` [EXTRACTED]

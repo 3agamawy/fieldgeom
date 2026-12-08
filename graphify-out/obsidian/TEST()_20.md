@@ -34,9 +34,10 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Engine.AShapeFileLoadsAsTheFieldOfItsGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:284): A shape file is the engine's own format: it loads through the same call as a STEP file, with no importer, and its field is the field of the graph it holds.
 - [`Engine.ADamagedShapeFileLoadsWithoutAFieldAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:334): A shape file that cannot be read is a scene without a field whose diagnostics say why, as for a damaged STEP file. No part of it is used.
 - [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:350)
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:384)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:404): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:435)
+- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:386): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:456)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:476): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:507)
 <!-- context:end -->
 
 ## Connections
@@ -54,7 +55,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
 - [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
 - [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine_1]] - `references` [EXTRACTED]
+- [[Engine_6]] - `references` [EXTRACTED]
 - [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
 - [[JobsRunSideBySide]] - `references` [EXTRACTED]
 - [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
@@ -62,8 +63,10 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[ReadsFromMemoryAsFromAFile]] - `references` [EXTRACTED]
 - [[StatesHaveNames]] - `references` [EXTRACTED]
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
+- [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_2]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[report_of()]] - `calls` [EXTRACTED]
 - [[some_points()]] - `calls` [EXTRACTED]
 

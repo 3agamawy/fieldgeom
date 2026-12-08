@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 179"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_179
 ---
 
 # cusp_side()
@@ -36,12 +36,10 @@ Vec3 cusp_side(const FaceSet::Data& d, const PFace& f, const Vec3& x, const Vec3
 <!-- context:end -->
 
 ## Connections
-- [[dot-in_trim()]] - `calls` [INFERRED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
-- [[foot_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_179

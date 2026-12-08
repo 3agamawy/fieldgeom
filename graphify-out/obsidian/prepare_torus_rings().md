@@ -104,7 +104,7 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
 ## Connections
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]

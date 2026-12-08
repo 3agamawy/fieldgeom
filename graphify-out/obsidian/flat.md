@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 116"
-location: "L155"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:155)
+in [[surface.cpp]] · [src/mesh/surface.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:159)
 
 ```cpp
   bool flat = true;

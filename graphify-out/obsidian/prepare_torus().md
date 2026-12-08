@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 12"
 location: "L500"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_12
 ---
 
 # prepare_torus()
@@ -92,11 +92,11 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
 
 ## Connections
 - [[dot-run()_2]] - `calls` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[arc_between()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -26,15 +26,15 @@ Where its members come from:
 - [[faces_beyond_edges_2]] - code - include/fieldgeom/brep/tessellate.h
 - [[frame_8]] - code - include/fieldgeom/brep/tessellate.h
 - [[grow()]] - code - src/brep/tessellate.cpp
-- [[max_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[max_2]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()_1]] - code - src/brep/tessellate.cpp
-- [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_8]] - code - include/fieldgeom/brep/tessellate.h
-- [[t0_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[uint32_t_41]] - code
+- [[min_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_12]] - code - include/fieldgeom/brep/tessellate.h
+- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[uint32_t_45]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_62]] - code
+- [[vector_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,14 +45,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[Extent]] - degree 15, connects to 5 communities
+- [[Extent]] - degree 15, connects to 6 communities
 - [[Reach]] - degree 11, connects to 3 communities
 - [[grow()]] - degree 5, connects to 2 communities
 - [[Arc]] - degree 7, connects to 1 community

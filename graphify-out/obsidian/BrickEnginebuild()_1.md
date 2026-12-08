@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 28"
-location: "L456"
+community: "Community 152"
+location: "L609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_152
 ---
 
 # BrickEngine::build()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::build` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:456](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:456)
+`fg::gpu::BrickEngine::build` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:609](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:609)
 
 ```text
 std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& tables, double& seconds,
@@ -34,10 +34,10 @@ std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& table
 - [[dot-make()]] - `calls` [EXTRACTED]
 - [[dot-why()]] - `calls` [EXTRACTED]
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[Tables_4]] - `references` [EXTRACTED]
+- [[Tables_5]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
-- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[string_21]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_152

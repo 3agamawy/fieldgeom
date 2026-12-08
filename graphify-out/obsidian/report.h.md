@@ -91,9 +91,9 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

@@ -26,7 +26,7 @@ using Resources = std::function<std::shared_ptr<const brep::FaceSet>(const graph
 - [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[Lowering]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
-- [[only()]] - `references` [EXTRACTED]
+- [[only()_1]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

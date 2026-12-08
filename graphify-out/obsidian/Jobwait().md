@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 54"
-location: "L134"
+community: "Community 83"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_83
 ---
 
 # Job::wait()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::wait` · in [[engine.cpp]] · [src/api/engine.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:134)
+`fg::api::Job::wait` · in [[engine.cpp]] · [src/api/engine.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:169)
 
 ```cpp
 JobState Job::wait() {
@@ -30,4 +30,4 @@ JobState Job::wait() {
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[progress]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_83

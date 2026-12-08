@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 83"
+community: "Community 3"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_83
+  - community/Community_3
 ---
 
 # R7: an import job runs on its own thread, polls for cancel and publishes its result only on success
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | R6 | **The JSON report has a fixed layout and is compared byte for byte with a stored copy per test file.** `FG_UPDATE_REPORTS=1` rewrites the copies after a deliberate change | Any change in what the reader makes of a file shows up as a diff to read | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:145](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:145)
+Open in VS Code: [docs/DECISIONS.md:146](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:146)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:145](vscode://file/C:/Users/3agamawy/fieldge
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `semantically_similar_to` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_83
+#graphify/rationale #graphify/INFERRED #community/Community_3

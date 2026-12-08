@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Diagnostics Test Helpers"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Diagnostics_Test_Helpers
 ---
 
 # gen_step_fixtures.py
@@ -1928,7 +1928,7 @@ converting that file to millimetres.
 - [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - `references` [INFERRED]
 - [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - `references` [INFERRED]
 - [[Units_1]] - `contains` [EXTRACTED]
-- [[Writer]] - `contains` [EXTRACTED]
+- [[Writer_1]] - `contains` [EXTRACTED]
 - [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `contains` [EXTRACTED]
 - [[box_solid()]] - `contains` [EXTRACTED]
@@ -1939,7 +1939,7 @@ converting that file to millimetres.
 - [[compose()_1]] - `contains` [EXTRACTED]
 - [[cone_apex_solid()]] - `contains` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `contains` [EXTRACTED]
-- [[cross()_4]] - `contains` [EXTRACTED]
+- [[cross()_3]] - `contains` [EXTRACTED]
 - [[cross_hole_solid()]] - `contains` [EXTRACTED]
 - [[cstr()]] - `contains` [EXTRACTED]
 - [[curve_param()]] - `contains` [EXTRACTED]
@@ -1949,7 +1949,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()_4]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]
@@ -1987,11 +1987,11 @@ converting that file to millimetres.
 - [[torus_piece_solid()]] - `contains` [EXTRACTED]
 - [[torus_solid()]] - `contains` [EXTRACTED]
 - [[tw()]] - `contains` [EXTRACTED]
-- [[unit()_1]] - `contains` [EXTRACTED]
+- [[unit()_3]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
 - [[write_assembly()]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L35"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:35)
+in [[probe.cpp]] · [apps/fg/probe.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:41)
 
 ```cpp
 // The shortest text that reads back as the same number.
@@ -32,7 +32,7 @@ std::string text_of(double v) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[text_of()_1]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

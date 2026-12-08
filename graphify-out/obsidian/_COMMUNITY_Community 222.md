@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 222
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Full]] - code - include/fieldgeom/brep/kernel.h
-- [[Half]] - code - include/fieldgeom/brep/kernel.h
-- [[Major]] - code - include/fieldgeom/brep/kernel.h
-- [[Minor]] - code - include/fieldgeom/brep/kernel.h
-- [[Sweep]] - code - include/fieldgeom/brep/kernel.h
+- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
+- [[code_3]] - code - include/fieldgeom/core/diagnostic.h
+- [[effect]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[line_4]] - code - include/fieldgeom/core/diagnostic.h
+- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[uint32_t_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[Sweep]] - degree 6, connects to 2 communities
+- [[Diagnostic]] - degree 25, connects to 9 communities

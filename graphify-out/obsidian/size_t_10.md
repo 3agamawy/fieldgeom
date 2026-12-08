@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 162"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/B-rep_Topology_Types
 ---
 
 # size_t
@@ -17,10 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `references` [EXTRACTED]
-- [[make_points()]] - `references` [EXTRACTED]
-- [[make_runs()]] - `references` [EXTRACTED]
-- [[simulate()]] - `references` [EXTRACTED]
-- [[timed()]] - `references` [EXTRACTED]
+- [[count()]] - `references` [EXTRACTED]
+- [[next_text()]] - `references` [EXTRACTED]
+- [[number_at()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

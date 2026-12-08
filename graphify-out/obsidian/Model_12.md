@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 194"
+community: "Community 41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_41
 ---
 
 # Model
@@ -17,14 +17,14 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[brep_support.h]] - `imports` [EXTRACTED]
-- [[face_cloud()]] - `references` [EXTRACTED]
-- [[face_loops()]] - `references` [EXTRACTED]
-- [[loop_points()]] - `references` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[solid_points()]] - `references` [EXTRACTED]
-- [[to_boundary()]] - `references` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
-- [[winding()]] - `references` [EXTRACTED]
+- [[dot-Counter()]] - `references` [EXTRACTED]
+- [[Counter]] - `references` [EXTRACTED]
+- [[code_of()_1]] - `references` [EXTRACTED]
+- [[fingerprint()_2]] - `references` [EXTRACTED]
+- [[has_data()]] - `references` [EXTRACTED]
+- [[in_frame()]] - `references` [EXTRACTED]
+- [[pointers_of()]] - `references` [EXTRACTED]
+- [[seams_of()]] - `references` [EXTRACTED]
+- [[seen_from()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_41

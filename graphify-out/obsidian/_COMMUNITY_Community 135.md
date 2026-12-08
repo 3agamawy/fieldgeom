@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 26
 ---
 
 # Community 135
 
-**Members:** 34 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,40 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-direction3()]] - code - src/step/reader_impl.h
-- [[dot-follow()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-point3()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-shell()]] - code - src/step/reader_impl.h
-- [[dot-src()]] - code - src/step/reader_impl.h
-- [[dot-text()_1]] - code - src/step/reader_impl.h
-- [[dot-unusable()]] - code - src/step/reader_impl.h
-- [[dot-use()_2]] - code - src/step/reader_impl.h
-- [[Context_3]] - code
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerframe()]] - code - src/step/reader_geometry.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Readersolid()]] - code - src/step/reader_topology.cpp
-- [[Readervertex()]] - code - src/step/reader_topology.cpp
-- [[Transform_2]] - code
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_9]] - code
-- [[uint32_t_13]] - code
-- [[uint64_t_8]] - code
+- [[Assembly]] - code - include/fieldgeom/io/importer.h
+- [[Component]] - code - include/fieldgeom/io/importer.h
+- [[ImportResult]] - code - include/fieldgeom/io/importer.h
+- [[ImporterInfo]] - code - include/fieldgeom/io/importer.h
+- [[accounting_1]] - code - include/fieldgeom/io/importer.h
+- [[assembly_1]] - code - include/fieldgeom/io/importer.h
+- [[cancelled]] - code - include/fieldgeom/io/importer.h
+- [[census]] - code - include/fieldgeom/io/importer.h
+- [[children]] - code - include/fieldgeom/io/importer.h
+- [[components]] - code - include/fieldgeom/io/importer.h
+- [[diagnostics_2]] - code - include/fieldgeom/io/importer.h
+- [[extensions]] - code - include/fieldgeom/io/importer.h
+- [[file_1]] - code - include/fieldgeom/io/importer.h
+- [[function]] - code
+- [[int32_t]] - code
+- [[measure()]] - code - src/io/report.cpp
+- [[name_11]] - code - include/fieldgeom/io/importer.h
+- [[name_12]] - code - include/fieldgeom/io/importer.h
+- [[part_2]] - code - include/fieldgeom/io/importer.h
+- [[parts_2]] - code - include/fieldgeom/io/importer.h
+- [[roots]] - code - include/fieldgeom/io/importer.h
+- [[source_2]] - code - include/fieldgeom/io/importer.h
+- [[uint64_t_7]] - code
+- [[vector_17]] - code
+- [[version_1]] - code - include/fieldgeom/io/importer.h
+- [[visit()]] - code - src/io/importer.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,22 +49,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 66 edges to [[_COMMUNITY_Community 7]]
-- 34 edges to [[_COMMUNITY_Community 8]]
-- 15 edges to [[_COMMUNITY_Community 173]]
-- 6 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 168]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 9 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 9 communities
-- [[dot-use()_2]] - degree 24, connects to 4 communities
-- [[dot-follow()]] - degree 16, connects to 4 communities
-- [[dot-unusable()]] - degree 15, connects to 4 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
+- [[ImportResult]] - degree 53, connects to 25 communities
+- [[Component]] - degree 12, connects to 5 communities
+- [[Assembly]] - degree 11, connects to 5 communities
+- [[ImporterInfo]] - degree 9, connects to 5 communities
+- [[visit()]] - degree 7, connects to 3 communities

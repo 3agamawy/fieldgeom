@@ -43,12 +43,13 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 ## Connections
 - [[Engine_1]] - `references` [EXTRACTED]
 - [[LoadJob]] - `references` [INFERRED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[edited()]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

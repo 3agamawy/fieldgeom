@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 17"
-location: "L84"
+community: "Community 132"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_132
 ---
 
 # .eval()
@@ -14,14 +14,64 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::eval` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:84)
+`fg::api::GpuEvaluator::eval` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:25)
 
 ```cpp
-  FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
+  void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
+            std::span<eval::Sample> out) const override;
+```
+
+Defined at [src/api/gpu_evaluator.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:115):
+
+```cpp
+void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
+                        std::span<eval::Sample> out) const {
+  const std::lock_guard<std::mutex> lock(impl_->mutex);
+  const std::size_t n = std::min(points.size(), out.size());
+  if (n == 0) return;
+  std::vector<brep::brick::Answer> answers(n);
+  gpu::BrickTimes times;
+  std::string why;
+  if (!(options.within_mm > 0.0) || !impl_->card->evaluate(points.first(n), answers, times, why)) {
+    std::fill(answers.begin(), answers.end(), brep::brick::Answer{});
+    if (!why.empty()) impl_->use.why = why;  // the reference answers them all
+  }
+  std::vector<std::size_t> left;
+  for (std::size_t i = 0; i < n; ++i) {
+    const brep::brick::Answer& a = answers[i];
+    const double bound = static_cast<double>(a.bound) + impl_->slack;
+    if (a.state != brep::brick::kCertified || bound > options.within_mm) {
+      left.push_back(i);
+      continue;
+    }
+    const compile::Leaf& leaf = impl_->program->leaves[impl_->leaf[a.solid]];
+    eval::Sample& s = out[i];
+    s.value = a.value;
+    s.error_bound = bound;
+    s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
+    s.patch = {leaf.source.v, a.face, leaf.instance};
+    s.status = eval::Status::Certified;
+  }
+  impl_->use.points += n;
+  impl_->use.left += left.size();
+  if (left.empty()) return;
+  const Clock::time_point start = Clock::now();
+  std::vector<Vec3> ask(left.size());
+  std::vector<eval::Sample> said(left.size());
+  for (std::size_t k = 0; k < left.size(); ++k) ask[k] = points[left[k]];
+  impl_->reference->eval(ask, options, said);
+  for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
+  impl_->use.asking += std::chrono::duration<double>(Clock::now() - start).count();
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_1]] - `method` [EXTRACTED]
+- [[EvalOptions]] - `references` [EXTRACTED]
+- [[GpuEvaluator]] - `method` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_132

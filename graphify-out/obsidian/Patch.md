@@ -29,14 +29,14 @@ struct Patch {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
+- [[at_11]] - `defines` [EXTRACTED]
 - [[ball()]] - `references` [EXTRACTED]
-- [[function]] - `references` [EXTRACTED]
+- [[function_2]] - `references` [EXTRACTED]
 - [[lu]] - `defines` [EXTRACTED]
 - [[lv]] - `defines` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[rect()]] - `references` [EXTRACTED]
-- [[turned()_1]] - `references` [EXTRACTED]
+- [[turned()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

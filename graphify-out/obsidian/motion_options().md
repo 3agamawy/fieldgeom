@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 162"
-location: "L41"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:41)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:42)
 
 ```cpp
 // For scores of motions (brick_score.h): a cube that has room for the tool and its holder, and an

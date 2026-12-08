@@ -30,8 +30,8 @@ std::string first_error(std::initializer_list<std::string> errors) {
 
 ## Connections
 - [[check()_3]] - `calls` [EXTRACTED]
-- [[initializer_list_1]] - `references` [EXTRACTED]
+- [[initializer_list_2]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

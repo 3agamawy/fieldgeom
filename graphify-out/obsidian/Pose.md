@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 29"
-location: "L30"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Pose` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:30)
+`fg::brep::brick::Pose` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:34)
 
 ```cpp
 struct Pose {
@@ -34,6 +34,7 @@ struct Pose {
 - [[ask()_1]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
+- [[full_score()]] - `references` [EXTRACTED]
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[run]] - `defines` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
@@ -41,11 +42,11 @@ struct Pose {
 - [[score_pose()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
-- [[turn_2]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[turn_3]] - `defines` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 - [[unused]] - `defines` [EXTRACTED]
-- [[x_13]] - `defines` [EXTRACTED]
-- [[y_10]] - `defines` [EXTRACTED]
-- [[z_11]] - `defines` [EXTRACTED]
+- [[x_15]] - `defines` [EXTRACTED]
+- [[y_11]] - `defines` [EXTRACTED]
+- [[z_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

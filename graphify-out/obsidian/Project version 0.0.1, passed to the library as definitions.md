@@ -17,6 +17,8 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
 
 ```cmake
+  src/brep/bricks_score.cpp
+  src/compile/compile.cpp
   src/eval/reference.cpp
   src/query/query.cpp
   src/feature/check.cpp
@@ -32,6 +34,7 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
+  src/api/gpu_evaluator.cpp
   src/api/scene.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
@@ -39,9 +42,6 @@ target_include_directories(fieldgeom PUBLIC include)
 target_compile_definitions(
   fieldgeom
   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
-          FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
-fg_set_compiler_flags(fieldgeom)
-include(cmake/FgCuda.cmake)
 ```
 <!-- context:end -->
 

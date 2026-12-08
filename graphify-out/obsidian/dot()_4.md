@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L46"
+community: "Community 9"
+location: "L140"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - graphify/INFERRED
+  - community/Community_9
 ---
 
 # dot()
@@ -14,23 +14,58 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:46](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:46)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:140)
 
-```python
-def dot(a, b):
-    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+```cpp
+FG_HD float dot(V3 a, V3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[curve_param()]] - `calls` [EXTRACTED]
-- [[cut_cone_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[inverse()_1]] - `calls` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
+- [[dot-corners()]] - `calls` [INFERRED]
+- [[dot-face()_2]] - `calls` [INFERRED]
+- [[dot-find_crossings()]] - `calls` [INFERRED]
+- [[dot-leaf()]] - `calls` [INFERRED]
+- [[dot-look()]] - `calls` [INFERRED]
+- [[dot-make_triangles()]] - `calls` [INFERRED]
+- [[dot-normal_of()]] - `calls` [INFERRED]
+- [[dot-place_corners()]] - `calls` [INFERRED]
+- [[dot-surface()_3]] - `calls` [INFERRED]
+- [[dot-turned()]] - `calls` [INFERRED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
+- [[V3]] - `references` [EXTRACTED]
+- [[along()]] - `calls` [INFERRED]
+- [[ask()_1]] - `calls` [INFERRED]
+- [[brick_kernel.h]] - `contains` [EXTRACTED]
+- [[cross_edge()]] - `calls` [INFERRED]
+- [[cross_pieces()]] - `calls` [INFERRED]
+- [[crossings()]] - `calls` [INFERRED]
+- [[face_box()]] - `calls` [INFERRED]
+- [[finish_radial()]] - `calls` [EXTRACTED]
+- [[foot_of()]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[meet()]] - `calls` [INFERRED]
+- [[multiply()]] - `calls` [INFERRED]
+- [[nearby()]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
+- [[odd()]] - `calls` [INFERRED]
+- [[on_arc()]] - `calls` [INFERRED]
+- [[on_path()]] - `calls` [INFERRED]
+- [[on_stand_in()]] - `calls` [INFERRED]
+- [[own_frame()]] - `calls` [INFERRED]
+- [[placed()_2]] - `calls` [INFERRED]
+- [[prepare_torus()]] - `calls` [INFERRED]
+- [[radial()_1]] - `calls` [EXTRACTED]
+- [[read_ends()]] - `calls` [INFERRED]
+- [[short_arc()]] - `calls` [INFERRED]
+- [[side_by_nearest()]] - `calls` [INFERRED]
+- [[to_frame()]] - `calls` [INFERRED]
+- [[to_segment()]] - `calls` [INFERRED]
+- [[to_stand_in()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
+- [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/INFERRED #community/Community_9

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 159"
-location: "L109"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:109)
+`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:126)
 
 ```cpp
 // Drawing the surface of a scene as triangles, for display only.
@@ -22,6 +22,7 @@ class SurfaceJob final : public Job {
  public:
   // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
   const mesh::Surface& surface() const;
+  const GpuUse& gpu() const;  // after wait()
 
  private:
   friend class Engine;
@@ -32,9 +33,11 @@ class SurfaceJob final : public Job {
 <!-- context:end -->
 
 ## Connections
+- [[dot-gpu()_1]] - `method` [EXTRACTED]
 - [[dot-surface()_1]] - `method` [EXTRACTED]
 - [[Enginesurface()]] - `references` [EXTRACTED]
 - [[Job]] - `inherits` [EXTRACTED]
+- [[SurfaceJobgpu()]] - `method` [EXTRACTED]
 - [[SurfaceJobsurface()]] - `method` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[view()]] - `references` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 12"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_12
 ---
 
 # nearest_on_ellipse()
@@ -109,4 +109,4 @@ Nearest nearest_on_ellipse(const Stretch& st, const IVec3& p) {
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 232"
+community: "Community 9"
 location: "L839"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_9
 ---
 
 # to_segment()
@@ -30,8 +30,8 @@ double to_segment(const Vec3& a, const Vec3& b, const Vec3& p) {
 - [[TEST()_3]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[to_stand_in()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_9

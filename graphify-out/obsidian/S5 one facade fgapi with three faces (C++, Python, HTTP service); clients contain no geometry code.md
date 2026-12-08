@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | S4 | **Line endings are LF in the repository, enforced by `.gitattributes`** | Byte-identical files across machines, which deterministic serialization will rely on | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:96)
+Open in VS Code: [docs/DECISIONS.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:97)
 <!-- context:end -->
 
 ## Connections

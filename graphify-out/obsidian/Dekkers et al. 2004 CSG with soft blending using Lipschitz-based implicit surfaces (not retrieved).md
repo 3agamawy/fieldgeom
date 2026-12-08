@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 2"
+community: "Community 47"
 location: "L1124"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_47
 ---
 
 # Dekkers et al. 2004: CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)
@@ -35,4 +35,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1124](vscode://file/C:/Users/3agamaw
 - [[Not obtained yet four documents]] - `references` [EXTRACTED]
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_2
+#graphify/paper #graphify/EXTRACTED #community/Community_47

@@ -14,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:421](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:421)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:421-425](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:421)
 
 ```html
-let uniforms = {};
+void main() {
+  if (dot(cut.xyz, at) > cut.w) discard;
+  vec3 c = mod(run, 2.0 * dash) < dash ? col_a : col_b;
+  colour = vec4(mix(c, force.rgb, force.a), 1.0);
+}`;
 ```
 <!-- context:end -->
 

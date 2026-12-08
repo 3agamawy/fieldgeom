@@ -78,7 +78,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[one_edge()]] - `calls` [EXTRACTED]
 - [[one_spline_edge()]] - `calls` [EXTRACTED]
 - [[quarter()]] - `calls` [EXTRACTED]
-- [[read_file()_5]] - `calls` [EXTRACTED]
+- [[read_file()_4]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[uniform()]] - `calls` [EXTRACTED]
 

@@ -1250,7 +1250,7 @@ Opening comment:
 - [[Star]] - `contains` [EXTRACTED]
 - [[TEST()_25]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_1]] - `contains` [EXTRACTED]
+- [[at()_4]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -1270,7 +1270,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

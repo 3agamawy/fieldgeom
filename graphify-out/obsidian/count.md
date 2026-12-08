@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 116"
-location: "L156"
+community: "Community 104"
+location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_104
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:156)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:207](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:207)
 
-```cpp
-  std::uint32_t count = 0;
+```text
+  unsigned* count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sheet]] - `defines` [EXTRACTED]
+- [[Again]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_104

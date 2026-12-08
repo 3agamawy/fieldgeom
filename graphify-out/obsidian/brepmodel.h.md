@@ -239,7 +239,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_8]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[BSplineCurve]] - `contains` [EXTRACTED]
 - [[CoEdge]] - `contains` [EXTRACTED]
 - [[Curve]] - `contains` [EXTRACTED]
@@ -265,12 +265,11 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[probe.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

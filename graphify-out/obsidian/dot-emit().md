@@ -28,7 +28,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:229](vscode://file/C:/Users/3agam
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Op]] - `references` [EXTRACTED]
+- [[Op_1]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

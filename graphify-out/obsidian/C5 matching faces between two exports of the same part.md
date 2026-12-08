@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 47"
+community: "Community 96"
 location: "L184"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_96
 ---
 
 # C5: matching faces between two exports of the same part
@@ -23,7 +23,7 @@ tags:
 > exports again, entity ids change. Whether faces can be matched by names in the file depends on the
 > exporting system (question A2). I will report what your files contain after P6.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:288](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:288)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:309](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:309)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +34,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:288](vscode://file/C:/Users/3agamawy/fi
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_96

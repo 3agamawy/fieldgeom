@@ -170,10 +170,10 @@ class Parser {
 - [[pending_word_]] - `defines` [EXTRACTED]
 - [[prev_line_]] - `defines` [EXTRACTED]
 - [[stack_]] - `defines` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 - [[token_]] - `defines` [EXTRACTED]
 - [[truncation_reported_]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[unordered_map]] - `references` [EXTRACTED]
 - [[vector]] - `references` [EXTRACTED]
 

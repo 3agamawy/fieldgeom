@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L219"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:219](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:219)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:259](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:259)
 
 ```text
 __device__ inline unsigned long long key(const Score& s) {

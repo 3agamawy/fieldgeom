@@ -24,6 +24,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1000](vscode://file/C
 
 ## Connections
 - [[dot-text()_2]] - `calls` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

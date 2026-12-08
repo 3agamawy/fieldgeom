@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 89"
-location: "L317"
+community: "Community 124"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_124
 ---
 
 # .use()
@@ -14,29 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:317)
+`fg::api::GpuEvaluator::use` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:30)
 
 ```cpp
-  std::uint32_t use(std::uint32_t curve, const Vec3& n, std::uint32_t name) {
-    brick::UseT<double> u{};
-    u.n = flat(n);
-    u.curve = curve;
-    u.name = name;
-    t_.uses.push_back(u);
-    return static_cast<std::uint32_t>(t_.uses.size() - 1);
-  }
+  GpuUse use() const;  // since it was made
+```
+
+Defined at [src/api/gpu_evaluator.cpp:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:161):
+
+```cpp
+GpuUse GpuEvaluator::use() const {
+  const std::lock_guard<std::mutex> lock(impl_->mutex);
+  return impl_->use;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-all()_1]] - `calls` [EXTRACTED]
-- [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[dot-tip()]] - `calls` [EXTRACTED]
-- [[Filler]] - `method` [EXTRACTED]
-- [[Point]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[flat()]] - `calls` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[GpuEvaluator]] - `method` [EXTRACTED]
+- [[GpuUse]] - `references` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_124

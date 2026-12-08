@@ -5,7 +5,7 @@ community: "Community 58"
 location: "L62"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_58
 ---
 
@@ -30,10 +30,11 @@ using Scalar = std::variant<double, ParamId>;
 - [[Node]] - `references` [EXTRACTED]
 - [[TEST()_4]] - `calls` [INFERRED]
 - [[TEST()_1]] - `calls` [INFERRED]
-- [[TEST()_27]] - `calls` [INFERRED]
+- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[block_with_hole()]] - `calls` [INFERRED]
 - [[block_with_hole()_2]] - `calls` [INFERRED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[one_of_everything()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/INFERRED #community/Community_58

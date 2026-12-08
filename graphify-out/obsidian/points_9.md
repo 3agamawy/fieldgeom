@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 6"
-location: "L465"
+community: "Community 184"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_184
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:465](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:465)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:36)
 
 ```cpp
-  std::size_t points;
+  std::size_t points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Undo]] - `defines` [EXTRACTED]
+- [[Tally_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_184

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 202
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,14 +16,19 @@ Where its members come from:
 ## Members
 - [[BrickEnginebuild()]] - code - src/gpu/brick_engine_none.cpp
 - [[BrickEnginecreate()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[Tables_3]] - code
+- [[BrickEnginejoin()]] - code - src/gpu/brick_engine_none.cpp
+- [[Place_6]] - code
+- [[Tables_4]] - code
 - [[brick_engine_none.cpp]] - code - src/gpu/brick_engine_none.cpp
 - [[devices()_1]] - code - src/gpu/brick_engine_none.cpp
 - [[pinned()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[size_t_15]] - code
-- [[string_35]] - code
-- [[unique_ptr_6]] - code
+- [[shared_ptr_15]] - code
+- [[size_t_18]] - code
+- [[span_15]] - code
+- [[string_40]] - code
+- [[unique_ptr_7]] - code
 - [[unpin()_1]] - code - src/gpu/brick_engine_none.cpp
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,11 +38,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[BrickEnginecreate()_1]] - degree 5, connects to 2 communities
-- [[brick_engine_none.cpp]] - degree 6, connects to 1 community
+- [[BrickEnginejoin()]] - degree 8, connects to 1 community
+- [[brick_engine_none.cpp]] - degree 7, connects to 1 community
 - [[BrickEnginebuild()]] - degree 5, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L242"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:242](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:242)
+in [[surface.cpp]] · [src/mesh/surface.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:253)
 
 ```cpp
   Surface run() {
@@ -55,8 +55,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:242](vscode://file/C:/Users/3agamawy
 - [[dot-make_triangles()]] - `calls` [EXTRACTED]
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[dot-split()]] - `calls` [EXTRACTED]
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

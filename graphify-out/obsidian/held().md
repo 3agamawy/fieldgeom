@@ -27,7 +27,7 @@ FG_HD R held(R v, R lo, R hi) {
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
 - [[dot-beats_box()]] - `calls` [EXTRACTED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [EXTRACTED]

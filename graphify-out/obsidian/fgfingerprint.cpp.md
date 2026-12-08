@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp) · 138 lines
+File [apps/fg/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp) · 195 lines
 
 Recent commits:
 
+- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
 - 2026-12-07 · `8a876e34` · fg fingerprint
 
-> [!abstract]- Full source (138 lines)
+> [!abstract]- Full source (195 lines)
 > ```cpp
 > #include "fingerprint.h"
 >
@@ -33,16 +34,21 @@ Recent commits:
 > #include "fieldgeom/brep/check.h"
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/brep/fingerprint.h"
+> #include "fieldgeom/graph/fingerprint.h"
+> #include "fieldgeom/graph/graph.h"
+> #include "model.h"
 >
 > namespace fg::cli {
 > namespace {
 >
 > const char* const kUsage =
->     "usage: fg fingerprint <file>... [--equation] [--check]\n"
->     "The fingerprint of every solid of a STEP file: a code that stays the same when the part is\n"
->     "moved or turned, and changes when the part does.\n"
->     "--equation also prints the equation of its field. --check moves and turns each solid five\n"
->     "times, and holds the equation against the engine at 200 points.\n";
+>     "usage: fg fingerprint <file>... [--equation] [--check] [--set <name>=<value>]\n"
+>     "The fingerprint of a shape file, or of every solid of a STEP file: a code that stays the "
+>     "same\n"
+>     "when the part is moved or turned, and changes when the part does.\n"
+>     "--equation also prints the equation of its field. --check moves and turns each part five\n"
+>     "times. For a solid it also holds the equation against the engine at 200 points.\n"
+>     "--set gives a parameter of a shape file a new value. The file is not written.\n";
 >
 > std::string short_number(double v) {
 >   char buffer[40];
@@ -51,18 +57,56 @@ Recent commits:
 >   return std::string(buffer, end);
 > }
 >
+> Frame3 any_place(std::mt19937_64& rng) {
+>   const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
+>   Frame3 f;
+>   double skew = 0.0;
+>   while (!make_frame({1000.0 * any(), 1000.0 * any(), 1000.0 * any()}, {any(), any(), any()},
+>                      {any(), any(), any()}, f, skew)) {
+>   }
+>   return f;
+> }
+>
+> // A part that was designed here.
+> int shape(const api::Scene& scene, bool equation, bool checking, std::string& out) {
+>   const graph::Fingerprint print = graph::fingerprint(scene.graph, scene.root);
+>   out += "  " + (print.code.empty() ? std::string("(no code)") : print.code);
+>   int code = print.complete ? 0 : 2;
+>   if (!print.complete) out += "  INCOMPLETE: " + print.missing;
+>   if (checking && print.complete) {
+>     std::mt19937_64 rng(1);
+>     bool same = true;
+>     for (int i = 0; i < 5; ++i) {
+>       const Frame3 f = any_place(rng);
+>       graph::Graph moved = scene.graph;
+>       const graph::NodeId at = moved.add(graph::Kind::Transform, {scene.root},
+>                                          {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z,
+>                                           f.y.x, f.y.y, f.y.z, f.z.x, f.z.y, f.z.z});
+>       // Twice the same size, half the size again: the move goes down into every piece.
+>       const graph::NodeId twice = moved.add(graph::Kind::Scale, {at}, {2.0});
+>       const graph::NodeId again = moved.add(graph::Kind::Scale, {twice}, {0.5});
+>       same = same && graph::fingerprint(moved, at).code == print.code &&
+>              graph::fingerprint(moved, again).code == print.code;
+>     }
+>     out += same ? "  moves checked" : "  FAILED: another code after a move";
+>     code = same ? code : 1;
+>   }
+>   out += "\n";
+>   if (equation && !print.formula.empty()) {
+>     out += "\n" + print.formula;
+>     if (!print.place.empty()) out += "# The part is " + print.place + ".\n";
+>     out += "\n";
+>   }
+>   return code;
+> }
+>
 > // One line. Empty when everything holds and `worst` is the largest difference, in mm.
 > std::string check(const brep::Model& model, std::uint32_t solid, const brep::FaceSet& set,
 >                   const brep::Fingerprint& print, double& worst) {
 >   std::mt19937_64 rng(1);
 >   const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
 >   for (int i = 0; i < 5; ++i) {
->     Frame3 f;
->     double skew = 0.0;
->     while (!make_frame({1000.0 * any(), 1000.0 * any(), 1000.0 * any()}, {any(), any(), any()},
->                        {any(), any(), any()}, f, skew)) {
->     }
->     if (brep::fingerprint(brep::in_frame(model, solid, f), 0).code != print.code) {
+>     if (brep::fingerprint(brep::in_frame(model, solid, any_place(rng)), 0).code != print.code) {
 >       return "another code after a move";
 >     }
 >   }
@@ -94,6 +138,7 @@ Recent commits:
 >
 > int fingerprint(const std::vector<std::string>& args, std::string& out, std::string& err) {
 >   std::vector<std::string> files;
+>   std::vector<std::string> sets;
 >   bool equation = false;
 >   bool checking = false;
 >   for (std::size_t i = 1; i < args.size(); ++i) {
@@ -101,6 +146,8 @@ Recent commits:
 >       equation = true;
 >     } else if (args[i] == "--check") {
 >       checking = true;
+>     } else if (args[i] == "--set" && i + 1 < args.size()) {
+>       sets.push_back(args[++i]);
 >     } else if (!args[i].starts_with("--")) {
 >       files.push_back(args[i]);
 >     } else {
@@ -115,14 +162,19 @@ Recent commits:
 >   const auto engine = api::Engine::create();
 >   int code = 0;
 >   for (const std::string& file : files) {
->     const auto job = engine->load_file(file);
->     const api::JobState state = job->wait();
+>     const Model model = load_model(*engine, file, sets, "fg fingerprint", err);
+>     if (model.scene == nullptr) {
+>       code = 1;
+>       continue;
+>     }
+>     const bool is_shape = model.scene->import.file.format == "fieldgeom shape";
 >     std::string why;
->     if (state != api::JobState::Succeeded) {
->       why = state == api::JobState::Failed ? job->failure() : "cancelled";
->     } else if (job->scene()->import.file.format == "fieldgeom shape") {
->       why = "a shape file has no fingerprint yet, only a STEP file";
->     } else if (job->scene()->solids.empty()) {
+>     if (is_shape && model.scene->program == nullptr) {
+>       why = "the shape has no field";
+>       for (const Diagnostic& d : model.scene->diagnostics.items()) {
+>         if (d.severity == Severity::Error) why = d.code + ": " + d.message;
+>       }
+>     } else if (!is_shape && model.scene->solids.empty()) {
 >       why = "no solid was read";
 >     }
 >     if (!why.empty()) {
@@ -131,8 +183,14 @@ Recent commits:
 >       continue;
 >     }
 >     out += file + "\n";
->     for (const api::SceneSolid& s : job->scene()->solids) {
->       const io::Part& part = job->scene()->import.parts[s.part];
+>     for (const std::string& edit : model.edits) out += "  " + edit + "\n";
+>     if (is_shape) {
+>       const int got = shape(*model.scene, equation, checking, out);
+>       code = got == 1 || code == 0 ? got : code;
+>       continue;
+>     }
+>     for (const api::SceneSolid& s : model.scene->solids) {
+>       const io::Part& part = model.scene->import.parts[s.part];
 >       const brep::Fingerprint print = brep::fingerprint(part.model, s.solid);
 >       out += "  " + print.code + "  " + (part.name.empty() ? "(no name)" : part.name);
 >       if (part.model.solids.size() > 1) out += ", solid " + std::to_string(s.solid + 1);
@@ -165,6 +223,7 @@ Recent commits:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[any_place()]] - `contains` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
@@ -173,8 +232,12 @@ Recent commits:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
+- [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[fingerprint()]] - `contains` [EXTRACTED]
+- [[graph.h]] - `imports` [EXTRACTED]
+- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
+- [[shape()_1]] - `contains` [EXTRACTED]
 - [[short_number()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

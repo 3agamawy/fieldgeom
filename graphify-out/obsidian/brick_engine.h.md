@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 73 lines
+File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 86 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -32,7 +33,7 @@ Opening comment:
 // use it, and without the toolkit it still builds: create() then returns null and says why.
 ```
 
-> [!abstract]- Full source (73 lines)
+> [!abstract]- Full source (86 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -50,6 +51,7 @@ Opening comment:
 >
 > #include "fieldgeom/brep/brick_score.h"
 > #include "fieldgeom/brep/bricks.h"
+> #include "fieldgeom/core/ivec.h"
 > #include "fieldgeom/core/vec.h"
 >
 > namespace fg::gpu {
@@ -65,6 +67,14 @@ Opening comment:
 > // How many graphics cards there are.
 > int devices();
 >
+> // Solid number `solid` of a list, in a place: `at` is its own frame in the world, `box` its box in
+> // that frame. The same solid may stand in many places.
+> struct Place {
+>   std::uint32_t solid = 0;
+>   Frame3 at;
+>   Box3 box;
+> };
+>
 > class BrickEngine {
 >  public:
 >   // Takes over bricks that the processor has built. `device` is below devices().
@@ -73,6 +83,10 @@ Opening comment:
 >   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
 >   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
 >                                             std::string& why, int device = 0);
+>   // Several solids on one card, answered as one (brep/brick_scene.h). Answer::solid and
+>   // Score::solid are then numbers of places.
+>   static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
+>                                            std::span<const Place> places, std::string& why);
 >   virtual ~BrickEngine() = default;
 >   virtual std::string device() const = 0;
 >   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
@@ -83,7 +97,7 @@ Opening comment:
 >                      std::span<const brep::brick::Pose> poses, float tolerance,
 >                      const TakePoses& take, std::span<brep::brick::Score> runs,
 >                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
->   // The bricks, back from the card. Bricks::set is left alone.
+>   // The bricks, back from the card. Bricks::set is left alone. Not for joined solids.
 >   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 > };
 >
@@ -95,9 +109,9 @@ Opening comment:
 > };
 >
 > // Scores all poses on all engines at once: one for each card, each with the bricks of the same
-> // solid. A card that is done takes the next poses, so a faster one does more. The scores do not
-> // depend on how many there are. `set` is the solid itself, for what is left over.
-> bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+> // solid or solids. A card that is done takes the next poses, so a faster one does more. The scores
+> // do not depend on how many there are. `solids` are the solids themselves, for what is left over.
+> bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
 >            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
 >            float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,
 >            ScoreReport& report, std::string& why);
@@ -113,6 +127,7 @@ Opening comment:
 ## Connections
 - [[BrickEngine]] - `contains` [EXTRACTED]
 - [[BrickTimes]] - `contains` [EXTRACTED]
+- [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]
 - [[TakePoses]] - `contains` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
@@ -122,12 +137,14 @@ Opening comment:
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
+- [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
-- [[span_21]] - `imports` [EXTRACTED]
+- [[span_25]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

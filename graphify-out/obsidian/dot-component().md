@@ -56,7 +56,7 @@ in [[scene.cpp]] · [src/api/scene.cpp:175](vscode://file/C:/Users/3agamawy/fiel
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[dot-unite()]] - `calls` [EXTRACTED]
 - [[dot-usable()]] - `calls` [EXTRACTED]
-- [[Builder_2]] - `method` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
+- [[Builder_3]] - `method` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

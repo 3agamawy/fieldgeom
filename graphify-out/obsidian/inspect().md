@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 152"
-location: "L62"
+community: "Community 133"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_133
 ---
 
 # inspect()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:62)
+in [[cli.cpp]] · [apps/fg/cli.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:64)
 
 ```cpp
 int inspect(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -59,8 +59,8 @@ int inspect(const std::vector<std::string>& args, std::string& out, std::string&
 - [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - `implements` [INFERRED]
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_133

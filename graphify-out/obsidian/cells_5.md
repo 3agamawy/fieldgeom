@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 86"
-location: "L120"
+community: "Community 184"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_184
 ---
 
 # cells
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:120)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:52)
 
 ```cpp
-  const Cell* cells;
+  std::vector<brick::Cell> cells;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_184

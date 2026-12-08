@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L50"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:50)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:49)
 
 ```cpp
   // All that says where a face is, the same whatever way it was written.
@@ -51,7 +51,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:50](vscode://file/C:/Use
 - [[dot-put()_1]] - `calls` [EXTRACTED]
 - [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Face_19]] - `references` [EXTRACTED]
+- [[Face_18]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Numbers_1]] - `references` [EXTRACTED]
 

@@ -39,7 +39,7 @@ tags:
 > | F18 | **The view page draws a distance only between four certified samples. Elsewhere the slice is chequered, the legend counts those samples, and the read-out under the pointer calls the number a guess.** The colour scale is set by certified values alone | You saw it on your own parts on 2026-12-06: where the engine's status was "unknown", the page painted the engine's guess in the colours of a …
 >
 
-Open in VS Code: [docs/DECISIONS.md:150](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:150)
+Open in VS Code: [docs/DECISIONS.md:151](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:151)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Exchange-File Records"
-location: "L69"
+community: "Community 237"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_237
 ---
 
 # line
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:69)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:98)
 
 ```cpp
-  std::uint32_t line = 0;          // the line its "#id" stands on, from 1
+  std::uint64_t id;    // 0: any instance
+  std::uint32_t line;  // 0: any line
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instance]] - `defines` [EXTRACTED]
+- [[XDiag]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_237

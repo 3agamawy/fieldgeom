@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/brep/bricks.h"
+type: "code"
+community: "Community 184"
+location: "L59"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_184
+---
+
+# fine
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:59)
+
+```cpp
+  std::shared_ptr<const brick::Fine> fine;
+```
+<!-- context:end -->
+
+## Connections
+- [[Bricks]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_184

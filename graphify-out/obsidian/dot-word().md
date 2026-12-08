@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/json_value.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 18"
-location: "L73"
+community: "Community 136"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_136
 ---
 
 # .word()
@@ -14,25 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.cpp]] · [src/core/json_value.cpp:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:73)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:126)
 
 ```cpp
-  bool word(std::string_view expected) {
-    if (text_.substr(at_, expected.size()) != expected) {
-      return fail("this is not a JSON value");
-    }
-    at_ += expected.size();
+  bool word(const std::string& w) {
+    if (text_.compare(i_, w.size(), w) != 0) return false;
+    i_ += w.size();
     return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_2]] - `calls` [EXTRACTED]
-- [[dot-value()_1]] - `calls` [EXTRACTED]
-- [[Parser]] - `method` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [INFERRED]
-- [[string_view_11]] - `references` [EXTRACTED]
-- [[vote()]] - `calls` [INFERRED]
+- [[dot-atom()]] - `calls` [EXTRACTED]
+- [[Formula]] - `method` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_136

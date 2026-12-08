@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L597"
+community: "Community 169"
+location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_169
 ---
 
 # chains_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:597](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:597)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:602](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:602)
 
 ```cpp
   std::vector<std::uint32_t> first_;       // by edge: its first curve
@@ -25,4 +25,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:597](vscode://file/C:/User
 ## Connections
 - [[Filler]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_169

@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | T7 | **clang-format 16** with a committed `.clang-format` | Already installed. One style, no discussion | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:54)
+Open in VS Code: [docs/DECISIONS.md:55](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:55)
 <!-- context:end -->
 
 ## Connections

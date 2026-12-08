@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 157"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_157
 ---
 
 # flat()
@@ -26,11 +26,11 @@ brick::P<double> flat(const Vec3& v) { return {v.x, v.y, v.z}; }
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[dot-use()]] - `calls` [EXTRACTED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[Point]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brick_tables()]] - `calls` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_157

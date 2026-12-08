@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 178"
-location: "L160"
+community: "Community 116"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_116
 ---
 
 # Crossing
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:160)
+in [[surface.cpp]] · [src/mesh/surface.cpp:164](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:164)
 
 ```cpp
 // Where the surface crosses an edge of the octree.
@@ -31,12 +31,12 @@ struct Crossing {
 - [[Builder]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[array_5]] - `references` [EXTRACTED]
-- [[cells_2]] - `defines` [EXTRACTED]
-- [[n_2]] - `defines` [EXTRACTED]
-- [[p_3]] - `defines` [EXTRACTED]
-- [[patch_4]] - `defines` [EXTRACTED]
+- [[array_4]] - `references` [EXTRACTED]
+- [[cells]] - `defines` [EXTRACTED]
+- [[n_1]] - `defines` [EXTRACTED]
+- [[p_1]] - `defines` [EXTRACTED]
+- [[patch_1]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_116

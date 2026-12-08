@@ -22,7 +22,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:247](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

@@ -1,12 +1,11 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 139"
-location: "L91"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/B-rep_Topology_Types
 ---
 
 # path
@@ -14,14 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:91)
-
-```cpp
-  const char* path;
-```
+`std::path` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[XOcc]] - `defines` [EXTRACTED]
+- [[fresh_folder()]] - `references` [EXTRACTED]
+- [[read_file()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

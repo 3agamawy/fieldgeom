@@ -52,7 +52,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[cases()_1]] - `calls` [INFERRED]
 - [[check()_3]] - `calls` [INFERRED]
 - [[f]] - `calls` [INFERRED]
-- [[inside()]] - `calls` [INFERRED]
+- [[inside()_1]] - `calls` [INFERRED]
 - [[label()_1]] - `calls` [INFERRED]
 - [[prim_test.cpp]] - `contains` [EXTRACTED]
 - [[query_points()]] - `calls` [INFERRED]

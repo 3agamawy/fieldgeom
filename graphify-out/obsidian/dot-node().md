@@ -105,6 +105,6 @@ in [[shape.cpp]] · [src/graph/shape.cpp:311](vscode://file/C:/Users/3agamawy/fi
 - [[hex_to()]] - `calls` [EXTRACTED]
 - [[kind_name()]] - `calls` [INFERRED]
 - [[known_kinds()]] - `calls` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

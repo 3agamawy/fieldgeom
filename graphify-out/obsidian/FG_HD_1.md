@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 11"
+community: "Community 223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_223
 ---
 
 # FG_HD
@@ -17,36 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-beats()]] - `references` [EXTRACTED]
-- [[dot-beats_box()]] - `references` [EXTRACTED]
-- [[dot-beats_ring()]] - `references` [EXTRACTED]
-- [[dot-measure()]] - `references` [EXTRACTED]
-- [[dot-offer()_1]] - `references` [EXTRACTED]
-- [[dot-put()_2]] - `references` [EXTRACTED]
-- [[dot-put_word()]] - `references` [EXTRACTED]
-- [[dot-set()]] - `references` [EXTRACTED]
-- [[dot-start()_1]] - `references` [EXTRACTED]
-- [[across()]] - `references` [EXTRACTED]
-- [[away()]] - `references` [EXTRACTED]
-- [[axial()]] - `references` [EXTRACTED]
-- [[beaten()]] - `references` [EXTRACTED]
-- [[cross()]] - `references` [EXTRACTED]
-- [[distance_error()]] - `references` [EXTRACTED]
-- [[dot()]] - `references` [EXTRACTED]
-- [[entry()]] - `references` [EXTRACTED]
-- [[face()]] - `references` [EXTRACTED]
-- [[feet_of()]] - `references` [EXTRACTED]
-- [[foot()]] - `references` [EXTRACTED]
-- [[held()]] - `references` [EXTRACTED]
-- [[least()]] - `references` [EXTRACTED]
-- [[length()]] - `references` [EXTRACTED]
-- [[most()]] - `references` [EXTRACTED]
-- [[near_to()]] - `references` [EXTRACTED]
-- [[norm()]] - `references` [EXTRACTED]
-- [[operator+()]] - `references` [EXTRACTED]
-- [[root()]] - `references` [EXTRACTED]
-- [[span()]] - `references` [EXTRACTED]
-- [[spread()]] - `references` [EXTRACTED]
-- [[times()]] - `references` [EXTRACTED]
+- [[dot-operator()()_6]] - `references` [EXTRACTED]
+- [[may_look_again()]] - `references` [EXTRACTED]
+- [[second_look()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_223

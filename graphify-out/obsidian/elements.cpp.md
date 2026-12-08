@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.cpp"
 type: "code"
-community: "Community 103"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_40
 ---
 
 # elements.cpp
@@ -281,7 +281,7 @@ Recent commits:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_40

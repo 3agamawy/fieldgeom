@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 89"
-location: "L706"
+community: "Community 124"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_124
 ---
 
 # mutex_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:706](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:706)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:45)
 
 ```cpp
   std::mutex mutex_;
@@ -22,6 +22,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:706](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `defines` [EXTRACTED]
+- [[GpuKeeper]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_124

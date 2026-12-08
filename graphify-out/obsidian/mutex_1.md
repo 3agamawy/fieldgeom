@@ -1,12 +1,11 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: ""
 type: "code"
-community: "Community 54"
-location: "L113"
+community: "Community 124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_124
 ---
 
 # mutex
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:113)
-
-```cpp
-  mutable std::mutex mutex;
-```
+`std::mutex` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[JobCore]] - `defines` [EXTRACTED]
+- [[GpuKeeper]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_124

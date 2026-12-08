@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 57"
-location: "L45"
+community: "Community 44"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_44
 ---
 
 # root
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:45)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:51)
 
 ```cpp
-struct SetRoot {  // "graph.set_root"
-  NodeId root;
+  graph::NodeId root;  // v == 0: the import holds no solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetRoot]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_44

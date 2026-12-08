@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L290"
+community: "Community 157"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_157
 ---
 
 # .add()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:290)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:295)
 
 ```cpp
     void add(std::uint32_t vertex, const Vec3& x, const Vec3& normal, std::uint32_t name,
@@ -37,6 +37,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:290](vscode://file/C:/User
 ## Connections
 - [[Points]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_157

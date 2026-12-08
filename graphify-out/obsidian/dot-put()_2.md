@@ -28,7 +28,7 @@ tags:
 
 ## Connections
 - [[dot-put()_2]] - `calls` [EXTRACTED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[Sink]] - `method` [EXTRACTED]
 

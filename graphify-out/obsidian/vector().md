@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L162"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:162)
+in [[probe.cpp]] · [apps/fg/probe.cpp:168](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:168)
 
 ```cpp
 void vector(JsonWriter& w, const Vec3& v) {

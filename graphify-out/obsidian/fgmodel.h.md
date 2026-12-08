@@ -64,11 +64,12 @@ Opening comment:
 - [[Model_1]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.cpp]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

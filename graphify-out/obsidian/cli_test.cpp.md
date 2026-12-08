@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 815 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 840 lines
 
 Recent commits:
 
+- 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
+- 2026-12-07 · `0663b9c5` · fg view: the fingerprint of every solid, with its equation
 - 2026-12-07 · `8a876e34` · fg fingerprint
 - 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
@@ -26,9 +28,7 @@ Recent commits:
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
-- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
-- and 2 earlier
+- and 4 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (815 lines)
+> [!abstract]- Full source (840 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -53,6 +53,7 @@ Opening comment:
 >
 > #include "cli.h"
 > #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/brep/fingerprint.h"
 > #include "fieldgeom/core/json.h"
 > #include "fieldgeom/io/report.h"
 > #include "fieldgeom/query/query.h"
@@ -116,7 +117,7 @@ Opening comment:
 >   r = run({"version"});
 >   EXPECT_EQ(r.code, 0);
 >   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
->   EXPECT_NE(r.out.find("engine interface 0.3.0"), std::string::npos) << r.out;
+>   EXPECT_NE(r.out.find("engine interface 0.4.0"), std::string::npos) << r.out;
 > }
 >
 > TEST(Cli, WrongUsageIsAnErrorWithAReason) {
@@ -254,6 +255,13 @@ Opening comment:
 >   r = run({"probe", data("box.stp"), "--points", points.string()});
 >   EXPECT_EQ(r.code, 0) << r.err;
 >   EXPECT_EQ(count(r.out, "status       certified"), 3u) << r.out;
+>
+>   // With or without a graphics card: an answer for every point, and a word on who gave them.
+>   r = run({"probe", data("box.stp"), "--points", points.string(), "--gpu"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_EQ(count(r.out, "status       certified"), 3u) << r.out;
+>   EXPECT_NE(r.err.find("fg probe: the GPU answered "), std::string::npos) << r.err;
+>   EXPECT_NE(r.err.find(" of 3 point(s)"), std::string::npos) << r.err;
 >
 >   // A line that is not a point stops the command and is named.
 >   {
@@ -770,7 +778,11 @@ Opening comment:
 >   // A STEP file gets one only when asked.
 >   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
 >   EXPECT_EQ(r.out.find("triangles"), std::string::npos) << r.out;
+>   r = run(
+>       {"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface", "--no-gpu"});
+>   EXPECT_NE(r.out.find(" triangles on the processor, "), std::string::npos) << r.out;
 >   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface"});
+>   EXPECT_NE(r.out.find(" triangles on the "), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("triangles"), std::string::npos) << r.out;
 >   EXPECT_EQ(r.code, 0) << r.out;
 >   fs::remove_all(dir);
@@ -804,6 +816,19 @@ Opening comment:
 >   // Offline: the page loads nothing.
 >   for (const char* loads : {"http://", "https://", " src=", "@import", "url("}) {
 >     EXPECT_EQ(page.find(loads), std::string::npos) << loads;
+>   }
+> }
+>
+> TEST(View, ThePageHoldsTheFingerprintOfEverySolid) {
+>   for (const char* file : {"box.stp", "box_missing_face.stp"}) {
+>     const fg::io::ImportResult r =
+>         fg::step::read(read_file(data(file)), file, fg::null_job_context());
+>     ASSERT_EQ(r.parts.size(), 1u);
+>     const fg::brep::Fingerprint print = fg::brep::fingerprint(r.parts[0].model, 0);
+>     fg::cli::ViewStats stats;
+>     const std::string page = fg::cli::view_page(r, fg::io::measure(r), stats);
+>     EXPECT_EQ(count(page, "{\"code\": \"" + print.code + "\""), 1u) << file;
+>     EXPECT_EQ(print.complete, std::string(file) == "box.stp");
 >   }
 > }
 >
@@ -864,6 +889,7 @@ Opening comment:
 - [[TEST()_5]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -886,12 +912,12 @@ Opening comment:
 - [[read_file()_2]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

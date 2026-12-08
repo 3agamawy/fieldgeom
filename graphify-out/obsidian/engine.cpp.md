@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 159"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_83
 ---
 
 # engine.cpp
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 359 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 405 lines
 
 Recent commits:
 
+- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (359 lines)
+> [!abstract]- Full source (405 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -38,6 +39,7 @@ Recent commits:
 > #include "fieldgeom/core/job.h"
 > #include "fieldgeom/graph/shape.h"
 > #include "fieldgeom/step/reader.h"
+> #include "gpu_evaluator.h"
 >
 > namespace fg::api {
 >
@@ -75,6 +77,40 @@ Recent commits:
 > };
 >
 > }  // namespace
+>
+> namespace {
+>
+> // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
+> struct Chosen {
+>   std::shared_ptr<eval::Evaluator> evaluator;
+>   std::shared_ptr<GpuEvaluator> card;
+>   GpuUse before;
+>
+>   Chosen(GpuKeeper* keeper, const std::shared_ptr<const compile::Program>& program,
+>          unsigned threads, GpuUse& use) {
+>     if (keeper != nullptr) card = keeper->get(program, threads, use.why);
+>     if (card != nullptr) {
+>       before = card->use();
+>       evaluator = card;
+>     } else {
+>       evaluator = eval::make_reference_evaluator(program, threads);
+>     }
+>   }
+>   // What was used since.
+>   void report(GpuUse& use) const {
+>     if (card == nullptr) return;
+>     use = card->use();
+>     use.preparing = before.points == 0 ? use.preparing : 0.0;
+>     use.points -= before.points;
+>     use.left -= before.left;
+>     use.asking -= before.asking;
+>   }
+> };
+>
+> }  // namespace
+>
+> Engine::Engine(const EngineConfig& config)
+>     : config_(config), keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr) {}
 >
 > // What every job has: its progress, its cancel flag, its failure and its thread.
 > struct Job::Core : JobContext {
@@ -196,6 +232,8 @@ Recent commits:
 >   eval::EvalOptions options;
 >   unsigned threads = 1;
 >   std::vector<eval::Sample> samples;
+>   std::shared_ptr<GpuKeeper> keeper;
+>   GpuUse use;
 >
 >   JobState run() {
 >     if (scene == nullptr) {
@@ -206,10 +244,12 @@ Recent commits:
 >       failure = "the scene has no field to evaluate";
 >       return JobState::Failed;
 >     }
->     const std::unique_ptr<eval::Evaluator> evaluator =
->         eval::make_reference_evaluator(scene->program, threads);
+>     const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene->program, threads,
+>                         use);
+>     const eval::Evaluator* evaluator = chosen.evaluator.get();
 >     // In pieces, so that the job can be cancelled and can say how far it is.
->     const std::size_t piece = std::size_t{1024} * threads;
+>     const std::size_t piece =
+>         chosen.card != nullptr ? std::size_t{1} << 21 : std::size_t{1024} * threads;
 >     std::vector<eval::Sample> out(points.size());
 >     for (std::size_t at = 0; at < points.size(); at += piece) {
 >       if (cancelled()) return JobState::Cancelled;
@@ -218,6 +258,7 @@ Recent commits:
 >                       std::span<eval::Sample>(out).subspan(at, n));
 >       report("evaluating", static_cast<double>(at + n) / static_cast<double>(points.size()));
 >     }
+>     chosen.report(use);
 >     samples = std::move(out);
 >     return JobState::Succeeded;
 >   }
@@ -228,6 +269,7 @@ Recent commits:
 > std::span<const eval::Sample> EvalJob::samples() const {
 >   return static_cast<const Impl&>(*core_).samples;
 > }
+> const GpuUse& EvalJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
 >
 > // ------------------------------------------------------------------------------ surface
 > struct SurfaceJob::Impl final : Job::Core {
@@ -235,16 +277,18 @@ Recent commits:
 >   mesh::SurfaceOptions options;
 >   unsigned threads = 1;
 >   mesh::Surface surface;
+>   std::shared_ptr<GpuKeeper> keeper;
+>   GpuUse use;
 >
 >   JobState run() {
 >     if (scene == nullptr || scene->program == nullptr) {
 >       failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
 >       return JobState::Failed;
 >     }
->     const std::unique_ptr<eval::Evaluator> evaluator =
->         eval::make_reference_evaluator(scene->program, threads);
->     mesh::Surface out = mesh::extract(*scene->program, *evaluator, options, *this);
+>     const Chosen chosen(keeper.get(), scene->program, threads, use);
+>     mesh::Surface out = mesh::extract(*scene->program, *chosen.evaluator, options, *this);
 >     if (cancelled()) return JobState::Cancelled;
+>     chosen.report(use);
 >     surface = std::move(out);
 >     return JobState::Succeeded;
 >   }
@@ -255,6 +299,7 @@ Recent commits:
 > const mesh::Surface& SurfaceJob::surface() const {
 >   return static_cast<const Impl&>(*core_).surface;
 > }
+> const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
 >
 > // ---------------------------------------------------------------------------- importers
 > void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
@@ -368,6 +413,7 @@ Recent commits:
 >   job->points = std::move(points);
 >   job->options = options;
 >   job->threads = config_.threads;
+>   job->keeper = keeper_;
 >   job->start("evaluation", [job] { return job->run(); });
 >   return std::unique_ptr<EvalJob>(new EvalJob(std::move(impl)));
 > }
@@ -379,6 +425,7 @@ Recent commits:
 >   job->scene = std::move(scene);
 >   job->options = options;
 >   job->threads = config_.threads;
+>   job->keeper = keeper_;
 >   job->start("surface", [job] { return job->run(); });
 >   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
 > }
@@ -388,6 +435,8 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[Chosen]] - `contains` [EXTRACTED]
+- [[EngineEngine()]] - `contains` [EXTRACTED]
 - [[Enginecreate()]] - `contains` [EXTRACTED]
 - [[Engineevaluate()]] - `contains` [EXTRACTED]
 - [[Engineimport()]] - `contains` [EXTRACTED]
@@ -397,6 +446,7 @@ Recent commits:
 - [[Enginesurface()]] - `contains` [EXTRACTED]
 - [[EvalJobEvalJob()]] - `contains` [EXTRACTED]
 - [[EvalJobImpl]] - `contains` [EXTRACTED]
+- [[EvalJobgpu()]] - `contains` [EXTRACTED]
 - [[EvalJobsamples()]] - `contains` [EXTRACTED]
 - [[ImportJobImpl]] - `contains` [EXTRACTED]
 - [[ImportJobImportJob()]] - `contains` [EXTRACTED]
@@ -417,18 +467,20 @@ Recent commits:
 - [[Share]] - `contains` [EXTRACTED]
 - [[SurfaceJobImpl]] - `contains` [EXTRACTED]
 - [[SurfaceJobSurfaceJob()]] - `contains` [EXTRACTED]
+- [[SurfaceJobgpu()]] - `contains` [EXTRACTED]
 - [[SurfaceJobsurface()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[mutex_2]] - `imports` [EXTRACTED]
+- [[mutex_6]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
-- [[to_string()_2]] - `contains` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_83

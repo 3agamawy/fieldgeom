@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
+community: "Community 95"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_95
 ---
 
 # brick_tree.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h) · 1,044 lines
+File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h) · 1,052 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 
@@ -35,7 +36,7 @@ Opening comment:
 // many threads busy as the later ones.
 ```
 
-> [!abstract]- Full source (1,044 lines)
+> [!abstract]- Full source (1,052 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -54,6 +55,7 @@ Opening comment:
 > #include <utility>
 > #include <vector>
 >
+> #include "fieldgeom/brep/brick_fine.h"
 > #include "fieldgeom/brep/brick_parts.h"
 >
 > #ifdef __CUDACC__
@@ -1029,10 +1031,17 @@ Opening comment:
 >   std::vector<CurveT<float>> curves32;
 >   std::vector<UseT<float>> uses32;
 >   std::vector<u32> entries;  // the uses that a cell may list
+>   std::vector<u32> face_at;  // by a face's name, for Fine (brick_fine.h)
 >   View view{};               // all but the four arrays and the grid's level
 > };
 >
-> // Everything, from the tables to the sides. `view` is then complete.
+> // What the second look needs, with the tables wherever they were put.
+> inline Fine fine_of(const Tables& t, const PartsT<double>& parts, const u32* face_at) {
+>   return {parts, face_at, static_cast<u32>(t.face_at.size()), t.plan.mid,
+>           2.0 * (kSame + t.plan.tolerance) + t.plan.eps};
+> }
+>
+> // Everything, from the tables to the sides. `view` is then complete, but for View::fine.
 > template <class Exec>
 > void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
 >   typename Exec::template Array<FaceT<float>> faces32(run);
@@ -1090,13 +1099,14 @@ Opening comment:
 - [[FaceSum]] - `contains` [EXTRACTED]
 - [[Fate]] - `contains` [EXTRACTED]
 - [[Level]] - `contains` [EXTRACTED]
-- [[Place]] - `contains` [EXTRACTED]
+- [[Place_1]] - `contains` [EXTRACTED]
 - [[Plan]] - `contains` [EXTRACTED]
 - [[Tables]] - `contains` [EXTRACTED]
 - [[Tree]] - `contains` [EXTRACTED]
 - [[VoteSum]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
+- [[brick_fine.h]] - `imports` [EXTRACTED]
 - [[brick_parts.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[build_all()]] - `contains` [EXTRACTED]
@@ -1106,15 +1116,17 @@ Opening comment:
 - [[corner_of()]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[fine_of()]] - `contains` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[grow()_3]] - `contains` [EXTRACTED]
 - [[half_of()]] - `contains` [EXTRACTED]
 - [[lay_out()]] - `contains` [EXTRACTED]
 - [[low()_2]] - `contains` [EXTRACTED]
 - [[owners()]] - `contains` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
-- [[sides()]] - `contains` [EXTRACTED]
+- [[sides()_1]] - `contains` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_95

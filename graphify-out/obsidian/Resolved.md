@@ -31,6 +31,6 @@ struct Resolved {
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[how]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]
-- [[vector_77]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

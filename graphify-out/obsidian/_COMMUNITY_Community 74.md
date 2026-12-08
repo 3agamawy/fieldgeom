@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 48
 ---
 
 # Community 74
 
-**Members:** 26 nodes
+**Members:** 48 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Star()]] - code - tests/face_set_test.cpp
+- [[dot-distance()]] - code - tests/face_set_test.cpp
 - [[dot-model()]] - code - tests/face_set_test.cpp
 - [[ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints]] - code
 - [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
@@ -25,21 +27,41 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_13]] - code
+- [[FaceSet_12]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_21]] - code
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[Model_18]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
+- [[Star]] - code - tests/face_set_test.cpp
 - [[TEST()_25]] - code - tests/face_set_test.cpp
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
+- [[at()_4]] - code - tests/face_set_test.cpp
+- [[box_15]] - code - tests/face_set_test.cpp
+- [[cloud_3]] - code - tests/face_set_test.cpp
+- [[corner_1]] - code - tests/face_set_test.cpp
+- [[diagnostics_6]] - code - tests/face_set_test.cpp
 - [[expect_honest()]] - code - tests/face_set_test.cpp
+- [[file_5]] - code - tests/face_set_test.cpp
 - [[full_tier()]] - code - tests/brep_support.h
 - [[half_width()_1]] - code - tests/face_set_test.cpp
+- [[hole_1]] - code - tests/face_set_test.cpp
+- [[kHalf]] - code - tests/face_set_test.cpp
+- [[kSides]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
+- [[model_19]] - code - tests/face_set_test.cpp
+- [[program_5]] - code - tests/face_set_test.cpp
 - [[refit_edges()]] - code - tests/face_set_test.cpp
+- [[result_3]] - code - tests/face_set_test.cpp
+- [[set_6]] - code - tests/face_set_test.cpp
+- [[shared_ptr_22]] - code
+- [[string_71]] - code
+- [[tolerance_5]] - code - tests/face_set_test.cpp
+- [[twin_3]] - code - tests/face_set_test.cpp
 - [[uint64_t_28]] - code
+- [[vector_77]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,25 +71,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 194]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 158]]
-- 3 edges to [[_COMMUNITY_Community 109]]
+- 9 edges to [[_COMMUNITY_Community 109]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 154]]
 - 3 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Brief, Phases and Plan]]
-- 2 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
 - [[TEST()_25]] - degree 39, connects to 8 communities
+- [[Loaded]] - degree 24, connects to 8 communities
 - [[full_tier()]] - degree 9, connects to 7 communities
-- [[expect_honest()]] - degree 12, connects to 6 communities
-- [[magnitude()]] - degree 4, connects to 2 communities
-- [[half_width()_1]] - degree 3, connects to 2 communities
+- [[expect_honest()]] - degree 12, connects to 4 communities
+- [[Star]] - degree 10, connects to 2 communities

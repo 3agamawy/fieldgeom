@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 28"
-location: "L280"
+location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::load` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:280)
+`fg::gpu::Engine::load` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:341](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:341)
 
 ```text
   bool load(const brep::Bricks& b) {
@@ -23,6 +23,10 @@ tags:
     view_.nodes = run_.put(tree_.nodes, b.nodes);
     view_.cells = run_.put(tree_.cells, b.cells);
     view_.words = run_.put(tree_.words, b.words);
+    view_.fine = nullptr;
+    if (b.tables != nullptr) {
+      keep(*b.tables);
+    }
     tree_.blocks = static_cast<unsigned>(b.nodes.size() / 8);
     tree_.cell_count = static_cast<unsigned>(b.cells.size());
     tree_.word_count = static_cast<unsigned>(b.words.size());
@@ -32,6 +36,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-keep()]] - `calls` [EXTRACTED]
 - [[dot-put()_3]] - `calls` [INFERRED]
 - [[dot-ready()]] - `calls` [EXTRACTED]
 - [[BrickEnginecreate()]] - `calls` [EXTRACTED]

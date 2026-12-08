@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Community 47"
+community: "Community 96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_96
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 317 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 338 lines
 
 Recent commits:
 
+- 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `bc95b2c7` · docs: open questions on the toolpath format and on output without G-code
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
 - 2026-12-05 · `6660b26d` · docs: A8, what is not evaluated yet besides B-splines, measured on the public files
 - 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
-- 2026-12-05 · `7a264aad` · docs: A7, a closed shell that is not the boundary of a solid
-- and 9 earlier
+- and 10 earlier
 
 ### Full text
 
@@ -254,6 +254,27 @@ to keep what G-code loses. The plan already keeps arcs as arcs and the tool axis
 them, and which surface of the field each stretch belongs to, with G-code written from that. See
 C6 for what it makes possible.
 
+**B11. Exact distances for parts designed here. Due before toolpaths on them.** A design is a min and
+max of simple pieces, and that gives a lower bound where pieces cut each other. On a milled test part
+the distance was exact at 17,065 of 20,000 points and up to 5.8 mm too small at the rest, never too
+large, and the engine says which is which. A clearance that is too small is safe but wrong, and a
+toolpath needs the true one. You set it aside for later on 2026-12-07.
+
+**B12. Parts designed here on the GPU. Due before an AI optimises designs (U26).** The GPU engine
+takes the faces of a STEP solid. A shape file runs on the processor only (U25 left it out).
+
+**B13. One identity for a part. Due before the CAD layer (M7). Raised by you on 2026-12-07 as
+something to work out for design.** The fingerprint of a design comes from its features, that of a
+STEP file from its faces. So one part has two codes when it is designed here and also comes as STEP,
+and two designs of the same shape have two codes. A design tool will need to say "this is the same
+part" across both. Directions, none tried:
+
+- Work out the faces, edges and corners that a design gives, and make the code from those. B11 may
+  need the same faces, so the two should be planned together. The line to a B-rep kernel, which the
+  brief rules out, has to be drawn first.
+- Keep two codes with two meanings: one for how a part is made, one for its shape.
+- Compare two parts through their fields within a tolerance, without a code.
+
 ##### C. Product questions that do not block Phase 1
 
 **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
@@ -371,4 +392,4 @@ CAD side, at the latest before M7, as the brief says.
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_96

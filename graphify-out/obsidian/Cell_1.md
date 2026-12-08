@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 187"
-location: "L143"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:143)
+in [[surface.cpp]] · [src/mesh/surface.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:147)
 
 ```cpp
 // ------------------------------------------------------------------------------------- the octree
@@ -33,11 +33,11 @@ struct Cell {
 - [[live]] - `defines` [EXTRACTED]
 - [[near_4]] - `defines` [EXTRACTED]
 - [[near_count]] - `defines` [EXTRACTED]
-- [[size_4]] - `defines` [EXTRACTED]
+- [[size_5]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
-- [[x_9]] - `defines` [EXTRACTED]
-- [[y_7]] - `defines` [EXTRACTED]
-- [[z_8]] - `defines` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
+- [[y_8]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

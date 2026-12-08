@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 12"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Brief_Phases_and_Plan
+  - community/Community_12
 ---
 
 # .lo()
@@ -25,7 +25,7 @@ tags:
 - [[dot-box()_2]] - `calls` [INFERRED]
 - [[dot-offer()]] - `calls` [INFERRED]
 - [[dot-one_root()]] - `calls` [INFERRED]
-- [[dot-range()_1]] - `calls` [INFERRED]
+- [[dot-range()_2]] - `calls` [INFERRED]
 - [[dot-see()]] - `calls` [INFERRED]
 - [[dot-solve()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
@@ -48,7 +48,7 @@ tags:
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()]] - `calls` [INFERRED]
+- [[make_stretch()_1]] - `calls` [INFERRED]
 - [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
@@ -56,8 +56,8 @@ tags:
 - [[odd()]] - `calls` [INFERRED]
 - [[offset_of()]] - `calls` [INFERRED]
 - [[on_stretch()]] - `calls` [INFERRED]
-- [[point_at()_2]] - `calls` [INFERRED]
 - [[point_at()]] - `calls` [INFERRED]
+- [[point_at()_2]] - `calls` [INFERRED]
 - [[positive()]] - `calls` [INFERRED]
 - [[possibly_less()]] - `calls` [INFERRED]
 - [[quadratic()]] - `calls` [INFERRED]
@@ -72,4 +72,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/INFERRED #community/Community_12

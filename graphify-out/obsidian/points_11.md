@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 69"
-location: "L136"
+community: "Community 48"
+location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_48
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:136)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:347)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::vector<Vec3> points;  // near the solids, and near where they meet
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCloud]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_48

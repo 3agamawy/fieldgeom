@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 116"
-location: "L151"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:151)
+in [[surface.cpp]] · [src/mesh/surface.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:155)
 
 ```cpp
 // A surface that passes through a cell, as a plane.
@@ -32,13 +32,13 @@ struct Sheet {
 - [[Builder]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[count]] - `defines` [EXTRACTED]
+- [[count_2]] - `defines` [EXTRACTED]
 - [[flat]] - `defines` [EXTRACTED]
 - [[meet()]] - `references` [EXTRACTED]
-- [[n_1]] - `defines` [EXTRACTED]
-- [[p_1]] - `defines` [EXTRACTED]
-- [[patch_1]] - `defines` [EXTRACTED]
+- [[n_2]] - `defines` [EXTRACTED]
+- [[p_2]] - `defines` [EXTRACTED]
+- [[patch_2]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.cpp"
 type: "code"
 community: "Community 76"
-location: "L149"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.cpp]] · [apps/fg/view.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:149)
+in [[view.cpp]] · [apps/fg/view.cpp:161](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:161)
 
 ```cpp
 std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, ViewStats& stats,
@@ -49,7 +49,7 @@ std::string view_page(const io::ImportResult& r, const io::ModelExtent& extent, 
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - `implements` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[html_text()_1]] - `calls` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[string_74]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]

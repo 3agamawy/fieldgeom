@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L44"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:44)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:43)
 
 ```cpp
 // The faces of one solid as whole numbers of steps, seen from a frame.
@@ -98,7 +98,7 @@ class Counter {
       length(s.params[0]);
     } else {  // a cone grows along z
 ```
-*… 55 more lines: [src/brep/fingerprint.cpp:43-177](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:43)*
+*… 55 more lines: [src/brep/fingerprint.cpp:42-176](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:42)*
 <!-- context:end -->
 
 ## Connections
@@ -114,15 +114,15 @@ class Counter {
 - [[dot-two_way()]] - `method` [EXTRACTED]
 - [[dot-vector()_1]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[Numbers_1]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[code_of()_1]] - `references` [EXTRACTED]
 - [[edges_]] - `defines` [EXTRACTED]
 - [[frame_]] - `defines` [EXTRACTED]
-- [[own_frame()]] - `references` [EXTRACTED]
 - [[reach_]] - `defines` [EXTRACTED]
+- [[seen_from()]] - `references` [EXTRACTED]
 - [[to_]] - `defines` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

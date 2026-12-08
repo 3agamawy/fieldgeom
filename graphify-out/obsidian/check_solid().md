@@ -82,7 +82,7 @@ def check_solid(s, genus):
 ## Connections
 - [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - `rationale_for` [EXTRACTED]
 - [[add()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[curve_tangent()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
@@ -94,7 +94,7 @@ def check_solid(s, genus):
 - [[sub()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

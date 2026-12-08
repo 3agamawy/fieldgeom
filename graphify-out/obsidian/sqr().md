@@ -65,7 +65,7 @@ inline Interval sqr(const Interval& a) {
 - [[offer_cap()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 - [[plane_value()]] - `calls` [INFERRED]
-- [[point_at()]] - `calls` [INFERRED]
+- [[point_at()_2]] - `calls` [INFERRED]
 - [[quadratic()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]

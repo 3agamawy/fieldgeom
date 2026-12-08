@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L48"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:48)
+in [[probe.cpp]] · [apps/fg/probe.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:54)
 
 ```cpp
 // One point per line. False, with `why`, at the first line that is not one.
@@ -63,7 +63,7 @@ bool read_points(const std::string& path, std::vector<Vec3>& out, std::string& w
 - [[number()_1]] - `calls` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[vector_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

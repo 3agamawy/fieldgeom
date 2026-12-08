@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 156"
+community: "Community 27"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_27
 ---
 
 # path
@@ -13,11 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::path` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[compile.cpp]] · [src/compile/compile.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:79)
+
+```cpp
+  Interval scale{1.0};  // the product of the Scale factors above
+  std::vector<NodeId> path;
+```
 <!-- context:end -->
 
 ## Connections
-- [[sample_files()]] - `references` [EXTRACTED]
-- [[top_folder()]] - `references` [EXTRACTED]
+- [[Context_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_27

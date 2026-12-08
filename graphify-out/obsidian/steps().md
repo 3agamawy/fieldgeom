@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 9"
-location: "L265"
+community: "Community 155"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_155
 ---
 
 # steps()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:265](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:265)
+in [[own_frame.cpp]] · [src/core/own_frame.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/own_frame.cpp:17)
 
 ```cpp
 std::int64_t steps(double v) { return std::llround(v / kStep); }
@@ -22,8 +22,8 @@ std::int64_t steps(double v) { return std::llround(v / kStep); }
 <!-- context:end -->
 
 ## Connections
-- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[int64_t_1]] - `references` [EXTRACTED]
 - [[own_frame()]] - `calls` [EXTRACTED]
+- [[own_frame.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_155

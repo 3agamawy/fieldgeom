@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L385"
+location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:385](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:385)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:276](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:276)
 
 ```cpp
 Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
@@ -94,10 +94,11 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [INFERRED]
+- [[Model_12]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

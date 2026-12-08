@@ -37,9 +37,9 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[face_count()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `calls` [EXTRACTED]
+- [[is_primitive()]] - `calls` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
-- [[shape_of()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[shape_of()]] - `calls` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

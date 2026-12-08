@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | T2 | **MSVC is the primary compiler, clang-cl the second** | Both are installed. Two front ends catch non-portable code and differing warnings early. No GCC is installed (see `ENVIRONMENT.md`) | Cheap |
+> | T4 | **Property tests: a small in-house seeded generator, no property-testing library** | The properties need domain-specific generators (random field graphs) and domain-specific failure output (the scene). A library would add a dependency for little | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:49](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:49)
+Open in VS Code: [docs/DECISIONS.md:52](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:52)
 <!-- context:end -->
 
 ## Connections

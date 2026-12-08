@@ -16,11 +16,11 @@ Where its members come from:
 ## Members
 - [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
 - [[axis_1]] - code - include/fieldgeom/brep/bezier.h
-- [[box_7]] - code - include/fieldgeom/brep/bezier.h
+- [[box_5]] - code - include/fieldgeom/brep/bezier.h
 - [[centre]] - code - include/fieldgeom/brep/bezier.h
 - [[from]] - code - include/fieldgeom/brep/bezier.h
-- [[off_1]] - code - include/fieldgeom/brep/bezier.h
-- [[radius]] - code - include/fieldgeom/brep/bezier.h
+- [[off_2]] - code - include/fieldgeom/brep/bezier.h
+- [[radius_1]] - code - include/fieldgeom/brep/bezier.h
 - [[to_1]] - code - include/fieldgeom/brep/bezier.h
 - [[turn_1]] - code - include/fieldgeom/brep/bezier.h
 
@@ -32,12 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[ShortArc]] - degree 15, connects to 6 communities
+- [[ShortArc]] - degree 15, connects to 5 communities

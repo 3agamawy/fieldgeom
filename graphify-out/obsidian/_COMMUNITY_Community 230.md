@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Star()]] - code - tests/face_set_test.cpp
-- [[dot-distance()]] - code - tests/face_set_test.cpp
-- [[Star]] - code - tests/face_set_test.cpp
-- [[corner_1]] - code - tests/face_set_test.cpp
-- [[hole]] - code - tests/face_set_test.cpp
-- [[kHalf]] - code - tests/face_set_test.cpp
-- [[kSides]] - code - tests/face_set_test.cpp
-- [[vector_45]] - code
+- [[Edge]] - code - include/fieldgeom/brep/model.h
+- [[curve_4]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[source_9]] - code - include/fieldgeom/brep/model.h
+- [[t0_2]] - code - include/fieldgeom/brep/model.h
+- [[t1_2]] - code - include/fieldgeom/brep/model.h
+- [[v0_3]] - code - include/fieldgeom/brep/model.h
+- [[v1_3]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Star]] - degree 10, connects to 3 communities
-- [[dot-distance()]] - degree 2, connects to 1 community
-- [[vector_45]] - degree 2, connects to 1 community
+- [[Edge]] - degree 24, connects to 11 communities

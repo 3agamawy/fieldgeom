@@ -48,7 +48,7 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 - [[dot-text()_2]] - `calls` [INFERRED]
 - [[Shape_2]] - `calls` [EXTRACTED]
 - [[Units_1]] - `calls` [EXTRACTED]
-- [[Writer]] - `calls` [EXTRACTED]
+- [[Writer_1]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]

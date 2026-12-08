@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 641 lines
+File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h) · 652 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -57,7 +58,7 @@ Opening comment:
 // past its end (kPastStart, kPastEnd), so that the chain has no gaps. In the list of a brick such
 ```
 
-> [!abstract]- Full source (641 lines)
+> [!abstract]- Full source (652 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -169,12 +170,14 @@ Opening comment:
 >   float gx = 0.0F, gy = 0.0F, gz = 0.0F;
 >   std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
 >   std::uint32_t state = kAskReference;
+>   std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
 > };
 >
 > // The octree: `grid` is its level kGridLevel laid out flat. An entry with the top bit set is a
 > // cell, any other is the position in `nodes` of eight more entries.
 > inline constexpr std::uint32_t kLeafBit = 0x80000000U;
 > inline constexpr int kLevels = 20;  // a coordinate is a whole number below 2^kLevels
+> struct Fine;                        // brick_fine.h
 > struct View {
 >   const std::uint32_t* grid;
 >   const std::uint32_t* nodes;
@@ -183,8 +186,9 @@ Opening comment:
 >   double x, y, z;  // the low corner of the whole cube
 >   double scale;    // 2^kLevels over its side
 >   int grid_level;
->   float allow;  // how much a decision beside a boundary may add to an error, in mm
->   float slack;  // how far off the file's own gaps may make a distance, in mm
+>   float allow;       // how much a decision beside a boundary may add to an error, in mm
+>   float slack;       // how far off the file's own gaps may make a distance, in mm
+>   const Fine* fine;  // for a second look in float64. Null: there is none
 > };
 >
 > constexpr float kFar = 1e30F;
@@ -452,7 +456,14 @@ Opening comment:
 >   return length > 0.0F ? (1.0F / length) * g : V3{0.0F, 0.0F, 0.0F};
 > }
 >
-> FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack) {
+> // Who is asked about a face whose trim float32 cannot decide: nobody.
+> struct NoVote {
+>   FG_HD int operator()(std::uint32_t) const { return kUnsure; }
+> };
+>
+> template <class Ask = NoVote>
+> FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack,
+>                       const Ask& ask = {}) {
 >   Answer o;
 >   if (cell.side == kAllRedo) {
 >     o.face = kNoList;
@@ -492,7 +503,8 @@ Opening comment:
 >         continue;
 >       }
 >       if (voting != 0U) {
->         const int told = vote(head, votes, p, f, allow);
+>         int told = vote(head, votes, p, f, allow);
+>         told = told == kUnsure ? ask(face) : told;
 >         if (told == kOut) {
 >           continue;
 >         }
@@ -706,10 +718,12 @@ Opening comment:
 ## Connections
 - [[Answer]] - `contains` [EXTRACTED]
 - [[Cell]] - `contains` [EXTRACTED]
+- [[Fine_1]] - `contains` [EXTRACTED]
 - [[Flag]] - `contains` [EXTRACTED]
 - [[FootF]] - `contains` [EXTRACTED]
 - [[Kind_1]] - `contains` [EXTRACTED]
 - [[Near]] - `contains` [EXTRACTED]
+- [[NoVote]] - `contains` [EXTRACTED]
 - [[Radial]] - `contains` [EXTRACTED]
 - [[Reason]] - `contains` [EXTRACTED]
 - [[Side]] - `contains` [EXTRACTED]
@@ -718,20 +732,22 @@ Opening comment:
 - [[View]] - `contains` [EXTRACTED]
 - [[Vote]] - `contains` [EXTRACTED]
 - [[Why]] - `contains` [EXTRACTED]
-- [[along()]] - `contains` [EXTRACTED]
+- [[along()_1]] - `contains` [EXTRACTED]
+- [[brick_fine.h]] - `imports` [EXTRACTED]
 - [[brick_parts.h]] - `imports` [EXTRACTED]
+- [[brick_scene.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_3]] - `contains` [EXTRACTED]
+- [[cross()_4]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dot()_3]] - `contains` [EXTRACTED]
+- [[dot()_4]] - `contains` [EXTRACTED]
 - [[evaluate()_2]] - `contains` [EXTRACTED]
 - [[finish_radial()]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `contains` [EXTRACTED]
 - [[larger()]] - `contains` [EXTRACTED]
-- [[lookup()]] - `contains` [EXTRACTED]
+- [[lookup()_1]] - `contains` [EXTRACTED]
 - [[loosened()]] - `contains` [EXTRACTED]
 - [[nearby()]] - `contains` [EXTRACTED]
 - [[norm()_4]] - `contains` [EXTRACTED]

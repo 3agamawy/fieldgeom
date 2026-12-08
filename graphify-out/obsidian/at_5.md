@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 67"
-location: "L697"
+community: "Community 24"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_24
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:697](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:697)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:25)
 
 ```cpp
-  std::uint64_t at;  // the instance that reports it. 0: the curve
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_24

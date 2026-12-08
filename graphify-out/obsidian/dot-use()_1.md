@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 28"
-location: "L404"
+community: "Community 169"
+location: "L322"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_169
 ---
 
 # .use()
@@ -14,21 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:404](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:404)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:322](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:322)
 
-```text
-  // The card of this engine, for the thread that asks.
-  void use() { run_.check(cudaSetDevice(device_)); }
+```cpp
+  std::uint32_t use(std::uint32_t curve, const Vec3& n, std::uint32_t name) {
+    brick::UseT<double> u{};
+    u.n = flat(n);
+    u.curve = curve;
+    u.name = name;
+    t_.uses.push_back(u);
+    return static_cast<std::uint32_t>(t_.uses.size() - 1);
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Engine()_1]] - `calls` [EXTRACTED]
-- [[dot-check()]] - `calls` [INFERRED]
-- [[dot-copy()_2]] - `calls` [EXTRACTED]
-- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
-- [[dot-score()_1]] - `calls` [EXTRACTED]
-- [[dot-~Engine()]] - `calls` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
+- [[dot-all()_1]] - `calls` [EXTRACTED]
+- [[dot-edge_entries()]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-tip()]] - `calls` [EXTRACTED]
+- [[Filler]] - `method` [EXTRACTED]
+- [[Point]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[flat()]] - `calls` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_169

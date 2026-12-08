@@ -14,13 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:993-996](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:993)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:993-995](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:993)
 
 ```html
-  }
-  box.appendChild(t);
-  document.body.dataset.fgProbe = String(v);
-}
+  if (patch && patch.kind) {  // a primitive of the graph, not an imported solid
+    row('Nearest face', patchName(patch));
+  } else if (patch) {
 ```
 <!-- context:end -->
 

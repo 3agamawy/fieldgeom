@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 91"
 location: "L975"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_91
 ---
 
 # .first()
@@ -39,7 +39,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:975](vscode://file/C:/
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_82]] - `references` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[vector_87]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_91

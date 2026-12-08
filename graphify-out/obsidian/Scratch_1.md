@@ -54,6 +54,6 @@ struct Scratch {
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[uint32_t_19]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 152
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
-- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
-- [[Largest file (5.83 MB) fg inspect --json takes 129 ms and 24.1 MB of peak memory]] - concept - docs/reports/P1.md
-- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
-- [[Step 1 done fg inspect, fg view and the engine API]] - concept - README.md
-- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
-- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - concept - docs/reports/P1.md
-- [[html_text()]] - code - apps/fg/cli.cpp
-- [[index_page()]] - code - apps/fg/cli.cpp
-- [[inspect()]] - code - apps/fg/cli.cpp
-- [[reportsP1]] - document - docs/reports/P1.md
-- [[run()_1]] - code - apps/fg/cli.cpp
-- [[string_17]] - code
-- [[string_view_9]] - code
-- [[vector_27]] - code
-- [[view()]] - code - apps/fg/cli.cpp
+- [[dot-build()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-create()_2]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-device()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-join()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-score()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-stand()]] - code - src/gpu/brick_engine.cu
+- [[dot-why()]] - code - src/gpu/brick_engine.cu
+- [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[BrickEnginebuild()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginecreate()]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginejoin()_1]] - code - src/gpu/brick_engine.cu
+- [[Place_5]] - code
+- [[card_there()]] - code - src/gpu/brick_engine.cu
+- [[devices()]] - code - src/gpu/brick_engine.cu
+- [[shared_ptr_9]] - code
+- [[span_12]] - code
+- [[string_21]] - code
+- [[unique_ptr_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,33 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 159]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 16 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 131]]
+- 5 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 202]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[view()]] - degree 17, connects to 8 communities
-- [[reportsP1]] - degree 10, connects to 6 communities
-- [[inspect()]] - degree 11, connects to 4 communities
-- [[index_page()]] - degree 7, connects to 3 communities
-- [[run()_1]] - degree 7, connects to 3 communities
+- [[BrickEngine]] - degree 19, connects to 6 communities
+- [[BrickEnginecreate()]] - degree 8, connects to 3 communities
+- [[string_21]] - degree 13, connects to 2 communities
+- [[BrickEnginejoin()_1]] - degree 10, connects to 2 communities
+- [[dot-stand()]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 41"
-location: "L187"
+community: "Community 24"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_24
 ---
 
 # reach
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:187](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:187)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:152)
 
 ```cpp
-  double reach = 1.0;             // how far the part goes from there, about
+  double reach = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Own]] - `defines` [EXTRACTED]
+- [[Counter_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_24

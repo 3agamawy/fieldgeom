@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L27"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:27)
+in [[probe.cpp]] · [apps/fg/probe.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:33)
 
 ```cpp
 // A finite number that is the whole of `text`.
@@ -31,6 +31,6 @@ bool number(std::string_view text, double& out) {
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[string_view_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

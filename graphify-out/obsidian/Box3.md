@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 91"
+community: "Community 6"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_6
 ---
 
 # Box3
@@ -47,7 +47,8 @@ struct Box3 {
 - [[dot-emit()]] - `references` [EXTRACTED]
 - [[dot-everything()]] - `method` [EXTRACTED]
 - [[dot-is_finite()]] - `method` [EXTRACTED]
-- [[dot-range()_1]] - `references` [EXTRACTED]
+- [[dot-range()]] - `references` [EXTRACTED]
+- [[dot-range()_2]] - `references` [EXTRACTED]
 - [[dot-world_box()]] - `references` [EXTRACTED]
 - [[Case_1]] - `references` [EXTRACTED]
 - [[FaceSetInfo]] - `references` [EXTRACTED]
@@ -58,6 +59,7 @@ struct Box3 {
 - [[PFace]] - `references` [EXTRACTED]
 - [[Piece]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
+- [[Place]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Readersurface_box()]] - `references` [EXTRACTED]
 - [[ShortArc]] - `references` [EXTRACTED]
@@ -75,15 +77,16 @@ struct Box3 {
 - [[face_box()]] - `references` [EXTRACTED]
 - [[finite()]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
-- [[hi_5]] - `defines` [EXTRACTED]
+- [[hi_6]] - `defines` [EXTRACTED]
 - [[hull()_1]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_5]] - `defines` [EXTRACTED]
+- [[lo_6]] - `defines` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
+- [[placed()_2]] - `references` [EXTRACTED]
 - [[points_around()]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_6

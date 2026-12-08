@@ -19,9 +19,9 @@ Where its members come from:
 - [[live]] - code - src/mesh/surface.cpp
 - [[near_4]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp
-- [[x_9]] - code - src/mesh/surface.cpp
-- [[y_7]] - code - src/mesh/surface.cpp
-- [[z_8]] - code - src/mesh/surface.cpp
+- [[x_11]] - code - src/mesh/surface.cpp
+- [[y_8]] - code - src/mesh/surface.cpp
+- [[z_10]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 128]]
 
 ## Top bridge nodes

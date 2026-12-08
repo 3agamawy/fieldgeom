@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 162"
-location: "L24"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BrickOptions` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:24)
+`fg::brep::BrickOptions` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:25)
 
 ```cpp
 struct BrickOptions {
@@ -40,7 +40,7 @@ struct BrickOptions {
 - [[brick_tables()]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_1]] - `defines` [EXTRACTED]
+- [[cells_3]] - `defines` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
 - [[entries]] - `defines` [EXTRACTED]
 - [[far_error]] - `defines` [EXTRACTED]

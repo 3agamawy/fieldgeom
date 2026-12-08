@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 132"
-location: "L85"
+community: "Community 154"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_154
 ---
 
 # to_world()
@@ -14,33 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:85)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:44)
 
 ```cpp
-// A point of a leaf's own frame, in world coordinates: the solution x of M x + c = q. With
-// transpose(M) M = g (I + E), x is transpose(M) (q - c) / g, off by at most `back` times its
-// length.
-IVec3 to_world(const Placement& place, const IVec3& q) {
-  if (place.identity) {
-    return q;
-  }
-  const IVec3 y = place.to_local.transposed(q - place.to_local.c);
-  const Interval g(place.g);
-  const IVec3 x{y.x / g, y.y / g, y.z / g};
-  return inflate(x, (Interval(place.back) * norm(y) / g).hi());
+// A point given in the frame's coordinates, in world coordinates. As a transform: applies it.
+constexpr Vec3 to_world(const Frame3& f, Vec3 local) {
+  return f.origin + local.x * f.x + local.y * f.y + local.z * f.z;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-transposed()]] - `calls` [INFERRED]
-- [[dot-world_box()]] - `calls` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Placement_2]] - `references` [EXTRACTED]
-- [[collect()]] - `calls` [INFERRED]
-- [[compile.cpp]] - `contains` [EXTRACTED]
-- [[inflate()]] - `calls` [INFERRED]
-- [[leaf_eval()]] - `calls` [EXTRACTED]
-- [[surface_cloud()]] - `calls` [INFERRED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[compose()]] - `calls` [EXTRACTED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_154

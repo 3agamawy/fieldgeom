@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 39"
-location: "L148"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:148](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)
+`fg::brep::brick::Batch` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:149)
 
 ```cpp
 // Where everything of one batch is. Filled step by step.
@@ -98,7 +98,7 @@ struct Batch {
     const CurveT<float>& k = parts.curves[u.curve];
     const NearT<float> n = near_to(k, u.n, f.q);
 ```
-*… 120 more lines: [include/fieldgeom/brep/brick_tree.h:147-346](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:147)*
+*… 120 more lines: [include/fieldgeom/brep/brick_tree.h:148-347](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:148)*
 <!-- context:end -->
 
 ## Connections
@@ -117,26 +117,26 @@ struct Batch {
 - [[dot-uses_from()]] - `method` [EXTRACTED]
 - [[dot-vote_stays()]] - `method` [EXTRACTED]
 - [[dot-votes_from()]] - `method` [EXTRACTED]
-- [[dot-write()_1]] - `method` [EXTRACTED]
+- [[dot-write()_2]] - `method` [EXTRACTED]
 - [[Anchors]] - `references` [EXTRACTED]
 - [[CellSum]] - `references` [EXTRACTED]
 - [[FaceSum]] - `references` [EXTRACTED]
 - [[Fate]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
-- [[Place]] - `references` [EXTRACTED]
+- [[Place_1]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[VoteSum]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[cell_3]] - `defines` [EXTRACTED]
+- [[cell_4]] - `defines` [EXTRACTED]
 - [[exact_5]] - `defines` [EXTRACTED]
-- [[face_18]] - `defines` [EXTRACTED]
+- [[face_17]] - `defines` [EXTRACTED]
 - [[face0_1]] - `defines` [EXTRACTED]
 - [[fate_1]] - `defines` [EXTRACTED]
 - [[item]] - `defines` [EXTRACTED]
 - [[item0]] - `defines` [EXTRACTED]
 - [[item_of]] - `defines` [EXTRACTED]
 - [[keep]] - `defines` [EXTRACTED]
-- [[left]] - `defines` [EXTRACTED]
+- [[left_2]] - `defines` [EXTRACTED]
 - [[new_face]] - `defines` [EXTRACTED]
 - [[new_limit]] - `defines` [EXTRACTED]
 - [[new_lower]] - `defines` [EXTRACTED]
@@ -147,11 +147,11 @@ struct Batch {
 - [[parent_1]] - `defines` [EXTRACTED]
 - [[parent_block]] - `defines` [EXTRACTED]
 - [[parent_upper]] - `defines` [EXTRACTED]
-- [[part_5]] - `defines` [EXTRACTED]
+- [[part_7]] - `defines` [EXTRACTED]
 - [[part0]] - `defines` [EXTRACTED]
 - [[part_of]] - `defines` [EXTRACTED]
-- [[parts_3]] - `defines` [EXTRACTED]
-- [[place_4]] - `defines` [EXTRACTED]
+- [[parts_4]] - `defines` [EXTRACTED]
+- [[place_8]] - `defines` [EXTRACTED]
 - [[plan_1]] - `defines` [EXTRACTED]
 - [[rim_1]] - `defines` [EXTRACTED]
 - [[seg]] - `defines` [EXTRACTED]
@@ -159,7 +159,7 @@ struct Batch {
 - [[seg_of]] - `defines` [EXTRACTED]
 - [[stay]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[use_1]] - `defines` [EXTRACTED]
+- [[use_4]] - `defines` [EXTRACTED]
 - [[use0_1]] - `defines` [EXTRACTED]
 - [[vote_2]] - `defines` [EXTRACTED]
 - [[vote0_1]] - `defines` [EXTRACTED]

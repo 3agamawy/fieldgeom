@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 147"
-location: "L138"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:138)
+in [[surface.cpp]] · [src/mesh/surface.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:142)
 
 ```cpp
   Memory plain_;

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 169"
+community: "Community 133"
 location: "L127"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_133
 ---
 
 # R1: a fault is reported at the instance where it is found; what depends on it reports step.unusable
@@ -29,7 +29,7 @@ tags:
 > | R8 | **`fg view` writes one page that holds its data as JSON in inert script blocks, with every "<" escaped, and builds all text with `textContent`** | A name inside an uploaded file must not be able to run as script in the page. Tested with a hostile name | Cheap |
 > | R9 | **The reader stops after a fixed amount of work per file and says so** | A small hostile file can otherwise ask for unbounded work (one face repeated a million times) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:139](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:139)
+Open in VS Code: [docs/DECISIONS.md:140](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:140)
 
 Groups it belongs to:
 
@@ -40,4 +40,4 @@ Groups it belongs to:
 - [[Diagnostics]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_169
+#graphify/rationale #graphify/EXTRACTED #community/Community_133

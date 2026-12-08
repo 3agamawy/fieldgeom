@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
-location: "L100"
+community: "Community 129"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_129
 ---
 
 # Tree
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Tree` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:100)
+`fg::brep::brick::Tree` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:101)
 
 ```cpp
 template <class Exec>
@@ -40,26 +40,26 @@ struct Tree {
 
 ## Connections
 - [[dot-Tree()]] - `method` [EXTRACTED]
-- [[Array_8]] - `references` [EXTRACTED]
-- [[Cell_4]] - `references` [EXTRACTED]
+- [[Array_10]] - `references` [EXTRACTED]
+- [[Cell_2]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
-- [[Place]] - `references` [EXTRACTED]
+- [[Place_1]] - `references` [EXTRACTED]
 - [[blocks]] - `defines` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
 - [[cell_count]] - `defines` [EXTRACTED]
-- [[cells_4]] - `defines` [EXTRACTED]
-- [[grid_1]] - `defines` [EXTRACTED]
+- [[cells_2]] - `defines` [EXTRACTED]
+- [[grid]] - `defines` [EXTRACTED]
 - [[grid_level]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
-- [[nodes_3]] - `defines` [EXTRACTED]
-- [[open_5]] - `defines` [EXTRACTED]
+- [[nodes]] - `defines` [EXTRACTED]
+- [[open_3]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
-- [[sides()]] - `references` [EXTRACTED]
+- [[sides()_1]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[word_count]] - `defines` [EXTRACTED]
-- [[words_2]] - `defines` [EXTRACTED]
+- [[words]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_129

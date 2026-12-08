@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[dot-apply()]] - code - include/fieldgeom/graph/history.h
-- [[dot-at()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_2]] - code - include/fieldgeom/graph/history.h
 - [[dot-head()]] - code - include/fieldgeom/graph/history.h
 - [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
 - [[dot-redo()]] - code - include/fieldgeom/graph/history.h
@@ -35,13 +35,13 @@ Where its members come from:
 - [[history.cpp]] - code - src/graph/history.cpp
 - [[labels_]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_3]] - code
+- [[size_t_4]] - code
 - [[span_3]] - code
 - [[string_4]] - code
-- [[string_view_2]] - code
 - [[string_view_3]] - code
+- [[string_view_4]] - code
 - [[type_of()]] - code - src/graph/history.cpp
-- [[vector_12]] - code
+- [[vector_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,7 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 110]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 84]]
@@ -59,8 +59,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
 - [[history.cpp]] - degree 15, connects to 5 communities

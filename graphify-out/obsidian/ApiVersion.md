@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L28"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ApiVersion` · in [[engine.h]] · [include/fieldgeom/api/engine.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:28)
+`fg::api::ApiVersion` · in [[engine.h]] · [include/fieldgeom/api/engine.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:30)
 
 ```cpp
 struct ApiVersion {
   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
-  std::uint16_t minor = 3;
+  std::uint16_t minor = 4;
   std::uint16_t patch = 0;
 };
 ```

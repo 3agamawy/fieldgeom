@@ -34,6 +34,6 @@ struct XV3 {
 - [[scale_of()]] - `references` [EXTRACTED]
 - [[x_4]] - `defines` [EXTRACTED]
 - [[y_2]] - `defines` [EXTRACTED]
-- [[z_2]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

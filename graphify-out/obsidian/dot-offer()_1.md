@@ -46,8 +46,8 @@ tags:
 ## Connections
 - [[dot-offer()_1]] - `calls` [EXTRACTED]
 - [[Anchors]] - `method` [EXTRACTED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 81 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 84 lines
 
 Recent commits:
 
+- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -25,11 +27,9 @@ Recent commits:
 - 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
-- 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
-- and 12 earlier
+- and 14 earlier
 
-> [!abstract]- Full source (81 lines)
+> [!abstract]- Full source (84 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -55,9 +55,11 @@ Recent commits:
 >   src/core/job.cpp
 >   src/core/json.cpp
 >   src/core/json_value.cpp
+>   src/core/own_frame.cpp
 >   src/core/sha256.cpp
 >   src/graph/graph.cpp
 >   src/graph/feature.cpp
+>   src/graph/fingerprint.cpp
 >   src/graph/history.cpp
 >   src/graph/shape.cpp
 >   src/prim/primitive.cpp
@@ -89,6 +91,7 @@ Recent commits:
 >   src/step/reader_geometry.cpp
 >   src/step/reader_topology.cpp
 >   src/step/reader_assembly.cpp
+>   src/api/gpu_evaluator.cpp
 >   src/api/scene.cpp
 >   src/api/engine.cpp)
 > add_library(fieldgeom::fieldgeom ALIAS fieldgeom)

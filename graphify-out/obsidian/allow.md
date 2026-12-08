@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 162"
-location: "L31"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:31)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:32)
 
 ```cpp
   double allow = 1e-4;        // what a decision right beside a face's boundary may add, in mm

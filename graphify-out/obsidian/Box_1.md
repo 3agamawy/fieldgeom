@@ -32,7 +32,7 @@ struct Box {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[max]] - `defines` [EXTRACTED]
 - [[min]] - `defines` [EXTRACTED]
-- [[placed_2]] - `defines` [EXTRACTED]
+- [[placed_4]] - `defines` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_1]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]

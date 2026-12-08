@@ -52,7 +52,7 @@ class Schema {
 - [[dot-attr_name()]] - `method` [EXTRACTED]
 - [[dot-classify()_1]] - `method` [EXTRACTED]
 - [[dot-find()_4]] - `method` [EXTRACTED]
-- [[dot-get()_2]] - `method` [EXTRACTED]
+- [[dot-get()_3]] - `method` [EXTRACTED]
 - [[dot-info()_4]] - `method` [EXTRACTED]
 - [[dot-is_a()]] - `method` [EXTRACTED]
 - [[dot-offset()]] - `method` [EXTRACTED]

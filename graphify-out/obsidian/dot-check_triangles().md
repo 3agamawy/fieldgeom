@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L698"
+location: "L715"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:698](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:698)
+in [[surface.cpp]] · [src/mesh/surface.cpp:715](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:715)
 
 ```cpp
   // Probes the drawn surface. Returns the cells to split around what is too far off.
@@ -69,8 +69,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:698](vscode://file/C:/Users/3agamawy
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[size_4]] - `calls` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[size_5]] - `calls` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

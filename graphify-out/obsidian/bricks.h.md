@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h) · 73 lines
+File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h) · 80 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -33,7 +34,7 @@ Opening comment:
 // point that float32 cannot answer within its bound is asked there.
 ```
 
-> [!abstract]- Full source (73 lines)
+> [!abstract]- Full source (80 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -49,6 +50,7 @@ Opening comment:
 > #include <vector>
 >
 > #include "fieldgeom/brep/brick_kernel.h"
+> #include "fieldgeom/brep/brick_scene.h"
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/core/vec.h"
 >
@@ -90,6 +92,9 @@ Opening comment:
 >   brick::View shape{};  // all but the four arrays
 >   double slack = 0.0;   // the part of every bound that comes from the gaps of the file
 >   std::shared_ptr<const FaceSet> set;
+>   // For the second look (brick_fine.h). Null: there is none.
+>   std::shared_ptr<const brick::Tables> tables;
+>   std::shared_ptr<const brick::Fine> fine;
 >
 >   brick::View view() const;
 >   std::size_t bytes() const;
@@ -106,6 +111,9 @@ Opening comment:
 > // are left with the state kAskReference.
 > void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
 >               unsigned threads);
+> // The same for several solids in their places, answered as one.
+> void evaluate(std::span<const brick::Placed> solids, std::span<const Vec3> points,
+>               std::span<brick::Answer> out, unsigned threads);
 >
 > }  // namespace fg::brep
 > ```
@@ -117,16 +125,18 @@ Opening comment:
 - [[Tables_1]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
+- [[brick_scene.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[motion_options()]] - `contains` [EXTRACTED]
-- [[span_21]] - `imports` [EXTRACTED]
+- [[span_25]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

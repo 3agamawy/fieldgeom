@@ -2,7 +2,7 @@
 source_file: "apps/fg/fingerprint.cpp"
 type: "code"
 community: "Community 186"
-location: "L31"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:31)
+in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:79)
 
 ```cpp
 // One line. Empty when everything holds and `worst` is the largest difference, in mm.
@@ -23,12 +23,7 @@ std::string check(const brep::Model& model, std::uint32_t solid, const brep::Fac
   std::mt19937_64 rng(1);
   const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
   for (int i = 0; i < 5; ++i) {
-    Frame3 f;
-    double skew = 0.0;
-    while (!make_frame({1000.0 * any(), 1000.0 * any(), 1000.0 * any()}, {any(), any(), any()},
-                       {any(), any(), any()}, f, skew)) {
-    }
-    if (brep::fingerprint(brep::in_frame(model, solid, f), 0).code != print.code) {
+    if (brep::fingerprint(brep::in_frame(model, solid, any_place(rng)), 0).code != print.code) {
       return "another code after a move";
     }
   }
@@ -60,16 +55,16 @@ std::string check(const brep::Model& model, std::uint32_t solid, const brep::Fac
 
 ## Connections
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[FaceSet_12]] - `references` [EXTRACTED]
+- [[FaceSet_6]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Fingerprint]] - `references` [EXTRACTED]
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Fingerprint_2]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
+- [[any_place()]] - `calls` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()]] - `calls` [EXTRACTED]
-- [[make_frame()]] - `calls` [INFERRED]
 - [[short_number()]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

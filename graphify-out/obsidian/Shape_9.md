@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_217
 ---
 
 # Shape
@@ -17,10 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-Checker()]] - `references` [EXTRACTED]
-- [[Checker]] - `references` [EXTRACTED]
-- [[check()_2]] - `references` [EXTRACTED]
-- [[coverage()]] - `references` [EXTRACTED]
-- [[shape_of()_1]] - `references` [EXTRACTED]
+- [[Hand]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_217

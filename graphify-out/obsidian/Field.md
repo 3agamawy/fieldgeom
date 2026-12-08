@@ -23,6 +23,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:27](vscode://file/C:/Users/3agamawy/
 class Field {
  public:
   Field(const eval::Evaluator& evaluator, JobContext& job) : evaluator_(evaluator), job_(job) {}
+  // How far off a certified value may be. The bound says it, and it counts.
+  void within(double mm) { within_ = mm; }
 
   // One sample per point. After a cancel the samples are empty ones.
   std::vector<eval::Sample> ask(std::span<const Vec3> points, eval::Certify certify) {
@@ -39,7 +41,8 @@ class Field {
     m.samples.resize(base + fresh.size());
     eval::EvalOptions options;
     options.certify = certify;
-    constexpr std::size_t kPiece = 8192;
+    options.within_mm = within_;
+    const std::size_t kPiece = evaluator_.batch();
     for (std::size_t from = 0; from < fresh.size() && !job_.cancelled(); from += kPiece) {
       const std::size_t n = std::min(kPiece, fresh.size() - from);
       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
@@ -94,11 +97,8 @@ class Field {
     const double c = 0.63 * step_mm / len;
     std::vector<Vec3> around;
     for (const std::size_t i : open) {
-      for (int k = 0; k < 8; ++k) {
-        around.push_back(at[i] +
-                         Vec3{(k & 1) != 0 ? a : -a, (k & 2) != 0 ? b : -b, (k & 4) != 0 ? c : -c});
 ```
-*… 37 more lines: [src/mesh/surface.cpp:24-140](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:24)*
+*… 41 more lines: [src/mesh/surface.cpp:24-144](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:24)*
 <!-- context:end -->
 
 ## Connections
@@ -106,6 +106,7 @@ class Field {
 - [[dot-ask()]] - `method` [EXTRACTED]
 - [[dot-project()]] - `method` [EXTRACTED]
 - [[dot-upper()]] - `method` [EXTRACTED]
+- [[dot-within()]] - `method` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[Hash]] - `contains` [EXTRACTED]

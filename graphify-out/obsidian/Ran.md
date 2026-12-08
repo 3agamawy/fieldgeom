@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "B-rep Topology Types"
-location: "L58"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:58)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:59)
 
 ```cpp
 // What one command did. (Not "Run": a test body sees testing::Test::Run under that name.)
@@ -28,9 +28,9 @@ struct Ran {
 ## Connections
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[code]] - `defines` [EXTRACTED]
-- [[err_2]] - `defines` [EXTRACTED]
+- [[err_3]] - `defines` [EXTRACTED]
 - [[out_2]] - `defines` [EXTRACTED]
-- [[run()]] - `references` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[run()_1]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

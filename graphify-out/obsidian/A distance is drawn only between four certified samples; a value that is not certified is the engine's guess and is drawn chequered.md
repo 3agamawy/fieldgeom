@@ -17,6 +17,11 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:437-461](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:437)
 
 ```html
+  gl.bufferData(gl.ARRAY_BUFFER, layer.geo, gl.STATIC_DRAW);
+  [[1, 3, 0], [2, 3, 12], [3, 2, 24]].forEach(([loc, size, offset]) => {
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, size, gl.FLOAT, false, 32, offset);
+    gl.vertexAttribDivisor(loc, 1);
   });
   layer.colBuffer = gl.createBuffer();
   gl.bindBuffer(gl.ARRAY_BUFFER, layer.colBuffer);
@@ -37,11 +42,6 @@ const SURFACE_VS = `#version 300 es
 layout(location=0) in vec3 point;
 layout(location=1) in vec4 normal;
 layout(location=2) in vec4 colour_in;
-uniform mat4 view;
-uniform mat3 turn;
-out vec3 at, n, base;
-void main() {
-  at = point;
 ```
 <!-- context:end -->
 

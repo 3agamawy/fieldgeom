@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 184"
-location: "L103"
+community: "Community 24"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_24
 ---
 
 # points_of()
@@ -14,42 +14,52 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:103)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:114)
 
 ```cpp
-std::vector<Vec3> points_of(const Bricks& b, std::mt19937_64& rng, int count) {
-  const fg::Box3 box = b.set->info().bounds;
-  const Vec3 size = box.hi - box.lo;
-  const double more = 0.2 * std::max({size.x, size.y, size.z});
-  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
-  std::vector<Vec3> out;
-  for (int i = 0; i < count; ++i) {
-    Vec3 p{box.lo.x - more + unit() * (size.x + 2.0 * more),
-           box.lo.y - more + unit() * (size.y + 2.0 * more),
-           box.lo.z - more + unit() * (size.z + 2.0 * more)};
-    if (i % 2 == 1) {
-      // Pulled to the surface, to within a distance between a tenth of the part and a nanometre.
-      const FaceSetSample s = b.set->eval(p);
-      if (s.has_closest) {
-        const Vec3 at = s.closest.mid();
-        const double near = more * std::pow(10.0, -8.0 * unit());
-        p = at + near * Vec3{2.0 * unit() - 1.0, 2.0 * unit() - 1.0, 2.0 * unit() - 1.0};
-      }
-    }
-    out.push_back(p);
+// The points that say where a leaf is and how it is turned. A leaf looks the same from all the
+// directions that leave them where they are, or change them with each other.
+void points_of(const Term& t, std::vector<Vec3>& out) {
+  const Frame3& f = t.at;
+  const auto pair = [&](Vec3 v) {
+    out.push_back(f.origin - v);
+    out.push_back(f.origin + v);
+  };
+  switch (t.kind) {
+    case Kind::Sphere:
+      out.push_back(f.origin);
+      break;
+    case Kind::Box:
+      pair(t.size[0] * f.x);
+      pair(t.size[1] * f.y);
+      pair(t.size[2] * f.z);
+      break;
+    case Kind::Cylinder:
+    case Kind::Capsule:
+      pair(t.size[1] * f.z);
+      break;
+    case Kind::Cone:
+      pair(t.size[2] * f.z);
+      break;
+    case Kind::Torus:
+      pair(t.size[0] * f.z);
+      break;
+    case Kind::FaceSet:
+      for (const Vec3 v : {Vec3{}, f.x, f.y, f.z}) out.push_back(f.origin + t.size[0] * v);
+      break;
+    default:
+      break;
   }
-  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[dot-leaf()]] - `calls` [EXTRACTED]
+- [[Term]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[motion_of()]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[collect()]] - `calls` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_24

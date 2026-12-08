@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L394"
+location: "L403"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:394](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:394)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:403](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:403)
 
 ```cpp
-FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack) {
+template <class Ask = NoVote>
+FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack,
+                      const Ask& ask = {}) {
   Answer o;
   if (cell.side == kAllRedo) {
     o.face = kNoList;
@@ -57,7 +59,8 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
         continue;
       }
       if (voting != 0U) {
-        const int told = vote(head, votes, p, f, allow);
+        int told = vote(head, votes, p, f, allow);
+        told = told == kUnsure ? ask(face) : told;
         if (told == kOut) {
           continue;
         }
@@ -94,27 +97,25 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
       up = n.y;
     }
     if (!(w < -sure)) {
-      plus = smaller(plus, dist);
-    }
-    if (!(w > sure)) {
 ```
-*… 76 more lines: [include/fieldgeom/brep/brick_kernel.h:394-549](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:394)*
+*… 79 more lines: [include/fieldgeom/brep/brick_kernel.h:402-560](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:402)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-word()]] - `calls` [INFERRED]
+- [[dot-word()_1]] - `calls` [INFERRED]
 - [[Cell]] - `references` [EXTRACTED]
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
+- [[along()_1]] - `calls` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
 - [[larger()]] - `calls` [EXTRACTED]
-- [[lookup()]] - `calls` [EXTRACTED]
+- [[lookup()_1]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
+- [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [INFERRED]
+- [[sides()_1]] - `calls` [INFERRED]
 - [[size()]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[size_of_face()]] - `calls` [EXTRACTED]

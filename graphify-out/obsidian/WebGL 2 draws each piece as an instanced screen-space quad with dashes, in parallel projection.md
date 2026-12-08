@@ -14,9 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:250-265](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:250)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:250-270](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:250)
 
 ```html
+  const open = new Map(), lines = [], n = surface.normal;
+  for (let t = 0; t < surface.index.length; t += 3) {
+    for (let k = 0; k < 3; ++k) {
+      const a = surface.index[t + k], b = surface.index[t + (k + 1) % 3], pa = place[a], pb = place[b];
+      if (pa === pb) continue;
       const back = pb * place.length + pa, other = open.get(back);  // the other way round
       if (other === undefined) { open.set(pa * place.length + pb, a); continue; }
       const c = (n[4 * a] * n[4 * other] + n[4 * a + 1] * n[4 * other + 1] + n[4 * a + 2] * n[4 * other + 2]) / 16129;

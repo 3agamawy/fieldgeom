@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 89"
-location: "L283"
+community: "Community 48"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_48
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:283](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:283)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:316](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:316)
 
 ```cpp
-    std::uint32_t name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Point]] - `defines` [EXTRACTED]
+- [[Group_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_48

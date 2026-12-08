@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 169"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_169
 ---
 
 # Filler
@@ -47,6 +47,11 @@ class Filler {
     for (const std::uint32_t index : d_.boxes) {
       t_.entries.push_back(
           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
+    }
+    for (std::uint32_t i = 0; i < t_.faces.size(); ++i) {
+      const std::uint32_t name = t_.faces[i].name;
+      t_.face_at.resize(std::max<std::size_t>(t_.face_at.size(), name + 1U), brick::kNoFace);
+      t_.face_at[name] = i;
     }
     for_float32();
   }
@@ -92,13 +97,8 @@ class Filler {
   }
   std::uint32_t use(std::uint32_t curve, const Vec3& n, std::uint32_t name) {
     brick::UseT<double> u{};
-    u.n = flat(n);
-    u.curve = curve;
-    u.name = name;
-    t_.uses.push_back(u);
-    return static_cast<std::uint32_t>(t_.uses.size() - 1);
 ```
-*… 275 more lines: [src/brep/bricks_build.cpp:244-598](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:244)*
+*… 280 more lines: [src/brep/bricks_build.cpp:244-603](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:244)*
 <!-- context:end -->
 
 ## Connections
@@ -117,8 +117,8 @@ class Filler {
 - [[dot-low()]] - `method` [EXTRACTED]
 - [[dot-normal_of()]] - `method` [EXTRACTED]
 - [[dot-tip()]] - `method` [EXTRACTED]
-- [[dot-use()]] - `method` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[dot-use()_1]] - `method` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
 - [[Point]] - `method` [EXTRACTED]
 - [[Points]] - `contains` [EXTRACTED]
@@ -128,7 +128,7 @@ class Filler {
 - [[chains_]] - `defines` [EXTRACTED]
 - [[first_]] - `defines` [EXTRACTED]
 - [[mid_]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
-- [[vector_80]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_169

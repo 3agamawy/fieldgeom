@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 29
 ---
 
 # Community 223
 
-**Members:** 11 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,16 +15,34 @@ Where its members come from:
 
 ## Members
 - [[Answer]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[ask()]] - code - src/gpu/brick_engine.cu
+- [[FG_HD_1]] - code
+- [[FG_HD_2]] - code
+- [[Placed_2]] - code - include/fieldgeom/brep/brick_scene.h
+- [[answer_at()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[bound_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[evaluate()]] - code - src/brep/bricks_build.cpp
+- [[brick_fine.h]] - code - include/fieldgeom/brep/brick_fine.h
+- [[brick_scene.h]] - code - include/fieldgeom/brep/brick_scene.h
 - [[face_15]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[gx_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[gy_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[gz_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[span_10]] - code
+- [[from_box()]] - code - include/fieldgeom/brep/brick_scene.h
+- [[gx]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gy]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gz]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[hi_5]] - code - include/fieldgeom/brep/brick_scene.h
+- [[into()]] - code - include/fieldgeom/brep/brick_scene.h
+- [[lo_5]] - code - include/fieldgeom/brep/brick_scene.h
+- [[lookup()]] - code - include/fieldgeom/brep/brick_scene.h
+- [[may_look_again()]] - code - include/fieldgeom/brep/brick_fine.h
+- [[more]] - code - include/fieldgeom/brep/brick_scene.h
+- [[move]] - code - include/fieldgeom/brep/brick_scene.h
+- [[second_look()]] - code - include/fieldgeom/brep/brick_fine.h
+- [[solid_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[state_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[value_8]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[still]] - code - include/fieldgeom/brep/brick_scene.h
+- [[turn_2]] - code - include/fieldgeom/brep/brick_scene.h
+- [[turn_out()]] - code - include/fieldgeom/brep/brick_scene.h
+- [[uint32_t_33]] - code
+- [[value_7]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[view_1]] - code - include/fieldgeom/brep/brick_scene.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,14 +52,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 16 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 170]]
+- 3 edges to [[_COMMUNITY_Community 182]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[evaluate()]] - degree 5, connects to 3 communities
-- [[Answer]] - degree 15, connects to 2 communities
-- [[ask()]] - degree 3, connects to 2 communities
+- [[Answer]] - degree 18, connects to 5 communities
+- [[brick_fine.h]] - degree 9, connects to 5 communities
+- [[brick_scene.h]] - degree 16, connects to 4 communities
+- [[may_look_again()]] - degree 8, connects to 4 communities
+- [[Placed_2]] - degree 16, connects to 2 communities

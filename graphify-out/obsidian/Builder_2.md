@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/scene.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 77"
-location: "L21"
+community: "Community 24"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_24
 ---
 
 # Builder
@@ -14,114 +14,86 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:21)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:44)
 
 ```cpp
-class Builder {
- public:
-  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
+struct Builder {
+  const Graph& g;
+  std::size_t pieces = 0;
+  bool too_many = false;
+  std::size_t solids = 0;
 
-  // False: the job was cancelled.
-  bool run() {
-    if (!solids()) return false;
-    const io::Assembly& assembly = s_.import.assembly;
-    s_.components.assign(assembly.components.size(), NodeId{});
-    placed_.assign(assembly.components.size(), 0);
-    order();
-    if (!count()) return true;  // refused, and said so
-
-    for (const std::uint32_t c : order_) component(c);
-    std::vector<NodeId> tops;
-    for (const std::uint32_t r : assembly.roots) {
-      if (r < s_.components.size() && s_.components[r].v != 0) tops.push_back(s_.components[r]);
-    }
-    for (std::size_t p = 0; p < part_nodes_.size(); ++p) {
-      if (part_nodes_[p].v == 0 || part_used_[p]) continue;
-      const io::Part& part = s_.import.parts[p];
-      s_.diagnostics.add(Severity::Warning, "scene.part_not_placed", part.source, 0,
-                         "part \"" + part.name + "\" is used by no component of the assembly",
-                         "it is kept where its own coordinates put it");
-      tops.push_back(part_nodes_[p]);
-    }
-    s_.root = unite(tops, s_.import.file.name);
-    if (s_.root.v == 0) {
-      s_.diagnostics.add(Severity::Warning, "scene.empty", SourceRef{}, 0,
-                         "the import holds no solid", "there is nothing to evaluate");
-      return true;
-    }
-    if (job_.cancelled()) return false;
-    job_.report("compiling the field", 0.9);
-    compile::Compiled compiled = compile::compile(s_.graph, s_.root, resources(s_));
-    for (Diagnostic& d : compiled.diagnostics) s_.diagnostics.add(std::move(d));
-    s_.program = std::move(compiled.program);
-    return true;
-  }
-
- private:
-  // One FaceSet node per solid, and one node per part.
-  bool solids() {
-    std::size_t total = 0;
-    for (const io::Part& part : s_.import.parts) total += part.model.solids.size();
-    std::size_t done = 0;
-    part_nodes_.assign(s_.import.parts.size(), NodeId{});
-    part_used_.assign(s_.import.parts.size(), false);
-    for (std::size_t p = 0; p < s_.import.parts.size(); ++p) {
-      const io::Part& part = s_.import.parts[p];
-      std::vector<NodeId> nodes;
-      for (std::size_t k = 0; k < part.model.solids.size(); ++k) {
-        if (job_.cancelled()) return false;
-        job_.report("preparing the solids",
-                    0.9 * static_cast<double>(done++) / static_cast<double>(total));
-        const double tolerance = k < part.check.solids.size()
-                                     ? part.check.solids[k].measured_tolerance
-                                     : part.check.measured_tolerance;
-        SceneSolid solid;
-        solid.part = static_cast<std::uint32_t>(p);
-        solid.solid = static_cast<std::uint32_t>(k);
-        solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
-        const brep::FaceSetInfo& info = solid.set->info();
-        const bool exact = info.bound_only == 0 && info.unbounded == 0 && info.closed;
-        const std::string& name = part.model.solids[k].name;
-        solid.node = s_.graph.add_face_set(graph::ResourceId{info.id}, exact,
-                                           name.empty() ? part.name : name);
-        nodes.push_back(solid.node);
-        s_.solids.push_back(std::move(solid));
+  Term build(NodeId id, const Frame3& at, double scale, int depth) {
+    Term t;
+    const Node* n = g.find(id);
+    if (n == nullptr || ++pieces > kMaxFingerprintPieces || depth > kMaxDepth) too_many = true;
+    if (too_many) return t;
+    t.kind = n->kind;
+    t.at = at;
+    std::array<double, 4> v{};
+    for (std::size_t i = 0; i < std::min(n->args.size(), v.size()); ++i) v[i] = g.value(n->args[i]);
+    const std::vector<NodeId> inputs = g.active_inputs(*n);
+    const auto all = [&](Op op) {
+      t.op = op;
+      for (const NodeId i : inputs) t.in.push_back(build(i, at, scale, depth + 1));
+    };
+    switch (n->kind) {
+      case Kind::Transform:
+        t = build(inputs[0], inside(at, scale, frame_of(g, *n)), scale, depth + 1);
+        break;
+      case Kind::Scale:
+        t = build(inputs[0], at, scale * v[0], depth + 1);
+        break;
+      case Kind::Union:
+        all(Op::Min);
+        break;
+      case Kind::Intersection:
+        all(Op::Max);
+        break;
+      case Kind::Difference:
+        all(Op::Max);
+        for (std::size_t i = 1; i < t.in.size(); ++i) {
+          Term out;
+          out.op = Op::Negate;
+          out.in.push_back(std::move(t.in[i]));
+          t.in[i] = std::move(out);
+        }
+        break;
+      case Kind::Complement:
+        all(Op::Negate);
+        break;
+      case Kind::Offset:
+        all(Op::Grow);
+        t.by = scale * v[0];
+        break;
+      case Kind::Plane: {
+        const Vec3 normal = turned(at, {v[0], v[1], v[2]});
+        t.at.z = normal / norm(normal);
+        t.at.origin = at.origin + (scale * v[3] / norm(normal)) * t.at.z;
+        break;
       }
-      part_nodes_[p] = unite(nodes, part.name);
+      case Kind::FaceSet:
+        ++solids;
+        if (!n->resources.empty()) t.solid = n->resources[0];
+        t.size[0] = scale;
+        break;
+      default:
+        for (std::size_t i = 0; i < t.size.size(); ++i) t.size[i] = 0.5 * scale * v[i];
     }
-    return true;
+    if (!n->name.empty()) t.name = n->name;
+    return t;
   }
-
-  NodeId unite(const std::vector<NodeId>& inputs, const std::string& name) {
-    if (inputs.empty()) return {};
-    if (inputs.size() == 1) return inputs[0];
-    return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
-                        std::span<const graph::Scalar>(), name);
+};
 ```
-*… 114 more lines: [src/api/scene.cpp:21-214](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:21)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `method` [EXTRACTED]
-- [[dot-at()]] - `method` [EXTRACTED]
-- [[dot-component()]] - `method` [EXTRACTED]
-- [[dot-count()_2]] - `method` [EXTRACTED]
-- [[dot-order()]] - `method` [EXTRACTED]
-- [[dot-run()_4]] - `method` [EXTRACTED]
-- [[dot-solids()]] - `method` [EXTRACTED]
-- [[dot-unite()]] - `method` [EXTRACTED]
-- [[dot-usable()]] - `method` [EXTRACTED]
-- [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
-- [[part_nodes_]] - `defines` [EXTRACTED]
-- [[part_used_]] - `defines` [EXTRACTED]
-- [[placed_]] - `defines` [EXTRACTED]
-- [[rank_]] - `defines` [EXTRACTED]
-- [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[dot-build()_2]] - `method` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[pieces_2]] - `defines` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[solids_4]] - `defines` [EXTRACTED]
+- [[too_many]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_24

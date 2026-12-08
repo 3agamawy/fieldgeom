@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[XDiag]] - code - tests/reader_test.cpp
-- [[code_3]] - code - tests/reader_test.cpp
-- [[id_10]] - code - tests/reader_test.cpp
-- [[line_4]] - code - tests/reader_test.cpp
+- [[code_5]] - code - tests/reader_test.cpp
+- [[id_11]] - code - tests/reader_test.cpp
+- [[line_5]] - code - tests/reader_test.cpp
 - [[n_4]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 145"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_87
 ---
 
 # surface.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp) · 812 lines
+File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp) · 830 lines
 
 Recent commits:
 
+- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (812 lines)
+> [!abstract]- Full source (830 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/mesh/surface.h"
@@ -57,6 +58,8 @@ Opening comment:
 > class Field {
 >  public:
 >   Field(const eval::Evaluator& evaluator, JobContext& job) : evaluator_(evaluator), job_(job) {}
+>   // How far off a certified value may be. The bound says it, and it counts.
+>   void within(double mm) { within_ = mm; }
 >
 >   // One sample per point. After a cancel the samples are empty ones.
 >   std::vector<eval::Sample> ask(std::span<const Vec3> points, eval::Certify certify) {
@@ -73,7 +76,8 @@ Opening comment:
 >     m.samples.resize(base + fresh.size());
 >     eval::EvalOptions options;
 >     options.certify = certify;
->     constexpr std::size_t kPiece = 8192;
+>     options.within_mm = within_;
+>     const std::size_t kPiece = evaluator_.batch();
 >     for (std::size_t from = 0; from < fresh.size() && !job_.cancelled(); from += kPiece) {
 >       const std::size_t n = std::min(kPiece, fresh.size() - from);
 >       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
@@ -165,6 +169,7 @@ Opening comment:
 >   };
 >   const eval::Evaluator& evaluator_;
 >   JobContext& job_;
+>   double within_ = 0.0;
 >   Memory plain_;
 >   Memory certified_;
 > };
@@ -259,6 +264,13 @@ Opening comment:
 >     const Vec3 size = program.bounds.hi - program.bounds.lo;
 >     longest_ = std::max({size.x, size.y, size.z});
 >     out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
+>     field_.within(out_.tolerance / 4);
+>     only_solids_ = std::none_of(program.tape.begin(), program.tape.end(), [](const auto& i) {
+>       return i.op != compile::Op::Leaf && i.op != compile::Op::Min;
+>     });
+>     for (std::uint32_t e = 0; e < elements_.size(); ++e) {
+>       only_solids_ = only_solids_ && elements_.blob(e);
+>     }
 >     // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
 >     // that its planes do not fall into the planes of a symmetric part.
 >     const double side = 1.1 * longest_;
@@ -366,6 +378,12 @@ Opening comment:
 >     const double reach = 1.7320508075688772 * half;
 >     const double thin = out_.tolerance;
 >     bool ok = cell.size <= units_ / 8;
+>     if (only_solids_) {
+>       // Nothing to see here that the field does not say: grow() asks it next, and it is as near as
+>       // the nearest solid.
+>       for (std::uint32_t i = 0; i < cell.near_count; ++i) near_.push_back(near_[cell.near + i]);
+>       return ok && cell.size <= std::max(1U, units_ / 128);
+>     }
 >     struct Kept {
 >       Seen seen;
 >       std::uint32_t element;
@@ -813,6 +831,7 @@ Opening comment:
 >   JobContext& job_;
 >   Surface out_;
 >   double longest_ = 0.0;
+>   bool only_solids_ = false;  // the shape is imported solids and nothing else
 >   std::uint32_t units_ = 16;  // smallest cells along the side of the octree, a power of two
 >   double unit_ = 0.0;         // mm
 >   Vec3 origin_;
@@ -844,7 +863,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_8]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
@@ -858,12 +877,12 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
 - [[meet()]] - `contains` [EXTRACTED]
-- [[span_21]] - `imports` [EXTRACTED]
+- [[span_25]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple]] - `imports` [EXTRACTED]
 - [[unit()_5]] - `contains` [EXTRACTED]
-- [[unordered_map_3]] - `imports` [EXTRACTED]
+- [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_87

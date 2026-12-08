@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 12"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_12
 ---
 
 # turned()
@@ -32,4 +32,4 @@ IVec3 turned(const Frame3& f, const IVec3& l) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[normal_at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_12

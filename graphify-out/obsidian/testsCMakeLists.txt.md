@@ -1,11 +1,11 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "document"
-community: "Community 3"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_36
 ---
 
 # tests/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 81 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 82 lines
 
 Recent commits:
 
+- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
 - 2026-12-05 · `1d981074` · tests: the field is the same bits on every run, thread count and compiler
-- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
-- and 16 earlier
+- and 17 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (81 lines)
+> [!abstract]- Full source (82 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -75,6 +75,7 @@ Opening comment:
 >   api_test.cpp
 >   determinism_test.cpp
 >   report_test.cpp
+>   shape_fingerprint_test.cpp
 >   shape_test.cpp
 >   feature_test.cpp
 >   fingerprint_test.cpp
@@ -131,4 +132,4 @@ Opening comment:
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_3
+#graphify/document #graphify/EXTRACTED #community/Community_36

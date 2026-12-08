@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L610"
+community: "Community 180"
+location: "L615"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_180
 ---
 
 # .grow()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:610](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:610)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:615](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:615)
 
 ```cpp
     T* grow(std::size_t n) {
@@ -29,6 +29,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:610](vscode://file/C:/User
 ## Connections
 - [[dot-resize()]] - `calls` [EXTRACTED]
 - [[Array_1]] - `method` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_180

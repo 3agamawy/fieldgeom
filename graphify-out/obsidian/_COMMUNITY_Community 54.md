@@ -1,11 +1,11 @@
 ---
 type: community
-members: 33
+members: 29
 ---
 
 # Community 54
 
-**Members:** 33 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,39 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
 - [[dot-cancelled()_4]] - code - src/api/engine.cpp
-- [[dot-eval()_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-eval()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-finish()_2]] - code - src/api/engine.cpp
 - [[dot-report()_1]] - code - src/api/engine.cpp
-- [[dot-report()_4]] - code - src/api/engine.cpp
+- [[dot-report()_5]] - code - src/api/engine.cpp
 - [[dot-run()_5]] - code - src/api/engine.cpp
 - [[dot-run()_6]] - code - src/api/engine.cpp
 - [[dot-start()]] - code - src/api/engine.cpp
-- [[dot-wait()]] - code - include/fieldgeom/api/engine.h
 - [[Cancelled_3]] - code - include/fieldgeom/api/engine.h
 - [[Failed_1]] - code - include/fieldgeom/api/engine.h
 - [[JobCore]] - code - src/api/engine.cpp
-- [[JobJob()]] - code - src/api/engine.cpp
-- [[Jobwait()]] - code - src/api/engine.cpp
+- [[Jobprogress()]] - code - src/api/engine.cpp
+- [[JobProgress]] - code - include/fieldgeom/api/engine.h
 - [[JobState]] - code - include/fieldgeom/api/engine.h
 - [[Queued]] - code - include/fieldgeom/api/engine.h
 - [[Running]] - code - include/fieldgeom/api/engine.h
-- [[Share]] - code - src/api/engine.cpp
 - [[Succeeded]] - code - include/fieldgeom/api/engine.h
 - [[atomic_1]] - code
-- [[cancel]] - code - src/api/engine.cpp
 - [[failure]] - code - src/api/engine.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[mutex]] - code
-- [[mutex_1]] - code - src/api/engine.cpp
-- [[progress]] - code - src/api/engine.cpp
-- [[string_view_23]] - code
+- [[fraction]] - code - include/fieldgeom/api/engine.h
+- [[mutex_2]] - code
+- [[mutex_5]] - code - src/api/engine.cpp
+- [[stage]] - code - include/fieldgeom/api/engine.h
+- [[state_5]] - code - include/fieldgeom/api/engine.h
+- [[string_61]] - code
+- [[string_view_25]] - code
 - [[thread]] - code
-- [[thread_1]] - code - src/api/engine.cpp
-- [[to__1]] - code - src/api/engine.cpp
-- [[to_string()_2]] - code - src/api/engine.cpp
+- [[thread_2]] - code - src/api/engine.cpp
+- [[to_string()_3]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,20 +52,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 159]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 171]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 148]]
+- 10 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[JobCore]] - degree 18, connects to 4 communities
-- [[to_string()_2]] - degree 6, connects to 4 communities
+- [[JobCore]] - degree 18, connects to 3 communities
 - [[JobState]] - degree 13, connects to 3 communities
-- [[Share]] - degree 7, connects to 2 communities
-- [[Jobwait()]] - degree 4, connects to 2 communities
+- [[to_string()_3]] - degree 5, connects to 3 communities
+- [[JobProgress]] - degree 9, connects to 2 communities
+- [[dot-run()_5]] - degree 5, connects to 1 community

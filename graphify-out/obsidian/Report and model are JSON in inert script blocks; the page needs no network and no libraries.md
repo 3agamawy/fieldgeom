@@ -16,10 +16,34 @@ tags:
 
 **Why:** The page must open from the file alone, on any machine
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:76](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:76)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:76-100](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:76)
 
 ```html
+  /* A narrow window: the drawing first, the report under it, and the page scrolls. */
+  @media (max-width: 900px) {
+    html, body, #app { height: auto; }
+    #app { flex-direction: column-reverse; }
+    #stage { flex: none; height: 80vh; min-height: 460px; }
     #left { width: auto; height: auto; overflow: visible; border-right: 0; border-top: 1px solid var(--line); }
+    #bottom { flex-direction: column; align-items: stretch; gap: 6px; }
+    #pick, #readout { width: auto; max-width: none; }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="left"><div id="head"></div>
+    <div id="legend"><div class="label">On the drawing now</div><div id="surface-legend"></div><div id="edge-legend"></div>
+      <div id="section-legend"></div><div id="slice-legend"></div></div>
+    <div id="side"></div></aside>
+  <main id="stage">
+    <canvas id="gl"></canvas>
+    <div id="bar">
+      <div>Colour by
+        <label><input type="radio" name="mode" value="face" checked> face</label>
+        <label><input type="radio" name="mode" value="instance"> instance</label>
+        <label><input type="radio" name="mode" value="curve"> curve kind</label>
+        <label class="hidden"><input type="radio" name="mode" value="plain"> plain</label>
 ```
 
 Groups it belongs to:

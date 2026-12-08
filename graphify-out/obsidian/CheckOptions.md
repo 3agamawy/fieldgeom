@@ -36,7 +36,7 @@ struct CheckOptions {
 - [[samples_3]] - `defines` [EXTRACTED]
 - [[sectors_1]] - `defines` [EXTRACTED]
 - [[seed]] - `defines` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint64_t_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

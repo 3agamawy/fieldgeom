@@ -14,9 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:129-142](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:129)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:129-147](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:129)
 
 ```html
+    </div>
+    <div id="fail"></div>
+    <div id="bottom"><div id="pick" class="dim"></div><div id="readout"></div></div>
+  </main>
+</div>
 <script id="fg-report" type="application/json">/*FG_REPORT*/</script>
 <script id="fg-model" type="application/json">/*FG_MODEL*/</script>
 <script id="fg-slices" type="application/json">/*FG_SLICES*/</script>

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 162"
-location: "L33"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:33)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:34)
 
 ```cpp
   double worth = 3e-5;        // if its share of the cube times its work is more than this

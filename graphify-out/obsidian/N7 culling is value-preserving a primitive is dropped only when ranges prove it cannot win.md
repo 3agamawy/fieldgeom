@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 24"
+community: "Community 2"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_24
+  - community/Community_2
 ---
 
 # N7: culling is value-preserving: a primitive is dropped only when ranges prove it cannot win
@@ -16,12 +16,12 @@ tags:
 
 **Why:** Makes identical with and without culling true by construction
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | S8 | **An importer cannot skip an entity silently: every instance is used, ignored by a stated rule, or reported, and the three counts must add up** | The brief's "never fail silently", enforced by a test instead of by care | Cheap |
+> | N6 | **No fast-math, no fused multiply-add contraction, checked by a test** | Both silently break N3 to N5 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:100)
+Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:113)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:100](vscode://file/C:/Users/3agamawy/fieldge
 - [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - `semantically_similar_to` [INFERRED]
 - [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_24
+#graphify/rationale #graphify/INFERRED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 179"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_179
 ---
 
 # bricks_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 806 lines
+File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 823 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -57,7 +58,7 @@ Opening comment:
 // line for D. tests/bricks_test.cpp measures how much of that is used.
 ```
 
-> [!abstract]- Full source (806 lines)
+> [!abstract]- Full source (823 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -332,6 +333,11 @@ Opening comment:
 >     for (const std::uint32_t index : d_.boxes) {
 >       t_.entries.push_back(
 >           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
+>     }
+>     for (std::uint32_t i = 0; i < t_.faces.size(); ++i) {
+>       const std::uint32_t name = t_.faces[i].name;
+>       t_.face_at.resize(std::max<std::size_t>(t_.face_at.size(), name + 1U), brick::kNoFace);
+>       t_.face_at[name] = i;
 >     }
 >     for_float32();
 >   }
@@ -828,6 +834,11 @@ Opening comment:
 >   out->nodes = std::move(tree.nodes.all());
 >   out->cells = std::move(tree.cells.all());
 >   out->words = std::move(tree.words.all());
+>   out->tables = tables;
+>   out->fine = std::make_shared<brick::Fine>(fine_of(
+>       *tables,
+>       {tables->faces.data(), tables->curves.data(), tables->uses.data(), tables->ends.data()},
+>       tables->face_at.data()));
 >   return out;
 > }
 >
@@ -837,6 +848,7 @@ Opening comment:
 >   v.nodes = nodes.data();
 >   v.cells = cells.data();
 >   v.words = words.data();
+>   v.fine = fine.get();
 >   return v;
 > }
 >
@@ -846,12 +858,18 @@ Opening comment:
 >
 > void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
 >               unsigned threads) {
->   const brick::View view = bricks.view();
+>   const brick::Placed alone = brick::placed(bricks.view());
+>   evaluate(std::span(&alone, 1), points, out, threads);
+> }
+>
+> void evaluate(std::span<const brick::Placed> solids, std::span<const Vec3> points,
+>               std::span<brick::Answer> out, unsigned threads) {
+>   const auto count = static_cast<std::uint32_t>(solids.size());
 >   const std::size_t n = std::min(points.size(), out.size());
 >   const std::size_t parts = std::max(1U, threads);
 >   const auto work = [&](std::size_t part) {
 >     for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
->       out[i] = brick::lookup(view, points[i].x, points[i].y, points[i].z);
+>       out[i] = brick::answer_at(solids.data(), count, points[i].x, points[i].y, points[i].z);
 >     }
 >   };
 >   std::vector<std::thread> pool;
@@ -893,11 +911,11 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[grows_at()]] - `contains` [EXTRACTED]
 - [[left_of()]] - `contains` [EXTRACTED]
-- [[mutex_2]] - `imports` [EXTRACTED]
-- [[plain()_1]] - `contains` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
-- [[unit()_4]] - `contains` [EXTRACTED]
-- [[unordered_map_3]] - `imports` [EXTRACTED]
+- [[mutex_6]] - `imports` [EXTRACTED]
+- [[plain()]] - `contains` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
+- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unordered_map_5]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_179

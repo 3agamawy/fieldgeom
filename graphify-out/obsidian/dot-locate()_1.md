@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L379"
+location: "L396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:379](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:379)
+in [[surface.cpp]] · [src/mesh/surface.cpp:396](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:396)
 
 ```cpp
   // The cell that holds a point given in half units.
@@ -37,7 +37,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:379](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-find_crossings()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[int64_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

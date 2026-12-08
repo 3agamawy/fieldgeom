@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 28"
-location: "L420"
+community: "Community 131"
+location: "L573"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_131
 ---
 
 # points_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:420](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:420)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:573](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:573)
 
 ```text
   OnCard::Array<Vec3> points_;
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:420](vscode://file/C:/Users/3
 ## Connections
 - [[Engine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_131

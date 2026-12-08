@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 473 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 638 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -31,7 +32,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (473 lines)
+> [!abstract]- Full source (638 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -55,6 +56,7 @@ Opening comment:
 > using brep::brick::Ball;
 > using brep::brick::Cell;
 > using brep::brick::Open;
+> using brep::brick::Placed;
 > using brep::brick::Pose;
 > using brep::brick::Score;
 > using brep::brick::View;
@@ -221,10 +223,49 @@ Opening comment:
 >   std::string why_;
 > };
 >
-> __global__ void ask(View view, const double* points, Answer* out, unsigned count) {
->   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
->   if (i < count) {
->     out[i] = brep::brick::lookup(view, points[3 * i], points[3 * i + 1], points[3 * i + 2]);
+> // The solids of a kernel. One that is where it was read comes with the call, which is quicker
+> // than reading it from a list, and all the code for places falls away.
+> struct Solids {
+>   View alone;
+>   const Placed* list;
+>   unsigned count;
+> };
+> __device__ inline Placed only(const Solids& solids) {
+>   Placed one{};
+>   one.view = solids.alone;
+>   one.still = 1;
+>   return one;
+> }
+>
+> // What the first run could not answer, for a second one with brick_fine.h.
+> struct Again {
+>   unsigned* list;
+>   unsigned* count;
+>
+>   __device__ void add(unsigned i) const { list[atomicAdd(count, 1U)] = i; }
+> };
+>
+> // The first run, kAgain false, takes `count` points. The second takes those on the list, from
+> // `from` on.
+> template <bool kAlone, bool kAgain>
+> __global__ void ask(Solids solids, const double* points, Answer* out, Again again, unsigned from,
+>                     unsigned count) {
+>   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
+>   if (k >= count) {
+>     return;
+>   }
+>   const unsigned i = kAgain ? again.list[from + k] : k;
+>   const double* p = points + 3 * i;
+>   Answer a;
+>   if constexpr (kAlone) {
+>     const Placed one = only(solids);
+>     a = brep::brick::lookup<kAgain>(&one, 1, p[0], p[1], p[2]);
+>   } else {
+>     a = brep::brick::lookup<kAgain>(solids.list, solids.count, p[0], p[1], p[2]);
+>   }
+>   out[i] = a;
+>   if (!kAgain && (kAlone ? may_look_again(solids.alone, a) : a.state == brep::brick::kAskReference)) {
+>     again.add(i);
 >   }
 > }
 >
@@ -255,14 +296,27 @@ Opening comment:
 >   return (static_cast<unsigned long long>(ordered(s.clearance)) << 32) | s.pose;
 > }
 >
-> __global__ void score_poses(View view, const Ball* body, unsigned balls, const Pose* poses,
->                             unsigned n, unsigned first, float tolerance, Board board, Score* said) {
->   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
->   if (i >= n) {
+> template <bool kAlone, bool kAgain>
+> __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
+>                             const Pose* poses, Again again, unsigned from, unsigned n,
+>                             unsigned first, float tolerance, Board board, Score* said) {
+>   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
+>   if (k >= n) {
 >     return;
 >   }
+>   const unsigned i = kAgain ? again.list[from + k] : k;
 >   const unsigned run = poses[i].run;
->   const brep::brick::PoseScore o = score_pose(view, body, balls, poses[i]);
+>   brep::brick::PoseScore o;
+>   if constexpr (kAlone) {
+>     const Placed one = only(solids);
+>     o = brep::brick::score_pose<kAgain>(&one, 1, body, balls, reach, poses[i]);
+>   } else {
+>     o = brep::brick::score_pose<kAgain>(solids.list, solids.count, body, balls, reach, poses[i]);
+>   }
+>   if (!kAgain && is_open(o)) {
+>     again.add(i);
+>     return;
+>   }
 >   unsigned slot = board.open_room;
 >   if (is_open(o)) {
 >     slot = atomicAdd(board.open_count, 1U);
@@ -299,6 +353,14 @@ Opening comment:
 >   explicit Engine(int device)
 >       : device_(device),
 >         tree_(run_),
+>         faces_(run_),
+>         curves_(run_),
+>         uses_(run_),
+>         face_at_(run_),
+>         fine_(run_),
+>         again_(run_),
+>         again_count_(run_),
+>         placed_(run_),
 >         points_(run_),
 >         answers_(run_),
 >         body_(run_),
@@ -318,6 +380,10 @@ Opening comment:
 >     view_.nodes = run_.put(tree_.nodes, b.nodes);
 >     view_.cells = run_.put(tree_.cells, b.cells);
 >     view_.words = run_.put(tree_.words, b.words);
+>     view_.fine = nullptr;
+>     if (b.tables != nullptr) {
+>       keep(*b.tables);
+>     }
 >     tree_.blocks = static_cast<unsigned>(b.nodes.size() / 8);
 >     tree_.cell_count = static_cast<unsigned>(b.cells.size());
 >     tree_.word_count = static_cast<unsigned>(b.words.size());
@@ -329,9 +395,34 @@ Opening comment:
 >     build_all(run_, tables, tree_, view_);
 >     run_.check(cudaDeviceSynchronize());
 >     seconds = since(start);
+>     keep(tables);
 >     run_.empty();
 >     return ready();
 >   }
+>
+>   // The others keep the bricks. This one knows where they stand.
+>   bool stand(std::vector<std::shared_ptr<BrickEngine>> solids, std::span<const Place> places) {
+>     std::vector<Placed> all;
+>     for (const Place& p : places) {
+>       const auto* from = p.solid < solids.size() ? static_cast<Engine*>(solids[p.solid].get()) : nullptr;
+>       if (from == nullptr || from->device_ != device_ || from->places_ != 1) {
+>         run_.fail("a place without a solid of this card");
+>         return false;
+>       }
+>       all.push_back(brep::brick::placed(from->view_, p.at, p.box));
+>     }
+>     if (all.empty()) {
+>       run_.fail("there is no solid");
+>       return false;
+>     }
+>     if (all.size() == 1 && all[0].still != 0) {
+>       alone_ = true;
+>       view_ = all[0].view;
+>     }
+>     solids_ = std::move(solids);
+>     return ready(all);
+>   }
+>   int card() const { return device_; }
 >
 >   std::string device() const override { return name_; }
 >   const std::string& why() const { return run_.why(); }
@@ -339,6 +430,7 @@ Opening comment:
 >   bool copy(brep::Bricks& out, std::string& why) override {
 >     use();
 >     out.shape = view_;
+>     out.shape.fine = nullptr;
 >     out.slack = view_.slack;
 >     out.grid = run_.copy(tree_.grid.data(), std::size_t{1} << (3 * view_.grid_level));
 >     out.nodes = run_.copy(tree_.nodes.data(), std::size_t{8} * tree_.blocks);
@@ -354,17 +446,25 @@ Opening comment:
 >     const Clock::time_point start = Clock::now();
 >     times = {};
 >     const std::size_t n = std::min(points.size(), out.size());
->     for (std::size_t at = 0; at < n && run_.ok(); at += kBatch) {
->       const std::size_t count = std::min(kBatch, n - at);
+>     const std::size_t most = kBatch / (1 + places_ / 4);
+>     points_.resize(std::min(most, n));
+>     answers_.resize(std::min(most, n));
+>     for (std::size_t at = 0; at < n && run_.ok(); at += most) {
+>       const std::size_t count = std::min(most, n - at);
 >       run_.check(cudaMemcpy(points_.data(), points.data() + at, count * sizeof(Vec3),
 >                             cudaMemcpyHostToDevice));
 >       run_.check(cudaDeviceSynchronize());
 >       const Clock::time_point kernel = Clock::now();
->       ask<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
->           view_, reinterpret_cast<const double*>(points_.data()), answers_.data(),
->           static_cast<unsigned>(count));
+>       const auto* at_points = reinterpret_cast<const double*>(points_.data());
+>       const Again again = none_again(count);
+>       const auto quick = alone_ ? ask<true, false> : ask<false, false>;
+>       quick<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
+>           solids(), at_points, answers_.data(), again, 0U, static_cast<unsigned>(count));
 >       run_.check(cudaGetLastError());
->       run_.check(cudaDeviceSynchronize());
+>       const auto fine = alone_ ? ask<true, true> : ask<false, true>;
+>       in_pieces(again, 1U << 18, [&](unsigned from, unsigned some) {
+>         fine<<<(some + 255U) / 256U, 256>>>(solids(), at_points, answers_.data(), again, from, some);
+>       });
 >       times.kernel += since(kernel);
 >       run_.check(cudaMemcpy(out.data() + at, answers_.data(), count * sizeof(Answer),
 >                             cudaMemcpyDeviceToHost));
@@ -381,7 +481,9 @@ Opening comment:
 >     const std::size_t n = runs.size();
 >     const auto balls = static_cast<unsigned>(body.size());
 >     // Short enough for Windows, which stops a card that is busy for two seconds.
->     const std::size_t most = std::clamp<std::size_t>((std::size_t{1} << 23) / balls, 256, 1U << 18);
+>     const std::size_t most =
+>         std::clamp<std::size_t>((std::size_t{1} << 23) / balls / (1 + places_ / 4), 256, 1U << 18);
+>     const float reach = brep::brick::reach_of(body);
 >     run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
 >     run_.put(nearest_, std::vector<Score>(n));
 >     run_.put(best_, std::vector<unsigned long long>(n, ~0ULL));
@@ -403,10 +505,19 @@ Opening comment:
 >         if (!run_.ok()) {
 >           break;
 >         }
->         score_poses<<<(some + 127U) / 128U, 128>>>(view_, body_.data(), balls, poses_.data(), some,
->                                                   static_cast<unsigned>(first), tolerance, board,
->                                                   said_.data());
+>         const Again again = none_again(some);
+>         const auto quick = alone_ ? score_poses<true, false> : score_poses<false, false>;
+>         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, poses_.data(),
+>                                              again, 0U, some, static_cast<unsigned>(first),
+>                                              tolerance, board, said_.data());
 >         run_.check(cudaGetLastError());
+>         const auto fine = alone_ ? score_poses<true, true> : score_poses<false, true>;
+>         in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
+>           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach,
+>                                                  poses_.data(), again, from, n_again,
+>                                                  static_cast<unsigned>(first), tolerance, board,
+>                                                  said_.data());
+>         });
 >         keep_nearest<<<(some + 127U) / 128U, 128>>>(poses_.data(), some, board, said_.data());
 >         run_.check(cudaGetLastError());
 >         run_.check(cudaDeviceSynchronize());
@@ -435,15 +546,47 @@ Opening comment:
 >   static constexpr std::size_t kBatch = std::size_t{1} << 22;
 >   static constexpr unsigned kOpenRoom = 1U << 20;
 >
+>   // An empty list with room for `most`.
+>   Again none_again(std::size_t most) {
+>     again_.resize(most);
+>     run_.put(again_count_, std::vector<unsigned>{0U});
+>     return {again_.data(), again_count_.data()};
+>   }
+>   // Runs `go` over the list, in pieces that are short enough for Windows.
+>   template <class Go>
+>   void in_pieces(const Again& again, unsigned piece, const Go& go) {
+>     const unsigned n = run_.read(again.count);
+>     for (unsigned from = 0; from < n && run_.ok(); from += piece) {
+>       go(from, std::min(piece, n - from));
+>       run_.check(cudaGetLastError());
+>       run_.check(cudaDeviceSynchronize());
+>     }
+>   }
+>
 >   // The card of this engine, for the thread that asks.
 >   void use() { run_.check(cudaSetDevice(device_)); }
 >
+>   // The tables, for the second look.
+>   void keep(const brep::brick::Tables& t) {
+>     const brep::brick::PartsT<double> parts{run_.put(faces_, t.faces),
+>                                             run_.put(curves_, t.curves),
+>                                             run_.put(uses_, t.uses), nullptr};
+>     view_.fine = run_.put(fine_, std::vector<brep::brick::Fine>{
+>                                      fine_of(t, parts, run_.put(face_at_, t.face_at))});
+>   }
+>
+>   Solids solids() const { return {view_, placed_.data(), places_}; }
+>
 >   bool ready() {
+>     alone_ = true;
+>     return ready({brep::brick::placed(view_)});
+>   }
+>   bool ready(const std::vector<Placed>& all) {
+>     run_.put(placed_, all);
+>     places_ = static_cast<unsigned>(all.size());
 >     cudaDeviceProp device{};
 >     run_.check(cudaGetDeviceProperties(&device, device_));
 >     name_ = device.name;
->     points_.resize(kBatch);
->     answers_.resize(kBatch);
 >     return run_.ok();
 >   }
 >
@@ -452,6 +595,17 @@ Opening comment:
 >   View view_{};
 >   OnCard run_;
 >   brep::brick::Tree<OnCard> tree_;
+>   OnCard::Array<brep::brick::FaceT<double>> faces_;
+>   OnCard::Array<brep::brick::CurveT<double>> curves_;
+>   OnCard::Array<brep::brick::UseT<double>> uses_;
+>   OnCard::Array<unsigned> face_at_;
+>   OnCard::Array<brep::brick::Fine> fine_;
+>   OnCard::Array<unsigned> again_;
+>   OnCard::Array<unsigned> again_count_;
+>   OnCard::Array<Placed> placed_;
+>   unsigned places_ = 0;
+>   bool alone_ = false;  // one solid, where it was read
+>   std::vector<std::shared_ptr<BrickEngine>> solids_;
 >   OnCard::Array<Vec3> points_;
 >   OnCard::Array<Answer> answers_;
 >   OnCard::Array<Ball> body_;
@@ -499,6 +653,18 @@ Opening comment:
 >   return good ? std::move(engine) : nullptr;
 > }
 >
+> std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<BrickEngine>> solids,
+>                                                std::span<const Place> places, std::string& why) {
+>   if (solids.empty() || solids[0] == nullptr) {
+>     why = "there is no solid";
+>     return nullptr;
+>   }
+>   auto engine = std::make_unique<Engine>(static_cast<Engine*>(solids[0].get())->card());
+>   const bool good = engine->stand(std::move(solids), places);
+>   why = engine->why();
+>   return good ? std::move(engine) : nullptr;
+> }
+>
 > void* pinned(std::size_t bytes) {
 >   void* p = nullptr;
 >   return cudaMallocHost(&p, bytes) == cudaSuccess ? p : nullptr;
@@ -510,12 +676,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Again]] - `contains` [EXTRACTED]
 - [[Board]] - `contains` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `contains` [EXTRACTED]
 - [[BrickEnginecreate()]] - `contains` [EXTRACTED]
+- [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
 - [[Clock]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
+- [[Solids]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[ask()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -528,14 +697,15 @@ Opening comment:
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
+- [[only()]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
 - [[pinned()]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[since()_1]] - `contains` [EXTRACTED]
 - [[step()]] - `contains` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()]] - `contains` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

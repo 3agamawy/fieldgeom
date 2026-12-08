@@ -44,7 +44,7 @@ void Sha256::update(std::span<const std::uint8_t> bytes) {
 - [[dot-block()]] - `calls` [EXTRACTED]
 - [[Sha256]] - `method` [EXTRACTED]
 - [[sha256.cpp]] - `contains` [EXTRACTED]
-- [[span_9]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[span_11]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

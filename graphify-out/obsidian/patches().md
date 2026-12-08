@@ -70,7 +70,7 @@ inline std::vector<Patch> patches(const Case& c) {
 - [[rect()]] - `calls` [EXTRACTED]
 - [[sample_surface()]] - `calls` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[turned()_2]] - `calls` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 7"
 location: "L366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_7
 ---
 
 # Reader::shell()
@@ -70,7 +70,7 @@ bool Reader::shell(Inst s, bool is_void, brep::Solid& solid) {
 - [[dot-flag()_1]] - `calls` [EXTRACTED]
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-follow_item()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-missing_face()]] - `calls` [EXTRACTED]
@@ -78,10 +78,10 @@ bool Reader::shell(Inst s, bool is_void, brep::Solid& solid) {
 - [[dot-src()]] - `calls` [EXTRACTED]
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Solid_3]] - `references` [EXTRACTED]
+- [[Solid_10]] - `references` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -27,7 +27,6 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:35](vscode://file/C:/Users/3agamaw
 - [[FaceSetin_trim()]] - `calls` [EXTRACTED]
 - [[Hit]] - `defines` [EXTRACTED]
 - [[by_rays()]] - `calls` [EXTRACTED]
-- [[cusp_side()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

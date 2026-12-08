@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F10 | **Queries take the compiled program, not a scene object** | There is no spatial index before P3, so a scene would only wrap the program. `ARCHITECTURE.md`, section 10, says where it returns | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:163](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:163)
+Open in VS Code: [docs/DECISIONS.md:164](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:164)
 <!-- context:end -->
 
 ## Connections

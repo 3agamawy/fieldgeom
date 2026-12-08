@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Fixture Solid Builders"
-location: "L406"
+community: "Community 124"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_124
 ---
 
 # program_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:406](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:406)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:46)
 
 ```cpp
-  const compile::Program* program_;
+  std::shared_ptr<const compile::Program> program_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `defines` [EXTRACTED]
+- [[GpuKeeper]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_124

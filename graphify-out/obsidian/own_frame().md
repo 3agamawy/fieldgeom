@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 41"
-location: "L294"
+community: "Community 9"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_9
 ---
 
 # own_frame()
@@ -14,18 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:294)
+in [[own_frame.cpp]] · [src/core/own_frame.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/own_frame.cpp:55)
 
 ```cpp
-// The frame the part itself gives. A symmetric part gives several that see the same numbers, and
-// any of those will do. Only right-handed frames are tried, so a mirrored part is another part.
-Frame3 own_frame(const Model& m, const Own& own, Counter& counter) {
+Frame3 own_frame(const OwnVectors& own,
+                 const std::function<std::uint64_t(const Frame3&)>& seen_from) {
   struct Seen {
     std::size_t times = 0;
     Frame3 frame;
   };
   std::map<std::uint64_t, Seen> seen;
-  Numbers numbers;
   const auto offer = [&](Vec3 a, Vec3 b) {
     Frame3 f;
     f.origin = own.origin;
@@ -36,14 +34,7 @@ Frame3 own_frame(const Model& m, const Own& own, Counter& counter) {
     }
     f.x = b;
     f.y = cross(f.z, f.x);
-    std::uint64_t all = 0;
-    for (const Face& face : m.faces) {
-      counter.face(face, f, numbers);
-      std::uint64_t h = 1;
-      for (const std::int64_t v : numbers) h = mixed(h, static_cast<std::uint64_t>(v));
-      all += mixed(h, 2);  // the order of the faces does not matter
-    }
-    Seen& s = seen[all];
+    Seen& s = seen[seen_from(f)];
     if (s.times++ == 0) s.frame = f;
   };
   const auto spare = [&](Vec3 a) {
@@ -85,15 +76,18 @@ Frame3 own_frame(const Model& m, const Own& own, Counter& counter) {
 <!-- context:end -->
 
 ## Connections
-- [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
-- [[Own]] - `references` [EXTRACTED]
+- [[OwnVectors]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
-- [[mixed()]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[function_4]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[smallest_group()]] - `calls` [EXTRACTED]
 - [[steps()]] - `calls` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_9

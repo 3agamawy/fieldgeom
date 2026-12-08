@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L192"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:192](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:192)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:178)
 
 ```cpp
-Own pointers_of(const Model& m, const std::vector<char>& seam) {
-  Own o;
+OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
+  OwnVectors o;
   std::vector<Vec3> points;
   double radius = 0.0;
   std::vector<char> edge_seen(m.edges.size(), 0);
@@ -80,24 +80,21 @@ Own pointers_of(const Model& m, const std::vector<char>& seam) {
       }
     }
   }
-  for (const Vec3& p : points) o.origin = o.origin + p / static_cast<double>(points.size());
-  o.reach = radius;
-  for (const Vec3& p : points) o.reach = std::max(o.reach, norm(p - o.origin));
-  if (!(o.reach > 0.0)) o.reach = 1.0;
-  for (Pointer& p : o.pointers) p.v = o.reach * p.v;
-  for (const Vec3& p : points) o.pointers.push_back({0, p - o.origin});
+  set_origin(o, points, radius);
   return o;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model_18]] - `references` [EXTRACTED]
-- [[Own]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
+- [[OwnVectors]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[set_origin()]] - `calls` [INFERRED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

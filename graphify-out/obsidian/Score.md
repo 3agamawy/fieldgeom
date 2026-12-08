@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 104"
-location: "L43"
+community: "Community 29"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_29
 ---
 
 # Score
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:43)
+`fg::brep::brick::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:47)
 
 ```cpp
 // The clearance of a ball is the distance of its centre less its radius: negative when it cuts in.
@@ -28,6 +28,7 @@ struct Score {
   std::uint32_t pose = kNoPose;  // where it is: which pose, which ball, which face
   std::uint32_t ball = 0;
   std::uint32_t face = 0;
+  std::uint32_t solid = 0;                // and of which solid
   float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
   std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
   std::uint32_t unsure = 0;               // poses that may be, which nobody can tell
@@ -44,21 +45,22 @@ struct Score {
 - [[ask()_1]] - `references` [EXTRACTED]
 - [[at_least]] - `defines` [EXTRACTED]
 - [[ball_1]] - `defines` [EXTRACTED]
-- [[bound_1]] - `defines` [EXTRACTED]
+- [[bound_3]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[clearance]] - `defines` [EXTRACTED]
-- [[face_2]] - `defines` [EXTRACTED]
-- [[gouging]] - `defines` [EXTRACTED]
-- [[gx]] - `defines` [EXTRACTED]
-- [[gy]] - `defines` [EXTRACTED]
-- [[gz]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
+- [[gouging_2]] - `defines` [EXTRACTED]
+- [[gx_1]] - `defines` [EXTRACTED]
+- [[gy_1]] - `defines` [EXTRACTED]
+- [[gz_1]] - `defines` [EXTRACTED]
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[key()]] - `references` [EXTRACTED]
 - [[merge()]] - `references` [EXTRACTED]
 - [[nearer()]] - `references` [EXTRACTED]
-- [[pose_1]] - `defines` [EXTRACTED]
+- [[pose_2]] - `defines` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
-- [[unsure]] - `defines` [EXTRACTED]
+- [[solid_6]] - `defines` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[unsure_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_29

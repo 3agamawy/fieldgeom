@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "B-rep Topology Types"
-location: "L122"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:122)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:123)
 
 ```cpp
 // A number as the tool's JSON writes it.
@@ -32,6 +32,6 @@ std::string json_number(double v) {
 - [[JsonWriter]] - `references` [INFERRED]
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

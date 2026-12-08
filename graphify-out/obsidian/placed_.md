@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/scene.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 77"
-location: "L213"
+community: "Community 131"
+location: "L569"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_131
 ---
 
 # placed_
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:213](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:213)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:569](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:569)
 
-```cpp
-  std::vector<std::uint32_t> rank_;  // per component: its place in order_
-  std::vector<std::uint64_t> placed_;
+```text
+  OnCard::Array<Placed> placed_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_2]] - `defines` [EXTRACTED]
+- [[Engine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_131

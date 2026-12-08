@@ -40,7 +40,7 @@ Hit hit_face(const FaceSet::Data& d, Scratch& s, std::uint32_t index, const Vec3
 
 ## Connections
 - [[dot-in_trim()]] - `calls` [INFERRED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[Hit]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]

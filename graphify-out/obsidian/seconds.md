@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 29"
-location: "L57"
+community: "Community 240"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_240
 ---
 
 # seconds
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:57)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:70)
 
 ```cpp
   std::size_t open = 0;   // poses with a ball that only the reference can answer
@@ -26,4 +26,4 @@ in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:57](vscode://file
 ## Connections
 - [[ScoreReport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_240

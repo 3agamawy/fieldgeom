@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Community 186
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fingerprint]] - code - include/fieldgeom/brep/fingerprint.h
-- [[Model_11]] - code
+- [[FaceSet_6]] - code
+- [[Fingerprint_2]] - code
+- [[Model_7]] - code
+- [[Scene_12]] - code
 - [[check()_1]] - code - apps/fg/fingerprint.cpp
-- [[code_2]] - code - include/fieldgeom/brep/fingerprint.h
-- [[complete_1]] - code - include/fieldgeom/brep/fingerprint.h
-- [[equation]] - code - include/fieldgeom/brep/fingerprint.h
 - [[fingerprint()]] - code - apps/fg/fingerprint.cpp
-- [[frame_2]] - code - include/fieldgeom/brep/fingerprint.h
-- [[missing]] - code - include/fieldgeom/brep/fingerprint.h
+- [[shape()_1]] - code - apps/fg/fingerprint.cpp
 - [[short_number()]] - code - apps/fg/fingerprint.cpp
-- [[string_30]] - code
-- [[string_31]] - code
-- [[uint32_t_26]] - code
-- [[vector_38]] - code
+- [[string_36]] - code
+- [[uint32_t_25]] - code
+- [[vector_41]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,18 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 219]]
 
 ## Top bridge nodes
-- [[check()_1]] - degree 13, connects to 5 communities
-- [[Fingerprint]] - degree 11, connects to 4 communities
-- [[fingerprint()]] - degree 8, connects to 2 communities
+- [[check()_1]] - degree 13, connects to 4 communities
+- [[fingerprint()]] - degree 11, connects to 4 communities
+- [[shape()_1]] - degree 6, connects to 3 communities
 - [[short_number()]] - degree 4, connects to 1 community

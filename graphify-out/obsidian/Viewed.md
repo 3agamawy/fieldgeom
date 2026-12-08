@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 115"
-location: "L94"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:94)
+in [[cli.cpp]] · [apps/fg/cli.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:96)
 
 ```cpp
 // One line of the index of a `fg view` run.
@@ -41,11 +41,11 @@ struct Viewed {
 - [[note]] - `defines` [EXTRACTED]
 - [[page]] - `defines` [EXTRACTED]
 - [[parts_1]] - `defines` [EXTRACTED]
-- [[solids_1]] - `defines` [EXTRACTED]
+- [[solids_2]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_115

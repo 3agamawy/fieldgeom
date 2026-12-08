@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L22"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:22)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:21)
 
 ```cpp
 // Edges that one face uses twice. Where such a seam lies says nothing about the shape.
@@ -36,9 +36,9 @@ std::vector<char> seams_of(const Model& m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

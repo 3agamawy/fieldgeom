@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 38"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_38
 ---
 
 # Rule 4: everything random is seeded
@@ -25,4 +25,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:18](vscode://file/C:/Users/3agamawy/fi
 - [[Deterministic, seeded, no hidden global state]] - `references` [INFERRED]
 - [[Test rules (seven)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_38

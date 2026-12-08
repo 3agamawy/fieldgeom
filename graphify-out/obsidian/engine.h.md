@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 168 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 188 lines
 
 Recent commits:
 
+- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
@@ -37,7 +38,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (168 lines)
+> [!abstract]- Full source (188 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -66,16 +67,32 @@ Opening comment:
 >
 > namespace fg::api {
 >
+> struct GpuKeeper;
+>
 > struct ApiVersion {
 >   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
->   std::uint16_t minor = 3;
+>   std::uint16_t minor = 4;
 >   std::uint16_t patch = 0;
 > };
 >
 > struct EngineConfig {
->   // Threads a batch of points is split over. No result depends on this number. The backend, the
->   // memory limit and the seed arrive with their phases.
+>   // Threads a batch of points is split over. No result depends on this number. The memory limit
+>   // and the seed arrive with their phases.
 >   unsigned threads = 1;
+>   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
+>   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
+>   bool gpu = false;
+> };
+>
+> // What the graphics card did for a job.
+> struct GpuUse {
+>   bool used = false;
+>   std::string why;           // not used, or it failed on the way: why
+>   std::string device;        // its name
+>   double preparing = 0.0;    // seconds to bring the solids there, when this job had to
+>   std::uint64_t points = 0;  // points it was asked about
+>   std::uint64_t left = 0;    // those the reference answered, because the card could not
+>   double asking = 0.0;       // seconds that took
 > };
 >
 > enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
@@ -139,6 +156,7 @@ Opening comment:
 >   // After wait(): one sample per point, in the order of the points. Empty unless the job
 >   // succeeded.
 >   std::span<const eval::Sample> samples() const;
+>   const GpuUse& gpu() const;  // after wait()
 >
 >  private:
 >   friend class Engine;
@@ -151,6 +169,7 @@ Opening comment:
 >  public:
 >   // After wait(): the surface. Empty unless the job succeeded. One without triangles says why.
 >   const mesh::Surface& surface() const;
+>   const GpuUse& gpu() const;  // after wait()
 >
 >  private:
 >   friend class Engine;
@@ -190,19 +209,21 @@ Opening comment:
 >   std::unique_ptr<LoadJob> load_file(const std::string& path,
 >                                      const io::ImportOptions& options = {});
 >
->   // Starts evaluating the points on the scene's field and returns at once. The answers are
->   // those of the reference evaluator, whatever the number of threads.
+>   // Starts evaluating the points on the scene's field and returns at once. The answers are those
+>   // of the reference evaluator, whatever the number of threads, unless options.within_mm allows
+>   // the graphics card.
 >   std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
 >                                     const eval::EvalOptions& options = {});
 >
 >   // Starts drawing the scene's surface and returns at once. The triangles do not depend on the
->   // number of threads.
+>   // number of threads. With the graphics card they can differ, within the same tolerance.
 >   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
 >                                       const mesh::SurfaceOptions& options = {});
 >
 >  private:
->   explicit Engine(const EngineConfig& config) : config_(config) {}
+>   explicit Engine(const EngineConfig& config);
 >   EngineConfig config_;
+>   std::shared_ptr<GpuKeeper> keeper_;  // null: no graphics card
 >   ImporterRegistry importers_;
 > };
 >
@@ -215,6 +236,8 @@ Opening comment:
 - [[Engine_1]] - `contains` [EXTRACTED]
 - [[EngineConfig]] - `contains` [EXTRACTED]
 - [[EvalJob]] - `contains` [EXTRACTED]
+- [[GpuKeeper_1]] - `contains` [EXTRACTED]
+- [[GpuUse]] - `contains` [EXTRACTED]
 - [[ImportJob]] - `contains` [EXTRACTED]
 - [[ImporterRegistry]] - `contains` [EXTRACTED]
 - [[Job]] - `contains` [EXTRACTED]
@@ -235,6 +258,7 @@ Opening comment:
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
@@ -243,12 +267,12 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_21]] - `imports` [EXTRACTED]
+- [[span_25]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

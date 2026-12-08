@@ -25,7 +25,7 @@ FG_HD P<R> cross(const P<R>& a, const P<R>& b) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[across()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]

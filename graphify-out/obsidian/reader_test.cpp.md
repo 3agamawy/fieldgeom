@@ -733,10 +733,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_8]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - `rationale_for` [INFERRED]
 - [[GeneratedFile]] - `contains` [EXTRACTED]
-- [[Model_12]] - `imports` [EXTRACTED]
+- [[Model_2]] - `imports` [EXTRACTED]
 - [[P1 criterion 3 geometry within one unit in the last place]] - `implements` [INFERRED]
 - [[P1 criterion 4 units (the mm, inch and metre models agree)]] - `implements` [INFERRED]
 - [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - `implements` [INFERRED]
@@ -785,13 +785,13 @@ Opening comment:
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[same_cycle()]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `contains` [EXTRACTED]
-- [[set_6]] - `imports` [EXTRACTED]
+- [[set_7]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_surface()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[with_spline_surface()]] - `contains` [EXTRACTED]
 - [[within_ulp()]] - `contains` [EXTRACTED]
 

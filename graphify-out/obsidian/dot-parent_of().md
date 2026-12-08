@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L191"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::parent_of` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:191](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:191)
+`fg::brep::brick::Batch::parent_of` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:192](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:192)
 
 ```cpp
   FG_HD u32 parent_of(u32 child) const { return p0 + child / 8; }
@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[dot-ref_of()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 

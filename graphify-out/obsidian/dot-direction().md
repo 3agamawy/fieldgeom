@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L87"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:87)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:86)
 
 ```cpp
   // A direction counts by how far it reaches at the far end of the part.

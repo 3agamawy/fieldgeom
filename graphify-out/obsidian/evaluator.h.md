@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h) · 101 lines
+File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h) · 106 lines
 
 Recent commits:
 
+- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
@@ -37,7 +38,7 @@ Opening comment:
 // when value > error_bound.
 ```
 
-> [!abstract]- Full source (101 lines)
+> [!abstract]- Full source (106 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -109,6 +110,9 @@ Opening comment:
 >   Certify certify = Certify::Witness;
 >   double exact_tolerance_mm = 0.0;
 >   std::uint32_t exact_budget = 0;
+>   // Above 0: a certified value may have a bound up to this. An engine with a graphics card then
+>   // answers there (api::EngineConfig). 0: the answers are those of the reference.
+>   double within_mm = 0.0;
 > };
 >
 > class Evaluator {
@@ -116,6 +120,8 @@ Opening comment:
 >   virtual void eval(std::span<const Vec3> points, const EvalOptions& options,
 >                     std::span<Sample> out) const = 0;
 >   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+>   // How many points to ask for at once, so that a caller can look up in between.
+>   virtual std::size_t batch() const { return 8192; }
 >   virtual ~Evaluator() = default;
 > };
 >
@@ -160,6 +166,7 @@ Opening comment:
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
@@ -167,9 +174,10 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_21]] - `imports` [EXTRACTED]
+- [[span_25]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[to_string()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]

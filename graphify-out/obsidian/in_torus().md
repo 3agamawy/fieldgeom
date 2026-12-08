@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 232"
+community: "Community 12"
 location: "L422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_12
 ---
 
 # in_torus()
@@ -49,11 +49,11 @@ Tri in_torus(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[both()_1]] - `calls` [INFERRED]
+- [[both()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[on_stretch()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
@@ -63,4 +63,4 @@ Tri in_torus(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 - [[torus_to_ring()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -139,7 +139,7 @@ Rules it follows:
 - [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - `rationale_for` [EXTRACTED]
 - [[argparse]] - `imports` [EXTRACTED]
 - [[fetch()]] - `contains` [EXTRACTED]
-- [[main()_3]] - `contains` [EXTRACTED]
+- [[main()_4]] - `contains` [EXTRACTED]
 - [[pathlib]] - `imports` [EXTRACTED]
 - [[read_manifest()]] - `contains` [EXTRACTED]
 - [[referencesREADME]] - `references` [EXTRACTED]

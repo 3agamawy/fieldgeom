@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 83"
-location: "L127"
+community: "Community 54"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_54
 ---
 
 # Job::progress()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::progress` · in [[engine.cpp]] · [src/api/engine.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:127)
+`fg::api::Job::progress` · in [[engine.cpp]] · [src/api/engine.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:162)
 
 ```cpp
 JobProgress Job::progress() const {
@@ -29,4 +29,4 @@ JobProgress Job::progress() const {
 - [[JobProgress]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_54

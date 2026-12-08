@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 232"
+community: "Community 22"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_22
 ---
 
 # on_path()
@@ -48,10 +48,10 @@ Tri on_path(const Path& p, const IVec3& x) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[both()_1]] - `calls` [INFERRED]
+- [[both()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[on_arc()]] - `calls` [EXTRACTED]
 - [[positive()]] - `calls` [INFERRED]
@@ -60,4 +60,4 @@ Tri on_path(const Path& p, const IVec3& x) {
 - [[sqr_norm()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_22

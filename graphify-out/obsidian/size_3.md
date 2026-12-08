@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 69"
-location: "L32"
+community: "Community 24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_24
 ---
 
 # size
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:32)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:26)
 
 ```cpp
-  double size;  // roughly how far the surface reaches from the origin
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  std::array<double, 3> size{};  // radii and half lengths
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 152"
-location: "L135"
+community: "Community 115"
+location: "L137"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_152
+  - community/Community_115
 ---
 
 # view()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:135)
+in [[cli.cpp]] · [apps/fg/cli.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:137)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -22,6 +22,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   std::string dir = "out/view";
   unsigned per_axis = 5;
   bool with_surface = false;
+  bool gpu = true;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--out" && i + 1 < args.size()) {
       dir = args[++i];
@@ -34,6 +35,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       }
     } else if (args[i] == "--surface") {
       with_surface = true;
+    } else if (args[i] == "--no-gpu") {
+      gpu = false;
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -55,6 +58,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   // The slices are many points: they are split over the processors. No result depends on it.
   api::EngineConfig config;
   config.threads = std::max(1U, std::thread::hardware_concurrency());
+  config.gpu = gpu;
   const auto engine = api::Engine::create(config);
   std::vector<Viewed> rows;
   std::set<std::string> used_names;
@@ -93,12 +97,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     const io::ModelExtent extent = io::measure(r);
     Slices slices = plan_slices(*scene, per_axis, 81);
     std::string why;
-    if (!evaluate_slices(*engine, scene, slices, why)) {
-      slices.list.clear();
-      slices.note = "the slices could not be evaluated: " + why;
-    }
 ```
-*… 107 more lines: [apps/fg/cli.cpp:135-321](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:135)*
+*… 117 more lines: [apps/fg/cli.cpp:137-333](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:137)*
 <!-- context:end -->
 
 ## Connections
@@ -114,10 +114,10 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[evaluate_slices()]] - `calls` [INFERRED]
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[plan_slices()]] - `calls` [INFERRED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_152
+#graphify/code #graphify/INFERRED #community/Community_115

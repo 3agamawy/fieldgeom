@@ -104,7 +104,7 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-follow_item()]] - `calls` [EXTRACTED]
-- [[dot-get()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-number()_1]] - `calls` [EXTRACTED]
@@ -115,6 +115,6 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_28]] - `references` [EXTRACTED]
+- [[string_view_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

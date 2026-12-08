@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 135"
+community: "Community 8"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_8
 ---
 
 # Reader::adopt()
@@ -31,9 +31,9 @@ void Reader::adopt(std::uint32_t component, std::uint32_t g) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_8

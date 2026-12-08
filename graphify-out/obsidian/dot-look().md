@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L332"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:332](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:332)
+in [[surface.cpp]] · [src/mesh/surface.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:343)
 
 ```cpp
   // Appends the elements that reach into a cell to near_. True when the cell is fine enough.
@@ -25,6 +25,12 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:332](vscode://file/C:/Users/3agamawy
     const double reach = 1.7320508075688772 * half;
     const double thin = out_.tolerance;
     bool ok = cell.size <= units_ / 8;
+    if (only_solids_) {
+      // Nothing to see here that the field does not say: grow() asks it next, and it is as near as
+      // the nearest solid.
+      for (std::uint32_t i = 0; i < cell.near_count; ++i) near_.push_back(near_[cell.near + i]);
+      return ok && cell.size <= std::max(1U, units_ / 128);
+    }
     struct Kept {
       Seen seen;
       std::uint32_t element;
@@ -70,6 +76,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:332](vscode://file/C:/Users/3agamawy
 - [[dot-centre()]] - `calls` [EXTRACTED]
 - [[dot-grow()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

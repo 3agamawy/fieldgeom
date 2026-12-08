@@ -17,10 +17,10 @@ Where its members come from:
 - [[Options]] - code - bench/harness.h
 - [[ParseOutcome]] - code - bench/harness.cpp
 - [[commit]] - code - bench/harness.h
-- [[error_2]] - code - bench/harness.cpp
+- [[error_4]] - code - bench/harness.cpp
 - [[filter]] - code - bench/harness.h
 - [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
+- [[list_4]] - code - bench/harness.h
 - [[options_3]] - code - bench/harness.cpp
 - [[out_path]] - code - bench/harness.h
 - [[parse_arguments()]] - code - bench/harness.cpp
@@ -35,10 +35,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 175]]
+- 3 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Options]] - degree 11, connects to 4 communities

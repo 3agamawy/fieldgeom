@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L38"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:38)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:37)
 
 ```cpp
 // 1, or -1 for a direction that points to the lower half of space.

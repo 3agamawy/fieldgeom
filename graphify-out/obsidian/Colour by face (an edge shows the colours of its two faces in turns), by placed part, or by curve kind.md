@@ -14,13 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:163-167](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:163)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:164-185](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:164)
 
 ```html
+const report = JSON.parse($('fg-report').textContent);
+const model = JSON.parse($('fg-model').textContent);
+const sliceData = JSON.parse($('fg-slices').textContent) ||
+                  { note: 'this page was written without slices', list: [], patches: [], diagnostics: [] };
 function unpack(text) {
   const s = atob(text), out = new Uint8Array(s.length);
   for (let i = 0; i < s.length; ++i) out[i] = s.charCodeAt(i);
   return out;
+}
+// A shape file is the engine's own format: it has no STEP entities and no edges.
+const isShape = report.file.format === 'fieldgeom shape';
+// The surface traced from the field when the page was written. FOR DISPLAY ONLY: it is made of
+// flat triangles. Every number on this page comes from the field and none from here.
+const surface = sliceData.surface && sliceData.surface.triangles ? sliceData.surface : null;
+if (surface) {
+  surface.point = new Float32Array(unpack(surface.points).buffer);
+  surface.normal = new Int8Array(unpack(surface.normals).buffer);
+  surface.patch = new Uint32Array(unpack(surface.faces).buffer);
+  surface.index = new Uint32Array(unpack(surface.triangles).buffer);
+  surface.visible = true;
+  surface.picked = 0;  // the selected face, an index into the table of patches
 }
 ```
 

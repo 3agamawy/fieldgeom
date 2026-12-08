@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 171"
-location: "L29"
+community: "Community 34"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_34
 ---
 
 # tolerance
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:29)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:116)
 
 ```cpp
-  // How far the drawn surface may be from the true one, mm. 0: a four-thousandth of the diagonal
-  // of the shape's box, as for the curved edges that `fg view` draws.
   double tolerance = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceOptions]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_34

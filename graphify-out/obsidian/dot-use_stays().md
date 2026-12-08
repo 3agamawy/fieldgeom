@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L204"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::use_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:204](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:204)
+`fg::brep::brick::Batch::use_stays` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:205](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:205)
 
 ```cpp
   FG_HD bool use_stays(u32 child, const P<float>& c, float h, const Corners<float>& at,
@@ -36,12 +36,11 @@ tags:
 - [[dot-pad()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[Corners]] - `references` [EXTRACTED]
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[span()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_137
 ---
 
 # bricks_score.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 165 lines
+File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 186 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (165 lines)
+> [!abstract]- Full source (186 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include <algorithm>
@@ -60,39 +61,44 @@ Opening comment:
 > }
 >
 > // What the reference says about a pose. Where it cannot tell either, the floor still holds.
-> Score ask(const FaceSet& set, std::span<const Ball> body, const Pose& pose, const Open& open,
->           float tolerance) {
+> Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose& pose,
+>           const Open& open, float tolerance) {
 >   Score o;
 >   const double w = pose.turn[0];
 >   const Vec3 v{pose.turn[1], pose.turn[2], pose.turn[3]};
 >   const double s = 2.0 / (w * w + dot(v, v));
->   const double slack = set.info().tolerance;
 >   bool lost = false;
 >   for (std::uint32_t i = 0; i < body.size(); ++i) {
 >     const Vec3 b{body[i].x, body[i].y, body[i].z};
 >     const Vec3 at = Vec3{pose.x, pose.y, pose.z} + b + s * cross(v, w * b + cross(v, b));
->     const FaceSetSample a = set.eval(at);
->     if (!a.lower_ok || !a.upper_ok) {
->       lost = true;
->       continue;
->     }
->     const double clearance = a.value.mid() - static_cast<double>(body[i].radius);
->     const double own = a.sign_by == SignBy::Surface || a.sign_by == SignBy::None
->                            ? a.value.rad()
->                            : std::max(0.0, a.value.rad() - slack);
->     const double noise = 2.4e-7 * (std::fabs(a.value.mid()) + body[i].radius);
->     const auto bound = static_cast<float>(own + noise);
->     const float value = static_cast<float>(clearance) + 0.0F;
->     o.at_least = std::min(o.at_least, value - bound);
->     if (value < o.clearance) {
->       o.clearance = value;
->       o.bound = bound;
->       o.pose = open.pose;
->       o.ball = i;
->       o.face = a.face;
->       o.gx = static_cast<float>(a.gradient.x);
->       o.gy = static_cast<float>(a.gradient.y);
->       o.gz = static_cast<float>(a.gradient.z);
+>     for (std::uint32_t k = 0; k < solids.size(); ++k) {
+>       const double slack = solids[k].set->info().tolerance;
+>       const FaceSetSample a = solids[k].set->eval(to_local(solids[k].at, at));
+>       if (!a.lower_ok || !a.upper_ok) {
+>         lost = true;
+>         continue;
+>       }
+>       const double clearance = a.value.mid() - static_cast<double>(body[i].radius);
+>       const double own = a.sign_by == SignBy::Surface || a.sign_by == SignBy::None
+>                              ? a.value.rad()
+>                              : std::max(0.0, a.value.rad() - slack);
+>       const double noise = 2.4e-7 * (std::fabs(a.value.mid()) + body[i].radius);
+>       const auto bound = static_cast<float>(own + noise);
+>       const float value = static_cast<float>(clearance) + 0.0F;
+>       o.at_least = std::min(o.at_least, value - bound);
+>       if (value < o.clearance) {
+>         o.clearance = value;
+>         o.bound = bound;
+>         o.pose = open.pose;
+>         o.ball = i;
+>         o.face = a.face;
+>         o.solid = k;
+>         const Frame3& f = solids[k].at;
+>         const Vec3 g = a.gradient.x * f.x + a.gradient.y * f.y + a.gradient.z * f.z;
+>         o.gx = static_cast<float>(g.x);
+>         o.gy = static_cast<float>(g.y);
+>         o.gz = static_cast<float>(g.z);
+>       }
 >     }
 >   }
 >   if (lost) {
@@ -135,8 +141,16 @@ Opening comment:
 >
 > void score(const Bricks& bricks, std::span<const Ball> body, std::span<const Pose> poses,
 >            float tolerance, std::span<Score> runs, std::vector<Open>& open, unsigned threads) {
->   const brick::View view = bricks.view();
+>   const brick::Placed alone = brick::placed(bricks.view());
+>   score(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
+> }
+>
+> void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
+>            std::span<const Pose> poses, float tolerance, std::span<Score> runs,
+>            std::vector<Open>& open, unsigned threads) {
+>   const auto count = static_cast<std::uint32_t>(solids.size());
 >   const auto balls = static_cast<std::uint32_t>(body.size());
+>   const float reach = brick::reach_of(body);
 >   struct Part {
 >     std::vector<Score> runs;
 >     std::vector<Open> open;
@@ -150,7 +164,8 @@ Opening comment:
 >     for (std::size_t at = next.fetch_add(kShare); at < poses.size(); at = next.fetch_add(kShare)) {
 >       for (std::size_t i = at; i < std::min(poses.size(), at + kShare); ++i) {
 >         const auto index = static_cast<std::uint32_t>(i);
->         const brick::PoseScore o = score_pose(view, body.data(), balls, poses[i]);
+>         const brick::PoseScore o =
+>             full_score(solids.data(), count, body.data(), balls, reach, poses[i]);
 >         const bool listed = is_open(o);
 >         const Score s = add_pose(o, index, tolerance, listed);
 >         if (listed) {
@@ -171,6 +186,13 @@ Opening comment:
 > std::size_t settle(const FaceSet& set, std::span<const Ball> body, std::span<const Pose> poses,
 >                    float tolerance, std::span<Score> runs, std::span<const Open> open,
 >                    unsigned threads) {
+>   const Stand alone{&set, Frame3{}};
+>   return settle(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
+> }
+>
+> std::size_t settle(std::span<const Stand> solids, std::span<const Ball> body,
+>                    std::span<const Pose> poses, float tolerance, std::span<Score> runs,
+>                    std::span<const Open> open, unsigned threads) {
 >   std::vector<Open> ask_for;
 >   for (const Open& o : open) {
 >     if (o.floor < std::max(runs[poses[o.pose].run].clearance, -tolerance)) {
@@ -183,7 +205,7 @@ Opening comment:
 >       static_cast<unsigned>(std::min<std::size_t>(std::max(1U, threads), 1 + ask_for.size() / 8));
 >   on_threads(parts, [&](unsigned) {
 >     for (std::size_t i = next++; i < ask_for.size(); i = next++) {
->       got[i] = ask(set, body, poses[ask_for[i].pose], ask_for[i], tolerance);
+>       got[i] = ask(solids, body, poses[ask_for[i].pose], ask_for[i], tolerance);
 >     }
 >   });
 >   for (std::size_t i = 0; i < ask_for.size(); ++i) {
@@ -206,6 +228,6 @@ Opening comment:
 - [[on_threads()]] - `contains` [EXTRACTED]
 - [[score()]] - `contains` [EXTRACTED]
 - [[settle()_1]] - `contains` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_137

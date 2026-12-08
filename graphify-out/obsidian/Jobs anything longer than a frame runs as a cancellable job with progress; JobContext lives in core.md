@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 83"
+community: "Community 3"
 location: "L1052"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_3
 ---
 
 # Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core
@@ -44,4 +44,4 @@ Groups it belongs to:
 - [[Results of a job do not depend on scheduling or on the number of threads]] - `references` [EXTRACTED]
 - [[Service interface (section 12.6) versioned HTTP protocol, chunked uploads, server-sent events, binary downloads by hash]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_83
+#graphify/concept #graphify/EXTRACTED #community/Community_3

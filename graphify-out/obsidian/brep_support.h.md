@@ -530,7 +530,7 @@ Opening comment:
 - [[FaceCloud]] - `contains` [EXTRACTED]
 - [[FacePoint]] - `contains` [EXTRACTED]
 - [[LoopPoints]] - `contains` [EXTRACTED]
-- [[Model_12]] - `imports` [EXTRACTED]
+- [[Model_2]] - `imports` [EXTRACTED]
 - [[NearestFace]] - `contains` [EXTRACTED]
 - [[Twin]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -568,12 +568,12 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[surface_point()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 22"
-location: "L18"
+community: "Community 211"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_211
 ---
 
 # point
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:18)
+in [[elements.h]] · [src/mesh/elements.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:39)
 
 ```cpp
-  IVec3 point;
+  double distance = 0.0;  // to the element, or less
+  Vec3 point;             // the nearest point of the element
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_211

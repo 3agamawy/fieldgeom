@@ -26,6 +26,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - `references` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[digest_of()]] - `calls` [EXTRACTED]
-- [[update_wanted()_1]] - `calls` [EXTRACTED]
+- [[update_wanted()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

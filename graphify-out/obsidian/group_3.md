@@ -1,0 +1,27 @@
+---
+source_file: "src/step/reader_impl.h"
+type: "code"
+community: "Community 52"
+location: "L79"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_52
+---
+
+# group
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[reader_impl.h]] · [src/step/reader_impl.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:79)
+
+```cpp
+    std::uint32_t group = 0;
+```
+<!-- context:end -->
+
+## Connections
+- [[RepInfo]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_52

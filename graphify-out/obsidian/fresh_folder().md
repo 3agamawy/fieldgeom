@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "B-rep Topology Types"
-location: "L51"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:51)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:52)
 
 ```cpp
 // A folder of its own for one test, empty at the start.
@@ -29,7 +29,7 @@ fs::path fresh_folder(const std::string& name) {
 ## Connections
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_6]] - `references` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[path_5]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

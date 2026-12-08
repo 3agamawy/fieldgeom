@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 51"
-location: "L89"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:89)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:94)
 
 ```cpp
   // When true, `closest` is a box that contains a point of the surface of the whole shape, and

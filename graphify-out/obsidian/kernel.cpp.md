@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_12
 ---
 
 # kernel.cpp
@@ -732,7 +732,7 @@ Opening comment:
 - [[normal_at()]] - `contains` [EXTRACTED]
 - [[offer_ends()]] - `contains` [EXTRACTED]
 - [[on_stretch()]] - `contains` [EXTRACTED]
-- [[point_at()]] - `contains` [EXTRACTED]
+- [[point_at()_2]] - `contains` [EXTRACTED]
 - [[prepare()]] - `contains` [EXTRACTED]
 - [[quadratic()]] - `contains` [EXTRACTED]
 - [[ray_hits()]] - `contains` [EXTRACTED]
@@ -740,4 +740,4 @@ Opening comment:
 - [[start_of()]] - `contains` [EXTRACTED]
 - [[turned()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_12

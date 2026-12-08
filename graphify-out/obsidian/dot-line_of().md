@@ -27,6 +27,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:993](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Writer]] - `method` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

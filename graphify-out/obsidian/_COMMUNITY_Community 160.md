@@ -19,7 +19,7 @@ Where its members come from:
 - [[lower]] - code - include/fieldgeom/brep/brick_tree.h
 - [[lowest_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[ok]] - code - include/fieldgeom/brep/brick_tree.h
-- [[own_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[own]] - code - include/fieldgeom/brep/brick_tree.h
 - [[q]] - code - include/fieldgeom/brep/brick_tree.h
 - [[told]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h
@@ -33,10 +33,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[FaceSum]] - degree 13, connects to 4 communities
+- [[FaceSum]] - degree 13, connects to 3 communities

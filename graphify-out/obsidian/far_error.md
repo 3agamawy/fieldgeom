@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
 community: "Community 162"
-location: "L30"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:30)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:31)
 
 ```cpp
   // Where the surface is far away a cell may have this error per mm of distance instead, if that is

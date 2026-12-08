@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
 community: "Community 51"
-location: "L82"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Detail` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:82)
+`fg::eval::Detail` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:87)
 
 ```cpp
 // Everything the reference backend knows about one point.
@@ -42,6 +42,6 @@ struct Detail {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_1]] - `defines` [EXTRACTED]
 - [[has_closest_1]] - `defines` [EXTRACTED]
-- [[sample_8]] - `defines` [EXTRACTED]
+- [[sample_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

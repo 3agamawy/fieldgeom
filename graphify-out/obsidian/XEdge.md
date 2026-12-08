@@ -31,10 +31,10 @@ struct XEdge {
 - [[id_8]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_1]] - `defines` [EXTRACTED]
-- [[t0_2]] - `defines` [EXTRACTED]
-- [[t1_2]] - `defines` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
-- [[v0]] - `defines` [EXTRACTED]
-- [[v1]] - `defines` [EXTRACTED]
+- [[t0_1]] - `defines` [EXTRACTED]
+- [[t1_1]] - `defines` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[v0_1]] - `defines` [EXTRACTED]
+- [[v1_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_165

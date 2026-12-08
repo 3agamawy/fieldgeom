@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 110"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_137
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 443 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 515 lines
 
 Recent commits:
 
+- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
@@ -30,7 +31,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (443 lines)
+> [!abstract]- Full source (515 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -113,7 +114,7 @@ Opening comment:
 > TEST(Engine, HasAVersionAndReadsStep) {
 >   const auto engine = Engine::create();
 >   EXPECT_EQ(engine->version().major, 0);
->   EXPECT_EQ(engine->version().minor, 3);
+>   EXPECT_EQ(engine->version().minor, 4);
 >   const auto list = engine->importers().list();
 >   ASSERT_EQ(list.size(), 1u);
 >   EXPECT_EQ(list[0].name, "STEP");
@@ -415,6 +416,78 @@ Opening comment:
 >   EXPECT_TRUE(empty->samples().empty());
 > }
 >
+> // With a graphics card the answers are the reference's within the bound that was allowed, and name
+> // the same faces. Without `within_mm` they are the reference's, bit for bit.
+> TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {
+>   fg::api::EngineConfig with;
+>   with.threads = 4;
+>   with.gpu = true;
+>   const auto card = fg::api::Engine::create(with);
+>   const auto plain = fg::api::Engine::create();
+>   std::size_t other_face = 0;
+>   std::size_t not_there = 0;
+>   std::size_t points_in_all = 0;
+>   for (const char* file : {"bracket.stp", "cylinder_cut.stp", "assembly_nauo.stp",
+>                            "assembly_mapped.stp", "assembly_swapped.stp"}) {
+>     const auto load = plain->load_file(data(file));
+>     ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded) << file;
+>     const auto scene = load->scene();
+>     ASSERT_NE(scene->program, nullptr) << file;
+>     const fg::Box3 box = scene->program->bounds;
+>     std::mt19937_64 rng(0x5eed'a9d0);
+>     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+>     std::vector<fg::Vec3> points(5000);
+>     for (fg::Vec3& p : points) {
+>       const fg::Vec3 size = box.hi - box.lo;
+>       p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+>     }
+>     const auto right = plain->evaluate(scene, points);
+>     ASSERT_EQ(right->wait(), fg::api::JobState::Succeeded) << file;
+>     EXPECT_FALSE(right->gpu().used);
+>     const auto exact = card->evaluate(scene, points);
+>     ASSERT_EQ(exact->wait(), fg::api::JobState::Succeeded) << file;
+>     EXPECT_FALSE(exact->gpu().used) << file;
+>     fg::eval::EvalOptions options;
+>     options.within_mm = 1e-3;
+>     const auto quick = card->evaluate(scene, points, options);
+>     ASSERT_EQ(quick->wait(), fg::api::JobState::Succeeded) << file;
+>     if (!quick->gpu().used) {
+>       EXPECT_FALSE(quick->gpu().why.empty());
+>       GTEST_SKIP() << quick->gpu().why;
+>     }
+>     EXPECT_EQ(quick->gpu().points, points.size()) << file;
+>     EXPECT_LT(quick->gpu().left, points.size() / 10) << file;
+>     std::size_t wrong = 0;
+>     for (std::size_t i = 0; i < points.size(); ++i) {
+>       const fg::eval::Sample& a = right->samples()[i];
+>       const fg::eval::Sample& b = quick->samples()[i];
+>       EXPECT_EQ(a.value, exact->samples()[i].value) << file;
+>       const double allowed = a.error_bound + b.error_bound;
+>       wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status &&
+>                        (b.error_bound <= 1e-3 || b.value == a.value)
+>                    ? 0
+>                    : 1;
+>       if (a.patch == b.patch) continue;
+>       // Two faces can be equally near, on an edge above all, and then either may be named. The one
+>       // that is named has to be there: the reference finds it around the nearest point.
+>       ++other_face;
+>       const fg::Vec3 at = points[i] - b.value * b.gradient;
+>       bool there = false;
+>       for (int k = 0; k < 400 && !there; ++k) {
+>         const fg::Vec3 near = at + 5e-3 * fg::Vec3{unit() - 0.5, unit() - 0.5, unit() - 0.5};
+>         there = fg::eval::evaluate(*scene->program, near).sample.patch == b.patch;
+>       }
+>       not_there += there ? 0 : 1;
+>     }
+>     EXPECT_EQ(wrong, 0U) << file;
+>     points_in_all += points.size();
+>   }
+>   EXPECT_EQ(not_there, 0U);
+>   EXPECT_LT(other_face, points_in_all / 100);
+>   std::cout << "[ measured ] the card and the reference agree at " << points_in_all
+>             << " points; they name another face at " << other_face << "\n";
+> }
+>
 > TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {
 >   const auto engine = Engine::create();
 >   const auto load = engine->load_file(data("assembly_nauo.stp"));
@@ -503,10 +576,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_21]] - `imports` [EXTRACTED]
+- [[span_25]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_137

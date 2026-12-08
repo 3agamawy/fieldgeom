@@ -2,7 +2,7 @@
 source_file: "bench/speed_check.cpp"
 type: "code"
 community: "Community 162"
-location: "L325"
+location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:325)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:327](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:327)
 
 ```cpp
   bool only_build = false;

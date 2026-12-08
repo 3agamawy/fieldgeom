@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "B-rep Topology Types"
-location: "L41"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:41)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:42)
 
 ```cpp
 std::size_t count(std::string_view text, std::string_view what) {
@@ -32,7 +32,7 @@ std::size_t count(std::string_view text, std::string_view what) {
 - [[TEST()_5]] - `calls` [EXTRACTED]
 - [[TEST()_1]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
-- [[string_view_8]] - `references` [EXTRACTED]
+- [[size_t_10]] - `references` [EXTRACTED]
+- [[string_view_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

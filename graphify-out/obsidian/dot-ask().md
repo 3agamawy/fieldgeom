@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 147"
-location: "L32"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:32)
+in [[surface.cpp]] · [src/mesh/surface.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:34)
 
 ```cpp
   // One sample per point. After a cancel the samples are empty ones.
@@ -32,7 +32,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:32](vscode://file/C:/Users/3agamawy/
     m.samples.resize(base + fresh.size());
     eval::EvalOptions options;
     options.certify = certify;
-    constexpr std::size_t kPiece = 8192;
+    options.within_mm = within_;
+    const std::size_t kPiece = evaluator_.batch();
     for (std::size_t from = 0; from < fresh.size() && !job_.cancelled(); from += kPiece) {
       const std::size_t n = std::min(kPiece, fresh.size() - from);
       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
@@ -50,9 +51,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:32](vscode://file/C:/Users/3agamawy/
 - [[dot-upper()]] - `calls` [EXTRACTED]
 - [[Certify]] - `references` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
+- [[Sample_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[span_8]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

@@ -37,8 +37,8 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:48](vscode://file/C:/Users/3ag
 - [[dot-string()]] - `calls` [EXTRACTED]
 - [[dot-utf8()]] - `calls` [EXTRACTED]
 - [[dot-value()_1]] - `calls` [EXTRACTED]
-- [[dot-word()]] - `calls` [EXTRACTED]
+- [[dot-word()_1]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_27]] - `references` [EXTRACTED]
+- [[string_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

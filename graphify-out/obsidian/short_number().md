@@ -2,7 +2,7 @@
 source_file: "apps/fg/fingerprint.cpp"
 type: "code"
 community: "Community 186"
-location: "L23"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:23)
+in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:28)
 
 ```cpp
 std::string short_number(double v) {
@@ -30,6 +30,6 @@ std::string short_number(double v) {
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

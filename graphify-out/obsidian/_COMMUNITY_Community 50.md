@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 29
 ---
 
 # Community 50
 
-**Members:** 38 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ModelExtent]] - code - include/fieldgeom/io/report.h
 - [[base_name()]] - code - src/io/source.cpp
 - [[box()_1]] - code - src/io/report.cpp
 - [[box_text()]] - code - src/io/report.cpp
-- [[chord_tolerance]] - code - include/fieldgeom/io/report.h
 - [[closed()]] - code - src/io/report.cpp
-- [[complete_4]] - code - include/fieldgeom/io/report.h
 - [[curve_kinds()]] - code - src/io/report.cpp
 - [[edges_by_kind()]] - code - src/io/report.cpp
 - [[faces_by_kind()]] - code - src/io/report.cpp
 - [[kinds()]] - code - src/io/report.cpp
 - [[many()]] - code - src/io/report.cpp
 - [[num()]] - code - src/io/report.cpp
-- [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[point()_1]] - code - src/io/report.cpp
 - [[report.cpp]] - code - src/io/report.cpp
 - [[report_json()]] - code - src/io/report.cpp
 - [[report_text()]] - code - src/io/report.cpp
 - [[small()]] - code - src/io/report.cpp
-- [[solids_4]] - code - include/fieldgeom/io/report.h
 - [[source()]] - code - src/io/report.cpp
-- [[string_56]] - code
-- [[string_view_21]] - code
+- [[string_59]] - code
+- [[string_view_23]] - code
 - [[surface_name()]] - code - src/io/report.cpp
-- [[tight]] - code - include/fieldgeom/io/report.h
-- [[to_string()_1]] - code - src/brep/model.cpp
-- [[total_1]] - code - include/fieldgeom/io/report.h
+- [[to_string()_2]] - code - src/brep/model.cpp
 - [[totals_of()]] - code - src/io/report.cpp
-- [[uint64_t_22]] - code
 - [[vec()]] - code - src/io/report.cpp
-- [[vector_58]] - code
 - [[write_assembly()_1]] - code - src/io/report.cpp
 - [[write_census()]] - code - src/io/report.cpp
 - [[write_diagnostics()]] - code - src/io/report.cpp
@@ -62,28 +53,28 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 128]]
+- 9 edges to [[_COMMUNITY_Community 135]]
+- 5 edges to [[_COMMUNITY_Community 76]]
 - 4 edges to [[_COMMUNITY_Community 113]]
 - 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 169]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 133]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 76]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 233]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 242]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
 - [[report.cpp]] - degree 31, connects to 6 communities
 - [[report_text()]] - degree 20, connects to 5 communities
-- [[ModelExtent]] - degree 18, connects to 4 communities
-- [[write_summary()]] - degree 10, connects to 4 communities
-- [[report_json()]] - degree 15, connects to 3 communities
+- [[write_summary()]] - degree 10, connects to 5 communities
+- [[report_json()]] - degree 15, connects to 4 communities
+- [[write_parts()_1]] - degree 11, connects to 3 communities

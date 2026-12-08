@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L223"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,17 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:223](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:223)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:264](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:264)
 
 ```text
-__global__ void score_poses(View view, const Ball* body, unsigned balls, const Pose* poses,
-                            unsigned n, unsigned first, float tolerance, Board board, Score* said) {
-  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
-  if (i >= n) {
+template <bool kAlone, bool kAgain>
+__global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
+                            const Pose* poses, Again again, unsigned from, unsigned n,
+                            unsigned first, float tolerance, Board board, Score* said) {
+  const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
+  if (k >= n) {
     return;
   }
+  const unsigned i = kAgain ? again.list[from + k] : k;
   const unsigned run = poses[i].run;
-  const brep::brick::PoseScore o = score_pose(view, body, balls, poses[i]);
+  brep::brick::PoseScore o;
+  if constexpr (kAlone) {
+    const Placed one = only(solids);
+    o = brep::brick::score_pose<kAgain>(&one, 1, body, balls, reach, poses[i]);
+  } else {
+    o = brep::brick::score_pose<kAgain>(solids.list, solids.count, body, balls, reach, poses[i]);
+  }
+  if (!kAgain && is_open(o)) {
+    again.add(i);
+    return;
+  }
   unsigned slot = board.open_room;
   if (is_open(o)) {
     slot = atomicAdd(board.open_count, 1U);
@@ -50,15 +63,17 @@ __global__ void score_poses(View view, const Ball* body, unsigned balls, const P
 <!-- context:end -->
 
 ## Connections
+- [[dot-add()_6]] - `calls` [INFERRED]
+- [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
+- [[Solids]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]
+- [[only()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]
-- [[score_pose()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

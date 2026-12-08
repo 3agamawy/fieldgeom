@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L159"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:159)
+`fg::api::Engine::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:178)
 
 ```cpp
   // Starts drawing the scene's surface and returns at once. The triangles do not depend on the
-  // number of threads.
+  // number of threads. With the graphics card they can differ, within the same tolerance.
   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
                                       const mesh::SurfaceOptions& options = {});
 ```

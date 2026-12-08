@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L66"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:66)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:243)
 
-```cpp
-  Score known;         // at_least: of the balls that are not left to the reference
-  float open = kFar;   // of those that are
+```text
+  Open* open;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PoseScore]] - `defines` [EXTRACTED]
+- [[Board]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 145"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_87
 ---
 
 # brep/fingerprint.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/fingerprint.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h) · 42 lines
+File [include/fieldgeom/brep/fingerprint.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h) · 37 lines
 
 Recent commits:
 
+- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
@@ -34,7 +35,7 @@ Opening comment:
 // pieces does: that is the same shape described in another way, and it gets another code.
 ```
 
-> [!abstract]- Full source (42 lines)
+> [!abstract]- Full source (37 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -63,11 +64,6 @@ Opening comment:
 >   Frame3 frame;           // the part's own frame, in the coordinates of the model
 > };
 >
-> // The numbers are compared on a grid of this step, in mm. When two features move by 0.001 mm
-> // against each other, one of them moves by at least 0.0005 mm, and by at least 0.00028 mm along one
-> // axis. It is no round number, so that the sizes people choose do not lie between two steps.
-> inline constexpr double kFingerprintStep = 0.00020123;
->
 > // Model::solids[solid] must exist. brep::check() must have run: it says whether the shells close.
 > Fingerprint fingerprint(const Model& model, std::uint32_t solid);
 >
@@ -83,13 +79,15 @@ Opening comment:
 
 ## Connections
 - [[Fingerprint]] - `contains` [EXTRACTED]
-- [[Model_5]] - `imports` [EXTRACTED]
+- [[Model_21]] - `imports` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
+- [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_87

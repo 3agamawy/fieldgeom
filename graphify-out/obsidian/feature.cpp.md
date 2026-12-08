@@ -487,7 +487,7 @@ Opening comment:
 - [[reaches()]] - `contains` [EXTRACTED]
 - [[relation_name()]] - `contains` [EXTRACTED]
 - [[resolve()]] - `contains` [EXTRACTED]
-- [[set_6]] - `imports` [EXTRACTED]
+- [[set_7]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[validate()]] - `contains` [EXTRACTED]
 

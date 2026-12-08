@@ -14,34 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:363-387](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:363)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:362-366](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:362)
 
 ```html
-// ------------------------------------------------------------------------------------ drawing
-const canvas = $('gl');
-const gl = canvas.getContext('webgl2', { antialias: true, stencil: true });
-let program = null;
-function compile(type, source) {
-  const s = gl.createShader(type);
-  gl.shaderSource(s, source);
-  gl.compileShader(s);
-  if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
-  return s;
+  const r = cam.rot, t = cam.target;
+  const x = p[0] - t[0], y = p[1] - t[1], z = p[2] - t[2];
+  return [w / 2 + cam.scale * (r[0] * x + r[1] * y + r[2] * z),
+          h / 2 + cam.shift - cam.scale * (r[3] * x + r[4] * y + r[5] * z), r[6] * x + r[7] * y + r[8] * z];
 }
-const VS = `#version 300 es
-layout(location=0) in vec2 corner;
-layout(location=1) in vec3 a;
-layout(location=2) in vec3 b;
-layout(location=3) in vec2 along;
-layout(location=4) in vec4 colourA;
-layout(location=5) in vec4 colourB;
-uniform mat4 view;
-uniform vec2 half_size;
-uniform float width;
-uniform float px_per_mm;
-uniform float nearer;
-out vec3 col_a;
-out vec3 col_b;
 ```
 
 Groups it belongs to:

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 121"
-location: "L53"
+community: "Community 129"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_129
 ---
 
 # open
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:53)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:112)
 
 ```cpp
-  std::uint64_t open = 0;  // places left out because the side of a point is not known
+  Array<Place> places;  // of the cells
+  Array<u32> open;      // of the cells: the surface may pass through
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
+- [[Tree]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_129

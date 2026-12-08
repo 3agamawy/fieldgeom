@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L288"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Batch::decide` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:288](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:288)
+`fg::brep::brick::Batch::decide` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:289](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:289)
 
 ```cpp
   FG_HD Fate decide(u32 child, bool full) const {
@@ -62,13 +62,13 @@ tags:
 ## Connections
 - [[dot-faces_from()]] - `calls` [EXTRACTED]
 - [[dot-uses_from()]] - `calls` [EXTRACTED]
-- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[dot-write()_2]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
-- [[most()]] - `calls` [INFERRED]
+- [[most()_1]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

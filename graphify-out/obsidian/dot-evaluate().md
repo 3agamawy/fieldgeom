@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L154"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::evaluate` · in [[engine.h]] · [include/fieldgeom/api/engine.h:154](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:154)
+`fg::api::Engine::evaluate` · in [[engine.h]] · [include/fieldgeom/api/engine.h:173](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:173)
 
 ```cpp
-  // Starts evaluating the points on the scene's field and returns at once. The answers are
-  // those of the reference evaluator, whatever the number of threads.
+  // Starts evaluating the points on the scene's field and returns at once. The answers are those
+  // of the reference evaluator, whatever the number of threads, unless options.within_mm allows
+  // the graphics card.
   std::unique_ptr<EvalJob> evaluate(std::shared_ptr<const Scene> scene, std::vector<Vec3> points,
                                     const eval::EvalOptions& options = {});
 ```

@@ -75,7 +75,7 @@ void read_face(Line& line, Model& m) {
 
 ## Connections
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_22]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_equation()]] - `calls` [EXTRACTED]
 

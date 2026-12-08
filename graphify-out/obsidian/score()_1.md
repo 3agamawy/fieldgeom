@@ -17,7 +17,7 @@ tags:
 in [[score.cpp]] · [src/gpu/score.cpp:14](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/score.cpp:14)
 
 ```cpp
-bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
            float tolerance, std::vector<Score>& runs, unsigned threads, ScoreReport& report,
            std::string& why) {
@@ -73,7 +73,7 @@ bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
   }
   const Clock::time_point settling = Clock::now();
   report.open = open.size();
-  report.asked = brep::settle(set, body, poses, tolerance, runs, open, threads);
+  report.asked = brep::settle(solids, body, poses, tolerance, runs, open, threads);
   report.settling = since(settling);
   report.seconds = since(start);
   return true;
@@ -84,13 +84,13 @@ bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `references` [EXTRACTED]
-- [[FaceSet_10]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[ScoreReport]] - `references` [EXTRACTED]
+- [[Stand]] - `references` [EXTRACTED]
 - [[merge()]] - `calls` [INFERRED]
 - [[score.cpp]] - `contains` [EXTRACTED]
-- [[span_13]] - `references` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[span_17]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

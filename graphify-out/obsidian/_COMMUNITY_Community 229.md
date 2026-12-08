@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 229
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FINGERPRINT_1]] - document - docs/reports/FINGERPRINT.md
+- [[FINGERPRINT_3]] - document - docs/reports/FINGERPRINT.md
+- [[Parts designed here one formula]] - document - docs/reports/FINGERPRINT.md
 - [[The fingerprint of a part]] - document - docs/reports/FINGERPRINT.md
 - [[The four marks]] - document - docs/reports/FINGERPRINT.md
 - [[What it does not do]] - document - docs/reports/FINGERPRINT.md

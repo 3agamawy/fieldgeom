@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 28"
-location: "L175"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::rounded` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:175)
+`fg::gpu::OnCard::rounded` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:176)
 
 ```text
   static std::size_t rounded(std::size_t bytes) {
@@ -32,8 +32,8 @@ tags:
 
 ## Connections
 - [[dot-give_back()]] - `calls` [EXTRACTED]
-- [[dot-take()_3]] - `calls` [EXTRACTED]
+- [[dot-take()_4]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

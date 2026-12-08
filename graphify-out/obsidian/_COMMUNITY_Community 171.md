@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 16
 ---
 
 # Community 171
 
-**Members:** 11 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()]] - code - src/mesh/surface.cpp
-- [[dot-Field()]] - code - src/mesh/surface.cpp
-- [[dot-range()]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Surface_9]] - code
-- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
-- [[extract()]] - code - src/mesh/surface.cpp
-- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
-- [[tolerance_3]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_20]] - code
+- [[KnownPoint]] - code - src/brep/face_set_data.h
+- [[Nearest_5]] - code
+- [[PEdge]] - code - src/brep/face_set_data.h
+- [[box_4]] - code - src/brep/face_set_data.h
+- [[face_10]] - code - src/brep/face_set_data.h
+- [[inside]] - code - src/brep/face_set_data.h
+- [[nearest_on()_1]] - code - src/brep/face_set_data.h
+- [[pieces_1]] - code - src/brep/face_set_data.h
+- [[point_3]] - code - src/brep/face_set_data.h
+- [[ring_1]] - code - src/brep/face_set_data.h
+- [[seam]] - code - src/brep/face_set_data.h
+- [[st_1]] - code - src/brep/face_set_data.h
+- [[uint8_t_4]] - code
+- [[uses_2]] - code - src/brep/face_set_data.h
+- [[v0_2]] - code - src/brep/face_set_data.h
+- [[v1_2]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +39,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 179]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[Evaluator]] - degree 10, connects to 4 communities
-- [[extract()]] - degree 8, connects to 4 communities
-- [[SurfaceOptions]] - degree 9, connects to 3 communities
-- [[dot-Builder()]] - degree 6, connects to 3 communities
-- [[dot-Field()]] - degree 3, connects to 2 communities
+- [[PEdge]] - degree 26, connects to 10 communities
+- [[KnownPoint]] - degree 7, connects to 3 communities
+- [[nearest_on()_1]] - degree 7, connects to 3 communities

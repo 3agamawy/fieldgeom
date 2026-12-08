@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 66"
-location: "L982"
+location: "L983"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:982](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:982)
+`fg::brep::brick::Tables` · in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:983](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:983)
 
 ```cpp
 // A solid as tables, ready to be cut into bricks.
@@ -29,6 +29,7 @@ struct Tables {
   std::vector<CurveT<float>> curves32;
   std::vector<UseT<float>> uses32;
   std::vector<u32> entries;  // the uses that a cell may list
+  std::vector<u32> face_at;  // by a face's name, for Fine (brick_fine.h)
   View view{};               // all but the four arrays and the grid's level
 };
 ```
@@ -46,13 +47,15 @@ struct Tables {
 - [[curves32]] - `defines` [EXTRACTED]
 - [[ends_3]] - `defines` [EXTRACTED]
 - [[entries_2]] - `defines` [EXTRACTED]
+- [[face_at_1]] - `defines` [EXTRACTED]
 - [[faces_12]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
+- [[fine_of()]] - `references` [EXTRACTED]
 - [[plan_2]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
-- [[view_1]] - `defines` [EXTRACTED]
+- [[vector_72]] - `references` [EXTRACTED]
+- [[view_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

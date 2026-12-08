@@ -38,13 +38,13 @@ struct XFile {
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
 - [[expected_files()]] - `references` [EXTRACTED]
-- [[group_1]] - `defines` [EXTRACTED]
+- [[group_2]] - `defines` [EXTRACTED]
 - [[instances]] - `defines` [EXTRACTED]
-- [[name_3]] - `defines` [EXTRACTED]
+- [[name_4]] - `defines` [EXTRACTED]
 - [[occurrences]] - `defines` [EXTRACTED]
 - [[parts]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_102

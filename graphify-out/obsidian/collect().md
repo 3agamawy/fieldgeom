@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 14"
-location: "L104"
+community: "Community 24"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_24
 ---
 
 # collect()
@@ -14,45 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:104)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:215)
 
 ```cpp
-inline void collect(const Graph& g, NodeId id, const Frame3& frame, double scale,
-                    std::vector<Placed>& out) {
-  const Node& n = *g.find(id);
-  if (is_primitive(n.kind)) {
-    out.push_back({static_cast<Shape>(n.kind), kernel_sizes(g, n), frame, scale, id});
-    return;
+void collect(const Term& t, OwnVectors& own, std::vector<Vec3>& points, double& radius) {
+  for (const Term& i : t.in) collect(i, own, points, radius);
+  if (t.op != Op::Leaf) return;
+  if (t.kind == Kind::Plane) {
+    own.pointers.push_back({1, t.at.z});
+  } else {
+    radius = std::max({radius, t.size[0], t.size[1], t.size[2]});
   }
-  for (const NodeId child : g.active_inputs(n)) {
-    if (n.kind == Kind::Transform) {
-      const Frame3 t = frame_of(g, n);
-      const Frame3 inner{to_world(frame, scale * t.origin), rotate(frame, t.x), rotate(frame, t.y),
-                         rotate(frame, t.z)};
-      collect(g, child, inner, scale, out);
-    } else if (n.kind == Kind::Scale) {
-      collect(g, child, frame, scale * g.value(n.args[0]), out);
-    } else {
-      collect(g, child, frame, scale, out);
-    }
-  }
+  points_of(t, points);
+  for (const Vec3& v : {t.at.z, t.at.x, t.at.y}) own.spare.push_back(v);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[Placed_1]] - `references` [EXTRACTED]
+- [[OwnVectors]] - `references` [EXTRACTED]
+- [[Term]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
-- [[frame_of()]] - `calls` [EXTRACTED]
-- [[is_primitive()_1]] - `calls` [EXTRACTED]
-- [[kernel_sizes()]] - `calls` [EXTRACTED]
-- [[placed_primitives()]] - `calls` [EXTRACTED]
-- [[rotate()]] - `calls` [INFERRED]
-- [[scene_support.h]] - `contains` [EXTRACTED]
-- [[to_world()]] - `calls` [INFERRED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[points_of()]] - `calls` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_24

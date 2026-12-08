@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 51"
+community: "Community 132"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_132
 ---
 
 # EvalOptions
@@ -22,12 +22,16 @@ struct EvalOptions {
   Certify certify = Certify::Witness;
   double exact_tolerance_mm = 0.0;
   std::uint32_t exact_budget = 0;
+  // Above 0: a certified value may have a bound up to this. An engine with a graphics card then
+  // answers there (api::EngineConfig). 0: the answers are those of the reference.
+  double within_mm = 0.0;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_2]] - `references` [EXTRACTED]
+- [[dot-eval()]] - `references` [EXTRACTED]
+- [[dot-eval()_3]] - `references` [EXTRACTED]
 - [[Certify]] - `references` [EXTRACTED]
 - [[Engineevaluate()]] - `references` [EXTRACTED]
 - [[EvalJobImpl]] - `references` [EXTRACTED]
@@ -37,8 +41,9 @@ struct EvalOptions {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[exact_budget]] - `defines` [EXTRACTED]
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
-- [[gradient_3]] - `defines` [EXTRACTED]
+- [[gradient_2]] - `defines` [EXTRACTED]
 - [[probe()]] - `references` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[within_mm]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_132

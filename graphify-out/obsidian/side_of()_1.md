@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
 community: "Community 86"
-location: "L585"
+location: "L596"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:585](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:585)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:596](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:596)
 
 ```cpp
 // The side of a point that could not tell it: 1 outside, -1 inside, 0 not found. No surface is
@@ -51,11 +51,12 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
 
 ## Connections
 - [[Answer]] - `references` [EXTRACTED]
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_2]] - `calls` [EXTRACTED]
-- [[score_pose()]] - `calls` [INFERRED]
+- [[lookup()]] - `calls` [INFERRED]
+- [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 - [[size()]] - `calls` [EXTRACTED]
 

@@ -27,13 +27,13 @@ struct Hand {
 <!-- context:end -->
 
 ## Connections
-- [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_10]] - `references` [EXTRACTED]
+- [[Params_2]] - `references` [EXTRACTED]
+- [[Shape_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[k]] - `defines` [EXTRACTED]
-- [[p_4]] - `defines` [EXTRACTED]
+- [[p_5]] - `defines` [EXTRACTED]
 - [[prim_test.cpp]] - `contains` [EXTRACTED]
-- [[shape_11]] - `defines` [EXTRACTED]
-- [[value_7]] - `defines` [EXTRACTED]
+- [[shape_10]] - `defines` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_217

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 171"
-location: "L801"
+community: "Community 114"
+location: "L819"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_114
 ---
 
 # extract()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:801](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:801)
+in [[surface.cpp]] · [src/mesh/surface.cpp:819](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:819)
 
 ```cpp
 Surface extract(const compile::Program& program, const eval::Evaluator& evaluator,
@@ -31,13 +31,14 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `calls` [EXTRACTED]
+- [[dot-Builder()_1]] - `calls` [EXTRACTED]
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_114

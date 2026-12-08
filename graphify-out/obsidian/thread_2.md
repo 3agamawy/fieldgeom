@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 40"
+source_file: "src/api/engine.cpp"
+type: "code"
+community: "Community 54"
+location: "L152"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_54
 ---
 
 # thread
@@ -13,20 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::thread` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[engine.cpp]] · [src/api/engine.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:152)
+
+```cpp
+  std::thread thread;
+```
 <!-- context:end -->
 
 ## Connections
-- [[api_test.cpp]] - `imports` [EXTRACTED]
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
-- [[bricks_score.cpp]] - `imports` [EXTRACTED]
-- [[bricks_test.cpp]] - `imports` [EXTRACTED]
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[engine.cpp]] - `imports` [EXTRACTED]
-- [[mesh_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[reference.cpp]] - `imports` [EXTRACTED]
-- [[score.cpp]] - `imports` [EXTRACTED]
-- [[speed_check.cpp]] - `imports` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[JobCore]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_54

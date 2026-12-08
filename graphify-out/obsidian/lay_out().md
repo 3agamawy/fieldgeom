@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
-location: "L852"
+community: "Community 129"
+location: "L853"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_129
 ---
 
 # lay_out()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:852](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:852)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:853](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:853)
 
 ```cpp
 // The level that is laid out flat.
@@ -48,4 +48,4 @@ void lay_out(Exec& run, int deepest, Tree<Exec>& tree) {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_129

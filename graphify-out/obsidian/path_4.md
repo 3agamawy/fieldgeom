@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 139"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_139
 ---
 
 # path
@@ -13,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::path` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[reader_test.cpp]] · [tests/reader_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:91)
+
+```cpp
+  const char* path;
+```
 <!-- context:end -->
 
 ## Connections
-- [[read_file()_1]] - `references` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_139

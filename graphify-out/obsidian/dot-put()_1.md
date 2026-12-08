@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L77"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:77)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:76)
 
 ```cpp
   void put(std::int64_t v) { to_->push_back(v); }
@@ -27,6 +27,6 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:77](vscode://file/C:/Use
 - [[dot-length()]] - `calls` [EXTRACTED]
 - [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[int64_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

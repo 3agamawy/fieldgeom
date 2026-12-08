@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 53
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
 - [[Features_8]] - code
 - [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
 - [[Report]] - code - apps/fg/features.cpp
-- [[Scene_14]] - code
-- [[Shape_14]] - code
+- [[Scene_15]] - code
+- [[Shape_15]] - code
 - [[Status_8]] - code
 - [[count_of()]] - code - apps/fg/features.cpp
 - [[counted]] - code - apps/fg/features.cpp
@@ -34,13 +33,13 @@ Where its members come from:
 - [[label()]] - code - apps/fg/features.cpp
 - [[node_text()_1]] - code - apps/fg/features.cpp
 - [[references]] - code - apps/fg/features.cpp
-- [[size_t_20]] - code
+- [[size_t_25]] - code
 - [[spaced()]] - code - apps/fg/features.cpp
 - [[states]] - code - apps/fg/features.cpp
-- [[string_57]] - code
-- [[string_view_22]] - code
+- [[string_60]] - code
+- [[string_view_24]] - code
 - [[text_of()_3]] - code - apps/fg/features.cpp
-- [[vector_61]] - code
+- [[vector_66]] - code
 - [[write_json()_1]] - code - apps/fg/features.cpp
 - [[write_text()_1]] - code - apps/fg/features.cpp
 
@@ -52,28 +51,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 87]]
+- 9 edges to [[_COMMUNITY_Community 110]]
+- 7 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[features.cpp]] - degree 28, connects to 6 communities
-- [[dot-params()]] - degree 7, connects to 4 communities
+- [[features.cpp]] - degree 28, connects to 4 communities
 - [[features()]] - degree 9, connects to 3 communities
 - [[write_text()_1]] - degree 15, connects to 2 communities
 - [[Report]] - degree 14, connects to 2 communities
+- [[write_json()_1]] - degree 9, connects to 2 communities

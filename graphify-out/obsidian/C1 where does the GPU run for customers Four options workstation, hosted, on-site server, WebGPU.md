@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 24"
+community: "Community 16"
 location: "L146"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_16
 ---
 
 # C1: where does the GPU run for customers? Four options: workstation, hosted, on-site server, WebGPU
@@ -20,7 +20,7 @@ tags:
 >
 > **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:225](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:225)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:246](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:246)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:225](vscode://file/C:/Users/3agamawy/fi
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_24
+#graphify/concept #graphify/EXTRACTED #community/Community_16

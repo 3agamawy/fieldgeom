@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 232"
-location: "L35"
+community: "Diagnostics Counts"
+location: "L72"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_232
+  - graphify/EXTRACTED
+  - community/Diagnostics_Counts
 ---
 
 # both()
@@ -14,23 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:35)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:72)
 
 ```cpp
-inline Tri both(Tri a, Tri b) {
-  if (a == Tri::No || b == Tri::No) {
-    return Tri::No;
+Pair both(const Solid& s, const Wrap& wrap) {
+  Pair out;
+  Graph g;
+  out.leaf = g.add_face_set(ResourceId{s.set->info().id}, true, s.file);
+  const Compiled a = fg::compile::compile(g, wrap(g, out.leaf), only(s.set));
+  for (const fg::Diagnostic& d : a.diagnostics) {
+    ADD_FAILURE() << s.file << ": " << d.code << ": " << d.message;
   }
-  return (a == Tri::Yes && b == Tri::Yes) ? Tri::Yes : Tri::Maybe;
+  out.solid = a.program;
+  Twin t = twin_of(s.file);
+  const Compiled b = fg::compile::compile(t.g, wrap(t.g, t.root));
+  EXPECT_TRUE(b.diagnostics.empty()) << s.file;
+  out.twin = b.program;
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tri]] - `references` [EXTRACTED]
-- [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[in_torus()]] - `calls` [INFERRED]
-- [[on_arc()]] - `calls` [INFERRED]
-- [[on_path()]] - `calls` [INFERRED]
+- [[Pair]] - `references` [EXTRACTED]
+- [[Solid_1]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[Wrap]] - `references` [EXTRACTED]
+- [[only()_1]] - `calls` [EXTRACTED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[twin_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

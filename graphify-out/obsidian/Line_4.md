@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 237"
-location: "L98"
+community: "Community 222"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Community_222
 ---
 
 # line
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:98)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:32)
 
 ```cpp
-  std::uint64_t id;    // 0: any instance
-  std::uint32_t line;  // 0: any line
+  std::uint64_t entity_id = 0;  // 0: not about one instance
+  std::string entity_type;      // may be empty
+  std::uint32_t line = 0;       // line in the file, from 1. 0: unknown
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XDiag]] - `defines` [EXTRACTED]
+- [[Diagnostic]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_237
+#graphify/code #graphify/EXTRACTED #community/Community_222

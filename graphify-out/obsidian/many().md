@@ -26,7 +26,7 @@ std::string many(std::uint64_t n, const char* one, const char* more) {
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
+- [[uint64_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

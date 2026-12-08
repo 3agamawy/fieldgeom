@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 148"
-location: "L142"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:142)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:148](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:148)
 
 ```cpp
 std::string view_slices_json(const api::Scene& scene, const Slices& slices,
@@ -35,6 +35,16 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
   JsonWriter j;
   j.begin_object();
   j.key("note").text(slices.note);
+  if (scene.import.file.format == "fieldgeom shape" && scene.program != nullptr) {
+    const graph::Fingerprint print = graph::fingerprint(scene.graph, scene.root);
+    j.key("fingerprint").begin_object();
+    j.key("code").text(print.code);
+    j.key("complete").flag(print.complete);
+    j.key("missing").text(print.missing);
+    j.key("formula").text(print.formula);
+    j.key("place").text(print.place);
+    j.end_object();
+  }
   // What the field cannot answer, as building it found.
   j.key("diagnostics").begin_array();
   for (const Diagnostic& d : scene.diagnostics.items()) {
@@ -87,18 +97,8 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
   if (surface == nullptr) {
     j.null();
   } else {
-    std::vector<unsigned char> point;
-    std::vector<unsigned char> normal;
-    std::vector<unsigned char> patch;
-    std::vector<unsigned char> triangle;
-    for (std::size_t i = 0; i < surface->points.size(); ++i) {
-      const Vec3& p = surface->points[i];
-      const Vec3& n = surface->normals[i];
-      for (const double v : {p.x, p.y, p.z}) put_f32(point, v);
-      // Four signed bytes, the last one empty: enough for light and shadow.
-      for (const double v : {n.x, n.y, n.z, 0.0}) {
 ```
-*… 75 more lines: [apps/fg/view_slices.cpp:142-296](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:142)*
+*… 85 more lines: [apps/fg/view_slices.cpp:148-312](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:148)*
 <!-- context:end -->
 
 ## Connections
@@ -107,14 +107,13 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[Surface_6]] - `references` [EXTRACTED]
+- [[Surface_9]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
+- [[string_16]] - `references` [EXTRACTED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]

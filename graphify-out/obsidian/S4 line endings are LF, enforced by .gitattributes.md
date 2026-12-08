@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | S3 | **The graph is an immutable value. An edit returns a new version** | No hidden state, safe to share across threads, old versions stay valid for diff and undo | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:95)
+Open in VS Code: [docs/DECISIONS.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:96)
 <!-- context:end -->
 
 ## Connections

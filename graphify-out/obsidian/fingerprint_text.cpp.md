@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 82"
+community: "Community 78"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_78
 ---
 
 # fingerprint_text.cpp
@@ -452,9 +452,9 @@ Opening comment:
 - [[fine()]] - `contains` [EXTRACTED]
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
-- [[number()_4]] - `contains` [EXTRACTED]
+- [[number()_5]] - `contains` [EXTRACTED]
 - [[place()_1]] - `contains` [EXTRACTED]
-- [[plain()]] - `contains` [EXTRACTED]
+- [[plain()_1]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `contains` [EXTRACTED]
 - [[read_equation()]] - `contains` [EXTRACTED]
 - [[read_face()]] - `contains` [EXTRACTED]
@@ -462,7 +462,7 @@ Opening comment:
 - [[surface_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_78

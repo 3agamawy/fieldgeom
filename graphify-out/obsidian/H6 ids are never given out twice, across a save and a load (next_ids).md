@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 33"
+community: "Community 14"
 location: "L173"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_33
+  - community/Community_14
 ---
 
 # H6: ids are never given out twice, across a save and a load (next_ids)
@@ -31,10 +31,10 @@ tags:
 > | H10 | **`fg view` shows a shape file as slices only, and the page's model tables stay empty** | Agreed in `specs/P2.md` (2b): a shaded picture needs meshing (P4). The tree of the shape comes with the feature layer (2c) | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:173)
+Open in VS Code: [docs/DECISIONS.md:174](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:174)
 <!-- context:end -->
 
 ## Connections
 - [[Graphrestore()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_33
+#graphify/rationale #graphify/INFERRED #community/Community_14

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 28"
-location: "L49"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::operator=` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:49)
+`fg::gpu::OnCard::Array::operator=` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:50)
 
 ```text
     Array& operator=(const Array&) = delete;

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/score.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_137
 ---
 
 # score.cpp
@@ -18,6 +18,7 @@ File [src/gpu/score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/score
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 
 Opening comment:
@@ -41,7 +42,7 @@ Opening comment:
 > using brep::brick::Open;
 > using brep::brick::Score;
 >
-> bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+> bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
 >            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
 >            float tolerance, std::vector<Score>& runs, unsigned threads, ScoreReport& report,
 >            std::string& why) {
@@ -97,7 +98,7 @@ Opening comment:
 >   }
 >   const Clock::time_point settling = Clock::now();
 >   report.open = open.size();
->   report.asked = brep::settle(set, body, poses, tolerance, runs, open, threads);
+>   report.asked = brep::settle(solids, body, poses, tolerance, runs, open, threads);
 >   report.settling = since(settling);
 >   report.seconds = since(start);
 >   return true;
@@ -113,6 +114,6 @@ Opening comment:
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[score()_1]] - `contains` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_137

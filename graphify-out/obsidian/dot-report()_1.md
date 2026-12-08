@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 54"
-location: "L39"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:39)
+in [[engine.cpp]] · [src/api/engine.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:40)
 
 ```cpp
   void report(std::string_view stage, double fraction) override {
@@ -25,6 +25,6 @@ in [[engine.cpp]] · [src/api/engine.cpp:39](vscode://file/C:/Users/3agamawy/fie
 
 ## Connections
 - [[Share]] - `method` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_view_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

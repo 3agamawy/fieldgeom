@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Brief, Phases and Plan"
+community: "Community 132"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_132
 ---
 
 # Range
@@ -25,9 +25,10 @@ struct Range {
 <!-- context:end -->
 
 ## Connections
-- [[dot-range()_1]] - `references` [EXTRACTED]
+- [[dot-range()]] - `references` [EXTRACTED]
+- [[dot-range()_2]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
+- [[hi_1]] - `defines` [EXTRACTED]
+- [[lo_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_132

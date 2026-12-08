@@ -27,7 +27,7 @@ class NullJobContext final : public JobContext {
 
 ## Connections
 - [[dot-cancelled()_3]] - `method` [EXTRACTED]
-- [[dot-report()_3]] - `method` [EXTRACTED]
+- [[dot-report()_4]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[job.cpp]] - `contains` [EXTRACTED]
 

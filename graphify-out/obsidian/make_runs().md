@@ -85,8 +85,10 @@ Runs make_runs(const fg::brep::Bricks& bricks, std::size_t runs, std::size_t ras
 - [[Bricks]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Runs]] - `references` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[simulate()]] - `calls` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 

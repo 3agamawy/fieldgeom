@@ -34,7 +34,7 @@ Interval field_range(const Program& program, const IVec3& box) {
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
-- [[dot-range()_1]] - `calls` [EXTRACTED]
+- [[dot-range()_2]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]

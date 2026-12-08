@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 169"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_169
 ---
 
 # .all()
@@ -43,6 +43,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/User
       t_.entries.push_back(
           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
     }
+    for (std::uint32_t i = 0; i < t_.faces.size(); ++i) {
+      const std::uint32_t name = t_.faces[i].name;
+      t_.face_at.resize(std::max<std::size_t>(t_.face_at.size(), name + 1U), brick::kNoFace);
+      t_.face_at[name] = i;
+    }
     for_float32();
   }
 ```
@@ -54,8 +59,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/User
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[dot-for_float32()]] - `calls` [EXTRACTED]
+- [[dot-point()]] - `calls` [INFERRED]
 - [[dot-resize()]] - `calls` [EXTRACTED]
-- [[dot-use()]] - `calls` [EXTRACTED]
+- [[dot-use()_1]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_169

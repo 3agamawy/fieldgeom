@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 162"
-location: "L32"
+community: "Community 152"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_152
 ---
 
 # BrickEngine
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:32)
+`fg::gpu::BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:41)
 
 ```cpp
 class BrickEngine {
@@ -25,6 +25,10 @@ class BrickEngine {
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
                                             std::string& why, int device = 0);
+  // Several solids on one card, answered as one (brep/brick_scene.h). Answer::solid and
+  // Score::solid are then numbers of places.
+  static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
+                                           std::span<const Place> places, std::string& why);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
@@ -35,7 +39,7 @@ class BrickEngine {
                      std::span<const brep::brick::Pose> poses, float tolerance,
                      const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
-  // The bricks, back from the card. Bricks::set is left alone.
+  // The bricks, back from the card. Bricks::set is left alone. Not for joined solids.
   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
 ```
@@ -44,17 +48,22 @@ class BrickEngine {
 ## Connections
 - [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-copy()]] - `method` [EXTRACTED]
-- [[dot-create()_1]] - `method` [EXTRACTED]
+- [[dot-create()_2]] - `method` [EXTRACTED]
 - [[dot-device()]] - `method` [EXTRACTED]
 - [[dot-evaluate()_1]] - `method` [EXTRACTED]
+- [[dot-join()]] - `method` [EXTRACTED]
 - [[dot-score()]] - `method` [EXTRACTED]
+- [[dot-stand()]] - `references` [EXTRACTED]
 - [[dot-~BrickEngine()]] - `method` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `method` [EXTRACTED]
 - [[BrickEnginebuild()]] - `method` [EXTRACTED]
 - [[BrickEnginecreate()]] - `method` [EXTRACTED]
 - [[BrickEnginecreate()_1]] - `method` [EXTRACTED]
+- [[BrickEnginejoin()_1]] - `method` [EXTRACTED]
+- [[BrickEnginejoin()]] - `method` [EXTRACTED]
 - [[Engine]] - `inherits` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
+- [[impl_]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_152

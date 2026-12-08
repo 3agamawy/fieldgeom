@@ -59,7 +59,9 @@ bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions 
   std::vector<brick::Score> there(runs);
   fg::gpu::ScoreReport report;
   for (int round = 0; round < 2; ++round) {  // the first one also makes room on the card
-    if (!fg::gpu::score(all, *set, r.body, r.poses, kTolerance, there, threads, report, why)) {
+    const fg::brep::Stand alone{&*set, {}};
+    if (!fg::gpu::score(all, std::span(&alone, 1), r.body, r.poses, kTolerance, there, threads,
+                        report, why)) {
       std::printf("    failed: %s\n", why.c_str());
       return false;
     }
@@ -88,14 +90,14 @@ bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions 
 
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[FaceSet_3]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[make_runs()]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `calls` [INFERRED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 

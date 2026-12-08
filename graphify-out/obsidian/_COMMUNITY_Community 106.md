@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 34
 ---
 
 # Community 106
 
-**Members:** 18 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-put()_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-put_word()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-set()]] - code - include/fieldgeom/brep/brick_parts.h
+- [[CurveT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[PartsT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[Sink]] - code - include/fieldgeom/brep/brick_parts.h
 - [[UseT]] - code - include/fieldgeom/brep/brick_parts.h
@@ -25,13 +26,28 @@ Where its members come from:
 - [[curve_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[curves]] - code - include/fieldgeom/brep/brick_parts.h
 - [[ends_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[err]] - code - include/fieldgeom/brep/brick_parts.h
 - [[faces]] - code - include/fieldgeom/brep/brick_parts.h
+- [[fat]] - code - include/fieldgeom/brep/brick_parts.h
+- [[flags]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[len]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[n0]] - code - include/fieldgeom/brep/brick_parts.h
+- [[n1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o]] - code - include/fieldgeom/brep/brick_parts.h
+- [[off]] - code - include/fieldgeom/brep/brick_parts.h
+- [[radius]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
-- [[uint32_t_3]] - code
+- [[uint32_t_1]] - code
 - [[uses]] - code - include/fieldgeom/brep/brick_parts.h
+- [[v0]] - code - include/fieldgeom/brep/brick_parts.h
+- [[v1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,16 +57,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 11]]
+- 18 edges to [[_COMMUNITY_Community 11]]
 - 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 131]]
 - 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[PartsT]] - degree 13, connects to 6 communities
-- [[uint32_t_3]] - degree 9, connects to 3 communities
-- [[UseT]] - degree 12, connects to 2 communities
+- [[PartsT]] - degree 15, connects to 7 communities
+- [[CurveT]] - degree 25, connects to 4 communities
+- [[UseT]] - degree 13, connects to 3 communities
+- [[uint32_t_1]] - degree 9, connects to 2 communities
 - [[Sink]] - degree 7, connects to 1 community
-- [[dot-put()_2]] - degree 5, connects to 1 community

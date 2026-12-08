@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 145"
-location: "L264"
+community: "Community 87"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_87
 ---
 
 # Key
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:264)
+in [[own_frame.cpp]] · [src/core/own_frame.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/own_frame.cpp:16)
 
 ```cpp
 using Key = std::array<std::int64_t, 3>;
@@ -22,6 +22,6 @@ using Key = std::array<std::int64_t, 3>;
 <!-- context:end -->
 
 ## Connections
-- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[own_frame.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_87

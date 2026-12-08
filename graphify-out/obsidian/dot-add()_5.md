@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L306"
+community: "Community 157"
+location: "L311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_157
 ---
 
 # .add()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:306)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:311](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:311)
 
 ```cpp
   std::uint32_t add(brick::CurveT<double> k, const Box3& b) {
@@ -35,6 +35,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:306](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[Point]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_157

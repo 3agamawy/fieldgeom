@@ -52,7 +52,7 @@ double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[Hit]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]

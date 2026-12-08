@@ -14,9 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:687-711](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:687)
+From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:680-704](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:680)
 
 ```html
+// The picture of one slice in one layer, as RGBA bytes. Distances and bounds are drawn four
+// pixels to a cell and interpolated between the samples; faces and statuses one pixel a sample.
+// A distance is drawn plainly, with its contour lines, only between four certified samples.
+// Between samples that are not all certified but whose side is known, the side is drawn in its
+// colour and chequered: inside is still blue and outside still brown, and the pattern says that
+// the distance is only a lower bound. With a sample of status "unknown" among them no distance
+// is promised at all, so the blue or brown is one flat tone. Where the side is not known the
+// chequer is grey. A guess painted like an answer would be read as one. The engine promises the
+// side in every status (include/fieldgeom/eval/evaluator.h).
+function paintSlice(s, layer) {
+  const smooth = layer === 'distance' || layer === 'bound';
+  const up = smooth ? 4 : 1;
   const w = (s.nx - 1) * up + 1, h = (s.ny - 1) * up + 1;
   const data = new Uint8Array(w * h * 4);
   const line = 0.6 * (s.width / (s.nx - 1)) / up;  // mm: a contour line is about a pixel wide
@@ -30,18 +42,6 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:687-
       if (layer === 'distance' && (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11])) {
         if (sideAt(s, k00) === null || sideAt(s, k10) === null || sideAt(s, k01) === null || sideAt(s, k11) === null) {
           c = CHEQUER(px, py);
-        } else {
-          const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
-                    (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
-          const flat = (s.status[k00] | s.status[k10] | s.status[k01] | s.status[k11]) > 1;
-          const tone = flat ? mix(...(d < 0 ? INSIDE : OUTSIDE), 0.5) : distanceColour(d);
-          c = mix(tone, [20, 23, 28], ((px >> 2) + (py >> 2)) % 2 ? 0.5 : 0.12);
-        }
-      } else if (layer === 'distance') {
-        const d = (s.value[k00] * (1 - fx) + s.value[k10] * fx) * (1 - fy) +
-                  (s.value[k01] * (1 - fx) + s.value[k11] * fx) * fy;
-        c = distanceColour(d);
-        const f = Math.abs(d) / sliceStep;
 ```
 <!-- context:end -->
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 32"
-location: "L1049"
+community: "Community 136"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_136
 ---
 
 # .product()
@@ -14,27 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1049](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1049)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:143)
 
-```python
-    def product(self, name):
-        """PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape)."""
-        prod = self.add("PRODUCT('%s','%s','',(#%d))" % (name, name, self.pctx))
-        if self.ap == 'AP203':
-            form = self.add("PRODUCT_DEFINITION_FORMATION_WITH_SPECIFIED_SOURCE('','',#%d,"
-                            ".NOT_KNOWN.)" % prod)
-        else:
-            form = self.add("PRODUCT_DEFINITION_FORMATION('','',#%d)" % prod)
-        pd = self.add("PRODUCT_DEFINITION('design','',#%d,#%d)" % (form, self.dctx))
-        pds = self.add("PRODUCT_DEFINITION_SHAPE('','',#%d)" % pd)
-        self.add("PRODUCT_RELATED_PRODUCT_CATEGORY('part',$,(#%d))" % prod)
-        return pd, pds
+```cpp
+  double product() {
+    if (take('-')) return -product();
+    double v = power();
+    for (;;) {
+      if (take('*')) {
+        v *= power();
+      } else if (take('/')) {
+        v /= power();
+      } else {
+        return v;
+      }
+    }
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
-- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - `rationale_for` [EXTRACTED]
-- [[Writer]] - `method` [EXTRACTED]
+- [[dot-power()]] - `calls` [EXTRACTED]
+- [[dot-product()]] - `calls` [EXTRACTED]
+- [[dot-sum()]] - `calls` [EXTRACTED]
+- [[dot-take()_1]] - `calls` [EXTRACTED]
+- [[Formula]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_136

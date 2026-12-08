@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L46"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:46)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:45)
 
 ```cpp
   Counter(const Model& model, const std::vector<char>& seam, double reach)
@@ -24,7 +24,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:46](vscode://file/C:/Use
 
 ## Connections
 - [[Counter]] - `method` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

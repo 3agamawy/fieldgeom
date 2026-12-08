@@ -33,21 +33,21 @@ enum class SurfaceKind : std::uint8_t {
 
 ## Connections
 - [[BSpline_1]] - `case_of` [EXTRACTED]
-- [[Cone_3]] - `case_of` [EXTRACTED]
-- [[Cylinder_3]] - `case_of` [EXTRACTED]
+- [[Cone_2]] - `case_of` [EXTRACTED]
+- [[Cylinder_2]] - `case_of` [EXTRACTED]
 - [[Extrusion]] - `case_of` [EXTRACTED]
-- [[Plane_6]] - `case_of` [EXTRACTED]
+- [[Plane_5]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
 - [[Revolution]] - `case_of` [EXTRACTED]
-- [[Sphere_3]] - `case_of` [EXTRACTED]
+- [[Sphere_2]] - `case_of` [EXTRACTED]
 - [[Surface]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[Torus_3]] - `case_of` [EXTRACTED]
+- [[Torus_2]] - `case_of` [EXTRACTED]
 - [[Unsupported_4]] - `case_of` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_frame()]] - `references` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
 - [[random_surface()]] - `references` [EXTRACTED]
-- [[to_string()_1]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

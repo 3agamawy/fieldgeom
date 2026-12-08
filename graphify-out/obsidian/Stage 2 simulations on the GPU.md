@@ -60,6 +60,7 @@ tags:
 > 1,000 scores are a range and not a number. `grooved_shaft` was not run: the computer does not have
 > the memory for it. `nist_ctc_02_asme1_rc` needs more than 5 GB in this check. A cylinder made of
 > balls is only as good as its cover. Exact tool shapes belong to Phase 2.
+>
 
 Open in VS Code: [docs/reports/STEP5.md:40](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:40)
 <!-- context:end -->

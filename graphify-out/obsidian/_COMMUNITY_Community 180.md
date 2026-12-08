@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Community 180
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_2]] - code - src/brep/trim.cpp
-- [[Kind]] - code - src/brep/trim.cpp
-- [[Ray_1]] - code - src/brep/trim.cpp
-- [[Rim]] - code - src/brep/trim.cpp
-- [[Ruling]] - code - src/brep/trim.cpp
-- [[Tube]] - code - src/brep/trim.cpp
+- [[dot-Array()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-all()]] - code - src/brep/bricks_build.cpp
+- [[dot-copy()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-data()]] - code - src/brep/bricks_build.cpp
+- [[dot-grow()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-put()]] - code - src/brep/bricks_build.cpp
+- [[dot-resize()]] - code - src/brep/bricks_build.cpp
+- [[Array_1]] - code - src/brep/bricks_build.cpp
+- [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
+- [[Bricksview()]] - code - src/brep/bricks_build.cpp
+- [[size_t_16]] - code
+- [[v_]] - code - src/brep/bricks_build.cpp
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +36,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 232]]
+- 6 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 
 ## Top bridge nodes
-- [[Kind]] - degree 6, connects to 1 community
+- [[vector_39]] - degree 10, connects to 4 communities
+- [[Bricksview()]] - degree 4, connects to 3 communities
+- [[size_t_16]] - degree 6, connects to 2 communities
+- [[Bricksbytes()]] - degree 3, connects to 2 communities
+- [[Array_1]] - degree 9, connects to 1 community

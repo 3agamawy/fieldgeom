@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Brief, Phases and Plan"
-location: "L58"
+community: "Community 106"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Brief_Phases_and_Plan
+  - community/Community_106
 ---
 
 # lo
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:58)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:90)
 
 ```cpp
-  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
+  P<R> n0, v0;  // an arc's start: the plane through it and the axis, and the point
+  P<R> n1, v1;  // and its end
+  P<R> lo, hi;  // a box around it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range]] - `defines` [EXTRACTED]
+- [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Brief_Phases_and_Plan
+#graphify/code #graphify/EXTRACTED #community/Community_106

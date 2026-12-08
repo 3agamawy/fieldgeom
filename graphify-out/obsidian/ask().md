@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 223"
-location: "L189"
+community: "Community 104"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_104
 ---
 
 # ask()
@@ -14,21 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:189)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:215)
 
 ```text
-__global__ void ask(View view, const double* points, Answer* out, unsigned count) {
-  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
-  if (i < count) {
-    out[i] = brep::brick::lookup(view, points[3 * i], points[3 * i + 1], points[3 * i + 2]);
+// The first run, kAgain false, takes `count` points. The second takes those on the list, from
+// `from` on.
+template <bool kAlone, bool kAgain>
+__global__ void ask(Solids solids, const double* points, Answer* out, Again again, unsigned from,
+                    unsigned count) {
+  const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
+  if (k >= count) {
+    return;
+  }
+  const unsigned i = kAgain ? again.list[from + k] : k;
+  const double* p = points + 3 * i;
+  Answer a;
+  if constexpr (kAlone) {
+    const Placed one = only(solids);
+    a = brep::brick::lookup<kAgain>(&one, 1, p[0], p[1], p[2]);
+  } else {
+    a = brep::brick::lookup<kAgain>(solids.list, solids.count, p[0], p[1], p[2]);
+  }
+  out[i] = a;
+  if (!kAgain && (kAlone ? may_look_again(solids.alone, a) : a.state == brep::brick::kAskReference)) {
+    again.add(i);
   }
 }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-add()_6]] - `calls` [INFERRED]
+- [[Again]] - `references` [EXTRACTED]
 - [[Answer]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
+- [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[may_look_again()]] - `calls` [INFERRED]
+- [[only()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_104

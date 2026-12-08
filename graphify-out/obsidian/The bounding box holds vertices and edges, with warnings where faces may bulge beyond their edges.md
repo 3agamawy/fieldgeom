@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 225"
+community: "Community 133"
 location: "L490"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_133
 ---
 
 # The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges
@@ -17,6 +17,11 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:490-514](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:490)
 
 ```html
+  gl.attachShader(p, compile(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(p);
+  if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+  names.forEach((n) => { into[n] = gl.getUniformLocation(p, n); });
+  return p;
 }
 function setupSurface() {
   surface.vao = gl.createVertexArray();
@@ -37,11 +42,6 @@ function setupSurface() {
   gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, surface.index, gl.STATIC_DRAW);
   gl.bindVertexArray(null);
 }
-const PLAIN = [178, 188, 200];
-function colourSurface(mode) {
-  const instances = new Map(model.instances.map((inst, i) => [inst.path, i]));
-  const of = sliceData.patches.map((patch, i) => {
-    if (i === surface.picked && i > 0) return [255, 196, 70];
 ```
 <!-- context:end -->
 
@@ -49,4 +49,4 @@ function colourSurface(mode) {
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `semantically_similar_to` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_133

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 184"
-location: "L251"
+community: "Community 48"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_48
 ---
 
 # runs
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:251](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:251)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:282)
 
 ```cpp
   std::size_t runs = 0;
@@ -24,4 +24,4 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:251](vscode://file/C:/Users/3ag
 ## Connections
 - [[Motion]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_48

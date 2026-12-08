@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 197"
+community: "Community 60"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_60
 ---
 
 # Surface
@@ -38,13 +38,13 @@ struct Surface {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[array_7]] - `references` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
-- [[boxed]] - `defines` [EXTRACTED]
+- [[array_8]] - `references` [EXTRACTED]
+- [[box_14]] - `defines` [EXTRACTED]
+- [[boxed_1]] - `defines` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
-- [[kind_12]] - `defines` [EXTRACTED]
-- [[params_1]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
+- [[frame_9]] - `defines` [EXTRACTED]
+- [[kind_21]] - `defines` [EXTRACTED]
+- [[params_3]] - `defines` [EXTRACTED]
+- [[source_10]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_60

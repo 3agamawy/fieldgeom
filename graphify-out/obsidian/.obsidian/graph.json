@@ -8,13 +8,6 @@
       }
     },
     {
-      "query": "tag:#community/Brief_Phases_and_Plan",
-      "color": {
-        "a": 1,
-        "rgb": 14767961
-      }
-    },
-    {
       "query": "tag:#community/B-rep_Topology_Types",
       "color": {
         "a": 1,

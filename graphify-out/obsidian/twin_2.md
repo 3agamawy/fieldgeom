@@ -1,12 +1,12 @@
 ---
 source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 179"
+community: "Diagnostics Counts"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Diagnostics_Counts
 ---
 
 # twin
@@ -24,4 +24,4 @@ in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:69](vscode://file/C:/Us
 ## Connections
 - [[Pair]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.cpp"
 type: "code"
 community: "Community 76"
-location: "L44"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.cpp]] · [apps/fg/view.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:44)
+in [[view.cpp]] · [apps/fg/view.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:45)
 
 ```cpp
 std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& extent,
@@ -34,6 +34,17 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
     const brep::Model& m = part.model;
     j.begin_object();
     j.key("name").text(part.name);
+    j.key("fingerprints").begin_array();  // one per solid
+    for (std::uint32_t s = 0; s < m.solids.size(); ++s) {
+      const brep::Fingerprint print = brep::fingerprint(m, s);
+      j.begin_object(true);
+      j.key("code").text(print.code);
+      j.key("complete").flag(print.complete);
+      j.key("missing").text(print.missing);
+      j.key("equation").text(print.equation);
+      j.end_object();
+    }
+    j.end_array();
     j.key("faces").begin_array();
     for (const brep::Face& f : m.faces) {
       const brep::SurfaceKind kind = f.surface < m.surfaces.size() ? m.surfaces[f.surface].kind
@@ -86,19 +97,8 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
     j.end_array();
     j.end_object();
   }
-  j.end_array();
-
-  // Every place where the assembly puts a part.
-  std::vector<char> placed(r.parts.size(), 0);
-  j.key("instances").begin_array();
-  stats.instances_complete = io::visit(r.assembly, kMaxInstances, [&](const io::Placed& node) {
-    const std::int32_t part = r.assembly.components[node.component].part;
-    if (part < 0 || static_cast<std::size_t>(part) >= r.parts.size()) return;
-    placed[static_cast<std::size_t>(part)] = 1;
-    std::string path;
-    for (const io::Occurrence* o : node.path) path += (path.empty() ? "" : " / ") + o->name;
 ```
-*… 24 more lines: [apps/fg/view.cpp:44-147](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:44)*
+*… 35 more lines: [apps/fg/view.cpp:45-159](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:45)*
 <!-- context:end -->
 
 ## Connections
@@ -108,7 +108,8 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
 - [[Placeholders for the title, the report and the model that fg view fills in]] - `references` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[matrix()]] - `calls` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[string_74]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_page()]] - `calls` [EXTRACTED]
 

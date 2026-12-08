@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 171"
-location: "L226"
+community: "Community 68"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_68
 ---
 
 # .Builder()
@@ -14,33 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:226)
+in [[scene.cpp]] · [src/api/scene.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)
 
 ```cpp
-  Builder(const compile::Program& program, const eval::Evaluator& evaluator,
-          const SurfaceOptions& options, JobContext& job)
-      : elements_(program), field_(evaluator, job), options_(options), job_(job) {
-    const Vec3 size = program.bounds.hi - program.bounds.lo;
-    longest_ = std::max({size.x, size.y, size.z});
-    out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
-    // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
-    // that its planes do not fall into the planes of a symmetric part.
-    const double side = 1.1 * longest_;
-    while (side / units_ > 2.0 * out_.tolerance && units_ < 4096) units_ *= 2;
-    unit_ = side / units_;
-    out_.smallest_cell = unit_;
-    const Vec3 centre = 0.5 * (program.bounds.lo + program.bounds.hi);
-    origin_ = centre - Vec3{0.5 * side, 0.5 * side, 0.5 * side} + unit_ * Vec3{0.382, 0.414, 0.446};
-  }
+  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `method` [EXTRACTED]
-- [[Evaluator]] - `references` [EXTRACTED]
+- [[Builder_3]] - `method` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[SurfaceOptions]] - `references` [EXTRACTED]
-- [[extract()]] - `calls` [EXTRACTED]
+- [[Scene_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_68

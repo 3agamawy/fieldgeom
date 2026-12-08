@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,545 lines
+File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html) · 1,611 lines
 
 Recent commits:
 
+- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
+- 2026-12-07 · `0663b9c5` · fg view: the fingerprint of every solid, with its equation
 - 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
@@ -25,9 +27,9 @@ Recent commits:
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `165530e1` · fg view: the file's header line reads "File exported by"
 - 2026-12-03 · `903588cb` · fg view: keep words whole in the report panel
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- and 1 earlier
 
-> [!abstract]- Full source (1,545 lines)
+> [!abstract]- Full source (1,611 lines)
 > ```html
 > <!doctype html>
 > <html lang="en">
@@ -65,6 +67,11 @@ Recent commits:
 >   td.long { overflow-wrap: anywhere; }
 >   .mono { font-family: Consolas, "Cascadia Mono", monospace; font-size: 12px; }
 >   details { margin: 4px 0; } summary { cursor: pointer; color: var(--accent); }
+>   .print { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+>   .print .mono { user-select: all; font-size: 11.5px; overflow-wrap: anywhere; }
+>   .print button { padding: 1px 8px; font-size: 12px; }
+>   pre { margin: 6px 0; padding: 8px; max-height: 320px; overflow: auto; background: #14171c;
+>         border: 1px solid var(--line); border-radius: 4px; }
 >   .item { padding: 4px 0; border-bottom: 1px solid var(--line); }
 >   .link { color: var(--accent); cursor: pointer; text-decoration: underline; }
 >   #bar { position: absolute; left: 12px; top: 12px; right: 12px; display: flex; flex-wrap: wrap;
@@ -1183,6 +1190,66 @@ Recent commits:
 >     if (!isShape) side.appendChild(el('p', 'Every solid is evaluated exactly.', 'good'));
 >   }
 > }
+> function copyButton(text, label) {
+>   const b = el('button', label || 'Copy');
+>   b.onclick = () => {
+>     const box = document.createElement('textarea');
+>     box.value = text;
+>     document.body.appendChild(box);
+>     box.select();
+>     const done = document.execCommand('copy');
+>     box.remove();
+>     b.textContent = done ? 'Copied' : 'Not copied';
+>     setTimeout(() => { b.textContent = label || 'Copy'; }, 1500);
+>   };
+>   return b;
+> }
+> function codeLine(parent, code) {
+>   const line = el('div', null, 'print');
+>   line.appendChild(el('span', code, 'mono'));
+>   line.appendChild(copyButton(code));
+>   parent.appendChild(line);
+> }
+> // A part that was designed here: one formula, straight from the design.
+> function shapeFingerprint(head) {
+>   const f = sliceData.fingerprint;
+>   document.body.dataset.fgFingerprints = f ? 1 : 0;
+>   if (!f) { head.appendChild(el('p', 'None: the shape has no field.', 'dim')); return; }
+>   if (f.code) codeLine(head, f.code);
+>   if (!f.complete) head.appendChild(el('p', 'Incomplete: ' + f.missing + '.', 'warn'));
+>   if (f.formula) {
+>     const more = fold(head, 'The part as one formula', true);
+>     const oneLine = f.formula.replace(/ *#.*$/gm, '').replace(/\s+/g, ' ').replace(/\( /g, '(').replace(/ \)/g, ')').trim();
+>     more.appendChild(copyButton(oneLine, 'Copy as one line'));
+>     more.appendChild(el('pre', f.formula, 'mono'));
+>     if (f.place) more.appendChild(el('p', 'The formula is of the part itself. On the drawing it is ' + f.place + '.'));
+>     more.appendChild(el('p', 'Below 0 inside, 0 on the surface, above 0 outside. Its distances can be too small. Those on the drawing are better: where one is only a lower bound, it is chequered.', 'dim'));
+>   }
+> }
+> // The fingerprint of every solid: its code, and the equation of its field.
+> function fingerprintSection(head) {
+>   section(head, 'Fingerprint');
+>   if (isShape) {
+>     shapeFingerprint(head);
+>     head.appendChild(el('p', 'The code stays the same when the part is moved or turned, and changes when the part does.', 'dim'));
+>     return;
+>   }
+>   const prints = [];
+>   model.parts.forEach((p, i) => p.fingerprints.forEach((f, k) => prints.push(
+>       { f, name: 'Part ' + (i + 1) + (p.name ? ' "' + p.name + '"' : '') + (p.fingerprints.length > 1 ? ', solid ' + (k + 1) : '') })));
+>   document.body.dataset.fgFingerprints = prints.length;
+>   if (prints.length === 0) { head.appendChild(el('p', 'None: the file has no solid.', 'dim')); return; }
+>   const box = prints.length > 2 ? fold(head, plural(prints.length, 'solid', 'solids') + ', one fingerprint each', false) : head;
+>   prints.forEach(({ f, name }) => {
+>     if (prints.length > 1) box.appendChild(el('div', name, 'dim'));
+>     codeLine(box, f.code);
+>     if (!f.complete) box.appendChild(el('p', 'Incomplete: ' + f.missing + '. The code does not stand for the whole part.', 'warn'));
+>     const more = fold(box, 'The equation of its field', false);
+>     more.appendChild(copyButton(f.equation));
+>     more.appendChild(el('pre', f.equation, 'mono'));
+>   });
+>   head.appendChild(el('p', 'Stays the same when the part is moved or turned, and changes when the part does.', 'dim'));
+> }
 > function surfaceSection(side) {
 >   if (!sliceData.surface) return;
 >   section(side, 'Shaded surface');
@@ -1219,6 +1286,7 @@ Recent commits:
 >                : ['Read without errors or warnings', 'good'];
 >   head.appendChild(el('p', status[0], status[1]));
 >   if (!f.complete) head.appendChild(el('p', 'The file is not complete: its end was not reached in good order.', 'bad'));
+>   fingerprintSection(head);
 >   surfaceSection(side);
 >   if (isShape) {  // the rest is about STEP
 >     fieldSection(side);

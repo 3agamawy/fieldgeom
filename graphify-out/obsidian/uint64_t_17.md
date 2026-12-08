@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[CheckOptions]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
+- [[nodes_under()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders

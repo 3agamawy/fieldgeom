@@ -17,6 +17,11 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:543-567](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:543)
 
 ```html
+}
+function drawSurface(m, cut) {
+  gl.useProgram(surfaceProgram);
+  gl.uniformMatrix4fv(surfaceUniforms.view, false, m);
+  const r = cam.rot;
   gl.uniformMatrix3fv(surfaceUniforms.turn, false, [r[0], r[3], r[6], r[1], r[4], r[7], r[2], r[5], r[8]]);
   gl.uniform4fv(surfaceUniforms.cut, cut);
   gl.bindVertexArray(surface.vao);
@@ -37,11 +42,6 @@ From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:543-
     // behind it. Seen from the other side the cut face is hidden by the part itself.
     gl.disable(gl.DEPTH_TEST);
     gl.enable(gl.STENCIL_TEST);
-    gl.stencilFunc(gl.ALWAYS, 0, 1);
-    gl.stencilOp(gl.KEEP, gl.KEEP, gl.INVERT);
-    gl.colorMask(false, false, false, false);
-    gl.drawElements(gl.TRIANGLES, all, gl.UNSIGNED_INT, 0);
-    gl.colorMask(true, true, true, true);
 ```
 <!-- context:end -->
 

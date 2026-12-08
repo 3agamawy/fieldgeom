@@ -2,7 +2,7 @@
 source_file: "apps/fg/fingerprint.cpp"
 type: "code"
 community: "Community 186"
-location: "L71"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:71)
+in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:114)
 
 ```cpp
 int fingerprint(const std::vector<std::string>& args, std::string& out, std::string& err) {
   std::vector<std::string> files;
+  std::vector<std::string> sets;
   bool equation = false;
   bool checking = false;
   for (std::size_t i = 1; i < args.size(); ++i) {
@@ -26,6 +27,8 @@ int fingerprint(const std::vector<std::string>& args, std::string& out, std::str
       equation = true;
     } else if (args[i] == "--check") {
       checking = true;
+    } else if (args[i] == "--set" && i + 1 < args.size()) {
+      sets.push_back(args[++i]);
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -40,14 +43,19 @@ int fingerprint(const std::vector<std::string>& args, std::string& out, std::str
   const auto engine = api::Engine::create();
   int code = 0;
   for (const std::string& file : files) {
-    const auto job = engine->load_file(file);
-    const api::JobState state = job->wait();
+    const Model model = load_model(*engine, file, sets, "fg fingerprint", err);
+    if (model.scene == nullptr) {
+      code = 1;
+      continue;
+    }
+    const bool is_shape = model.scene->import.file.format == "fieldgeom shape";
     std::string why;
-    if (state != api::JobState::Succeeded) {
-      why = state == api::JobState::Failed ? job->failure() : "cancelled";
-    } else if (job->scene()->import.file.format == "fieldgeom shape") {
-      why = "a shape file has no fingerprint yet, only a STEP file";
-    } else if (job->scene()->solids.empty()) {
+    if (is_shape && model.scene->program == nullptr) {
+      why = "the shape has no field";
+      for (const Diagnostic& d : model.scene->diagnostics.items()) {
+        if (d.severity == Severity::Error) why = d.code + ": " + d.message;
+      }
+    } else if (!is_shape && model.scene->solids.empty()) {
       why = "no solid was read";
     }
     if (!why.empty()) {
@@ -56,8 +64,14 @@ int fingerprint(const std::vector<std::string>& args, std::string& out, std::str
       continue;
     }
     out += file + "\n";
-    for (const api::SceneSolid& s : job->scene()->solids) {
-      const io::Part& part = job->scene()->import.parts[s.part];
+    for (const std::string& edit : model.edits) out += "  " + edit + "\n";
+    if (is_shape) {
+      const int got = shape(*model.scene, equation, checking, out);
+      code = got == 1 || code == 0 ? got : code;
+      continue;
+    }
+    for (const api::SceneSolid& s : model.scene->solids) {
+      const io::Part& part = model.scene->import.parts[s.part];
       const brep::Fingerprint print = brep::fingerprint(part.model, s.solid);
       out += "  " + print.code + "  " + (part.name.empty() ? "(no name)" : part.name);
       if (part.model.solids.size() > 1) out += ", solid " + std::to_string(s.solid + 1);
@@ -87,12 +101,15 @@ int fingerprint(const std::vector<std::string>& args, std::string& out, std::str
 <!-- context:end -->
 
 ## Connections
+- [[dot-items()]] - `calls` [INFERRED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[load_model()]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
+- [[shape()_1]] - `calls` [EXTRACTED]
 - [[short_number()]] - `calls` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

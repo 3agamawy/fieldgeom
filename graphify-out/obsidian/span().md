@@ -41,14 +41,12 @@ FG_HD int span(const CurveT<R>& k, const P<R>& c, R X) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-use_stays()]] - `calls` [INFERRED]
-- [[dot-vote_stays()]] - `calls` [INFERRED]
 - [[CurveT]] - `references` [EXTRACTED]
-- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[curve()]] - `calls` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

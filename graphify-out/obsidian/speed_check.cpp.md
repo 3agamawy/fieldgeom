@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_137
 ---
 
 # speed_check.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 637 lines
+File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp) · 639 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `77440ce1` · bench: fg_speed_check times the build on both, and compares the bits
 - 2026-12-07 · `986ce8b6` · bench: fg_speed_check, the graphics card against all cores at the same error
@@ -41,7 +42,7 @@ Opening comment:
 //                  [--only-build] [--show-gaps] <file.stp> ...
 ```
 
-> [!abstract]- Full source (637 lines)
+> [!abstract]- Full source (639 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -337,7 +338,9 @@ Opening comment:
 >   std::vector<brick::Score> there(runs);
 >   fg::gpu::ScoreReport report;
 >   for (int round = 0; round < 2; ++round) {  // the first one also makes room on the card
->     if (!fg::gpu::score(all, *set, r.body, r.poses, kTolerance, there, threads, report, why)) {
+>     const fg::brep::Stand alone{&*set, {}};
+>     if (!fg::gpu::score(all, std::span(&alone, 1), r.body, r.poses, kTolerance, there, threads,
+>                         report, why)) {
 >       std::printf("    failed: %s\n", why.c_str());
 >       return false;
 >     }
@@ -696,9 +699,9 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
-- [[dump()]] - `contains` [EXTRACTED]
+- [[dump()_1]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[main()]] - `contains` [EXTRACTED]
+- [[main()_1]] - `contains` [EXTRACTED]
 - [[make_points()]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `contains` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
@@ -707,10 +710,10 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[why_unsure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_137

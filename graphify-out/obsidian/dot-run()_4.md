@@ -57,11 +57,11 @@ in [[scene.cpp]] · [src/api/scene.cpp:26](vscode://file/C:/Users/3agamawy/field
 
 ## Connections
 - [[dot-component()]] - `calls` [EXTRACTED]
-- [[dot-count()_2]] - `calls` [EXTRACTED]
+- [[dot-count()_3]] - `calls` [EXTRACTED]
 - [[dot-order()]] - `calls` [EXTRACTED]
 - [[dot-solids()]] - `calls` [EXTRACTED]
 - [[dot-unite()]] - `calls` [EXTRACTED]
-- [[Builder_2]] - `method` [EXTRACTED]
+- [[Builder_3]] - `method` [EXTRACTED]
 - [[resources()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 455 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 695 lines
 
 Recent commits:
 
+- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
 - 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
@@ -30,7 +31,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (455 lines)
+> [!abstract]- Full source (695 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -209,6 +210,37 @@ Opening comment:
 >   }
 > }
 >
+> // Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h).
+> // Only those points, held against the reference.
+> TEST(Bricks, TheSecondLookIsRight) {
+>   std::size_t asked = 0;
+>   std::size_t told = 0;
+>   double used = 0.0;
+>   for (const char* file : kModels) {
+>     const auto b = bricks_of(file);
+>     ASSERT_NE(b, nullptr) << file;
+>     const brick::View view = b->view();
+>     std::mt19937_64 rng(kSeed + 8);
+>     std::vector<Vec3> again;
+>     for (const Vec3& p : points_of(*b, rng, full_tier() ? 400000 : 40000)) {
+>       if (may_look_again(view, lookup(view, p.x, p.y, p.z))) {
+>         again.push_back(p);
+>       }
+>     }
+>     if (again.empty()) {
+>       continue;
+>     }
+>     const Tally t = compare(file, *b, again);
+>     EXPECT_EQ(t.wrong, 0U) << file;
+>     asked += t.points;
+>     told += t.points - t.redone;
+>     used = std::max(used, t.used);
+>   }
+>   EXPECT_GT(told, 0U);
+>   std::cout << "[ measured ] a second look at " << asked << " points answered " << told
+>             << ", and used " << used << " of the stated bound\n";
+> }
+>
 > // The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a
 > // computer without one, and in a build without the CUDA toolkit.
 > TEST(Bricks, TheGraphicsCardGivesTheSameBits) {
@@ -314,6 +346,214 @@ Opening comment:
 >
 > constexpr float kTolerance = 0.01F;
 >
+> // A group of solids in their places, some of them touching, crossing or inside another.
+> struct Group {
+>   const char* name;
+>   struct One {
+>     const char* file;
+>     Vec3 at;
+>     Vec3 turn;  // a rotation vector, in radians
+>   };
+>   std::vector<One> solids;
+> };
+> fg::Frame3 frame(const Group::One& o) {
+>   fg::Frame3 f;
+>   f.origin = o.at;
+>   const double angle = norm(o.turn);
+>   if (angle > 0.0) {
+>     const Vec3 k = o.turn / angle;
+>     const auto turned = [&](Vec3 v) {
+>       return std::cos(angle) * v + std::sin(angle) * cross(k, v) +
+>              ((1.0 - std::cos(angle)) * dot(k, v)) * k;
+>     };
+>     f.x = turned({1.0, 0.0, 0.0});
+>     f.z = turned({0.0, 0.0, 1.0});
+>     f.y = cross(f.z, f.x);
+>   }
+>   return f;
+> }
+>
+> // The solids of a group, on the processor.
+> struct Standing {
+>   std::vector<std::shared_ptr<const Bricks>> bricks;  // one for each file
+>   std::vector<brick::Placed> placed;
+>   std::vector<fg::brep::Stand> stands;
+>   std::vector<fg::gpu::Place> places;
+>   std::vector<Vec3> points;  // near the solids, and near where they meet
+>   double slack = 0.0;
+> };
+> Standing stand(const Group& group, std::uint64_t seed, int count) {
+>   Standing s;
+>   std::vector<std::string> files;
+>   std::mt19937_64 rng(seed);
+>   for (const Group::One& one : group.solids) {
+>     std::size_t k = 0;
+>     while (k < files.size() && files[k] != one.file) {
+>       ++k;
+>     }
+>     if (k == files.size()) {
+>       files.emplace_back(one.file);
+>       s.bricks.push_back(bricks_of(one.file, fg::brep::motion_options()));
+>     }
+>     const Bricks& b = *s.bricks[k];
+>     const fg::Frame3 at = frame(one);
+>     s.placed.push_back(brick::placed(b.view(), at, b.set->info().bounds));
+>     s.stands.push_back({b.set.get(), at});
+>     s.places.push_back({static_cast<std::uint32_t>(k), at, b.set->info().bounds});
+>     s.slack = std::max(s.slack, static_cast<double>(b.slack));
+>     for (const Vec3& p : points_of(b, rng, count)) {
+>       s.points.push_back(to_world(at, p));
+>     }
+>   }
+>   return s;
+> }
+> std::vector<Group> groups() {
+>   // box.stp goes from its own corner; the second one stands against a side of the first.
+>   const auto box = bricks_of("box.stp");
+>   const Vec3 size = box->set->info().bounds.hi - box->set->info().bounds.lo;
+>   const double big = norm(size);
+>   return {
+>       {"apart", {{"bracket.stp", {}, {}}, {"torus.stp", {3.0 * big, big, 0.0}, {0.3, 0.2, -0.5}}}},
+>       {"touching", {{"box.stp", {}, {}}, {"box.stp", {size.x, 0.0, 0.0}, {}}}},
+>       {"almost touching", {{"box.stp", {}, {}}, {"box.stp", {size.x + 1e-5, 0.0, 0.0}, {}}}},
+>       {"the same twice", {{"box.stp", {}, {}}, {"box.stp", {}, {}}}},
+>       {"crossing", {{"box.stp", {}, {}}, {"box.stp", 0.4 * size, {0.4, -0.7, 0.2}}}},
+>       {"many",
+>        {{"bracket.stp", {}, {}},
+>         {"cylinder_cut.stp", {0.3 * big, 0.0, 0.0}, {1.0, 0.0, 0.3}},
+>         {"box_void.stp", {0.0, 0.8 * big, 0.0}, {0.0, 0.4, 0.0}},
+>         {"sphere_seam.stp", {0.1 * big, 0.8 * big, 0.1 * big}, {}},
+>         {"box.stp", {-big, 0.0, 0.2 * big}, {0.0, 0.0, 0.8}},
+>         {"box.stp", {-big, -big, 0.2 * big}, {0.0, 0.3, 0.8}}}},
+>   };
+> }
+>
+> // Several solids are answered as one, with the same bits on the card and on the processor, and a
+> // certified answer is true of them all: it has their side and no surface of the whole is nearer.
+> TEST(Bricks, SeveralSolidsAreAnsweredAsOne) {
+>   for (const Group& group : groups()) {
+>     const Standing s = stand(group, kSeed + 5, full_tier() ? 40000 : 4000);
+>     std::vector<brick::Answer> here(s.points.size());
+>     fg::brep::evaluate(s.placed, s.points, here, 8);
+>     std::size_t left = 0;
+>     std::size_t wrong = 0;
+>     double worst_bound = 0.0;
+>     for (std::size_t i = 0; i < s.points.size(); ++i) {
+>       const brick::Answer& a = here[i];
+>       if (a.state != brick::kCertified) {
+>         ++left;
+>         continue;
+>       }
+>       worst_bound = std::max(worst_bound, static_cast<double>(a.bound));
+>       double least = 1e30;  // of the signed distances
+>       double near = 1e30;   // of the distances to a surface
+>       int inside = 0;       // of how many solids it is certainly inside
+>       for (const fg::brep::Stand& one : s.stands) {
+>         const FaceSetSample f = one.set->eval(to_local(one.at, s.points[i]));
+>         ASSERT_TRUE(f.lower_ok && f.upper_ok) << group.name;
+>         least = std::min(least, f.value.mid());
+>         near = std::min(near, std::fabs(f.value.mid()));
+>         inside += f.value.hi() < 0.0 ? 1 : 0;
+>       }
+>       const double allowed = a.bound + s.slack + 1e-9;
+>       // Outside, or inside of one solid with no other as near.
+>       const bool good = std::fabs(a.value - least) <= allowed &&
+>                         (a.value > 0.0F ? inside == 0 || least > -allowed
+>                                         : inside <= 1 && near >= std::fabs(a.value) - allowed) &&
+>                         std::fabs(std::hypot(a.gx, a.gy, a.gz) - 1.0) < 1e-4 &&
+>                         a.solid < s.stands.size();
+>       if (!good && ++wrong <= 5) {
+>         ADD_FAILURE() << group.name << ": " << a.value << " +- " << a.bound << " at ("
+>                       << s.points[i].x << ", " << s.points[i].y << ", " << s.points[i].z
+>                       << "), the solids say " << least << ", inside " << inside;
+>       }
+>     }
+>     EXPECT_EQ(wrong, 0U) << group.name;
+>     EXPECT_LE(worst_bound, 1.1e-3) << group.name;
+>     std::cout << "[ measured ] " << group.name << ": " << s.points.size() << " points, "
+>               << 100.0 * static_cast<double>(left) / static_cast<double>(s.points.size())
+>               << "% left to the reference, largest bound " << worst_bound << " mm\n";
+>
+>     std::string why;
+>     std::vector<std::shared_ptr<fg::gpu::BrickEngine>> solids;
+>     for (const auto& b : s.bricks) {
+>       solids.push_back(fg::gpu::BrickEngine::create(*b, why));
+>       if (solids.back() == nullptr) {
+>         GTEST_SKIP() << "no graphics card: " << why;
+>       }
+>     }
+>     const auto card = fg::gpu::BrickEngine::join(solids, s.places, why);
+>     ASSERT_NE(card, nullptr) << why;
+>     std::vector<brick::Answer> there(s.points.size());
+>     fg::gpu::BrickTimes times;
+>     ASSERT_TRUE(card->evaluate(s.points, there, times, why)) << why;
+>     EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Answer)), 0)
+>         << group.name;
+>   }
+> }
+>
+> // A tool against several solids, a part and its fixture: the least clearance to any of them.
+> TEST(Bricks, SeveralSolidsAreScoredAsOne) {
+>   for (const Group& group : groups()) {
+>     const Standing s = stand(group, kSeed + 6, 60);
+>     Motion m = motion_of(*s.bricks[0], kSeed + 7, s.points.size(), 20);
+>     for (brick::Pose& p : m.poses) {  // the runs start near all of them
+>       const Vec3 more = s.points[p.run] - s.points[p.run % 60];
+>       p.x += more.x;
+>       p.y += more.y;
+>       p.z += more.z;
+>     }
+>     ASSERT_EQ(fg::brep::check_poses(m.body, m.poses, m.runs), "");
+>     std::vector<brick::Score> here(m.runs);
+>     std::vector<brick::Open> open;
+>     fg::brep::score(s.placed, m.body, m.poses, kTolerance, here, open, 8);
+>     fg::brep::settle(s.stands, m.body, m.poses, kTolerance, here, open, 8);
+>     // One solid at a time, the least of them is the answer.
+>     std::vector<brick::Score> least(m.runs);
+>     std::vector<std::uint32_t> most(m.runs, 0);
+>     for (std::size_t k = 0; k < s.placed.size(); ++k) {
+>       std::vector<brick::Score> alone(m.runs);
+>       open.clear();
+>       fg::brep::score(std::span(&s.placed[k], 1), m.body, m.poses, kTolerance, alone, open, 8);
+>       fg::brep::settle(std::span(&s.stands[k], 1), m.body, m.poses, kTolerance, alone, open, 8);
+>       for (std::size_t r = 0; r < m.runs; ++r) {
+>         merge(least[r], alone[r]);
+>         most[r] = std::max(most[r], alone[r].gouging);
+>       }
+>     }
+>     std::size_t gouged = 0;
+>     for (std::size_t r = 0; r < m.runs; ++r) {
+>       const std::string where = std::string(group.name) + " run " + std::to_string(r);
+>       EXPECT_NEAR(here[r].clearance, least[r].clearance, 2.2e-3) << where;
+>       EXPECT_GE(here[r].gouging + here[r].unsure, most[r]) << where;
+>       EXPECT_LE(here[r].gouging, least[r].gouging + least[r].unsure) << where;
+>       EXPECT_LT(here[r].solid, s.stands.size()) << where;
+>       gouged += here[r].gouging != 0 ? 1 : 0;
+>     }
+>     std::cout << "[ measured ] " << group.name << ": " << m.runs << " runs, " << gouged
+>               << " cut into something\n";
+>
+>     std::string why;
+>     std::vector<std::shared_ptr<fg::gpu::BrickEngine>> solids;
+>     for (const auto& b : s.bricks) {
+>       solids.push_back(fg::gpu::BrickEngine::create(*b, why));
+>       if (solids.back() == nullptr) {
+>         GTEST_SKIP() << "no graphics card: " << why;
+>       }
+>     }
+>     const auto card = fg::gpu::BrickEngine::join(solids, s.places, why);
+>     ASSERT_NE(card, nullptr) << why;
+>     fg::gpu::BrickEngine* const engines[] = {card.get()};
+>     std::vector<brick::Score> there(m.runs);
+>     fg::gpu::ScoreReport report;
+>     ASSERT_TRUE(
+>         fg::gpu::score(engines, s.stands, m.body, m.poses, kTolerance, there, 8, report, why))
+>         << why;
+>     EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Score)), 0)
+>         << group.name;
+>   }
+> }
+>
 > // The scores against the reference asked about every ball of every pose.
 > TEST(Bricks, ScoresAreThoseOfTheReference) {
 >   std::size_t poses = 0;
@@ -415,11 +655,12 @@ Opening comment:
 >     score(*b, m.body, m.poses, kTolerance, here, open, 8);
 >     settle(*b->set, m.body, m.poses, kTolerance, here, open, 8);
 >     fg::gpu::BrickEngine* const both[] = {one.get(), two.get()};
+>     const fg::brep::Stand alone{b->set.get(), {}};
 >     for (const std::size_t count : {std::size_t{1}, std::size_t{2}}) {
 >       std::vector<brick::Score> there(m.runs);
 >       fg::gpu::ScoreReport report;
->       ASSERT_TRUE(fg::gpu::score(std::span(both, count), *b->set, m.body, m.poses, kTolerance,
->                                  there, 8, report, why))
+>       ASSERT_TRUE(fg::gpu::score(std::span(both, count), std::span(&alone, 1), m.body, m.poses,
+>                                  kTolerance, there, 8, report, why))
 >           << file << ": " << why;
 >       EXPECT_EQ(report.open, open.size()) << file;
 >       std::size_t different = 0;
@@ -447,16 +688,16 @@ Opening comment:
 >     score(*b, m.body, m.poses, kTolerance, all, open, 4);
 >     std::vector<brick::Score> some(m.runs);
 >     open.clear();
->     const brick::View view = b->view();
+>     const brick::Placed alone = brick::placed(b->view());
 >     for (std::uint32_t i = 0; i < m.poses.size(); ++i) {
 >       if (i % 3 == 0) {
 >         open.push_back({i, -brick::kFar, 0, i % 2 == 0 ? 1U : 0U});
 >         some[m.poses[i].run].unsure += i % 2 == 0 ? 1 : 0;
 >       } else {
->         merge(some[m.poses[i].run],
->               add_pose(score_pose(view, m.body.data(), static_cast<std::uint32_t>(m.body.size()),
->                                   m.poses[i]),
->                        i, kTolerance, false));
+>         merge(some[m.poses[i].run], add_pose(full_score(&alone, 1, m.body.data(),
+>                                                         static_cast<std::uint32_t>(m.body.size()),
+>                                                         brick::reach_of(m.body), m.poses[i]),
+>                                              i, kTolerance, false));
 >       }
 >     }
 >     asked += settle(*b->set, m.body, m.poses, kTolerance, some, open, 4);
@@ -491,8 +732,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Group_1]] - `contains` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
-- [[TEST()_11]] - `contains` [EXTRACTED]
+- [[Standing]] - `contains` [EXTRACTED]
+- [[TEST()_17]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -505,17 +748,20 @@ Opening comment:
 - [[compare()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[frame()]] - `contains` [EXTRACTED]
+- [[groups()]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[motion_of()]] - `contains` [EXTRACTED]
-- [[points_of()]] - `contains` [EXTRACTED]
+- [[points_of()_1]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report()]] - `contains` [EXTRACTED]
-- [[string_81]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
+- [[stand()]] - `contains` [EXTRACTED]
+- [[string_87]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

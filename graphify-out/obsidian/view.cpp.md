@@ -14,20 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp) · 170 lines
+File [apps/fg/view.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp) · 182 lines
 
 Recent commits:
 
+- 2026-12-07 · `0663b9c5` · fg view: the fingerprint of every solid, with its equation
 - 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (170 lines)
+> [!abstract]- Full source (182 lines)
 > ```cpp
 > #include "view.h"
 >
 > #include <algorithm>
 > #include <vector>
 >
+> #include "fieldgeom/brep/fingerprint.h"
 > #include "fieldgeom/brep/tessellate.h"
 > #include "fieldgeom/core/json.h"
 > #include "fieldgeom/core/vec.h"
@@ -83,6 +85,17 @@ Recent commits:
 >     const brep::Model& m = part.model;
 >     j.begin_object();
 >     j.key("name").text(part.name);
+>     j.key("fingerprints").begin_array();  // one per solid
+>     for (std::uint32_t s = 0; s < m.solids.size(); ++s) {
+>       const brep::Fingerprint print = brep::fingerprint(m, s);
+>       j.begin_object(true);
+>       j.key("code").text(print.code);
+>       j.key("complete").flag(print.complete);
+>       j.key("missing").text(print.missing);
+>       j.key("equation").text(print.equation);
+>       j.end_object();
+>     }
+>     j.end_array();
 >     j.key("faces").begin_array();
 >     for (const brep::Face& f : m.faces) {
 >       const brep::SurfaceKind kind = f.surface < m.surfaces.size() ? m.surfaces[f.surface].kind
@@ -199,12 +212,13 @@ Recent commits:
 ## Connections
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[html_text()_1]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[matrix()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_84]] - `imports` [EXTRACTED]
+- [[vector_90]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_model_json()]] - `contains` [EXTRACTED]
 - [[view_page()]] - `contains` [EXTRACTED]

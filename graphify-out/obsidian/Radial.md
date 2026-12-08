@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
-location: "L155"
+community: "Community 243"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_243
 ---
 
 # Radial
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Radial` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:155](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:155)
+`fg::brep::brick::Radial` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:158)
 
 ```cpp
 // Where a point is in the frame of an axis: r points from the axis to it, rho is the length of r
@@ -30,9 +30,9 @@ struct Radial {
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[m_2]] - `defines` [EXTRACTED]
-- [[r_2]] - `defines` [EXTRACTED]
+- [[r_1]] - `defines` [EXTRACTED]
 - [[rho_2]] - `defines` [EXTRACTED]
 - [[unit_of()]] - `references` [EXTRACTED]
 - [[up_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_243

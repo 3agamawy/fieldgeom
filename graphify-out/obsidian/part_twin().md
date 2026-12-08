@@ -35,6 +35,6 @@ NodeId part_twin(Graph& g, const std::string& name) {
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[moved()]] - `calls` [INFERRED]
 - [[reference()]] - `calls` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[string_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

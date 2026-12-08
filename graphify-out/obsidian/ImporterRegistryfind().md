@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 68"
-location: "L243"
+community: "Community 150"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_150
 ---
 
 # ImporterRegistry::find()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImporterRegistry::find` · in [[engine.cpp]] · [src/api/engine.cpp:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:243)
+`fg::api::ImporterRegistry::find` · in [[engine.cpp]] · [src/api/engine.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:287)
 
 ```cpp
 const io::Importer* ImporterRegistry::find(io::ByteSource& source) const {
@@ -42,4 +42,4 @@ const io::Importer* ImporterRegistry::find(io::ByteSource& source) const {
 - [[ImporterRegistry]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_150

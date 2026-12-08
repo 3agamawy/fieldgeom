@@ -1,11 +1,11 @@
 ---
 type: community
-members: 59
+members: 38
 ---
 
 # Community 151
 
-**Members:** 59 nodes
+**Members:** 38 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,65 +14,44 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
 - [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-f64()]] - code - src/brep/face_set_build.cpp
 - [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-finish()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-first()]] - code - src/brep/face_set_build.cpp
-- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-flush()]] - code - src/brep/face_set_build.cpp
-- [[dot-frame()_2]] - code - src/brep/face_set_build.cpp
-- [[dot-known()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
-- [[dot-surface()_4]] - code - src/brep/face_set_build.cpp
-- [[dot-u32()]] - code - src/brep/face_set_build.cpp
-- [[dot-u8()]] - code - src/brep/face_set_build.cpp
 - [[dot-update()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-vec()]] - code - src/brep/face_set_build.cpp
-- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
 - [[Determinism]] - code
 - [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Dump]] - code - src/brep/face_set_build.cpp
-- [[FaceSet_3]] - code
-- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
-- [[Model_6]] - code
+- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
 - [[Sha256]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256Sha256()]] - code - src/core/sha256.cpp
 - [[Sha256block()]] - code - src/core/sha256.cpp
 - [[Sha256finish()]] - code - src/core/sha256.cpp
 - [[Sha256update()]] - code - src/core/sha256.cpp
 - [[Status_5]] - code
 - [[TEST()_6]] - code - tests/determinism_test.cpp
 - [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[array_4]] - code
+- [[array_6]] - code
+- [[bit]] - concept
 - [[buffer_]] - code - include/fieldgeom/core/sha256.h
 - [[bytes_]] - code - include/fieldgeom/core/sha256.h
-- [[bytes__1]] - code - src/brep/face_set_build.cpp
+- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
 - [[digest_of()]] - code - tests/determinism_test.cpp
-- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
 - [[filled_]] - code - include/fieldgeom/core/sha256.h
-- [[hash_]] - code - src/brep/face_set_build.cpp
-- [[next_edge_]] - code - src/brep/face_set_build.cpp
-- [[next_vertex_]] - code - src/brep/face_set_build.cpp
 - [[points_around()]] - code - tests/determinism_test.cpp
 - [[put()_1]] - code - tests/determinism_test.cpp
 - [[sha256()]] - code - src/core/sha256.cpp
-- [[shared_ptr_7]] - code
-- [[size_t_8]] - code
-- [[span_9]] - code
+- [[sha256.cpp]] - code - src/core/sha256.cpp
+- [[size_t_11]] - code
+- [[span_11]] - code
 - [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_16]] - code
-- [[uint32_t_15]] - code
-- [[uint32_t_16]] - code
+- [[string_19]] - code
+- [[string_20]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint32_t_13]] - code
+- [[uint64_t_9]] - code
 - [[uint64_t_10]] - code
-- [[uint64_t_11]] - code
-- [[uint8_t]] - code
-- [[uint8_t_1]] - code
 - [[uint8_t_2]] - code
-- [[update_wanted()_1]] - code - tests/determinism_test.cpp
-- [[vector_26]] - code
-- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
+- [[uint8_t_3]] - code
+- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[vector_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,24 +61,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 91]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 9 edges to [[_COMMUNITY_Community 110]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[FaceSetbuild()]] - degree 13, connects to 5 communities
-- [[Sha256]] - degree 22, connects to 3 communities
-- [[put()_1]] - degree 9, connects to 3 communities
-- [[points_around()]] - degree 6, connects to 3 communities
+- [[determinism_test.cpp]] - degree 24, connects to 5 communities
+- [[Sha256]] - degree 22, connects to 4 communities
 - [[Digest]] - degree 6, connects to 3 communities
+- [[put()_1]] - degree 9, connects to 2 communities
+- [[sha256.cpp]] - degree 9, connects to 2 communities

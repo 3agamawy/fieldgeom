@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 89"
-location: "L282"
+community: "Community 25"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_25
 ---
 
 # normal
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:282)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:47)
 
 ```cpp
-    Vec3 normal;
+  // The sum of the outward normals of the faces around the vertex, each weighted by the angle
+  // the face takes up there. A point whose nearest surface point is this vertex is outside
+  // exactly when it lies on the side this vector points to.
+  IVec3 normal;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Point]] - `defines` [EXTRACTED]
+- [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_25

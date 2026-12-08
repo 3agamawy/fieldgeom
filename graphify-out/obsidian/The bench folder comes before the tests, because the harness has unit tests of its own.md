@@ -14,12 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-69](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-72](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/step/reader.cpp
+  src/step/reader_units.cpp
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
+  src/api/gpu_evaluator.cpp
   src/api/scene.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)

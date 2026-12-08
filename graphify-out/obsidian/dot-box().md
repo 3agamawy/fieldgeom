@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L312"
+community: "Community 157"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_157
 ---
 
 # .box()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:312](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:312)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:317)
 
 ```cpp
   std::uint32_t box(std::uint32_t kind, const Box3& b) {
@@ -32,6 +32,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:312](vscode://file/C:/User
 - [[dot-tip()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_157

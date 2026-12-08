@@ -32,8 +32,8 @@ class JobContext {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `references` [EXTRACTED]
 - [[dot-Builder()]] - `references` [EXTRACTED]
+- [[dot-Builder()_1]] - `references` [EXTRACTED]
 - [[dot-Field()]] - `references` [EXTRACTED]
 - [[dot-Parser()_1]] - `references` [EXTRACTED]
 - [[dot-Share()]] - `references` [EXTRACTED]
@@ -43,7 +43,7 @@ class JobContext {
 - [[dot-read()_3]] - `references` [EXTRACTED]
 - [[dot-report()]] - `method` [EXTRACTED]
 - [[dot-~JobContext()]] - `method` [EXTRACTED]
-- [[Builder_2]] - `references` [EXTRACTED]
+- [[Builder_3]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
 - [[Field]] - `references` [EXTRACTED]
 - [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - `implements` [INFERRED]

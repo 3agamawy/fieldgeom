@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 95"
-location: "L391"
+location: "L392"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:391](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:391)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:392](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:392)
 
 ```cpp
 // Builds the children of the parents [p0, p1). Cells that are done go into the tree, the others
@@ -98,7 +98,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
     }
     b.item[i] = s;
 ```
-*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:388-790](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:388)*
+*… 323 more lines: [include/fieldgeom/brep/brick_tree.h:389-791](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:389)*
 <!-- context:end -->
 
 ## Connections
@@ -117,7 +117,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[dot-uses_from()]] - `calls` [INFERRED]
 - [[dot-vote_stays()]] - `calls` [INFERRED]
 - [[dot-votes_from()]] - `calls` [INFERRED]
-- [[dot-write()_1]] - `calls` [INFERRED]
+- [[dot-write()_2]] - `calls` [INFERRED]
 - [[Level]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
@@ -126,10 +126,10 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[build_tree()]] - `calls` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[chunks()]] - `calls` [EXTRACTED]
-- [[foot()]] - `calls` [INFERRED]
 - [[held()]] - `calls` [INFERRED]
 - [[larger()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[owners()]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]

@@ -17,7 +17,7 @@ Where its members come from:
 - [[Broken]] - code - include/fieldgeom/feature/check.h
 - [[Changed]] - code - include/fieldgeom/feature/check.h
 - [[Coverage]] - code - include/fieldgeom/feature/check.h
-- [[Missing_3]] - code - include/fieldgeom/feature/check.h
+- [[Missing_4]] - code - include/fieldgeom/feature/check.h
 - [[NotChecked]] - code - include/fieldgeom/feature/check.h
 - [[Ok_3]] - code - include/fieldgeom/feature/check.h
 - [[State_1]] - code - include/fieldgeom/feature/check.h
@@ -28,9 +28,9 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_6]] - code - include/fieldgeom/feature/check.h
-- [[string_75]] - code
+- [[string_80]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_81]] - code
+- [[vector_86]] - code
 - [[what_1]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]

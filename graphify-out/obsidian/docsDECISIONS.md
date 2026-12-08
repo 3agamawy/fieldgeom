@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 3"
+community: "Community 36"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_36
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 274 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 281 lines
 
 Recent commits:
 
+- 2026-12-07 · `8a668d4e` · Docs: step 5, stage 3
+- 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `bd8d11b1` · Docs: the fingerprint, its four marks and what was measured
 - 2026-12-07 · `10285bdf` · docs: decisions of step 5, stage 2 (G15 to G20)
 - 2026-12-07 · `730775c0` · docs: a moved or turned part keeps its fingerprint (U30)
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
-- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
-- 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
-- and 15 earlier
+- and 17 earlier
 
 ### Full text
 
@@ -73,6 +73,7 @@ From brief version 2, section 10, unless another source is named.
 | U29 | **Force, wear and other cutting physics stay out for now and can be added later, 2026-12-07.** The brief's line stands. To keep it possible, scores are exchangeable parts of the search, and the cutting simulation keeps how much material the tool is in (`ARCHITECTURE.md`, "Engagement") |
 | U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. |
 | U31 | **The four marks for the fingerprint, agreed on 2026-12-07.** 1. The same part, moved or turned, gives the same one. 2. A change of 0.001 mm or more gives another one, and so does a mirrored part. 3. The equation gives the engine's distances within 0.001 mm. 4. A part with faces that are not evaluated is marked as incomplete. Report: `reports/FINGERPRINT.md` |
+| U32 | **A part that is designed here gives its field as one formula, straight from the design and without a STEP file, 2026-12-07.** The viewer shows it. STEP files, where the formula has to be worked out from the faces, come after |
 
 ##### Tooling
 
@@ -305,6 +306,12 @@ commercial licence.
 | G22 | **The code is a hash of all numbers on a grid of 0.00020123 mm** | Two features that move 0.001 mm against each other move one of them by 0.00028 mm along an axis, so the grid sees it. No round number, so that usual sizes do not lie between two steps | A new step means new codes: the 1 in `FG1` |
 | G23 | **A symmetric part has several frames that fit: all are tried, and what most of them see counts** | Which one comes first would depend on the order in the file | Cheap |
 | G24 | **Seams of closed faces, the order in the file and its unit do not count. How a shape is cut into faces does** | The first three are ways of writing. The last would need faces to be merged, which is work on the B-rep | Cheap |
+| G25 | **The formula uses min and max of simple distances, and the engine keeps its own distances** (`graph/fingerprint.h`) | The surface and the side are the same. Away from the surface the formula can give too little. The engine can too for a design, but less often, and it says where | Cheap |
+| G26 | **The code of a design is made from its pieces, not from the faces they give, and starts with `FG1-FIELD`** | Faces would need B-rep Booleans. So the same shape made another way, or saved as STEP, has another code | Another kind of code can be added beside it |
+| G27 | **Answers come from the GPU only where the caller allows an error (`EvalOptions::within_mm`). 0, the default, means the reference with every bit** | A caller that needs exact numbers cannot get others by accident. The surface allows a quarter of its tolerance, `fg probe --gpu` 0.001 mm | Cheap |
+| G28 | **Several solids are answered together only where the nearest face is certainly on the outside of them all. Near a contact and inside two solids the reference is asked** (`brep/brick_scene.h`) | Where solids touch, a point between them is nearly 0 from both and deep inside the two together | Cheap |
+| G29 | **What float32 cannot tell is asked again in float64, in a second run over those points** (`brep/brick_fine.h`) | In the same run it made every simulation a fifth slower (measured) | Cheap |
+| G30 | **The viewer's bricks stop at 500,000 cells, and a part that does not fit on the GPU goes to the processor, which is said** | The development computer has little memory to spare, and 2,000,000 cells were no faster (measured) | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -316,4 +323,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_3
+#graphify/document #graphify/EXTRACTED #community/Community_36

@@ -19,7 +19,5 @@ tags:
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
 - [[Memory]] - `references` [EXTRACTED]
-- [[Points]] - `references` [EXTRACTED]
-- [[Reader]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

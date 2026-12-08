@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 88"
-location: "L163"
+community: "Community 131"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_131
 ---
 
 # .Engine()
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:163)
+`fg::gpu::Engine::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:317)
 
-```cpp
-  explicit Engine(const EngineConfig& config) : config_(config) {}
+```text
+  explicit Engine(int device)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Engine_1]] - `method` [EXTRACTED]
-- [[EngineConfig]] - `references` [EXTRACTED]
+- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[Engine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_131

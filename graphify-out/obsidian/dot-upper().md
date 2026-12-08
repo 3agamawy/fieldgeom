@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 147"
-location: "L73"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:73)
+in [[surface.cpp]] · [src/mesh/surface.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:76)
 
 ```cpp
   // For every point an upper bound of its distance to the true surface. Where the engine
@@ -75,7 +75,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:73](vscode://file/C:/Users/3agamawy/
 - [[dot-ask()]] - `calls` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[span_8]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

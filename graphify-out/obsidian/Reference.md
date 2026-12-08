@@ -61,8 +61,8 @@ class Reference final : public Evaluator {
 
 ## Connections
 - [[dot-Reference()]] - `method` [EXTRACTED]
-- [[dot-eval()_2]] - `method` [EXTRACTED]
-- [[dot-range()_1]] - `method` [EXTRACTED]
+- [[dot-eval()_3]] - `method` [EXTRACTED]
+- [[dot-range()_2]] - `method` [EXTRACTED]
 - [[Evaluator]] - `inherits` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[program_]] - `defines` [EXTRACTED]

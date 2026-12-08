@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
-location: "L350"
+community: "Community 95"
+location: "L351"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_95
 ---
 
 # scan()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:350](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:350)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:351](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:351)
 
 ```cpp
 // Turns n counts into places, with the total in the last of n + 1, and returns the total.
@@ -53,7 +53,7 @@ u32 scan(Exec& run, u32* v, u32 n) {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[grow()_3]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [EXTRACTED]
+- [[sides()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "B-spline Forms"
-location: "L21"
+community: "Community 179"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_179
 ---
 
 # unit()
@@ -14,20 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:21)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:64)
 
 ```cpp
-double unit(std::mt19937_64& rng) {
-  // 53 random bits: the same sequence on every compiler, unlike the standard distributions.
-  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
+Vec3 unit(const Vec3& v) {
+  const double len = norm(v);
+  return len > 0.0 ? v / len : Vec3{};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
+- [[dot-edge()_3]] - `calls` [EXTRACTED]
+- [[dot-edge_entries()]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-link()_1]] - `calls` [EXTRACTED]
+- [[dot-normal_of()]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[bricks_build.cpp]] - `contains` [EXTRACTED]
+- [[chain_of()]] - `calls` [EXTRACTED]
+- [[corners_of()]] - `calls` [EXTRACTED]
+- [[grows_at()]] - `calls` [EXTRACTED]
+- [[left_of()]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_179

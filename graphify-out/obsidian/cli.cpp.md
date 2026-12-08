@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 82"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_110
 ---
 
 # cli.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 346 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 358 lines
 
 Recent commits:
 
+- 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
+- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
 - 2026-12-07 · `8a876e34` · fg fingerprint
 - 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
@@ -27,7 +29,7 @@ Recent commits:
 - 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (346 lines)
+> [!abstract]- Full source (358 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -58,18 +60,20 @@ Recent commits:
 >     "                    [--slices <n>]  cuts through the field per axis, 0 to 25 (default: 5)\n"
 >     "                    [--surface]     a shaded surface for STEP files too (slow: each takes\n"
 >     "                                    from seconds to minutes). Shape files always have one\n"
+>     "                    [--no-gpu]      draw the surface on the processor, not the GPU\n"
 >     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
 >     "  fg probe <file> --points <file>   the same at every point of a text file\n"
 >     "                  [--json]\n"
+>     "                  [--gpu]           on the GPU, within 0.001 mm: for many points\n"
 >     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
 >     "                                    which surfaces belong to none\n"
->     "  fg fingerprint <file>...          a code for every solid of a STEP file that stays the\n"
->     "                                    same when it is moved or turned, and changes with it\n"
+>     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
+>     "                                    or turned, and changes when the part does\n"
 >     "                 [--equation]       also the equation of its field\n"
 >     "                 [--check]          and whether both hold\n"
 >     "  fg version\n"
->     "view, probe and features take a STEP file or a shape file (the engine's own JSON); inspect\n"
->     "takes STEP. probe and features also take --set <name>=<value>: a parameter of a shape file\n"
+>     "All take a STEP file or a shape file (the engine's own JSON), but inspect takes only STEP.\n"
+>     "probe, features and fingerprint also take --set <name>=<value>: a parameter of a shape file\n"
 >     "gets a new value before the field is built (the file is not written).\n";
 >
 > std::string html_text(std::string_view s) {
@@ -168,6 +172,7 @@ Recent commits:
 >   std::string dir = "out/view";
 >   unsigned per_axis = 5;
 >   bool with_surface = false;
+>   bool gpu = true;
 >   for (std::size_t i = 1; i < args.size(); ++i) {
 >     if (args[i] == "--out" && i + 1 < args.size()) {
 >       dir = args[++i];
@@ -180,6 +185,8 @@ Recent commits:
 >       }
 >     } else if (args[i] == "--surface") {
 >       with_surface = true;
+>     } else if (args[i] == "--no-gpu") {
+>       gpu = false;
 >     } else if (!args[i].starts_with("--")) {
 >       files.push_back(args[i]);
 >     } else {
@@ -201,6 +208,7 @@ Recent commits:
 >   // The slices are many points: they are split over the processors. No result depends on it.
 >   api::EngineConfig config;
 >   config.threads = std::max(1U, std::thread::hardware_concurrency());
+>   config.gpu = gpu;
 >   const auto engine = api::Engine::create(config);
 >   std::vector<Viewed> rows;
 >   std::set<std::string> used_names;
@@ -247,12 +255,17 @@ Recent commits:
 >     std::unique_ptr<api::SurfaceJob> drawing;
 >     const mesh::Surface* surface = nullptr;
 >     std::string no_surface;
+>     std::string drawn_by;
 >     if (shape || with_surface) {
 >       drawing = engine->surface(scene);
 >       const api::JobState drawn = drawing->wait();
 >       if (drawn == api::JobState::Succeeded) {
 >         surface = &drawing->surface();
 >         no_surface = surface->note;
+>         // Which one drew it, and if the GPU was wanted and not used, why.
+>         const api::GpuUse& use = drawing->gpu();
+>         drawn_by = use.used ? " on the GPU" : " on the processor";
+>         if (!use.why.empty()) drawn_by += " (GPU: " + use.why + ")";
 >       } else {
 >         no_surface = drawn == api::JobState::Failed ? drawing->failure() : "cancelled";
 >       }
@@ -332,13 +345,14 @@ Recent commits:
 >     v.status = !has_shape ? "no solid" : v.note.empty() ? "loaded" : "partly";
 >     if (v.errors != 0 && code == 0) code = 2;
 >     if (!has_shape) code = 1;
->     out +=
->         file + ": " + v.status + " -> " + target.generic_string() + "  (" +
->         std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
->         std::to_string(slices.list.size()) + " slices, " +
->         (surface == nullptr ? "" : std::to_string(surface->triangles.size() / 3) + " triangles, ") +
->         std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
->         (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
+>     out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +
+>            std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
+>            std::to_string(slices.list.size()) + " slices, " +
+>            (surface == nullptr
+>                 ? ""
+>                 : std::to_string(surface->triangles.size() / 3) + " triangles" + drawn_by + ", ") +
+>            std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
+>            (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
 >     rows.push_back(v);
 >   }
 >   if (files.size() > 1) {
@@ -395,12 +409,12 @@ Recent commits:
 - [[map_5]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
-- [[set_6]] - `imports` [EXTRACTED]
+- [[run()]] - `contains` [EXTRACTED]
+- [[set_7]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
+- [[thread_3]] - `imports` [EXTRACTED]
 - [[version.h]] - `imports` [EXTRACTED]
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_110

@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FINGERPRINT_1|docs/reports/FINGERPRINT.md]]
+> [!quote] [[FINGERPRINT_3|docs/reports/FINGERPRINT.md]]
 > **The fingerprint of a part**
 >
 > Built 2026-12-07 (`DECISIONS.md`, U30, U31 and G21 to G24). Every solid of a STEP file gives two
@@ -68,21 +68,23 @@ tags:
 > | 0.000001 mm or finer | 380 of 380 |
 > | 0.00001 mm | 319 of 380 |
 >
-> **What it does not do**
+> **Parts designed here: one formula**
 >
-> - The same shape with its faces cut up in another way gets another code. Two CAD systems may do
->   that: not tried, for want of one part saved by two of them.
-> - Rounding can always put a number on the other side of a step. The table above is a measured
->   share, on small parts, and no promise.
-> - A change inside a face that has no equation is not seen. That is what `PART` in the code says.
+> A shape file is a field from the start, so nothing has to be worked out (U32). `fg fingerprint
+> part.shape.json --equation` prints it, and `fg view` shows it. A block with a hole:
 >
-> *… 3 more lines in the source.*
+> ```
+> f(x, y, z) =
+> ```
+>
+> *… 31 more lines in the source.*
 
 Open in VS Code: [docs/reports/FINGERPRINT.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FINGERPRINT.md:1)
 <!-- context:end -->
 
 ## Connections
-- [[FINGERPRINT_1]] - `contains` [EXTRACTED]
+- [[FINGERPRINT_3]] - `contains` [EXTRACTED]
+- [[Parts designed here one formula]] - `contains` [EXTRACTED]
 - [[The four marks]] - `contains` [EXTRACTED]
 - [[What it does not do]] - `contains` [EXTRACTED]
 

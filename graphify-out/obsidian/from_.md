@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 54"
-location: "L46"
+community: "Community 68"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_68
 ---
 
 # from_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:46)
+in [[engine.cpp]] · [src/api/engine.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:47)
 
 ```cpp
   double from_;
@@ -24,4 +24,4 @@ in [[engine.cpp]] · [src/api/engine.cpp:46](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Share]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_68

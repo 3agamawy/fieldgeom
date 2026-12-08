@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Community 182
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_3]] - code - include/fieldgeom/brep/kernel.h
-- [[point_3]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_4]] - code
-- [[where]] - code - include/fieldgeom/brep/kernel.h
+- [[dot-operator()()_6]] - code - include/fieldgeom/brep/brick_fine.h
+- [[Fine]] - code - include/fieldgeom/brep/brick_fine.h
+- [[FineVote]] - code - include/fieldgeom/brep/brick_fine.h
+- [[error_2]] - code - include/fieldgeom/brep/brick_fine.h
+- [[face_at]] - code - include/fieldgeom/brep/brick_fine.h
+- [[fine_4]] - code - include/fieldgeom/brep/brick_fine.h
+- [[mid]] - code - include/fieldgeom/brep/brick_fine.h
+- [[names]] - code - include/fieldgeom/brep/brick_fine.h
+- [[p_4]] - code - include/fieldgeom/brep/brick_fine.h
+- [[parts_3]] - code - include/fieldgeom/brep/brick_fine.h
+- [[uint32_t_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Brief, Phases and Plan]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[Nearest]] - degree 7, connects to 3 communities
+- [[Fine]] - degree 10, connects to 3 communities
+- [[FineVote]] - degree 6, connects to 2 communities
+- [[dot-operator()()_6]] - degree 5, connects to 2 communities

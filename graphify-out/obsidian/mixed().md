@@ -1,8 +1,8 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/core/own_frame.cpp"
 type: "code"
 community: "Community 41"
-location: "L287"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:287)
+in [[own_frame.cpp]] · [src/core/own_frame.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/own_frame.cpp:41)
 
 ```cpp
 std::uint64_t mixed(std::uint64_t h, std::uint64_t v) {
@@ -25,8 +25,9 @@ std::uint64_t mixed(std::uint64_t h, std::uint64_t v) {
 <!-- context:end -->
 
 ## Connections
-- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[own_frame()]] - `calls` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[own_frame.cpp]] - `contains` [EXTRACTED]
+- [[seen_from()]] - `calls` [INFERRED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 89"
+type: "code"
+community: "Community 54"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_54
 ---
 
 # mutex
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
-- [[engine.cpp]] - `imports` [EXTRACTED]
+- [[JobCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_54

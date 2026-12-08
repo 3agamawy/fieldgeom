@@ -17,6 +17,11 @@ tags:
 From [[fgview_page.html|apps/fg/view_page.html]] · [apps/fg/view_page.html:396-420](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_page.html:396)
 
 ```html
+  vec4 pa = view * vec4(a, 1.0);
+  vec4 pb = view * vec4(b, 1.0);
+  vec2 dir = (pb.xy - pa.xy) * half_size;
+  float len = length(dir);
+  vec2 normal = len > 1e-6 ? vec2(-dir.y, dir.x) / len : vec2(0.0, 1.0);
   vec2 lengthwise = len > 1e-6 ? dir / len : vec2(1.0, 0.0);
   vec4 p = mix(pa, pb, corner.x);
   p.xy += (normal * corner.y + lengthwise * (corner.x * 2.0 - 1.0)) * width * 0.5 / half_size;
@@ -37,11 +42,6 @@ uniform float dash;
 uniform vec4 force;
 uniform vec4 cut;
 out vec4 colour;
-void main() {
-  if (dot(cut.xyz, at) > cut.w) discard;
-  vec3 c = mod(run, 2.0 * dash) < dash ? col_a : col_b;
-  colour = vec4(mix(c, force.rgb, force.a), 1.0);
-}`;
 ```
 <!-- context:end -->
 

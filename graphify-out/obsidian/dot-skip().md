@@ -26,7 +26,7 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:179](vscode://file
 ## Connections
 - [[dot-done()]] - `calls` [EXTRACTED]
 - [[dot-read()]] - `calls` [EXTRACTED]
-- [[dot-take()_1]] - `calls` [EXTRACTED]
+- [[dot-take()_2]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_78

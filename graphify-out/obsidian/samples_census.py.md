@@ -117,7 +117,7 @@ The files are data: nothing in them is run, and their paths are passed as argume
 - [[Json]] - `imports` [EXTRACTED]
 - [[What the reader makes of a set of model files, added up for the P1 report and…]] - `rationale_for` [EXTRACTED]
 - [[collections]] - `imports` [EXTRACTED]
-- [[main()_4]] - `contains` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[subprocess]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]

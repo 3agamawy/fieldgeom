@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L224"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:224](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:224)
+in [[surface.cpp]] · [src/mesh/surface.cpp:228](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:228)
 
 ```cpp
 class Builder {
@@ -25,6 +25,13 @@ class Builder {
     const Vec3 size = program.bounds.hi - program.bounds.lo;
     longest_ = std::max({size.x, size.y, size.z});
     out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
+    field_.within(out_.tolerance / 4);
+    only_solids_ = std::none_of(program.tape.begin(), program.tape.end(), [](const auto& i) {
+      return i.op != compile::Op::Leaf && i.op != compile::Op::Min;
+    });
+    for (std::uint32_t e = 0; e < elements_.size(); ++e) {
+      only_solids_ = only_solids_ && elements_.blob(e);
+    }
     // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
     // that its planes do not fall into the planes of a symmetric part.
     const double side = 1.1 * longest_;
@@ -90,19 +97,12 @@ class Builder {
   }
 
   // Refines the given cells until none of them can hide anything: at most one smooth piece of
-  // surface in a cell, or two or three that meet at a clear angle.
-  void grow(std::vector<std::uint32_t> queue) {
-    while (!queue.empty() && !job_.cancelled()) {
-      std::vector<std::uint32_t> reached;
-      std::vector<char> enough;
-      std::vector<Vec3> centres;
-      for (const std::uint32_t c : queue) {
 ```
-*… 320 more lines: [src/mesh/surface.cpp:224-623](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:224)*
+*… 320 more lines: [src/mesh/surface.cpp:228-627](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:228)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `method` [EXTRACTED]
+- [[dot-Builder()_1]] - `method` [EXTRACTED]
 - [[dot-centre()]] - `method` [EXTRACTED]
 - [[dot-check_triangles()]] - `method` [EXTRACTED]
 - [[dot-find_crossings()]] - `method` [EXTRACTED]
@@ -116,14 +116,14 @@ class Builder {
 - [[dot-size_of()]] - `method` [EXTRACTED]
 - [[dot-split()]] - `method` [EXTRACTED]
 - [[dot-step()]] - `method` [EXTRACTED]
-- [[dot-write()]] - `method` [EXTRACTED]
+- [[dot-write()_1]] - `method` [EXTRACTED]
 - [[Cell_1]] - `references` [EXTRACTED]
 - [[Crossing_1]] - `references` [EXTRACTED]
 - [[Elements]] - `references` [EXTRACTED]
 - [[Field]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[Triangle_1]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -136,16 +136,17 @@ class Builder {
 - [[field_]] - `defines` [EXTRACTED]
 - [[longest_]] - `defines` [EXTRACTED]
 - [[near_]] - `defines` [EXTRACTED]
+- [[only_solids_]] - `defines` [EXTRACTED]
 - [[options__1]] - `defines` [EXTRACTED]
 - [[origin_]] - `defines` [EXTRACTED]
 - [[out__1]] - `defines` [EXTRACTED]
 - [[sheets_]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 - [[triangles_]] - `defines` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 - [[unit_]] - `defines` [EXTRACTED]
 - [[units_]] - `defines` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

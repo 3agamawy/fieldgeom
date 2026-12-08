@@ -35,12 +35,12 @@ Where its members come from:
 - [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
 - [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces_4]] - code - include/fieldgeom/brep/check.h
+- [[pieces_5]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_7]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_43]] - code
+- [[solids_9]] - code - include/fieldgeom/brep/check.h
+- [[uint32_t_47]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_68]] - code
+- [[vector_70]] - code
 - [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -55,7 +55,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes

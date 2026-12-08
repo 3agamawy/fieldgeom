@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 28"
-location: "L406"
+location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::ready` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:406](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:406)
+`fg::gpu::Engine::ready` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:544](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:544)
 
 ```text
   bool ready() {
-    cudaDeviceProp device{};
-    run_.check(cudaGetDeviceProperties(&device, device_));
-    name_ = device.name;
-    points_.resize(kBatch);
-    answers_.resize(kBatch);
-    return run_.ok();
+    alone_ = true;
+    return ready({brep::brick::placed(view_)});
   }
 ```
 <!-- context:end -->
@@ -33,6 +29,11 @@ tags:
 - [[dot-load()_1]] - `calls` [EXTRACTED]
 - [[dot-make()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
+- [[dot-put()_3]] - `calls` [INFERRED]
+- [[dot-ready()]] - `calls` [EXTRACTED]
+- [[dot-stand()]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

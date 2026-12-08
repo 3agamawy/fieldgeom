@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.cpp"
 type: "code"
 community: "Community 76"
-location: "L36"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.cpp]] · [apps/fg/view.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:36)
+in [[view.cpp]] · [apps/fg/view.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.cpp:37)
 
 ```cpp
 void matrix(JsonWriter& j, const Transform& t) {

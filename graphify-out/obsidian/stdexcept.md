@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 110"
+community: "Community 82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_82
 ---
 
 # stdexcept
@@ -22,4 +22,4 @@ tags:
 - [[bench_harness_test.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_110
+#graphify/concept #graphify/EXTRACTED #community/Community_82
