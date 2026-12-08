@@ -9,7 +9,8 @@
 // The balls are the body: a ball-nosed tip is exact, a cylinder is only as good as its cover.
 //
 // What the body is held against can be several solids, each in its place, such as a part and the
-// fixture that holds it (brick_scene.h).
+// fixture that holds it (brick_scene.h). It can also be a design by its formula (prim/formula.h),
+// beside them: every pose says which one, so many versions of a design are tried in one call.
 #pragma once
 
 #include <cstddef>
@@ -21,6 +22,13 @@
 #include "fieldgeom/brep/brick_kernel.h"
 #include "fieldgeom/brep/brick_scene.h"
 #include "fieldgeom/brep/bricks.h"
+#include "fieldgeom/prim/formula.h"
+
+#ifdef __CUDACC__
+#define FG_HD_MEMBER __host__ __device__
+#else
+#define FG_HD_MEMBER
+#endif
 
 namespace fg::brep {
 
@@ -35,7 +43,7 @@ struct Pose {
   double x, y, z;  // where the origin of the body is
   float turn[4];   // how it is turned: a quaternion w x y z of any length but zero
   std::uint32_t run;
-  std::uint32_t unused;
+  std::uint32_t design;  // which one of the designs. Without designs it means nothing
 };
 
 inline constexpr std::uint32_t kNoPose = 0xFFFFFFFFU;
@@ -51,7 +59,7 @@ struct Score {
   std::uint32_t pose = kNoPose;  // where it is: which pose, which ball, which face
   std::uint32_t ball = 0;
   std::uint32_t face = 0;
-  std::uint32_t solid = 0;                // and of which solid
+  std::uint32_t solid = 0;                // and of which solid. Their count: of the design
   float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
   std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
   std::uint32_t unsure = 0;               // poses that may be, which nobody can tell
@@ -156,9 +164,94 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
   }
 }
 
-// `reach`: reach_of(body).
+// The same for a design. Score::face is then 32 * step + face of its formula.
+struct DesignScorer {
+  const prim::formula::View& design;
+  std::uint32_t number;
+  const Ball* body;
+  const double* place;
+  const double* turn;
+  PoseScore& o;
+
+  FG_HD_MEMBER prim::formula::Point centre(std::uint32_t i) const {
+    const double b[3] = {static_cast<double>(body[i].x), static_cast<double>(body[i].y),
+                         static_cast<double>(body[i].z)};
+    return prim::formula::point(design,
+                                place[0] + (turn[0] * b[0] + turn[1] * b[1] + turn[2] * b[2]),
+                                place[1] + (turn[3] * b[0] + turn[4] * b[1] + turn[5] * b[2]),
+                                place[2] + (turn[6] * b[0] + turn[7] * b[1] + turn[8] * b[2]));
+  }
+  // No less than this is the clearance of a ball of which run() says `s`.
+  FG_HD_MEMBER float least(const prim::formula::Slot& s, float radius) const {
+    const float lo = prim::formula::at_least(s);
+    return lo > -kFar ? (lo - radius) - 4.8e-7F * (size(lo) + radius) : -kFar;
+  }
+  // Everything that can be said about ball i.
+  FG_HD_MEMBER void ask(std::uint32_t i) const {
+    namespace f = prim::formula;
+    const f::Point p = centre(i);
+    const f::Answer a = f::evaluate(design, p);
+    const float radius = body[i].radius;
+    const bool exact = a.state == f::kExact;
+    if (a.hi < kFar) {
+      const float at = exact ? 0.5F * (a.hi + a.lo) : a.hi;
+      const float clearance = (at - radius) + 0.0F;
+      if (clearance < o.known.clearance) {
+        o.known.clearance = clearance;
+        o.known.bound = (exact ? 0.5F * (a.hi - a.lo) : 0.0F) + 4.8e-7F * (size(at) + radius);
+        o.known.ball = i;
+        o.known.face = 32U * a.step + a.face;
+        o.known.gx = a.gx;
+        o.known.gy = a.gy;
+        o.known.gz = a.gz;
+        o.known.solid = number;
+      }
+    }
+    float& into = exact ? o.known.at_least : o.vague;
+    into = smaller(into, a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar);
+  }
+};
+// A quick look at all balls first, and then everything about those that can be the nearest. The
+// GPU does many poses in step: they would wait for each other if every ball were done at once.
+FG_HD void score_design(const DesignScorer& s, std::uint32_t balls) {
+  constexpr std::uint32_t kSome = 32;
+  s.ask(0);
+  for (std::uint32_t from = 0; from < balls; from += kSome) {
+    float least[kSome];
+    float room = -kFar;
+    V3 from_ball{0.0F, 0.0F, 0.0F};
+    const std::uint32_t count = balls - from < kSome ? balls - from : kSome;
+    for (std::uint32_t k = 0; k < count; ++k) {
+      const Ball& ball = s.body[from + k];
+      const V3 centre{ball.x, ball.y, ball.z};
+      least[k] = kFar;
+      if (from + k == 0 ||
+          room - 1.00001F * (norm(centre - from_ball) + ball.radius) > s.o.known.clearance) {
+        continue;
+      }
+      const prim::formula::Slot slot = prim::formula::run(s.design, s.centre(from + k));
+      from_ball = centre;
+      room = prim::formula::at_least(slot);
+      least[k] = s.least(slot, ball.radius);
+    }
+    while (true) {
+      std::uint32_t next = 0;
+      for (std::uint32_t k = 1; k < count; ++k) {
+        next = least[k] < least[next] ? k : next;
+      }
+      if (least[next] >= kFar || least[next] > s.o.known.clearance) {
+        break;
+      }
+      s.ask(from + next);
+      least[next] = kFar;
+    }
+  }
+}
+
+// `reach`: reach_of(body). `designs` can be null.
 template <bool kFine>
-FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball* body,
+FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
+                           const prim::formula::View* designs, const Ball* body,
                            std::uint32_t balls, float reach, const Pose& pose) {
   const double w = static_cast<double>(pose.turn[0]);
   const double x = static_cast<double>(pose.turn[1]);
@@ -191,6 +284,11 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball
     }
     score_solid<kFine>(solid, i, body, balls, place, turned, o);
   }
+  if (designs != nullptr) {
+    const prim::formula::View design = designs[pose.design];
+    const double place[3] = {pose.x, pose.y, pose.z};
+    score_design(DesignScorer{design, count, body, place, turn, o}, balls);
+  }
   o.known.at_least = smaller(o.known.at_least, o.vague);
   return o;
 }
@@ -213,10 +311,11 @@ FG_HD void merge(Score& a, const Score& b) {
 // says that there is room on it.
 FG_HD bool is_open(const PoseScore& o) { return o.open < o.known.clearance; }
 // First without the second look, and then with it where that left the pose open.
-inline PoseScore full_score(const Placed* solids, std::uint32_t count, const Ball* body,
+inline PoseScore full_score(const Placed* solids, std::uint32_t count,
+                            const prim::formula::View* designs, const Ball* body,
                             std::uint32_t balls, float reach, const Pose& pose) {
-  const PoseScore o = score_pose<false>(solids, count, body, balls, reach, pose);
-  return is_open(o) ? score_pose<true>(solids, count, body, balls, reach, pose) : o;
+  const PoseScore o = score_pose<false>(solids, count, designs, body, balls, reach, pose);
+  return is_open(o) ? score_pose<true>(solids, count, designs, body, balls, reach, pose) : o;
 }
 FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bool listed) {
   Score s = o.known;
@@ -232,16 +331,19 @@ FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bo
 
 // Puts every pose into runs[pose.run], on the processor. What only the reference can answer goes on
 // the list `open`. Every pose must be finite and name a run (check_poses).
+// The same poses may name designs (Pose::design) when there are any.
 void score(std::span<const brick::Placed> solids, std::span<const brick::Ball> body,
            std::span<const brick::Pose> poses, float tolerance, std::span<brick::Score> runs,
-           std::vector<brick::Open>& open, unsigned threads);
+           std::vector<brick::Open>& open, unsigned threads,
+           std::span<const prim::formula::View> designs = {});
 void score(const Bricks& bricks, std::span<const brick::Ball> body,
            std::span<const brick::Pose> poses, float tolerance, std::span<brick::Score> runs,
            std::vector<brick::Open>& open, unsigned threads);
 
 // Empty when the poses and the body can be scored. Else it says what is wrong.
+// `designs`: how many there are.
 std::string check_poses(std::span<const brick::Ball> body, std::span<const brick::Pose> poses,
-                        std::size_t runs);
+                        std::size_t runs, std::size_t designs = 0);
 
 // A solid in its place, for the reference: `at` is its own frame in the world.
 struct Stand {

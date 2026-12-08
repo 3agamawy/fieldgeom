@@ -21,8 +21,11 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
   };
   const Clock::time_point start = Clock::now();
   report = {};
-  why =
-      engines.empty() ? "no graphics card was given" : brep::check_poses(body, poses, runs.size());
+  why = engines.empty() ? "no graphics card was given"
+                        : brep::check_poses(body, poses, runs.size(), engines[0]->designs());
+  for (const BrickEngine* e : engines) {
+    if (e->designs() != engines[0]->designs()) why = "the cards do not hold the same designs";
+  }
   if (!why.empty()) {
     return false;
   }

@@ -12,6 +12,10 @@ std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, doub
   why = "built without the CUDA toolkit";
   return nullptr;
 }
+std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int) {
+  why = "built without the CUDA toolkit";
+  return nullptr;
+}
 std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<BrickEngine>>,
                                                std::span<const Place>, std::string& why) {
   why = "built without the CUDA toolkit";

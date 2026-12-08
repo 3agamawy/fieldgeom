@@ -91,9 +91,10 @@ are confirmed with you before it starts, and each ends with a stop to show the r
     fail at all 5,000 points when the old mistake (G31) is put back
 - [ ] 2. Small changes, with a fixture: only what changed is prepared again. With it, simulations
   that an AI can call, with an engine that stays loaded (B15)
-  - [ ] First, agreed on 2026-12-07: the raw formula of a design runs on the GPU and answers what it
-    is certain of. The table is only made where exact distances are needed and the formula is not
-    certain. Measured against the table before it is relied on
+  - [x] First, agreed on 2026-12-07: the raw formula of a design runs on the GPU and answers what it
+    is certain of. Measured against the table: ready in under 1 ms, 0 wrong (`reports/FORMULA.md`)
+  - [ ] The engine asks the formula first. The table is only made where exact distances are needed
+    and the formula is not certain
   - [ ] Look at this with it: where surfaces that touch leave a doubt, give up only the area around
     that spot and keep the rest of the table, instead of refusing all of it
 - [ ] 3. Freeform faces

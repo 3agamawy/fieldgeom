@@ -83,7 +83,8 @@ Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose&
 
 }  // namespace
 
-std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs) {
+std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs,
+                        std::size_t designs) {
   if (body.empty()) {
     return "the body has no balls";
   }
@@ -104,6 +105,9 @@ std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses,
       return "pose " + std::to_string(i) +
              (p.run >= runs ? " names a run that is not there" : " is not a place and a turn");
     }
+    if (designs != 0 && p.design >= designs) {
+      return "pose " + std::to_string(i) + " names a design that is not there";
+    }
   }
   return {};
 }
@@ -116,7 +120,8 @@ void score(const Bricks& bricks, std::span<const Ball> body, std::span<const Pos
 
 void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
            std::span<const Pose> poses, float tolerance, std::span<Score> runs,
-           std::vector<Open>& open, unsigned threads) {
+           std::vector<Open>& open, unsigned threads,
+           std::span<const prim::formula::View> designs) {
   const auto count = static_cast<std::uint32_t>(solids.size());
   const auto balls = static_cast<std::uint32_t>(body.size());
   const float reach = brick::reach_of(body);
@@ -134,7 +139,8 @@ void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
       for (std::size_t i = at; i < std::min(poses.size(), at + kShare); ++i) {
         const auto index = static_cast<std::uint32_t>(i);
         const brick::PoseScore o =
-            full_score(solids.data(), count, body.data(), balls, reach, poses[i]);
+            full_score(solids.data(), count, designs.empty() ? nullptr : designs.data(),
+                       body.data(), balls, reach, poses[i]);
         const bool listed = is_open(o);
         const Score s = add_pose(o, index, tolerance, listed);
         if (listed) {

@@ -16,6 +16,7 @@
 #include "fieldgeom/brep/bricks.h"
 #include "fieldgeom/core/ivec.h"
 #include "fieldgeom/core/vec.h"
+#include "fieldgeom/prim/formula.h"
 
 namespace fg::gpu {
 
@@ -50,6 +51,8 @@ class BrickEngine {
   // Score::solid are then numbers of places.
   static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
                                            std::span<const Place> places, std::string& why);
+  // No solids: for designs alone.
+  static std::unique_ptr<BrickEngine> empty(std::string& why, int device = 0);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
@@ -60,6 +63,15 @@ class BrickEngine {
                      std::span<const brep::brick::Pose> poses, float tolerance,
                      const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
+  // Designs by their formulas, in place of those before. They are only copied, so thousands of
+  // versions take milliseconds. From then on score() holds every pose against its Pose::design too,
+  // beside the solids, which stay as they are.
+  virtual bool designs(std::span<const prim::formula::View> designs, std::string& why) = 0;
+  virtual std::size_t designs() const = 0;
+  // As prim::formula::evaluate, for one of the designs.
+  virtual bool evaluate(std::uint32_t design, std::span<const Vec3> points,
+                        std::span<prim::formula::Answer> out, BrickTimes& times,
+                        std::string& why) = 0;
   // The bricks, back from the card. Bricks::set is left alone. Not for joined solids.
   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
@@ -74,6 +86,7 @@ struct ScoreReport {
 // Scores all poses on all engines at once: one for each card, each with the bricks of the same
 // solid or solids. A card that is done takes the next poses, so a faster one does more. The scores
 // do not depend on how many there are. `solids` are the solids themselves, for what is left over.
+// Every engine must hold the same designs, or none.
 bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
            float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,

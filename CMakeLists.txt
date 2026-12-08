@@ -43,6 +43,7 @@ add_library(
   src/brep/bricks_build.cpp
   src/brep/bricks_score.cpp
   src/compile/compile.cpp
+  src/compile/formula.cpp
   src/eval/reference.cpp
   src/query/query.cpp
   src/feature/check.cpp

@@ -665,7 +665,7 @@ TEST(Bricks, OpenPosesAreSettledByTheReference) {
         open.push_back({i, -brick::kFar, 0, i % 2 == 0 ? 1U : 0U});
         some[m.poses[i].run].unsure += i % 2 == 0 ? 1 : 0;
       } else {
-        merge(some[m.poses[i].run], add_pose(full_score(&alone, 1, m.body.data(),
+        merge(some[m.poses[i].run], add_pose(full_score(&alone, 1, nullptr, m.body.data(),
                                                         static_cast<std::uint32_t>(m.body.size()),
                                                         brick::reach_of(m.body), m.poses[i]),
                                              i, kTolerance, false));
@@ -691,6 +691,10 @@ TEST(Bricks, PosesThatMeanNothingAreRefused) {
   EXPECT_EQ(fg::brep::check_poses(body, poses, 1), "");
   EXPECT_NE(fg::brep::check_poses({}, poses, 1), "");
   EXPECT_NE(fg::brep::check_poses(body, poses, 0), "");
+  poses[0].design = 2;
+  EXPECT_EQ(fg::brep::check_poses(body, poses, 1), "");
+  EXPECT_EQ(fg::brep::check_poses(body, poses, 1, 3), "");
+  EXPECT_NE(fg::brep::check_poses(body, poses, 1, 2), "");
   poses[0].turn[0] = 0.0F;
   EXPECT_NE(fg::brep::check_poses(body, poses, 1), "");
   poses[0].turn[0] = 1.0F;

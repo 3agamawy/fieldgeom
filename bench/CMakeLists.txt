@@ -23,6 +23,11 @@ add_executable(fg_engine_race engine_race.cpp)
 target_link_libraries(fg_engine_race PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_engine_race)
 
+# Designs on the graphics card by their formulas alone, next to their tables and bricks.
+add_executable(fg_design_speed design_speed.cpp)
+target_link_libraries(fg_design_speed PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_design_speed)
+
 # The harness itself is tested: with a filter that matches nothing it must still write a valid
 # document with an empty result list.
 add_test(
