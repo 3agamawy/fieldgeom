@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 75"
-location: "L157"
+community: "Community 78"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_78
 ---
 
 # TEST()
@@ -14,49 +14,44 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Assembly.EachSolidIsStoredOnceAndPlacedByItsOccurrences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157): ----------------------------------------------------------------------------- structure Three solids, nine placements: the file's parts are stored once and placed by Transform nodes, and the leaves of the program are the placed parts of the importer's own walk.
-- [`Assembly.ClearPointsAreCertifiedAndContactsAreBoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:194): ------------------------------------------------------------------- criteria 12 and 18 Where the nearest part's closest point is clear of the other parts the result is certified, equals the smallest part distance and names the right occurrence. Where that point lies on or in another part the result is bound-only. No result of any status says more than is true.
-- [`Scene.APartAloneIsItsSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:271): --------------------------------------------------------------------------- one part A file with one part and no assembly: the field is the solid itself, placed by nothing.
-- [`Scene.WhatASolidCannotAnswerIsInTheDiagnostics`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:310): ----------------------------------------------------------------- what cannot be answered The scene is built whatever the solids are like, and says what they cannot answer.
-- [`Scene.AnImportWithoutASolidHasNoProgram`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:333): An import without a solid has no field, and the scene says so.
-- [`Scene.AnAssemblyThatExpandsBeyondTheLimitIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:365): A file can place far more solids than it has lines. The solid is stored once whatever the number of placements, and beyond the limit no field is built and the scene says so.
-- [`Scene.AnAssemblyThatBreaksItsPromisesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:388): Importers promise an assembly without cycles and with every part in a component. A scene does not rely on it: what it cannot follow it leaves out, and it says so.
-- [`Scene.TheCycleFileGivesTheAssemblyWithoutTheCycle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:421): The file with a component that uses itself: the reader reports the cycle and leaves the use out, and the field is the rest of the assembly.
-- [`Scene.ACancelledJobBuildsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:431): A cancelled job publishes nothing.
-- [`Scene.BuildingTwiceGivesTheSameField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:440): The same file gives the same graph, the same program and the same answers every time.
+- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
+- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
+- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
+- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
+- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
+- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
+- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
+- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
+- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:372): Mark 4.
+- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:389): A damaged text is refused or gives some other solid. It never does anything worse.
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_5]] - `calls` [INFERRED]
-- [[ACancelledJobBuildsNothing]] - `references` [EXTRACTED]
-- [[APartAloneIsItsSolid]] - `references` [EXTRACTED]
-- [[AnAssemblyThatBreaksItsPromisesIsReported]] - `references` [EXTRACTED]
-- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - `references` [EXTRACTED]
-- [[AnImportWithoutASolidHasNoProgram]] - `references` [EXTRACTED]
-- [[Assembly]] - `references` [EXTRACTED]
-- [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
-- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
-- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
-- [[Scene_17]] - `references` [EXTRACTED]
-- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
-- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
-- [[assembly_points()]] - `calls` [EXTRACTED]
-- [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[face_cloud()]] - `calls` [INFERRED]
+- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
+- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
+- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
+- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
+- [[Fingerprint]] - `references` [EXTRACTED]
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
+- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[any_place()_2]] - `calls` [EXTRACTED]
+- [[code_of()_1]] - `calls` [EXTRACTED]
+- [[cut()]] - `calls` [INFERRED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[names()]] - `calls` [EXTRACTED]
-- [[reference()]] - `calls` [EXTRACTED]
-- [[scene_of()]] - `calls` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[to_string()_3]] - `calls` [INFERRED]
-- [[tower()]] - `calls` [EXTRACTED]
-- [[truth()]] - `calls` [EXTRACTED]
-- [[twin_of()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[mirrored()]] - `calls` [EXTRACTED]
+- [[model_of()]] - `calls` [EXTRACTED]
+- [[read_equation()]] - `calls` [INFERRED]
+- [[stretched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_78

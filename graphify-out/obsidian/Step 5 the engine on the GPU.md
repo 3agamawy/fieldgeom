@@ -76,12 +76,13 @@ tags:
 > are the same bits in every run, with one engine and with two that share the work. In the tests 760
 > motions are held against the reference asked about every ball, and every true clearance is inside
 >
-> *… 85 more lines in the source.*
+> *… 154 more lines in the source.*
 
 Open in VS Code: [docs/reports/STEP5.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:1)
 <!-- context:end -->
 
 ## Connections
+- [[Review of all three stages]] - `contains` [EXTRACTED]
 - [[STEP5]] - `contains` [EXTRACTED]
 - [[Stage 1 preparing a part]] - `contains` [EXTRACTED]
 - [[Stage 2 simulations on the GPU]] - `contains` [EXTRACTED]

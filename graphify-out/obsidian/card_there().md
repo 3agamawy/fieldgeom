@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 152"
+community: "Community 104"
 location: "L589"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_104
 ---
 
 # card_there()
@@ -33,6 +33,6 @@ static bool card_there(int device, std::string& why) {
 - [[BrickEnginecreate()]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[devices()]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_104

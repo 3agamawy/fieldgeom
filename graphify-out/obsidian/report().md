@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 48"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_48
 ---
 
 # report()
@@ -28,9 +28,9 @@ void report(const std::string& name, const Bricks& b, const Tally& t) {
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_16]] - `calls` [EXTRACTED]
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_48

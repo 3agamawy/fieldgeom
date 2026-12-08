@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 114"
-location: "L82"
+community: "Community 147"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_147
 ---
 
 # .batch()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Evaluator::batch` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:82)
+`fg::eval::Evaluator::batch` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:83)
 
 ```cpp
   // How many points to ask for at once, so that a caller can look up in between.
@@ -24,6 +24,6 @@ tags:
 
 ## Connections
 - [[Evaluator]] - `method` [EXTRACTED]
-- [[size_t_3]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_147

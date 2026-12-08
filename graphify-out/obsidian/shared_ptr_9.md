@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 152"
+community: "B-rep Topology Types"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/B-rep_Topology_Types
 ---
 
 # shared_ptr
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-stand()]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()_1]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
+- [[Loaded_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

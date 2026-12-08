@@ -489,7 +489,7 @@ Recent commits:
 - [[parameter_of()_1]] - `contains` [EXTRACTED]
 - [[point_at()_3]] - `contains` [EXTRACTED]
 - [[point_on()]] - `contains` [EXTRACTED]
-- [[reach_of()]] - `contains` [EXTRACTED]
+- [[reach_of()_1]] - `contains` [EXTRACTED]
 - [[spline_polyline()]] - `contains` [EXTRACTED]
 - [[steps_along()]] - `contains` [EXTRACTED]
 - [[stretch()]] - `contains` [EXTRACTED]

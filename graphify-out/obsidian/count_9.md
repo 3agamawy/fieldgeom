@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 25"
-location: "L69"
+community: "Community 196"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_196
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:69)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:144)
 
 ```cpp
-  std::uint32_t count = 0;
+  u32 split, words, count, side;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_1]] - `defines` [EXTRACTED]
+- [[Fate]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_196

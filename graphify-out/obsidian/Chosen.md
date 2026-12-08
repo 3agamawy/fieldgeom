@@ -53,9 +53,9 @@ struct Chosen {
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[before]] - `defines` [EXTRACTED]
-- [[card_1]] - `defines` [EXTRACTED]
+- [[card]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[evaluator_1]] - `defines` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

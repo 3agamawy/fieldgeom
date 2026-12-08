@@ -38,11 +38,11 @@ struct GpuKeeper {
 - [[Program]] - `references` [EXTRACTED]
 - [[evaluator_]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
-- [[mutex_1]] - `references` [EXTRACTED]
+- [[mutex]] - `references` [EXTRACTED]
 - [[mutex_]] - `defines` [EXTRACTED]
 - [[program__1]] - `defines` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 - [[why_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

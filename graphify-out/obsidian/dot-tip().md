@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 157"
 location: "L558"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_157
 ---
 
 # .tip()
@@ -41,4 +41,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:558](vscode://file/C:/User
 - [[PFace]] - `references` [EXTRACTED]
 - [[box_distance()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_157

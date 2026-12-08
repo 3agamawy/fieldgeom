@@ -55,10 +55,10 @@ inline double plain_field(const Graph& g, NodeId id, Vec3 p, double scale = 1.0)
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [INFERRED]
 - [[TEST()_13]] - `calls` [INFERRED]
-- [[TEST()_14]] - `calls` [INFERRED]
-- [[TEST()_25]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[ask_refused()]] - `calls` [INFERRED]
 - [[changes_sign_near()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 20"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_20
 ---
 
 # is_primitive()
@@ -27,4 +27,4 @@ bool is_primitive(compile::LeafKind k) { return static_cast<int>(k) < prim::kSha
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_20

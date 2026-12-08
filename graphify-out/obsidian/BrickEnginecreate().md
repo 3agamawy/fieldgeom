@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 152"
+community: "Community 131"
 location: "L598"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_131
 ---
 
 # BrickEngine::create()
@@ -37,7 +37,7 @@ std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std
 - [[Bricks]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[unique_ptr_5]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_131

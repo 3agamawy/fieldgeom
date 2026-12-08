@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 114"
+community: "Community 121"
 location: "L819"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_121
 ---
 
 # extract()
@@ -38,7 +38,7 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
 - [[Program]] - `references` [EXTRACTED]
 - [[Surface_3]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_121

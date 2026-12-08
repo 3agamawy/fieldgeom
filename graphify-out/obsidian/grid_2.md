@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 184"
+community: "Community 48"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_48
 ---
 
 # grid
@@ -24,4 +24,4 @@ in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:50](vscode://file/C:/Users/3
 ## Connections
 - [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_48

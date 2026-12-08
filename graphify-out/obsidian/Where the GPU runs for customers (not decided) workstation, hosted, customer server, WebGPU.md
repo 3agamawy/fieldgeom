@@ -15,13 +15,9 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
-> - npm packages bring dependencies of their own. P4 starts by producing a licence report of the
->   whole tree. Any copyleft or unidentified licence in it stops that adoption until you decide.
-> - Considered and set aside: Mongoose, an embedded web server, is licensed under GPL version 2 or a
->   commercial licence, so it is excluded. Alternatives that remain open: Boost.Beast (BSL-1.0),
->   uWebSockets (Apache-2.0), Drogon (MIT) and Crow (BSD-3-Clause) for the server; Babylon.js
->   (Apache-2.0) for rendering; Svelte (MIT) for components; FastAPI (MIT) if the service were
->   written in Python.
+> Already decided for the engine: GoogleTest (BSD-3-Clause, tests only), nanobind (BSD-3-Clause),
+> pytest (MIT), NumPy (BSD-style licence text; GitHub does not classify the file because it also
+> lists bundled components).
 
 Open in VS Code: [docs/ARCHITECTURE.md:1300](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1300)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/fingerprint.h"
 type: "code"
-community: "Community 110"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_40
 ---
 
 # graph/fingerprint.h
@@ -88,4 +88,4 @@ Opening comment:
 - [[string_87]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_40

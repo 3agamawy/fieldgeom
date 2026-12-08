@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 242"
 location: "L25"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_154
+  - community/Community_242
 ---
 
 # make_frame()
@@ -43,12 +43,12 @@ bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
 - [[Readerframe()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_place()]] - `calls` [INFERRED]
-- [[any_place()_1]] - `calls` [INFERRED]
 - [[any_place()_2]] - `calls` [INFERRED]
-- [[cross()_1]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [INFERRED]
+- [[any_place()_1]] - `calls` [INFERRED]
+- [[cross()_2]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[is_finite()]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_154
+#graphify/code #graphify/INFERRED #community/Community_242

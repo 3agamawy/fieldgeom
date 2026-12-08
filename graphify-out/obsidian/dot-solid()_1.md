@@ -57,6 +57,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:939](vscode://file/C:/
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
-- [[Solid_11]] - `references` [EXTRACTED]
+- [[Solid_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

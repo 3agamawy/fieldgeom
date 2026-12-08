@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 365 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 386 lines
 
 Recent commits:
 
+- 2026-12-07 · `6f082e73` · Docs: review of step 5, all three stages
 - 2026-12-07 · `0f976e24` · Docs: what a fixture that may change asks of the engine (B14)
 - 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
 - 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
-- 2026-12-05 · `6660b26d` · docs: A8, what is not evaluated yet besides B-splines, measured on the public files
-- and 11 earlier
+- and 12 earlier
 
 ### Full text
 
@@ -282,6 +282,9 @@ already fits: a setup names its fixture as a node of the field graph, like a par
 names the faces it cuts (`ARCHITECTURE.md`, section 12.4). What the engine has to keep to, so that
 nothing is redone later:
 
+- A fixture that the engine makes is a design: fields from the start, with named sizes, and never a
+  STEP solid. That is more exact, and cheaper to prepare and to change (your word of 2026-12-07:
+  this is an engine that makes fields). STEP is only for a fixture that you hand over as a file.
 - Every solid is prepared on its own and placed separately: part, fixture, each clamp. That is so
   for STEP solids since step 5, stage 3. Parts designed here have to go on the GPU the same way
   (B12), so that a designed fixture and a STEP part run together.
@@ -301,6 +304,24 @@ the faces the setup cuts. A small gap: the fixture stays. A large one: change it
 change first, by what the user puts first. Whether a fixture holds the part (vibration, stability)
 cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
 user: judged by clearance alone, less fixture always looks better.
+
+**B15. Simulations that an AI can call. Proposed in the review of step 5 on 2026-12-07, not agreed.
+Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
+speed check only. It is not in the engine's interface, not in `fg`, and there is no Python module
+yet. Every `fg` command also starts from nothing: 100,000 points take 0.6 to 1.2 s as a command.
+Of that, 0.2 to 0.6 s is starting the GPU and preparing the part, and 0.4 to 0.7 s is text read
+and written, while the GPU answers 60 to 170 million points a second once a part is prepared
+(`reports/STEP5.md`). What it asks for: a job in the interface (poses in, scores out, with progress
+and cancel), a command for it, and an engine that stays loaded between calls and is asked without
+text in between. The measure of "small changes, with a fixture" (simulations a second over many
+versions of a design) needs the same way in.
+
+**B16. An engine without a GPU. Proposed in the same review, not agreed. No date.** The bricks run
+on the processor with the same bits as on the GPU: 17 to 28 million points a second on three public
+parts, where the reference gives 0.07 to 0.15 on the same processors (`reports/STEP5.md`, "Where the time goes"). But an
+engine without a GPU, or with `--no-gpu`, asks the reference about every point. The brief wants the
+engine not to depend on where the GPU runs (C1). An evaluator on the bricks of the processor would
+close that.
 
 ##### C. Product questions that do not block Phase 1
 

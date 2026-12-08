@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 72"
+community: "Community 55"
 location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_55
 ---
 
 # extent_of()
@@ -50,16 +50,16 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 
 ## Connections
 - [[Extent]] - `references` [EXTRACTED]
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `rationale_for` [INFERRED]
 - [[Reach]] - `references` [EXTRACTED]
-- [[Solid_11]] - `references` [EXTRACTED]
+- [[Solid_10]] - `references` [EXTRACTED]
 - [[Transform_3]] - `references` [EXTRACTED]
 - [[at()]] - `calls` [INFERRED]
 - [[compose()]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [EXTRACTED]
 - [[grow()]] - `calls` [EXTRACTED]
-- [[reach_of()]] - `calls` [EXTRACTED]
+- [[reach_of()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_55

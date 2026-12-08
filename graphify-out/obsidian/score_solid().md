@@ -102,7 +102,7 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [INFERRED]
 - [[may_look_again()]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[root()_1]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
@@ -110,6 +110,6 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 - [[size()]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_86

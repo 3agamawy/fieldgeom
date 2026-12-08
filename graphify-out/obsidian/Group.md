@@ -37,8 +37,8 @@ tags:
 - [[part_10]] - `defines` [EXTRACTED]
 - [[products]] - `defines` [EXTRACTED]
 - [[reps]] - `defines` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

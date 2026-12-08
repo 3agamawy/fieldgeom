@@ -14,20 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
-- [[dot-link()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
-- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
-- [[dot-operator()()_4]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
-- [[is_ignored()]] - code - src/step/part21.cpp
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[string_view_19]] - code
+- [[dot-Checker()]] - code - src/feature/check.cpp
+- [[dot-sampled_leaf()]] - code - src/feature/check.cpp
+- [[Checker]] - code - src/feature/check.cpp
+- [[LeafTally]] - code - src/feature/check.cpp
+- [[Shape_7]] - code
+- [[faces_7]] - code - src/feature/check.cpp
+- [[leaves_]] - code - src/feature/check.cpp
+- [[map_1]] - code
+- [[options_]] - code - src/feature/check.cpp
+- [[program__2]] - code - src/feature/check.cpp
+- [[sampled]] - code - src/feature/check.cpp
+- [[shape_of()]] - code - src/feature/check.cpp
+- [[tallies_]] - code - src/feature/check.cpp
+- [[vector_42]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 142]]
-- 16 edges to [[_COMMUNITY_Community 111]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Exchange-File Records]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 9 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 228]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 253]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 234]]
 
 ## Top bridge nodes
-- [[parse_exchange_file()]] - degree 8, connects to 5 communities
-- [[dot-run()]] - degree 20, connects to 4 communities
-- [[dot-Parser()_1]] - degree 6, connects to 4 communities
-- [[string_view_19]] - degree 10, connects to 3 communities
-- [[dot-skip_signature()]] - degree 9, connects to 3 communities
+- [[Checker]] - degree 17, connects to 4 communities
+- [[LeafTally]] - degree 8, connects to 2 communities
+- [[Shape_7]] - degree 5, connects to 2 communities
+- [[dot-Checker()]] - degree 4, connects to 2 communities
+- [[dot-sampled_leaf()]] - degree 4, connects to 2 communities

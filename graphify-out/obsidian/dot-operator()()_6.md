@@ -60,6 +60,6 @@ tags:
 - [[FineVote]] - `method` [EXTRACTED]
 - [[least()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

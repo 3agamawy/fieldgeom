@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 135"
+community: "Community 190"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_190
 ---
 
 # ImportResult
@@ -52,7 +52,7 @@ struct ImportResult {
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
-- [[cancelled]] - `defines` [EXTRACTED]
+- [[cancelled_2]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
 - [[diagnostics_2]] - `defines` [EXTRACTED]
@@ -66,7 +66,7 @@ struct ImportResult {
 - [[import_text()]] - `references` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[parts_2]] - `defines` [EXTRACTED]
+- [[parts_3]] - `defines` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
@@ -76,7 +76,7 @@ struct ImportResult {
 - [[spline_surface()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
 - [[tower()]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()]] - `references` [EXTRACTED]
@@ -84,4 +84,4 @@ struct ImportResult {
 - [[write_parts()_1]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_190

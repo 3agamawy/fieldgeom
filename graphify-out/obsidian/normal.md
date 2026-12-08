@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 109"
-location: "L291"
+community: "Community 157"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_157
 ---
 
 # normal
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:291](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:291)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:287)
 
 ```cpp
-  Vec3 normal;         // of the surface there
+    Vec3 normal;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[Point]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_157

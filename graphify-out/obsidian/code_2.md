@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/fingerprint.h"
+source_file: "include/fieldgeom/graph/fingerprint.h"
 type: "code"
-community: "Community 163"
-location: "L21"
+community: "Community 233"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_233
 ---
 
 # code
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h:21)
+in [[graphfingerprint.h]] · [include/fieldgeom/graph/fingerprint.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/fingerprint.h:22)
 
 ```cpp
-  std::string code;  // "FG1-" and 128 bits in hexadecimal. Not complete: "FG1-PART-" and the same
+  std::string code;  // "FG1-FIELD-" and 128 bits in hexadecimal. Not complete: "FG1-FIELD-PART-"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint]] - `defines` [EXTRACTED]
+- [[Fingerprint_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_233

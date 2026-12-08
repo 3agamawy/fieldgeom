@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 37
 ---
 
 # Community 109
 
-**Members:** 28 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_3]] - code
-- [[FaceCloud]] - code - tests/brep_support.h
-- [[FacePoint]] - code - tests/brep_support.h
-- [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_2]] - code
-- [[NearestFace]] - code - tests/brep_support.h
-- [[Surface_2]] - code
-- [[chart()]] - code - tests/brep_support.h
-- [[cover]] - code - tests/brep_support.h
-- [[distance_1]] - code - tests/brep_support.h
-- [[face_2]] - code - tests/brep_support.h
-- [[face_4]] - code - tests/brep_support.h
-- [[face_cloud()]] - code - tests/brep_support.h
-- [[face_loops()]] - code - tests/brep_support.h
-- [[loop_points()]] - code - tests/brep_support.h
-- [[mt19937_64]] - code
-- [[nearest_face()]] - code - tests/brep_support.h
-- [[normal]] - code - tests/brep_support.h
-- [[on_edge]] - code - tests/brep_support.h
-- [[other]] - code - tests/brep_support.h
-- [[point_2]] - code - tests/brep_support.h
-- [[points_1]] - code - tests/brep_support.h
-- [[solid_points()]] - code - tests/brep_support.h
-- [[surface_point()]] - code - tests/brep_support.h
-- [[to_boundary()]] - code - tests/brep_support.h
-- [[uint32_t_4]] - code
+- [[Core]] - code
+- [[Engine_2]] - code
+- [[EngineEngine()]] - code - src/api/engine.cpp
+- [[Enginecreate()]] - code - src/api/engine.cpp
+- [[Engineevaluate()]] - code - src/api/engine.cpp
+- [[Enginesurface()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
+- [[EvalJobImpl]] - code - src/api/engine.cpp
+- [[ImportJobImpl]] - code - src/api/engine.cpp
+- [[ImportJobImportJob()]] - code - src/api/engine.cpp
+- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
+- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
+- [[LoadJobImpl]] - code - src/api/engine.cpp
+- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
+- [[LoadJobscene()]] - code - src/api/engine.cpp
+- [[Scene_2]] - code
+- [[SurfaceJobSurfaceJob()]] - code - src/api/engine.cpp
+- [[engine.cpp]] - code - src/api/engine.cpp
+- [[exception]] - concept
+- [[gpu]] - code - include/fieldgeom/api/engine.h
+- [[keeper]] - code - src/api/engine.cpp
+- [[mutex_6]] - concept
+- [[options_1]] - code - src/api/engine.cpp
+- [[points_1]] - code - src/api/engine.cpp
+- [[result_1]] - code - src/api/engine.cpp
+- [[samples_1]] - code - src/api/engine.cpp
+- [[scene_3]] - code - src/api/engine.cpp
+- [[scene_4]] - code - src/api/engine.cpp
+- [[shared_ptr]] - code
+- [[source]] - code - src/api/engine.cpp
+- [[source_1]] - code - src/api/engine.cpp
+- [[threads]] - code - include/fieldgeom/api/engine.h
+- [[threads_1]] - code - src/api/engine.cpp
+- [[unique_ptr]] - code
+- [[use]] - code - src/api/engine.cpp
 - [[vector_5]] - code
-- [[winding()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,20 +60,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 40]]
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 13 edges to [[_COMMUNITY_Community 88]]
+- 12 edges to [[_COMMUNITY_Community 159]]
+- 8 edges to [[_COMMUNITY_Community 150]]
+- 8 edges to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 
 ## Top bridge nodes
-- [[solid_points()]] - degree 14, connects to 8 communities
-- [[face_cloud()]] - degree 14, connects to 5 communities
-- [[winding()]] - degree 13, connects to 4 communities
-- [[FaceCloud]] - degree 11, connects to 4 communities
-- [[to_boundary()]] - degree 10, connects to 4 communities
+- [[engine.cpp]] - degree 47, connects to 11 communities
+- [[EvalJobImpl]] - degree 18, connects to 5 communities
+- [[Engineevaluate()]] - degree 9, connects to 4 communities
+- [[unique_ptr]] - degree 15, connects to 3 communities
+- [[Enginesurface()]] - degree 7, connects to 3 communities

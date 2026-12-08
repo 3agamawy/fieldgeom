@@ -41,7 +41,7 @@ struct Slot {
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[run()_4]] - `references` [EXTRACTED]
 - [[took_b]] - `defines` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 - [[upper_ok_2]] - `defines` [EXTRACTED]
 - [[winner]] - `defines` [EXTRACTED]
 

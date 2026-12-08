@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L318"
+community: "Community 59"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_59
 ---
 
 # file
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:318)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:26)
 
 ```cpp
-    const char* file;
+  ExchangeFile file;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[One]] - `defines` [EXTRACTED]
+- [[Parsed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_59

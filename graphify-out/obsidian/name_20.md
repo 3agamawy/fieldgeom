@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 175"
-location: "L49"
+community: "Community 21"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_21
 ---
 
 # name
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:49)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:151)
 
 ```cpp
+  bool complete = true;  // false: part of its boundary could not be read
   std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Benchmark]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_21

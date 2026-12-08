@@ -2,7 +2,7 @@
 source_file: "docs/reports/STEP5.md"
 type: "document"
 community: "Community 206"
-location: "L86"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -41,18 +41,20 @@ tags:
 > GPU. Of the time that is left for a surface, the GPU takes little: in one run of the small part 0.04
 > of 1.8 s for 540,000 points. The rest is our own code around it, on one thread.
 >
-> **Correct: pass.** Both compilers pass 405 of 405 tests. In the new ones groups of solids that stand apart, touch, cross, lie in
-> each other or are the same twice are held against the reference at 64,000 points, with 0 wrong, the
-> same bits on both, and a largest stated error of 0.00063 mm. Then 60 other public parts: 56 ran, with
-> 0 wrong in 2,240,000 checked points, the same bits on both, and a largest stated error of 0.00068 mm.
-> Two have no
-> field to cut up, one hit the time limit in the slow reference and one the memory limit. Where two faces are equally near, the GPU may name the
-> other one: 78 of 25,000 points, and each time the named face is there.
+> **Correct: pass.** Both compilers pass 405 of 405 tests. In the new ones groups of solids that
+> stand apart, touch, cross, lie one in another or are the same twice are held against the reference
+> at 72,000 points, with 0 wrong, the same bits on both, and a largest stated error of 0.00063 mm.
+> (The group with one solid in another was added in the review below. Before it, this sentence
+> claimed that case without a test.) Then 60 other public parts: 56 ran, with 0 wrong in 2,240,000
+> checked points, the same bits on both, and a largest stated error of 0.00068 mm. Two have no field
+> to cut up, one hit the time limit in the slow reference, and one
+> (`user_bevel_gear_dim1_compute_gt`) stopped with no reason on record. Where two faces are equally
+> near, the GPU may name the other one: 78 of 25,000 points, and each time the named face is there.
 >
 > **Where solids meet.** A point that is nearly on two touching solids, or inside two at once, goes to
 > the reference: near a contact the nearest face may lie inside the other solid. In the tests, where
-> half the points are pulled to the surfaces, that is 2% to 7% of them, and 41% when the same solid
-> stands in the same place twice.
+> half the points are pulled to the surfaces, that is 2% to 7% of them, 29% when one solid lies in
+> another, and 41% when the same solid stands in the same place twice.
 >
 > **Leftover points.** Where float32 cannot tell whether a point faces the inside of a face, float64 is
 > now asked, on the GPU, in a second run over those points only. In the first run it would have made
@@ -65,18 +67,18 @@ tags:
 > | `t3med_double_simplex_sprocket_gt` | | 0% | 4,174 | 4,180 to 4,230 |
 > | `t5hard_sprocket_U_a_orig` | | 0% | 3,413 | 3,220 to 3,310 |
 >
-> That retainer has a face that ends in a sliver between two arcs of 20.550 and 20.564 mm. Of the
-> points that got a second look in the tests, 2,869 of 3,166 were answered, all of them right.
+> That retainer has a face that ends in a sliver between two arcs of 20.550 and 20.564 mm. Seen from
+> the leftover points the two arcs are 0.0002 to 0.0003 mm apart where the sliver ends, and they say
+> opposite things. Float32 allows itself 0.0004 to 0.0007 mm there (ten such points were printed in
+> stage 2), so it could not tell which arc is nearer. Of the points that got a second look in the
+> tests, 2,869 of 3,166 were answered, all of them right.
 >
 > **Simulations against several solids** (a part with its fixture) give the same bits on the GPU and
 > the processor, and the least clearance to any of them. How fast that is was not measured.
 >
-> **Not better yet.** Gears with many freeform faces (`t2med_helical_gear_gt`,
-> `user_bevel_gear_dim1_compute_gt`) do not fit on the GPU with the 3 GB this computer could spare. The
-> processor then draws them, in 26 and 28 s, and the command says so. Parts that are designed here are
-> not on the GPU (`OPEN_QUESTIONS.md`, B12).
+> *… 8 more lines in the source.*
 
-Open in VS Code: [docs/reports/STEP5.md:86](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:86)
+Open in VS Code: [docs/reports/STEP5.md:87](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP5.md:87)
 <!-- context:end -->
 
 ## Connections

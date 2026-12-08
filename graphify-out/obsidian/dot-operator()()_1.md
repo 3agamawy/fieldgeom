@@ -33,6 +33,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:124](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Hash]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

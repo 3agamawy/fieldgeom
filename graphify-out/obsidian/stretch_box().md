@@ -45,7 +45,7 @@ Box3 stretch_box(const Stretch& st) {
 - [[end_of()_1]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()_1]] - `calls` [INFERRED]

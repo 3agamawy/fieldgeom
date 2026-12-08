@@ -129,7 +129,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 - [[held()]] - `calls` [INFERRED]
 - [[larger()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[owners()]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]

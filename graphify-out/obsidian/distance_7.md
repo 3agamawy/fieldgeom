@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 51"
-location: "L91"
+community: "Community 74"
+location: "L427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_74
 ---
 
 # distance
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:91)
+in [[brep_support.h]] · [tests/brep_support.h:427](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:427)
 
 ```cpp
-  Interval field;  // contains the value of the min/max expression at the point
-  Interval
-      distance;  // contains the true signed distance; an end is infinite where nothing is known
+  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Detail]] - `defines` [EXTRACTED]
+- [[NearestFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_74

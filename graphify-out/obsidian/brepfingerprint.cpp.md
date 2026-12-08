@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_137
 ---
 
 # brep/fingerprint.cpp
@@ -408,14 +408,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_10]] - `imports` [EXTRACTED]
+- [[Array_9]] - `imports` [EXTRACTED]
 - [[Counter]] - `contains` [EXTRACTED]
 - [[Numbers_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()_1]] - `contains` [EXTRACTED]
-- [[fingerprint()_2]] - `contains` [EXTRACTED]
+- [[code_of()]] - `contains` [EXTRACTED]
+- [[fingerprint()]] - `contains` [EXTRACTED]
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[has_data()]] - `contains` [EXTRACTED]
 - [[in_frame()]] - `contains` [EXTRACTED]
@@ -426,4 +426,4 @@ Opening comment:
 - [[upper_half()]] - `contains` [EXTRACTED]
 - [[vector_90]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_137

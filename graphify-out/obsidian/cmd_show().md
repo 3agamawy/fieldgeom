@@ -1,12 +1,12 @@
 ---
 source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 38"
+community: "Community 200"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_200
 ---
 
 # cmd_show()
@@ -48,9 +48,9 @@ def cmd_show(argv):
 <!-- context:end -->
 
 ## Connections
-- [[describe()_2]] - `calls` [EXTRACTED]
+- [[describe()]] - `calls` [EXTRACTED]
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[main()_2]] - `calls` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_200

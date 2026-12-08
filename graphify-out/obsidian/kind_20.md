@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L129"
+community: "Community 60"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_60
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:129)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:92)
 
 ```cpp
-  std::string_view kind;
+  CurveKind kind = CurveKind::Unsupported;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindRule]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_60

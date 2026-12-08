@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 69"
+community: "Community 35"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_35
 ---
 
 # Patch
@@ -31,7 +31,7 @@ struct Patch {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_11]] - `defines` [EXTRACTED]
 - [[ball()]] - `references` [EXTRACTED]
-- [[function_2]] - `references` [EXTRACTED]
+- [[function_1]] - `references` [EXTRACTED]
 - [[lu]] - `defines` [EXTRACTED]
 - [[lv]] - `defines` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]
@@ -39,4 +39,4 @@ struct Patch {
 - [[rect()]] - `references` [EXTRACTED]
 - [[turned()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_35

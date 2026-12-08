@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 72"
+community: "Community 74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_74
 ---
 
 # Surface
@@ -17,6 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[holds_apex()]] - `references` [EXTRACTED]
+- [[chart()]] - `references` [EXTRACTED]
+- [[surface_point()]] - `references` [EXTRACTED]
+- [[winding()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_74

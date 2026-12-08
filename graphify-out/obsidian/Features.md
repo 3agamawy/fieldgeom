@@ -50,6 +50,6 @@ struct Features {
 - [[resolve()]] - `references` [INFERRED]
 - [[uint64_t_35]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
-- [[vector_82]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

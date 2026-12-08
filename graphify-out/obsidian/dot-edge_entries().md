@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 157"
 location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_157
 ---
 
 # .edge_entries()
@@ -66,7 +66,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:438](vscode://file/C:/User
 - [[Points]] - `references` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_157

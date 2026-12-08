@@ -78,8 +78,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:661](vscode://file/C:/Users/3agamawy
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[cross()_4]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[size_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

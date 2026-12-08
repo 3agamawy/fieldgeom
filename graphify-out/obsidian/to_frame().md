@@ -29,7 +29,7 @@ inline IVec3 to_frame(const Frame3& f, const IVec3& p) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[in_ruled()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]

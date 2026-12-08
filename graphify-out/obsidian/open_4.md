@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 240"
-location: "L68"
+community: "Community 29"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_29
 ---
 
 # open
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:68)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:71)
 
 ```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
+  Score known;         // at_least: of the balls that are not left to the reference
+  float open = kFar;   // of those that are
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[PoseScore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_29

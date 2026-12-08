@@ -26,10 +26,10 @@ Where its members come from:
 - [[extract_ref_text.py]] - code - tools/extract_ref_text.py
 - [[fetch()]] - code - tools/fetch_refs.py
 - [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_3]] - code - tools/extract_ref_text.py
-- [[main()_4]] - code - tools/fetch_refs.py
-- [[main()_5]] - code - tools/gen_step_fixtures.py
-- [[main()_6]] - code - tools/samples_census.py
+- [[main()_4]] - code - tools/extract_ref_text.py
+- [[main()_5]] - code - tools/fetch_refs.py
+- [[main()_6]] - code - tools/gen_step_fixtures.py
+- [[main()_7]] - code - tools/samples_census.py
 - [[os]] - concept
 - [[pathlib]] - concept
 - [[pypdf]] - concept
@@ -55,12 +55,12 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[main()_5]] - degree 7, connects to 2 communities
+- [[main()_6]] - degree 7, connects to 2 communities
 - [[sys]] - degree 6, connects to 2 communities
 - [[Out]] - degree 5, connects to 2 communities
 - [[fetch_refs.py]] - degree 12, connects to 1 community

@@ -65,8 +65,8 @@ tags:
 - [[BrickTimes]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[since()_1]] - `calls` [EXTRACTED]
-- [[span_12]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[since()]] - `calls` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

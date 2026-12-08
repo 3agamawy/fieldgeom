@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 87"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_137
 ---
 
 # schema.h
@@ -128,7 +128,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_10]] - `imports` [EXTRACTED]
+- [[Array_9]] - `imports` [EXTRACTED]
 - [[Attr]] - `contains` [EXTRACTED]
 - [[Ent]] - `contains` [EXTRACTED]
 - [[EntityInfo]] - `contains` [EXTRACTED]
@@ -142,4 +142,4 @@ Opening comment:
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_90]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_137

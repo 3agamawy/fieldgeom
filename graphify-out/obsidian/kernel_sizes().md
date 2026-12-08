@@ -31,7 +31,7 @@ inline Params kernel_sizes(const Graph& g, const Node& n) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[Node_9]] - `references` [EXTRACTED]
-- [[Params_2]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
 - [[collect()_1]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]

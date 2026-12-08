@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 232"
+community: "Community 12"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_12
 ---
 
 # Path
@@ -37,22 +37,22 @@ struct Path {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Kind]] - `defines` [EXTRACTED]
-- [[a]] - `defines` [EXTRACTED]
-- [[big_1]] - `defines` [EXTRACTED]
+- [[a_1]] - `defines` [EXTRACTED]
+- [[big]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
 - [[d]] - `defines` [EXTRACTED]
 - [[m_1]] - `defines` [EXTRACTED]
-- [[o_3]] - `defines` [EXTRACTED]
+- [[o_1]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[on_arc()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]
 - [[outer_1]] - `defines` [EXTRACTED]
-- [[q_2]] - `defines` [EXTRACTED]
+- [[q]] - `defines` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
-- [[s_1]] - `defines` [EXTRACTED]
+- [[s]] - `defines` [EXTRACTED]
 - [[settle()]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 - [[u]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_12

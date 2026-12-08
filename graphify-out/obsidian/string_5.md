@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_1]] - `references` [EXTRACTED]
-- [[dot-get()_1]] - `references` [EXTRACTED]
+- [[GpuKeeper]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 184"
+community: "Community 48"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_48
 ---
 
 # Bricks
@@ -44,36 +44,36 @@ struct Bricks {
 - [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
 - [[Bricksbytes()]] - `method` [EXTRACTED]
 - [[Bricksview()]] - `method` [EXTRACTED]
-- [[Cell_3]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[Cell_4]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
 - [[Fine_6]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `references` [EXTRACTED]
+- [[TEST()_16]] - `references` [EXTRACTED]
 - [[Tables_1]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[bricks_of()]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_5]] - `defines` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[cells_4]] - `defines` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
 - [[dump()_1]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[fine_5]] - `defines` [EXTRACTED]
 - [[grid_2]] - `defines` [EXTRACTED]
 - [[make_runs()]] - `references` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
-- [[nodes_2]] - `defines` [EXTRACTED]
+- [[nodes_4]] - `defines` [EXTRACTED]
 - [[points_of()_1]] - `references` [EXTRACTED]
 - [[report()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [INFERRED]
+- [[run()_1]] - `references` [INFERRED]
 - [[score()]] - `references` [EXTRACTED]
-- [[set_1]] - `defines` [EXTRACTED]
-- [[shape_7]] - `defines` [EXTRACTED]
-- [[shared_ptr_14]] - `references` [EXTRACTED]
-- [[slack_2]] - `defines` [EXTRACTED]
-- [[tables_3]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
-- [[words_2]] - `defines` [EXTRACTED]
+- [[set_5]] - `defines` [EXTRACTED]
+- [[shape_14]] - `defines` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[slack_3]] - `defines` [EXTRACTED]
+- [[tables_5]] - `defines` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_48

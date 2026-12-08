@@ -51,7 +51,7 @@ struct FaceCheck {
 - [[sectors]] - `defines` [EXTRACTED]
 - [[sectors_shown]] - `defines` [EXTRACTED]
 - [[shown]] - `defines` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 - [[unknown_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

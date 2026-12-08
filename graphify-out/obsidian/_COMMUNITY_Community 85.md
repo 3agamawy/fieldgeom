@@ -32,8 +32,8 @@ Where its members come from:
 - [[pair_3]] - code
 - [[sides()]] - code - tests/graph_test.cpp
 - [[sphere()]] - code - tests/graph_test.cpp
-- [[string_78]] - code
-- [[vector_84]] - code
+- [[string_76]] - code
+- [[vector_83]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,17 +43,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 14]]
 - 7 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 188]]
 - 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
+- [[sides()]] - degree 6, connects to 4 communities
 - [[TEST()_28]] - degree 19, connects to 3 communities
-- [[sides()]] - degree 6, connects to 3 communities
+- [[codes()_2]] - degree 6, connects to 3 communities
 - [[pair_3]] - degree 5, connects to 3 communities
-- [[codes()_2]] - degree 6, connects to 2 communities
-- [[box()_2]] - degree 4, connects to 2 communities
+- [[box()_2]] - degree 4, connects to 3 communities

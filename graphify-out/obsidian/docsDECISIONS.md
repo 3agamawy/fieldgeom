@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 36"
+community: "Community 38"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_38
 ---
 
 # docs/DECISIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 281 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 282 lines
 
 Recent commits:
 
+- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `8a668d4e` · Docs: step 5, stage 3
 - 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `bd8d11b1` · Docs: the fingerprint, its four marks and what was measured
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
-- 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
-- and 17 earlier
+- and 18 earlier
 
 ### Full text
 
@@ -312,6 +312,7 @@ commercial licence.
 | G28 | **Several solids are answered together only where the nearest face is certainly on the outside of them all. Near a contact and inside two solids the reference is asked** (`brep/brick_scene.h`) | Where solids touch, a point between them is nearly 0 from both and deep inside the two together | Cheap |
 | G29 | **What float32 cannot tell is asked again in float64, in a second run over those points** (`brep/brick_fine.h`) | In the same run it made every simulation a fifth slower (measured) | Cheap |
 | G30 | **The viewer's bricks stop at 500,000 cells, and a part that does not fit on the GPU goes to the processor, which is said** | The development computer has little memory to spare, and 2,000,000 cells were no faster (measured) | Cheap |
+| G31 | **An answer from the GPU states the allowance for a file's gaps that the bricks were proven with, and what the caller allows (`within_mm`) counts on top of it** (`api/gpu_evaluator.cpp`, review of step 5) | The allowance is the reference's: about two gaps. The engine added one, so its stated error was too small by a gap, and it counted that gap against the caller's allowance. Mark 41 puts the allowed error on top of the gaps, and the reference states those gaps too, so sending such a point to it gains nothing | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -323,4 +324,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_38

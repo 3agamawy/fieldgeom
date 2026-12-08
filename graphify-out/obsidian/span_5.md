@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-eval()]] - `references` [EXTRACTED]
 - [[dot-eval()_3]] - `references` [EXTRACTED]
+- [[dot-range()]] - `references` [EXTRACTED]
 - [[dot-range()_2]] - `references` [EXTRACTED]
 - [[sizes_of()]] - `references` [EXTRACTED]
 

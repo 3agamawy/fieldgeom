@@ -34,7 +34,7 @@ Where its members come from:
 - [[bytes__2]] - code - include/fieldgeom/io/source.h
 - [[file_]] - code - include/fieldgeom/io/source.h
 - [[size_t_32]] - code
-- [[span_23]] - code
+- [[span_22]] - code
 - [[string_84]] - code
 - [[uint64_t_39]] - code
 - [[uint64_t_40]] - code
@@ -47,10 +47,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 150]]
 - 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 242]]
 
 ## Top bridge nodes
 - [[FileSource]] - degree 13, connects to 3 communities

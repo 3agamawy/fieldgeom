@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 133"
+community: "Community 3"
 location: "L1256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_3
 ---
 
 # The browser draws and does not compute geometry: picking and probing are ray casts in the engine
@@ -16,15 +16,16 @@ tags:
 
 **Why:** What the user reads off is the engine's certified answer, at any zoom
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.6 Service interface
-> | Need | Mechanism |
-> |---|---|
-> | Open, save, list projects; send a command; undo, redo | HTTP request with a JSON body, JSON answer with the new revision and diagnostics |
-> | Upload a CAD file | HTTP upload streamed to disk in chunks, never held in memory whole |
-> | Start, poll, cancel a job | HTTP: start returns a job id, cancel is a request on that id |
-> | Job progress, "the project changed" | one event stream per client (server-sent events) |
-> | Small queries (probe a point, pick along a ray) | HTTP request with a JSON body: batch of points or rays in, samples out |
-> | Large results (meshes, slices, heat maps) | binary download by content hash, fetchable in ranges, cacheable by the browser |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
+> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
+>   a face set whose faces are all planar, so it uses the same leaf.
+> - **Never fail silently** is enforced by construction. An importer has no way to skip an entity
+>   without either producing data for it or adding a `Diagnostic`. The census counts every entity
+>   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
+>   investigation.
+> - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
+>   browser), drawings and others in Phase 4. A post-processor is not an exporter. It has its own
+>   interface (section 14).
 
 Open in VS Code: [docs/ARCHITECTURE.md:1256](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1256)
 <!-- context:end -->
@@ -35,4 +36,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1256](vscode://file/C:/Users/3agamawy/fie
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/Community_3

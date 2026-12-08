@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L54"
+community: "Community 242"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_242
 ---
 
 # norm()
@@ -14,24 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:54](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:54)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
 
-```python
-def norm(a):
-    return math.sqrt(dot(a, a))
+```cpp
+inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check_solid()]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[any_perpendicular()]] - `calls` [INFERRED]
 - [[dot()_3]] - `calls` [EXTRACTED]
-- [[emit_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[math]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
-- [[unit()_3]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [INFERRED]
+- [[orthonormality_error()]] - `calls` [INFERRED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_242

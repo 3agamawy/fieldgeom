@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 30"
-location: "L268"
+community: "Community 60"
+location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_60
 ---
 
 # point_at()
@@ -14,28 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:268)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:234](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:234)
 
 ```cpp
-IVec3 point_at(const Stretch& st, const Interval& t) {
-  return IVec3(st.frame.origin) + t * IVec3(st.frame.x);
+Vec3 point_at(const Curve& c, double t) noexcept {
+  switch (c.kind) {
+    case CurveKind::Line:
+      return c.frame.origin + t * c.frame.x;
+    case CurveKind::Circle:
+      return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
+             (c.params[0] * std::sin(t)) * c.frame.y;
+    case CurveKind::Ellipse:
+      return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
+             (c.params[1] * std::sin(t)) * c.frame.y;
+    case CurveKind::Hyperbola: {
+      const double down = 1.0 - t * t;
+      return c.frame.origin + (c.params[0] * (1.0 + t * t) / down) * c.frame.x +
+             (2.0 * c.params[1] * t / down) * c.frame.y;
+    }
+    case CurveKind::Parabola:
+      return c.frame.origin + (c.params[0] * t * t) * c.frame.x +
+             (2.0 * c.params[0] * t) * c.frame.y;
+    default:
+      return c.frame.origin;
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[Stretch]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [EXTRACTED]
-- [[end_of()]] - `calls` [EXTRACTED]
-- [[from_frame()]] - `calls` [EXTRACTED]
-- [[intersect()]] - `calls` [EXTRACTED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on_line()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
-- [[start_of()]] - `calls` [EXTRACTED]
+- [[Curve]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_60

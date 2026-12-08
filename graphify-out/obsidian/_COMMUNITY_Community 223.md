@@ -22,26 +22,26 @@ Where its members come from:
 - [[bound_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[brick_fine.h]] - code - include/fieldgeom/brep/brick_fine.h
 - [[brick_scene.h]] - code - include/fieldgeom/brep/brick_scene.h
-- [[face_15]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[face_13]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[from_box()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[gx]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[gy]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[gz]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[hi_5]] - code - include/fieldgeom/brep/brick_scene.h
+- [[gx_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gy_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gz_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[hi_4]] - code - include/fieldgeom/brep/brick_scene.h
 - [[into()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[lo_5]] - code - include/fieldgeom/brep/brick_scene.h
+- [[lo_4]] - code - include/fieldgeom/brep/brick_scene.h
 - [[lookup()]] - code - include/fieldgeom/brep/brick_scene.h
 - [[may_look_again()]] - code - include/fieldgeom/brep/brick_fine.h
 - [[more]] - code - include/fieldgeom/brep/brick_scene.h
 - [[move]] - code - include/fieldgeom/brep/brick_scene.h
 - [[second_look()]] - code - include/fieldgeom/brep/brick_fine.h
-- [[solid_3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[state_4]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[solid_5]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[state_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[still]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_2]] - code - include/fieldgeom/brep/brick_scene.h
 - [[turn_out()]] - code - include/fieldgeom/brep/brick_scene.h
-- [[uint32_t_33]] - code
-- [[value_7]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[uint32_t_34]] - code
+- [[value_6]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[view_1]] - code - include/fieldgeom/brep/brick_scene.h
 
 ## Live Query (requires Dataview plugin)
@@ -53,13 +53,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 16 edges to [[_COMMUNITY_Community 86]]
-- 6 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 170]]
 - 3 edges to [[_COMMUNITY_Community 182]]
 - 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 48]]
@@ -69,7 +70,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Answer]] - degree 18, connects to 5 communities
+- [[brick_scene.h]] - degree 16, connects to 5 communities
 - [[brick_fine.h]] - degree 9, connects to 5 communities
-- [[brick_scene.h]] - degree 16, connects to 4 communities
 - [[may_look_again()]] - degree 8, connects to 4 communities
 - [[Placed_2]] - degree 16, connects to 2 communities

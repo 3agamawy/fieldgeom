@@ -18,5 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[Named]] - `references` [EXTRACTED]
+- [[grow()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

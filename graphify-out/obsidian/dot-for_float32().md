@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 157"
 location: "L577"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_157
 ---
 
 # .for_float32()
@@ -46,4 +46,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:577](vscode://file/C:/User
 - [[dot-low()]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_157

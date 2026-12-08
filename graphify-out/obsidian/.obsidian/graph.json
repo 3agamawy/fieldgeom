@@ -1,24 +1,10 @@
 {
   "colorGroups": [
     {
-      "query": "tag:#community/Exchange-File_Records",
-      "color": {
-        "a": 1,
-        "rgb": 5873999
-      }
-    },
-    {
       "query": "tag:#community/B-rep_Topology_Types",
       "color": {
         "a": 1,
         "rgb": 15583560
-      }
-    },
-    {
-      "query": "tag:#community/Fixture_Solid_Builders",
-      "color": {
-        "a": 1,
-        "rgb": 5142951
       }
     },
     {

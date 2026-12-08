@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 218
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - concept - docs/reports/P2.md
-- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - rationale - docs/DECISIONS.md
-- [[NOTICE]] - document - tests/data/oracle/NOTICE.md
-- [[Not taken from SolidCraft its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives]] - concept - tests/data/oracle/NOTICE.md
-- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - concept - docs/specs/P2.md
-- [[SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered]] - concept - tests/data/oracle/NOTICE.md
-- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - concept - tests/data/oracle/NOTICE.md
-- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
-- [[Where these reference parts come from]] - document - tests/data/oracle/NOTICE.md
+- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
+- [[Ignored_2]] - code - include/fieldgeom/io/importer.h
+- [[Read]] - code - include/fieldgeom/io/importer.h
+- [[Treatment]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_3]] - code - include/fieldgeom/io/importer.h
+- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
+- [[function_3]] - code
+- [[importer.cpp]] - code - src/io/importer.cpp
+- [[measure()]] - code - src/io/report.cpp
+- [[to_string()_2]] - code - src/io/importer.cpp
+- [[uint64_t_20]] - code
+- [[visit()]] - code - src/io/importer.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,12 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - degree 5, connects to 2 communities
-- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - degree 5, connects to 1 community
-- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - degree 4, connects to 1 community
-- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - degree 3, connects to 1 community
-- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - degree 2, connects to 1 community
+- [[visit()]] - degree 7, connects to 3 communities
+- [[measure()]] - degree 4, connects to 3 communities
+- [[Treatment]] - degree 8, connects to 2 communities
+- [[importer.cpp]] - degree 4, connects to 2 communities

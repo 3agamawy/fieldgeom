@@ -29,6 +29,6 @@ std::string text_of(double v) {
 ## Connections
 - [[edited()]] - `calls` [EXTRACTED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

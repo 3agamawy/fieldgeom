@@ -24,7 +24,7 @@ std::string shape(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[string_18]] - `references` [EXTRACTED]
 

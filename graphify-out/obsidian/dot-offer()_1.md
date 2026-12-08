@@ -48,6 +48,6 @@ tags:
 - [[Anchors]] - `method` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

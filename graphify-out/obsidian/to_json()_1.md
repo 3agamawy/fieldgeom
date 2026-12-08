@@ -110,7 +110,7 @@ std::string to_json(const BuildInfo& build, const Options& options,
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[int64_t_6]] - `references` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[string_83]] - `references` [EXTRACTED]
 - [[uint64_t_38]] - `references` [EXTRACTED]
 - [[vector_89]] - `references` [EXTRACTED]

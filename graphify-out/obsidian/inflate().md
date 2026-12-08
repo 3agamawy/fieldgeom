@@ -30,7 +30,7 @@ inline IVec3 inflate(const IVec3& a, double r) {
 - [[dot-run()_2]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_2]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[grown()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]

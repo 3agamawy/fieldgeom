@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 228"
 location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_228
 ---
 
 # .face()
@@ -114,4 +114,4 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3a
 - [[node_text()]] - `calls` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_228

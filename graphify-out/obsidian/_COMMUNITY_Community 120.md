@@ -18,7 +18,7 @@ Where its members come from:
 - [[Anchors]] - code - include/fieldgeom/brep/brick_parts.h
 - [[CellSum]] - code - include/fieldgeom/brep/brick_tree.h
 - [[VoteSum]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[count_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[far]] - code - include/fieldgeom/brep/brick_parts.h
 - [[in]] - code - include/fieldgeom/brep/brick_tree.h

@@ -51,7 +51,7 @@ struct BSplineCurve {
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
 - [[point_at()_3]] - `references` [EXTRACTED]
-- [[points_14]] - `defines` [EXTRACTED]
+- [[points_13]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[random_spline()]] - `references` [EXTRACTED]
 - [[refuse()]] - `references` [EXTRACTED]
@@ -61,7 +61,7 @@ struct BSplineCurve {
 - [[uint32_t_29]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 - [[weights_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

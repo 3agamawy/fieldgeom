@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 116"
-location: "L794"
+community: "Community 121"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_121
 ---
 
 # suspect
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:794](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:794)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:44)
 
 ```cpp
-    bool suspect = false;
+  // The last `suspect` triangles have a probed point that is not known to be within the
+  // tolerance.
+  std::uint64_t suspect = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Triangle_1]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_121

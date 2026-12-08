@@ -66,7 +66,7 @@ struct Anchors {
 - [[P]] - `references` [EXTRACTED]
 - [[VoteSum]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[count_3]] - `defines` [EXTRACTED]
+- [[count_4]] - `defines` [EXTRACTED]
 - [[err_1]] - `defines` [EXTRACTED]
 - [[far]] - `defines` [EXTRACTED]
 - [[kMost]] - `defines` [EXTRACTED]

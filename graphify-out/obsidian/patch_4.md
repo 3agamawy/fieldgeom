@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 121"
-location: "L39"
+community: "Community 130"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_130
 ---
 
 # patch
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:39)
+in [[query.h]] · [include/fieldgeom/query/query.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:34)
 
 ```cpp
-  std::vector<Vec3> normals;             // unit vectors, out of the material
-  std::vector<std::uint32_t> patch;      // an index into `patches`
+  double distance = 0.0;     // from p to the surface, mm, never negative
+  double error_bound = 0.0;  // of the distance, with the meaning the status gives it
+  eval::PatchId patch;       // the surface the point lies on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_130

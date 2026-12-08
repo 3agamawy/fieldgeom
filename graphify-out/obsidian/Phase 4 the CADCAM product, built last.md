@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 16"
+community: "Community 47"
 location: "L80"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_47
 ---
 
 # Phase 4: the CAD/CAM product, built last
@@ -39,4 +39,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:80](vscode://file/C:/Users/3agamawy/fiel
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_47

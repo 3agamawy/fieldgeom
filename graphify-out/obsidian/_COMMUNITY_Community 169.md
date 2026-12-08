@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 22
 ---
 
 # Community 169
 
-**Members:** 16 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-edge_entries()]] - code - src/brep/bricks_build.cpp
-- [[dot-end_point()]] - code - src/brep/bricks_build.cpp
-- [[dot-error()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-face()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-for_float32()]] - code - src/brep/bricks_build.cpp
-- [[dot-has_ends()]] - code - src/brep/bricks_build.cpp
-- [[dot-low()]] - code - src/brep/bricks_build.cpp
-- [[dot-normal_of()]] - code - src/brep/bricks_build.cpp
-- [[dot-point()]] - code - src/brep/fingerprint.cpp
-- [[dot-tip()]] - code - src/brep/bricks_build.cpp
-- [[dot-use()_1]] - code - src/brep/bricks_build.cpp
-- [[Filler]] - code - src/brep/bricks_build.cpp
-- [[chains_]] - code - src/brep/bricks_build.cpp
-- [[first_]] - code - src/brep/bricks_build.cpp
-- [[mid_]] - code - src/brep/bricks_build.cpp
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-number()_3]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()_1]] - code - src/core/json_value.cpp
+- [[Parser]] - code - src/core/json_value.cpp
+- [[at_]] - code - src/core/json_value.cpp
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[size_t_14]] - code
+- [[string_28]] - code
+- [[text__1]] - code - src/core/json_value.cpp
+- [[uint32_t_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,25 +45,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 157]]
-- 9 edges to [[_COMMUNITY_Community 179]]
-- 5 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 171]]
-- 2 edges to [[_COMMUNITY_Community 180]]
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 236]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Filler]] - degree 28, connects to 7 communities
-- [[dot-face()_2]] - degree 16, connects to 4 communities
-- [[dot-edge_entries()]] - degree 12, connects to 4 communities
-- [[dot-normal_of()]] - degree 8, connects to 4 communities
-- [[dot-tip()]] - degree 7, connects to 3 communities
+- [[Parser]] - degree 25, connects to 2 communities
+- [[dot-word()_1]] - degree 6, connects to 2 communities
+- [[dot-value()_1]] - degree 12, connects to 1 community
+- [[dot-object()]] - degree 9, connects to 1 community
+- [[dot-array()]] - degree 8, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 125"
+community: "Community 13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_13
 ---
 
 # vector
@@ -17,14 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[XFace]] - `references` [EXTRACTED]
-- [[XFile]] - `references` [EXTRACTED]
-- [[XLoop]] - `references` [EXTRACTED]
-- [[XPart]] - `references` [EXTRACTED]
-- [[XShell]] - `references` [EXTRACTED]
-- [[XSolid]] - `references` [EXTRACTED]
-- [[by_entity()]] - `references` [EXTRACTED]
-- [[expect_geometry()]] - `references` [EXTRACTED]
-- [[expected_files()]] - `references` [EXTRACTED]
+- [[must()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 22"
+community: "Community 12"
 location: "L35"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_22
+  - community/Community_12
 ---
 
 # both()
@@ -33,4 +33,4 @@ inline Tri both(Tri a, Tri b) {
 - [[on_arc()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/INFERRED #community/Community_12

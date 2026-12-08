@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 97"
+community: "Community 2"
 location: "L718"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_2
 ---
 
 # Ranges (section 6.3): the leaf's own range intersected with the centre value plus or minus the rate bound
@@ -19,7 +19,7 @@ tags:
 > when `value > error_bound`. Values from nodes with a `lipschitz` above 1 are divided by it before
 > they are returned, so a bound-only value is always a bound in millimetres.
 
-Open in VS Code: [docs/ARCHITECTURE.md:718](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:718)
+Open in VS Code: [docs/ARCHITECTURE.md:719](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:719)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:718](vscode://file/C:/Users/3agamawy/fiel
 - [[Galin et al. 2020 Segment Tracing Using Local Lipschitz Bounds]] - `cites` [EXTRACTED]
 - [[Mass properties as enclosures computed from ranges]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_97
+#graphify/concept #graphify/EXTRACTED #community/Community_2

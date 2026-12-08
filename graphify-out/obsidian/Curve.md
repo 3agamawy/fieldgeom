@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 200"
+community: "Community 60"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_60
 ---
 
 # Curve
@@ -36,19 +36,19 @@ struct Curve {
 - [[Model]] - `references` [EXTRACTED]
 - [[Ring]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array_8]] - `references` [EXTRACTED]
+- [[array_7]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[conic_polyline()]] - `references` [EXTRACTED]
-- [[frame_2]] - `defines` [EXTRACTED]
+- [[frame_7]] - `defines` [EXTRACTED]
 - [[has_data()]] - `references` [EXTRACTED]
-- [[kind_12]] - `defines` [EXTRACTED]
+- [[kind_20]] - `defines` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()]] - `references` [EXTRACTED]
-- [[params_1]] - `defines` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
+- [[params_2]] - `defines` [EXTRACTED]
+- [[point_at()_2]] - `references` [EXTRACTED]
 - [[read_spline()]] - `references` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
 - [[uint32_t_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_60

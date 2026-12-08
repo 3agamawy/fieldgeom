@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 183 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 187 lines
 
 Recent commits:
 
+- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (183 lines)
+> [!abstract]- Full source (187 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -130,7 +131,9 @@ Opening comment:
 >     double seconds = 0.0;
 >     solids.push_back(gpu::BrickEngine::build(*tables, seconds, why));
 >     if (solids.back() == nullptr) return nullptr;
->     out->impl_->slack = std::max(out->impl_->slack, set->info().tolerance);
+>     // The allowance the bricks were proven with, which is also the reference's: about twice the
+>     // largest gap of the file. One gap alone would state too little.
+>     out->impl_->slack = std::max(out->impl_->slack, tables->plan.slack);
 >   }
 >   out->impl_->card = gpu::BrickEngine::join(std::move(solids), places, why);
 >   if (out->impl_->card == nullptr) return nullptr;
@@ -157,8 +160,10 @@ Opening comment:
 >   std::vector<std::size_t> left;
 >   for (std::size_t i = 0; i < n; ++i) {
 >     const brep::brick::Answer& a = answers[i];
+>     // What the caller allows is on top of the gaps of the file, which the reference's own bound
+>     // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
 >     const double bound = static_cast<double>(a.bound) + impl_->slack;
->     if (a.state != brep::brick::kCertified || bound > options.within_mm) {
+>     if (a.state != brep::brick::kCertified || static_cast<double>(a.bound) > options.within_mm) {
 >       left.push_back(i);
 >       continue;
 >     }

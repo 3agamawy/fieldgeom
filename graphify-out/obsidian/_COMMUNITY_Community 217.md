@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_9]] - code
+- [[Shape_8]] - code
 - [[k]] - code - tests/prim_test.cpp
-- [[p_5]] - code - tests/prim_test.cpp
-- [[shape_10]] - code - tests/prim_test.cpp
-- [[value_6]] - code - tests/prim_test.cpp
+- [[p_4]] - code - tests/prim_test.cpp
+- [[shape_9]] - code - tests/prim_test.cpp
+- [[value_5]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 

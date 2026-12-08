@@ -24,7 +24,7 @@ tags:
 > batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
 > samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1142](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1142)
+Open in VS Code: [docs/ARCHITECTURE.md:1145](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1145)
 <!-- context:end -->
 
 ## Connections

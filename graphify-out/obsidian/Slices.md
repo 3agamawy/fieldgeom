@@ -26,13 +26,13 @@ struct Slices {
 
 ## Connections
 - [[Slice]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `references` [EXTRACTED]
+- [[TEST()_4]] - `references` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [EXTRACTED]
 - [[list_3]] - `defines` [EXTRACTED]
 - [[note_2]] - `defines` [EXTRACTED]
 - [[plan_slices()]] - `references` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [EXTRACTED]
 

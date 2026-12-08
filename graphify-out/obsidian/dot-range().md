@@ -20,7 +20,7 @@ tags:
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:155):
+Defined at [src/api/gpu_evaluator.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:159):
 
 ```cpp
 void GpuEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out) const {
@@ -34,6 +34,6 @@ void GpuEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Range]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

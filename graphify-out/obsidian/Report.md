@@ -41,7 +41,7 @@ struct Report {
 - [[references]] - `defines` [EXTRACTED]
 - [[states]] - `defines` [EXTRACTED]
 - [[string_60]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[vector_65]] - `references` [EXTRACTED]
 - [[write_json()_1]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `references` [EXTRACTED]
 

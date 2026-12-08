@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 28
 ---
 
 # Community 35
 
-**Members:** 37 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,43 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
 - [[Kind_17]] - code
 - [[Node_9]] - code
-- [[OffsetsScaleAndComplement]] - code
+- [[Patch]] - code - tests/prim_support.h
 - [[Placed_1]] - code - tests/scene_support.h
-- [[RangesContainTheFieldOverABox]] - code
-- [[Shape_13]] - code
-- [[TEST()_14]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_2]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
+- [[Shape_12]] - code
+- [[ball()]] - code - tests/prim_support.h
 - [[changes_sign_near()]] - code - tests/scene_support.h
 - [[collect()_1]] - code - tests/scene_support.h
-- [[frame_6]] - code - tests/scene_support.h
+- [[frame_5]] - code - tests/scene_support.h
 - [[frame_of()_2]] - code - tests/scene_support.h
-- [[g_2]] - code - tests/eval_test.cpp
 - [[has_kind()]] - code - tests/scene_support.h
-- [[hole]] - code - tests/eval_test.cpp
 - [[is_primitive()_2]] - code - tests/scene_support.h
 - [[k_2]] - code - tests/scene_support.h
 - [[kernel_sizes()]] - code - tests/scene_support.h
+- [[lu]] - code - tests/prim_support.h
+- [[lv]] - code - tests/prim_support.h
 - [[node_10]] - code - tests/scene_support.h
-- [[part_6]] - code - tests/eval_test.cpp
+- [[patches()]] - code - tests/prim_support.h
 - [[placed_primitives()]] - code - tests/scene_support.h
 - [[plain_field()]] - code - tests/scene_support.h
 - [[plain_value()]] - code - tests/scene_support.h
+- [[rect()]] - code - tests/prim_support.h
 - [[scale_3]] - code - tests/scene_support.h
-- [[shape_14]] - code - tests/scene_support.h
-- [[vector_57]] - code
+- [[shape_13]] - code - tests/scene_support.h
+- [[surface_cloud()]] - code - tests/scene_support.h
+- [[to_local]] - code - src/compile/compile.cpp
+- [[turned()_2]] - code - tests/prim_support.h
+- [[vector_56]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,21 +51,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 14]]
-- 13 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 154]]
-- 5 edges to [[_COMMUNITY_Community 69]]
+- 16 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 188]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 154]]
+- 4 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 262]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 242]]
 
 ## Top bridge nodes
 - [[plain_field()]] - degree 19, connects to 8 communities
-- [[TEST()_14]] - degree 21, connects to 6 communities
-- [[collect()_1]] - degree 14, connects to 4 communities
+- [[surface_cloud()]] - degree 14, connects to 8 communities
+- [[collect()_1]] - degree 14, connects to 5 communities
+- [[changes_sign_near()]] - degree 6, connects to 5 communities
 - [[Placed_1]] - degree 12, connects to 4 communities
-- [[plain_value()]] - degree 6, connects to 4 communities

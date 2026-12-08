@@ -43,10 +43,10 @@ struct Pose {
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
 - [[turn_3]] - `defines` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 - [[unused]] - `defines` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
-- [[z_13]] - `defines` [EXTRACTED]
+- [[x_14]] - `defines` [EXTRACTED]
+- [[y_10]] - `defines` [EXTRACTED]
+- [[z_12]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

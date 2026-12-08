@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 75
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -25,18 +25,17 @@ Where its members come from:
 - [[RefPart]] - code - tests/assembly_test.cpp
 - [[Scene_17]] - code
 - [[ScenePtr]] - code - tests/assembly_test.cpp
-- [[TEST()_26]] - code - tests/assembly_test.cpp
+- [[TEST()_25]] - code - tests/assembly_test.cpp
 - [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
 - [[Truth]] - code - tests/assembly_test.cpp
 - [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
 - [[assembly_points()]] - code - tests/assembly_test.cpp
+- [[assembly_test.cpp]] - code - tests/assembly_test.cpp
 - [[box_of()_1]] - code - tests/assembly_test.cpp
-- [[import_step()]] - code - tests/brep_support.h
-- [[loaded()]] - code - tests/face_set_test.cpp
 - [[margin_1]] - code - tests/assembly_test.cpp
-- [[mt19937_64_12]] - code
+- [[mt19937_64_11]] - code
 - [[names()]] - code - tests/assembly_test.cpp
-- [[nearest_7]] - code - tests/assembly_test.cpp
+- [[nearest_8]] - code - tests/assembly_test.cpp
 - [[part_11]] - code - tests/assembly_test.cpp
 - [[path_9]] - code - tests/assembly_test.cpp
 - [[program_6]] - code - tests/assembly_test.cpp
@@ -45,13 +44,12 @@ Where its members come from:
 - [[second]] - code - tests/assembly_test.cpp
 - [[shared_ptr_23]] - code
 - [[size_t_27]] - code
-- [[string_72]] - code
-- [[string_73]] - code
+- [[string_70]] - code
 - [[tower()]] - code - tests/assembly_test.cpp
 - [[truth()]] - code - tests/assembly_test.cpp
 - [[uint32_t_51]] - code
 - [[value_11]] - code - tests/assembly_test.cpp
-- [[vector_78]] - code
+- [[vector_77]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,26 +59,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 163]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 188]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 190]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 248]]
+- 2 edges to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[TEST()_26]] - degree 27, connects to 8 communities
-- [[import_step()]] - degree 15, connects to 7 communities
-- [[loaded()]] - degree 6, connects to 4 communities
-- [[RefPart]] - degree 13, connects to 3 communities
-- [[assembly_points()]] - degree 8, connects to 3 communities
+- [[TEST()_25]] - degree 27, connects to 6 communities
+- [[assembly_test.cpp]] - degree 24, connects to 5 communities
+- [[RefPart]] - degree 13, connects to 2 communities
+- [[assembly_points()]] - degree 8, connects to 2 communities
+- [[reference()]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 33"
 location: "L235"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_33
 ---
 
 # Graph::add_face_set()
@@ -31,6 +31,6 @@ NodeId Graph::add_face_set(const ResourceId& solid, bool exact, std::string_view
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_33

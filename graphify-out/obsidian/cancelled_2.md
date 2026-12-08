@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L101"
+community: "Community 190"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_190
 ---
 
 # cancelled
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:101)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:122)
 
 ```cpp
-  bool is_step = false;    // the file began with the format's opening marker
-  bool complete = false;   // the closing marker was reached
-  bool cancelled = false;  // the job was cancelled while reading
+  bool cancelled = false;  // the job was cancelled: the result is incomplete and must not be used
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_190

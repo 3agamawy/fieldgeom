@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 114"
-location: "L80"
+community: "Community 147"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_147
 ---
 
 # .range()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::eval::Evaluator::range` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:80)
+`fg::eval::Evaluator::range` · in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:81)
 
 ```cpp
   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[Evaluator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_147

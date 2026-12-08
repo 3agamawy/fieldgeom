@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 108"
+community: "Community 12"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_12
 ---
 
 # min()
@@ -27,4 +27,4 @@ constexpr Interval min(const Interval& a, const Interval& b) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_12

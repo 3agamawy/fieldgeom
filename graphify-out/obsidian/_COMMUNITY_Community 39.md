@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Batch]] - code - include/fieldgeom/brep/brick_tree.h
-- [[cell_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cell_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[exact_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_17]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_14]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item]] - code - include/fieldgeom/brep/brick_tree.h

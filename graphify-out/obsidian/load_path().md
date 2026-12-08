@@ -32,10 +32,10 @@ Loaded load_path(const std::string& path, unsigned threads = 3) {
 
 ## Connections
 - [[Loaded_1]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
-- [[scene_5]] - `calls` [EXTRACTED]
+- [[scene_8]] - `calls` [EXTRACTED]
 - [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

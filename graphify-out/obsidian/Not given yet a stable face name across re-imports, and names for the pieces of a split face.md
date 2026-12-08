@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 47"
+community: "Community 96"
 location: "L910"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_96
 ---
 
 # Not given yet: a stable face name across re-imports, and names for the pieces of a split face
@@ -20,7 +20,7 @@ tags:
 >   systems write into the file, or the geometric signature. The table holds both. The matching
 >   itself is not planned before P6 shows what your files contain.
 
-Open in VS Code: [docs/ARCHITECTURE.md:954](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:954)
+Open in VS Code: [docs/ARCHITECTURE.md:957](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:957)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:954](vscode://file/C:/Users/3agamawy/fiel
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_96

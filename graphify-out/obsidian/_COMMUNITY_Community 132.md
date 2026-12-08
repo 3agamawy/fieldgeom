@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 15
 ---
 
 # Community 132
 
-**Members:** 22 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,24 +18,17 @@ Where its members come from:
 - [[dot-eval()_3]] - code - src/eval/reference.cpp
 - [[dot-range()]] - code - src/api/gpu_evaluator.h
 - [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
-- [[Kind_6]] - code
 - [[Range]] - code - include/fieldgeom/eval/evaluator.h
 - [[Sample_5]] - code
 - [[Sample_6]] - code
-- [[Size]] - code - src/compile/compile.cpp
 - [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
 - [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
 - [[gradient_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[hi_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[lo_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[name_10]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_4]] - code
 - [[span_5]] - code
-- [[string_view_6]] - code
 - [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
-- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,19 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 27]]
 - 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 17]]
 - 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
 - [[EvalOptions]] - degree 15, connects to 6 communities

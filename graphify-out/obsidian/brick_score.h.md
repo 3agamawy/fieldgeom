@@ -327,10 +327,10 @@ Opening comment:
 - [[is_open()]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
-- [[reach_of()_1]] - `contains` [EXTRACTED]
+- [[reach_of()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[score_solid()]] - `contains` [EXTRACTED]
-- [[span_25]] - `imports` [EXTRACTED]
+- [[span_24]] - `imports` [EXTRACTED]
 - [[string_87]] - `imports` [EXTRACTED]
 - [[vector_90]] - `imports` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 247"
+community: "Community 27"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_27
 ---
 
 # value
@@ -24,4 +24,4 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:108](vscode://file/C:/U
 ## Connections
 - [[LeafRange]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_27

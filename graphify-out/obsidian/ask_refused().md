@@ -70,7 +70,7 @@ Refused ask_refused(const fg::brep::Model& model, const Twin& twin, const std::s
 
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[Refused]] - `references` [EXTRACTED]
 - [[TEST()_13]] - `calls` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]

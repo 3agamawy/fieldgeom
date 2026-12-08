@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 139"
-location: "L93"
+community: "Community 108"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_108
 ---
 
 # frame
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:93)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:39)
 
 ```cpp
-  std::array<double, 12> frame;  // origin, x, y, z
+  CurveKind kind = CurveKind::Line;  // Line, Circle or Ellipse
+  Frame3 frame;                      // line: origin + t * x
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XOcc]] - `defines` [EXTRACTED]
+- [[Stretch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_108

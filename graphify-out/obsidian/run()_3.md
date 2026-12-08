@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 175"
-location: "L284"
+community: "Community 235"
+location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_235
 ---
 
 # run()
@@ -14,63 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.cpp]] · [bench/harness.cpp:284](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:284)
+in [[cli.cpp]] · [apps/fg/cli.cpp:337](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:337)
 
 ```cpp
-int run(const Registry& registry, int argc, char** argv) {
-  const ParseOutcome parsed = parse_arguments(argc, argv);
-  if (parsed.help) {
-    std::cout << kUsage;
+int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
+  if (args.empty() || args[0] == "help" || args[0] == "--help" || args[0] == "-h") {
+    out += kUsage;
+    return args.empty() ? 1 : 0;
+  }
+  if (args[0] == "version" || args[0] == "--version") {
+    const api::ApiVersion api = api::Engine::create()->version();
+    out += std::string("fieldgeom ") + version_string() + ", engine interface " +
+           std::to_string(api.major) + "." + std::to_string(api.minor) + "." +
+           std::to_string(api.patch) + "\n";
     return 0;
   }
-  if (!parsed.error.empty()) {
-    std::cerr << "fg_bench: " << parsed.error << "\n" << kUsage;
-    return 2;
-  }
-  const Options& options = parsed.options;
-  if (options.list) {
-    for (const Benchmark& benchmark : registry.all()) {
-      std::cout << benchmark.name << "\n";
-    }
-    return 0;
-  }
-  try {
-    const std::vector<Result> results = run_benchmarks(registry, options);
-    const BuildInfo build{version_string(), FG_BENCH_COMPILER, FG_BENCH_BUILD_TYPE};
-    const std::int64_t unix_time = std::chrono::duration_cast<std::chrono::seconds>(
-                                       std::chrono::system_clock::now().time_since_epoch())
-                                       .count();
-    const std::string document = to_json(build, options, results, peak_memory_bytes(), unix_time);
-    if (options.out_path.empty()) {
-      std::cout << document;
-      return 0;
-    }
-    std::ofstream file(options.out_path, std::ios::binary);
-    file << document;
-    file.close();
-    if (!file) {
-      std::cerr << "fg_bench: could not write " << options.out_path << "\n";
-      return 1;
-    }
-    std::cerr << "fg_bench: wrote " << results.size() << " result(s) to " << options.out_path
-              << "\n";
-    return 0;
-  } catch (const std::exception& error) {
-    std::cerr << "fg_bench: " << error.what() << "\n";
-    return 1;
-  }
+  if (args[0] == "inspect") return inspect(args, out, err);
+  if (args[0] == "view") return view(args, out, err);
+  if (args[0] == "probe") return probe(args, out, err);
+  if (args[0] == "features") return features(args, out, err);
+  if (args[0] == "fingerprint") return fingerprint(args, out, err);
+  err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
+  return 1;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-all()_2]] - `calls` [INFERRED]
-- [[Registry]] - `references` [EXTRACTED]
-- [[harness.cpp]] - `contains` [EXTRACTED]
-- [[parse_arguments()]] - `calls` [EXTRACTED]
-- [[peak_memory_bytes()]] - `calls` [EXTRACTED]
-- [[run_benchmarks()]] - `calls` [EXTRACTED]
-- [[to_json()_1]] - `calls` [EXTRACTED]
+- [[cli.cpp]] - `contains` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[inspect()]] - `calls` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[string_45]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
+- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_235

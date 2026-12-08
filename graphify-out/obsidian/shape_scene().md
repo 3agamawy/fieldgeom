@@ -51,6 +51,6 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
 - [[scene.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_21]] - `references` [EXTRACTED]
 - [[string_66]] - `references` [EXTRACTED]
-- [[string_view_26]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

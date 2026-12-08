@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 236
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Link]] - code - src/brep/bricks_build.cpp
-- [[arc_3]] - code - src/brep/bricks_build.cpp
-- [[fat_1]] - code - src/brep/bricks_build.cpp
-- [[middle]] - code - src/brep/bricks_build.cpp
-- [[past_end]] - code - src/brep/bricks_build.cpp
-- [[past_start]] - code - src/brep/bricks_build.cpp
-- [[way]] - code - src/brep/bricks_build.cpp
+- [[dot-accuracy()]] - code - bench/harness.h
+- [[dot-metrics()]] - code - bench/harness.h
+- [[dot-no_accuracy_reason()]] - code - bench/harness.h
+- [[Context]] - code - bench/harness.h
+- [[Metric]] - code - bench/harness.h
+- [[name_22]] - code - bench/harness.h
+- [[string_46]] - code
+- [[unit]] - code - bench/harness.h
+- [[value_7]] - code - bench/harness.h
+- [[vector_46]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 6 edges to [[_COMMUNITY_Community 153]]
+- 5 edges to [[_COMMUNITY_Community 175]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 215]]
 
 ## Top bridge nodes
-- [[Link]] - degree 12, connects to 5 communities
+- [[string_46]] - degree 7, connects to 4 communities
+- [[Context]] - degree 12, connects to 3 communities
+- [[Metric]] - degree 8, connects to 2 communities
+- [[vector_46]] - degree 5, connects to 2 communities
+- [[dot-metrics()]] - degree 4, connects to 1 community

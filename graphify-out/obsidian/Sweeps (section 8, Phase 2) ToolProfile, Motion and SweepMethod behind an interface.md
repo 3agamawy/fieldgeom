@@ -15,9 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
-> That is the entire correctness argument for culling: **results with culling are identical to
-> results without because nothing that could affect a result is ever removed.** The tests still check
-> it bit for bit, in P3 for face sets and in C2 for sweeps.
+> The same rule serves three places: the leaves of a min or max node, the faces inside a face set
+> (section 4.7), and in Phase 2 the moves of a stock.
 
 Open in VS Code: [docs/ARCHITECTURE.md:841](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:841)
 <!-- context:end -->

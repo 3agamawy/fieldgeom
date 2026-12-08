@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/io/report.h"
 type: "code"
-community: "Exchange-File Records"
-location: "L100"
+community: "Community 76"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Exchange-File_Records
+  - community/Community_76
 ---
 
 # complete
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:100)
+in [[report.h]] · [include/fieldgeom/io/report.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:37)
 
 ```cpp
-  bool is_step = false;    // the file began with the format's opening marker
-  bool complete = false;   // the closing marker was reached
+  bool complete = true;  // false: the assembly has more nodes than were visited
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ExchangeFile]] - `defines` [EXTRACTED]
+- [[ModelExtent]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Exchange-File_Records
+#graphify/code #graphify/EXTRACTED #community/Community_76

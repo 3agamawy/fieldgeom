@@ -21,7 +21,7 @@ tags:
 > constant. That keeps a lower bound, not the same value. It may be used to classify cells and to
 > step rays, never to answer a query that is reported as certified.
 
-Open in VS Code: [docs/ARCHITECTURE.md:844](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:844)
+Open in VS Code: [docs/ARCHITECTURE.md:847](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:847)
 <!-- context:end -->
 
 ## Connections

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # Community 152
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-build()_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[dot-create()_2]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[dot-device()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-join()]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[dot-score()]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[dot-stand()]] - code - src/gpu/brick_engine.cu
-- [[dot-why()]] - code - src/gpu/brick_engine.cu
-- [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[BrickEnginebuild()_1]] - code - src/gpu/brick_engine.cu
-- [[BrickEnginecreate()]] - code - src/gpu/brick_engine.cu
-- [[BrickEnginejoin()_1]] - code - src/gpu/brick_engine.cu
-- [[Place_5]] - code
-- [[card_there()]] - code - src/gpu/brick_engine.cu
-- [[devices()]] - code - src/gpu/brick_engine.cu
-- [[shared_ptr_9]] - code
-- [[span_12]] - code
-- [[string_21]] - code
-- [[unique_ptr_5]] - code
+- [[dot-context_of()]] - code - src/step/reader_impl.h
+- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
+- [[dot-placement_frame()]] - code - src/step/reader_impl.h
+- [[dot-product_name()]] - code - src/step/reader_impl.h
+- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
+- [[dot-solid()]] - code - src/step/reader_impl.h
+- [[dot-text()_1]] - code - src/step/reader_impl.h
+- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
+- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
+- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
+- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
+- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
+- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
+- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
+- [[Transform_2]] - code
+- [[inverse()]] - code - include/fieldgeom/core/vec.h
+- [[pair_key()]] - code - src/step/reader_assembly.cpp
+- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
+- [[string_20]] - code
+- [[uint32_t_14]] - code
+- [[uint64_t_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,19 +46,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 41 edges to [[_COMMUNITY_Community 7]]
+- 20 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[BrickEngine]] - degree 19, connects to 6 communities
-- [[BrickEnginecreate()]] - degree 8, connects to 3 communities
-- [[string_21]] - degree 13, connects to 2 communities
-- [[BrickEnginejoin()_1]] - degree 10, connects to 2 communities
-- [[dot-stand()]] - degree 9, connects to 2 communities
+- [[reader_assembly.cpp]] - degree 25, connects to 9 communities
+- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
+- [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
+- [[Readerresolve_mapped()]] - degree 7, connects to 3 communities
+- [[inverse()]] - degree 5, connects to 3 communities

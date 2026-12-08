@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 110"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_40
 ---
 
 # shape_fingerprint_test.cpp
@@ -366,10 +366,10 @@ Opening comment:
 ## Connections
 - [[Formula]] - `contains` [EXTRACTED]
 - [[Part_1]] - `contains` [EXTRACTED]
-- [[TEST()_9]] - `contains` [EXTRACTED]
+- [[TEST()_7]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()_1]] - `contains` [EXTRACTED]
-- [[any_place()_2]] - `contains` [EXTRACTED]
+- [[any()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -381,7 +381,7 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[part_of()]] - `contains` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
-- [[placed()_1]] - `contains` [EXTRACTED]
+- [[placed()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
@@ -389,4 +389,4 @@ Opening comment:
 - [[string_87]] - `imports` [EXTRACTED]
 - [[vector_90]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_40

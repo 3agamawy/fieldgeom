@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 162"
-location: "L325"
+community: "Community 48"
+location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_48
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:325)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:350](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:350)
 
 ```cpp
-  std::size_t points = 16'000'000;
+  std::vector<Vec3> points;  // near the solids, and near where they meet
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_48

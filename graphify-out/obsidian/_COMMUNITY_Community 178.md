@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # Community 178
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Isolator()]] - code - src/brep/bezier.cpp
-- [[dot-locate()]] - code - src/brep/bezier.cpp
-- [[dot-one_root()]] - code - src/brep/bezier.cpp
-- [[dot-solve()]] - code - src/brep/bezier.cpp
-- [[Isolator]] - code - src/brep/bezier.cpp
-- [[Zero]] - code - src/brep/bezier.cpp
-- [[bound_1]] - code - src/brep/bezier.cpp
-- [[budget_]] - code - src/brep/bezier.cpp
-- [[hi_4]] - code - src/brep/bezier.cpp
-- [[isolate()]] - code - src/brep/bezier.cpp
-- [[lo_4]] - code - src/brep/bezier.cpp
-- [[simple_1]] - code - src/brep/bezier.cpp
-- [[value()]] - code - src/brep/bezier.cpp
-- [[vector_36]] - code
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
+- [[ACreaseIsNotClaimedExact]] - code
+- [[Block]] - code - tests/eval_test.cpp
+- [[DeclaredClassesAreTrue]] - code
+- [[Eval]] - code
+- [[OffsetsScaleAndComplement]] - code
+- [[RangesContainTheFieldOverABox]] - code
+- [[TEST()_10]] - code - tests/eval_test.cpp
+- [[TheBlockWithAHole]] - code
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
+- [[TouchingPartsReportABoundOnly]] - code
+- [[UnionOfTwoSpheres]] - code
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
+- [[block_2]] - code - tests/eval_test.cpp
+- [[block_with_hole()_1]] - code - tests/eval_test.cpp
+- [[build()]] - code - tests/eval_test.cpp
+- [[g]] - code - tests/eval_test.cpp
+- [[hole]] - code - tests/eval_test.cpp
+- [[part_4]] - code - tests/eval_test.cpp
+- [[shared_ptr_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +43,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 188]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[dot-solve()]] - degree 9, connects to 3 communities
-- [[isolate()]] - degree 7, connects to 3 communities
-- [[dot-one_root()]] - degree 7, connects to 2 communities
-- [[value()]] - degree 3, connects to 2 communities
-- [[Zero]] - degree 8, connects to 1 community
+- [[TEST()_10]] - degree 21, connects to 6 communities
+- [[build()]] - degree 7, connects to 5 communities
+- [[Block]] - degree 8, connects to 3 communities
+- [[block_with_hole()_1]] - degree 3, connects to 1 community

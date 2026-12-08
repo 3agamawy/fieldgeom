@@ -59,7 +59,7 @@ class History {
 - [[labels_]] - `defines` [EXTRACTED]
 - [[revisions_]] - `defines` [EXTRACTED]
 - [[size_t_4]] - `references` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
 - [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

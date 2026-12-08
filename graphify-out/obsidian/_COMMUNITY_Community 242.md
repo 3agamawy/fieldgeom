@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 242
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FileSourceFileSource()]] - code - src/io/source.cpp
-- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
-- [[cstring]] - concept
-- [[source.cpp]] - code - src/io/source.cpp
-- [[string_47]] - code
+- [[dot-frame()_1]] - code - src/brep/fingerprint_text.cpp
+- [[any_perpendicular()]] - code - src/core/vec.cpp
+- [[cross()_2]] - code - include/fieldgeom/core/vec.h
+- [[dot()_3]] - code - include/fieldgeom/core/vec.h
+- [[is_finite()]] - code - include/fieldgeom/core/vec.h
+- [[make_frame()]] - code - src/core/vec.cpp
+- [[norm()_3]] - code - include/fieldgeom/core/vec.h
+- [[orthonormality_error()]] - code - src/core/vec.cpp
+- [[to_local()]] - code - include/fieldgeom/core/vec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Damage Records]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 188]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[source.cpp]] - degree 12, connects to 7 communities
-- [[cstring]] - degree 10, connects to 6 communities
-- [[string_47]] - degree 3, connects to 1 community
+- [[any_perpendicular()]] - degree 11, connects to 8 communities
+- [[make_frame()]] - degree 12, connects to 6 communities
+- [[orthonormality_error()]] - degree 6, connects to 4 communities
+- [[dot-frame()_1]] - degree 7, connects to 3 communities
+- [[dot()_3]] - degree 7, connects to 3 communities

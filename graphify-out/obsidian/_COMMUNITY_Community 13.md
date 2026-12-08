@@ -36,12 +36,12 @@ Where its members come from:
 - [[must()]] - code - tests/feature_test.cpp
 - [[plate_with_two_holes()]] - code - tests/feature_test.cpp
 - [[same_bits()]] - code - tests/feature_test.cpp
-- [[shared_ptr_4]] - code
+- [[shared_ptr_5]] - code
 - [[status_of()]] - code - tests/feature_test.cpp
 - [[stored()]] - code - tests/feature_test.cpp
-- [[string_8]] - code
+- [[string_7]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_15]] - code
+- [[vector_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,7 +51,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 110]]
+- 10 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 114]]

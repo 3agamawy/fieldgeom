@@ -30,7 +30,7 @@ struct Cell {
 ## Connections
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[count_6]] - `defines` [EXTRACTED]
+- [[count_8]] - `defines` [EXTRACTED]
 - [[error_1]] - `defines` [EXTRACTED]
 - [[evaluate()_2]] - `references` [EXTRACTED]
 - [[first_3]] - `defines` [EXTRACTED]

@@ -33,7 +33,7 @@ std::shared_ptr<const Bricks> bricks_of(const char* file, fg::brep::BrickOptions
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_16]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[groups()]] - `calls` [EXTRACTED]

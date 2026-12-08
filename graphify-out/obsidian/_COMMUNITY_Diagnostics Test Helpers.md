@@ -18,7 +18,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
 - [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
 - [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - rationale - tools/gen_step_fixtures.py
 - [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
@@ -41,14 +41,14 @@ Where its members come from:
 - [[curve_point()]] - code - tools/gen_step_fixtures.py
 - [[curve_tangent()]] - code - tools/gen_step_fixtures.py
 - [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_3]] - code - tools/gen_step_fixtures.py
+- [[dot()_4]] - code - tools/gen_step_fixtures.py
 - [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
 - [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
 - [[inverse()_1]] - code - tools/gen_step_fixtures.py
 - [[make_frame()_1]] - code - tools/gen_step_fixtures.py
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_3]] - code - tools/gen_step_fixtures.py
+- [[norm()_4]] - code - tools/gen_step_fixtures.py
 - [[point_line_distance()]] - code - tools/gen_step_fixtures.py
 - [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py

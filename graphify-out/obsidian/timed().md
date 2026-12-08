@@ -40,9 +40,9 @@ double timed(unsigned threads, std::size_t n, const Work& work) {
 
 ## Connections
 - [[make_runs()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [EXTRACTED]
-- [[since()]] - `calls` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
 - [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 

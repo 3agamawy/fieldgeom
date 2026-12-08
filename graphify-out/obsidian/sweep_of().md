@@ -27,7 +27,7 @@ Sweep sweep_of(double span) {
 <!-- context:end -->
 
 ## Connections
-- [[Sweep_3]] - `references` [EXTRACTED]
+- [[Sweep_4]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[make_stretch()]] - `calls` [EXTRACTED]
 

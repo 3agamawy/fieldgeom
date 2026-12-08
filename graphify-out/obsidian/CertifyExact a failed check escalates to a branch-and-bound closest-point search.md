@@ -14,14 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
-> | Status | Promise |
-> |---|---|
-> | certified | `abs(value - d) <= error_bound` |
-> | bound-only | `d` has the sign of `value`, and `abs(d) >= abs(value) - error_bound`. Nothing is promised about how much larger `abs(d)` is |
-> | unknown | no distance is promised. The sign of `value` is meaningful only when `abs(value) > error_bound`. An infinite `error_bound` means that not even the sign is known, which is what a point near a bound-only face returns (section 4.6) |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
+> - The siblings are evaluated at `q` with the expression that is valid **at `q`**, not the pruned
+>   expression of the region that contains `p`.
+> - A tie at `q` fails the check. Coincident and tangent surfaces therefore report bound-only. Parts
+>   of an assembly that touch are the common case (section 4.9).
+> - For a face-set leaf the position error of `q` includes the leaf's tolerance term.
+>
+> With `Certify::Exact` a failed check escalates to a branch-and-bound closest-point search over the
+> cache (Snyder 1992 is the template), which either returns a certified distance within the requested
+> tolerance or stops at its budget and returns the best bound.
 
-Open in VS Code: [docs/ARCHITECTURE.md:711](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:711)
+Open in VS Code: [docs/ARCHITECTURE.md:752](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:752)
 <!-- context:end -->
 
 ## Connections

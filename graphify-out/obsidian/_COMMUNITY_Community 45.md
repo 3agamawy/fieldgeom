@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 36
 ---
 
 # Community 45
 
-**Members:** 41 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
-- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
 - [[Face_1]] - code - include/fieldgeom/feature/check.h
 - [[FaceName]] - code - include/fieldgeom/graph/feature.h
 - [[FaceOrigin]] - code - include/fieldgeom/graph/feature.h
@@ -24,12 +22,9 @@ Where its members come from:
 - [[FeatureId]] - code - include/fieldgeom/graph/feature.h
 - [[Featuresfind()]] - code - src/graph/feature.cpp
 - [[Owner]] - code - include/fieldgeom/graph/feature.h
-- [[Owns]] - code - include/fieldgeom/graph/feature.h
-- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
 - [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
-- [[face_21]] - code - include/fieldgeom/feature/check.h
-- [[face_22]] - code - include/fieldgeom/graph/feature.h
+- [[face_17]] - code - include/fieldgeom/feature/check.h
+- [[face_18]] - code - include/fieldgeom/graph/feature.h
 - [[faces_9]] - code - include/fieldgeom/graph/feature.h
 - [[feature_2]] - code - include/fieldgeom/graph/feature.h
 - [[feature_3]] - code - include/fieldgeom/graph/feature.h
@@ -47,13 +42,13 @@ Where its members come from:
 - [[origin_2]] - code - include/fieldgeom/graph/feature.h
 - [[owner_3]] - code - include/fieldgeom/feature/check.h
 - [[relations]] - code - include/fieldgeom/graph/feature.h
-- [[role_4]] - code - include/fieldgeom/graph/feature.h
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
-- [[string_56]] - code
+- [[role_7]] - code - include/fieldgeom/graph/feature.h
+- [[string_55]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
 - [[to_2]] - code - include/fieldgeom/graph/feature.h
-- [[uint32_t_42]] - code
+- [[uint32_t_41]] - code
 - [[v_5]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -64,17 +59,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 110]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 7 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 137]]
 - 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 188]]
 - 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 189]]
-- 2 edges to [[_COMMUNITY_Fixture Solid Builders]]
+- 2 edges to [[_COMMUNITY_Community 228]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Feature]] - degree 24, connects to 7 communities

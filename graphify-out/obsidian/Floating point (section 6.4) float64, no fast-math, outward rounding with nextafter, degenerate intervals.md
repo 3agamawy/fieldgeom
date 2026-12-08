@@ -15,13 +15,13 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
-> If the check passes, then near `q` the composite field equals the field of `w`, so `q` is on the
-> composite surface. The true distance is then at most `|p - q|`, which is `|value|`. Because the
-> value is also a lower bound, the two are equal: the value is the exact distance, `q` is the closest
-> surface point, and the status is certified. If the check fails, nothing is claimed and the status
-> stays bound-only.
+> Let `p` be the query point and let the winning leaf at `p` be `w`, with an EXACT class on the side
+> `p` is on. Let `q` be a closest point to `p` on the surface of `w`, which every leaf returns. Walk
+> from `w` up to the root. At each min node on the way, every other child must be positive at `q` by
+> more than a margin. At each max node, every other child must be negative at `q` by more than the
+> margin. The margin is the position error of `q` plus the error bounds of the sibling values.
 
-Open in VS Code: [docs/ARCHITECTURE.md:736](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:736)
+Open in VS Code: [docs/ARCHITECTURE.md:735](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:735)
 
 Groups it belongs to:
 

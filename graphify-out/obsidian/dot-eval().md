@@ -21,7 +21,7 @@ tags:
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:115):
+Defined at [src/api/gpu_evaluator.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:117):
 
 ```cpp
 void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -39,8 +39,10 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   std::vector<std::size_t> left;
   for (std::size_t i = 0; i < n; ++i) {
     const brep::brick::Answer& a = answers[i];
+    // What the caller allows is on top of the gaps of the file, which the reference's own bound
+    // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
     const double bound = static_cast<double>(a.bound) + impl_->slack;
-    if (a.state != brep::brick::kCertified || bound > options.within_mm) {
+    if (a.state != brep::brick::kCertified || static_cast<double>(a.bound) > options.within_mm) {
       left.push_back(i);
       continue;
     }
@@ -72,6 +74,6 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[Sample_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

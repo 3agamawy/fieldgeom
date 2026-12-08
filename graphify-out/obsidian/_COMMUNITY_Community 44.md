@@ -23,10 +23,10 @@ Where its members come from:
 - [[Scene]] - code - include/fieldgeom/api/scene.h
 - [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
 - [[SceneSolid]] - code - include/fieldgeom/api/scene.h
-- [[child_2]] - code - include/fieldgeom/api/scene.h
+- [[child_1]] - code - include/fieldgeom/api/scene.h
 - [[components_1]] - code - include/fieldgeom/api/scene.h
 - [[diagnostics_5]] - code - include/fieldgeom/api/scene.h
-- [[face_20]] - code - include/fieldgeom/api/scene.h
+- [[face_16]] - code - include/fieldgeom/api/scene.h
 - [[features_6]] - code - include/fieldgeom/api/scene.h
 - [[graph_4]] - code - include/fieldgeom/api/scene.h
 - [[has_face]] - code - include/fieldgeom/api/scene.h
@@ -40,15 +40,15 @@ Where its members come from:
 - [[part_9]] - code - include/fieldgeom/api/scene.h
 - [[path_8]] - code - include/fieldgeom/api/scene.h
 - [[program_4]] - code - include/fieldgeom/api/scene.h
+- [[root_4]] - code - include/fieldgeom/api/scene.h
 - [[root_5]] - code - include/fieldgeom/api/scene.h
-- [[root_6]] - code - include/fieldgeom/api/scene.h
-- [[set_5]] - code - include/fieldgeom/api/scene.h
-- [[shared_ptr_18]] - code
+- [[set_4]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_17]] - code
 - [[solid_8]] - code - include/fieldgeom/api/scene.h
 - [[solid_9]] - code - include/fieldgeom/api/scene.h
 - [[solids_5]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_41]] - code
-- [[vector_61]] - code
+- [[uint32_t_40]] - code
+- [[vector_59]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,16 +58,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 188]]
 - 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
-- [[Scene]] - degree 22, connects to 5 communities
+- [[Scene]] - degree 22, connects to 6 communities
 - [[PatchInfo]] - degree 14, connects to 3 communities
 - [[SceneSolid]] - degree 10, connects to 2 communities
 - [[SceneOccurrence]] - degree 7, connects to 2 communities

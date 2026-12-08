@@ -51,7 +51,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:319](vscode://file/C:/Users/3agam
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/score.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_87
 ---
 
 # score.cpp
@@ -116,4 +116,4 @@ Opening comment:
 - [[score()_1]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_87

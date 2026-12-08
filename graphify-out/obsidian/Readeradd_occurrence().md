@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_assembly.cpp"
 type: "code"
-community: "Community 7"
+community: "Community 152"
 location: "L660"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_152
 ---
 
 # Reader::add_occurrence()
@@ -36,7 +36,7 @@ void Reader::add_occurrence(std::uint32_t parent, std::uint32_t child, const Tra
 - [[Reader]] - `method` [EXTRACTED]
 - [[Transform_2]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[string_68]] - `references` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_152

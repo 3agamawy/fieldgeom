@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 33"
 location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_33
 ---
 
 # Graph::validate()
@@ -109,10 +109,10 @@ std::vector<Diagnostic> Graph::validate(NodeId root) const {
 - [[Graph]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[check_node()]] - `calls` [EXTRACTED]
-- [[describe()]] - `calls` [EXTRACTED]
+- [[describe()_2]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `calls` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_33

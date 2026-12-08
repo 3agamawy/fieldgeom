@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 200
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - include/fieldgeom/brep/model.h
-- [[Found]] - code - tests/spline_test.cpp
-- [[Model_8]] - code
-- [[curve_3]] - code - tests/spline_test.cpp
-- [[edge_2]] - code - tests/spline_test.cpp
-- [[frame_2]] - code - include/fieldgeom/brep/model.h
-- [[kind_12]] - code - include/fieldgeom/brep/model.h
-- [[model_9]] - code - tests/spline_test.cpp
-- [[one_edge()]] - code - tests/spline_test.cpp
-- [[one_spline_edge()]] - code - tests/spline_test.cpp
-- [[parameter_of()]] - code - src/brep/check.cpp
-- [[params_1]] - code - include/fieldgeom/brep/model.h
-- [[point_at()_1]] - code - src/brep/check.cpp
-- [[source_5]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
+- [[dot-__init__()]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()_2]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,22 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 20, connects to 9 communities
-- [[Found]] - degree 8, connects to 3 communities
-- [[one_edge()]] - degree 5, connects to 2 communities
-- [[one_spline_edge()]] - degree 5, connects to 2 communities
-- [[parameter_of()]] - degree 3, connects to 2 communities
+- [[express_attrs.py]] - degree 14, connects to 3 communities

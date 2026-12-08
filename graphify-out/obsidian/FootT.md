@@ -34,7 +34,7 @@ struct FootT {
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[dist]] - `defines` [EXTRACTED]
 - [[ok_1]] - `defines` [EXTRACTED]
-- [[q_1]] - `defines` [EXTRACTED]
+- [[q_2]] - `defines` [EXTRACTED]
 - [[rho]] - `defines` [EXTRACTED]
 - [[stretch_3]] - `defines` [EXTRACTED]
 

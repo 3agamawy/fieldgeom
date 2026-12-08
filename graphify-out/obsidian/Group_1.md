@@ -26,6 +26,9 @@ struct Group {
     Vec3 turn;  // a rotation vector, in radians
   };
   std::vector<One> solids;
+  // Of the points, at most this share may be left to the reference. Without a limit a kernel
+  // that answered nothing would pass.
+  double most_left = 0.15;
 };
 ```
 <!-- context:end -->
@@ -34,9 +37,10 @@ struct Group {
 - [[One]] - `contains` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[groups()]] - `references` [EXTRACTED]
+- [[most_left]] - `defines` [EXTRACTED]
 - [[name_29]] - `defines` [EXTRACTED]
 - [[solids_6]] - `defines` [EXTRACTED]
 - [[stand()]] - `references` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

@@ -108,8 +108,8 @@ std::string view_model_json(const io::ImportResult& r, const io::ModelExtent& ex
 - [[Placeholders for the title, the report and the model that fg view fills in]] - `references` [INFERRED]
 - [[ViewStats]] - `references` [EXTRACTED]
 - [[matrix()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[string_74]] - `references` [EXTRACTED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[string_71]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_page()]] - `calls` [EXTRACTED]
 

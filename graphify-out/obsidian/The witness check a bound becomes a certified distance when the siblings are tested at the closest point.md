@@ -40,6 +40,8 @@ tags:
 >   Certify certify = Certify::Witness;
 >   double exact_tolerance_mm = 0.0;      // for Certify::Exact
 >   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
+>   double within_mm = 0.0;               // above 0: a certified value may be off by this, on top of the
+>                                         // file's gaps, and a GPU may answer. 0: the reference, bit for bit
 > };
 >
 > class Evaluator {
@@ -47,6 +49,7 @@ tags:
 >   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
 >                     std::span<Sample> out) const = 0;
 >   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+>   virtual std::size_t batch() const;    // how many points to ask for at once
 >   virtual ~Evaluator() = default;
 > };
 >

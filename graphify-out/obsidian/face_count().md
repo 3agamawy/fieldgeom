@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Fixture Solid Builders"
+community: "Community 20"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Solid_Builders
+  - community/Community_20
 ---
 
 # face_count()
@@ -32,7 +32,7 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 
 ## Connections
 - [[dot-face()_1]] - `calls` [EXTRACTED]
-- [[Leaf_3]] - `references` [EXTRACTED]
+- [[Leaf_2]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[face_count()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 - [[shape_of()]] - `calls` [EXTRACTED]
 - [[uint32_t_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Solid_Builders
+#graphify/code #graphify/EXTRACTED #community/Community_20

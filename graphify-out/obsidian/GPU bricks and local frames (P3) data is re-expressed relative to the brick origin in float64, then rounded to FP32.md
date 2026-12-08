@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.5 GPU bricks and local frames (P3)
-> Each leaf cell (brick) has an origin kept in float64 on the CPU. Before upload, everything the
-> brick needs is re-expressed relative to that origin in float64 and then rounded to FP32: primitive
-> parameters, and for a face set the surface frames, edge curves and vertex data of the faces on the
-> brick's list. Where a formula would subtract two large nearly equal numbers (for example a point's
-> distance from the axis of a large cylinder minus its radius), the item is uploaded in a rearranged
-> form whose large constant part was cancelled in float64. Each brick carries an error budget,
-> computed in float64 when the brick is built, which the GPU adds to every `error_bound` it returns.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.1 Interface
+> Queries see only this interface. The first implementation is an octree on the CPU. A hash grid of
+> bricks and a NanoVDB index grid are the candidates for the GPU. NanoVDB can now change its tree on
+> the GPU (Sifakis 2026), which a growing stock needs, and we would use it as an index and not as the
+> field itself. Its licence was checked as the brief asks: the OpenVDB repository, which contains
+> NanoVDB, carries the Apache License 2.0 (read from the repository on 2026-12-03). Nothing is built
+> on it before you say so, and gate G1 compares it with the hash grid.
 
-Open in VS Code: [docs/ARCHITECTURE.md:870](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:870)
+Open in VS Code: [docs/ARCHITECTURE.md:828](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:828)
 <!-- context:end -->
 
 ## Connections

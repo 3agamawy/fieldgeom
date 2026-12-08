@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 110"
+community: "Community 137"
 location: "L1172"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_137
 ---
 
 # Commands as built in step 2c: eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4)
@@ -15,16 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
-> *As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
-> typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
-> `graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
-> `feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
-> history entry and are all applied or none. `History` holds whole shapes, so a revision does not
-> yet share what it did not change with the one before, and an edit after an undo drops what was
-> undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
-> comes with the service (P4).
+> - **Undo is moving the head back one revision. Redo is moving it forward.** There are no inverse
+>   operations to write and get wrong. Applying a new command after an undo starts a new branch.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1180](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1180)
+Open in VS Code: [docs/ARCHITECTURE.md:1172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1172)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +26,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1180](vscode://file/C:/Users/3agamawy/fie
 - [[L8 edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4)]] - `references` [EXTRACTED]
 - [[history.h]] - `rationale_for` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_110
+#graphify/concept #graphify/EXTRACTED #community/Community_137

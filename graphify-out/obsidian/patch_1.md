@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 116"
-location: "L167"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:167)
+in [[surface.cpp]] · [src/mesh/surface.cpp:158](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:158)
 
 ```cpp
   eval::PatchId patch;
@@ -22,6 +22,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:167](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Crossing_1]] - `defines` [EXTRACTED]
+- [[Sheet]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

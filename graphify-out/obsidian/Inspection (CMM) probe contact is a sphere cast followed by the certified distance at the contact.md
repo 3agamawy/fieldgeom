@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Mass properties.** `query::mass_properties` uses only `range`, which every leaf must provide
-> anyway for culling. Results are enclosures, so the error bound is the half-width. Closed forms for
-> sphere, box and torus give the pass criteria in M7. Saye 2015, retrieved on 2026-12-04 and not read
-> yet, is the candidate for faster convergence.
+> *As built in step 2b* (`graph/shape.h`, `DECISIONS.md` H1 to H10): the document is the shape file,
+> `"fieldgeom_shape": 1`, with the root node and the units beside the tables. `graph::to_json` writes
+> it and `graph::from_json` reads it strictly. `Engine::load` accepts it beside STEP and tells it by
+> its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
+> imported data (a file that names an imported solid loads without a field and says so).
 
 Open in VS Code: [docs/ARCHITECTURE.md:1421](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1421)
 <!-- context:end -->

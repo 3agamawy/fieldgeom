@@ -1,12 +1,12 @@
 ---
-source_file: "tests/real_files_test.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 156"
-location: "L73"
+community: "Community 163"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_163
 ---
 
 # TEST()
@@ -14,25 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[real_files_test.cpp]] · [tests/real_files_test.cpp:73](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:73)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`RealFiles.ExchangeFileLayer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:73)
-- [`RealFiles.WholeImport`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:112): P1 criterion 12: every file is read to the end through the engine, as a client reads it, without a crash or a hang, and every instance in it is accounted for (criterion 7). What the reader made of each file is printed: the P1 report quotes these lines.
-- [`RealFiles.TheSignAgreesWithRaysAndTheStatusesAreMeasured`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:208): P2 criterion 22: on real exporter output the sign found from the nearest face, edge or vertex agrees with the sign found by counting crossings along rays, which uses no face normal. The shares of certified, bound-only and unknown results are measured over each model's field.  One line is printed per folder under samples/, never per file: the folder of the user's own files is private (docs/DECISIONS.md, U16), and a line of totals says nothing about a part.
+- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
+- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
+- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
+- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
+- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
 <!-- context:end -->
 
 ## Connections
-- [[dot-contains()_2]] - `calls` [INFERRED]
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-items()]] - `calls` [INFERRED]
-- [[ExchangeFileLayer]] - `references` [EXTRACTED]
-- [[RealFiles]] - `references` [EXTRACTED]
-- [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - `references` [EXTRACTED]
-- [[WholeImport]] - `references` [EXTRACTED]
-- [[real_files_test.cpp]] - `contains` [EXTRACTED]
-- [[sample_files()]] - `calls` [EXTRACTED]
-- [[top_folder()]] - `calls` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[EveryNumberCounts]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[ShapeFingerprint]] - `references` [EXTRACTED]
+- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
+- [[any_place()_1]] - `calls` [EXTRACTED]
+- [[code]] - `calls` [INFERRED]
+- [[everything()]] - `calls` [EXTRACTED]
+- [[part_of()]] - `calls` [EXTRACTED]
+- [[parts()]] - `calls` [EXTRACTED]
+- [[placed()]] - `calls` [EXTRACTED]
+- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_163

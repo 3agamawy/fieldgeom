@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 247
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[value_8]] - code - include/fieldgeom/compile/program.h
+- [[dot-count()_2]] - code - src/graph/fingerprint.cpp
+- [[dot-gather()]] - code - src/graph/fingerprint.cpp
+- [[dot-leaf()]] - code - src/graph/fingerprint.cpp
+- [[Counter_1]] - code - src/graph/fingerprint.cpp
+- [[Numbers]] - code - src/graph/fingerprint.cpp
+- [[frame_2]] - code - src/graph/fingerprint.cpp
+- [[int64_t_3]] - code
+- [[reach_3]] - code - src/graph/fingerprint.cpp
+- [[steps()_1]] - code - src/graph/fingerprint.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 207]]
 
 ## Top bridge nodes
-- [[LeafRange]] - degree 6, connects to 3 communities
+- [[Counter_1]] - degree 7, connects to 2 communities
+- [[dot-leaf()]] - degree 7, connects to 2 communities
+- [[dot-count()_2]] - degree 7, connects to 1 community
+- [[dot-gather()]] - degree 7, connects to 1 community
+- [[Numbers]] - degree 4, connects to 1 community

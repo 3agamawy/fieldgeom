@@ -106,8 +106,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:411](vscode://file/C:/Users/3agamawy
 - [[dot-place()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
 - [[size_5]] - `calls` [EXTRACTED]
 - [[unit()_5]] - `calls` [EXTRACTED]
 

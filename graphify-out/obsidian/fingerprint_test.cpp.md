@@ -463,15 +463,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `contains` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()]] - `contains` [EXTRACTED]
-- [[any_place()_1]] - `contains` [EXTRACTED]
+- [[any()_1]] - `contains` [EXTRACTED]
+- [[any_place()_2]] - `contains` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()]] - `contains` [EXTRACTED]
+- [[code_of()_1]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]

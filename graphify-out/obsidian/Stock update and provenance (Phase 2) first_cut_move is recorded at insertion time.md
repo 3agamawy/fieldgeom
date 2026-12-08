@@ -42,7 +42,7 @@ tags:
 > }  // namespace fg::cache
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:818](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:818)
+Open in VS Code: [docs/ARCHITECTURE.md:817](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:817)
 
 Groups it belongs to:
 

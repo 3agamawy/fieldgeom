@@ -33,6 +33,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1406](vscode://file/C
 
 ## Connections
 - [[Out]] - `method` [EXTRACTED]
-- [[main()_5]] - `calls` [INFERRED]
+- [[main()_6]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

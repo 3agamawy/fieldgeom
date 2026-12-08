@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 9
 ---
 
 # Community 245
 
-**Members:** 5 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Place]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[at_6]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[box_6]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[solid_5]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[uint32_t_34]] - code
+- [[ReaderFuzz]] - code
+- [[TEST()_11]] - code - tests/reader_fuzz_test.cpp
+- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
+- [[below()]] - code - tests/reader_fuzz_test.cpp
+- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
+- [[mt19937_64_3]] - code
+- [[read_file()_3]] - code - tests/reader_fuzz_test.cpp
+- [[size_t_18]] - code
+- [[string_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[Place]] - degree 7, connects to 3 communities
+- [[TEST()_11]] - degree 6, connects to 2 communities
+- [[corrupt()]] - degree 5, connects to 1 community
+- [[below()]] - degree 4, connects to 1 community
+- [[read_file()_3]] - degree 3, connects to 1 community

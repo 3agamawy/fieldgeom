@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 97"
+community: "Community 26"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_26
 ---
 
 # Persistent identity (patch_id): each surface patch maps back to its face and assembly instance
@@ -41,4 +41,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:23](vscode://file/C:/Users/3agamawy/fiel
 - [[Zhang et al. 2025 B-Rep Distance Functions (BR-DF)]] - `semantically_similar_to` [INFERRED]
 - [[fieldgeom column STEP read-only and STL, faces become field leaves, an analytic field graph, batch f(p) with distance, face id and bound, Booleans are min and max, a GPU brick cache with a ce_f3cefd06]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_97
+#graphify/rationale #graphify/EXTRACTED #community/Community_26

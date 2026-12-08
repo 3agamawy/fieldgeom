@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Seen]] - code - src/mesh/elements.h
-- [[distance_5]] - code - src/mesh/elements.h
-- [[normal_3]] - code - src/mesh/elements.h
-- [[point_6]] - code - src/mesh/elements.h
+- [[distance_3]] - code - src/mesh/elements.h
+- [[normal_2]] - code - src/mesh/elements.h
+- [[point_4]] - code - src/mesh/elements.h
 - [[radius_2]] - code - src/mesh/elements.h
 - [[toward]] - code - src/mesh/elements.h
 
@@ -29,8 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Seen]] - degree 7, connects to 2 communities

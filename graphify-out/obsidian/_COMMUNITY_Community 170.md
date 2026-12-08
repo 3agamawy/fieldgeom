@@ -18,8 +18,8 @@ Where its members come from:
 - [[Fine_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[View]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[allow_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[cells_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[count_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[cells_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[count_8]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[error_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[fine_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[first_3]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -28,7 +28,7 @@ Where its members come from:
 - [[nodes_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[scale_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[side_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[slack_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[slack]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[words_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_9]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_10]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -47,16 +47,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 86]]
 - 3 edges to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_B-rep Topology Types]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 
 ## Top bridge nodes
 - [[View]] - degree 34, connects to 12 communities

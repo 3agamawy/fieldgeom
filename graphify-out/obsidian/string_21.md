@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 152"
+community: "Community 155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_155
 ---
 
 # string
@@ -17,18 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-copy()_2]] - `references` [EXTRACTED]
-- [[dot-device()_1]] - `references` [EXTRACTED]
-- [[dot-evaluate()_2]] - `references` [EXTRACTED]
-- [[dot-fail()_6]] - `references` [EXTRACTED]
-- [[dot-score()_1]] - `references` [EXTRACTED]
-- [[dot-why()]] - `references` [EXTRACTED]
-- [[dot-why()_1]] - `references` [EXTRACTED]
-- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()_1]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[OnCard]] - `references` [EXTRACTED]
-- [[card_there()]] - `references` [EXTRACTED]
+- [[fingerprint_code()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_155

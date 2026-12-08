@@ -66,7 +66,7 @@ FG_HD int vote(std::uint32_t head, const float* v, V3 p, const FootF& f, float a
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 - [[size()]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [EXTRACTED]

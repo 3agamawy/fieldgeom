@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 29
 ---
 
 # Community 53
 
-**Members:** 28 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Features_8]] - code
+- [[dot-params()]] - code - include/fieldgeom/graph/graph.h
+- [[Features_7]] - code
 - [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - rationale - docs/DECISIONS.md
 - [[Report]] - code - apps/fg/features.cpp
 - [[Scene_15]] - code
@@ -39,7 +40,7 @@ Where its members come from:
 - [[string_60]] - code
 - [[string_view_24]] - code
 - [[text_of()_3]] - code - apps/fg/features.cpp
-- [[vector_66]] - code
+- [[vector_65]] - code
 - [[write_json()_1]] - code - apps/fg/features.cpp
 - [[write_text()_1]] - code - apps/fg/features.cpp
 
@@ -51,19 +52,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 110]]
-- 7 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 137]]
 - 3 edges to [[_COMMUNITY_Community 80]]
 - 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 219]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 188]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes

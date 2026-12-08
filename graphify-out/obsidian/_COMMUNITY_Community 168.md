@@ -19,8 +19,8 @@ Where its members come from:
 - [[lower()]] - code - src/step/reader_units.cpp
 - [[reader_units.cpp]] - code - src/step/reader_units.cpp
 - [[si_exponent()]] - code - src/step/reader_units.cpp
-- [[string_30]] - code
-- [[string_view_13]] - code
+- [[string_27]] - code
+- [[string_view_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,27 +30,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 214]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 180]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 218]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Fixture Solid Builders]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 
@@ -59,4 +59,4 @@ SORT file.name ASC
 - [[reader_units.cpp]] - degree 8, connects to 3 communities
 - [[lower()]] - degree 4, connects to 1 community
 - [[si_exponent()]] - degree 3, connects to 1 community
-- [[string_30]] - degree 2, connects to 1 community
+- [[string_27]] - degree 2, connects to 1 community

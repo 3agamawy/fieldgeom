@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 214
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,6 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
+- [[C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH]] - concept - CMakeLists.txt
 - [[CMakeLists.txt]] - document - CMakeLists.txt
 - [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
 - [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
@@ -35,13 +36,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 36]]
 - 3 edges to [[_COMMUNITY_Community 175]]
-- 3 edges to [[_COMMUNITY_Community 36]]
 - 2 edges to [[_COMMUNITY_Community 168]]
 - 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
 - [[CMakeLists.txt]] - degree 7, connects to 3 communities

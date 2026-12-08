@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 157"
 location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_157
 ---
 
 # .normal_of()
@@ -45,8 +45,8 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:419](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [INFERRED]
+- [[norm()_1]] - `calls` [INFERRED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_157

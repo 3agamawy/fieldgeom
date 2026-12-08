@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 249
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[int64_t_3]] - code
-- [[uint64_t_18]] - code
+- [[dot-add()_2]] - code - bench/harness.h
+- [[dot-metric()]] - code - bench/harness.h
+- [[dot-no_accuracy()]] - code - bench/harness.h
+- [[Context_3]] - code
+- [[function_4]] - code
+- [[main()_3]] - code - bench/main.cpp
+- [[probe_model()]] - code - bench/main.cpp
+- [[string_view_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 142]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Exchange-File Records]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 216]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[dot-report_failure()]] - degree 8, connects to 4 communities
-- [[ExchangeFilefind()]] - degree 4, connects to 2 communities
-- [[uint64_t_18]] - degree 3, connects to 1 community
+- [[dot-add()_2]] - degree 5, connects to 3 communities
+- [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
+- [[string_view_19]] - degree 4, connects to 1 community

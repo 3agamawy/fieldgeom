@@ -37,7 +37,7 @@ Where its members come from:
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
 - [[size_t_4]] - code
 - [[span_3]] - code
-- [[string_4]] - code
+- [[string_3]] - code
 - [[string_view_3]] - code
 - [[string_view_4]] - code
 - [[type_of()]] - code - src/graph/history.cpp
@@ -51,19 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 137]]
 - 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 5 communities
+- [[history.cpp]] - degree 15, connects to 4 communities
 - [[History]] - degree 18, connects to 3 communities
 - [[apply()]] - degree 9, connects to 3 communities
 - [[Command]] - degree 5, connects to 2 communities

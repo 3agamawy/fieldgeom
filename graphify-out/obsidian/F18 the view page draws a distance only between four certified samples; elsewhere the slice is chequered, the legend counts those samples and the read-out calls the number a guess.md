@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 228"
+community: "Community 212"
 location: "L162"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_212
 ---
 
 # F18: the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:162](vscode://file/C:/Users/3agamawy/fieldge
 - [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - `references` [EXTRACTED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_228
+#graphify/rationale #graphify/EXTRACTED #community/Community_212

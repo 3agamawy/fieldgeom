@@ -27,7 +27,7 @@ std::string feature_text(const graph::Features& all, graph::FeatureId id) {
 
 ## Connections
 - [[FeatureId]] - `references` [EXTRACTED]
-- [[Features_8]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[string_60]] - `references` [EXTRACTED]

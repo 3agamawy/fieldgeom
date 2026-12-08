@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 108"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_108
 ---
 
 # Ends
@@ -33,7 +33,7 @@ struct Ends {
 - [[ends_of()]] - `references` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[offer_ends()]] - `references` [EXTRACTED]
-- [[p0_1]] - `defines` [EXTRACTED]
-- [[p1_1]] - `defines` [EXTRACTED]
+- [[p0]] - `defines` [EXTRACTED]
+- [[p1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_108

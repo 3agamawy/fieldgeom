@@ -52,9 +52,10 @@ tags:
 > least, and a simulation asks the reference only where that point could be the nearest place: 9 of
 > 1,024,000 places on `nist_ctc_04_asme1_rd`, 0.007 of 0.29 s.
 >
-> **What limits it.** The GPU's own work is over 90% of the time (0.28 of 0.31 s), so a faster GPU or
-> more of them should help nearly in full. That is not measured: there is one GPU here, and two
-> engines on it only show that the split is right.
+> **What limits it.** Asking the reference takes 0.007 of 0.29 s. The other 0.28 s is taken to be the
+> GPU's own work, so a faster GPU or more of them should help nearly in full. Neither is measured:
+> the GPU's work was not timed apart from the processor's work around it, there is one GPU here,
+> and two engines on it only show that the split is right.
 >
 > **Not better yet.** On `nist_ctc_02_asme1_rc`, which has 34 faces that are not evaluated, 981 of
 > 1,000 scores are a range and not a number. `grooved_shaft` was not run: the computer does not have

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 194
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FileInfo]] - code - include/fieldgeom/io/importer.h
-- [[application_protocol]] - code - include/fieldgeom/io/importer.h
-- [[bytes]] - code - include/fieldgeom/io/importer.h
-- [[complete_1]] - code - include/fieldgeom/io/importer.h
-- [[format]] - code - include/fieldgeom/io/importer.h
-- [[lines]] - code - include/fieldgeom/io/importer.h
-- [[name_21]] - code - include/fieldgeom/io/importer.h
-- [[originating_system]] - code - include/fieldgeom/io/importer.h
-- [[preprocessor]] - code - include/fieldgeom/io/importer.h
-- [[schemas]] - code - include/fieldgeom/io/importer.h
-- [[time_stamp]] - code - include/fieldgeom/io/importer.h
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_2]] - code - include/fieldgeom/graph/feature.h
+- [[kind_11]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span_13]] - code
+- [[span_14]] - code
+- [[string_view_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[FileInfo]] - degree 17, connects to 6 communities
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 2 communities
+- [[catalogue()]] - degree 3, connects to 1 community

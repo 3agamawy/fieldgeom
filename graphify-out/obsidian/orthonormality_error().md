@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 242"
 location: "L43"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_154
+  - community/Community_242
 ---
 
 # orthonormality_error()
@@ -29,9 +29,9 @@ double orthonormality_error(const Frame3& f) {
 ## Connections
 - [[dot-transform_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
-- [[placed()_2]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[placed()_1]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_154
+#graphify/code #graphify/INFERRED #community/Community_242

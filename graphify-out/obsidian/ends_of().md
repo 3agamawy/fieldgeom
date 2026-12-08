@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 108"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_108
 ---
 
 # ends_of()
@@ -38,4 +38,4 @@ Ends ends_of(const Stretch& st, const IVec3& p) {
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[start_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_108

@@ -25,9 +25,9 @@ Where its members come from:
 - [[build_all()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[build_tree()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cell_count]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cells]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[cells_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_8]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[grid]] - code - include/fieldgeom/brep/brick_tree.h
 - [[grid_level]] - code - include/fieldgeom/brep/brick_tree.h
@@ -57,14 +57,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes

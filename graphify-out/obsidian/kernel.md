@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 252"
+community: "Community 28"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_28
 ---
 
 # kernel
@@ -24,4 +24,4 @@ in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:23](vscode://file
 ## Connections
 - [[BrickTimes]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_28

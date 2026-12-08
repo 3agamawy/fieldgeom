@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 94"
-location: "L44"
+community: "Community 234"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_234
 ---
 
 # Torus
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:44)
+in [[program.h]] · [include/fieldgeom/compile/program.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:35)
 
 ```cpp
-  Torus,  // these five are exact
+  Torus,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceKind]] - `case_of` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_234

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 25"
+community: "Community 239"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_239
 ---
 
 # PFace
@@ -57,10 +57,10 @@ struct PFace {
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
-- [[exact_4]] - `defines` [EXTRACTED]
+- [[exact_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
-- [[g]] - `defines` [EXTRACTED]
+- [[g_1]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
@@ -69,9 +69,9 @@ struct PFace {
 - [[known_1]] - `defines` [EXTRACTED]
 - [[left_of()]] - `references` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
-- [[nodes_4]] - `defines` [EXTRACTED]
+- [[nodes_2]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
-- [[order_1]] - `defines` [EXTRACTED]
+- [[order]] - `defines` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
@@ -84,6 +84,6 @@ struct PFace {
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube_1]] - `defines` [EXTRACTED]
 - [[uint32_t_35]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_239

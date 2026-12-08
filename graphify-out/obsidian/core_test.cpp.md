@@ -425,7 +425,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_24]] - `contains` [EXTRACTED]
+- [[TEST()_23]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -440,7 +440,7 @@ Opening comment:
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_25]] - `imports` [EXTRACTED]
+- [[span_24]] - `imports` [EXTRACTED]
 - [[string_87]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]

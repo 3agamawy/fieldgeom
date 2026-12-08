@@ -14,24 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
-> - **A C++ service, not a Python one.** The engine and its facade are C++. A small C++ server keeps
->   the application to one executable that also serves the UI's files, with no Python runtime to
->   install at a customer. cpp-httplib is a single header with blocking sockets and a thread pool,
->   which is enough for one user on one machine. Its README documents streamed request bodies and
->   chunked responses and links a server-sent-events example. P4 begins by confirming it on the
->   three things the protocol needs (streamed uploads, ranged downloads, the event stream). If it
->   falls short, or when many users share one server, the transport is replaced behind the same
->   protocol. The alternative, a Python service on the nanobind bindings, is faster to write and
->   heavier to ship. Changing later costs a rewrite of a thin layer, not of the protocol.
-> - **Server-sent events, not WebSockets.** Progress flows one way, from server to browser. Commands
->   and cancellation are ordinary requests. One fewer protocol to secure and to proxy.
-> - **three.js** is the most widely used rendering library for CAD-like viewers and stays out of the
->   way. **React** is proposed because the Phase 4 product has a great deal of interface state
->   (feature tree, operation list, tool library, property panels) and the largest pool of people
->   who know it.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
+> *As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
+> typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
+> `graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
+> `feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
+> history entry and are all applied or none. `History` holds whole shapes, so a revision does not
+> yet share what it did not change with the one before, and an edit after an undo drops what was
+> undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
+> comes with the service (P4).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1309](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1309)
+Open in VS Code: [docs/ARCHITECTURE.md:1186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1186)
 <!-- context:end -->
 
 ## Connections

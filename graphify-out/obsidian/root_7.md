@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 57"
-location: "L45"
+community: "Community 74"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_74
 ---
 
 # root
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:45)
+in [[brep_support.h]] · [tests/brep_support.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:51)
 
 ```cpp
-struct SetRoot {  // "graph.set_root"
   NodeId root;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SetRoot]] - `defines` [EXTRACTED]
+- [[Twin]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_74

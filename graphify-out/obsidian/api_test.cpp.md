@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_82
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 515 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 516 lines
 
 Recent commits:
 
+- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
@@ -31,7 +32,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (515 lines)
+> [!abstract]- Full source (516 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -463,8 +464,9 @@ Opening comment:
 >       const fg::eval::Sample& b = quick->samples()[i];
 >       EXPECT_EQ(a.value, exact->samples()[i].value) << file;
 >       const double allowed = a.error_bound + b.error_bound;
+>       // What was allowed is on top of the gaps of the file. These files have none to speak of.
 >       wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status &&
->                        (b.error_bound <= 1e-3 || b.value == a.value)
+>                        (b.error_bound <= 1e-3 + 1e-9 || b.value == a.value)
 >                    ? 0
 >                    : 1;
 >       if (a.patch == b.patch) continue;
@@ -554,7 +556,7 @@ Opening comment:
 ## Connections
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_20]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -576,10 +578,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_25]] - `imports` [EXTRACTED]
+- [[span_24]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[string_87]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[vector_90]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_82

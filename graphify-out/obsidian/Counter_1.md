@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 247"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_247
 ---
 
 # Counter
@@ -90,8 +90,8 @@ struct Counter {
 - [[dot-gather()]] - `method` [EXTRACTED]
 - [[dot-leaf()]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[reach_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_247

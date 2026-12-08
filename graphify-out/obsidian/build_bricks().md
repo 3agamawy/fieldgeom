@@ -55,8 +55,8 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 - [[bricks_of()]] - `calls` [INFERRED]
 - [[build_all()]] - `calls` [INFERRED]
 - [[fine_of()]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
+- [[run()_1]] - `calls` [INFERRED]
+- [[shared_ptr_11]] - `references` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

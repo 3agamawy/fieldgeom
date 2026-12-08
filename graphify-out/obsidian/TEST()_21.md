@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "tests/prim_test.cpp"
 type: "code"
-community: "B-spline Forms"
-location: "L99"
+community: "Community 69"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_69
 ---
 
 # TEST()
@@ -14,44 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
+in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FloatingPoint.RoundsToNearestWithoutContractionOrReassociation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
-- [`Interval.PointOperationsEncloseTheExactResultWithinOneStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:116)
-- [`Interval.OperationsOnIntervalsEncloseEveryPointResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:137)
-- [`Interval.AWiderInputNeverGivesANarrowerResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:172)
-- [`Interval.MinMaxAbsNegationAndHullAreExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:190)
-- [`Interval.OperationsThatAreExactByNatureAddNoWidth`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:203)
-- [`Interval.ZeroAndInfinity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:222)
-- [`Interval.ComparisonsAreThreeValued`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:246)
+- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
+- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
+- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
+- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
+- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
+- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
+- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
+- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
+- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
+- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
+- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
+- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
 <!-- context:end -->
 
 ## Connections
-- [[AWiderInputNeverGivesANarrowerResult]] - `references` [EXTRACTED]
-- [[ComparisonsAreThreeValued]] - `references` [EXTRACTED]
-- [[FloatingPoint]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[MinMaxAbsNegationAndHullAreExact]] - `references` [EXTRACTED]
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - `references` [EXTRACTED]
-- [[OperationsThatAreExactByNatureAddNoWidth]] - `references` [EXTRACTED]
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - `references` [EXTRACTED]
-- [[RoundsToNearestWithoutContractionOrReassociation]] - `references` [EXTRACTED]
-- [[ZeroAndInfinity]] - `references` [EXTRACTED]
-- [[certainly_less()]] - `calls` [INFERRED]
-- [[encloses()]] - `calls` [EXTRACTED]
-- [[exact_product()]] - `calls` [EXTRACTED]
-- [[exact_quotient()]] - `calls` [EXTRACTED]
-- [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()]] - `calls` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[one_step_wide()]] - `calls` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[possibly_less()]] - `calls` [INFERRED]
-- [[random_interval()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
+- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
+- [[FaceNumbers]] - `references` [EXTRACTED]
+- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
+- [[HandComputedValues]] - `references` [EXTRACTED]
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
+- [[Prim]] - `references` [EXTRACTED]
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
+- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
+- [[SizesAreChecked]] - `references` [EXTRACTED]
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[cases()_1]] - `calls` [INFERRED]
+- [[check()_2]] - `calls` [INFERRED]
+- [[f]] - `calls` [INFERRED]
+- [[inside()_1]] - `calls` [INFERRED]
+- [[label()_1]] - `calls` [INFERRED]
+- [[prim_test.cpp]] - `contains` [EXTRACTED]
+- [[query_points()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[sample_surface()]] - `calls` [INFERRED]
+- [[width()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_69

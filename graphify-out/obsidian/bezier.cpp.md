@@ -1071,7 +1071,7 @@ Opening comment:
 - [[multiply()]] - `contains` [EXTRACTED]
 - [[nearest_on()_2]] - `contains` [EXTRACTED]
 - [[pieces_of()]] - `contains` [EXTRACTED]
-- [[point_at()]] - `contains` [EXTRACTED]
+- [[point_at()_1]] - `contains` [EXTRACTED]
 - [[refuse()]] - `contains` [EXTRACTED]
 - [[restricted()]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `contains` [EXTRACTED]

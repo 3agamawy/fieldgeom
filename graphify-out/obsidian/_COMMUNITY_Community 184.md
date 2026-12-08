@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 17
 ---
 
 # Community 184
 
-**Members:** 32 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-bytes()]] - code - include/fieldgeom/brep/bricks.h
-- [[dot-view()]] - code - include/fieldgeom/brep/bricks.h
-- [[Bricks]] - code - include/fieldgeom/brep/bricks.h
-- [[Cell_3]] - code
-- [[FaceSet_5]] - code
-- [[Fine_6]] - code
-- [[Placed_5]] - code
-- [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
-- [[Tally_2]] - code - tests/bricks_test.cpp
-- [[cells_5]] - code - include/fieldgeom/brep/bricks.h
-- [[compare()]] - code - tests/bricks_test.cpp
-- [[evaluate()]] - code - src/brep/bricks_build.cpp
-- [[fine_5]] - code - include/fieldgeom/brep/bricks.h
-- [[grid_2]] - code - include/fieldgeom/brep/bricks.h
-- [[nodes_2]] - code - include/fieldgeom/brep/bricks.h
-- [[points_9]] - code - tests/bricks_test.cpp
-- [[redone]] - code - tests/bricks_test.cpp
-- [[report()]] - code - tests/bricks_test.cpp
-- [[set_1]] - code - include/fieldgeom/brep/bricks.h
-- [[shape_7]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_14]] - code
-- [[slack_2]] - code - include/fieldgeom/brep/bricks.h
-- [[span_14]] - code
-- [[string_35]] - code
-- [[tables_3]] - code - include/fieldgeom/brep/bricks.h
-- [[unknown_3]] - code - tests/bricks_test.cpp
-- [[used_1]] - code - tests/bricks_test.cpp
-- [[vector_40]] - code
-- [[words_2]] - code - include/fieldgeom/brep/bricks.h
-- [[worst_bound]] - code - tests/bricks_test.cpp
-- [[worst_error]] - code - tests/bricks_test.cpp
-- [[wrong]] - code - tests/bricks_test.cpp
+- [[Brute_1]] - code - tests/bezier_test.cpp
+- [[Ref]] - code - tests/bezier_test.cpp
+- [[at_3]] - code - tests/bezier_test.cpp
+- [[brute_nearest()]] - code - tests/bezier_test.cpp
+- [[distance_2]] - code - tests/bezier_test.cpp
+- [[first_4]] - code - tests/bezier_test.cpp
+- [[function_1]] - code
+- [[pieces_1]] - code - tests/bezier_test.cpp
+- [[pts]] - code - tests/bezier_test.cpp
+- [[size_t_15]] - code
+- [[spans]] - code - tests/bezier_test.cpp
+- [[string_32]] - code
+- [[t]] - code - tests/bezier_test.cpp
+- [[to_ref]] - code - tests/bezier_test.cpp
+- [[ts]] - code - tests/bezier_test.cpp
+- [[vector_34]] - code
+- [[what]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,23 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 180]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 179]]
+- 12 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 207]]
 
 ## Top bridge nodes
-- [[Bricks]] - degree 39, connects to 9 communities
-- [[evaluate()]] - degree 8, connects to 3 communities
-- [[compare()]] - degree 7, connects to 3 communities
-- [[Tally_2]] - degree 11, connects to 2 communities
-- [[report()]] - degree 5, connects to 2 communities
+- [[Ref]] - degree 24, connects to 4 communities
+- [[brute_nearest()]] - degree 6, connects to 3 communities
+- [[Brute_1]] - degree 4, connects to 1 community
+- [[function_1]] - degree 2, connects to 1 community
+- [[at_3]] - degree 2, connects to 1 community

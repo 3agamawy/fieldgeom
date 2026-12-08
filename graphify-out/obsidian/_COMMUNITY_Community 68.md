@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 68
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,7 +19,6 @@ Where its members come from:
 - [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
 - [[dot-cancelled()_1]] - code - src/api/engine.cpp
 - [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
 - [[dot-report()]] - code - include/fieldgeom/core/job.h
 - [[dot-report()_4]] - code - src/core/job.cpp
 - [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
@@ -38,8 +37,8 @@ Where its members come from:
 - [[shape_scene()]] - code - src/api/scene.cpp
 - [[shared_ptr_21]] - code
 - [[string_66]] - code
-- [[string_view_26]] - code
 - [[string_view_27]] - code
+- [[string_view_28]] - code
 - [[to__1]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -50,35 +49,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 150]]
+- 7 edges to [[_COMMUNITY_Community 150]]
 - 5 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 216]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 121]]
 - 2 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 142]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
 - [[JobContext]] - degree 32, connects to 16 communities
-- [[dot-import()_2]] - degree 9, connects to 5 communities
 - [[build_scene()]] - degree 6, connects to 3 communities
 - [[describe()_3]] - degree 4, connects to 3 communities
 - [[shape_scene()]] - degree 10, connects to 2 communities
+- [[Share]] - degree 7, connects to 2 communities

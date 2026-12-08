@@ -38,6 +38,6 @@ tags:
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[Array]] - `references` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

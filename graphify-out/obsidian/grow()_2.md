@@ -58,7 +58,7 @@ std::uint32_t grow(std::vector<Node>& nodes, std::vector<std::uint32_t>& order, 
 
 ## Connections
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
-- [[Node_19]] - `references` [EXTRACTED]
+- [[Node_5]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[grow()_2]] - `calls` [EXTRACTED]
 - [[uint32_t_57]] - `references` [EXTRACTED]

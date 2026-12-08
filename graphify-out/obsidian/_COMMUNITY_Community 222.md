@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 222
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_3]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_4]] - code - include/fieldgeom/core/diagnostic.h
-- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_32]] - code
+- [[card_1]] - code - src/api/gpu_evaluator.cpp
+- [[impl_]] - code - src/api/gpu_evaluator.h
+- [[leaf_3]] - code - src/api/gpu_evaluator.cpp
+- [[mutex_1]] - code
+- [[mutex_4]] - code - src/api/gpu_evaluator.cpp
+- [[program_2]] - code - src/api/gpu_evaluator.cpp
+- [[reference_1]] - code - src/api/gpu_evaluator.cpp
+- [[slack_1]] - code - src/api/gpu_evaluator.cpp
+- [[uint32_t_33]] - code
+- [[unique_ptr_8]] - code
+- [[use_3]] - code - src/api/gpu_evaluator.cpp
+- [[vector_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 159]]
 - 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 202]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[Diagnostic]] - degree 25, connects to 9 communities
+- [[impl_]] - degree 18, connects to 6 communities

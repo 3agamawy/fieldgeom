@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 110"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_82
 ---
 
 # probe.cpp
@@ -18,6 +18,7 @@ File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe
 
 Recent commits:
 
+- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
 - 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
@@ -51,7 +52,7 @@ Recent commits:
 >     "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--gpu] [--json]\n"
 >     "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
 >     "coordinates are in millimetres; a points file holds three numbers per line\n"
->     "--gpu: answers within 0.001 mm from the GPU, where it can give them\n";
+>     "--gpu: answers from the GPU where it is within 0.001 mm, on top of the gaps of the file\n";
 >
 > // What --gpu asks for (docs/reports/STEP5.md, stage 3).
 > constexpr double kGpuWithin = 0.001;
@@ -364,7 +365,7 @@ Recent commits:
 
 ## Connections
 - [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `rationale_for` [INFERRED]
-- [[Model_21]] - `imports` [EXTRACTED]
+- [[Model_11]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -390,4 +391,4 @@ Recent commits:
 - [[write_json()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_82

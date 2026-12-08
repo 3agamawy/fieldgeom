@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 10
 ---
 
 # Community 235
 
-**Members:** 3 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - rationale - docs/DECISIONS.md
-- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - rationale - docs/DECISIONS.md
-- [[Two defects found by the public files in part 2d, each fixed with a test a vertex just before a closed curve's seam read as its start, and small torus patches left unevaluated]] - concept - docs/reports/P2.md
+- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
+- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
+- [[html_text()]] - code - apps/fg/cli.cpp
+- [[index_page()]] - code - apps/fg/cli.cpp
+- [[run()_3]] - code - apps/fg/cli.cpp
+- [[string_45]] - code
+- [[string_view_18]] - code
+- [[vector_45]] - code
+- [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +33,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 6 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 214]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - degree 2, connects to 1 community
-- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - degree 2, connects to 1 community
+- [[view()]] - degree 17, connects to 9 communities
+- [[run()_3]] - degree 8, connects to 5 communities
+- [[index_page()]] - degree 7, connects to 3 communities
+- [[string_45]] - degree 6, connects to 2 communities
+- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - degree 3, connects to 2 communities

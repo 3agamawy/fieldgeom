@@ -71,7 +71,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
     double seconds = 0.0;
     solids.push_back(gpu::BrickEngine::build(*tables, seconds, why));
     if (solids.back() == nullptr) return nullptr;
-    out->impl_->slack = std::max(out->impl_->slack, set->info().tolerance);
+    // The allowance the bricks were proven with, which is also the reference's: about twice the
+    // largest gap of the file. One gap alone would state too little.
+    out->impl_->slack = std::max(out->impl_->slack, tables->plan.slack);
   }
   out->impl_->card = gpu::BrickEngine::join(std::move(solids), places, why);
   if (out->impl_->card == nullptr) return nullptr;
@@ -91,7 +93,7 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[Program]] - `references` [EXTRACTED]
 - [[frame_of()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

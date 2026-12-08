@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 152"
+community: "Community 131"
 location: "L368"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_131
 ---
 
 # .stand()
@@ -49,8 +49,8 @@ tags:
 - [[BrickEnginejoin()_1]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Place_5]] - `references` [EXTRACTED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
-- [[span_12]] - `references` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_131

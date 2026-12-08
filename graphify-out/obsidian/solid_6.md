@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 29"
-location: "L54"
+community: "Community 24"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_24
 ---
 
 # solid
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:54)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:28)
 
 ```cpp
-  std::uint32_t solid = 0;                // and of which solid
+  std::array<double, 3> size{};  // radii and half lengths
+  double by = 0.0;               // Grow: the field minus this
+  ResourceId solid;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Score]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 159"
-location: "L191"
+community: "B-rep Topology Types"
+location: "L546"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/B-rep_Topology_Types
 ---
 
 # scene
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:191)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:546](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:546)
 
 ```cpp
-  std::shared_ptr<const Scene> scene;
+  std::shared_ptr<const fg::api::Scene> scene;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LoadJobImpl]] - `defines` [EXTRACTED]
+- [[Loaded_1]] - `defines` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[load_path()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types

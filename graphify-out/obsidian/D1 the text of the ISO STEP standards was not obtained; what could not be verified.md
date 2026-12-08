@@ -18,7 +18,7 @@ tags:
 > **D1. The text of the ISO STEP standards.** Paywalled and not used. What was obtained instead is in
 > `DECISIONS.md`, P6 to P9. What could not be obtained or verified:
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:343](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:343)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:364](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:364)
 <!-- context:end -->
 
 ## Connections

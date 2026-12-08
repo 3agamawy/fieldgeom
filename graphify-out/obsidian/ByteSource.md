@@ -50,7 +50,7 @@ class ByteSource {
 - [[LoadJobImpl]] - `references` [EXTRACTED]
 - [[MemorySource]] - `inherits` [EXTRACTED]
 - [[P1.1 core additions, B-rep data model, byte sources]] - `implements` [INFERRED]
-- [[TEST()_24]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `references` [EXTRACTED]
 - [[read_all()]] - `references` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 

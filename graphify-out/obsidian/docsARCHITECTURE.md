@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,535 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,545 lines
 
 Recent commits:
 
+- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
 - 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
 - 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
-- and 2 earlier
+- and 3 earlier
 
 ### Full text
 
@@ -725,6 +725,8 @@ struct EvalOptions {
   Certify certify = Certify::Witness;
   double exact_tolerance_mm = 0.0;      // for Certify::Exact
   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
+  double within_mm = 0.0;               // above 0: a certified value may be off by this, on top of the
+                                        // file's gaps, and a GPU may answer. 0: the reference, bit for bit
 };
 
 class Evaluator {
@@ -732,6 +734,7 @@ class Evaluator {
   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
                     std::span<Sample> out) const = 0;
   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+  virtual std::size_t batch() const;    // how many points to ask for at once
   virtual ~Evaluator() = default;
 };
 
@@ -1180,6 +1183,13 @@ building a field. Each job class gives its own typed result (`result()`, `scene(
 only after it succeeded; `wait()` returns the final state and `failure()` the reason in words. A
 batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
 samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
+
+Since step 5 (interface 0.4.0) an engine made with `EngineConfig::gpu` answers on the GPU where the
+caller allows an error (`EvalOptions::within_mm` above 0) and the field is solids in their places.
+Everything else, and every point the GPU leaves open, goes to the reference. `EvalJob::gpu()` and
+`SurfaceJob::gpu()` return a `GpuUse`: whether the GPU was used, why not, and how many points it
+left to the reference. Simulations of a tool (`brep::score`, `gpu::score`) are not behind this
+facade yet (`OPEN_QUESTIONS.md`, B15).
 
 ###### 12.3 Commands, revisions, undo and redo
 

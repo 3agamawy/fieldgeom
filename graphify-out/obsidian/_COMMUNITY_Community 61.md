@@ -38,7 +38,7 @@ Where its members come from:
 - [[pieces_5]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[solids_9]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_47]] - code
+- [[uint32_t_46]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
 - [[vector_70]] - code
 - [[vertices_4]] - code - include/fieldgeom/brep/check.h
@@ -51,11 +51,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes

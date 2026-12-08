@@ -48,6 +48,7 @@ class Job {
 - [[dot-progress()]] - `method` [EXTRACTED]
 - [[dot-wait()]] - `method` [EXTRACTED]
 - [[Core_1]] - `references` [EXTRACTED]
+- [[Core_2]] - `references` [EXTRACTED]
 - [[EvalJob]] - `inherits` [EXTRACTED]
 - [[ImportJob]] - `inherits` [EXTRACTED]
 - [[Jobcancel()]] - `method` [EXTRACTED]

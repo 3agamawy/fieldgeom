@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 175"
+community: "Community 236"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_236
 ---
 
 # .metrics()
@@ -25,6 +25,6 @@ tags:
 - [[Context]] - `method` [EXTRACTED]
 - [[Metric]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `calls` [INFERRED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_236

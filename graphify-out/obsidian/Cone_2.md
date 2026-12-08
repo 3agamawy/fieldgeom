@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 94"
-location: "L42"
+community: "Community 234"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_234
 ---
 
 # Cone
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:42)
+in [[program.h]] · [include/fieldgeom/compile/program.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:34)
 
 ```cpp
   Cone,
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:42](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceKind]] - `case_of` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_234

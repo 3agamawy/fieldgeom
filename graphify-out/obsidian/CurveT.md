@@ -48,7 +48,7 @@ struct CurveT {
 - [[fat]] - `defines` [EXTRACTED]
 - [[flags]] - `defines` [EXTRACTED]
 - [[hi]] - `defines` [EXTRACTED]
-- [[kind_5]] - `defines` [EXTRACTED]
+- [[kind_4]] - `defines` [EXTRACTED]
 - [[len]] - `defines` [EXTRACTED]
 - [[lo]] - `defines` [EXTRACTED]
 - [[n0]] - `defines` [EXTRACTED]
