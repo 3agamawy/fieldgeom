@@ -1267,7 +1267,7 @@ function buildReport() {
     ['Vertices', s.vertices], ['Placed parts', model.instances.length]]);
   if (s.faces_not_exact > 0) {
     side.appendChild(el('p', plural(s.faces_not_exact, 'face is', 'faces are') +
-        ' not evaluated exactly yet: a surface or an edge curve that is read later.', 'warn'));
+        ' not evaluated exactly: the surface, an edge curve or the outline could not be used.', 'warn'));
   }
 
   section(side, 'Units');
@@ -1333,7 +1333,7 @@ function buildReport() {
     table(side, ['Entity type', 'Count', 'Treatment', 'Reported'],
           left.map((c) => [c.type.split('+').join(' + '), c.count,
                            c.treatment + (c.kind && c.treatment !== 'read' ? ': ' + c.kind : ''), c.reported]), [1, 3], [0]);
-    side.appendChild(el('p', '"deferred": recognized, read in a later step (freeform geometry). "unsupported": recognized,' +
+    side.appendChild(el('p', '"deferred": B-spline geometry of a form that is not read. "unsupported": recognized,' +
         ' not read. "unknown": a type this reader does not know.', 'dim'));
   }
 

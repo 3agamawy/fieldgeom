@@ -306,8 +306,8 @@ TEST(BrepModel, KindNamesAndExactness) {
   EXPECT_FALSE(fg::brep::is_exact(CurveKind::BSpline));
 
   fg::brep::Model m;
-  m.surfaces.push_back({SurfaceKind::Plane, {}, {}, {}, false, {}});
-  m.surfaces.push_back({SurfaceKind::BSpline, {}, {}, {}, false, {}});
+  m.surfaces.emplace_back().kind = SurfaceKind::Plane;
+  m.surfaces.emplace_back().kind = SurfaceKind::BSpline;
   m.curves.push_back({CurveKind::Line, {}, {}, fg::brep::kNoIndex, {}});
   m.curves.push_back({CurveKind::BSpline, {}, {}, fg::brep::kNoIndex, {}});
   m.edges.push_back({0, 0, 1, 0.0, 1.0, true, {}});

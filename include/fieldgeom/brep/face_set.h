@@ -23,10 +23,12 @@ namespace fg::brep {
 
 struct FaceSetInfo {
   std::uint32_t faces = 0;       // faces of the solid
-  std::uint32_t exact = 0;       // evaluated exactly
+  std::uint32_t exact = 0;       // evaluated
+  std::uint32_t freeform = 0;    // of those, the ones evaluated as patches (brep/patch.h)
   std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
   std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
   bool closed = false;           // every shell is closed, so inside and outside exist
+  bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
   bool inside_out = false;       // the faces point into the material: read the other way round
   double tolerance = 0.0;        // the largest gap measured in the solid, in mm
   Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
@@ -41,7 +43,8 @@ enum class SignBy : std::uint8_t {
   None,      // not found: the value spans both signs
   Surface,   // the point is on the surface within the bound, so no sign is needed
   Features,  // from the nearest face, edge or vertex
-  Rays       // by counting crossings along a ray, because the nearest feature could not tell
+  Rays,      // by counting crossings along a ray, because the nearest feature could not tell
+  Walk       // from another point with no surface between the two, because rays could not tell
 };
 
 struct FaceSetSample {
@@ -54,7 +57,9 @@ struct FaceSetSample {
   // A box that contains a point of the surface, a nearest one up to the width of `value`.
   bool has_closest = false;
   IVec3 closest;
-  Vec3 gradient;                  // unit vector: the direction in which the distance grows
+  double clear =
+      0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
+  Vec3 gradient;  // unit vector: the direction in which the distance grows
   std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
   SignBy sign_by = SignBy::None;
 };
@@ -62,7 +67,8 @@ struct FaceSetSample {
 struct FaceSetQuery {
   bool hierarchy = true;  // false: test every face, for checking the hierarchy against
   bool rays_only =
-      false;  // true: take the sign from rays alone, for checking the other rule against
+      false;         // true: take the sign from rays alone, for checking the other rule against
+  bool walk = true;  // false: do not walk to another point for the sign
 };
 
 class FaceSet {
@@ -73,6 +79,9 @@ class FaceSet {
   //   face_set.unbounded (error): a face has no box either
   //   face_set.open (error): the solid is not closed, so it has no inside
   //   face_set.inside_out (warning): the solid is read the other way round
+  //   face_set.crossing (error): the surface passes through itself, so it has no clear inside.
+  //     Only looked for in solids with freeform faces, at a fixed number of places: when nothing
+  //     is found, nothing is proven
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
                                               double tolerance, Diagnostics& diagnostics);
@@ -89,7 +98,7 @@ class FaceSet {
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
   Tri in_trim(std::uint32_t face, const Vec3& q) const;
   // Is p inside the solid, by counting crossings along rays alone? This does not use any face
-  // normal. Maybe: no ray gave an answer.
+  // normal. Maybe: no ray gave an answer. A ray that may meet a freeform face gives none.
   Tri inside_by_rays(const Vec3& p) const;
 
   struct Data;

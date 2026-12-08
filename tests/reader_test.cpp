@@ -108,18 +108,32 @@ struct XFile {
   std::vector<XDiag> diags;
 };
 
-// One statement for each file. As one initializer the table ran MSVC out of heap space (C1060)
-// when the 51st file was added.
-const std::vector<XFile>& expected_files() {
-  static const std::vector<XFile> files = [] {
-    std::vector<XFile> all;
-#define FG_EXPECTED_FILE(...) all.push_back(XFile __VA_ARGS__);
+// Each file of the table is a variable of its own, set up by a function of its own that is not
+// optimized. As one initializer, and later as one function, the table ran MSVC out of heap space
+// (C1060).
+std::vector<XFile>& all_files() {
+  static std::vector<XFile> all;
+  return all;
+}
+bool add_file(XFile file) {
+  all_files().push_back(std::move(file));
+  return true;
+}
+#ifdef _MSC_VER
+#pragma optimize("", off)
+#endif
+#define FG_JOIN_NAMES(a, b) a##b
+#define FG_JOIN(a, b) FG_JOIN_NAMES(a, b)
+#define FG_EXPECTED_FILE(...) \
+  [[maybe_unused]] const bool FG_JOIN(kExpected, __COUNTER__) = add_file(XFile __VA_ARGS__);
 #include "step/expected_models.inc"
 #undef FG_EXPECTED_FILE
-    return all;
-  }();
-  return files;
-}
+#undef FG_JOIN
+#undef FG_JOIN_NAMES
+#ifdef _MSC_VER
+#pragma optimize("", on)
+#endif
+const std::vector<XFile>& expected_files() { return all_files(); }
 
 // ---------------------------------------------------------------- helpers
 std::string read_file(const std::string& name) {
@@ -224,7 +238,10 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
   // Criterion 3: counts and values. Every entity the generator wrote is there, nothing else.
   if (!lenient) {
     EXPECT_EQ(m.vertices.size(), x.vertices.size());
-    EXPECT_EQ(m.curves.size(), x.curves.size());
+    // The curves that surfaces sweep are kept with those of the edges.
+    const auto swept = std::count_if(m.surfaces.begin(), m.surfaces.end(),
+                                     [](const auto& s) { return s.curve != fg::brep::kNoIndex; });
+    EXPECT_EQ(m.curves.size(), x.curves.size() + static_cast<std::size_t>(swept));
     EXPECT_EQ(m.surfaces.size(), x.surfaces.size());
     EXPECT_EQ(m.edges.size(), x.edges.size());
     EXPECT_EQ(m.faces.size(), x.faces.size());
@@ -516,8 +533,8 @@ TEST(Reader, UnitVariantsAreTheSamePart) {
 // A file may refer to the same face a hundred thousand times. The reader stops at a budget
 // that an honest file of the same size cannot reach, and says so once.
 // ---------------------------------------------------------------- B-spline surfaces
-// A B-spline surface is not evaluated before P5. What the reader keeps of it is a box: the
-// surface lies inside the box of its control points as long as every weight is positive.
+// The reader keeps the data of a B-spline surface and a box: the surface lies inside the box of its
+// control points as long as every weight is positive.
 const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
   const fg::brep::Surface* found = nullptr;
   int count = 0;
@@ -527,7 +544,7 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
         found = &s;
         ++count;
       } else {
-        EXPECT_FALSE(s.boxed) << "only a surface that is not evaluated carries a box";
+        EXPECT_FALSE(s.boxed) << "only a B-spline surface carries a box";
       }
     }
   }
@@ -535,7 +552,7 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
   return count == 1 ? found : nullptr;
 }
 
-TEST(Reader, ABSplineSurfaceKeepsTheBoxOfItsControlPoints) {
+TEST(Reader, ABSplineSurfaceIsReadWithTheBoxOfItsControlPoints) {
   struct Case {
     const char* file;
     fg::Vec3 lo, hi;
@@ -549,6 +566,18 @@ TEST(Reader, ABSplineSurfaceKeepsTheBoxOfItsControlPoints) {
     EXPECT_TRUE(s->boxed);
     EXPECT_EQ(s->box.lo, c.lo);
     EXPECT_EQ(s->box.hi, c.hi);
+    ASSERT_EQ(s->spline, 0u);
+    ASSERT_EQ(r.parts[0].model.spline_surfaces.size(), 1u);
+    const fg::brep::BSplineSurface& b = r.parts[0].model.spline_surfaces[0];
+    EXPECT_EQ(b.degree_u, 1u);
+    EXPECT_EQ(b.degree_v, 1u);
+    EXPECT_EQ(b.rows, 2u);
+    ASSERT_EQ(b.points.size(), 4u);
+    EXPECT_EQ(b.points[0], c.lo);
+    EXPECT_EQ(b.points[3], c.hi);
+    EXPECT_TRUE(b.weights.empty());
+    EXPECT_EQ(b.knots_u, (std::vector<double>{0.0, 0.0, 1.0, 1.0}));
+    EXPECT_EQ(b.knots_v, b.knots_u);
     expect_accounting(r);
   }
   // The box is in millimetres like everything else: the same numbers read as metres.
@@ -590,7 +619,7 @@ std::string with_spline_surface(const std::string& points, const std::string& we
   return text;
 }
 
-TEST(Reader, ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox) {
+TEST(Reader, ARationalBSplineSurfaceIsReadWithItsWeights) {
   const std::string grid = "((#35,#36),(#37,#38))";
   ASSERT_NE(read_file("bracket_bspline.stp").find(grid), std::string::npos);
   const fg::io::ImportResult r = fg::step::read(with_spline_surface(grid, "((1.,1.),(1.,0.5))"),
@@ -601,7 +630,54 @@ TEST(Reader, ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox) {
   EXPECT_EQ(s->box.lo, (fg::Vec3{40.0, -1.0, -1.0}));
   EXPECT_EQ(s->box.hi, (fg::Vec3{40.0, 25.0, 5.0}));
   EXPECT_FALSE(r.diagnostics.has_errors());
-  EXPECT_EQ(r.diagnostics.count("step.deferred_surface"), 1u);
+  EXPECT_EQ(r.diagnostics.count("step.unsupported_surface"), 0u);
+  ASSERT_EQ(r.parts[0].model.spline_surfaces.size(), 1u);
+  EXPECT_EQ(r.parts[0].model.spline_surfaces[0].weights, (std::vector<double>{1.0, 1.0, 1.0, 0.5}));
+  expect_accounting(r);
+}
+
+TEST(Reader, ABSplineSurfaceOfTooHighADegreeKeepsOnlyItsBox) {
+  std::string text = read_file("bracket_bspline.stp");
+  const std::size_t at = text.find("=B_SPLINE_SURFACE_WITH_KNOTS(");
+  const std::size_t end = text.find(";", at);
+  ASSERT_TRUE(at != std::string::npos && end != std::string::npos);
+  std::string rows;
+  for (int i = 0; i < 18; ++i) {
+    rows += std::string(i == 0 ? "" : ",") + (i < 9 ? "(#35,#36)" : "(#37,#38)");
+  }
+  text.replace(at, end - at,
+               "=B_SPLINE_SURFACE_WITH_KNOTS('',17,1,(" + rows +
+                   "),.PLANE_SURF.,.F.,.F.,.F.,(18,18),(2,2),(0.,1.),(0.,1.),.UNSPECIFIED.)");
+  const fg::io::ImportResult r = fg::step::read(text, "degree17.stp", fg::null_job_context());
+  const fg::brep::Surface* s = spline_surface(r);
+  ASSERT_NE(s, nullptr);
+  EXPECT_TRUE(s->boxed);
+  EXPECT_EQ(s->spline, fg::brep::kNoIndex);
+  EXPECT_EQ(r.diagnostics.count("step.unsupported_surface"), 1u);
+  EXPECT_FALSE(r.diagnostics.has_errors());
+  expect_accounting(r);
+}
+
+TEST(Reader, SweptSurfacesAreReadWithTheirCurveAndWay) {
+  const fg::io::ImportResult r = import("cylinder_swept.stp");
+  ASSERT_EQ(r.parts.size(), 1u);
+  const fg::brep::Model& m = r.parts[0].model;
+  int revolutions = 0;
+  int extrusions = 0;
+  for (const fg::brep::Surface& s : m.surfaces) {
+    const bool turned = s.kind == fg::brep::SurfaceKind::Revolution;
+    if (!turned && s.kind != fg::brep::SurfaceKind::Extrusion) {
+      continue;
+    }
+    ++(turned ? revolutions : extrusions);
+    ASSERT_LT(s.curve, m.curves.size());
+    EXPECT_EQ(m.curves[s.curve].kind,
+              turned ? fg::brep::CurveKind::Line : fg::brep::CurveKind::Circle);
+    EXPECT_EQ(s.frame.z, (fg::Vec3{0.0, 0.0, 1.0}));
+  }
+  EXPECT_EQ(revolutions, 1);
+  EXPECT_EQ(extrusions, 1);
+  EXPECT_FALSE(r.diagnostics.has_errors());
   expect_accounting(r);
 }
 
@@ -633,6 +709,7 @@ TEST(Reader, ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox) {
     const fg::brep::Surface* s = spline_surface(r);
     ASSERT_NE(s, nullptr);
     EXPECT_FALSE(s->boxed);
+    EXPECT_EQ(s->spline, fg::brep::kNoIndex);
     EXPECT_GE(r.diagnostics.count(c.code), 1u);
     EXPECT_TRUE(r.diagnostics.has_errors());
     // The face is still there, with everything else of the part.

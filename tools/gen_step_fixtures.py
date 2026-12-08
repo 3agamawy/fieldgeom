@@ -1575,7 +1575,7 @@ def write_parts(out):
         out.file('box_unbalanced.stp', 'damaged', text, 0, [], [], d, True)
     single_unbalanced()
 
-    # --- content the reader recognizes and cannot evaluate yet -----------------------------------
+    # --- freeform surfaces, and content the reader recognizes and cannot evaluate -----------------
     s = box()
     top = s.surfs[s.faces[5][0]]
 
@@ -1611,14 +1611,10 @@ def write_parts(out):
     rational_curve.edge_range = (0.0, 1.0)
     s.curves[edge3[0]].written = rational_curve
     single(out, 'box_bspline.stp', 'unsupported', [s], check=False,
-           diags=lambda w, sh, m: [
-               ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][s.faces[5][0]],
-                w.line_of(sh.solids[0][1]['ids']['surface'][s.faces[5][0]]), 1),
-               ('brep.gap', sh.solids[0][0], 0, 1)])
+           diags=lambda w, sh, m: [('brep.gap', sh.solids[0][0], 0, 1)])
 
     # The bracket with the end face of its horizontal leg (the plane x = 40) written as a
     # B-spline surface: one flat patch that covers the face with 1 mm to spare on every side.
-    # The face is then known only as the box of the four control points.
     s = bracket_solid('bracket')
     end = s.faces[1][0]
 
@@ -1628,10 +1624,7 @@ def write_parts(out):
                      ".F.,.F.,(2,2),(2,2),(0.,1.),(0.,1.),.UNSPECIFIED.)" %
                      (pts[0][0], pts[0][1], pts[1][0], pts[1][1])), 'b_spline'
     s.surfs[end].written = end_patch
-    single(out, 'bracket_bspline.stp', 'unsupported', [s], genus=2, indirect=True,
-           diags=lambda w, sh, m: [
-               ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][end],
-                w.line_of(sh.solids[0][1]['ids']['surface'][end]), 1)])
+    single(out, 'bracket_bspline.stp', 'unsupported', [s], genus=2, indirect=True)
 
     s1 = cylinder_solid('revolved', (0.0, 0.0, 0.0), 6.0, 10.0)
     s2 = cylinder_solid('extruded', (30.0, 0.0, 0.0), 6.0, 10.0)
@@ -1648,8 +1641,7 @@ def write_parts(out):
         return w.add("SURFACE_OF_LINEAR_EXTRUSION('',#%d,#%d)" % (circ, vec)), 'extrusion'
     s1.surfs[s1.faces[1][0]].written = revolution
     s2.surfs[s2.faces[1][0]].written = extrusion
-    single(out, 'cylinder_swept.stp', 'unsupported', [s1, s2], check=False,
-           diags=[('step.deferred_surface', 0, 0, 2)])
+    single(out, 'cylinder_swept.stp', 'unsupported', [s1, s2], check=False)
 
     def open_shell(w, shape):
         # Five faces of a second box as a surface model, tied to the same product.

@@ -13,7 +13,7 @@
 // FG_CLASS(pattern, role, "label")
 //   What happens to an instance of a type that nothing the reader uses refers to. The first
 //   matching line wins. A pattern may begin or end with "*". Roles:
-//     Deferred     geometry that will be read in P5; today its faces are bound-only
+//     Deferred     B-spline geometry of a form that is not read; a face on it is bound-only
 //     Unsupported  geometry that is not read
 //     Ignored      not geometry: presentation, annotation, administration, property values
 
@@ -190,14 +190,18 @@ FG_CLASS("RATIONAL_B_SPLINE_CURVE", Known, "")
 FG_CLASS("BEZIER_CURVE", Known, "")
 FG_CLASS("UNIFORM_CURVE", Known, "")
 FG_CLASS("QUASI_UNIFORM_CURVE", Known, "")
-// Geometry that P5 will read.
-FG_CLASS("B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
-FG_CLASS("RATIONAL_B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
-FG_CLASS("BEZIER_*", Deferred, "B-spline geometry, read in P5")
-FG_CLASS("UNIFORM_SURFACE", Deferred, "B-spline geometry, read in P5")
-FG_CLASS("QUASI_UNIFORM_*", Deferred, "B-spline geometry, read in P5")
-FG_CLASS("SURFACE_OF_REVOLUTION", Deferred, "surface of revolution, read in P5")
-FG_CLASS("SURFACE_OF_LINEAR_EXTRUSION", Deferred, "extrusion surface, read in P5")
+// So are B-spline surfaces.
+FG_CLASS("B_SPLINE_SURFACE", Known, "")
+FG_CLASS("B_SPLINE_SURFACE_WITH_KNOTS", Known, "")
+FG_CLASS("RATIONAL_B_SPLINE_SURFACE", Known, "")
+FG_CLASS("BEZIER_SURFACE", Known, "")
+FG_CLASS("UNIFORM_SURFACE", Known, "")
+FG_CLASS("QUASI_UNIFORM_SURFACE", Known, "")
+// Relatives of them that no part is known to use.
+FG_CLASS("B_SPLINE_*", Deferred, "B-spline geometry that is not read")
+FG_CLASS("RATIONAL_B_SPLINE_*", Deferred, "B-spline geometry that is not read")
+FG_CLASS("BEZIER_*", Deferred, "B-spline geometry that is not read")
+FG_CLASS("QUASI_UNIFORM_*", Deferred, "B-spline geometry that is not read")
 // Geometry that is not read.
 FG_CLASS("DEGENERATE_TOROIDAL_SURFACE", Unsupported, "self-intersecting torus")
 FG_CLASS("OFFSET_*", Unsupported, "offset curve or surface")

@@ -45,6 +45,18 @@ inline fg::io::ImportResult import_step(const std::string& name) {
   return fg::step::read(text.str(), name, fg::null_job_context());
 }
 
+// The model with every freeform surface made one that is not evaluated: a B-spline surface by a
+// degree above the highest that is, a swept one by taking its curve away.
+inline fg::brep::Model with_unevaluated_splines(fg::brep::Model m) {
+  for (fg::brep::BSplineSurface& s : m.spline_surfaces) {
+    s.degree_u = fg::brep::kMaxSurfaceDegree + 1;
+  }
+  for (fg::brep::Surface& s : m.surfaces) {
+    s.curve = fg::brep::kNoIndex;
+  }
+  return m;
+}
+
 // ------------------------------------------------------------------------------------- twins
 struct Twin {
   Graph g;

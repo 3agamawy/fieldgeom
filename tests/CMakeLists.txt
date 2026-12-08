@@ -29,6 +29,7 @@ add_executable(
   solid_leaf_test.cpp
   assembly_test.cpp
   part21_test.cpp
+  patch_test.cpp
   reader_test.cpp
   reader_fuzz_test.cpp
   real_files_test.cpp

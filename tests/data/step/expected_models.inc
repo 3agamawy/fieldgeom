@@ -806,7 +806,7 @@ FG_EXPECTED_FILE(
      {{178, "box", false, {0x0.0p+0, 0x0.0p+0, 0x0.0p+0}, {0x0.0p+0, 0x0.0p+0, 0x0.0p+0}, {{177, false, true, 0, 8, 12, 6, 6, 0, 0, 0, 0, {141, 148, 155, 162, 169, 176}}}}}},
    },
    {},
-   {{"step.deferred_surface", 59, 57, 1}, {"brep.gap", 178, 0, 1}}}
+   {{"brep.gap", 178, 0, 1}}}
 )
 FG_EXPECTED_FILE(
   {"bracket_bspline.stp", "unsupported", true, 406,
@@ -873,7 +873,7 @@ FG_EXPECTED_FILE(
      {{413, "bracket", true, {0x0.0p+0, 0x0.0p+0, 0x0.0p+0}, {0x1.4000000000000p+5, 0x1.8000000000000p+4, 0x1.0000000000000p+5}, {{412, false, true, 2, 22, 33, 13, 17, 0, 0, 0, 0, {308, 315, 325, 332, 343, 350, 361, 368, 379, 390, 397, 404, 411}}}}}},
    },
    {},
-   {{"step.deferred_surface", 39, 37, 1}}}
+   {}}
 )
 FG_EXPECTED_FILE(
   {"cylinder_swept.stp", "unsupported", true, 132,
@@ -902,7 +902,7 @@ FG_EXPECTED_FILE(
      {{85, "revolved", true, {-0x1.8000000000000p+2, -0x1.8000000000000p+2, 0x0.0p+0}, {0x1.8000000000000p+2, 0x1.8000000000000p+2, 0x1.4000000000000p+3}, {{84, false, true, 0, 2, 3, 3, 3, 0, 0, 0, 0, {72, 79, 83}}}}, {141, "extruded", true, {0x1.8000000000000p+4, -0x1.8000000000000p+2, 0x0.0p+0}, {0x1.2000000000000p+5, 0x1.8000000000000p+2, 0x1.4000000000000p+3}, {{140, false, true, 0, 2, 3, 3, 3, 0, 0, 0, 0, {128, 135, 139}}}}}},
    },
    {},
-   {{"step.deferred_surface", 0, 0, 2}}}
+   {}}
 )
 FG_EXPECTED_FILE(
   {"box_open_shell.stp", "unsupported", true, 322,

@@ -40,6 +40,8 @@ struct Attrs {
   Attr basis_curve, curve_3d;
   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
+  Attr u_multiplicities, v_multiplicities, u_knots, v_knots;
+  Attr swept_curve, extrusion_axis, axis_position, axis1, trimmed_sense;
   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
   Attr major_radius, minor_radius;
   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -154,14 +156,22 @@ class Reader {
   bool point3(Inst p, const Context& c, Vec3& out);
   bool direction3(Inst d, Vec3& out);
   bool frame(Inst placement, const Context& c, Frame3& out);
-  std::uint32_t curve(Inst edge);    // the curve of an edge: always an index into model.curves
+  std::uint32_t curve(Inst edge);  // the curve of an edge: always an index into model.curves
+  // The same for a curve instance. `owner`: whose curve it is, in words.
+  std::uint32_t curve_at(Inst c, const std::string& owner);
   std::uint32_t surface(Inst face);  // the surface of a face: always an index into model.surfaces
   // The data of a B-spline curve: an index into model.splines, or brep::kNoIndex after
   // reporting why they cannot be used.
   std::uint32_t spline(Inst curve);
-  // The box of the control points of a B-spline surface, which holds the surface. False after
-  // reporting why there is none.
-  bool surface_box(Inst surface, std::string_view face_text, Box3& out);
+  // The knots of a B-spline curve or of a surface in one of its two directions, for `count`
+  // control points. False after reporting why they cannot be used.
+  bool knots_of(Inst i, Attr multiplicities, Attr knots, std::size_t count, std::int64_t degree,
+                std::string_view effect, std::vector<double>& out);
+  // The control points and weights of a B-spline surface, and the box that holds the surface.
+  // False after reporting why there is none.
+  bool surface_box(Inst surface, std::string_view face_text, brep::BSplineSurface& data, Box3& out);
+  // The curve and the axis of a surface of revolution or of extrusion. False after reporting.
+  bool swept(Inst surface, std::string_view face_text, brep::Surface& out);
   std::uint32_t placeholder_curve(brep::CurveKind kind, Inst source);
   std::uint32_t placeholder_surface(brep::SurfaceKind kind, Inst source);
 

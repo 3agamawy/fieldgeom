@@ -212,7 +212,8 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
       const double L = len * std::sqrt(1.0 + k.arc.turn * k.arc.turn);
       for (std::uint8_t i = 0; i < std::min<std::uint8_t>(e.uses, 2); ++i) {
         const PFace& f = d.faces[e.face[i]];
-        const double by = f.exact ? 0.6 * L * bend(f.g, k.middle, L) : 0.0;
+        // A freeform face is not told apart here, so it asks nothing of a link.
+        const double by = f.exact && f.free == nullptr ? 0.6 * L * bend(f.g, k.middle, L) : 0.0;
         good = good && by + 0.5 * angle + 2.0 * k.arc.turn <= kTurn;
       }
     }
@@ -266,7 +267,15 @@ class Filler {
       t_.entries.push_back(point(p));
     }
     for (const std::uint32_t index : d_.exact) {
-      face(d_.faces[index]);
+      const PFace& f = d_.faces[index];
+      if (f.free == nullptr) {
+        face(f);
+      }
+      // A freeform face is a set of boxes: where one of them may be nearest, the reference is
+      // asked.
+      for (const Box3& part : f.parts) {
+        t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
+      }
     }
     for (const std::uint32_t index : d_.boxes) {
       t_.entries.push_back(
@@ -446,7 +455,7 @@ class Filler {
       const PFace& b = d_.faces[e.face[1]];
       IVec3 na;
       IVec3 nb;
-      if (!a.exact || !b.exact || !normal_at(a.g, IVec3(x), na) || !normal_at(b.g, IVec3(x), nb)) {
+      if (!a.exact || !b.exact || !face_normal(a, IVec3(x), na) || !face_normal(b, IVec3(x), nb)) {
         return Vec3{};
       }
       return (d_.flip * a.sense) * na.mid() + (d_.flip * b.sense) * nb.mid();

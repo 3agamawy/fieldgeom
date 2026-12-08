@@ -350,7 +350,10 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
   Fingerprint out;
   const Model alone = in_frame(model, solid, Frame3{});
   std::size_t dark = 0;
-  for (const Face& f : alone.faces) dark += is_exact(alone, f) ? 0 : 1;
+  for (const Face& f : alone.faces) {
+    const bool told = is_exact(alone, f) && is_exact(alone.surfaces[f.surface].kind);
+    dark += told ? 0 : 1;
+  }
   if (dark != 0) {
     out.missing = std::to_string(dark) + " of " + std::to_string(alone.faces.size()) +
                   " faces have no equation yet";

@@ -21,9 +21,9 @@
     "vertices": 8,
     "faces_by_kind": {"plane": 5, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 1, "revolution": 0, "extrusion": 0, "unsupported": 0},
     "edges_by_kind": {"line": 10, "circle": 0, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 2, "unsupported": 0},
-    "faces_not_exact": 1,
+    "faces_not_exact": 0,
     "measured_tolerance_mm": 8.284271247461902,
-    "edge_uses_not_measured_for_tolerance": 4,
+    "edge_uses_not_measured_for_tolerance": 0,
     "box_mm": {"min": [0, 0, 0], "max": [40, 38.78378306559349, 12.700000000000005], "size": [40, 38.78378306559349, 12.700000000000005]},
     "box": {
       "spline_tolerance_mm": 0.001,
@@ -34,7 +34,7 @@
       "complete": true
     },
     "errors": 0,
-    "warnings": 2,
+    "warnings": 1,
     "infos": 0
   },
   "parts": [
@@ -58,7 +58,7 @@
           "faces_beyond_edges": 1,
           "edges_not_measured": 0,
           "measured_tolerance_mm": 8.284271247461902,
-          "edge_uses_not_measured_for_tolerance": 4,
+          "edge_uses_not_measured_for_tolerance": 0,
           "faces_by_kind": {"plane": 5, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 1, "revolution": 0, "extrusion": 0, "unsupported": 0},
           "edges_by_kind": {"line": 10, "circle": 0, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 2, "unsupported": 0},
           "shells": [
@@ -82,7 +82,7 @@
     {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 6, "used": 5, "ignored": 1, "reported": 0},
     {"type": "BOUNDED_CURVE+B_SPLINE_CURVE+B_SPLINE_CURVE_WITH_KNOTS+CURVE+GEOMETRIC_REPRESENTATION_ITEM+RATIONAL_B_SPLINE_CURVE+REPRESENTATION_ITEM", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "B_SPLINE_CURVE_WITH_KNOTS", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
-    {"type": "B_SPLINE_SURFACE_WITH_KNOTS", "treatment": "deferred", "kind": "B-spline geometry, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
+    {"type": "B_SPLINE_SURFACE_WITH_KNOTS", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 33, "used": 32, "ignored": 1, "reported": 0},
     {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 22, "used": 20, "ignored": 2, "reported": 0},
@@ -109,14 +109,12 @@
     {"type": "VECTOR", "treatment": "read", "kind": "", "count": 10, "used": 10, "ignored": 0, "reported": 0},
     {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 8, "used": 8, "ignored": 0, "reported": 0}
   ],
-  "accounting": {"instances": 169, "used": 159, "ignored": 9, "reported": 1},
+  "accounting": {"instances": 169, "used": 160, "ignored": 9, "reported": 0},
   "diagnostics": {
     "by_code": [
-      {"code": "brep.gap", "count": 1, "listed": 1},
-      {"code": "step.deferred_surface", "count": 1, "listed": 1}
+      {"code": "brep.gap", "count": 1, "listed": 1}
     ],
     "items": [
-      {"severity": "warning", "code": "step.deferred_surface", "id": 59, "type": "B_SPLINE_SURFACE_WITH_KNOTS", "line": 57, "message": "B_SPLINE_SURFACE_WITH_KNOTS #59 (B-spline geometry, read in P5) is the surface of face #176", "effect": "the face is kept and is not evaluated exactly: results near it are bounds only"},
       {"severity": "warning", "code": "brep.gap", "id": 178, "type": "MANIFOLD_SOLID_BREP", "line": 0, "message": "the largest gap in solid #178 is 8.284271247461902 mm, more than the 1e-06 mm the file states. It is between the curve of edge #126 and the surface of face #162", "effect": "results are trusted only to the measured gap"}
     ]
   }

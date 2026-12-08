@@ -656,8 +656,21 @@ TEST(Slices, EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits) {
   }
 }
 
+// cylinder_swept.stp with its surface of revolution turned into a kind that is not read, so that
+// nothing says how far the face reaches.
+std::string without_a_box(const fs::path& dir) {
+  std::string text = read_file(data("cylinder_swept.stp"));
+  const std::string kind = "SURFACE_OF_REVOLUTION";
+  text.replace(text.find(kind), kind.size(), "OFFSET_SURFACE");
+  fs::create_directories(dir);
+  const fs::path path = dir / "without_a_box.stp";
+  std::ofstream(path, std::ios::binary) << text;
+  return path.string();
+}
+
 TEST(Slices, AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy) {
-  const Loaded swept = load("cylinder_swept.stp");
+  const fs::path dir = fresh_folder("no_box");
+  const Loaded swept = load_path(without_a_box(dir));
   fg::cli::Slices slices = fg::cli::plan_slices(*swept.scene, 5, 81);
   EXPECT_TRUE(slices.list.empty());
   EXPECT_NE(slices.note.find("no box"), std::string::npos) << slices.note;
@@ -674,6 +687,7 @@ TEST(Slices, AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy) {
   slices = fg::cli::plan_slices(*box.scene, 0, 81);
   EXPECT_TRUE(slices.list.empty());
   EXPECT_FALSE(slices.note.empty());
+  fs::remove_all(dir);
 }
 
 TEST(Cli, ViewTakesTheNumberOfSlices) {
@@ -698,7 +712,7 @@ TEST(Cli, ViewTakesTheNumberOfSlices) {
     EXPECT_NE(r.err.find("--slices"), std::string::npos) << r.err;
   }
   // A solid that the field cannot bound is drawn, and the line says what is missing.
-  r = run({"view", data("cylinder_swept.stp"), "--out", dir.string()});
+  r = run({"view", without_a_box(dir), "--out", dir.string()});
   EXPECT_NE(r.out.find("no slices: "), std::string::npos) << r.out;
   fs::remove_all(dir);
 }

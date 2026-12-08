@@ -317,7 +317,11 @@ TEST(Scene, WhatASolidCannotAnswerIsInTheDiagnostics) {
                         {"box_missing_face.stp", "face_set.open"}};
   for (const Case& c : cases) {
     SCOPED_TRACE(c.file);
-    const ScenePtr scene = scene_of(c.file);
+    fg::io::ImportResult read = import_step(c.file);
+    for (fg::io::Part& part : read.parts) {
+      part.model = with_unevaluated_splines(part.model);
+    }
+    const ScenePtr scene = fg::api::build_scene(std::move(read), fg::null_job_context());
     ASSERT_NE(scene, nullptr);
     ASSERT_NE(scene->program, nullptr);
     EXPECT_GT(scene->diagnostics.count(c.code), 0U);

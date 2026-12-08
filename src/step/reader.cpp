@@ -39,6 +39,15 @@ Attrs::Attrs() {
   surface_v_degree = s.attr(Ent::B_SPLINE_SURFACE, "v_degree");
   surface_points = s.attr(Ent::B_SPLINE_SURFACE, "control_points_list");
   surface_weights = s.attr(Ent::RATIONAL_B_SPLINE_SURFACE, "weights_data");
+  u_multiplicities = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "u_multiplicities");
+  v_multiplicities = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "v_multiplicities");
+  u_knots = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "u_knots");
+  v_knots = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "v_knots");
+  swept_curve = s.attr(Ent::SWEPT_SURFACE, "swept_curve");
+  extrusion_axis = s.attr(Ent::SURFACE_OF_LINEAR_EXTRUSION, "extrusion_axis");
+  axis_position = s.attr(Ent::SURFACE_OF_REVOLUTION, "axis_position");
+  axis1 = s.attr(Ent::AXIS1_PLACEMENT, "axis");
+  trimmed_sense = s.attr(Ent::TRIMMED_CURVE, "sense_agreement");
   surface_position = s.attr(Ent::ELEMENTARY_SURFACE, "position");
   cylinder_radius = s.attr(Ent::CYLINDRICAL_SURFACE, "radius");
   cone_radius = s.attr(Ent::CONICAL_SURFACE, "radius");

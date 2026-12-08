@@ -2,12 +2,16 @@
 //
 // Preparing a solid: everything a query needs that does not depend on the query point.
 #include <algorithm>
+#include <atomic>
 #include <bit>
 #include <cmath>
+#include <cstdio>
 #include <string>
 #include <string_view>
+#include <thread>
 
 #include "face_set_data.h"
+#include "fieldgeom/brep/tessellate.h"
 
 namespace fg::brep {
 namespace {
@@ -652,6 +656,45 @@ struct Builder {
               "near this face no distance is given. Away from it results are unaffected");
   }
 
+  // Prepares a freeform face. Returns why it cannot be evaluated, or nothing. The box is set as
+  // soon as the surface is known.
+  std::string freeform(const Face& face, PFace& f) {
+    PatchSurface surface;
+    if (const char* why = patches_of(m, face, surface)) {
+      return std::string("its surface ") + why;
+    }
+    bool first = true;
+    for (const Control& c : surface.points) {
+      const Vec3 p{c.x / c.w, c.y / c.w, c.z / c.w};
+      f.box = first ? Box3{p, p} : hull(f.box, Box3{p, p});
+      first = false;
+    }
+    f.boxed = f.box.is_finite();
+    std::vector<BoundaryRun> runs;
+    for (const Loop& loop : face.loops) {
+      for (const CoEdge& ce : loop.coedges) {
+        if (d.edges[edge_of[ce.edge]].seam) {
+          continue;
+        }
+        const Edge& e = m.edges[ce.edge];
+        const double from = ce.reversed ? e.t1 : e.t0;
+        const double to = ce.reversed ? e.t0 : e.t1;
+        runs.push_back({[this, &e, from, to](double t, Vec3& out) {
+                          return point_on(m, e, from + (to - from) * t, out) && is_finite(out);
+                        },
+                        steps_along(m, e)});
+      }
+    }
+    const auto made = std::make_shared<PatchFace>();
+    if (const char* why = made->build(std::move(surface), f.sense, runs, d.info.tolerance)) {
+      return std::string("its boundary ") + why;
+    }
+    f.box = made->box();
+    f.parts = made->boxes(64);
+    f.free = made;
+    return {};
+  }
+
   // Adds the corners of one face to the normals of its vertices.
   void corners(const PFace& f, const Face& face, std::vector<Vec3>& sum,
                std::vector<double>& angle) {
@@ -675,7 +718,7 @@ struct Builder {
         const Vec3 arrive = travel(d, pin, along_in, along_in);
         const Vec3 leave = travel(d, pout, !along_out, along_out);
         IVec3 box;
-        if (!normal_at(f.g, IVec3(m.vertices[v].point), box)) {
+        if (!face_normal(f, IVec3(m.vertices[v].point), box)) {
           vertex_bad[v] = 1;  // the apex of a cone, a point of an axis
           continue;
         }
@@ -776,9 +819,7 @@ struct Builder {
       const Face& face = m.faces[f.model_face];
       const bool geom = face.surface < m.surfaces.size() && prepare(m.surfaces[face.surface], f.g);
       std::string why;
-      if (!geom) {
-        why = "its surface is not a plane, cylinder, cone, sphere or torus";
-      } else if (!loops_why[index].empty()) {
+      if (!loops_why[index].empty()) {
         why = loops_why[index];
       } else {
         for (const TrimUse& use : uses[index]) {
@@ -786,7 +827,9 @@ struct Builder {
             f.trim.push_back(use);
           }
         }
-        if (f.g.kind == SurfaceKind::Sphere) {
+        if (!geom) {
+          why = freeform(face, f);
+        } else if (f.g.kind == SurfaceKind::Sphere) {
           if (!f.trim.empty() && !prepare_sphere(d, f)) {
             why = "no point of its sphere could be placed inside or outside its boundary";
           }
@@ -803,7 +846,11 @@ struct Builder {
         f.trim.clear();
         f.known.clear();
       }
-      f.boxed = face_box(m, d, edge_of, face, geom, f.g, f.box);
+      // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
+      if (Box3 box; f.free == nullptr && face_box(m, d, edge_of, face, geom, f.g, box)) {
+        f.box = box;
+        f.boxed = true;
+      }
       is_cone[index] = geom && f.g.kind == SurfaceKind::Cone ? 1 : 0;
       if (f.boxed) {
         const Vec3 far{std::max(std::fabs(f.box.lo.x), std::fabs(f.box.hi.x)),
@@ -820,6 +867,7 @@ struct Builder {
       }
       if (f.exact) {
         ++d.info.exact;
+        d.info.freeform += f.free != nullptr ? 1 : 0;
         d.exact.push_back(index);
       } else if (f.boxed) {
         ++d.info.bound_only;
@@ -999,6 +1047,27 @@ class Dump {
       vec(s.box.lo);
       vec(s.box.hi);
     }
+    if (is_exact(s.kind) || !is_freeform(m_, s)) {
+      return;
+    }
+    if (s.kind != SurfaceKind::BSpline) {
+      curve(m_.curves[s.curve]);
+      return;
+    }
+    const BSplineSurface& b = m_.spline_surfaces[s.spline];
+    u32(b.degree_u);
+    u32(b.degree_v);
+    u32(b.rows);
+    u32(static_cast<std::uint32_t>(b.points.size()));
+    for (const Vec3& p : b.points) {
+      vec(p);
+    }
+    for (const std::vector<double>* list : {&b.weights, &b.knots_u, &b.knots_v}) {
+      u32(static_cast<std::uint32_t>(list->size()));
+      for (const double v : *list) {
+        f64(v);
+      }
+    }
   }
   void vertex(std::uint32_t index) {
     if (!known(index < m_.vertices.size())) {
@@ -1024,7 +1093,9 @@ class Dump {
     if (!known(e.curve < m_.curves.size())) {
       return;
     }
-    const Curve& c = m_.curves[e.curve];
+    curve(m_.curves[e.curve]);
+  }
+  void curve(const Curve& c) {
     u8(static_cast<std::uint8_t>(c.kind));
     frame(c.frame);
     f64(c.params[0]);
@@ -1059,6 +1130,130 @@ class Dump {
   std::vector<std::uint32_t> edge_numbers_;
   std::uint32_t next_vertex_ = 0;
   std::uint32_t next_edge_ = 0;
+};
+
+// Does the surface of a solid pass through itself? Moves away from the surface, from places on both
+// sides of it, in steps that are shorter than what is clear. So no surface is crossed on the way,
+// and in the boundary of a solid every place on it is on the same side. When two places say
+// otherwise, or a place outside the box of the solid says that it is inside, this is no such
+// boundary.
+class CrossingSearch {
+ public:
+  explicit CrossingSearch(const FaceSet& set) : set_(set), box_(set.info().bounds) {
+    size_ = norm(box_.hi - box_.lo);
+  }
+
+  bool found(Vec3& where) {
+    for (const PFace& f : set_.data().faces) {
+      if (f.free != nullptr) {
+        faces_.push_back(f.free.get());
+        leaves_ += f.free->leaves();
+      }
+    }
+    on_faces_ = std::min<std::size_t>(96, leaves_);
+    // The places are handed out in order, and the first one that finds a crossing counts. So the
+    // answer does not depend on the number of threads.
+    const std::size_t places = on_faces_ + 48;
+    std::vector<Vec3> at(places);
+    std::atomic<std::size_t> next{0};
+    std::atomic<std::size_t> first{places};
+    const auto work = [&] {
+      for (std::size_t i = next++; i < first; i = next++) {
+        if (look(i, at[i])) {
+          std::size_t seen = first;
+          while (i < seen && !first.compare_exchange_weak(seen, i)) {
+          }
+        }
+      }
+    };
+    std::vector<std::thread> pool;
+    for (unsigned t = 1; t < std::thread::hardware_concurrency(); ++t) {
+      pool.emplace_back(work);
+    }
+    work();
+    for (std::thread& t : pool) {
+      t.join();
+    }
+    if (first < places) {
+      where = at[first];
+    }
+    return first < places;
+  }
+
+ private:
+  // The first places lie on the freeform faces, spread evenly over their leaves. The others are
+  // spread over the box, and the walks begin beside the surface nearest to them.
+  bool look(std::size_t i, Vec3& where) const {
+    Vec3 at;
+    Vec3 way;
+    if (i < on_faces_) {
+      std::size_t leaf = (2 * i + 1) * leaves_ / (2 * on_faces_);
+      std::size_t f = 0;
+      while (leaf >= faces_[f]->leaves()) {
+        leaf -= faces_[f++]->leaves();
+      }
+      if (!faces_[f]->middle(leaf, at, way)) {
+        return false;
+      }
+    } else {
+      const auto n = static_cast<double>(i - on_faces_ + 1);
+      const auto part = [n](double step) { return 0.5 + n * step - std::floor(0.5 + n * step); };
+      const Vec3 d = box_.hi - box_.lo;
+      const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
+                                    part(0.5497004779019703) * d.z};
+      const FaceSetSample s = set_.eval(p, {true, false, false});
+      at = s.closest.mid();
+      const double length = norm(p - at);
+      if (!s.has_closest || !(length > 0.0)) {
+        return false;
+      }
+      way = (p - at) / length;
+    }
+    const double off = 1e-3 * size_;
+    return walk(at + off * way, where) || walk(at - off * way, where);
+  }
+
+  bool walk(Vec3 p, Vec3& where) const {
+    int side = 0;
+    double most = 0.0;
+    int past = 0;
+    for (int step = 0; step < 24 && past < 2; ++step) {
+      const bool beyond = p.x < box_.lo.x || p.y < box_.lo.y || p.z < box_.lo.z ||
+                          p.x > box_.hi.x || p.y > box_.hi.y || p.z > box_.hi.z;
+      const FaceSetSample s = set_.eval(p, {true, false, false});
+      int here = beyond ? 1 : 0;
+      if (s.lower_ok && s.upper_ok && s.sign_by == SignBy::Features) {
+        const int says = s.value.lo() > 0.0 ? 1 : (s.value.hi() < 0.0 ? -1 : 0);
+        if (here != 0 && says == -here) {
+          where = p;
+          return true;
+        }
+        here = says != 0 ? says : here;
+      }
+      if (here != 0 && side == -here) {
+        where = p;
+        return true;
+      }
+      side = here != 0 ? here : side;
+      const Vec3 away = p - s.closest.mid();
+      const double length = norm(away);
+      if (beyond || !s.has_closest || !(length > 0.0) || !(s.clear > 1e-6 * size_)) {
+        return false;
+      }
+      // Past the place that is farthest from every face, two more looks are enough.
+      past += s.clear > 1.01 * most ? 0 : 1;
+      most = std::max(most, s.clear);
+      p = p + (0.9 * s.clear / length) * away;
+    }
+    return false;
+  }
+
+  const FaceSet& set_;
+  Box3 box_;
+  double size_ = 0.0;
+  std::vector<const PatchFace*> faces_;
+  std::size_t leaves_ = 0;
+  std::size_t on_faces_ = 0;
 };
 
 }  // namespace
@@ -1101,6 +1296,19 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
                         "it is read the other way round, as the bounded solid");
       }
       break;
+    }
+    Vec3 where;
+    if (d.info.freeform != 0 && CrossingSearch(*set).found(where)) {
+      d.info.closed = false;
+      d.info.crossing = true;
+      char place[96];
+      std::snprintf(place, sizeof place, "(%.6g, %.6g, %.6g)", where.x, where.y, where.z);
+      const Solid& source = model.solids[solid];
+      diagnostics.add(
+          Severity::Error, "face_set.crossing", source.source, 0,
+          "the surface of solid " + ref(source.source) + " passes through itself, next to " + place,
+          "it has no clear inside: distances to its faces are given without a sign "
+          "and are not certified");
     }
   }
   return set;

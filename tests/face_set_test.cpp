@@ -776,16 +776,17 @@ TEST(FaceSet, AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer) {
   expect_honest(full, *set, m, boxes, kSeed + 16, "bracket with two faces as boxes");
 }
 
-// The same from a file: the bracket with the end face of one leg on a B-spline surface. The
-// reader keeps the box of the surface's control points, which the test knows from the fixture
-// (tools/gen_step_fixtures.py).
-TEST(FaceSet, ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints) {
+// The same from a file: the bracket with the end face of one leg on a B-spline surface, whose
+// degree is raised here above the highest that is evaluated. What is left is the box of the
+// surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
+TEST(FaceSet, ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints) {
   const Loaded& full = loaded("bracket.stp");
   const fg::io::ImportResult r = import_step("bracket_bspline.stp");
   ASSERT_EQ(r.parts.size(), 1U);
-  const fg::brep::Model& m = r.parts[0].model;
-  // The same tolerance as the full model, so that the numbers can be compared bit for bit.
-  EXPECT_LE(r.parts[0].check.solids.at(0).measured_tolerance, full.tolerance);
+  const fg::brep::Model m = with_unevaluated_splines(r.parts[0].model);
+  // The same tolerance as the full model, so that the numbers can be compared bit for bit. Gaps
+  // to a freeform surface are measured to its rounding.
+  EXPECT_LE(r.parts[0].check.solids.at(0).measured_tolerance, full.tolerance + 1e-11);
   fg::Diagnostics diagnostics;
   const std::shared_ptr<const FaceSet> set = FaceSet::build(m, 0, full.tolerance, diagnostics);
   EXPECT_EQ(set->info().bound_only, 1U);
@@ -799,31 +800,37 @@ TEST(FaceSet, ABSplineFaceOfAFileIsKeptAsTheBoxOfItsControlPoints) {
   expect_honest(full, *set, m, boxes, kSeed + 17, "bracket with a B-spline face");
 }
 
-// The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational:
-// every face still has a box, so the solid can be asked. The rational curve is a quarter circle
-// that leaves the box sideways, off both of its faces: that is measured as a gap of several
-// millimetres, and the solid is known no better than that.
+// The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational. The
+// rational curve is a quarter circle that leaves the box sideways, off both of its faces: that is
+// measured as a gap of several millimetres, and the solid is known no better than that.
 TEST(FaceSet, BSplineEdgesAndSurfacesAllGetBoxes) {
   const fg::io::ImportResult r = import_step("box_bspline.stp");
   ASSERT_EQ(r.parts.size(), 1U);
-  fg::Diagnostics diagnostics;
   const double gap = r.parts[0].check.solids.at(0).measured_tolerance;
   EXPECT_GT(gap, 5.0);
   EXPECT_LT(gap, 10.0);
-  const std::shared_ptr<const FaceSet> set = FaceSet::build(r.parts[0].model, 0, gap, diagnostics);
-  EXPECT_EQ(set->info().faces, 6U);
-  EXPECT_EQ(set->info().unbounded, 0U);
-  EXPECT_GE(set->info().bound_only, 1U);
-  EXPECT_EQ(set->info().exact + set->info().bound_only, 6U);
-  EXPECT_TRUE(set->info().bounds.is_finite());
-  EXPECT_FALSE(diagnostics.has_errors());
-  // The top face is known as the 100 x 100 patch of its control points, at z = 12.7.
-  EXPECT_LE(set->info().bounds.lo.x, -50.0);
-  EXPECT_GE(set->info().bounds.hi.x, 50.0);
-  EXPECT_LE(set->info().bounds.hi.z, 12.7 + gap + 1e-6);
-  // Beside the box, level with it, the patch is nearer than any face that is evaluated.
-  const FaceSetSample s = set->eval({-30.0, 15.0, 6.0});
-  EXPECT_FALSE(s.lower_ok && s.upper_ok);
+  for (const bool evaluated : {true, false}) {
+    SCOPED_TRACE(evaluated);
+    fg::Diagnostics diagnostics;
+    const fg::brep::Model& m = r.parts[0].model;
+    const std::shared_ptr<const FaceSet> set =
+        FaceSet::build(evaluated ? m : with_unevaluated_splines(m), 0, gap, diagnostics);
+    EXPECT_EQ(set->info().faces, 6U);
+    EXPECT_EQ(set->info().unbounded, 0U);
+    EXPECT_GE(set->info().bound_only, evaluated ? 0U : 1U);
+    EXPECT_EQ(set->info().exact + set->info().bound_only, 6U);
+    EXPECT_TRUE(set->info().bounds.is_finite());
+    EXPECT_FALSE(diagnostics.has_errors());
+    EXPECT_LE(set->info().bounds.hi.z, 12.7 + gap + 1e-6);
+    if (!evaluated) {
+      // The top face is known as the 100 x 100 patch of its control points, at z = 12.7.
+      EXPECT_LE(set->info().bounds.lo.x, -50.0);
+      EXPECT_GE(set->info().bounds.hi.x, 50.0);
+      // Beside the box, level with it, the patch is nearer than any face that is evaluated.
+      const FaceSetSample s = set->eval({-30.0, 15.0, 6.0});
+      EXPECT_FALSE(s.lower_ok && s.upper_ok);
+    }
+  }
 }
 
 // A face whose surface is of a kind that gives no box leaves nothing to say about the solid.

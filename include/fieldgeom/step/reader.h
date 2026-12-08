@@ -1,10 +1,10 @@
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 //
 // The STEP importer: ISO 10303-21 files written to AP203, AP214 or AP242. Read-only and our own
-// code. It reads solids bounded by planes, cylinders, cones, spheres and tori with edges that are
-// lines, circles and ellipses, the units of each shape, and the assembly structure. Everything
-// else in a file is counted and reported: see io::ImportResult. B-spline curves of edges are
-// read as data, so that the edges can be drawn and measured: they are not evaluated exactly.
+// code. It reads solids bounded by planes, cylinders, cones, spheres, tori, B-spline surfaces and
+// surfaces of revolution and of linear extrusion, with edges that are lines, conics and B-spline
+// curves, the units of each shape, and the assembly structure. Everything else in a file is
+// counted and reported: see io::ImportResult.
 //
 // Diagnostic codes of this layer, besides those of the exchange-file layer (step/part21.h) and
 // of the checks (brep/check.h):

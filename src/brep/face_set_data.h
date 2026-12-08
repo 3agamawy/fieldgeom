@@ -5,12 +5,14 @@
 
 #include <cstdint>
 #include <limits>
+#include <memory>
 #include <vector>
 
 #include "fieldgeom/brep/bezier.h"
 #include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/brep/kernel.h"
 #include "fieldgeom/brep/model.h"
+#include "fieldgeom/brep/patch.h"
 #include "fieldgeom/core/interval.h"
 #include "fieldgeom/core/ivec.h"
 #include "fieldgeom/core/vec.h"
@@ -87,7 +89,10 @@ struct PFace {
   bool exact = false;  // evaluated. Otherwise only the box counts
   bool boxed = false;  // `box` contains the whole face
   SurfaceGeom g;
-  double sense = 1.0;  // +1: the face's normal is its surface's normal. -1: the opposite
+  // A freeform face. Then `g` says nothing, and neither do `known`, `around` and `tube`.
+  std::shared_ptr<const PatchFace> free;
+  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  double sense = 1.0;       // +1: the face's normal is its surface's normal. -1: the opposite
   // The edges that bound the face, seams left out. Empty: the face is the whole surface.
   std::vector<TrimUse> trim;
   // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
@@ -163,6 +168,13 @@ struct FaceSet::Data {
 // The point of an edge nearest to p, whatever the edge's curve.
 inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p) {
   return e.pieces == kNoIndex ? nearest_on(e.st, p) : nearest_on(d.curves[e.pieces], p);
+}
+
+// The normal of the face's surface at its point nearest to x, for every x in the box. False where
+// there is none or it cannot be told.
+inline bool face_normal(const PFace& f, const IVec3& x, IVec3& normal) {
+  return f.free == nullptr ? normal_at(f.g, x, normal)
+                           : f.free->normal_near(x.mid(), rad(x), normal);
 }
 
 // Is the point of the face's surface that q encloses inside the face? q is a thin box.

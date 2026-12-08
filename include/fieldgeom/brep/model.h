@@ -44,7 +44,7 @@ enum class SurfaceKind : std::uint8_t {
   Torus,  // these five are exact
   BSpline,
   Revolution,
-  Extrusion,   // recognized, read in P5
+  Extrusion,   // these three are evaluated as patches (brep/patch.h)
   Unsupported  // anything else, or one of the above with invalid values
 };
 inline constexpr int kSurfaceKindCount = 9;
@@ -80,13 +80,34 @@ struct Surface {
   Frame3 frame;
   // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
   std::array<double, 4> params{};
+  // BSpline: index into Model::spline_surfaces, or kNoIndex when its data could not be read.
+  std::uint32_t spline = kNoIndex;
+  // Revolution, Extrusion: the curve that is swept, an index into Model::curves. A revolution
+  // turns it about the frame's z axis, and its normal is (the way it turns) x (the way the curve
+  // runs). An extrusion moves it along the frame's z, and its normal is (the way the curve runs)
+  // x z.
+  std::uint32_t curve = kNoIndex;
   SourceRef source;
-  // For a surface that is not evaluated: a box that holds the whole surface, when the importer
-  // could establish one. A B-spline surface lies inside the box of its control points as long
-  // as every weight is positive. Without a box nothing says how far the surface reaches.
+  // For a B-spline surface: a box that holds the whole surface, when the importer could establish
+  // one. It lies inside the box of its control points as long as every weight is positive. It is
+  // what is left of a face that cannot be evaluated: without a box nothing says how far it reaches.
   bool boxed = false;
   Box3 box;
 };
+
+// A B-spline surface. Its control points are written row after row: u grows from row to row, and
+// v within a row. `weights` is empty for a polynomial surface.
+struct BSplineSurface {
+  std::uint32_t degree_u = 1;
+  std::uint32_t degree_v = 1;
+  std::uint32_t rows = 0;
+  std::vector<Vec3> points;
+  std::vector<double> weights;
+  std::vector<double> knots_u;  // rows + degree_u + 1 of them, not decreasing
+  std::vector<double> knots_v;
+};
+// The highest degree a freeform surface may have, in u and in v, for its faces to be evaluated.
+inline constexpr int kMaxSurfaceDegree = 16;
 
 struct Curve {
   CurveKind kind = CurveKind::Unsupported;
@@ -170,14 +191,19 @@ struct Model {
   std::vector<Surface> surfaces;
   std::vector<Curve> curves;
   std::vector<BSplineCurve> splines;
+  std::vector<BSplineSurface> spline_surfaces;
   std::vector<Vertex> vertices;
   std::vector<Edge> edges;
   std::vector<Face> faces;
   std::vector<Solid> solids;
 };
 
-// True when the face can be evaluated exactly today: an exact surface, a complete boundary, and
-// on every edge a line, a conic or a B-spline curve with its data and a degree up to 16.
+// True for a B-spline surface, a surface of revolution or one of extrusion whose data were read and
+// whose degrees are in range.
+bool is_freeform(const Model& m, const Surface& s) noexcept;
+// True when the face can be evaluated: an exact or a freeform surface, a complete boundary, and on
+// every edge a line, a conic or a B-spline curve with its data and a degree up to 16. A freeform
+// face can still turn out not to fit its boundary when its solid is prepared.
 bool is_exact(const Model& m, const Face& f) noexcept;
 
 }  // namespace fg::brep

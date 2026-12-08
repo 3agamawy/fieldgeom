@@ -21,7 +21,7 @@
     "vertices": 4,
     "faces_by_kind": {"plane": 4, "cylinder": 0, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 0, "revolution": 1, "extrusion": 1, "unsupported": 0},
     "edges_by_kind": {"line": 2, "circle": 4, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 0, "unsupported": 0},
-    "faces_not_exact": 2,
+    "faces_not_exact": 0,
     "measured_tolerance_mm": 1.4695761589768238e-15,
     "edge_uses_not_measured_for_tolerance": 8,
     "box_mm": {"min": [-6, -6, 0], "max": [36, 6, 10], "size": [42, 12, 10]},
@@ -34,7 +34,7 @@
       "complete": true
     },
     "errors": 0,
-    "warnings": 2,
+    "warnings": 0,
     "infos": 0
   },
   "parts": [
@@ -95,18 +95,18 @@
     {"type": "ADVANCED_FACE", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
     {"type": "APPLICATION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
     {"type": "APPLICATION_PROTOCOL_DEFINITION", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
-    {"type": "AXIS1_PLACEMENT", "treatment": "read", "kind": "", "count": 1, "used": 0, "ignored": 0, "reported": 1},
-    {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 10, "used": 8, "ignored": 1, "reported": 1},
-    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 18, "used": 14, "ignored": 1, "reported": 3},
-    {"type": "CIRCLE", "treatment": "read", "kind": "", "count": 5, "used": 4, "ignored": 0, "reported": 1},
+    {"type": "AXIS1_PLACEMENT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 10, "used": 9, "ignored": 1, "reported": 0},
+    {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 18, "used": 17, "ignored": 1, "reported": 0},
+    {"type": "CIRCLE", "treatment": "read", "kind": "", "count": 5, "used": 5, "ignored": 0, "reported": 0},
     {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 2, "used": 2, "ignored": 0, "reported": 0},
-    {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 25, "used": 18, "ignored": 2, "reported": 5},
+    {"type": "DIRECTION", "treatment": "read", "kind": "", "count": 25, "used": 23, "ignored": 2, "reported": 0},
     {"type": "EDGE_CURVE", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
     {"type": "EDGE_LOOP", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
     {"type": "FACE_OUTER_BOUND", "treatment": "read", "kind": "", "count": 6, "used": 6, "ignored": 0, "reported": 0},
     {"type": "GEOMETRIC_REPRESENTATION_CONTEXT+GLOBAL_UNCERTAINTY_ASSIGNED_CONTEXT+GLOBAL_UNIT_ASSIGNED_CONTEXT+REPRESENTATION_CONTEXT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "LENGTH_UNIT+NAMED_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
-    {"type": "LINE", "treatment": "read", "kind": "", "count": 3, "used": 2, "ignored": 0, "reported": 1},
+    {"type": "LINE", "treatment": "read", "kind": "", "count": 3, "used": 3, "ignored": 0, "reported": 0},
     {"type": "MANIFOLD_SOLID_BREP", "treatment": "read", "kind": "", "count": 2, "used": 2, "ignored": 0, "reported": 0},
     {"type": "NAMED_UNIT+PLANE_ANGLE_UNIT+SI_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "NAMED_UNIT+SI_UNIT+SOLID_ANGLE_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
@@ -120,20 +120,15 @@
     {"type": "PRODUCT_DEFINITION_SHAPE", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "PRODUCT_RELATED_PRODUCT_CATEGORY", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
     {"type": "SHAPE_DEFINITION_REPRESENTATION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
-    {"type": "SURFACE_OF_LINEAR_EXTRUSION", "treatment": "deferred", "kind": "extrusion surface, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
-    {"type": "SURFACE_OF_REVOLUTION", "treatment": "deferred", "kind": "surface of revolution, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
+    {"type": "SURFACE_OF_LINEAR_EXTRUSION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
+    {"type": "SURFACE_OF_REVOLUTION", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "UNCERTAINTY_MEASURE_WITH_UNIT", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
-    {"type": "VECTOR", "treatment": "read", "kind": "", "count": 4, "used": 2, "ignored": 0, "reported": 2},
+    {"type": "VECTOR", "treatment": "read", "kind": "", "count": 4, "used": 4, "ignored": 0, "reported": 0},
     {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 4, "used": 4, "ignored": 0, "reported": 0}
   ],
-  "accounting": {"instances": 132, "used": 107, "ignored": 9, "reported": 16},
+  "accounting": {"instances": 132, "used": 123, "ignored": 9, "reported": 0},
   "diagnostics": {
-    "by_code": [
-      {"code": "step.deferred_surface", "count": 2, "listed": 2}
-    ],
-    "items": [
-      {"severity": "warning", "code": "step.deferred_surface", "id": 42, "type": "SURFACE_OF_REVOLUTION", "line": 40, "message": "SURFACE_OF_REVOLUTION #42 (surface of revolution, read in P5) is the surface of face #79", "effect": "the face is kept and is not evaluated: nothing says how far it reaches, so no distance to its solid is given"},
-      {"severity": "warning", "code": "step.deferred_surface", "id": 98, "type": "SURFACE_OF_LINEAR_EXTRUSION", "line": 96, "message": "SURFACE_OF_LINEAR_EXTRUSION #98 (extrusion surface, read in P5) is the surface of face #135", "effect": "the face is kept and is not evaluated: nothing says how far it reaches, so no distance to its solid is given"}
-    ]
+    "by_code": [],
+    "items": []
   }
 }

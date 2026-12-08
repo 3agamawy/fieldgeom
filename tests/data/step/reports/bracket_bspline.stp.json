@@ -21,9 +21,9 @@
     "vertices": 22,
     "faces_by_kind": {"plane": 7, "cylinder": 5, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 1, "revolution": 0, "extrusion": 0, "unsupported": 0},
     "edges_by_kind": {"line": 23, "circle": 10, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 0, "unsupported": 0},
-    "faces_not_exact": 1,
-    "measured_tolerance_mm": 2.220446049250313e-15,
-    "edge_uses_not_measured_for_tolerance": 4,
+    "faces_not_exact": 0,
+    "measured_tolerance_mm": 9.9298347322474e-13,
+    "edge_uses_not_measured_for_tolerance": 0,
     "box_mm": {"min": [0, 0, 0], "max": [40, 24, 32], "size": [40, 24, 32]},
     "box": {
       "spline_tolerance_mm": 0.001,
@@ -34,7 +34,7 @@
       "complete": true
     },
     "errors": 0,
-    "warnings": 1,
+    "warnings": 0,
     "infos": 0
   },
   "parts": [
@@ -44,7 +44,7 @@
       "type": "ADVANCED_BREP_SHAPE_REPRESENTATION",
       "units": {"length": "millimetre", "length_to_mm": 1, "angle": "radian", "angle_to_rad": 1, "stated": true},
       "stated_tolerance_mm": 1e-06,
-      "measured_tolerance_mm": 2.220446049250313e-15,
+      "measured_tolerance_mm": 9.9298347322474e-13,
       "faces": 13,
       "edges": 33,
       "vertices": 22,
@@ -57,8 +57,8 @@
           "box_mm": {"min": [0, 0, 0], "max": [40, 24, 32], "size": [40, 24, 32]},
           "faces_beyond_edges": 1,
           "edges_not_measured": 0,
-          "measured_tolerance_mm": 2.220446049250313e-15,
-          "edge_uses_not_measured_for_tolerance": 4,
+          "measured_tolerance_mm": 9.9298347322474e-13,
+          "edge_uses_not_measured_for_tolerance": 0,
           "faces_by_kind": {"plane": 7, "cylinder": 5, "cone": 0, "sphere": 0, "torus": 0, "b_spline": 1, "revolution": 0, "extrusion": 0, "unsupported": 0},
           "edges_by_kind": {"line": 23, "circle": 10, "ellipse": 0, "hyperbola": 0, "parabola": 0, "b_spline": 0, "unsupported": 0},
           "shells": [
@@ -80,7 +80,7 @@
     {"type": "APPLICATION_CONTEXT", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
     {"type": "APPLICATION_PROTOCOL_DEFINITION", "treatment": "ignored", "kind": "administrative data", "count": 1, "used": 0, "ignored": 1, "reported": 0},
     {"type": "AXIS2_PLACEMENT_3D", "treatment": "read", "kind": "", "count": 20, "used": 19, "ignored": 1, "reported": 0},
-    {"type": "B_SPLINE_SURFACE_WITH_KNOTS", "treatment": "deferred", "kind": "B-spline geometry, read in P5", "count": 1, "used": 0, "ignored": 0, "reported": 1},
+    {"type": "B_SPLINE_SURFACE_WITH_KNOTS", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
     {"type": "CARTESIAN_POINT", "treatment": "read", "kind": "", "count": 69, "used": 68, "ignored": 1, "reported": 0},
     {"type": "CIRCLE", "treatment": "read", "kind": "", "count": 8, "used": 8, "ignored": 0, "reported": 0},
     {"type": "CLOSED_SHELL", "treatment": "read", "kind": "", "count": 1, "used": 1, "ignored": 0, "reported": 0},
@@ -112,13 +112,9 @@
     {"type": "VECTOR", "treatment": "read", "kind": "", "count": 23, "used": 23, "ignored": 0, "reported": 0},
     {"type": "VERTEX_POINT", "treatment": "read", "kind": "", "count": 22, "used": 22, "ignored": 0, "reported": 0}
   ],
-  "accounting": {"instances": 406, "used": 396, "ignored": 9, "reported": 1},
+  "accounting": {"instances": 406, "used": 397, "ignored": 9, "reported": 0},
   "diagnostics": {
-    "by_code": [
-      {"code": "step.deferred_surface", "count": 1, "listed": 1}
-    ],
-    "items": [
-      {"severity": "warning", "code": "step.deferred_surface", "id": 39, "type": "B_SPLINE_SURFACE_WITH_KNOTS", "line": 37, "message": "B_SPLINE_SURFACE_WITH_KNOTS #39 (B-spline geometry, read in P5) is the surface of face #315", "effect": "the face is kept and is not evaluated exactly: results near it are bounds only"}
-    ]
+    "by_code": [],
+    "items": []
   }
 }
