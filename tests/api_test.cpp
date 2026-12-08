@@ -18,6 +18,7 @@
 
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/api/scene.h"
+#include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/io/report.h"
@@ -392,12 +393,19 @@ TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {
   std::size_t other_face = 0;
   std::size_t not_there = 0;
   std::size_t points_in_all = 0;
-  for (const char* file : {"bracket.stp", "cylinder_cut.stp", "assembly_nauo.stp",
-                           "assembly_mapped.stp", "assembly_swapped.stp"}) {
+  // The last file has a corner 0.01 mm off its edges. The others have no gaps to speak of.
+  for (const char* file :
+       {"bracket.stp", "cylinder_cut.stp", "assembly_nauo.stp", "assembly_mapped.stp",
+        "assembly_swapped.stp", "box_displaced_vertex.stp"}) {
     const auto load = plain->load_file(data(file));
     ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded) << file;
     const auto scene = load->scene();
     ASSERT_NE(scene->program, nullptr) << file;
+    // What the reference allows for the gaps of the file: twice the largest gap measured.
+    double gaps = 0.0;
+    for (const auto& set : scene->program->face_sets) {
+      gaps = std::max(gaps, 2.0 * set->info().tolerance);
+    }
     const fg::Box3 box = scene->program->bounds;
     std::mt19937_64 rng(0x5eed'a9d0);
     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
@@ -428,9 +436,19 @@ TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {
       const fg::eval::Sample& b = quick->samples()[i];
       EXPECT_EQ(a.value, exact->samples()[i].value) << file;
       const double allowed = a.error_bound + b.error_bound;
-      // What was allowed is on top of the gaps of the file. These files have none to speak of.
-      wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status &&
-                       (b.error_bound <= 1e-3 + 1e-9 || b.value == a.value)
+      // What was allowed is on top of the gaps of the file.
+      const bool within = b.error_bound <= 1e-3 + gaps + 1e-9 || b.value == a.value;
+      // Every distance that the reference allows, the gaps of the file included, the GPU allows
+      // too, up to the reference's own rounding. A bound that left out part of the gaps would
+      // hold too little (G31 in docs/DECISIONS.md). As near to the surface as the gaps the
+      // reference names no side, and only how far the distance can reach is compared.
+      const double size = std::fabs(a.value);
+      const double said = std::fabs(b.value);
+      const bool holds =
+          a.status != fg::eval::Status::Certified ||
+          (said + b.error_bound >= size + a.error_bound - 1e-9 &&
+           (size <= a.error_bound || said - b.error_bound <= size - a.error_bound + 1e-9));
+      wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status && within && holds
                    ? 0
                    : 1;
       if (a.patch == b.patch) continue;
