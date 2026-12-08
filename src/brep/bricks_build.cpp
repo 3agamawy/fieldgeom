@@ -731,7 +731,9 @@ class OnThreads {
 
 std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options) {
   const FaceSet::Data& d = set.data();
-  if (!d.info.closed || d.info.unbounded != 0 || d.exact.empty() || !d.info.bounds.is_finite()) {
+  // Where the surface passes through itself the nearest face does not tell the side.
+  if (!d.info.closed || d.info.crossing || d.info.unbounded != 0 || d.exact.empty() ||
+      !d.info.bounds.is_finite()) {
     return nullptr;
   }
   auto out = std::make_shared<brick::Tables>();

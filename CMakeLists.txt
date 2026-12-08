@@ -35,6 +35,7 @@ add_library(
   src/brep/tessellate.cpp
   src/brep/kernel.cpp
   src/brep/patch.cpp
+  src/brep/patch_ray.cpp
   src/brep/patch_trim.cpp
   src/brep/bezier.cpp
   src/brep/trim.cpp

@@ -83,7 +83,8 @@ class Builder {
         solid.solid = static_cast<std::uint32_t>(k);
         solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
         const brep::FaceSetInfo& info = solid.set->info();
-        const bool exact = info.bound_only == 0 && info.unbounded == 0 && info.closed;
+        const bool exact =
+            info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
         const std::string& name = part.model.solids[k].name;
         solid.node = s_.graph.add_face_set(graph::ResourceId{info.id}, exact,
                                            name.empty() ? part.name : name);

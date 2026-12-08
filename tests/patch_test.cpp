@@ -10,6 +10,7 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
+#include <functional>
 #include <random>
 #include <string>
 #include <vector>
@@ -449,29 +450,85 @@ TEST(Patch, ASolidWithAWavyTopAgreesWithBruteForce) {
   EXPECT_LE(widest, 1e-3);
 }
 
-// A closed shell that is not the boundary of a solid (OPEN_QUESTIONS.md, A7): the wavy top dips
-// through the bottom. No side of such a solid may be called certain.
-TEST(Patch, ASurfaceThatPassesThroughItselfHasNoInside) {
-  std::mt19937_64 rng(kPatchSeed + 4);
-  for (const double dip : {-30.0, -60.0, -200.0}) {
-    SCOPED_TRACE(dip);
-    Model m = wavy_block(rng, 3, 1.0, false);
-    BSplineSurface& top = m.spline_surfaces[0];
-    top.points[top.rows * 3 + 3].z = dip;
-    fg::Diagnostics diagnostics;
-    const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
-    ASSERT_TRUE(m.solids[0].shells[0].closed);
-    const auto set = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
-    EXPECT_TRUE(set->info().crossing);
-    EXPECT_FALSE(set->info().closed);
-    ASSERT_GE(diagnostics.items().size(), 1U);
-    EXPECT_EQ(diagnostics.items().back().code, "face_set.crossing");
-    for (int i = 0; i < 200; ++i) {
-      const FaceSetSample s =
-          set->eval({draw(rng, -5.0, 25.0), draw(rng, -5.0, 25.0), draw(rng, -10.0, 10.0)});
-      ASSERT_FALSE(s.lower_ok || s.upper_ok);
+// The crossings of a ray with a wavy surface, against the places where the ray passes through its
+// height, looked for in many small steps.
+TEST(Patch, TheCrossingsOfARayAreCountedAndCertain) {
+  std::mt19937_64 rng(kPatchSeed + 5);
+  const int blocks = full_tier() ? 24 : 6;
+  const int rays = full_tier() ? 4000 : 400;
+  int asked = 0;
+  int unsure = 0;
+  int many = 0;
+  for (int round = 0; round < blocks; ++round) {
+    SCOPED_TRACE(round);
+    const auto degree = static_cast<std::uint32_t>(2 + round % 3);
+    const bool turned = round % 4 >= 2;
+    const Model m = wavy_block(rng, degree, round % 2 == 0 ? 2.0 : 8.0, turned);
+    PatchSurface top;
+    ASSERT_EQ(fg::brep::patches_of(m, m.faces[5], top), nullptr);
+    PatchFace face;
+    ASSERT_EQ(face.build(top, turned ? -1.0 : 1.0, {}, 0.0), nullptr);
+    const auto above = [&](Vec3 q) {
+      const double u = std::clamp((turned ? q.y : q.x) / kWide, 0.0, 1.0);
+      const double v = std::clamp((turned ? q.x : q.y) / kWide, 0.0, 1.0);
+      return q.z - by_definition(m.spline_surfaces[0], u, v).z;
+    };
+    for (int i = 0; i < rays; ++i) {
+      // From anywhere, through a place over the surface. Half of the rays are shallow.
+      const Vec3 p{draw(rng, -10.0, 30.0), draw(rng, -10.0, 30.0), draw(rng, -10.0, 10.0)};
+      const Vec3 to{draw(rng, 1.0, 19.0), draw(rng, 1.0, 19.0), draw(rng, -2.0, 2.0)};
+      Vec3 way = to - p;
+      way.z *= i % 2 == 0 ? 1.0 : 0.1;
+      way = way / fg::norm(way);
+      // The part of the ray that is over the surface.
+      double t0 = 0.0;
+      double t1 = 100.0;
+      for (const auto& [at, w] : {std::pair{p.x, way.x}, std::pair{p.y, way.y}}) {
+        t0 = std::max(t0, std::min((0.0 - at) / w, (kWide - at) / w));
+        t1 = std::min(t1, std::max((0.0 - at) / w, (kWide - at) / w));
+      }
+      std::vector<std::pair<double, int>> slow;  // where, and +1 when it goes up
+      bool close = false;                        // two crossings may hide in one step
+      if (t0 < t1) {
+        const int steps = 600;
+        double before = above(p + t0 * way);
+        double slope = 0.0;
+        for (int k = 1; k <= steps; ++k) {
+          const double here = above(p + (t0 + (t1 - t0) * k / steps) * way);
+          close = close || (slope * (here - before) < 0.0 && std::fabs(here) < 1e-2);
+          slope = here - before;
+          if ((here > 0.0) != (before > 0.0)) {
+            slow.emplace_back(t0 + (t1 - t0) * (k - 0.5) / steps, here > 0.0 ? 1 : -1);
+          }
+          before = here;
+        }
+      }
+      ++asked;
+      std::vector<fg::brep::PatchCrossing> found;
+      if (!face.crossings(p, way, 1e-9, found)) {
+        ++unsure;
+        continue;
+      }
+      if (close) {
+        continue;
+      }
+      std::sort(found.begin(), found.end(), [](const auto& a, const auto& b) { return a.t < b.t; });
+      ASSERT_EQ(found.size(), slow.size()) << i;
+      many += found.size() >= 2 ? 1 : 0;
+      for (std::size_t k = 0; k < found.size(); ++k) {
+        ASSERT_NEAR(found[k].t, slow[k].first, (t1 - t0) / 600) << i;
+        ASSERT_NEAR(above(found[k].at), 0.0, 1e-9) << i;
+        // The surface's own normal points up, or down when u and v are changed over.
+        ASSERT_EQ(found[k].side, turned ? -slow[k].second : slow[k].second) << i;
+      }
     }
   }
+  std::printf(
+      "[ measured ] %d rays against wavy surfaces: %d not certain, %d with two or more "
+      "crossings\n",
+      asked, unsure, many);
+  EXPECT_LE(50 * unsure, asked);
+  EXPECT_GE(many, asked / 50);
 }
 
 // A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small
@@ -550,6 +607,272 @@ TEST(Patch, TheTopOfADomeDoesNotGuessASide) {
     }
   }
   std::printf("[ measured ] %d points around the axis of 8 domes\n", asked);
+}
+
+// ------------------------------------------------------------ surfaces that pass through
+// themselves
+
+// What a solid is compared with when its surface passes through itself: how many times the surface
+// goes around a point, and the boundary of the body as very many points. The body is where the
+// surface goes around at least once.
+struct Body {
+  std::function<int(Vec3)> around;
+  std::vector<Vec3> boundary;
+  double cover = 0.0;       // every place of the boundary has one of the points within this
+  std::vector<Vec3> inner;  // places of the surface that lie inside the body
+};
+
+double to_points(const std::vector<Vec3>& points, Vec3 p) {
+  double best = 1e300;
+  for (const Vec3& q : points) {
+    best = std::min(best, dot(p - q, p - q));
+  }
+  return std::sqrt(best);
+}
+
+void expect_body(const char* name, const FaceSet& set, const Body& body, bool pockets,
+                 std::mt19937_64& rng) {
+  const int count = full_tier() ? 20000 : 1500;
+  const fg::Box3 box = set.info().bounds;
+  const Vec3 size = box.hi - box.lo;
+  int two_sided = 0;
+  int one_sided = 0;
+  int none = 0;
+  int failures = 0;
+  const auto fail = [&](const char* what, Vec3 p, const FaceSetSample& s) {
+    if (++failures <= 5) {
+      ADD_FAILURE() << name << ": " << what << " at (" << p.x << ", " << p.y << ", " << p.z
+                    << "): value [" << s.value.lo() << ", " << s.value.hi() << "] " << s.lower_ok
+                    << s.upper_ok << ", the surface goes around it " << body.around(p)
+                    << " times, the boundary is " << to_points(body.boundary, p) << " away";
+    }
+  };
+  for (int i = 0; i < count; ++i) {
+    const Vec3 p{box.lo.x + size.x * draw(rng, -0.2, 1.2), box.lo.y + size.y * draw(rng, -0.2, 1.2),
+                 box.lo.z + size.z * draw(rng, -0.2, 1.2)};
+    const FaceSetSample s = set.eval(p);
+    const int around = body.around(p);
+    const double far = to_points(body.boundary, p);
+    if (around < 0) {
+      // Wrapped the wrong way round: no side is right.
+      none += 1;
+      if ((s.lower_ok || s.upper_ok) && s.clear > 1e-3) {
+        fail("a side", p, s);
+      }
+      continue;
+    }
+    if (s.clear > 1e-6 &&
+        !(around > 0 ? s.upper_ok && s.value.hi() < 0.0 : s.lower_ok && s.value.lo() > 0.0)) {
+      fail("not the right side", p, s);
+    }
+    const double lo = around > 0 ? -s.value.hi() : s.value.lo();
+    const double hi = around > 0 ? -s.value.lo() : s.value.hi();
+    if (lo > far + 1e-9) {
+      fail("farther than the boundary", p, s);
+    }
+    if (s.lower_ok && s.upper_ok) {
+      ++two_sided;
+      if (hi < far - body.cover) {
+        fail("nearer than the boundary", p, s);
+      }
+    } else {
+      ++one_sided;
+      if (around == 0 && !pockets) {
+        fail("outside, and no full answer", p, s);
+      }
+      if (s.has_closest) {
+        fail("a nearest point that is not on the boundary", p, s);
+      }
+    }
+  }
+  // On the surface: a full answer where it is the boundary, and an end above where it is inside.
+  int on = 0;
+  for (int i = 0; i < 200; ++i) {
+    const FaceSetSample s = set.eval(body.boundary[rng() % body.boundary.size()]);
+    on += s.lower_ok && s.upper_ok && s.value.lo() > -1e-5 && s.value.hi() < 1e-5 ? 1 : 0;
+    if (!body.inner.empty()) {
+      const Vec3 q = body.inner[rng() % body.inner.size()];
+      const FaceSetSample in = set.eval(q);
+      if (in.lower_ok || in.has_closest || !in.upper_ok || in.value.hi() > 1e-5) {
+        fail("a surface inside the body", q, in);
+      }
+    }
+  }
+  EXPECT_GE(on, 190) << name;  // an edge of the body has no one side on either side of it
+  EXPECT_EQ(failures, 0) << name;
+  EXPECT_GT(two_sided, pockets ? 0 : count / 2) << name;  // a pocket may be most of the box
+  std::printf(
+      "[ measured ] %s: %d points, %d with a full answer, %d at least so far, %d where the surface "
+      "is inside out\n",
+      name, count, two_sided, one_sided, none);
+}
+
+// The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+TEST(Patch, ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide) {
+  std::mt19937_64 rng(kPatchSeed + 4);
+  for (const double dip : {-30.0, -60.0, -200.0}) {
+    SCOPED_TRACE(dip);
+    Model m = wavy_block(rng, 3, 1.0, false);
+    BSplineSurface& top = m.spline_surfaces[0];
+    top.points[top.rows * 3 + 3].z = dip;
+    fg::Diagnostics diagnostics;
+    const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+    ASSERT_TRUE(m.solids[0].shells[0].closed);
+    const auto set = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
+    EXPECT_TRUE(set->info().crossing);
+    EXPECT_TRUE(set->info().closed);
+    EXPECT_EQ(diagnostics.total(fg::Severity::Error), 0U);
+    ASSERT_GE(diagnostics.items().size(), 1U);
+    EXPECT_EQ(diagnostics.items().back().code, "face_set.crossing");
+    const auto height = [&](double x, double y) {
+      return by_definition(m.spline_surfaces[0], x / kWide, y / kWide).z;
+    };
+    Body body;
+    body.around = [&](Vec3 p) {
+      if (p.x < 0.0 || p.x > kWide || p.y < 0.0 || p.y > kWide) {
+        return 0;
+      }
+      const double z = height(p.x, p.y);
+      return p.z > kDeep && p.z < z ? 1 : (p.z < kDeep && p.z > z ? -1 : 0);
+    };
+    // The top where it is above the bottom, the bottom under it, and the walls between them. Where
+    // the top is steep its points are far apart, so there are more of them.
+    const int n = 160;
+    double before = 0.0;
+    for (int i = 0; i <= n; ++i) {
+      for (int j = 0; j <= n; ++j) {
+        const double x = kWide * i / n;
+        const double y = kWide * j / n;
+        const double z = height(x, y);
+        if (z > kDeep) {
+          body.boundary.push_back({x, y, kDeep});
+          const int steps =
+              1 + (i > 0 && j > 0 ? static_cast<int>(8.0 * std::fabs(z - before)) : 0);
+          for (int k = 0; k < steps; ++k) {
+            const double back = y - kWide / n * k / steps;
+            if (height(x, back) > kDeep) {
+              body.boundary.push_back({x, back, height(x, back)});
+            }
+          }
+          if (i == 0 || j == 0 || i == n || j == n) {
+            for (double up = kDeep; up < z; up += kWide / n) {
+              body.boundary.push_back({x, y, up});
+            }
+          }
+        }
+        before = z;
+      }
+    }
+    body.cover = dip < -100.0 ? 1.0 : 0.5;
+    expect_body("a top that dips through the bottom", *set, body, true, rng);
+  }
+}
+
+// Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+TEST(Patch, PiecesThatOverlapAreOneBody) {
+  std::mt19937_64 rng(kPatchSeed + 6);
+  const int rounds = full_tier() ? 6 : 2;
+  for (int round = 0; round < rounds; ++round) {
+    SCOPED_TRACE(round);
+    // The second block stands in the first one, moved by this much.
+    const Vec3 by{draw(rng, 6.0, 12.0), draw(rng, -9.0, -5.0), draw(rng, -1.5, 1.5)};
+    Model m = wavy_block(rng, 3, 2.0, round % 2 == 1);
+    Model other = wavy_block(rng, 2, 2.0, false);
+    const BSplineSurface tops[2] = {m.spline_surfaces[0], other.spline_surfaces[0]};
+    const bool turned = round % 2 == 1;
+    for (Vec3& q : other.spline_surfaces[0].points) {
+      q = q + by;
+    }
+    for (Vec3& q : other.splines[0].points) {
+      q = q + by;
+    }
+    for (std::size_t k = 1; k < other.splines.size(); ++k) {
+      for (Vec3& q : other.splines[k].points) {
+        q = q + by;
+      }
+    }
+    for (Surface& s : other.surfaces) {
+      s.frame.origin = s.frame.origin + by;
+      s.spline = s.kind == SurfaceKind::BSpline ? 1 : s.spline;
+      m.surfaces.push_back(s);
+    }
+    const auto from = [](const auto& list, std::size_t own) {
+      return static_cast<std::uint32_t>(list.size() - own);
+    };
+    for (fg::brep::Curve& c : other.curves) {
+      c.frame.origin = c.frame.origin + by;
+      c.spline += c.kind == fg::brep::CurveKind::BSpline ? from(m.splines, 0) : 0U;
+      m.curves.push_back(c);
+    }
+    m.splines.insert(m.splines.end(), other.splines.begin(), other.splines.end());
+    m.spline_surfaces.push_back(other.spline_surfaces[0]);
+    const std::uint32_t curves = from(m.curves, other.curves.size());
+    const std::uint32_t vertices = from(m.vertices, 0);
+    const std::uint32_t edges = from(m.edges, 0);
+    for (fg::brep::Vertex& v : other.vertices) {
+      v.point = v.point + by;
+      m.vertices.push_back(v);
+    }
+    for (fg::brep::Edge& e : other.edges) {
+      e.curve += curves;
+      e.v0 += vertices;
+      e.v1 += vertices;
+      m.edges.push_back(e);
+    }
+    const std::uint32_t surfaces = from(m.surfaces, other.surfaces.size());
+    for (Face& f : other.faces) {
+      f.surface += surfaces;
+      for (fg::brep::CoEdge& ce : f.loops[0].coedges) {
+        ce.edge += edges;
+      }
+      m.solids[0].shells[0].faces.push_back(static_cast<std::uint32_t>(m.faces.size()));
+      m.faces.push_back(f);
+    }
+    fg::Diagnostics diagnostics;
+    const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+    ASSERT_TRUE(m.solids[0].shells[0].closed);
+    ASSERT_LE(checked.measured_tolerance, 1e-9);
+    const auto set = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
+    EXPECT_TRUE(set->info().crossing);
+    EXPECT_TRUE(set->info().closed);
+    EXPECT_EQ(set->info().exact, set->info().faces);
+    EXPECT_EQ(diagnostics.total(fg::Severity::Error), 0U);
+
+    const auto height = [&](int k, double x, double y) {
+      const bool over = k == 0 && turned;
+      return by_definition(tops[k], (over ? y : x) / kWide, (over ? x : y) / kWide).z;
+    };
+    const auto in = [&](int k, Vec3 p) {
+      p = k == 1 ? p - by : p;
+      return p.x > 0.0 && p.x < kWide && p.y > 0.0 && p.y < kWide && p.z > kDeep &&
+             p.z < height(k, p.x, p.y);
+    };
+    Body body;
+    body.around = [&](Vec3 p) { return (in(0, p) ? 1 : 0) + (in(1, p) ? 1 : 0); };
+    const int n = 120;
+    for (const int k : {0, 1}) {
+      const auto add = [&](double x, double y, double z) {
+        const Vec3 q = Vec3{x, y, z} + (k == 1 ? by : Vec3{});
+        (in(1 - k, q) ? body.inner : body.boundary).push_back(q);
+      };
+      for (int i = 0; i <= n; ++i) {
+        for (int j = 0; j <= n; ++j) {
+          const double x = kWide * i / n;
+          const double y = kWide * j / n;
+          const double z = height(k, x, y);
+          add(x, y, kDeep);
+          add(x, y, z);
+          if (i == 0 || j == 0 || i == n || j == n) {
+            for (double up = kDeep; up < z; up += kWide / n) {
+              add(x, y, up);
+            }
+          }
+        }
+      }
+    }
+    body.cover = 0.5;
+    expect_body("two blocks that overlap", *set, body, false, rng);
+  }
 }
 
 // ------------------------------------------------------------------- solids with an exact twin

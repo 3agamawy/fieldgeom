@@ -88,6 +88,15 @@ struct PatchFoot {
   int side = 0;
 };
 
+// A place where a ray passes through a freeform surface.
+struct PatchCrossing {
+  double t = 0.0;  // how far along the ray
+  Vec3 at;
+  int side = 0;      // +1: the ray goes to the side the surface's normal points to. -1: it comes
+                     // from there
+  Tri in = Tri::No;  // is the place inside the face
+};
+
 // One edge of a face's boundary, run the way its loop runs it.
 struct BoundaryRun {
   std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
@@ -115,6 +124,11 @@ class PatchFace {
   PatchFoot nearest(const Vec3& p, double limit) const;
   // The nearest point of the surface where it is next to the face, inside the face or not.
   PatchFoot nearest_untrimmed(const Vec3& p) const;
+  // Every place where the ray p + t way, t > 0, passes through the surface next to the face. False:
+  // not certain, because the ray touches the surface, starts on it, or comes within `margin` of a
+  // side of one of the leaves. `way` has length 1.
+  bool crossings(const Vec3& p, const Vec3& way, double margin,
+                 std::vector<PatchCrossing>& out) const;
   // Is the surface's point at (u, v) inside the face? Maybe: too close to the boundary to tell.
   Tri inside(double u, double v) const;
   // The surface's normal next to a point of the face or of its boundary, with everything it may
@@ -150,6 +164,7 @@ class PatchFace {
     std::uint32_t first = 0;
     std::uint32_t count = 0;
   };
+  friend class PatchRay;
   friend class PatchSolver;
   friend class PatchTracer;
 

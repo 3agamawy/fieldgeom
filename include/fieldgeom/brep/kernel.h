@@ -115,5 +115,7 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 // left out of `t` and reported there instead.
 bool ray_hits(const SurfaceGeom& s, const Vec3& p, const Vec3& d, std::vector<Interval>& t,
               bool* starts_on = nullptr);
+// Can the ray p + t d, t > 0, meet the box grown by `pad`?
+bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad);
 
 }  // namespace fg::brep

@@ -1333,16 +1333,15 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
     }
     Vec3 where;
     if (d.info.freeform != 0 && CrossingSearch(*set).found(where)) {
-      d.info.closed = false;
       d.info.crossing = true;
       char place[96];
       std::snprintf(place, sizeof place, "(%.6g, %.6g, %.6g)", where.x, where.y, where.z);
       const Solid& source = model.solids[solid];
       diagnostics.add(
-          Severity::Error, "face_set.crossing", source.source, 0,
+          Severity::Warning, "face_set.crossing", source.source, 0,
           "the surface of solid " + ref(source.source) + " passes through itself, next to " + place,
-          "it has no clear inside: distances to its faces are given without a sign "
-          "and are not certified");
+          "it is read as one body: what is inside any part of it is inside. Where parts overlap, "
+          "a point is at least as deep as its distance says");
     }
   }
   return set;

@@ -28,10 +28,12 @@ struct FaceSetInfo {
   std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
   std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
   bool closed = false;           // every shell is closed, so inside and outside exist
-  bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
-  bool inside_out = false;       // the faces point into the material: read the other way round
-  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
-  Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+  // The surface was found to pass through itself, as that of a coil spring whose turns overlap. The
+  // solid is then read as one body: inside is where the surface goes around a point at least once.
+  bool crossing = false;
+  bool inside_out = false;  // the faces point into the material: read the other way round
+  double tolerance = 0.0;   // the largest gap measured in the solid, in mm
+  Box3 bounds;              // contains the whole surface. Infinite when a face has no box
   // The content hash of everything the answers depend on: the geometry of the solid, the
   // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
   // A FaceSet node of a graph names its solid by this.
@@ -50,7 +52,9 @@ enum class SignBy : std::uint8_t {
 struct FaceSetSample {
   // With d the true signed distance to the solid: d >= value.lo() when lower_ok, and
   // d <= value.hi() when upper_ok. Both are set unless a face that is not evaluated may be the
-  // nearest one, or the solid is not closed.
+  // nearest one, or the solid is not closed. Where the surface passes through itself one of them
+  // may be set alone: the nearest piece of the surface can lie inside the material, and the
+  // boundary is then farther away than that piece.
   Interval value;
   bool lower_ok = false;
   bool upper_ok = false;
@@ -79,9 +83,9 @@ class FaceSet {
   //   face_set.unbounded (error): a face has no box either
   //   face_set.open (error): the solid is not closed, so it has no inside
   //   face_set.inside_out (warning): the solid is read the other way round
-  //   face_set.crossing (error): the surface passes through itself, so it has no clear inside.
-  //     Only looked for in solids with freeform faces, at a fixed number of places: when nothing
-  //     is found, nothing is proven
+  //   face_set.crossing (warning): the surface passes through itself, and the solid is read as
+  //     one body. Only looked for in solids with freeform faces, at a fixed number of places: when
+  //     nothing is found, nothing is proven
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
                                               double tolerance, Diagnostics& diagnostics);
@@ -97,8 +101,9 @@ class FaceSet {
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
   Tri in_trim(std::uint32_t face, const Vec3& q) const;
-  // Is p inside the solid, by counting crossings along rays alone? This does not use any face
-  // normal. Maybe: no ray gave an answer. A ray that may meet a freeform face gives none.
+  // Is p inside the solid, by counting crossings along rays alone? Maybe: no ray gave an answer.
+  // This does not use any face normal, and a ray that may meet a freeform face gives no answer,
+  // except where the surface passes through itself: there each crossing counts with its direction.
   Tri inside_by_rays(const Vec3& p) const;
 
   struct Data;
@@ -106,6 +111,8 @@ class FaceSet {
 
  private:
   FaceSet();
+  void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
+                           FaceSetSample& out) const;
   std::unique_ptr<Data> data_;
 };
 

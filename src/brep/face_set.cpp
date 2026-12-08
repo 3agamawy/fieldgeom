@@ -54,6 +54,7 @@ struct Scratch {
   std::vector<std::uint32_t> edge_stack;
   std::vector<std::uint32_t> met;  // the faces a ray may meet
   std::vector<Interval> ray;
+  std::vector<PatchCrossing> through;
 };
 
 Scratch& scratch_for(const FaceSet::Data& d) {
@@ -215,39 +216,30 @@ const Vec3 kRays[6] = {
     Vec3{-0.28, 0.93, -0.21} / norm(Vec3{-0.28, 0.93, -0.21}),
 };
 
-// Can the ray from p meet the box, grown by `pad`?
-bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& way, double pad) {
-  double t0 = 0.0;
-  double t1 = kInf;
-  const double lo[3] = {b.lo.x - pad - p.x, b.lo.y - pad - p.y, b.lo.z - pad - p.z};
-  const double hi[3] = {b.hi.x + pad - p.x, b.hi.y + pad - p.y, b.hi.z + pad - p.z};
-  const double w[3] = {way.x, way.y, way.z};
-  for (int i = 0; i < 3; ++i) {
-    if (std::fabs(w[i]) < 1e-12) {
-      if (lo[i] > 0.0 || hi[i] < 0.0) {
-        return false;
-      }
-      continue;
-    }
-    const double a = lo[i] / w[i];
-    const double c = hi[i] / w[i];
-    t0 = std::max(t0, std::min(a, c));
-    t1 = std::min(t1, std::max(a, c));
-  }
-  return t0 <= t1 + pad;
-}
-
-// Inside or outside by the number of times a ray from p passes through the surface. A ray that
-// touches a surface, or passes too close to the boundary of a face to tell which face it went
-// through, is given up and the next direction is tried.
-Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
+// Follows a ray from p and counts how often it passes through the surface. With `turns`, a passage
+// out of the material counts 1 and one into it -1: their sum is how many times the surface goes
+// around p. A ray that touches a surface, or passes too close to the boundary of a face to tell
+// which face it went through, is given up and the next direction is tried. False: no direction has
+// an answer.
+bool follow_ray(const FaceSet::Data& d, Scratch& s, const Vec3& p, bool turns, int& count) {
   if (d.info.unbounded != 0 || !d.info.closed) {
-    return Tri::Maybe;
+    return false;
   }
   const double pad = 1e-9 * (1.0 + d.reach);
   const double margin = 4.0 * d.info.tolerance;
+  // Two faces of a file with gaps may disagree about where their common edge runs: a ray that
+  // passes that close to it may go through both of them or through neither. So a ray is given up
+  // beside a face as well as on it.
+  const auto clear_of_edges = [&](const PFace& f, const Vec3& at) {
+    return !(margin > 0.0) ||
+           for_edges(
+               d.edges, f, [&](const Box3& box) { return box_distance(box, at) > margin; },
+               [&](std::uint32_t i) {
+                 return nearest_on(d, d.edges[f.trim[i].edge], at).distance.lo() > margin;
+               });
+  };
   for (const Vec3& way : kRays) {
-    int count = 0;
+    count = 0;
     bool ok = true;
     for (const std::uint32_t index : d.boxes) {
       ok = ok && !ray_may_meet(d.faces[index].box, p, way, pad + margin);
@@ -279,9 +271,18 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
     for (std::size_t k = 0; k < s.met.size() && ok; ++k) {
       const PFace& f = d.faces[s.met[k]];
       if (f.free != nullptr) {
-        // No crossings are counted on a freeform face.
-        for (const Box3& part : f.parts) {
-          ok = ok && !ray_may_meet(part, p, way, pad + margin);
+        if (!turns) {
+          // No crossings are counted on a freeform face.
+          for (const Box3& part : f.parts) {
+            ok = ok && !ray_may_meet(part, p, way, pad + margin);
+          }
+          continue;
+        }
+        ok = f.free->crossings(p, way, pad + margin, s.through);
+        for (std::size_t i = 0; i < s.through.size() && ok; ++i) {
+          const PatchCrossing& x = s.through[i];
+          ok = x.in != Tri::Maybe && clear_of_edges(f, x.at);
+          count += x.in == Tri::Yes ? (f.sense > 0.0 ? x.side : -x.side) : 0;
         }
         continue;
       }
@@ -295,7 +296,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
         // is on the solid's own surface and has no side to find.
         const Foot here = foot(f.g, p);
         if (!(here.distance.lo() > 0.0) && in_trim(d, f, here.point) != Tri::No) {
-          return Tri::Maybe;
+          return false;
         }
       }
       for (const Interval& t : s.ray) {
@@ -305,28 +306,61 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
           ok = false;
           break;
         }
-        // Two faces of a file with gaps may disagree about where their common edge runs: a ray
-        // that passes that close to it may go through both of them or through neither. So the
-        // ray is given up beside the face as well as on it.
-        if (margin > 0.0) {
-          const Vec3 at = x.mid();
-          ok = for_edges(
-              d.edges, f, [&](const Box3& box) { return box_distance(box, at) > margin; },
-              [&](std::uint32_t i) {
-                return nearest_on(d, d.edges[f.trim[i].edge], at).distance.lo() > margin;
-              });
-          if (!ok) {
-            break;
-          }
+        int by = 1;
+        if (turns && in == Tri::Yes) {
+          IVec3 n;
+          by = face_normal(f, x, n) ? sign_of(Interval(f.sense) * dot(IVec3(way), n)) : 0;
         }
-        count += in == Tri::Yes ? 1 : 0;
+        ok = by != 0 && clear_of_edges(f, x.mid());
+        if (!ok) {
+          break;
+        }
+        count += in == Tri::Yes ? by : 0;
       }
     }
     if (ok) {
-      return (count & 1) != 0 ? Tri::Yes : Tri::No;
+      return true;
     }
   }
-  return Tri::Maybe;
+  return false;
+}
+
+// Inside or outside, as a ray says. Where the surface passes through itself a point is inside when
+// the surface goes around it at least once, the right way round.
+Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
+  int count = 0;
+  if (!follow_ray(d, s, p, d.info.crossing, count)) {
+    return Tri::Maybe;
+  }
+  if (!d.info.crossing) {
+    return (count & 1) != 0 ? Tri::Yes : Tri::No;
+  }
+  count = d.flip > 0.0 ? count : -count;
+  return count > 0 ? Tri::Yes : (count == 0 ? Tri::No : Tri::Maybe);
+}
+
+// How far from a place of a surface that passes through itself its two sides are asked.
+double beside(const FaceSet::Data& d) {
+  return 1e-6 + 32.0 * d.info.tolerance + 4e-9 * (1.0 + d.reach);
+}
+
+// Looks for a place next to q, the place of the surface nearest to p, that is on the other side of
+// the solid's boundary than p. Where there is one, the boundary is no farther from p than it is:
+// `way` is that distance.
+bool boundary_at(const FaceSet::Data& d, Scratch& s, const Vec3& p, const Vec3& q, bool inside,
+                 double& way) {
+  const double off = beside(d);
+  for (int k = 0; k < 13; ++k) {
+    // Straight on from p first.
+    const Vec3 to = k == 0 ? (q - p) / norm(q - p) : (k % 2 == 1 ? 1.0 : -1.0) * kRays[(k - 1) / 2];
+    const Vec3 x = q + off * to;
+    int around = 0;
+    if (follow_ray(d, s, x, true, around) && (d.flip * around > 0.0) != inside) {
+      way = norm(x - p) * (1.0 + 1e-14);
+      return true;
+    }
+  }
+  return false;
 }
 
 }  // namespace
@@ -360,6 +394,55 @@ double FaceSet::unevaluated(const Vec3& p) const {
     least = std::min(least, box_distance(data_->faces[index].box, p));
   }
   return least;
+}
+
+// On a surface that passes through itself: is this piece of it the boundary of the solid, or does
+// it lie inside? Places beside it know. The distance changes by no more than the way there, so what
+// is known there holds here with that much added. Where some are inside and some outside, the
+// boundary is here.
+void FaceSet::on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
+                                  FaceSetSample& out) const {
+  double lo = -kInf;
+  double hi = kInf;
+  bool inside = false;
+  bool outside = false;
+  const Vec3 q = out.closest.mid();
+  for (int k = 0; k < 14 && !(inside && outside); ++k) {
+    const Vec3 to = (k % 2 == 0 ? 1.0 : -1.0) * (k < 2 ? out.gradient : kRays[k / 2 - 1]);
+    const Vec3 x = q + beside(*data_) * to;
+    FaceSetSample there = eval(x, {query.hierarchy, false, false});
+    const double way = norm(x - p) * (1.0 + 1e-14);
+    int around = 0;
+    if (!there.lower_ok && !there.upper_ok &&
+        follow_ray(*data_, scratch_for(*data_), x, true, around)) {
+      // The distance cannot be told from 0 there. The side can.
+      around = data_->flip > 0.0 ? around : -around;
+      there.lower_ok = around == 0;
+      there.upper_ok = around > 0;
+      there.value = Interval(0.0);
+      outside = outside || around == 0;
+      inside = inside || around > 0;
+    }
+    if (there.lower_ok) {
+      lo = std::max(lo, there.value.lo() - way);
+      outside = outside || there.value.lo() > 0.0;
+    }
+    if (there.upper_ok) {
+      hi = std::min(hi, there.value.hi() + way);
+      inside = inside || there.value.hi() < 0.0;
+    }
+  }
+  if (inside && outside) {
+    // Between the two lies the boundary.
+    const double most = off + 2.0 * beside(*data_);
+    lo = std::max(lo, -most);
+    hi = std::min(hi, most);
+  }
+  out.lower_ok = lo > -kInf;
+  out.upper_ok = hi < kInf;
+  out.has_closest = inside && outside;
+  out.value =
+      Interval(out.lower_ok ? std::min(lo, 0.0) : -off, out.upper_ok ? std::max(hi, 0.0) : off);
 }
 
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
@@ -454,13 +537,15 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   // its frames can hide.
   const double widen = d.slack + 64.0 * 2.3e-16 * norm(p);
   const double a = std::nextafter(lo - widen, -kInf);
-  const double b = std::nextafter(best + widen, kInf);
+  double b = std::nextafter(best + widen, kInf);
   const double dark = unevaluated(p);
   out.clear = std::max(0.0, std::min(a, dark));
 
   int sign = 0;
+  bool exact = true;  // the surface nearest to p is the boundary of the solid there
   if (!(a > 0.0)) {
     out.sign_by = SignBy::Surface;
+    exact = !d.info.crossing;
   } else if (d.info.closed) {
     bool decided = !query.rays_only;
     if (decided) {
@@ -499,30 +584,51 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
       }
       decided = decided && sign != 0;
     }
-    if (decided) {
-      sign = d.flip > 0.0 ? sign : -sign;
+    sign = d.flip > 0.0 ? sign : -sign;
+    if (decided && !d.info.crossing) {
       out.sign_by = SignBy::Features;
     } else {
-      const Tri inside = by_rays(d, s, p);
-      sign = inside == Tri::Yes ? -1 : (inside == Tri::No ? 1 : 0);
+      // Where the surface passes through itself, the surface nearest to p may lie inside the
+      // material. It is the boundary when p is inside once and behind it, or outside and before it.
+      const int facing = decided ? sign : 0;
+      int around = 0;
+      bool known = false;
+      if (d.info.crossing) {
+        known = follow_ray(d, s, p, true, around);
+        around = d.flip > 0.0 ? around : -around;
+        sign = known ? (around > 0 ? -1 : (around == 0 ? 1 : 0)) : 0;
+        exact = sign != 0 && facing == sign && around <= 1;
+      } else {
+        const Tri inside = by_rays(d, s, p);
+        sign = inside == Tri::Yes ? -1 : (inside == Tri::No ? 1 : 0);
+      }
       out.sign_by = sign != 0 ? SignBy::Rays : SignBy::None;
       // Walk along a ray in steps that are shorter than what is clear around each place. No surface
       // is crossed on the way, so the first place that knows its side answers for all of them.
       // (This uses the working memory of the thread again: nothing of it is read after this.)
-      if (query.walk && !query.rays_only && d.info.freeform != 0) {
+      if (query.walk && !query.rays_only && !known && d.info.freeform != 0) {
         for (std::size_t k = 0; k < std::size(kRays) && sign == 0; ++k) {
           Vec3 q = p;
           double clear = out.clear;
           for (int step = 0; step < 48 && sign == 0 && clear > 1e-6; ++step) {
             q = q + (0.9 * clear) * kRays[k];
             const FaceSetSample there = eval(q, {query.hierarchy, false, false});
-            if (there.lower_ok && there.upper_ok) {
-              sign = there.value.lo() > 0.0 ? 1 : (there.value.hi() < 0.0 ? -1 : 0);
+            if (there.lower_ok && there.value.lo() > 0.0) {
+              sign = 1;
+            } else if (there.upper_ok && there.value.hi() < 0.0) {
+              sign = -1;
             }
             clear = there.clear;
+            exact = !d.info.crossing || (sign > 0 && facing > 0);
           }
         }
         out.sign_by = sign != 0 && out.sign_by == SignBy::None ? SignBy::Walk : out.sign_by;
+      }
+      double way = 0.0;
+      if (!exact && sign != 0 && (facing == 0 || !known) &&
+          boundary_at(d, s, p, out.closest.mid(), sign < 0, way)) {
+        exact = true;
+        b = std::max(b, way);
       }
     }
   }
@@ -536,6 +642,12 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   out.lower_ok = out.upper_ok = d.info.closed && !shadowed;
   // Without an inside there is no solid whose surface the point could be the nearest of.
   out.has_closest = d.info.closed && !shadowed;
+  if (!exact) {
+    // The boundary of the solid is part of the surface, so it is no nearer. It may be farther.
+    out.lower_ok = out.lower_ok && sign > 0;
+    out.upper_ok = out.upper_ok && sign < 0;
+    out.has_closest = false;
+  }
 
   // The distance grows straight away from the nearest point. On the surface that direction is
   // lost, and the normal of the face stands in.
@@ -550,6 +662,9 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
     } else if (winning_edge == kNoIndex) {
       out.gradient = (d.flip * face.sense) * normal;
     }
+  }
+  if (d.info.crossing && out.sign_by == SignBy::Surface && query.walk && !shadowed) {
+    on_crossing_surface(p, b, query, out);
   }
   // The file's curves lie within the tolerance of its surfaces, so a point of the surface as
   // the file states it is that near to the point found.

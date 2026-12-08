@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
+#include <limits>
 #include <string>
 
 #include "fieldgeom/brep/face_set.h"
@@ -373,12 +374,13 @@ class Lowering {
       return {};
     }
     if (g_.value(n.args[0]) != 0.0 &&
-        (info.bound_only != 0 || info.unbounded != 0 || !info.closed)) {
+        (info.bound_only != 0 || info.unbounded != 0 || !info.closed || info.crossing)) {
       error(n, "compile.face_set",
             describe(n) + ": it is stated to be exact, but " +
-                (info.closed ? std::to_string(info.bound_only + info.unbounded) + " of its " +
-                                   std::to_string(info.faces) + " faces are not evaluated"
-                             : std::string("its solid is not closed")),
+                (!info.closed    ? std::string("its solid is not closed")
+                 : info.crossing ? std::string("its surface passes through itself")
+                                 : std::to_string(info.bound_only + info.unbounded) + " of its " +
+                                       std::to_string(info.faces) + " faces are not evaluated"),
             "The shape cannot be built. State the solid as not exact.");
       return {};
     }
@@ -509,9 +511,13 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
       return out;
     }
     const brep::FaceSetSample s = program.face_sets[leaf.resource]->eval(own.mid());
-    if (s.lower_ok && s.upper_ok) {
-      out.value = (s.value + Interval(-reach, reach)) * place.stretch;
-      out.lower_ok = out.upper_ok = true;
+    if (s.lower_ok || s.upper_ok) {
+      // An answer may hold on one side only, where a surface passes through itself.
+      const Interval near = (s.value + Interval(-reach, reach)) * place.stretch;
+      constexpr double kInf = std::numeric_limits<double>::infinity();
+      out.value = Interval(s.lower_ok ? near.lo() : -kInf, s.upper_ok ? near.hi() : kInf);
+      out.lower_ok = s.lower_ok;
+      out.upper_ok = s.upper_ok;
     }
     return out;
   }
