@@ -474,6 +474,84 @@ TEST(Patch, ASurfaceThatPassesThroughItselfHasNoInside) {
   }
 }
 
+// A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small
+// tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom
+// of the dimple is the nearest place for everything near the axis.
+TEST(Patch, TheTopOfADomeDoesNotGuessASide) {
+  std::mt19937_64 rng(kPatchSeed + 8);
+  const int points = full_tier() ? 20000 : 1500;
+  int asked = 0;
+  for (const double off : {0.7, 0.05, -0.05, -0.7}) {
+    for (const bool moved : {false, true}) {
+      SCOPED_TRACE(off);
+      const double radius = 5.7;
+      const double rim = off + radius;
+      const double high = std::sqrt(radius * radius - off * off);
+      const Vec3 at = moved ? Vec3{31.7, -12.3, 44.1} : Vec3{};
+      Model m;
+      fg::brep::Curve circle;
+      circle.kind = fg::brep::CurveKind::Circle;
+      circle.frame.origin = at;
+      circle.params[0] = rim;
+      fg::brep::Curve arc = circle;
+      arc.frame = {at + Vec3{off, 0.0, 0.0}, Vec3{1.0, 0.0, 0.0}, Vec3{0.0, 0.0, 1.0},
+                   Vec3{0.0, -1.0, 0.0}};
+      arc.params[0] = radius;
+      m.curves = {circle, arc};
+      m.vertices.resize(2);
+      m.vertices[0].point = at + Vec3{rim, 0.0, 0.0};
+      m.vertices[1].point = at + Vec3{0.0, 0.0, high};
+      m.edges.resize(2);
+      m.edges[0].curve = 0;
+      m.edges[0].v0 = m.edges[0].v1 = 0;
+      m.edges[0].t1 = 2.0 * kPi;
+      m.edges[1].curve = 1;
+      m.edges[1].v0 = 0;
+      m.edges[1].v1 = 1;
+      m.edges[1].t1 = std::atan2(high, -off);
+      m.surfaces.resize(2);
+      m.surfaces[0].kind = SurfaceKind::Revolution;
+      m.surfaces[0].frame.origin = at;
+      m.surfaces[0].curve = 1;
+      m.surfaces[1].kind = SurfaceKind::Plane;
+      m.surfaces[1].frame = {at, Vec3{1.0, 0.0, 0.0}, Vec3{0.0, -1.0, 0.0}, Vec3{0.0, 0.0, -1.0}};
+      m.faces.resize(2);
+      m.faces[0].surface = 0;
+      m.faces[0].loops.resize(1);
+      m.faces[0].loops[0].coedges = {{0, false}, {1, false}, {1, true}};
+      m.faces[1].surface = 1;
+      m.faces[1].loops.resize(1);
+      m.faces[1].loops[0].coedges = {{0, true}};
+      m.solids.resize(1);
+      m.solids[0].shells.resize(1);
+      m.solids[0].shells[0].faces = {0, 1};
+      fg::Diagnostics diagnostics;
+      const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+      ASSERT_TRUE(m.solids[0].shells[0].closed);
+      const auto set = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
+      ASSERT_EQ(set->info().exact, 2U);
+      EXPECT_EQ(diagnostics.items().size(), 0U) << diagnostics.items()[0].message;
+      EXPECT_FALSE(set->info().crossing);
+      for (int i = 0; i < points; ++i) {
+        const double across = i % 3 == 0 ? 0.0 : draw(rng, 0.0, 1.2);
+        const double turn = draw(rng, 0.0, 2.0 * kPi);
+        const double z = draw(rng, 0.1, high + 3.0);
+        const double to_arc = std::hypot(across - off, z) - radius;
+        const FaceSetSample s =
+            set->eval(at + Vec3{across * std::cos(turn), across * std::sin(turn), z});
+        ++asked;
+        if (std::fabs(to_arc) < 1e-3) {
+          continue;
+        }
+        ASSERT_TRUE(s.lower_ok && s.upper_ok) << across << " " << z;
+        ASSERT_EQ(s.value.lo() > 0.0, to_arc > 0.0) << across << " " << z;
+        ASSERT_EQ(s.value.hi() < 0.0, to_arc < 0.0) << across << " " << z;
+      }
+    }
+  }
+  std::printf("[ measured ] %d points around the axis of 8 domes\n", asked);
+}
+
 // ------------------------------------------------------------------- solids with an exact twin
 
 enum class As { Swept, Splines };
