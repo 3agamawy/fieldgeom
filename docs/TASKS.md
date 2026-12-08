@@ -89,14 +89,14 @@ are confirmed with you before it starts, and each ends with a stop to show the r
   faces, edges and corners worked out from the formula (U33)
   - [x] A test file with gaps: `box_displaced_vertex.stp` now goes through the GPU tests, which
     fail at all 5,000 points when the old mistake (G31) is put back
-- [ ] 2. Small changes, with a fixture: only what changed is prepared again. With it, simulations
+- [x] 2. Small changes, with a fixture: only what changed is prepared again. With it, simulations
   that an AI can call, with an engine that stays loaded (B15). All three marks passed on 2026-12-08
-  (`reports/SIMULATE.md`). Open is only the line about the last 1%
+  (`reports/SIMULATE.md`), and the three of the last 1% too (`reports/FORMULA.md`)
   - [x] First, agreed on 2026-12-07: the raw formula of a design runs on the GPU and answers what it
     is certain of. Measured against the table: ready in under 1 ms, 0 wrong (`reports/FORMULA.md`)
   - [x] The engine asks the formula first. The table is only made where exact distances are needed
     and the formula is not certain (`reports/RACE.md`)
-  - [ ] The last 1% of the distances without the table, and the two weak spots: `milled_part` is
+  - [x] The last 1% of the distances without the table, and the two weak spots: `milled_part` is
     slower by its formula, and `18-hole-features` has many unsure places
   - [x] Simulations as a job of the engine, from Python and as `fg simulate`
   - [x] Look at this with it: where surfaces that touch leave a doubt, give up only the area around

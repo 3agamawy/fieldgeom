@@ -50,7 +50,53 @@ surface to tell. The table still answers those.
 - **A cut that ends outside the part has no end.** That end would only be in the way.
 - **Rims and chamfer edges** get one more look, from the place where the missing face would be.
 
+## The last 1%, 2026-12-08
+
+The formula now gives the exact distance too where the nearest place is an edge between two shapes.
+The ten designs of `speedtest/parts`:
+
+| Agreed mark | Before | Now |
+|---|---|---|
+| At least 99.9% of the distances exact by the formula, 0 wrong | about 99% | 199,987 of 200,000 (99.99%), 0 wrong |
+| `milled_part` at least as fast by its formula as by the bricks, GPU only | 3,599 against 9,646 toolpaths a second | 10,141 against 9,554 |
+| `18-hole-features`: less than 0.1% of the tool places unsure | 22,503 of 1,024,000 (2.2%) | 0 |
+
+Toolpaths a second on the GTX 1080, 1,000 toolpaths of 1,024 places each. "Whole job" includes the
+processor's share. On all ten: 0 places unsure and 0 wrong, of 1,024,000.
+
+| Design | GPU, bricks | GPU, formula | Whole job, bricks | Whole job, formula |
+|---|---|---|---|---|
+| `03-box-through-hole` | 17,836 | 50,767 | 13,546 | 25,146 |
+| `10-rect-pattern-holes` | 16,491 | 42,058 | 12,423 | 22,230 |
+| `11-circular-pattern-flange` | 17,187 | 33,197 | 12,691 | 19,368 |
+| `13-combine-join` | 13,653 | 36,220 | 10,889 | 20,543 |
+| `18-hole-features` | 17,373 | 37,630 | 13,199 | 20,635 |
+| `40-box-sphere-torus` | 14,412 | 33,582 | 11,675 | 19,925 |
+| `block_with_hole` | 20,395 | 44,869 | 14,620 | 25,694 |
+| `demo_block` | 17,544 | 40,036 | 13,063 | 20,889 |
+| `milled_part` | 9,554 | 10,141 | 8,037 | 8,389 |
+| `rounded_pocket` | 15,320 | 38,063 | 11,649 | 21,059 |
+
+How:
+
+- **The edges are worked out from the formula**, as lines and circles, when a design is made ready: 0.1
+  to 0.5 ms for simple designs, about 3 ms for `milled_part`, on one thread. The nearest place is then
+  the nearest of all faces and edges. Other curves are kept as balls that only say how near they can be.
+- **The GPU knows which shapes matter where.** A grid of 16 x 16 x 16 cells per design leaves out the
+  shapes that cannot change the answer there. It changes no bit of it.
+- **Rare, heavy work runs in a step of its own.** The slowness came from how much each GPU thread had
+  to keep, not from the arithmetic.
+
+The price: versions of a design a second. `milled_part` does 1,180, and did 1,486 before, because its
+edges are worked out for each version. `block_with_hole` does 13,428 and `demo_block` 7,518.
+
+What is left: 13 of the 20,000 points on `18-hole-features`, most of them where the tip of a drilled
+hole meets its wall. The table answers those.
+
 ## What it does not do
+
+This list is from 2026-12-07. The section above replaces its first and last points.
+
 
 - **It slows down with the number of shapes.** At 18 shapes the bricks are 2 to 3 times as fast, once
   they are made. For many toolpaths on one complex design that does not change, bricks stay better.

@@ -40,7 +40,8 @@ estimates. The hourly rate was measured on Fable 5.2 only, and step 1 came in be
 
 Later, as their own steps and after step 4 unless you say otherwise: commands that design features
 from primitives (3-6 h), recognising features on imported parts (8-15 h, plus 3-6 h for features
-that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h).
+that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h). Freeform shapes
+designed here, by you or by the AI, belong to M7 too (you agreed on 2026-12-08). Not estimated yet.
 
 **The view (`fg view`):**
 - One self-contained HTML file per model, written under `out/view/`, which git ignores because the
