@@ -108,12 +108,14 @@ struct Answer {
   float gx = 0.0F, gy = 0.0F, gz = 0.0F;
   std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
   std::uint32_t state = kAskReference;
+  std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
 };
 
 // The octree: `grid` is its level kGridLevel laid out flat. An entry with the top bit set is a
 // cell, any other is the position in `nodes` of eight more entries.
 inline constexpr std::uint32_t kLeafBit = 0x80000000U;
 inline constexpr int kLevels = 20;  // a coordinate is a whole number below 2^kLevels
+struct Fine;                        // brick_fine.h
 struct View {
   const std::uint32_t* grid;
   const std::uint32_t* nodes;
@@ -122,8 +124,9 @@ struct View {
   double x, y, z;  // the low corner of the whole cube
   double scale;    // 2^kLevels over its side
   int grid_level;
-  float allow;  // how much a decision beside a boundary may add to an error, in mm
-  float slack;  // how far off the file's own gaps may make a distance, in mm
+  float allow;       // how much a decision beside a boundary may add to an error, in mm
+  float slack;       // how far off the file's own gaps may make a distance, in mm
+  const Fine* fine;  // for a second look in float64. Null: there is none
 };
 
 constexpr float kFar = 1e30F;
@@ -391,7 +394,14 @@ FG_HD V3 along(V3 g) {
   return length > 0.0F ? (1.0F / length) * g : V3{0.0F, 0.0F, 0.0F};
 }
 
-FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack) {
+// Who is asked about a face whose trim float32 cannot decide: nobody.
+struct NoVote {
+  FG_HD int operator()(std::uint32_t) const { return kUnsure; }
+};
+
+template <class Ask = NoVote>
+FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack,
+                      const Ask& ask = {}) {
   Answer o;
   if (cell.side == kAllRedo) {
     o.face = kNoList;
@@ -431,7 +441,8 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
         continue;
       }
       if (voting != 0U) {
-        const int told = vote(head, votes, p, f, allow);
+        int told = vote(head, votes, p, f, allow);
+        told = told == kUnsure ? ask(face) : told;
         if (told == kOut) {
           continue;
         }

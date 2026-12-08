@@ -14,6 +14,7 @@
 
 #include "fieldgeom/brep/brick_score.h"
 #include "fieldgeom/brep/bricks.h"
+#include "fieldgeom/core/ivec.h"
 #include "fieldgeom/core/vec.h"
 
 namespace fg::gpu {
@@ -29,6 +30,14 @@ using TakePoses = std::function<bool(std::size_t& first, std::size_t& count)>;
 // How many graphics cards there are.
 int devices();
 
+// Solid number `solid` of a list, in a place: `at` is its own frame in the world, `box` its box in
+// that frame. The same solid may stand in many places.
+struct Place {
+  std::uint32_t solid = 0;
+  Frame3 at;
+  Box3 box;
+};
+
 class BrickEngine {
  public:
   // Takes over bricks that the processor has built. `device` is below devices().
@@ -37,6 +46,10 @@ class BrickEngine {
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
                                             std::string& why, int device = 0);
+  // Several solids on one card, answered as one (brep/brick_scene.h). Answer::solid and
+  // Score::solid are then numbers of places.
+  static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
+                                           std::span<const Place> places, std::string& why);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
@@ -47,7 +60,7 @@ class BrickEngine {
                      std::span<const brep::brick::Pose> poses, float tolerance,
                      const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
-  // The bricks, back from the card. Bricks::set is left alone.
+  // The bricks, back from the card. Bricks::set is left alone. Not for joined solids.
   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 };
 
@@ -59,9 +72,9 @@ struct ScoreReport {
 };
 
 // Scores all poses on all engines at once: one for each card, each with the bricks of the same
-// solid. A card that is done takes the next poses, so a faster one does more. The scores do not
-// depend on how many there are. `set` is the solid itself, for what is left over.
-bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+// solid or solids. A card that is done takes the next poses, so a faster one does more. The scores
+// do not depend on how many there are. `solids` are the solids themselves, for what is left over.
+bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
            float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,
            ScoreReport& report, std::string& why);

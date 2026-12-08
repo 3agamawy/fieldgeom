@@ -15,6 +15,7 @@
 #include <utility>
 #include <vector>
 
+#include "fieldgeom/brep/brick_fine.h"
 #include "fieldgeom/brep/brick_parts.h"
 
 #ifdef __CUDACC__
@@ -990,10 +991,17 @@ struct Tables {
   std::vector<CurveT<float>> curves32;
   std::vector<UseT<float>> uses32;
   std::vector<u32> entries;  // the uses that a cell may list
+  std::vector<u32> face_at;  // by a face's name, for Fine (brick_fine.h)
   View view{};               // all but the four arrays and the grid's level
 };
 
-// Everything, from the tables to the sides. `view` is then complete.
+// What the second look needs, with the tables wherever they were put.
+inline Fine fine_of(const Tables& t, const PartsT<double>& parts, const u32* face_at) {
+  return {parts, face_at, static_cast<u32>(t.face_at.size()), t.plan.mid,
+          2.0 * (kSame + t.plan.tolerance) + t.plan.eps};
+}
+
+// Everything, from the tables to the sides. `view` is then complete, but for View::fine.
 template <class Exec>
 void build_all(Exec& run, const Tables& t, Tree<Exec>& tree, View& view) {
   typename Exec::template Array<FaceT<float>> faces32(run);

@@ -12,6 +12,7 @@
 #include <vector>
 
 #include "fieldgeom/brep/brick_kernel.h"
+#include "fieldgeom/brep/brick_scene.h"
 #include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/core/vec.h"
 
@@ -53,6 +54,9 @@ struct Bricks {
   brick::View shape{};  // all but the four arrays
   double slack = 0.0;   // the part of every bound that comes from the gaps of the file
   std::shared_ptr<const FaceSet> set;
+  // For the second look (brick_fine.h). Null: there is none.
+  std::shared_ptr<const brick::Tables> tables;
+  std::shared_ptr<const brick::Fine> fine;
 
   brick::View view() const;
   std::size_t bytes() const;
@@ -69,5 +73,8 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 // are left with the state kAskReference.
 void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
               unsigned threads);
+// The same for several solids in their places, answered as one.
+void evaluate(std::span<const brick::Placed> solids, std::span<const Vec3> points,
+              std::span<brick::Answer> out, unsigned threads);
 
 }  // namespace fg::brep

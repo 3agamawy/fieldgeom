@@ -11,7 +11,7 @@ namespace fg::gpu {
 using brep::brick::Open;
 using brep::brick::Score;
 
-bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
+bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
            float tolerance, std::vector<Score>& runs, unsigned threads, ScoreReport& report,
            std::string& why) {
@@ -67,7 +67,7 @@ bool score(std::span<BrickEngine* const> engines, const brep::FaceSet& set,
   }
   const Clock::time_point settling = Clock::now();
   report.open = open.size();
-  report.asked = brep::settle(set, body, poses, tolerance, runs, open, threads);
+  report.asked = brep::settle(solids, body, poses, tolerance, runs, open, threads);
   report.settling = since(settling);
   report.seconds = since(start);
   return true;

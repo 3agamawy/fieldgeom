@@ -272,6 +272,11 @@ class Filler {
       t_.entries.push_back(
           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
     }
+    for (std::uint32_t i = 0; i < t_.faces.size(); ++i) {
+      const std::uint32_t name = t_.faces[i].name;
+      t_.face_at.resize(std::max<std::size_t>(t_.face_at.size(), name + 1U), brick::kNoFace);
+      t_.face_at[name] = i;
+    }
     for_float32();
   }
 
@@ -767,6 +772,11 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
   out->nodes = std::move(tree.nodes.all());
   out->cells = std::move(tree.cells.all());
   out->words = std::move(tree.words.all());
+  out->tables = tables;
+  out->fine = std::make_shared<brick::Fine>(fine_of(
+      *tables,
+      {tables->faces.data(), tables->curves.data(), tables->uses.data(), tables->ends.data()},
+      tables->face_at.data()));
   return out;
 }
 
@@ -776,6 +786,7 @@ brick::View Bricks::view() const {
   v.nodes = nodes.data();
   v.cells = cells.data();
   v.words = words.data();
+  v.fine = fine.get();
   return v;
 }
 
@@ -785,12 +796,18 @@ std::size_t Bricks::bytes() const {
 
 void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
               unsigned threads) {
-  const brick::View view = bricks.view();
+  const brick::Placed alone = brick::placed(bricks.view());
+  evaluate(std::span(&alone, 1), points, out, threads);
+}
+
+void evaluate(std::span<const brick::Placed> solids, std::span<const Vec3> points,
+              std::span<brick::Answer> out, unsigned threads) {
+  const auto count = static_cast<std::uint32_t>(solids.size());
   const std::size_t n = std::min(points.size(), out.size());
   const std::size_t parts = std::max(1U, threads);
   const auto work = [&](std::size_t part) {
     for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
-      out[i] = brick::lookup(view, points[i].x, points[i].y, points[i].z);
+      out[i] = brick::answer_at(solids.data(), count, points[i].x, points[i].y, points[i].z);
     }
   };
   std::vector<std::thread> pool;

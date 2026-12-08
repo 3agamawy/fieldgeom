@@ -7,6 +7,9 @@
 // order and on however many cards the poses are done.
 //
 // The balls are the body: a ball-nosed tip is exact, a cylinder is only as good as its cover.
+//
+// What the body is held against can be several solids, each in its place, such as a part and the
+// fixture that holds it (brick_scene.h).
 #pragma once
 
 #include <cstddef>
@@ -16,6 +19,7 @@
 #include <vector>
 
 #include "fieldgeom/brep/brick_kernel.h"
+#include "fieldgeom/brep/brick_scene.h"
 #include "fieldgeom/brep/bricks.h"
 
 namespace fg::brep {
@@ -47,6 +51,7 @@ struct Score {
   std::uint32_t pose = kNoPose;  // where it is: which pose, which ball, which face
   std::uint32_t ball = 0;
   std::uint32_t face = 0;
+  std::uint32_t solid = 0;                // and of which solid
   float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
   std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
   std::uint32_t unsure = 0;               // poses that may be, which nobody can tell
@@ -67,18 +72,20 @@ struct PoseScore {
   float vague = kFar;  // the part of at_least that comes from balls without an answer
 };
 
-FG_HD PoseScore score_pose(const View& view, const Ball* body, std::uint32_t balls,
-                           const Pose& pose) {
-  PoseScore o;
-  const double w = static_cast<double>(pose.turn[0]);
-  const double x = static_cast<double>(pose.turn[1]);
-  const double y = static_cast<double>(pose.turn[2]);
-  const double z = static_cast<double>(pose.turn[3]);
-  const double s = 2.0 / (w * w + x * x + y * y + z * z);
-  const double turn[9] = {
-      1.0 - s * (y * y + z * z), s * (x * y - w * z),       s * (x * z + w * y),
-      s * (x * y + w * z),       1.0 - s * (x * x + z * z), s * (y * z - w * x),
-      s * (x * z - w * y),       s * (y * z + w * x),       1.0 - s * (x * x + y * y)};
+// How far the balls reach from the origin of the body, at most.
+inline float reach_of(std::span<const Ball> body) {
+  float most = 0.0F;
+  for (const Ball& b : body) {
+    most = larger(most, norm(V3{b.x, b.y, b.z}) + b.radius);
+  }
+  return 1.00001F * most;
+}
+
+// Puts what the pose says about one solid into `o`. kFine: with the second look of brick_fine.h.
+template <bool kFine>
+FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* body,
+                       std::uint32_t balls, const double* place, const double* turn, PoseScore& o) {
+  const View& view = solid.view;
   const double low[3] = {view.x, view.y, view.z};
   const double side = static_cast<double>(1U << kLevels) / view.scale;
   // The distance changes by no more than the way between two points. So from the ball asked last,
@@ -97,9 +104,9 @@ FG_HD PoseScore score_pose(const View& view, const Ball* body, std::uint32_t bal
     room = -kFar;
     const double b[3] = {static_cast<double>(ball.x), static_cast<double>(ball.y),
                          static_cast<double>(ball.z)};
-    double p[3] = {pose.x + (turn[0] * b[0] + turn[1] * b[1] + turn[2] * b[2]),
-                   pose.y + (turn[3] * b[0] + turn[4] * b[1] + turn[5] * b[2]),
-                   pose.z + (turn[6] * b[0] + turn[7] * b[1] + turn[8] * b[2])};
+    double p[3] = {place[0] + (turn[0] * b[0] + turn[1] * b[1] + turn[2] * b[2]),
+                   place[1] + (turn[3] * b[0] + turn[4] * b[1] + turn[5] * b[2]),
+                   place[2] + (turn[6] * b[0] + turn[7] * b[1] + turn[8] * b[2])};
     // Outside the cube, with c the nearest point in it: everything in the cube is seen from c at a
     // right angle or more, so the distance is at least the root of |p - c|^2 + d(c)^2.
     double beyond = 0.0;
@@ -110,8 +117,15 @@ FG_HD PoseScore score_pose(const View& view, const Ball* body, std::uint32_t bal
       beyond += (p[k] - in) * (p[k] - in);
       p[k] = in;
     }
-    const Answer a = lookup(view, p[0], p[1], p[2]);
-    const float noise = 2.4e-7F * (size(a.value) + ball.radius);
+    Answer a = lookup(view, p[0], p[1], p[2]);
+    // Only where it could be the nearest ball.
+    if constexpr (kFine) {
+      if (may_look_again(view, a) &&
+          (beyond > 0.0 || a.value - ball.radius - solid.more < o.known.clearance)) {
+        a = second_look(view, p[0], p[1], p[2]);
+      }
+    }
+    const float noise = 2.4e-7F * (size(a.value) + ball.radius) + solid.more;
     if (beyond > 0.0) {
       const float from = a.state == kCertified ? larger(a.value - a.bound, 0.0F) : a.value;
       const float far = (1.0F - 4.8e-7F) * root(static_cast<float>(beyond) + from * from);
@@ -130,6 +144,8 @@ FG_HD PoseScore score_pose(const View& view, const Ball* body, std::uint32_t bal
         o.known.gx = a.gx;
         o.known.gy = a.gy;
         o.known.gz = a.gz;
+        o.known.solid = number;
+        turn_out(solid, o.known.gx, o.known.gy, o.known.gz);
       }
     } else {
       room = side_of(view, p[0], p[1], p[2], a) > 0.0F ? a.value : -kFar;
@@ -137,6 +153,43 @@ FG_HD PoseScore score_pose(const View& view, const Ball* body, std::uint32_t bal
       float& into = a.state == kUnknown ? o.vague : o.open;
       into = smaller(into, least);
     }
+  }
+}
+
+// `reach`: reach_of(body).
+template <bool kFine>
+FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball* body,
+                           std::uint32_t balls, float reach, const Pose& pose) {
+  const double w = static_cast<double>(pose.turn[0]);
+  const double x = static_cast<double>(pose.turn[1]);
+  const double y = static_cast<double>(pose.turn[2]);
+  const double z = static_cast<double>(pose.turn[3]);
+  const double s = 2.0 / (w * w + x * x + y * y + z * z);
+  const double turn[9] = {
+      1.0 - s * (y * y + z * z), s * (x * y - w * z),       s * (x * z + w * y),
+      s * (x * y + w * z),       1.0 - s * (x * x + z * z), s * (y * z - w * x),
+      s * (x * z - w * y),       s * (y * z + w * x),       1.0 - s * (x * x + y * y)};
+  PoseScore o;
+  for (std::uint32_t i = 0; i < count; ++i) {
+    const Placed solid = solids[i];  // a copy: the card keeps it at hand
+    double place[3];
+    brick::into(solid, pose.x, pose.y, pose.z, place);
+    // A solid that is farther off than the nearest thing so far is not asked.
+    if (count > 1 && from_box(solid, place) - reach > o.known.clearance) {
+      continue;
+    }
+    if (solid.still != 0) {
+      score_solid<kFine>(solid, i, body, balls, place, turn, o);
+      continue;
+    }
+    double turned[9];
+    for (int r = 0; r < 3; ++r) {
+      for (int c = 0; c < 3; ++c) {
+        turned[3 * r + c] = solid.turn[3 * r] * turn[c] + solid.turn[3 * r + 1] * turn[3 + c] +
+                            solid.turn[3 * r + 2] * turn[6 + c];
+      }
+    }
+    score_solid<kFine>(solid, i, body, balls, place, turned, o);
   }
   o.known.at_least = smaller(o.known.at_least, o.vague);
   return o;
@@ -159,6 +212,12 @@ FG_HD void merge(Score& a, const Score& b) {
 // Turns what a pose says into what it adds to its run. True: it belongs on the open list. `listed`
 // says that there is room on it.
 FG_HD bool is_open(const PoseScore& o) { return o.open < o.known.clearance; }
+// First without the second look, and then with it where that left the pose open.
+inline PoseScore full_score(const Placed* solids, std::uint32_t count, const Ball* body,
+                            std::uint32_t balls, float reach, const Pose& pose) {
+  const PoseScore o = score_pose<false>(solids, count, body, balls, reach, pose);
+  return is_open(o) ? score_pose<true>(solids, count, body, balls, reach, pose) : o;
+}
 FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bool listed) {
   Score s = o.known;
   s.pose = s.clearance < kFar ? pose : kNoPose;
@@ -173,6 +232,9 @@ FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bo
 
 // Puts every pose into runs[pose.run], on the processor. What only the reference can answer goes on
 // the list `open`. Every pose must be finite and name a run (check_poses).
+void score(std::span<const brick::Placed> solids, std::span<const brick::Ball> body,
+           std::span<const brick::Pose> poses, float tolerance, std::span<brick::Score> runs,
+           std::vector<brick::Open>& open, unsigned threads);
 void score(const Bricks& bricks, std::span<const brick::Ball> body,
            std::span<const brick::Pose> poses, float tolerance, std::span<brick::Score> runs,
            std::vector<brick::Open>& open, unsigned threads);
@@ -181,8 +243,18 @@ void score(const Bricks& bricks, std::span<const brick::Ball> body,
 std::string check_poses(std::span<const brick::Ball> body, std::span<const brick::Pose> poses,
                         std::size_t runs);
 
+// A solid in its place, for the reference: `at` is its own frame in the world.
+struct Stand {
+  const FaceSet* set = nullptr;
+  Frame3 at;
+};
+
 // Asks the reference about the open poses that can change a score, and puts the answers in.
 // Returns how many it asked.
+std::size_t settle(std::span<const Stand> solids, std::span<const brick::Ball> body,
+                   std::span<const brick::Pose> poses, float tolerance,
+                   std::span<brick::Score> runs, std::span<const brick::Open> open,
+                   unsigned threads);
 std::size_t settle(const FaceSet& set, std::span<const brick::Ball> body,
                    std::span<const brick::Pose> poses, float tolerance,
                    std::span<brick::Score> runs, std::span<const brick::Open> open,
