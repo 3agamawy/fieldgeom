@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 132"
+community: "Community 141"
 location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_141
 ---
 
 # Brute
@@ -27,7 +27,7 @@ struct Brute {
 ## Connections
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
-- [[distance]] - `defines` [EXTRACTED]
+- [[distance_1]] - `defines` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_141

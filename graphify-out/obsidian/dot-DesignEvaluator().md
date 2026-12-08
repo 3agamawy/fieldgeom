@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 221"
-location: "L59"
+community: "Community 109"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_109
 ---
 
 # .DesignEvaluator()
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:59)
+in [[engine.cpp]] · [src/api/engine.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:61)
 
 ```cpp
-  DesignEvaluator(const Scene& scene, unsigned threads)
+  // `boxes`: range() is about the faces, for a program that is made of them.
+  DesignEvaluator(const Scene& scene, bool boxes, unsigned threads)
       : formula_(eval::make_reference_evaluator(scene.program, threads)),
 ```
 <!-- context:end -->
@@ -26,4 +27,4 @@ in [[engine.cpp]] · [src/api/engine.cpp:59](vscode://file/C:/Users/3agamawy/fie
 - [[DesignEvaluator]] - `method` [EXTRACTED]
 - [[Scene_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_109

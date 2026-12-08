@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 133"
+community: "Community 47"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # Status: early development; P1 and fg are done; the engine does not produce a field yet
@@ -27,4 +27,4 @@ Open in VS Code: [README.md:13](vscode://file/C:/Users/3agamawy/fieldgeom/README
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_47

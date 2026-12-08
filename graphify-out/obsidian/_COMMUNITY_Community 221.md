@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 221
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-DesignEvaluator()]] - code - src/api/engine.cpp
-- [[dot-eval()_4]] - code - src/api/engine.cpp
-- [[dot-range()_3]] - code - src/api/engine.cpp
+- [[dot-eval()_5]] - code - src/api/engine.cpp
+- [[dot-known()_2]] - code - src/api/engine.cpp
+- [[dot-range()_4]] - code - src/api/engine.cpp
 - [[DesignEvaluator]] - code - src/api/engine.cpp
 - [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[Range]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_11]] - code
-- [[faces__1]] - code - src/api/engine.cpp
-- [[formula_]] - code - src/api/engine.cpp
-- [[hi_5]] - code - include/fieldgeom/eval/evaluator.h
-- [[lo_5]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_10]] - code
+- [[boxes_]] - code - src/api/engine.cpp
+- [[design_]] - code - src/api/engine.cpp
+- [[faces__2]] - code - src/api/engine.cpp
+- [[formula__1]] - code - src/api/engine.cpp
+- [[mutex_2]] - code
+- [[mutex__3]] - code - src/api/engine.cpp
 - [[span_17]] - code
+- [[threads__3]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,19 +37,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[Range]] - degree 6, connects to 3 communities
-- [[DesignEvaluator]] - degree 8, connects to 2 communities
-- [[dot-eval()_4]] - degree 5, connects to 2 communities
+- [[DesignEvaluator]] - degree 15, connects to 4 communities
+- [[dot-eval()_5]] - degree 6, connects to 2 communities
+- [[dot-range()_4]] - degree 5, connects to 2 communities
 - [[EvalJobsamples()]] - degree 4, connects to 2 communities
-- [[dot-range()_3]] - degree 4, connects to 1 community
+- [[Sample_10]] - degree 3, connects to 1 community

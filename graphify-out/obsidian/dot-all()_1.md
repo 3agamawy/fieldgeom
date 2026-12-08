@@ -57,11 +57,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:249](vscode://file/C:/User
 - [[dot-box()]] - `calls` [EXTRACTED]
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[dot-for_float32()]] - `calls` [EXTRACTED]
 - [[dot-point()]] - `calls` [INFERRED]
 - [[dot-resize()]] - `calls` [EXTRACTED]
-- [[dot-use()_1]] - `calls` [EXTRACTED]
+- [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

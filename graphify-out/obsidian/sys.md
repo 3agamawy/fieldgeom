@@ -21,7 +21,7 @@ tags:
 - [[extract_ref_text.py]] - `imports` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
-- [[main()_7]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]
 

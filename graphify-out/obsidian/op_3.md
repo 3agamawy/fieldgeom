@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 73"
-location: "L83"
+community: "Community 214"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_214
 ---
 
 # op
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:83)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:63)
 
 ```cpp
-  Op op = Op::Leaf;
+  std::uint16_t shape;    // prim::Shape or kPlate
+  std::uint16_t upright;  // own axes and world axes are the same
+  std::uint16_t op;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instr]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_214

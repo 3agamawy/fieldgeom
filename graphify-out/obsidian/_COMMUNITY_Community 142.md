@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 26
 ---
 
 # Community 142
 
-**Members:** 16 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[KnownPoint]] - code - src/brep/face_set_data.h
-- [[Nearest_5]] - code
-- [[PEdge]] - code - src/brep/face_set_data.h
-- [[box_4]] - code - src/brep/face_set_data.h
-- [[face_8]] - code - src/brep/face_set_data.h
-- [[inside]] - code - src/brep/face_set_data.h
-- [[nearest_on()_1]] - code - src/brep/face_set_data.h
-- [[pieces_1]] - code - src/brep/face_set_data.h
-- [[point_1]] - code - src/brep/face_set_data.h
-- [[ring_1]] - code - src/brep/face_set_data.h
-- [[seam]] - code - src/brep/face_set_data.h
-- [[st]] - code - src/brep/face_set_data.h
-- [[uint8_t]] - code
-- [[uses_1]] - code - src/brep/face_set_data.h
-- [[v0_1]] - code - src/brep/face_set_data.h
-- [[v1_1]] - code - src/brep/face_set_data.h
+- [[dot-DesignBricks()]] - code - src/api/gpu_evaluator.h
+- [[DesignBricks]] - code - src/api/gpu_evaluator.h
+- [[FormulaCard]] - code - src/api/gpu_evaluator.h
+- [[GpuKeeper]] - code - src/api/gpu_evaluator.h
+- [[Kept]] - code - src/api/gpu_evaluator.h
+- [[Scene_7]] - code
+- [[bricks_]] - code - src/api/gpu_evaluator.h
+- [[card_]] - code - src/api/gpu_evaluator.h
+- [[engine_2]] - code - src/api/gpu_evaluator.h
+- [[evaluator_1]] - code - src/api/gpu_evaluator.h
+- [[loaded_2]] - code - src/api/gpu_evaluator.h
+- [[mutex]] - code
+- [[mutex_6]] - code - src/api/gpu_evaluator.h
+- [[mutex_]] - code - src/api/gpu_evaluator.h
+- [[mutex__1]] - code - src/api/gpu_evaluator.h
+- [[next]] - code - src/api/gpu_evaluator.h
+- [[program__1]] - code - src/api/gpu_evaluator.h
+- [[scene_]] - code - src/api/gpu_evaluator.h
+- [[shared_ptr_7]] - code
+- [[string_14]] - code
+- [[threads__1]] - code - src/api/gpu_evaluator.h
+- [[tried]] - code - src/api/gpu_evaluator.h
+- [[tried_]] - code - src/api/gpu_evaluator.h
+- [[uint64_t_8]] - code
+- [[why_2]] - code - src/api/gpu_evaluator.h
+- [[why_]] - code - src/api/gpu_evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,17 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[PEdge]] - degree 26, connects to 8 communities
-- [[KnownPoint]] - degree 7, connects to 3 communities
-- [[nearest_on()_1]] - degree 7, connects to 3 communities
+- [[DesignBricks]] - degree 17, connects to 4 communities
+- [[GpuKeeper]] - degree 13, connects to 4 communities
+- [[FormulaCard]] - degree 12, connects to 4 communities
+- [[Kept]] - degree 7, connects to 1 community

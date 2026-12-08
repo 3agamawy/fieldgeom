@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 44"
-location: "L54"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:54)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:73)
 
 ```cpp
   // What the graph's nodes are called as a design: features, their face names and datums. Only

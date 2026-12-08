@@ -33,7 +33,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:311](vscode://file/C:/User
 - [[Box3]] - `references` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
-- [[Point]] - `calls` [EXTRACTED]
+- [[Point_1]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[uint32_t_14]] - `references` [EXTRACTED]
 

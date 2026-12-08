@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 182"
+community: "Community 111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Community_111
 ---
 
 # FG_HD
@@ -17,8 +17,12 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_6]] - `references` [EXTRACTED]
-- [[may_look_again()]] - `references` [EXTRACTED]
-- [[second_look()]] - `references` [EXTRACTED]
+- [[add_pose()]] - `references` [EXTRACTED]
+- [[is_open()]] - `references` [EXTRACTED]
+- [[merge()]] - `references` [EXTRACTED]
+- [[nearer()]] - `references` [EXTRACTED]
+- [[score_design()]] - `references` [EXTRACTED]
+- [[score_pose()]] - `references` [EXTRACTED]
+- [[score_solid()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/Community_111

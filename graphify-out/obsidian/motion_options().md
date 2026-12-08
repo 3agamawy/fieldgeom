@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 162"
+community: "Community 158"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_158
 ---
 
 # motion_options()
@@ -32,4 +32,4 @@ inline BrickOptions motion_options() {
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_158

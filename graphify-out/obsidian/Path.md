@@ -37,7 +37,7 @@ struct Path {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Kind]] - `defines` [EXTRACTED]
-- [[a_1]] - `defines` [EXTRACTED]
+- [[a]] - `defines` [EXTRACTED]
 - [[big]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
@@ -50,7 +50,7 @@ struct Path {
 - [[outer_1]] - `defines` [EXTRACTED]
 - [[q]] - `defines` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
-- [[s_1]] - `defines` [EXTRACTED]
+- [[s]] - `defines` [EXTRACTED]
 - [[settle()]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 - [[u]] - `defines` [EXTRACTED]

@@ -27,9 +27,9 @@ struct Size {
 
 ## Connections
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[name_24]] - `defines` [EXTRACTED]
+- [[name_22]] - `defines` [EXTRACTED]
 - [[sizes_of()]] - `references` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 - [[zero_ok]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 239
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[NearEdges]] - code - src/brep/face_set_build.cpp
-- [[Nearest_6]] - code
-- [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
-- [[near_4]] - code - src/brep/face_set_build.cpp
-- [[only]] - code - include/fieldgeom/brep/bezier.h
-- [[way]] - code - include/fieldgeom/brep/bezier.h
-- [[ways]] - code - src/brep/face_set_build.cpp
+- [[card_1]] - code - src/api/gpu_evaluator.cpp
+- [[impl_]] - code - src/api/gpu_evaluator.h
+- [[leaf_3]] - code - src/api/gpu_evaluator.cpp
+- [[mutex_3]] - code
+- [[mutex_7]] - code - src/api/gpu_evaluator.cpp
+- [[program_5]] - code - src/api/gpu_evaluator.cpp
+- [[reference_1]] - code - src/api/gpu_evaluator.cpp
+- [[slack_3]] - code - src/api/gpu_evaluator.cpp
+- [[uint32_t_33]] - code
+- [[unique_ptr_8]] - code
+- [[use_5]] - code - src/api/gpu_evaluator.cpp
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[PieceTangent]] - degree 6, connects to 3 communities
-- [[NearEdges]] - degree 7, connects to 2 communities
+- [[impl_]] - degree 18, connects to 5 communities

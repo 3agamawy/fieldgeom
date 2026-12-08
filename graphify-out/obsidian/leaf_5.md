@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L70"
+community: "Community 25"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_25
 ---
 
 # leaf
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:70)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:19)
 
 ```cpp
-  NodeId leaf;
+    std::uint32_t leaf = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `defines` [EXTRACTED]
+- [[From]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_25

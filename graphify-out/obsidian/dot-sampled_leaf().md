@@ -28,7 +28,7 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:397](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_1]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 146"
 location: "L897"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_146
 ---
 
 # Dump
@@ -119,15 +119,15 @@ class Dump {
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
 - [[Model_23]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
-- [[bytes__1]] - `defines` [EXTRACTED]
+- [[bytes_]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[vector_94]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_146

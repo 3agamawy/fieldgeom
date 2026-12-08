@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()_1]] - code - include/fieldgeom/graph/feature.h
+- [[dot-empty()_2]] - code - include/fieldgeom/graph/feature.h
 - [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
 - [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
 - [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
@@ -32,7 +32,7 @@ Where its members come from:
 - [[args_2]] - code - include/fieldgeom/graph/feature.h
 - [[by_name]] - code - include/fieldgeom/graph/feature.h
 - [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_13]] - code - include/fieldgeom/graph/feature.h
+- [[faces_16]] - code - include/fieldgeom/graph/feature.h
 - [[how]] - code - include/fieldgeom/graph/feature.h
 - [[id_17]] - code - include/fieldgeom/graph/feature.h
 - [[kind_25]] - code - include/fieldgeom/graph/feature.h
@@ -42,9 +42,9 @@ Where its members come from:
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_34]] - code
-- [[v_6]] - code - include/fieldgeom/graph/feature.h
-- [[vector_86]] - code
+- [[uint64_t_35]] - code
+- [[v_7]] - code - include/fieldgeom/graph/feature.h
+- [[vector_88]] - code
 - [[waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)

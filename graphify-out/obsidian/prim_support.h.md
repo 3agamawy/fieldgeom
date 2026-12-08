@@ -259,10 +259,10 @@ Opening comment:
 - [[rect()]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[turned()_1]] - `contains` [EXTRACTED]
-- [[unit()_3]] - `contains` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[unit()]] - `contains` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

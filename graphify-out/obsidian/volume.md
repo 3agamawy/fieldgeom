@@ -23,6 +23,6 @@ in [[oracle_test.cpp]] · [tests/oracle_test.cpp:57](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `defines` [EXTRACTED]
+- [[Case_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_215

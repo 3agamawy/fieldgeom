@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 179"
-location: "L53"
+community: "Community 145"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_145
 ---
 
 # set
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:53)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:56)
 
 ```cpp
+  brick::View shape{};  // all but the four arrays
+  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
   std::shared_ptr<const FaceSet> set;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_145

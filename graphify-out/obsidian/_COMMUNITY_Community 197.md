@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 197
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,21 +15,19 @@ Where its members come from:
 
 ## Members
 - [[dot-apply()]] - code - include/fieldgeom/graph/history.h
-- [[dot-at()_3]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_4]] - code - include/fieldgeom/graph/history.h
 - [[dot-head()]] - code - include/fieldgeom/graph/history.h
 - [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
 - [[dot-redo()]] - code - include/fieldgeom/graph/history.h
 - [[dot-size()_1]] - code - include/fieldgeom/graph/history.h
 - [[History]] - code - include/fieldgeom/graph/history.h
-- [[Historyredo()]] - code - src/graph/history.cpp
-- [[Historyundo()]] - code - src/graph/history.cpp
-- [[Shape_9]] - code
+- [[Shape_14]] - code
 - [[labels_]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_15]] - code
-- [[string_41]] - code
-- [[string_view_17]] - code
-- [[vector_40]] - code
+- [[size_t_14]] - code
+- [[string_31]] - code
+- [[string_view_16]] - code
+- [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,5 +45,3 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[History]] - degree 18, connects to 4 communities
 - [[dot-head()]] - degree 3, connects to 1 community
-- [[Historyredo()]] - degree 2, connects to 1 community
-- [[Historyundo()]] - degree 2, connects to 1 community

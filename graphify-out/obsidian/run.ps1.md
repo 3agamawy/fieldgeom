@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [speedtest/run.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/run.ps1) · 179 lines
+File [speedtest/run.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/run.ps1) · 255 lines
 
 Recent commits:
 
+- 2026-12-07 · `f7ad7d347` · Speed test: old method against new, on two GPUs
 - 2026-12-07 · `a0760bb4c` · Speed test: compare another GPU with the GTX 1080
 
 Opening comment:
 
 ```powershell
-# Compares this computer's GPU with the GTX 1080 that fieldgeom is developed on.
+# Compares this computer's GPU with the GTX 1080 that fieldgeom is developed on, each with the old
+# method (a table of faces and bricks) and the new one (the formula of the design on the GPU).
 # Start it with RUN_SPEED_TEST.bat. Works with the PowerShell that comes with Windows.
 #
 # To be fair, the processor is slowed down to the speed of the i7-8700K in that computer: the test
@@ -31,9 +33,10 @@ Opening comment:
 # same two processor jobs take as long as they did there. Your own power plan is put back at the end.
 ```
 
-> [!abstract]- Full source (179 lines)
+> [!abstract]- Full source (255 lines)
 > ```powershell
-> # Compares this computer's GPU with the GTX 1080 that fieldgeom is developed on.
+> # Compares this computer's GPU with the GTX 1080 that fieldgeom is developed on, each with the old
+> # method (a table of faces and bricks) and the new one (the formula of the design on the GPU).
 > # Start it with RUN_SPEED_TEST.bat. Works with the PowerShell that comes with Windows.
 > #
 > # To be fair, the processor is slowed down to the speed of the i7-8700K in that computer: the test
@@ -41,12 +44,14 @@ Opening comment:
 > # same two processor jobs take as long as they did there. Your own power plan is put back at the end.
 > param(
 >   [string]$SaveAs = '',      # development: write the numbers to this file and compare nothing
->   [double]$Pretend = 0       # development: pretend that the other processor is this much slower
+>   [double]$Pretend = 0,      # development: pretend that the other processor is this much slower
+>   [double]$Seconds = 2       # GPU only: for each part and method
 > )
 > $ErrorActionPreference = 'Stop'
 > $here = $PSScriptRoot
 > $race = Join-Path $here 'bin\fg_engine_race.exe'
-> $sims = Join-Path $here 'bin\fg_speed_check.exe'
+> $oldRace = Join-Path $here 'bin\fg_engine_race_old.exe'   # as it was before the new method
+> $sims = Join-Path $here 'bin\fg_design_speed.exe'
 > $kept = Join-Path $env:TEMP 'fieldgeom_power_plan.txt'
 > $invariant = [Globalization.CultureInfo]::InvariantCulture
 > $env:CUDA_VISIBLE_DEVICES = '0'
@@ -54,6 +59,8 @@ Opening comment:
 > function Say($text, $color = 'Gray') { Write-Host $text -ForegroundColor $color }
 > function Num($value, $format = '0.##') { ([double]$value).ToString($format, $invariant) }
 > function Average($values) { ($values | Measure-Object -Average).Average }
+> # For "a second": what comes out when every part gets the same number.
+> function Rate($values) { 1 / (Average ($values | ForEach-Object { 1 / $_ })) }
 >
 > # ------------------------------------------------------------------------- the processor's speed
 > function Restore-Plan {
@@ -64,7 +71,7 @@ Opening comment:
 >   Remove-Item $kept
 > }
 > function Measure-Processor {
->   $text = & $race --processor 8 "$here\parts\milled_part.shape.json" "$here\parts\milled_part.step"
+>   $text = & $oldRace --processor 8 "$here\parts\milled_part.shape.json" "$here\parts\milled_part.step"
 >   if ($LASTEXITCODE -ne 0) { throw 'The test program does not run on this computer.' }
 >   $text | ConvertFrom-Json
 > }
@@ -111,34 +118,84 @@ Opening comment:
 > }
 >
 > # ------------------------------------------------------------------------------------- the jobs
-> function Measure-Gpu {
->   $designs = Get-ChildItem "$here\parts\*.shape.json" | ForEach-Object { $_.FullName }
->   $solids = Get-ChildItem "$here\parts\*.step" | ForEach-Object { $_.FullName }
->   $rows = @(& $race - 8 @designs @solids | ForEach-Object {
+> # What the driver says about the GPU while something runs.
+> function Start-Watch {
+>   $file = Join-Path $env:TEMP "fieldgeom_gpu_$PID.txt"
+>   try {
+>     $p = Start-Process nvidia-smi -ArgumentList '-i 0 --query-gpu=utilization.gpu,power.draw --format=csv,noheader,nounits -lms 250' `
+>       -RedirectStandardOutput $file -WindowStyle Hidden -PassThru
+>     return @{ process = $p; file = $file }
+>   } catch { return $null }
+> }
+> function Stop-Watch($watch) {
+>   if ($null -eq $watch) { return $null }
+>   try { $watch.process.Kill(); $watch.process.WaitForExit() } catch { }
+>   $busy = @(Get-Content $watch.file | Where-Object { $_ -match '^\s*(\d+)\s*,' } | ForEach-Object { [double]($_ -split ',')[0] })
+>   Remove-Item $watch.file -ErrorAction SilentlyContinue
+>   # The first second still shows what was before.
+>   if ($busy.Count -lt 12) { return $null }
+>   [Math]::Round((Average $busy[4..($busy.Count - 2)]))
+> }
+> function Measure-Race($program, $designs, $what) {
+>   Say "  $what" White
+>   $rows = @(& $program - 8 @designs | ForEach-Object {
 >       $row = $_ | ConvertFrom-Json
->       Write-Host ("  {0}" -f $row.name)
+>       Write-Host ("    {0}" -f ($row.name -replace '\.shape$', ''))
 >       $row
 >     })
->   if ($rows.Count -ne 20 -or @($rows | Where-Object { -not $_.gpu }).Count -gt 0) {
+>   if ($rows.Count -ne $designs.Count -or @($rows | Where-Object { -not $_.gpu }).Count -gt 0) {
 >     throw 'The GPU was not used. It has to be an NVIDIA GPU with an up-to-date driver.'
 >   }
->   $fields = @($rows | Where-Object { $_.name -like '*.shape' })
->   $steps = @($rows | Where-Object { $_.name -notlike '*.shape' })
->   Say '  8,000 simulated toolpaths on two parts'
->   $text = & $sims --runs 8000 "$here\parts\milled_part.step" "$here\parts\rounded_pocket.step"
->   $found = @($text | Select-String 'card\(s\)\s+([\d.]+) simulations/s\s+([\d.]+) million.*different scores (\d+)')
->   if ($found.Count -ne 2) { throw "The simulations did not run: $($text -join ' ')" }
+>   $rows
+> }
+> function Measure-Gpu {
+>   $designs = @(Get-ChildItem "$here\parts\*.shape.json" | ForEach-Object { $_.FullName })
+>   $state = @{ watch = $null; busy = @() }
+>   $rows = @()
+>   try {
+>     & $sims --gpu $Seconds --runs 1000 @designs | ForEach-Object {
+>       if ($_ -match '^# (.*)') {
+>         $words = $Matches[1]
+>         if ($state.watch) { $state.busy += , (Stop-Watch $state.watch); $state.watch = $null }
+>         if ($words -match '^GPU ONLY, ') {
+>           $state.watch = Start-Watch
+>           Say "  $words, about $([Math]::Ceiling($Seconds * $designs.Count)) seconds. The GPU should be near 100% now." Green
+>         } else { Say "  $words" White }
+>       } elseif ($_ -match '^\{') {
+>         $row = $_ | ConvertFrom-Json
+>         Write-Host ("    {0}" -f $row.name)
+>         $rows += $row
+>       }
+>     }
+>   } finally { if ($state.watch) { Stop-Watch $state.watch | Out-Null } }
+>   if ($rows.Count -ne $designs.Count) { throw 'The simulations did not run to the end.' }
+>   $old = Measure-Race $oldRace $designs 'Distances and pictures, old method'
+>   $new = Measure-Race $race $designs 'Distances and pictures, new method'
 >   $wrong = 0
->   foreach ($f in $found) { $wrong += [int]$f.Matches[0].Groups[3].Value }
->   foreach ($r in $rows) { $wrong += $r.points - $r.sure }
+>   foreach ($r in $rows) { $wrong += $r.wrong }
+>   foreach ($r in @($old) + @($new)) { $wrong += $r.points - $r.sure }
+>   $some = @($rows | Where-Object { $_.versions_old -gt 0 })
 >   [ordered]@{
->     simulations  = Average ($found | ForEach-Object { [double]::Parse($_.Matches[0].Groups[1].Value, $invariant) })
->     million      = 1000 * (Average ($rows | ForEach-Object { $_.ask_gpu_100x }))
->     few          = 1000 * (Average ($rows | ForEach-Object { $_.ask_gpu }))
->     ready_field  = 1000 * (Average ($fields | ForEach-Object { $_.open + $_.prepare }))
->     ready_step   = 1000 * (Average ($steps | ForEach-Object { $_.open + $_.prepare }))
->     picture      = 1000 * (Average ($rows | ForEach-Object { $_.draw_gpu }))
+>     gpu_old      = Rate ($rows | ForEach-Object { $_.gpu_old })
+>     gpu_new      = Rate ($rows | ForEach-Object { $_.gpu_new })
+>     all_old      = Rate ($rows | ForEach-Object { $_.all_old })
+>     all_new      = Rate ($rows | ForEach-Object { $_.all_new })
+>     versions_old = Rate ($some | ForEach-Object { $_.versions_old })
+>     versions_new = Rate ($some | ForEach-Object { $_.versions_new })
+>     ready_old    = 1000 * (Average ($old | ForEach-Object { $_.open + $_.prepare }))
+>     ready_new    = 1000 * (Average ($new | ForEach-Object { $_.open + $_.prepare }))
+>     exact_old    = 1000 * (Average ($old | ForEach-Object { $_.open + $_.prepare + $_.ask_gpu }))
+>     exact_new    = 1000 * (Average ($new | ForEach-Object { $_.both_gpu }))
+>     quick_new    = 1000 * (Average ($new | ForEach-Object { $_.alone_gpu }))
+>     million_old  = 1000 * (Average ($old | ForEach-Object { $_.ask_gpu_100x }))
+>     million_new  = 1000 * (Average ($new | ForEach-Object { $_.ask_gpu_100x }))
+>     picture_old  = 1000 * (Average ($old | ForEach-Object { $_.draw_gpu }))
+>     picture_new  = 1000 * (Average ($new | ForEach-Object { $_.draw_gpu }))
+>     busy_old     = $state.busy[0]
+>     busy_new     = $state.busy[1]
+>     unsure       = 100 * (Average ($rows | ForEach-Object { $_.unsure / $_.places }))
 >     wrong        = $wrong
+>     parts        = $rows
 >   }
 > }
 >
@@ -157,7 +214,7 @@ Opening comment:
 > Restore-Plan   # left over when the window was closed half way
 > try {
 >   Say "fieldgeom speed test: $gpu (driver $driver), $($cpu.Name.Trim())" White
->   Say 'It takes a few minutes. Please leave the computer alone until it is done.'
+>   Say 'It takes about five minutes. Please leave the computer alone until it is done.'
 >   Say ''
 >   if ($SaveAs) {
 >     $processor = Measure-Processor
@@ -170,7 +227,7 @@ Opening comment:
 >   if ($Pretend -gt 0) { $base.processor.one *= $Pretend; $base.processor.all *= $Pretend }
 >   Say '1. Slowing this processor down to the i7-8700K' White
 >   $limit = Limit-Processor $base.processor
->   Say '2. The GPU jobs. The first time, Windows can sit still for a minute here.' White
+>   Say '2. The jobs. The first time, nothing seems to happen for a minute here.' White
 >   $mine = Measure-Gpu
 > } finally { Restore-Plan }
 >
@@ -181,28 +238,49 @@ Opening comment:
 > $lines.Add("Compared with: $($base.gpu), $($base.cpu)")
 > $lines.Add("Processor: 8 threads, clock at most $($limit.percent)%, then $(Num $limit.lead) times as fast as the i7-8700K (1 is a fair match)")
 > $lines.Add('')
+> $more = 'longer is better'; $less = 'shorter is better'
 > $jobs = @(
->   @('simulations', 'Simulated toolpaths a second (longer bar is better)', $true, '0'),
->   @('million', '1,000,000 distances, ms (shorter is better)', $false, '0.0'),
->   @('few', '10,000 distances, ms (shorter is better)', $false, '0.00'),
->   @('ready_field', 'Get a designed part ready, ms (shorter is better, mostly processor)', $false, '0'),
->   @('ready_step', 'Get a STEP part ready, ms (shorter is better, mostly processor)', $false, '0'),
->   @('picture', 'Make the picture, ms (shorter is better, partly processor)', $false, '0'))
+>   @('gpu', "Simulated toolpaths a second, GPU only ($more)", $true, '0'),
+>   @('all', "Simulated toolpaths a second, whole job with the processor's part ($more)", $true, '0'),
+>   @('versions', "New versions of a design a second, each with one toolpath ($more, mostly processor)", $true, '0.0'),
+>   @('ready', "Get a design ready, ms ($less, mostly processor)", $false, '0.0'),
+>   @('exact', "Get a design ready + 10,000 distances, all exact, ms ($less, mostly processor)", $false, '0.0'),
+>   @('quick', "The same, new method by the formula alone: about 99% exact, ms ($less)", $false, '0.0'),
+>   @('million', "1,000,000 distances, ms ($less)", $false, '0.0'),
+>   @('picture', "Make the picture, ms ($less, partly processor)", $false, '0'))
+> $then = $base.gpu_jobs
 > $wide = [Math]::Max($gpu.Length, $base.gpu.Length)
+> function Times($now, $before, $more) {
+>   $t = if ($more) { $now / $before } else { $before / $now }
+>   if ($t -ge 10) { Num $t '0' } else { Num $t '0.0#' }
+> }
 > foreach ($job in $jobs) {
 >   $key, $title, $more, $format = $job
->   $a = [double]$mine[$key]; $b = [double]$base.gpu_jobs.$key
->   $times = if ($more) { $a / $b } else { $b / $a }
->   $word = if ([Math]::Abs([Math]::Log($times)) -lt 0.05) { 'about as fast' } elseif ($times -ge 1) { "$(Num $times '0.0') times as fast" } else { "$(Num (1 / $times) '0.0') times slower" }
->   $lines.Add("$title")
->   foreach ($row in @(@($gpu, $a), @($base.gpu, $b))) {
->     $bar = '#' * [Math]::Max(1, [int](40 * $row[1] / [Math]::Max($a, $b)))
->     $lines.Add(('  {0}  {1} {2}' -f $row[0].PadRight($wide), $bar, (Num $row[1] $format)))
+>   $oldKey = if ($key -eq 'quick') { 'exact_old' } else { "${key}_old" }
+>   $a = [double]$then.$oldKey; $b = [double]$then."${key}_new"
+>   $c = [double]$mine[$oldKey]; $d = [double]$mine["${key}_new"]
+>   $top = ($a, $b, $c, $d | Measure-Object -Maximum).Maximum
+>   $lines.Add($title)
+>   foreach ($row in @(@($base.gpu, 'old', $a), @($base.gpu, 'new', $b), @($gpu, 'old', $c), @($gpu, 'new', $d))) {
+>     $bar = '#' * [Math]::Max(1, [int](40 * $row[2] / $top))
+>     $lines.Add(('  {0} {1}  {2} {3}' -f $row[0].PadRight($wide), $row[1], $bar, (Num $row[2] $format)))
 >   }
->   $lines.Add("  -> the $gpu is $word")
+>   $lines.Add("  -> new against old method: $(Times $b $a $more) times as fast on the $($base.gpu), $(Times $d $c $more) times on the $gpu")
+>   $lines.Add("  -> $gpu against $($base.gpu): $(Times $c $a $more) times as fast with the old method, $(Times $d $b $more) times with the new one")
 >   $lines.Add('')
 > }
-> $lines.Add("Wrong or unsure answers: $($mine.wrong)")
+> $lines.Add('Simulated toolpaths a second, GPU only, part by part')
+> $lines.Add(('  {0}{1,14}{2,14}{3,14}{4,14}' -f ''.PadRight(28), "$($base.gpu) old", 'new', "$gpu old", 'new'))
+> foreach ($p in $mine.parts) {
+>   $q = @($then.parts | Where-Object { $_.name -eq $p.name })[0]
+>   $lines.Add(('  {0}{1,14}{2,14}{3,14}{4,14}' -f $p.name.PadRight(28), (Num $q.gpu_old '0'), (Num $q.gpu_new '0'), (Num $p.gpu_old '0'), (Num $p.gpu_new '0')))
+> }
+> $lines.Add('')
+> if ($null -ne $mine.busy_old -and $null -ne $mine.busy_new) {
+>   $lines.Add("The $gpu was busy $($mine.busy_old)% (old) and $($mine.busy_new)% (new) of the time in the GPU-only part, says its driver.")
+> }
+> $lines.Add("Tool places where the new method cannot tell: $(Num $mine.unsure '0.00')%")
+> $lines.Add("Wrong answers: $($mine.wrong)")
 > Say ''
 > $lines | ForEach-Object { Write-Host $_ }
 > $name = "$here\results\$(($gpu -replace '[^A-Za-z0-9]+', '_').Trim('_'))_$(Get-Date -Format 'yyyyMMdd_HHmm')"
@@ -221,9 +299,14 @@ Opening comment:
 - [[Limit-Processor()]] - `contains` [EXTRACTED]
 - [[Measure-Gpu()]] - `contains` [EXTRACTED]
 - [[Measure-Processor()]] - `contains` [EXTRACTED]
+- [[Measure-Race()]] - `contains` [EXTRACTED]
 - [[Num()_1]] - `contains` [EXTRACTED]
+- [[Rate()]] - `contains` [EXTRACTED]
 - [[Restore-Plan()]] - `contains` [EXTRACTED]
 - [[Say()]] - `contains` [EXTRACTED]
 - [[Set-Clock()]] - `contains` [EXTRACTED]
+- [[Start-Watch()]] - `contains` [EXTRACTED]
+- [[Stop-Watch()]] - `contains` [EXTRACTED]
+- [[Times()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_257

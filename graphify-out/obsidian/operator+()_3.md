@@ -22,7 +22,7 @@ FG_HD V3 operator+(V3 a, V3 b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 38"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_38
 ---
 
 # Flat
@@ -26,7 +26,7 @@ struct Flat {
 ## Connections
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[meet_flat()]] - `references` [EXTRACTED]
-- [[p_5]] - `defines` [EXTRACTED]
-- [[z_12]] - `defines` [EXTRACTED]
+- [[p_8]] - `defines` [EXTRACTED]
+- [[z_16]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_38

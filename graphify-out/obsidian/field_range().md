@@ -34,11 +34,11 @@ Interval field_range(const Program& program, const IVec3& box) {
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
-- [[dot-range()_2]] - `calls` [EXTRACTED]
+- [[dot-range()_3]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

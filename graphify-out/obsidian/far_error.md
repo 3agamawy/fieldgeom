@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 162"
+community: "Community 158"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_158
 ---
 
 # far_error
@@ -26,4 +26,4 @@ in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:31](vscode://file/C:/Users/3
 ## Connections
 - [[BrickOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_158

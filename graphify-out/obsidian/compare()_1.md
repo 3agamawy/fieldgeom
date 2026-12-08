@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L48"
+community: "Diagnostics Counts"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Diagnostics_Counts
 ---
 
 # compare()
@@ -14,82 +14,67 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:48)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:97)
 
 ```cpp
-// Every certified answer lies within its stated bound of the reference, has the right side, and
-// names a face that is as near as the nearest one.
-Tally compare(const std::string& name, const Bricks& b, const std::vector<Vec3>& points) {
-  std::vector<brick::Answer> got(points.size());
-  evaluate(b, points, got, std::max(1U, std::thread::hardware_concurrency()));
+// At every point the two programs describe the same solid: the signs agree wherever both are
+// sure, and two certified distances agree within their bounds.
+Tally compare(const Pair& pair, const std::vector<Vec3>& points, const std::string& label) {
   Tally t;
-  t.points = points.size();
-  for (std::size_t i = 0; i < points.size(); ++i) {
-    const brick::Answer& a = got[i];
-    if (a.state == brick::kAskReference) {
-      ++t.redone;
-      continue;
-    }
-    const FaceSetSample s = b.set->eval(points[i]);
-    const auto fail = [&](const std::string& what) {
-      if (++t.wrong <= 5) {
-        ADD_FAILURE() << name << " at (" << points[i].x << ", " << points[i].y << ", "
-                      << points[i].z << "): " << what << ". Bricks " << a.value << " +- " << a.bound
-                      << " face " << a.face << ", reference [" << s.value.lo() << ", "
-                      << s.value.hi() << "] face " << s.face;
+  for (const Vec3& p : points) {
+    const Detail a = fg::eval::evaluate(*pair.solid, p);
+    const Detail b = fg::eval::evaluate(*pair.twin, p);
+    ++t.points;
+    const auto fail = [&](const char* what) {
+      if (++t.failures <= 5) {
+        ADD_FAILURE() << label << ": " << what << " at (" << p.x << ", " << p.y << ", " << p.z
+                      << "): solid " << a.sample.value << " +- " << a.sample.error_bound << " ("
+                      << to_string(a.sample.status) << "), twin " << b.sample.value << " +- "
+                      << b.sample.error_bound << " (" << to_string(b.sample.status) << ")";
       }
     };
-    if (a.state == brick::kUnknown) {
-      ++t.unknown;
-      if (s.lower_ok && s.upper_ok) {
-        fail("the reference knows this point");
+    const bool sure_a = a.sample.status != Status::Unknown &&
+                        std::fabs(a.sample.value) > a.sample.error_bound + 1e-9;
+    const bool sure_b = b.sample.status != Status::Unknown &&
+                        std::fabs(b.sample.value) > b.sample.error_bound + 1e-9;
+    if (sure_a && sure_b && (a.sample.value > 0.0) != (b.sample.value > 0.0)) {
+      fail("the signs differ");
+    }
+    if (a.sample.status == Status::Certified) {
+      ++t.certified;
+      t.widest = std::max(t.widest, a.sample.error_bound);
+      if (!std::isfinite(a.sample.error_bound)) {
+        fail("certified without a bound");
       }
-      continue;
     }
-    // Where a face that is not evaluated is just as near, the reference says nothing. The distance
-    // is known all the same, as long as that face is not nearer by more than the bound.
-    if ((!s.lower_ok || !s.upper_ok) &&
-        !(b.set->unevaluated(points[i]) >= std::fabs(a.value) - a.bound)) {
-      fail("the reference does not know this point");
-      continue;
+    if (b.sample.status == Status::Certified) {
+      ++t.twin_certified;
     }
-    // What the reference adds for the gaps of the file is the same on both sides.
-    const double own = std::max(0.0, s.value.rad() - b.slack);
-    const double off = std::fabs(static_cast<double>(a.value) - s.value.mid());
-    const bool one_sided = s.sign_by == fg::brep::SignBy::Surface;
-    const double size_off =
-        std::fabs(std::fabs(static_cast<double>(a.value)) -
-                  (one_sided ? std::max(0.0, s.value.hi() - b.slack) : std::fabs(s.value.mid())));
-    const double error = one_sided ? size_off : off;
-    // Where the edges of a file miss each other, a spot as small as the gap is inside a face by
-    // one rule and outside it by another. The two may then differ by what the gaps allow.
-    if (b.slack > 1e-9 && error > a.bound + own && error <= a.bound + own + b.slack) {
-      ++t.in_gaps;
-      continue;
+    if (a.sample.status == Status::Certified && b.sample.status == Status::Certified &&
+        std::fabs(a.sample.value - b.sample.value) >
+            a.sample.error_bound + b.sample.error_bound + 1e-9) {
+      fail("two certified distances differ");
     }
-    t.worst_error = std::max(t.worst_error, error);
-    t.worst_bound = std::max(t.worst_bound, static_cast<double>(a.bound));
-    t.used = std::max(t.used, error / a.bound);
-    if (error > a.bound + own) {
-      fail("outside the stated bound by " + std::to_string(error - a.bound));
-    }
-    const double length = std::hypot(a.gx, a.gy, a.gz);
-    if (!(std::fabs(length - 1.0) < 1e-4)) {
-      fail("the gradient is not a unit vector");
+    // A bound-only result never claims more distance than there is.
+    if (a.sample.status == Status::BoundOnly && b.sample.status == Status::Certified &&
+        std::fabs(a.sample.value) - a.sample.error_bound >
+            std::fabs(b.sample.value) + b.sample.error_bound + 1e-9) {
+      fail("a bound claims more distance than there is");
     }
   }
+  EXPECT_EQ(t.failures, 0) << label;
   return t;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
-- [[Tally_2]] - `references` [EXTRACTED]
+- [[Pair]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[Tally_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
 - [[vector_66]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

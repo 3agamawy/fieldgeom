@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/fingerprint.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 247"
-location: "L21"
+community: "Community 67"
+location: "L696"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_67
 ---
 
 # code
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h:21)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:696](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:696)
 
 ```cpp
-  std::string code;  // "FG1-" and 128 bits in hexadecimal. Not complete: "FG1-PART-" and the same
+  const char* code;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_67

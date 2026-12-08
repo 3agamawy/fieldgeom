@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 221"
-location: "L63"
+community: "Community 51"
+location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_51
 ---
 
 # .eval()
@@ -14,32 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:63)
+in [[reference.cpp]] · [src/eval/reference.cpp:258](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:258)
 
 ```cpp
-  void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
-            std::span<eval::Sample> out) const override {
-    formula_->eval(points, options, out);
-    std::vector<std::size_t> open;
-    std::vector<Vec3> at;
-    for (std::size_t k = 0; k < points.size(); ++k) {
-      if (out[k].status == eval::Status::Certified) continue;
-      open.push_back(k);
-      at.push_back(points[k]);
+  void eval(std::span<const Vec3> points, const EvalOptions& options,
+            std::span<Sample> out) const override {
+    const std::size_t n = std::min(points.size(), out.size());
+    // Each thread takes one stretch of the batch. A point's result depends on nothing but the
+    // point, so how the batch is split cannot change it.
+    const std::size_t parts = std::min<std::size_t>(threads_, std::max<std::size_t>(n, 1));
+    const auto work = [&](std::size_t part) {
+      Scratch scratch;
+      for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
+        out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
+      }
+    };
+    std::vector<std::thread> pool;
+    for (std::size_t part = 1; part < parts; ++part) {
+      pool.emplace_back(work, part);
     }
-    if (open.empty()) return;
-    std::vector<eval::Sample> answers(open.size());
-    faces_->eval(at, options, answers);
-    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = answers[k];
+    work(0);
+    for (std::thread& t : pool) {
+      t.join();
+    }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignEvaluator]] - `method` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Sample_11]] - `references` [EXTRACTED]
+- [[Reference]] - `method` [EXTRACTED]
+- [[Sample_14]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[evaluate_with()]] - `calls` [EXTRACTED]
+- [[span_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_51

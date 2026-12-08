@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 108"
+community: "Community 176"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_176
 ---
 
 # Dir2
@@ -30,6 +30,6 @@ struct Dir2 {
 - [[arc_between()]] - `references` [EXTRACTED]
 - [[c_1]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[s]] - `defines` [EXTRACTED]
+- [[s_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_176

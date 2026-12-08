@@ -32,8 +32,8 @@ Where its members come from:
 - [[pair_3]] - code
 - [[sides()_1]] - code - tests/graph_test.cpp
 - [[sphere()]] - code - tests/graph_test.cpp
-- [[string_82]] - code
-- [[vector_88]] - code
+- [[string_86]] - code
+- [[vector_90]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +48,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes

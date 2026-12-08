@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 185"
-location: "L68"
+community: "Community 285"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_285
 ---
 
 # State
@@ -14,18 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::State` · in [[reader_impl.h]] · [src/step/reader_impl.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:68)
+`fg::prim::formula::State` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:100)
 
 ```cpp
-  enum class State : std::uint8_t { Unseen, Used, Reported, Ignored };
+enum State : std::uint32_t {
+  kNothing,  // not even the side is certain
+  kSide,     // the side is, and one end of the distance
+  kExact     // both ends are, and they are close together
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ignored_1]] - `case_of` [EXTRACTED]
-- [[Reader]] - `defines` [EXTRACTED]
-- [[Reported]] - `case_of` [EXTRACTED]
-- [[Unseen]] - `case_of` [EXTRACTED]
-- [[Used_1]] - `case_of` [EXTRACTED]
+- [[kExact]] - `case_of` [EXTRACTED]
+- [[kNothing_1]] - `case_of` [EXTRACTED]
+- [[kSide]] - `case_of` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_285

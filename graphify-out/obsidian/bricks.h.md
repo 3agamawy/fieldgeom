@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 40"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # bricks.h
@@ -134,9 +134,9 @@ Opening comment:
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[motion_options()]] - `contains` [EXTRACTED]
-- [[span_26]] - `imports` [EXTRACTED]
+- [[span_28]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Community 158"
+community: "Community 84"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_84
 ---
 
 # Diagnostics::add_once()
@@ -36,8 +36,8 @@ void Diagnostics::add_once(Severity severity, std::string_view code, SourceRef w
 - [[Severity]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
-- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[string_85]] - `references` [EXTRACTED]
+- [[string_view_32]] - `references` [EXTRACTED]
+- [[uint32_t_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_84

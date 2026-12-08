@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 263
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Turn]] - code - tests/bezier_test.cpp
-- [[angle_1]] - code - tests/bezier_test.cpp
-- [[st_1]] - code - tests/bezier_test.cpp
-- [[u0]] - code - tests/bezier_test.cpp
+- [[dot-operator()()_1]] - code - src/mesh/surface.cpp
+- [[dot-size_of()_1]] - code - src/mesh/surface.cpp
+- [[Hash]] - code - src/mesh/surface.cpp
+- [[Memory]] - code - src/mesh/surface.cpp
+- [[Sample_12]] - code
+- [[index_1]] - code - src/mesh/surface.cpp
+- [[samples_5]] - code - src/mesh/surface.cpp
+- [[size_t_22]] - code
+- [[unordered_map_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,8 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[Turn]] - degree 6, connects to 2 communities
+- [[Memory]] - degree 9, connects to 3 communities
+- [[Hash]] - degree 3, connects to 1 community
+- [[dot-operator()()_1]] - degree 3, connects to 1 community
+- [[dot-size_of()_1]] - degree 3, connects to 1 community
+- [[unordered_map_3]] - degree 2, connects to 1 community

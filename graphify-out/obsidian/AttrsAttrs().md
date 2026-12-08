@@ -103,7 +103,7 @@ Attrs::Attrs() {
 
 ## Connections
 - [[dot-attr()]] - `calls` [INFERRED]
-- [[dot-get()_3]] - `calls` [EXTRACTED]
+- [[dot-get()_5]] - `calls` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

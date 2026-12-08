@@ -35,6 +35,6 @@ std::string to_hex(const Digest& digest) {
 - [[Digest]] - `references` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
 - [[sha256.cpp]] - `contains` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

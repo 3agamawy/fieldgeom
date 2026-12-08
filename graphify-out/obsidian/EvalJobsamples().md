@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 221"
-location: "L277"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::samples` · in [[engine.cpp]] · [src/api/engine.cpp:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:277)
+`fg::api::EvalJob::samples` · in [[engine.cpp]] · [src/api/engine.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:295)
 
 ```cpp
 std::span<const eval::Sample> EvalJob::samples() const {
@@ -25,7 +25,7 @@ std::span<const eval::Sample> EvalJob::samples() const {
 
 ## Connections
 - [[EvalJob]] - `method` [EXTRACTED]
-- [[Sample_11]] - `references` [EXTRACTED]
+- [[Sample_10]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[span_17]] - `references` [EXTRACTED]
 

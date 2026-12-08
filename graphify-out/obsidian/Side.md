@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 258"
+community: "Community 20"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_20
 ---
 
 # Side
@@ -32,11 +32,11 @@ struct Side {
 - [[dot-on_face()]] - `references` [EXTRACTED]
 - [[dot-side()]] - `references` [EXTRACTED]
 - [[Piece_1]] - `references` [EXTRACTED]
-- [[carrier_3]] - `defines` [EXTRACTED]
-- [[face_18]] - `defines` [EXTRACTED]
-- [[shows_1]] - `defines` [EXTRACTED]
+- [[carrier_2]] - `defines` [EXTRACTED]
+- [[face_13]] - `defines` [EXTRACTED]
+- [[shows]] - `defines` [EXTRACTED]
 - [[sign]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_20

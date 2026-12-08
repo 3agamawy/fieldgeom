@@ -31,8 +31,8 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_1]] - `calls` [EXTRACTED]
-- [[Leaf_3]] - `references` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[Leaf_2]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[face_count()]] - `calls` [EXTRACTED]

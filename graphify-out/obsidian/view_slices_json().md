@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 148"
+community: "Community 212"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_212
 ---
 
 # view_slices_json()
@@ -47,7 +47,9 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
   }
   // What the field cannot answer, as building it found.
   j.key("diagnostics").begin_array();
-  for (const Diagnostic& d : scene.diagnostics.items()) {
+  Diagnostics found = scene.diagnostics;
+  scene.no_faces(found);
+  for (const Diagnostic& d : found.items()) {
     j.begin_object();
     j.key("severity").text(to_string(d.severity));
     j.key("code").text(d.code);
@@ -95,28 +97,27 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
   // face has one colour in both.
   j.key("surface");
   if (surface == nullptr) {
-    j.null();
-  } else {
 ```
-*… 85 more lines: [apps/fg/view_slices.cpp:150-314](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:150)*
+*… 87 more lines: [apps/fg/view_slices.cpp:150-316](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:150)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_15]] - `references` [EXTRACTED]
+- [[Scene]] - `references` [INFERRED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[Surface_6]] - `references` [EXTRACTED]
+- [[Surface_12]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[to_string()_4]] - `calls` [INFERRED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `calls` [INFERRED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_212

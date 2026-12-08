@@ -2,7 +2,7 @@
 source_file: "bench/engine_race.cpp"
 type: "code"
 community: "Community 228"
-location: "L47"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:47)
+in [[engine_race.cpp]] · [bench/engine_race.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:51)
 
 ```cpp
 std::vector<fg::Vec3> read_points(const std::string& path) {
@@ -32,7 +32,7 @@ std::vector<fg::Vec3> read_points(const std::string& path) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
 - [[main()_4]] - `calls` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

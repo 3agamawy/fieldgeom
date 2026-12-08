@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L116"
+community: "Community 179"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_179
 ---
 
 # tolerance
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:116)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:52)
 
 ```cpp
   double tolerance = 0.0;
@@ -22,6 +22,6 @@ in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:116](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_179

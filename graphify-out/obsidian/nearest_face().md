@@ -49,8 +49,8 @@ inline NearestFace nearest_face(const FaceCloud& cloud, Vec3 p) {
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[NearestFace]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [INFERRED]
-- [[TEST()_27]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 

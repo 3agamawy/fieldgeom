@@ -61,7 +61,7 @@ IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]

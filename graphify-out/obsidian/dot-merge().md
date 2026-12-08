@@ -63,6 +63,5 @@ in [[table.cpp]] · [src/boundary/table.cpp:487](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

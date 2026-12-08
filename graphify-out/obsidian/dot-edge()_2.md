@@ -63,7 +63,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:129](vscode://file/C:/Us
 
 ## Connections
 - [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
+- [[dot-face()_4]] - `calls` [EXTRACTED]
 - [[dot-length()]] - `calls` [EXTRACTED]
 - [[dot-point()]] - `calls` [EXTRACTED]
 - [[dot-put()_1]] - `calls` [EXTRACTED]

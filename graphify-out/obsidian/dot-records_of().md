@@ -35,7 +35,7 @@ tags:
 - [[Readerrole()]] - `calls` [INFERRED]
 - [[Readertype_text()]] - `calls` [INFERRED]
 - [[Record]] - `references` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_9]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_149

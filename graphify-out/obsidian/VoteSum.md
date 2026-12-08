@@ -31,8 +31,8 @@ struct VoteSum {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[in]] - `defines` [EXTRACTED]
 - [[lowest]] - `defines` [EXTRACTED]
-- [[near_2]] - `defines` [EXTRACTED]
-- [[nearest_4]] - `defines` [EXTRACTED]
+- [[near_3]] - `defines` [EXTRACTED]
+- [[nearest_5]] - `defines` [EXTRACTED]
 - [[out_1]] - `defines` [EXTRACTED]
 - [[tau]] - `defines` [EXTRACTED]
 

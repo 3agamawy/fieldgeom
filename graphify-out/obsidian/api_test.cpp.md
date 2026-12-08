@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 598 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 636 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
@@ -34,7 +35,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (598 lines)
+> [!abstract]- Full source (636 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -360,7 +361,7 @@ Opening comment:
 >
 >   // It is evaluated as a job like any other scene. The formula answers where it is sure of the
 >   // distance, and the faces of the part answer everywhere else.
->   ASSERT_NE(scene->exact, nullptr);
+>   ASSERT_NE(scene->exact(), nullptr);
 >   const std::vector<fg::Vec3> points = some_points(500, 7);
 >   const auto eval = engine->evaluate(scene, points);
 >   ASSERT_EQ(eval->wait(), JobState::Succeeded) << eval->failure();
@@ -368,7 +369,7 @@ Opening comment:
 >   for (std::size_t k = 0; k < points.size(); ++k) {
 >     fg::eval::Sample want = fg::query::probe(*scene->program, points[k]);
 >     if (want.status != fg::eval::Status::Certified)
->       want = fg::query::probe(*scene->exact, points[k]);
+>       want = fg::query::probe(*scene->exact(), points[k]);
 >     ASSERT_EQ(eval->samples()[k], want) << k;
 >     ASSERT_EQ(want.status, fg::eval::Status::Certified) << k;
 >   }
@@ -533,8 +534,8 @@ Opening comment:
 >     ASSERT_EQ(design->wait(), fg::api::JobState::Succeeded);
 >     ASSERT_EQ(step->wait(), fg::api::JobState::Succeeded);
 >     const auto scene = design->scene();
->     ASSERT_NE(scene->exact, nullptr);
->     const fg::Box3 box = scene->exact->bounds;
+>     ASSERT_NE(scene->exact(), nullptr);
+>     const fg::Box3 box = scene->exact()->bounds;
 >     std::mt19937_64 rng(0x5eed'de51);
 >     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
 >     std::vector<fg::Vec3> points(50000);
@@ -572,6 +573,44 @@ Opening comment:
 >               << " points within 0.001 mm, " << wrong << " wrong, " << quick->gpu().left
 >               << " left to the reference, prepared in " << quick->gpu().preparing << " s\n";
 >   }
+> }
+>
+> // The card holds the formula of one design at a time. Jobs on two designs that run at once must not
+> // get each other's.
+> TEST(Engine, TwoDesignsAtOnceKeepTheirOwnFormulas) {
+>   fg::api::EngineConfig with;
+>   with.threads = 2;
+>   with.gpu = true;
+>   const auto card = fg::api::Engine::create(with);
+>   const std::string shapes = std::string(FG_TEST_DATA_DIR) + "/shape/";
+>   const std::vector<fg::Vec3> points = some_points(20000, 11);
+>   fg::eval::EvalOptions options;
+>   options.within_mm = 1e-3;
+>   std::vector<std::shared_ptr<const fg::api::Scene>> scenes;
+>   std::vector<std::vector<fg::eval::Sample>> right;
+>   for (const char* const name : {"block_with_hole", "demo_block"}) {
+>     const auto load = card->load_file(shapes + name + ".shape.json");
+>     ASSERT_EQ(load->wait(), JobState::Succeeded);
+>     scenes.push_back(load->scene());
+>     const auto slow = card->evaluate(load->scene(), points);
+>     ASSERT_EQ(slow->wait(), JobState::Succeeded);
+>     right.emplace_back(slow->samples().begin(), slow->samples().end());
+>   }
+>   std::vector<std::shared_ptr<fg::api::EvalJob>> jobs;
+>   for (std::size_t k = 0; k < 16; ++k) {
+>     jobs.push_back(card->evaluate(scenes[k % 2], points, options));
+>   }
+>   std::size_t wrong = 0;
+>   for (std::size_t k = 0; k < jobs.size(); ++k) {
+>     ASSERT_EQ(jobs[k]->wait(), JobState::Succeeded);
+>     if (!jobs[k]->gpu().used) GTEST_SKIP() << jobs[k]->gpu().why;
+>     for (std::size_t i = 0; i < points.size(); ++i) {
+>       const fg::eval::Sample& a = right[k % 2][i];
+>       const fg::eval::Sample& b = jobs[k]->samples()[i];
+>       wrong += std::fabs(a.value - b.value) > a.error_bound + b.error_bound ? 1 : 0;
+>     }
+>   }
+>   EXPECT_EQ(wrong, 0U);
 > }
 >
 > TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {
@@ -663,10 +702,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_26]] - `imports` [EXTRACTED]
+- [[span_28]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

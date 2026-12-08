@@ -70,6 +70,6 @@ struct Anchors {
 - [[err_1]] - `defines` [EXTRACTED]
 - [[far]] - `defines` [EXTRACTED]
 - [[kMost]] - `defines` [EXTRACTED]
-- [[x_2]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

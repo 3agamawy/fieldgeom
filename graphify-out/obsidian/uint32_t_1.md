@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add_leaf()]] - `references` [EXTRACTED]
-- [[dot-see()]] - `references` [EXTRACTED]
+- [[dot-blob()]] - `references` [EXTRACTED]
+- [[dot-same_skin()]] - `references` [EXTRACTED]
+- [[Element]] - `references` [EXTRACTED]
+- [[Place_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

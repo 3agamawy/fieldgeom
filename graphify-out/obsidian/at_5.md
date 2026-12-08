@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 24"
-location: "L25"
+community: "Community 211"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_211
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:25)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:255](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:255)
 
 ```cpp
-  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
+  V at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_211

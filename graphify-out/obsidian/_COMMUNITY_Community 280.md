@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 280
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Again, with designs answered by their formulas]] - document - docs/reports/RACE.md
+- [[How it was measured]] - document - docs/reports/RACE.md
 - [[RACE]] - document - docs/reports/RACE.md
 - [[fieldgeom against Open CASCADE and CadQuery]] - document - docs/reports/RACE.md
 

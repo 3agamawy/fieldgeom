@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 25"
+community: "Community 122"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_122
 ---
 
 # FaceSet::Data
@@ -43,20 +43,20 @@ struct FaceSet::Data {
 - [[PVertex]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[boxes]] - `defines` [EXTRACTED]
-- [[curves_2]] - `defines` [EXTRACTED]
-- [[edges_3]] - `defines` [EXTRACTED]
-- [[exact_4]] - `defines` [EXTRACTED]
+- [[curves_1]] - `defines` [EXTRACTED]
+- [[edges_2]] - `defines` [EXTRACTED]
+- [[exact_2]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[faces_8]] - `defines` [EXTRACTED]
+- [[faces_4]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
-- [[info_2]] - `defines` [EXTRACTED]
-- [[nodes_2]] - `defines` [EXTRACTED]
+- [[info]] - `defines` [EXTRACTED]
+- [[nodes]] - `defines` [EXTRACTED]
 - [[of_model]] - `defines` [EXTRACTED]
-- [[order_1]] - `defines` [EXTRACTED]
-- [[reach_4]] - `defines` [EXTRACTED]
-- [[slack_2]] - `defines` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
-- [[vertices_2]] - `defines` [EXTRACTED]
+- [[order]] - `defines` [EXTRACTED]
+- [[reach_1]] - `defines` [EXTRACTED]
+- [[slack]] - `defines` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
+- [[vertices_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_122

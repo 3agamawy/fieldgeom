@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 163
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - code
-- [[AMovedOrTurnedPartKeepsIt]] - code
-- [[EveryNumberCounts]] - code
-- [[Part_1]] - code - tests/shape_fingerprint_test.cpp
-- [[ShapeFingerprint]] - code
-- [[TEST()_7]] - code - tests/shape_fingerprint_test.cpp
-- [[TheFormulaHasTheSurfaceOfTheEngine]] - code
-- [[TheWayOfWritingDoesNotMatter]] - code
-- [[WhatHasNoFormulaSaysSo]] - code
-- [[everything()]] - code - tests/shape_fingerprint_test.cpp
-- [[graph_1]] - code - tests/shape_fingerprint_test.cpp
-- [[part_of()]] - code - tests/shape_fingerprint_test.cpp
-- [[parts()]] - code - tests/shape_fingerprint_test.cpp
-- [[placed()]] - code - tests/shape_fingerprint_test.cpp
-- [[root_1]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_30]] - code
+- [[V]] - code - include/fieldgeom/prim/formula.h
+- [[abs_of()]] - code - include/fieldgeom/prim/formula.h
+- [[around_low_end()]] - code - include/fieldgeom/prim/formula.h
+- [[beside()]] - code - include/fieldgeom/prim/formula.h
+- [[beyond()]] - code - include/fieldgeom/prim/formula.h
+- [[distance()]] - code - include/fieldgeom/prim/formula.h
+- [[foot()_2]] - code - include/fieldgeom/prim/formula.h
+- [[length()_1]] - code - include/fieldgeom/prim/formula.h
+- [[longest()]] - code - include/fieldgeom/prim/formula.h
+- [[max_of()]] - code - include/fieldgeom/prim/formula.h
+- [[most_of()]] - code - include/fieldgeom/prim/formula.h
+- [[outline()]] - code - include/fieldgeom/prim/formula.h
+- [[primformula.h]] - code - include/fieldgeom/prim/formula.h
+- [[sum()]] - code - include/fieldgeom/prim/formula.h
+- [[within()]] - code - include/fieldgeom/prim/formula.h
+- [[x_7]] - code - include/fieldgeom/prim/formula.h
+- [[y_5]] - code - include/fieldgeom/prim/formula.h
+- [[z_7]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,18 +41,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 173]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 33 edges to [[_COMMUNITY_Community 218]]
+- 21 edges to [[_COMMUNITY_Community 188]]
+- 10 edges to [[_COMMUNITY_Community 211]]
+- 7 edges to [[_COMMUNITY_Community 214]]
+- 4 edges to [[_COMMUNITY_Community 253]]
+- 2 edges to [[_COMMUNITY_Community 283]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 260]]
+- 1 edge to [[_COMMUNITY_Community 287]]
+- 1 edge to [[_COMMUNITY_Community 273]]
+- 1 edge to [[_COMMUNITY_Community 285]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 15, connects to 3 communities
-- [[parts()]] - degree 8, connects to 3 communities
-- [[placed()]] - degree 5, connects to 3 communities
-- [[Part_1]] - degree 8, connects to 2 communities
-- [[part_of()]] - degree 5, connects to 2 communities
+- [[primformula.h]] - degree 52, connects to 14 communities
+- [[V]] - degree 22, connects to 5 communities
+- [[beside()]] - degree 11, connects to 4 communities
+- [[foot()_2]] - degree 14, connects to 3 communities
+- [[distance()]] - degree 12, connects to 3 communities

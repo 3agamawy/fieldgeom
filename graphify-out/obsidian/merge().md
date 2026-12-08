@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
-location: "L202"
+community: "Community 111"
+location: "L300"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # merge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:202](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:202)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:300](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:300)
 
 ```cpp
 FG_HD void merge(Score& a, const Score& b) {
@@ -31,8 +31,9 @@ FG_HD void merge(Score& a, const Score& b) {
 
 ## Connections
 - [[dot-score()_1]] - `calls` [INFERRED]
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
+- [[TEST()_17]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[nearer()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [INFERRED]
@@ -40,4 +41,4 @@ FG_HD void merge(Score& a, const Score& b) {
 - [[settle()_1]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_29
+#graphify/code #graphify/INFERRED #community/Community_111

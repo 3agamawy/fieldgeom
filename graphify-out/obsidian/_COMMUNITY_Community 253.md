@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance_3]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_2]] - code - include/fieldgeom/query/query.h
-- [[patch_5]] - code - include/fieldgeom/query/query.h
-- [[point_6]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_7]] - code - include/fieldgeom/query/query.h
+- [[Hint]] - code - include/fieldgeom/prim/formula.h
+- [[e_1]] - code - include/fieldgeom/prim/formula.h
+- [[grown()_1]] - code - include/fieldgeom/prim/formula.h
+- [[has_1]] - code - include/fieldgeom/prim/formula.h
+- [[line_4]] - code - include/fieldgeom/prim/formula.h
+- [[lo_7]] - code - include/fieldgeom/prim/formula.h
+- [[main]] - code - include/fieldgeom/prim/formula.h
+- [[other_1]] - code - include/fieldgeom/prim/formula.h
+- [[slack_4]] - code - include/fieldgeom/prim/formula.h
+- [[to_2]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 163]]
+- 3 edges to [[_COMMUNITY_Community 188]]
+- 2 edges to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 5 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[grown()_1]] - degree 6, connects to 4 communities
+- [[Hint]] - degree 14, connects to 3 communities

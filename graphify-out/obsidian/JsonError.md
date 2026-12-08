@@ -30,10 +30,10 @@ struct JsonError {
 - [[Parser]] - `references` [EXTRACTED]
 - [[column]] - `defines` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
-- [[line_6]] - `defines` [EXTRACTED]
+- [[line_7]] - `defines` [EXTRACTED]
 - [[message_1]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[string_92]] - `references` [EXTRACTED]
+- [[uint32_t_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_96

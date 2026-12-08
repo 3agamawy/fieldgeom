@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 136"
-location: "L106"
+community: "Community 25"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_25
 ---
 
 # Formula
@@ -14,109 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:106)
+`fg::compile::Formula` · in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:16)
 
 ```cpp
-// Reads the text of a formula as a person would, and knows nothing of the graph.
-class Formula {
- public:
-  explicit Formula(const std::string& text) {
-    bool note = false;
-    for (const char c : text.substr(text.find('=') + 1)) {
-      note = c == '\n' ? false : note || c == '#';
-      if (!note && std::isspace(static_cast<unsigned char>(c)) == 0) text_ += c;
-    }
-  }
-  double at(Vec3 p) {
-    p_ = p;
-    i_ = 0;
-    const double v = sum();
-    EXPECT_EQ(i_, text_.size()) << text_.substr(i_, 40);
-    return v;
-  }
+struct Formula {
+  // Where a face comes from: a leaf of the program and the number of the face there.
+  struct From {
+    std::uint32_t leaf = 0;
+    std::uint32_t face = 0;
+  };
+  std::vector<prim::formula::Step> steps;
+  std::vector<std::uint32_t> from;        // per step: its leaf, or kPlateFrom + where in `plates`
+  std::vector<std::vector<From>> plates;  // per plate: for each of its 18 faces
+  double centre[3] = {0.0, 0.0, 0.0};
 
- private:
-  char now() const { return i_ < text_.size() ? text_[i_] : '\0'; }
-  bool take(char c) { return now() == c ? (++i_, true) : false; }
-  bool word(const std::string& w) {
-    if (text_.compare(i_, w.size(), w) != 0) return false;
-    i_ += w.size();
-    return true;
+  static constexpr std::uint32_t kPlateFrom = 0x80000000U;
+  prim::formula::View view() const {
+    return {
+        steps.data(), static_cast<std::uint32_t>(steps.size()), {centre[0], centre[1], centre[2]}};
   }
-  double sum() {
-    double v = product();
-    for (;;) {
-      if (take('+')) {
-        v += product();
-      } else if (take('-')) {
-        v -= product();
-      } else {
-        return v;
-      }
-    }
+  // What an Answer's step and face are in the program.
+  From source(std::uint32_t step, std::uint32_t face) const {
+    const std::uint32_t f = from[step];
+    return f < kPlateFrom ? From{f, face} : plates[f - kPlateFrom][face];
   }
-  double product() {
-    if (take('-')) return -product();
-    double v = power();
-    for (;;) {
-      if (take('*')) {
-        v *= power();
-      } else if (take('/')) {
-        v /= power();
-      } else {
-        return v;
-      }
-    }
-  }
-  double power() {
-    const double v = atom();
-    return take('^') ? std::pow(v, atom()) : v;
-  }
-  double atom() {
-    for (const bool least : {true, false}) {
-      if (!word(least ? "min(" : "max(")) continue;
-      double v = sum();
-      while (take(',')) v = least ? std::min(v, sum()) : std::max(v, sum());
-      EXPECT_TRUE(take(')'));
-      return v;
-    }
-    const bool root = word("sqrt");
-    const bool size = !root && word("abs");
-    if (take('(')) {
-      const double v = sum();
-      EXPECT_TRUE(take(')'));
-      return root ? std::sqrt(v) : size ? std::fabs(v) : v;
-    }
-    if (take('x')) return p_.x;
-    if (take('y')) return p_.y;
-    if (take('z')) return p_.z;
-    char* end = nullptr;
-    const double v = std::strtod(text_.c_str() + i_, &end);
-    EXPECT_NE(end, text_.c_str() + i_) << text_.substr(i_, 40);
-    if (end == text_.c_str() + i_) i_ = text_.size();
-    i_ = std::max(i_, static_cast<std::size_t>(end - text_.c_str()));
-    return v;
-  }
+};
 ```
-*… 5 more lines: [tests/shape_fingerprint_test.cpp:105-189](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:105)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Formula()]] - `method` [EXTRACTED]
-- [[dot-at()_2]] - `method` [EXTRACTED]
-- [[dot-atom()]] - `method` [EXTRACTED]
-- [[dot-now()]] - `method` [EXTRACTED]
-- [[dot-power()]] - `method` [EXTRACTED]
-- [[dot-product()]] - `method` [EXTRACTED]
-- [[dot-sum()]] - `method` [EXTRACTED]
-- [[dot-take()_1]] - `method` [EXTRACTED]
-- [[dot-word()]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[i_]] - `defines` [EXTRACTED]
-- [[p__1]] - `defines` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
-- [[text__1]] - `defines` [EXTRACTED]
+- [[dot-source()]] - `method` [EXTRACTED]
+- [[dot-view()_1]] - `method` [EXTRACTED]
+- [[From]] - `defines` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[centre_2]] - `defines` [EXTRACTED]
+- [[compileformula.h]] - `contains` [EXTRACTED]
+- [[kPlateFrom]] - `defines` [EXTRACTED]
+- [[plates_1]] - `defines` [EXTRACTED]
+- [[steps_1]] - `defines` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_25

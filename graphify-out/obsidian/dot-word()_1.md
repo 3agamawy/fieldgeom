@@ -31,8 +31,8 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:73](vscode://file/C:/Users/3ag
 - [[dot-fail()_2]] - `calls` [EXTRACTED]
 - [[dot-value()_1]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [INFERRED]
-- [[string_view_32]] - `references` [EXTRACTED]
+- [[evaluate()_3]] - `calls` [INFERRED]
+- [[string_view_3]] - `references` [EXTRACTED]
 - [[vote()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

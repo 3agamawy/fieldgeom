@@ -45,11 +45,11 @@ in [[table.cpp]] · [src/boundary/table.cpp:260](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()]] - `calls` [EXTRACTED]
+- [[dot-keep()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[grown()_1]] - `calls` [EXTRACTED]
-- [[meet()]] - `calls` [INFERRED]
+- [[grown()]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [INFERRED]
 - [[overlap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

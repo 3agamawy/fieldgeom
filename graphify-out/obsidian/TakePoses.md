@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 131"
-location: "L28"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:28)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:29)
 
 ```cpp
 // Hands out the next poses to score: where they start and how many. False: there are none left.

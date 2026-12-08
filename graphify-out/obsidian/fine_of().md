@@ -26,7 +26,7 @@ inline Fine fine_of(const Tables& t, const PartsT<double>& parts, const u32* fac
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_1]] - `calls` [INFERRED]
+- [[dot-keep()_2]] - `calls` [INFERRED]
 - [[Fine_7]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]

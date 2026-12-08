@@ -84,10 +84,10 @@ FG_HD FootT<R> foot(const FaceT<R>& f, const P<R>& p) {
 - [[away()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

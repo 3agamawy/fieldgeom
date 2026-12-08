@@ -76,7 +76,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:76](vscode://file/C:/Users/3agamawy/
 - [[Field]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
-- [[span_7]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

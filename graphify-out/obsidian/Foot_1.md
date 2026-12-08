@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 22"
-location: "L17"
+community: "Community 211"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_211
 ---
 
 # Foot
@@ -14,38 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:17)
+`fg::prim::formula::Foot` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:254](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:254)
 
 ```cpp
-// A point of one face, as the formula for that face gives it. Each formula below is written so
-// that its exact result is on the surface for ANY input: only how near it is depends on choosing
-// the right face. Evaluated on intervals, `point` therefore always contains a surface point.
+// A nearest place on the leaf's surface, its face, and the direction out of the leaf there. At an
+// edge that is between the directions of its faces, so that a hair along it is clear of both.
 struct Foot {
-  IVec3 point;
-  Vec3 normal;  // outward unit normal of the face there
-  std::uint32_t face = 0;
+  V at;
+  V out;
+  std::uint32_t face;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-foot()]] - `references` [EXTRACTED]
-- [[dot-offer()]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Nearest_1]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[box_foot()]] - `references` [EXTRACTED]
-- [[capsule_foot()]] - `references` [EXTRACTED]
-- [[cone_foot()]] - `references` [EXTRACTED]
-- [[cylinder_foot()]] - `references` [EXTRACTED]
+- [[V]] - `references` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
 - [[face_14]] - `defines` [EXTRACTED]
-- [[foot()_2]] - `references` [EXTRACTED]
-- [[normal_3]] - `defines` [EXTRACTED]
-- [[plane_foot()]] - `references` [EXTRACTED]
-- [[point_4]] - `defines` [EXTRACTED]
-- [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[sphere_foot()]] - `references` [EXTRACTED]
-- [[torus_foot()]] - `references` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[out_3]] - `defines` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_211

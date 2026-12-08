@@ -102,7 +102,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:145](vscode://file/C:/Users/3agam
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
+- [[Slot_1]] - `references` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[intersection()]] - `calls` [EXTRACTED]
 - [[then()]] - `calls` [INFERRED]

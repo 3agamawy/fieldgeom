@@ -97,7 +97,7 @@ void roots(std::span<const Interval> c, double lo, double hi, std::vector<Root>&
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Root]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
 - [[horner()]] - `calls` [EXTRACTED]
 - [[horner_slope()]] - `calls` [EXTRACTED]
 - [[intersect()]] - `calls` [EXTRACTED]

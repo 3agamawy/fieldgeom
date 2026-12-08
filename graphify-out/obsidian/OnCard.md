@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L43"
+community: "Community 28"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_28
 ---
 
 # OnCard
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:43)
+`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:44)
 
 ```text
 // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
@@ -98,7 +98,7 @@ class OnCard {
     return at;
   }
 ```
-*… 68 more lines: [src/gpu/brick_engine.cu:41-188](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:41)*
+*… 68 more lines: [src/gpu/brick_engine.cu:42-189](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:42)*
 <!-- context:end -->
 
 ## Connections
@@ -106,14 +106,14 @@ class OnCard {
 - [[dot-OnCard()]] - `method` [EXTRACTED]
 - [[dot-check()]] - `method` [EXTRACTED]
 - [[dot-copy()_3]] - `method` [EXTRACTED]
-- [[dot-empty()]] - `method` [EXTRACTED]
+- [[dot-empty()_1]] - `method` [EXTRACTED]
 - [[dot-fail()_6]] - `method` [EXTRACTED]
 - [[dot-give_back()]] - `method` [EXTRACTED]
 - [[dot-ok()_1]] - `method` [EXTRACTED]
 - [[dot-operator=()_4]] - `method` [EXTRACTED]
 - [[dot-put()_3]] - `method` [EXTRACTED]
 - [[dot-read()_4]] - `method` [EXTRACTED]
-- [[dot-rounded()]] - `method` [EXTRACTED]
+- [[dot-rounded()_1]] - `method` [EXTRACTED]
 - [[dot-take()_4]] - `method` [EXTRACTED]
 - [[dot-why()_1]] - `method` [EXTRACTED]
 - [[dot-~OnCard()]] - `method` [EXTRACTED]
@@ -121,9 +121,9 @@ class OnCard {
 - [[Engine]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[kKept]] - `defines` [EXTRACTED]
-- [[kept_]] - `defines` [EXTRACTED]
+- [[kept__1]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_21]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_28

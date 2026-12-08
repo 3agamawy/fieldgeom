@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/own_frame.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 155"
-location: "L32"
+community: "Community 122"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_122
 ---
 
 # reach
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[own_frame.h]] · [include/fieldgeom/core/own_frame.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/own_frame.h:32)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:160)
 
 ```cpp
-  double reach = 1.0;             // how far the part goes from there, about
+  double flip = 1.0;   // -1: the solid is written inside out
+  double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
+  double reach = 0.0;  // the largest coordinate of the solid, for that rounding
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OwnVectors]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_122

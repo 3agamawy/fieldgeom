@@ -23,7 +23,7 @@ FG_HD u32 chunks(u32 n) { return (n + kChunk - 1) / kChunk; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[grow()_3]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]

@@ -99,7 +99,7 @@ bool Reader::placement_from_relationship(Inst rr, std::uint32_t child_group,
 - [[dot-rep_has_item()]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Transform_1]] - `references` [EXTRACTED]

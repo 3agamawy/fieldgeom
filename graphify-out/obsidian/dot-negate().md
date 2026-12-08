@@ -28,6 +28,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:233](vscode://file/C:/Users/3agam
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
+- [[Slot_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

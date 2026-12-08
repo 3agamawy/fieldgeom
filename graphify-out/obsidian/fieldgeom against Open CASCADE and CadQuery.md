@@ -40,7 +40,32 @@ tags:
 >   close because of one part with a rounded pocket.
 > - **Every answer agrees** with Open CASCADE within 0.001 mm.
 >
-> How it was measured: Open CASCADE and CadQuery have no geometry on the GPU. Both were called from
+> **Again, with designs answered by their formulas**
+>
+> Later on 2026-12-07, for fieldgeom only. The same 8 designs and points, average milliseconds on the
+> GPU. The old program was run again next to it, because getting ready had been measured too slow above
+> (a STEP file takes 25 ms and not 47). The numbers of Open CASCADE and CadQuery are those above.
+>
+> | Engine | Get the part ready | Ready and 10,000 distances | Make the picture |
+> |---|---|---|---|
+> | Open CASCADE | 101 | 3,420 | 11 |
+> | CadQuery | 101 | 11,060 | 33 |
+> | fieldgeom, STEP | 25 | 27 | 839 |
+> | fieldgeom, design, old: table and bricks | 85 | 86 | 784 |
+> | fieldgeom, design, new: formula first | 0.7 | 74, all exact | 576 |
+> | fieldgeom, design, formula alone | 0.7 | 1.7, 98.8% exact | |
+>
+> - **When every distance has to be exact, little is gained.** Six of the 8 designs have 9 to 587 points
+>   in 10,000 that the formula is not certain of, and the table is made for those. The formula alone
+>   gives their side and a safe bound.
+> - **The picture is drawn from the formula** where no shapes had to be joined up: 2.6 times as fast on
+>   average for 6 designs. The two with rounded pockets are drawn from the table as before. They take
+>   about 30% longer, because the table is now made for the picture and not when the file is opened.
+> - All 80,000 answers are certified, and agree with the old ones within 0.0006 mm.
+>
+> **How it was measured**
+>
+> Open CASCADE and CadQuery have no geometry on the GPU. Both were called from
 > Python, with the distances spread over 8 processes. Open CASCADE is a general kernel and is not made
 > for many single distances. Left out: 3 of 20 BenchCAD parts that fieldgeom cannot answer yet, 2 that
 > Open CASCADE was not run on, and 2 designs whose Open CASCADE run was short of memory. The numbers of
@@ -52,6 +77,8 @@ Open in VS Code: [docs/reports/RACE.md:1](vscode://file/C:/Users/3agamawy/fieldg
 <!-- context:end -->
 
 ## Connections
+- [[Again, with designs answered by their formulas]] - `contains` [EXTRACTED]
+- [[How it was measured]] - `contains` [EXTRACTED]
 - [[RACE]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_280

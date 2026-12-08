@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 202"
-location: "L59"
+community: "Community 69"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_69
 ---
 
 # .score()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::score` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:59)
+`fg::gpu::BrickEngine::score` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:62)
 
 ```cpp
   // As brep::score, for the poses that `take` hands out. Only the scores come back.
@@ -27,5 +27,6 @@ tags:
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
+- [[steady()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_69

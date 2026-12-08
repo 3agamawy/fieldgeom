@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 17
 ---
 
 # Community 171
 
-**Members:** 12 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - src/boundary/curves.h
-- [[a_3]] - code - src/boundary/curves.h
-- [[b_2]] - code - src/boundary/curves.h
-- [[bezier_1]] - code - src/boundary/curves.h
-- [[closed_2]] - code - src/boundary/curves.h
-- [[f_1]] - code - src/boundary/curves.h
-- [[hi_3]] - code - src/boundary/curves.h
-- [[kind_11]] - code - src/boundary/curves.h
-- [[lo_3]] - code - src/boundary/curves.h
-- [[on]] - code - src/boundary/curves.h
-- [[uint32_t_19]] - code
-- [[vector_33]] - code
+- [[RefPart]] - code - tests/assembly_test.cpp
+- [[Truth]] - code - tests/assembly_test.cpp
+- [[assembly_points()]] - code - tests/assembly_test.cpp
+- [[box_of()_1]] - code - tests/assembly_test.cpp
+- [[margin_1]] - code - tests/assembly_test.cpp
+- [[mt19937_64_2]] - code
+- [[nearest_6]] - code - tests/assembly_test.cpp
+- [[part_4]] - code - tests/assembly_test.cpp
+- [[path_5]] - code - tests/assembly_test.cpp
+- [[program_3]] - code - tests/assembly_test.cpp
+- [[reference()]] - code - tests/assembly_test.cpp
+- [[second]] - code - tests/assembly_test.cpp
+- [[shared_ptr_14]] - code
+- [[size_t_12]] - code
+- [[truth()]] - code - tests/assembly_test.cpp
+- [[value_4]] - code - tests/assembly_test.cpp
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +40,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 19, connects to 4 communities
+- [[RefPart]] - degree 13, connects to 4 communities
+- [[assembly_points()]] - degree 8, connects to 4 communities
+- [[reference()]] - degree 6, connects to 4 communities
+- [[truth()]] - degree 6, connects to 3 communities
+- [[box_of()_1]] - degree 5, connects to 2 communities

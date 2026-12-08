@@ -34,7 +34,7 @@ Ref curve(std::mt19937_64& rng, int i) {
 
 ## Connections
 - [[Ref]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
 - [[mt19937_64]] - `references` [EXTRACTED]

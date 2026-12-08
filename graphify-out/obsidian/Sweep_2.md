@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 108"
+community: "Community 176"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_176
 ---
 
 # sweep
@@ -26,4 +26,4 @@ in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:46](vscode://file/C:/Users/3
 ## Connections
 - [[Stretch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_176

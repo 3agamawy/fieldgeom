@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L264"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:264](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:264)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:277)
 
 ```text
-template <bool kAlone, bool kAgain>
+// kDesigns: there are designs. Without them all their code falls away.
+template <bool kAlone, bool kAgain, bool kDesigns>
 __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
                             const Pose* poses, Again again, unsigned from, unsigned n,
                             unsigned first, float tolerance, Board board, Score* said) {
@@ -30,9 +31,11 @@ __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, flo
   brep::brick::PoseScore o;
   if constexpr (kAlone) {
     const Placed one = only(solids);
-    o = brep::brick::score_pose<kAgain>(&one, 1, body, balls, reach, poses[i]);
+    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, poses[i]);
   } else {
-    o = brep::brick::score_pose<kAgain>(solids.list, solids.count, body, balls, reach, poses[i]);
+    o = brep::brick::score_pose<kAgain>(solids.list, solids.count,
+                                        kDesigns ? solids.designs : nullptr, body, balls, reach,
+                                        poses[i]);
   }
   if (!kAgain && is_open(o)) {
     again.add(i);
@@ -63,7 +66,7 @@ __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, flo
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `calls` [INFERRED]
+- [[dot-add()_7]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
@@ -72,6 +75,7 @@ __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, flo
 - [[Solids]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[is_open()]] - `calls` [INFERRED]
 - [[key()]] - `calls` [EXTRACTED]
 - [[only()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]

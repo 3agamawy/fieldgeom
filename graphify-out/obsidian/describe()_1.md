@@ -34,6 +34,6 @@ std::string describe(const Node& n) {
 - [[dot-transform_of()]] - `calls` [EXTRACTED]
 - [[Node_11]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

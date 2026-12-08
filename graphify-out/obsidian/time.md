@@ -17,9 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ask()_2]] - `calls` [EXTRACTED]
+- [[ask()_3]] - `calls` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
-- [[main()_6]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 - [[main()_8]] - `calls` [EXTRACTED]
 - [[middle()]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]

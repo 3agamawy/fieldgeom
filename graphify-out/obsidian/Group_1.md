@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 48"
-location: "L313"
+community: "Community 25"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_25
 ---
 
 # Group
@@ -14,33 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:313](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:313)
+in [[formula.cpp]] · [src/compile/formula.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:83)
 
 ```cpp
-// A group of solids in their places, some of them touching, crossing or inside another.
-struct Group {
-  const char* name;
-  struct One {
-    const char* file;
-    Vec3 at;
-    Vec3 turn;  // a rotation vector, in radians
-  };
-  std::vector<One> solids;
-  // Of the points, at most this share may be left to the reference. Without a limit a kernel
-  // that answered nothing would pass.
-  double most_left = 0.15;
+struct Group {  // shapes that are joined, or cut away, by one operation
+  std::uint32_t leaf = 0;
+  Shape shape;
+  bool used = false;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[One]] - `contains` [EXTRACTED]
-- [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[groups()]] - `references` [EXTRACTED]
-- [[most_left]] - `defines` [EXTRACTED]
-- [[name_29]] - `defines` [EXTRACTED]
-- [[solids_6]] - `defines` [EXTRACTED]
-- [[stand()]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[dot-Plates()]] - `references` [EXTRACTED]
+- [[Plates]] - `references` [EXTRACTED]
+- [[Shape_1]] - `references` [EXTRACTED]
+- [[formula.cpp]] - `contains` [EXTRACTED]
+- [[leaf_6]] - `defines` [EXTRACTED]
+- [[shape_18]] - `defines` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[used_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_25

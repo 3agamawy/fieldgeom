@@ -19,7 +19,7 @@ Where its members come from:
 - [[The same pieces and the same cuts as in the design's formula.]] - rationale - tools/race.py
 - [[Times Open CASCADE and CadQuery on the jobs that benchengine_race.cpp times…]] - rationale - tools/race.py
 - [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
-- [[ask()_2]] - code - tools/race.py
+- [[ask()_3]] - code - tools/race.py
 - [[build()_2]] - code - tools/race.py
 - [[cadquery]] - concept
 - [[collections]] - concept
@@ -57,7 +57,7 @@ Where its members come from:
 - [[parts_of()]] - code - tools/race.py
 - [[prep()]] - code - tools/race.py
 - [[race.py]] - code - tools/race.py
-- [[run()_5]] - code - tools/race.py
+- [[run()_6]] - code - tools/race.py
 - [[samples_census.py]] - code - tools/samples_census.py
 - [[struct]] - concept
 - [[subprocess]] - concept
@@ -73,8 +73,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 64]]
 - 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
 

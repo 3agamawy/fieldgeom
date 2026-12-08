@@ -31,11 +31,11 @@ struct Use {
 - [[dot-use_of()]] - `references` [EXTRACTED]
 - [[Edge_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[carrier_2]] - `defines` [EXTRACTED]
+- [[carrier_3]] - `defines` [EXTRACTED]
 - [[forward_1]] - `defines` [EXTRACTED]
-- [[out_5]] - `defines` [EXTRACTED]
+- [[out_4]] - `defines` [EXTRACTED]
 - [[probe_2]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

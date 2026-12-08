@@ -580,7 +580,7 @@ Opening comment:
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()_1]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

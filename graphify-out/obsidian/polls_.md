@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 145"
+community: "Community 59"
 location: "L707"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_59
 ---
 
 # polls_
@@ -24,4 +24,4 @@ in [[part21_test.cpp]] · [tests/part21_test.cpp:707](vscode://file/C:/Users/3ag
 ## Connections
 - [[RecordingJob]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_59

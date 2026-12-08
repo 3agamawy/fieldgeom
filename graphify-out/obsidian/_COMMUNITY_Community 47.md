@@ -1,11 +1,11 @@
 ---
 type: community
-members: 59
+members: 57
 ---
 
 # Community 47
 
-**Members:** 59 nodes
+**Members:** 57 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,25 +17,24 @@ Where its members come from:
 - [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
 - [[A4 what the user's approved covers]] - concept - docs/OPEN_QUESTIONS.md
 - [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - concept - README.md
-- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[B-rep kernel column (Open CASCADE, Parasolid) editable B-rep, topology and NURBS, case-by-case surface intersection, Booleans rebuild topology, mostly serial CPU with healing, tessellate then render]] - concept - docs/interactives/w01-stack.html
+- [[Building on Windows with toolsbuild.ps1]] - concept - README.md
 - [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
 - [[CLAUDE]] - document - CLAUDE.md
-- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
 - [[End goal a CADCAM product for customers (design, toolpaths, simulation, drawings, inspection, G-code)]] - concept - docs/PROJECT_BRIEF.md
 - [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
 - [[First deliverable upload a STEP model, convert it to a signed-distance model on the GPU, see and probe it]] - concept - docs/PROJECT_BRIEF.md
 - [[GATE 0 stop after the section 9 documents; ARCHITECTURE is not approved until the user says so]] - concept - docs/PROJECT_BRIEF.md
-- [[Hook M7 feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces]] - concept - docs/PRODUCT_ROADMAP.md
 - [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - concept - docs/ENVIRONMENT.md
 - [[Import-MsvcEnvironment()]] - code - tools/build.ps1
 - [[Invoke-Step()]] - code - tools/build.ps1
 - [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
-- [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
 - [[Kill criterion after M3 stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Local edits of imported geometry are not available]] - concept - docs/PRODUCT_ROADMAP.md
 - [[M0 measured outcome (2026-12-03, commit 4cb9d66) 6 of 6 tests on MSVC and on clang-cl, no warnings]] - concept - docs/specs/M0.md
 - [[M0 scope CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, toolsbuild.ps1]] - concept - docs/specs/M0.md
-- [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
 - [[Milestones M0 to M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - rationale - docs/PROJECT_BRIEF.md
 - [[Not decided and not needed before Phase 4 constraint solver, order of Q1 to Q5, STEP export, controller formats, multi-user editing]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
 - [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - concept - docs/PRODUCT_ROADMAP.md
@@ -51,17 +50,16 @@ Where its members come from:
 - [[Q1.2 Sketcher (needs a 2D constraint solver, the largest new component in Q1)]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
-- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
-- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
+- [[README]] - document - README.md
 - [[Reading list in priority A (read fully) and B (skim)]] - concept - docs/archive/PROJECT_BRIEF_v1.md
-- [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - concept - docs/PRODUCT_ROADMAP.md
 - [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
+- [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - concept - README.md
 - [[Step-first draft Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - rationale - docs/DECISIONS.md
+- [[The B-rep side changes topology as the hole moves a second loop inside, or split edge, trimmed arc and six vertices when it crosses the edge]] - concept - docs/interactives/w02-plate-2d.html
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - rationale - docs/DECISIONS.md
 - [[Version 1 a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7]] - concept - docs/archive/PROJECT_BRIEF_v1.md
 - [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
@@ -70,7 +68,7 @@ Where its members come from:
 - [[docsPRODUCT_ROADMAP]] - document - docs/PRODUCT_ROADMAP.md
 - [[docsPROJECT_BRIEF]] - document - docs/PROJECT_BRIEF.md
 - [[docsTASKS]] - document - docs/TASKS.md
-- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
 - [[specsM0]] - document - docs/specs/M0.md
 - [[toolsbuild.ps1]] - code - tools/build.ps1
 
@@ -82,25 +80,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 2]]
-- 16 edges to [[_COMMUNITY_Community 16]]
-- 14 edges to [[_COMMUNITY_Community 26]]
-- 13 edges to [[_COMMUNITY_Community 133]]
-- 7 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 144]]
+- 21 edges to [[_COMMUNITY_Community 133]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 137]]
+- 11 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 242]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 200]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
 
 ## Top bridge nodes
 - [[docsPROJECT_BRIEF]] - degree 18, connects to 6 communities
-- [[CLAUDE]] - degree 15, connects to 6 communities
+- [[CLAUDE]] - degree 15, connects to 5 communities
 - [[Phase 1 STEP in, SDF engine, see it]] - degree 13, connects to 5 communities
-- [[M7 CAD modeling layer]] - degree 19, connects to 4 communities
+- [[README]] - degree 11, connects to 5 communities
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - degree 10, connects to 4 communities

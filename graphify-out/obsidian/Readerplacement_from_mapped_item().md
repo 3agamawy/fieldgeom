@@ -45,7 +45,7 @@ bool Reader::placement_from_mapped_item(const Mapped& m, Transform& t) {
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-placement_frame()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Mapped]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Transform_1]] - `references` [EXTRACTED]

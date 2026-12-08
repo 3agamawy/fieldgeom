@@ -28,8 +28,8 @@ inline bool on_twin_surface(const Twin& t, Vec3 q, Vec3 normal, double step = 1e
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [INFERRED]
-- [[TEST()_27]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]

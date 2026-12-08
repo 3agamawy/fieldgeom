@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Smoke]] - code
-- [[TEST()_11]] - code - tests/smoke_test.cpp
-- [[Version]] - code - include/fieldgeom/version.h
-- [[VersionMatchesBuild]] - code
-- [[harness.cpp]] - code - bench/harness.cpp
-- [[major_version]] - code - include/fieldgeom/version.h
-- [[minor_version]] - code - include/fieldgeom/version.h
-- [[patch_version]] - code - include/fieldgeom/version.h
-- [[psapi]] - concept
-- [[resource_1]] - concept
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[version.h]] - code - include/fieldgeom/version.h
-- [[windows]] - concept
+- [[Step]] - code - include/fieldgeom/prim/formula.h
+- [[at_7]] - code - include/fieldgeom/prim/formula.h
+- [[flip_1]] - code - include/fieldgeom/prim/formula.h
+- [[k_3]] - code - include/fieldgeom/prim/formula.h
+- [[off_3]] - code - include/fieldgeom/prim/formula.h
+- [[op_3]] - code - include/fieldgeom/prim/formula.h
+- [[open_4]] - code - include/fieldgeom/prim/formula.h
+- [[rest]] - code - include/fieldgeom/prim/formula.h
+- [[round]] - code - include/fieldgeom/prim/formula.h
+- [[shape_15]] - code - include/fieldgeom/prim/formula.h
+- [[turn_2]] - code - include/fieldgeom/prim/formula.h
+- [[uint16_t_1]] - code
+- [[upright]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 173]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 7 edges to [[_COMMUNITY_Community 163]]
+- 5 edges to [[_COMMUNITY_Community 218]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
-- [[harness.cpp]] - degree 30, connects to 9 communities
-- [[smoke_test.cpp]] - degree 6, connects to 3 communities
-- [[version.h]] - degree 6, connects to 2 communities
+- [[Step]] - degree 29, connects to 5 communities

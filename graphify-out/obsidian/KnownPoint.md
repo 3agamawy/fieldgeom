@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 142"
+community: "Community 12"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_12
 ---
 
 # KnownPoint
@@ -31,8 +31,8 @@ struct KnownPoint {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[inside]] - `defines` [EXTRACTED]
-- [[point_1]] - `defines` [EXTRACTED]
+- [[point_2]] - `defines` [EXTRACTED]
 - [[ring_1]] - `defines` [EXTRACTED]
 - [[uint8_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_12

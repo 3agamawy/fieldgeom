@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 284 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 285 lines
 
 Recent commits:
 
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `10285bdf9` · docs: decisions of step 5, stage 2 (G15 to G20)
 - 2026-12-07 · `730775c07` · docs: a moved or turned part keeps its fingerprint (U30)
 - 2026-12-07 · `5b1539496` · docs: the fingerprint of a part is asked for (U30)
-- 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- and 20 earlier
+- and 21 earlier
 
 ### Full text
 
@@ -315,6 +315,7 @@ commercial licence.
 | G30 | **The viewer's bricks stop at 500,000 cells, and a part that does not fit on the GPU goes to the processor, which is said** | The development computer has little memory to spare, and 2,000,000 cells were no faster (measured) | Cheap |
 | G31 | **An answer from the GPU states the allowance for a file's gaps that the bricks were proven with, and what the caller allows (`within_mm`) counts on top of it** (`api/gpu_evaluator.cpp`, review of step 5) | The allowance is the reference's: about two gaps. The engine added one, so its stated error was too small by a gap, and it counted that gap against the caller's allowance. Mark 41 puts the allowed error on top of the gaps, and the reference states those gaps too, so sending such a point to it gains nothing | Cheap |
 | G32 | **A design's table is checked against its formula and refused when anything is in doubt. On the processor the formula answers where it is certain, and the table answers the rest** (`src/boundary`, `api/engine.cpp`, U33) | Surfaces that touch are where such tables go wrong, and a marked bound is better than a wrong distance. The formula has no rounding to speak of and is quick, and the table is slow near fitted edges | Cheap |
+| G33 | **The GPU runs a design's formula in float32 with two certain ends for every distance, and shapes drawn in pieces are made one first** (`prim/formula.h`, `compile/formula.cpp`) | A design is ready in under 1 ms and thousands of versions fit on the GPU. Faces that are only seams of the drawing made 8 to 11% of the tool places unsure on parts with pockets. As one shape their distance is exact, and there is less to work out | Cheap |
 <!-- context:end -->
 
 ## Connections

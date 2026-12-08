@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 157"
-location: "L473"
+community: "Community 216"
+location: "L299"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_216
 ---
 
 # .face()
@@ -14,109 +14,104 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:473](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:473)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:299)
 
 ```cpp
-  void face(const PFace& f) {
-    const SurfaceGeom& g = f.g;
-    brick::FaceT<double> o{};
-    o.name = f.model_face;
-    o.sense = d_.flip * f.sense;
-    o.lo = flat(f.box.lo - mid_);
-    o.hi = flat(f.box.hi - mid_);
-    o.z = flat(g.frame.z);
-    o.r = g.r;
-    o.big = g.big;
-    // Along a plane or an axis the origin may lie anywhere. The nearest place keeps numbers small.
-    Vec3 at = g.frame.origin - mid_;
-    const double up = dot(at, g.frame.z);
-    switch (g.kind) {
-      case SurfaceKind::Plane:
-        o.kind = brick::kPlane;
-        at = up * g.frame.z;
-        break;
-      case SurfaceKind::Cylinder:
-        o.kind = brick::kCylinder;
-        at = at - up * g.frame.z;
-        break;
-      case SurfaceKind::Sphere:
-        o.kind = brick::kSphere;
-        break;
-      case SurfaceKind::Cone:
-        o.kind = brick::kCone;
-        o.c1 = 1.0 / std::sqrt(1.0 + g.k * g.k);
-        o.s1 = g.k * o.c1;
-        o.tip = g.r / g.k * o.c1;
-        break;
-      default:
-        o.kind = brick::kTorus;
-        break;
+  void face(FaceCheck& c, Status& s) {
+    const Graph& g = shape_.graph;
+    const std::string where =
+        "face " + std::to_string(c.name.origin.face) + " of " + node_text(g, c.name.origin.node);
+    const auto found = leaves_.find(c.name.origin.node.v);
+    if (found == leaves_.end()) {
+      note(s, State::Broken,
+           "its face " + face_text(c.name) + " is on a node that is not a surface of the shape",
+           where, "Name a face of a primitive or of an imported solid the shape is built from.");
+      return;
     }
-    o.o = flat(at);
-    const std::vector<Corner> corners = corners_of(d_, f);
-    const auto first = static_cast<std::uint32_t>(t_.uses.size());
-    Points points;
-    for (std::uint32_t i = 0; i < f.trim.size(); ++i) {
-      const bool along = f.trim[i].along;
-      const std::uint32_t index = f.trim[i].edge;
-      const PEdge& e = d_.edges[index];
-      if (plain(e)) {
-        use(first_[index],
-            normal_of(e.st, [&](const Vec3& x) { return left_of(f, along, x, grows_at(e.st, x)); }),
-            0);
+    const std::uint32_t wanted =
+        options_.sectors * static_cast<std::uint32_t>(found->second.size());
+    bool round = true;
+    bool sampled = true;
+    for (const std::uint32_t index : found->second) {
+      const compile::Leaf& leaf = program_->leaves[index];
+      const std::uint32_t count = face_count(*program_, leaf);
+      if (c.name.origin.face >= count || !face_exists(leaf, c.name.origin.face)) {
+        note(s, State::Broken,
+             "its face " + face_text(c.name) + " names a face the node does not have (it has " +
+                 std::to_string(count) + ")",
+             where, "Name one of the node's faces.");
+        return;
       }
-      // What the nearest point x' of a link says is what a point x of the edge says that lies
-      // within `off` of x' on the same part of the edge: the two ways into the face are within
-      // kTurn of each other, and the two points within `off`, which tauA holds. And x is at most
-      // 2 off farther from the foot than the nearest point of the whole boundary, so both tell the
-      // same side unless two pieces of the boundary pass that close to each other, and then the
-      // votes disagree and the point is redone.
-      for (std::uint32_t k = 0; k < chains_[index].size(); ++k) {
-        const Link& l = chains_[index][k];
-        Vec3 n;
-        if (l.arc.off < kInf) {
-          n = left_of(f, along, l.middle, l.way);
-          if (l.arc.radius > 0.0) {
-            n = {dot(n, unit(l.middle - l.arc.centre)), dot(n, l.arc.axis), 0.0};
-          }
+      const LeafTally& tally = sampled_leaf(index);
+      const Tally& t = tally.faces[c.name.origin.face];
+      sampled = sampled && tally.sampled;
+      round = round && has_axis(leaf.kind);
+      c.samples += t.samples;
+      c.shown += t.shown;
+      c.covered += t.covered;
+      c.unknown += t.unknown;
+      c.bound_only += t.bound_only;
+      for (std::uint32_t k = 0; k < t.has.size(); ++k) {
+        c.sectors += t.has[k];
+        c.sectors_shown += t.shows[k];
+      }
+    }
+    c.resolved = true;
+    c.checked = sampled && c.samples != 0 && c.unknown == 0;
+    const std::string name = face_text(c.name);
+    if (!c.checked) {
+      note(s, State::NotChecked,
+           c.unknown != 0 ? "the field gives no answer at " + std::to_string(c.unknown) + " of " +
+                                std::to_string(c.samples) + " points of its face " + name
+                          : "no point could be put on its face " + name,
+           where,
+           "Nothing to do in the model: this face cannot be looked at with the field as it is.");
+      return;
+    }
+    switch (c.expect) {
+      case Expect::Some:
+        if (c.shown == 0 && c.covered != 0) {
+          note(s, State::NotChecked,
+               "its face " + name +
+                   " lies exactly where another face lies, and that one has the "
+                   "name there",
+               where, "Let the feature reach into the part instead of touching it.");
+        } else if (c.shown == 0) {
+          note(s, State::Broken, "its face " + name + " shows nowhere on the part", where,
+               "Move or resize the feature so that it meets the part, or remove it.");
         }
-        use(first_[index] + k, n, 0);
-      }
-      for (const int end : {0, 1}) {
-        if (has_ends(e)) {
-          points.add(end == 0 ? e.v0 : e.v1, end_point(e, end), corners[i].left[end], 0,
-                     plain(e) ? first_[index] << 1 | static_cast<std::uint32_t>(end) : kNoIndex);
-        }
-      }
-    }
-    for (const Point& p : points.all) {
-      point(p);
-    }
-    o.first = first;
-    o.count = static_cast<std::uint32_t>(t_.uses.size()) - first;
-    t_.faces.push_back(o);
-    if (g.kind == SurfaceKind::Cone) {
-      tip(f, o.sense);
+        break;
+      case Expect::Ring:
+        if (!round) {
+          c.checked = false;
+          note(s, State::NotChecked,
+               "whether its face " + name +
+                   " goes all the way round can only be looked at on a "
+                   "round face of a primitive",
+               where, "Nothing to do in the model.");
+        } else if (c.sectors_shown == 0) {
+          note(s, State::Broken, "its face " + name + " shows nowhere on the part", where,
+               "Move or resize the feature so that it meets the part, or remove it.");
+        } else if (c.sectors_shown != wanted) {
+          note(s, State::Changed,
+               "its face " + name + " no longer goes all the way round: it is open on " +
+                   std::to_string(wanted - c.sectors_shown) + " of " + std::to_string(wanted) +
+                   " sides, so it breaks out of the part",
 ```
-*… 2 more lines: [src/brep/bricks_build.cpp:473-554](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:473)*
+*… 17 more lines: [src/feature/check.cpp:299-395](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:299)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-all()_1]] - `calls` [EXTRACTED]
-- [[dot-end_point()]] - `calls` [EXTRACTED]
-- [[dot-has_ends()]] - `calls` [EXTRACTED]
-- [[dot-normal_of()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [INFERRED]
-- [[dot-tip()]] - `calls` [EXTRACTED]
-- [[dot-use()_1]] - `calls` [EXTRACTED]
-- [[Filler]] - `method` [EXTRACTED]
-- [[PFace]] - `references` [EXTRACTED]
-- [[corners_of()]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[flat()]] - `calls` [EXTRACTED]
-- [[grows_at()]] - `calls` [EXTRACTED]
-- [[left_of()]] - `calls` [EXTRACTED]
-- [[plain()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[dot-of()_1]] - `calls` [EXTRACTED]
+- [[dot-sampled_leaf()]] - `calls` [EXTRACTED]
+- [[Checker]] - `method` [EXTRACTED]
+- [[FaceCheck]] - `references` [EXTRACTED]
+- [[Status_6]] - `references` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
+- [[face_exists()]] - `calls` [EXTRACTED]
+- [[face_text()]] - `calls` [EXTRACTED]
+- [[has_axis()]] - `calls` [EXTRACTED]
+- [[node_text()]] - `calls` [EXTRACTED]
+- [[note()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_216

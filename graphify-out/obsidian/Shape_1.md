@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/primitive.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 164"
-location: "L19"
+community: "Community 25"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_164
+  - community/Community_25
 ---
 
 # Shape
@@ -14,21 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::Shape` · in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
+in [[formula.cpp]] · [src/compile/formula.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:23)
 
 ```cpp
-enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
+// A simple shape in its place, in float64: q = turn * (p - at), and sizes in world millimetres.
+struct Shape {
+  double at[3] = {0.0, 0.0, 0.0};
+  double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
+  double k[4] = {0.0, 0.0, 0.0, 0.0};
+  double round = 0.0;  // of a plate
+  std::uint32_t kind = 0;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box_5]] - `case_of` [EXTRACTED]
-- [[Capsule_1]] - `case_of` [EXTRACTED]
-- [[Cone_1]] - `case_of` [EXTRACTED]
-- [[Cylinder_1]] - `case_of` [EXTRACTED]
-- [[Plane_3]] - `case_of` [EXTRACTED]
-- [[Sphere_1]] - `case_of` [EXTRACTED]
-- [[Torus_1]] - `case_of` [EXTRACTED]
-- [[primitive.h]] - `contains` [EXTRACTED]
+- [[dot-along()_1]] - `references` [EXTRACTED]
+- [[dot-at()_3]] - `references` [EXTRACTED]
+- [[dot-corners()]] - `references` [EXTRACTED]
+- [[dot-find_one()]] - `references` [EXTRACTED]
+- [[dot-leaf()_2]] - `references` [EXTRACTED]
+- [[dot-open_faces()]] - `references` [EXTRACTED]
+- [[dot-rounded()]] - `references` [EXTRACTED]
+- [[dot-same()]] - `references` [EXTRACTED]
+- [[dot-same_turn()]] - `references` [EXTRACTED]
+- [[dot-size_of()]] - `references` [EXTRACTED]
+- [[dot-turned()]] - `references` [EXTRACTED]
+- [[Group_1]] - `references` [EXTRACTED]
+- [[Plate]] - `references` [EXTRACTED]
+- [[at_9]] - `defines` [EXTRACTED]
+- [[formula.cpp]] - `contains` [EXTRACTED]
+- [[k_4]] - `defines` [EXTRACTED]
+- [[kind_15]] - `defines` [EXTRACTED]
+- [[round_2]] - `defines` [EXTRACTED]
+- [[shape_of()_1]] - `references` [EXTRACTED]
+- [[step_of()]] - `references` [EXTRACTED]
+- [[turn_4]] - `defines` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_164
+#graphify/code #graphify/EXTRACTED #community/Community_25

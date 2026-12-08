@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 124"
-location: "L41"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,43 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:41)
+`fg::api::DesignBricks::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:61)
 
 ```cpp
-  std::shared_ptr<GpuEvaluator> get(const std::shared_ptr<const compile::Program>& program,
-                                    unsigned threads, std::string& why);
+  std::shared_ptr<GpuEvaluator> get(std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:171):
+Defined at [src/api/gpu_evaluator.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:173):
 
 ```cpp
-std::shared_ptr<GpuEvaluator> GpuKeeper::get(const std::shared_ptr<const compile::Program>& program,
-                                             unsigned threads, std::string& why) {
+std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
   const std::lock_guard<std::mutex> lock(mutex_);
-  if (program_ != program) {
-    evaluator_ = nullptr;  // the room on the card first
-    why_.clear();
+  if (!tried_) {
+    tried_ = true;
     try {
-      evaluator_ = GpuEvaluator::create(program, threads, why_);
+      made_ = GpuEvaluator::create(scene_->field(), threads_, why_);
     } catch (const std::bad_alloc&) {
       why_ = "there is not enough memory for it";  // the reference needs far less
     }
-    program_ = program;
   }
-  why = why_;
-  return evaluator_;
+  if (made_ == nullptr) why = why_;
+  return made_;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Chosen()]] - `calls` [INFERRED]
-- [[dot-create()_1]] - `calls` [EXTRACTED]
+- [[dot-create()_2]] - `calls` [EXTRACTED]
+- [[dot-eval()]] - `calls` [INFERRED]
+- [[dot-field()_1]] - `calls` [INFERRED]
+- [[dot-get()_3]] - `calls` [INFERRED]
+- [[DesignBricks]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
-- [[GpuKeeper]] - `method` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

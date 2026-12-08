@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 24
 ---
 
 # Community 187
 
-**Members:** 29 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,34 +15,29 @@ Where its members come from:
 
 ## Members
 - [[dot-build()_2]] - code - src/graph/fingerprint.cpp
-- [[dot-comment()]] - code - src/graph/fingerprint.cpp
-- [[dot-is_sum()]] - code - src/graph/fingerprint.cpp
-- [[dot-leaf()_1]] - code - src/graph/fingerprint.cpp
-- [[dot-write()]] - code - src/graph/fingerprint.cpp
-- [[Builder_3]] - code - src/graph/fingerprint.cpp
+- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
+- [[Frame3]] - code - include/fieldgeom/core/vec.h
 - [[Node_6]] - code
-- [[Writer]] - code - src/graph/fingerprint.cpp
-- [[along()]] - code - src/graph/fingerprint.cpp
-- [[fingerprint()_1]] - code - src/graph/fingerprint.cpp
+- [[Place]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[a_2]] - code - include/fieldgeom/brep/tessellate.h
+- [[at_4]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[b_1]] - code - include/fieldgeom/brep/tessellate.h
+- [[box_6]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[compose()]] - code - include/fieldgeom/core/vec.h
+- [[frame_3]] - code - include/fieldgeom/brep/tessellate.h
 - [[frame_of()_2]] - code - src/graph/fingerprint.cpp
-- [[from_axis()]] - code - src/graph/fingerprint.cpp
-- [[graphfingerprint.cpp]] - code - src/graph/fingerprint.cpp
 - [[inside()_1]] - code - src/graph/fingerprint.cpp
-- [[mixed()]] - code - src/core/own_frame.cpp
-- [[most()_1]] - code - src/graph/fingerprint.cpp
-- [[no_cone]] - code - src/graph/fingerprint.cpp
-- [[number()_3]] - code - src/graph/fingerprint.cpp
-- [[out_3]] - code - src/graph/fingerprint.cpp
-- [[pieces_2]] - code - src/graph/fingerprint.cpp
-- [[place_text()]] - code - src/graph/fingerprint.cpp
-- [[plus()]] - code - src/graph/fingerprint.cpp
-- [[size_t_13]] - code
-- [[solids_4]] - code - src/graph/fingerprint.cpp
-- [[squared()]] - code - src/graph/fingerprint.cpp
-- [[string_37]] - code
-- [[too_many]] - code - src/graph/fingerprint.cpp
+- [[origin_1]] - code - include/fieldgeom/core/vec.h
+- [[rotate()]] - code - include/fieldgeom/core/vec.h
+- [[solid_5]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[t0_3]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_3]] - code - include/fieldgeom/brep/tessellate.h
+- [[to_world()]] - code - include/fieldgeom/core/vec.h
 - [[turned()_2]] - code - src/graph/fingerprint.cpp
-- [[uint64_t_15]] - code
+- [[uint32_t_22]] - code
+- [[x_11]] - code - include/fieldgeom/core/vec.h
+- [[y_9]] - code - include/fieldgeom/core/vec.h
+- [[z_10]] - code - include/fieldgeom/core/vec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,23 +47,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 24]]
+- 9 edges to [[_COMMUNITY_Community 24]]
 - 8 edges to [[_COMMUNITY_Community 154]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 155]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 177]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 230]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 
 ## Top bridge nodes
-- [[graphfingerprint.cpp]] - degree 28, connects to 6 communities
-- [[fingerprint()_1]] - degree 11, connects to 5 communities
-- [[dot-build()_2]] - degree 10, connects to 4 communities
-- [[along()]] - degree 10, connects to 2 communities
-- [[from_axis()]] - degree 8, connects to 2 communities
+- [[Frame3]] - degree 71, connects to 32 communities
+- [[rotate()]] - degree 8, connects to 5 communities
+- [[compose()]] - degree 8, connects to 4 communities
+- [[dot-build()_2]] - degree 10, connects to 3 communities
+- [[frame_of()_2]] - degree 6, connects to 3 communities

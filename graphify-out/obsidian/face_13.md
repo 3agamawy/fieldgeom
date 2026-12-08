@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 189"
-location: "L102"
+community: "Community 20"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_20
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:102)
+in [[table.cpp]] · [src/boundary/table.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:54)
 
 ```cpp
-  const brep::Face* face = nullptr;
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_20

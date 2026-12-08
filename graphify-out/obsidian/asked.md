@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 252"
-location: "L69"
+community: "Community 247"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_247
 ---
 
 # asked
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:69)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:44)
 
 ```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
-  std::size_t asked = 0;  // those it was asked about, because they can change a score
+  std::size_t asked = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_247

@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 51"
-location: "L61"
+community: "Community 163"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_163
 ---
 
 # max_of()
@@ -14,28 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:61)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:123)
 
 ```cpp
-Slot max_of(const Slot& a, const Slot& b) {
-  Slot s;
-  s.f = max(a.f, b.f);
-  s.lower_ok = a.f.lo() > b.f.lo()
-                   ? a.lower_ok
-                   : (b.f.lo() > a.f.lo() ? b.lower_ok : (a.lower_ok || b.lower_ok));
-  s.upper_ok = a.upper_ok && b.upper_ok && s.f.hi() < 0.0;
-  s.took_b = b.f.lo() > a.f.hi();
-  const Slot& w = s.took_b ? b : a;
-  s.winner = w.winner;
-  s.flipped = w.flipped;
-  return s;
-}
+FG_HD float max_of(float a, float b) { return a < b ? b : a; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot_1]] - `references` [EXTRACTED]
-- [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[around_low_end()]] - `calls` [EXTRACTED]
+- [[distance()]] - `calls` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
+- [[foot()_2]] - `calls` [EXTRACTED]
+- [[greatest()]] - `calls` [EXTRACTED]
+- [[least()_2]] - `calls` [EXTRACTED]
+- [[longest()]] - `calls` [EXTRACTED]
+- [[outline()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_163

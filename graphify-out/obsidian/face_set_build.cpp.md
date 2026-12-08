@@ -1165,7 +1165,7 @@ Opening comment:
 - [[face_box()]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[grow()_2]] - `contains` [EXTRACTED]
-- [[grown()_2]] - `contains` [EXTRACTED]
+- [[grown()_3]] - `contains` [EXTRACTED]
 - [[make_stretch()_1]] - `contains` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
@@ -1175,7 +1175,7 @@ Opening comment:
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `contains` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 

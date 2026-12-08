@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 222"
-location: "L75"
+community: "Community 230"
+location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_230
 ---
 
 # curve
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:75)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:486](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:486)
 
 ```cpp
-  std::uint32_t curve = 0;
+  const fg::brep::Curve* curve = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge_1]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_230

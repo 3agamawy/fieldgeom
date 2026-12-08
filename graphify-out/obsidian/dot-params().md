@@ -25,9 +25,10 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
+- [[check()_4]] - `calls` [INFERRED]
 - [[edited()]] - `calls` [INFERRED]
 - [[span_6]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `calls` [INFERRED]
+- [[to_json()]] - `calls` [INFERRED]
 - [[write_json()_1]] - `calls` [INFERRED]
 - [[write_text()_1]] - `calls` [INFERRED]
 

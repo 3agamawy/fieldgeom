@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 131"
-location: "L341"
+community: "Community 259"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_259
 ---
 
 # .load()
@@ -14,33 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::load` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:341](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:341)
+`fg::api::FormulaEvaluator::load` · in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:38)
 
-```text
-  bool load(const brep::Bricks& b) {
-    view_ = b.view();
-    view_.grid = run_.put(tree_.grid, b.grid);
-    view_.nodes = run_.put(tree_.nodes, b.nodes);
-    view_.cells = run_.put(tree_.cells, b.cells);
-    view_.words = run_.put(tree_.words, b.words);
-    view_.fine = nullptr;
-    if (b.tables != nullptr) {
-      keep(*b.tables);
-    }
-    tree_.blocks = static_cast<unsigned>(b.nodes.size() / 8);
-    tree_.cell_count = static_cast<unsigned>(b.cells.size());
-    tree_.word_count = static_cast<unsigned>(b.words.size());
-    return ready();
+```cpp
+  // Puts the formula on the card, unless it is there. The card is locked.
+  bool load(std::string& why) const;
+```
+
+Defined at [src/api/formula_evaluator.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:49):
+
+```cpp
+bool FormulaEvaluator::load(std::string& why) const {
+  FormulaCard& c = *card_;
+  if (c.engine == nullptr) c.engine = gpu::BrickEngine::empty(why);
+  if (c.engine == nullptr) return false;
+  if (c.loaded == id_) return true;
+  c.loaded = 0;
+  const f::View view = formula_.view();
+  if (!c.engine->designs(std::span(&view, 1), why)) {
+    c.engine = nullptr;  // one that failed once is of no use
+    return false;
   }
+  c.loaded = id_;
+  return true;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_1]] - `calls` [EXTRACTED]
-- [[dot-put()_3]] - `calls` [INFERRED]
-- [[dot-ready()]] - `calls` [EXTRACTED]
-- [[BrickEnginecreate()]] - `calls` [EXTRACTED]
-- [[Bricks]] - `references` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
+- [[dot-designs()]] - `calls` [INFERRED]
+- [[dot-eval()]] - `calls` [INFERRED]
+- [[dot-view()_1]] - `calls` [INFERRED]
+- [[FormulaEvaluator]] - `method` [EXTRACTED]
+- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_259

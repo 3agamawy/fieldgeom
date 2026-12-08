@@ -35,12 +35,11 @@ bool settle(const Carrier& a, const Carrier& b, const Vec3& from, const Vec3& t,
 
 ## Connections
 - [[Carrier]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
-- [[value()]] - `calls` [EXTRACTED]
+- [[value()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 60"
-location: "L88"
+community: "Community 91"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_91
 ---
 
 # box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:88)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:100)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_91

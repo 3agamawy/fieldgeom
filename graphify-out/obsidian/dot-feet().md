@@ -28,10 +28,10 @@ tags:
 
 ## Connections
 - [[dot-H()]] - `calls` [EXTRACTED]
-- [[dot-corners()_1]] - `calls` [EXTRACTED]
+- [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[Corners]] - `references` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[feet_of()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]

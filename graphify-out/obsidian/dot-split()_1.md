@@ -90,7 +90,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:650](vscode://file/C:/Users/3agamawy
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[crossings()]] - `calls` [INFERRED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

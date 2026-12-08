@@ -43,10 +43,10 @@ tags:
 - [[FootT]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 - [[held()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

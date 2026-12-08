@@ -2,7 +2,7 @@
 source_file: "speedtest/run.ps1"
 type: "code"
 community: "Community 257"
-location: "L38"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[run.ps1]] · [speedtest/run.ps1:38](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/run.ps1:38)
+in [[run.ps1]] · [speedtest/run.ps1:43](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/run.ps1:43)
 
 ```powershell
 function Set-Clock($plan, $percent) {

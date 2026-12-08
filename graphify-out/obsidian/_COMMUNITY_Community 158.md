@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 158
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[DiagnosticsDiagnostics()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
-- [[size_t_11]] - code
-- [[string_26]] - code
-- [[string_view_12]] - code
-- [[to_string()_1]] - code - src/core/diagnostic.cpp
+- [[dot-Filler()]] - code - src/brep/bricks_build.cpp
+- [[dot-data()_1]] - code - include/fieldgeom/brep/face_set.h
+- [[BrickOptions]] - code - include/fieldgeom/brep/bricks.h
+- [[FaceSet_5]] - code
+- [[Tables_4]] - code
+- [[allow]] - code - include/fieldgeom/brep/bricks.h
+- [[brick_tables()]] - code - src/brep/bricks_build.cpp
+- [[build_bricks()]] - code - src/brep/bricks_build.cpp
+- [[cells_2]] - code - include/fieldgeom/brep/bricks.h
+- [[deepest]] - code - include/fieldgeom/brep/bricks.h
+- [[entries]] - code - include/fieldgeom/brep/bricks.h
+- [[far_error]] - code - include/fieldgeom/brep/bricks.h
+- [[margin]] - code - include/fieldgeom/brep/bricks.h
+- [[most_error]] - code - include/fieldgeom/brep/bricks.h
+- [[motion_options()]] - code - include/fieldgeom/brep/bricks.h
+- [[shared_ptr_11]] - code
+- [[threads_1]] - code - include/fieldgeom/brep/bricks.h
 - [[uint32_t_15]] - code
-- [[uint64_t_11]] - code
+- [[worth]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,16 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 5 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 268]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Severity]] - degree 10, connects to 4 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
-- [[diagnostic.cpp]] - degree 9, connects to 3 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 2 communities
-- [[Diagnosticscount()]] - degree 4, connects to 1 community
+- [[build_bricks()]] - degree 11, connects to 5 communities
+- [[brick_tables()]] - degree 11, connects to 4 communities
+- [[dot-Filler()]] - degree 5, connects to 3 communities
+- [[BrickOptions]] - degree 16, connects to 2 communities
+- [[dot-data()_1]] - degree 3, connects to 2 communities

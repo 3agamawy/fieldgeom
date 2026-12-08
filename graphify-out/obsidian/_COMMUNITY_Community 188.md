@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # Community 188
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Features_3]] - code
-- [[Shape]] - code - include/fieldgeom/graph/shape.h
-- [[features_4]] - code - include/fieldgeom/graph/shape.h
-- [[graph_2]] - code - include/fieldgeom/graph/shape.h
-- [[root_3]] - code - include/fieldgeom/graph/shape.h
+- [[Slot]] - code - include/fieldgeom/prim/formula.h
+- [[at_least()]] - code - include/fieldgeom/prim/formula.h
+- [[facts]] - code - include/fieldgeom/prim/formula.h
+- [[finish()]] - code - include/fieldgeom/prim/formula.h
+- [[greatest()]] - code - include/fieldgeom/prim/formula.h
+- [[hi_2]] - code - include/fieldgeom/prim/formula.h
+- [[inside()_2]] - code - include/fieldgeom/prim/formula.h
+- [[least()_2]] - code - include/fieldgeom/prim/formula.h
+- [[lo_2]] - code - include/fieldgeom/prim/formula.h
+- [[min_of()]] - code - include/fieldgeom/prim/formula.h
+- [[negated()]] - code - include/fieldgeom/prim/formula.h
+- [[outside()]] - code - include/fieldgeom/prim/formula.h
+- [[step_1]] - code - include/fieldgeom/prim/formula.h
+- [[wedge()]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +37,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 21 edges to [[_COMMUNITY_Community 163]]
+- 15 edges to [[_COMMUNITY_Community 218]]
+- 7 edges to [[_COMMUNITY_Community 211]]
+- 3 edges to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[Shape]] - degree 9, connects to 4 communities
+- [[Slot]] - degree 15, connects to 4 communities
+- [[greatest()]] - degree 10, connects to 4 communities
+- [[least()_2]] - degree 9, connects to 4 communities
+- [[finish()]] - degree 18, connects to 3 communities
+- [[min_of()]] - degree 9, connects to 2 communities

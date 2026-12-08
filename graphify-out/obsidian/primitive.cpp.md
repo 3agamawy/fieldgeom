@@ -436,7 +436,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `contains` [EXTRACTED]
+- [[Foot_2]] - `contains` [EXTRACTED]
 - [[Nearest_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[bounds()]] - `contains` [EXTRACTED]
@@ -451,11 +451,11 @@ Opening comment:
 - [[face_count()_1]] - `contains` [EXTRACTED]
 - [[face_name()]] - `contains` [EXTRACTED]
 - [[first_error()]] - `contains` [EXTRACTED]
-- [[foot()_2]] - `contains` [EXTRACTED]
+- [[foot()_3]] - `contains` [EXTRACTED]
 - [[initializer_list_3]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[name()_1]] - `contains` [EXTRACTED]
-- [[number()_4]] - `contains` [EXTRACTED]
+- [[number()_2]] - `contains` [EXTRACTED]
 - [[offer_cap()]] - `contains` [EXTRACTED]
 - [[param_count()]] - `contains` [EXTRACTED]
 - [[plane_foot()]] - `contains` [EXTRACTED]

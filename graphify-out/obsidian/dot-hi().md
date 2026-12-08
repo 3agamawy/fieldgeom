@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 12"
+community: "Community 108"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_12
+  - community/Community_108
 ---
 
 # .hi()
@@ -27,7 +27,7 @@ tags:
 - [[dot-lower()]] - `calls` [INFERRED]
 - [[dot-offer()]] - `calls` [INFERRED]
 - [[dot-one_root()]] - `calls` [INFERRED]
-- [[dot-range()_2]] - `calls` [INFERRED]
+- [[dot-range()_3]] - `calls` [INFERRED]
 - [[dot-see()]] - `calls` [INFERRED]
 - [[dot-solve()]] - `calls` [INFERRED]
 - [[FaceSetbuild()]] - `calls` [INFERRED]
@@ -73,4 +73,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_12
+#graphify/code #graphify/INFERRED #community/Community_108

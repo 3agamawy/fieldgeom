@@ -32,12 +32,12 @@ struct Instance {
 - [[ExchangeFile]] - `references` [EXTRACTED]
 - [[complex]] - `defines` [EXTRACTED]
 - [[first_record]] - `defines` [EXTRACTED]
-- [[id_7]] - `defines` [EXTRACTED]
+- [[id_6]] - `defines` [EXTRACTED]
 - [[line_1]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[record_count]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
 - [[uint32_t_11]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[uint64_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

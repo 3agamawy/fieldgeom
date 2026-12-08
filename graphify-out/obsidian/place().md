@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 111"
+community: "Community 38"
 location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_38
 ---
 
 # place()
@@ -28,15 +28,15 @@ std::string place(const Vec3& p) {
 
 ## Connections
 - [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-join()_1]] - `calls` [INFERRED]
+- [[dot-join()_2]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
-- [[meet()]] - `calls` [EXTRACTED]
+- [[meet()_1]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_38

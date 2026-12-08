@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 29"
-location: "L61"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Open` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:61)
+`fg::brep::brick::Open` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:69)
 
 ```cpp
 // A pose with a ball that only the reference can answer and that may be the nearest one.
@@ -31,14 +31,14 @@ struct Open {
 - [[dot-score()_1]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
-- [[ask()_1]] - `references` [EXTRACTED]
+- [[ask()_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[floor]] - `defines` [EXTRACTED]
 - [[gouging_2]] - `defines` [EXTRACTED]
 - [[pose_2]] - `defines` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[unsure_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

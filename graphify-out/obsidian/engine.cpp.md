@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_26
 ---
 
 # engine.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 441 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 480 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (441 lines)
+> [!abstract]- Full source (480 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -37,6 +38,7 @@ Recent commits:
 > #include <thread>
 > #include <utility>
 >
+> #include "fieldgeom/compile/formula.h"
 > #include "fieldgeom/core/job.h"
 > #include "fieldgeom/graph/shape.h"
 > #include "fieldgeom/step/reader.h"
@@ -85,9 +87,12 @@ Recent commits:
 > // distance, that is the answer: it is quick and has the least rounding. The faces answer the rest.
 > class DesignEvaluator final : public eval::Evaluator {
 >  public:
->   DesignEvaluator(const Scene& scene, unsigned threads)
+>   // `boxes`: range() is about the faces, for a program that is made of them.
+>   DesignEvaluator(const Scene& scene, bool boxes, unsigned threads)
 >       : formula_(eval::make_reference_evaluator(scene.program, threads)),
->         faces_(eval::make_reference_evaluator(scene.exact, threads)) {}
+>         design_(scene.faces),
+>         boxes_(boxes),
+>         threads_(threads) {}
 >
 >   void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
 >             std::span<eval::Sample> out) const override {
@@ -99,36 +104,51 @@ Recent commits:
 >       open.push_back(k);
 >       at.push_back(points[k]);
 >     }
->     if (open.empty()) return;
+>     if (open.empty() || !known()) return;
 >     std::vector<eval::Sample> answers(open.size());
 >     faces_->eval(at, options, answers);
 >     for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = answers[k];
 >   }
 >   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
->     faces_->range(boxes, out);
+>     (boxes_ && known() ? faces_ : formula_)->range(boxes, out);
 >   }
 >
 >  private:
+>   // Works out the faces when they are needed for the first time.
+>   bool known() const {
+>     const std::lock_guard<std::mutex> lock(mutex_);
+>     if (faces_ == nullptr && design_->get() != nullptr) {
+>       faces_ = eval::make_reference_evaluator(design_->get(), threads_);
+>     }
+>     return faces_ != nullptr;
+>   }
 >   std::shared_ptr<eval::Evaluator> formula_;
->   std::shared_ptr<eval::Evaluator> faces_;
+>   std::shared_ptr<const DesignFaces> design_;
+>   bool boxes_;
+>   unsigned threads_;
+>   mutable std::mutex mutex_;
+>   mutable std::shared_ptr<eval::Evaluator> faces_;
 > };
+>
+> // A picture asks every shape of a design about every box.
+> constexpr std::size_t kMostSimple = 32;
 >
 > // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
 > struct Chosen {
 >   std::shared_ptr<eval::Evaluator> evaluator;
->   std::shared_ptr<GpuEvaluator> card;
+>   std::shared_ptr<CardEvaluator> card;
 >   GpuUse before;
 >
->   Chosen(GpuKeeper* keeper, const Scene& scene, bool faces, unsigned threads, GpuUse& use) {
->     const auto& program = faces ? scene.field() : scene.program;
->     if (keeper != nullptr) card = keeper->get(program, threads, use.why);
+>   Chosen(GpuKeeper* keeper, const std::shared_ptr<const Scene>& scene, Way way, unsigned threads,
+>          GpuUse& use) {
+>     if (keeper != nullptr) card = keeper->get(scene, way, threads, use.why);
 >     if (card != nullptr) {
 >       before = card->use();
 >       evaluator = card;
->     } else if (faces && scene.exact != nullptr) {
->       evaluator = std::make_shared<DesignEvaluator>(scene, threads);
+>     } else if (way != Way::Formula && scene->faces != nullptr) {
+>       evaluator = std::make_shared<DesignEvaluator>(*scene, way == Way::Faces, threads);
 >     } else {
->       evaluator = eval::make_reference_evaluator(program, threads);
+>       evaluator = eval::make_reference_evaluator(scene->program, threads);
 >     }
 >   }
 >   // What was used since.
@@ -280,9 +300,8 @@ Recent commits:
 >       return JobState::Failed;
 >     }
 >     // Without a certificate the caller asks for what min and max give by themselves.
->     const bool faces = options.certify != eval::Certify::None;
->     const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, *scene, faces, threads,
->                         use);
+>     const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
+>     const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
 >     const eval::Evaluator* evaluator = chosen.evaluator.get();
 >     // In pieces, so that the job can be cancelled and can say how far it is.
 >     const std::size_t piece =
@@ -322,12 +341,33 @@ Recent commits:
 >       failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
 >       return JobState::Failed;
 >     }
->     const Chosen chosen(keeper.get(), *scene, true, threads, use);
->     mesh::Surface out = mesh::extract(*scene->field(), *chosen.evaluator, options, *this);
->     if (cancelled()) return JobState::Cancelled;
+>     if (scene->faces == nullptr || simple(*scene->program)) {
+>       draw(Way::Formula, *scene->program);
+>       const bool good = surface.suspect == 0 && surface.open == 0 && !surface.triangles.empty();
+>       if (cancelled() || good || scene->exact() == nullptr) return end();
+>     }
+>     draw(Way::Faces, *scene->field());
+>     return end();
+>   }
+>
+>  private:
+>   // Pieces that run into each other, like the walls and corners of a rounded pocket, have seams
+>   // that the faces do not have, and the picture from the formula is slow there.
+>   static bool simple(const compile::Program& design) {
+>     compile::Formula formula;
+>     std::string why;
+>     return design.leaves.size() <= kMostSimple && compile::make_formula(design, formula, why) &&
+>            formula.plates.empty();
+>   }
+>   void draw(Way way, const compile::Program& program) {
+>     const Chosen chosen(keeper.get(), scene, way, threads, use);
+>     surface = mesh::extract(program, *chosen.evaluator, options, *this);
 >     chosen.report(use);
->     surface = std::move(out);
->     return JobState::Succeeded;
+>   }
+>   JobState end() {
+>     if (!cancelled()) return JobState::Succeeded;
+>     surface = {};
+>     return JobState::Cancelled;
 >   }
 > };
 >
@@ -510,15 +550,16 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
+- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[mutex_6]] - `imports` [EXTRACTED]
+- [[mutex_9]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
-- [[to_string()_4]] - `contains` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -14,15 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_4]] - code - include/fieldgeom/core/diagnostic.h
-- [[message]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_34]] - code
+- [[Answer_1]] - code - include/fieldgeom/prim/formula.h
+- [[face_19]] - code - include/fieldgeom/prim/formula.h
+- [[gx_2]] - code - include/fieldgeom/prim/formula.h
+- [[gy_2]] - code - include/fieldgeom/prim/formula.h
+- [[gz_2]] - code - include/fieldgeom/prim/formula.h
+- [[hi_7]] - code - include/fieldgeom/prim/formula.h
+- [[lo_8]] - code - include/fieldgeom/prim/formula.h
+- [[state_6]] - code - include/fieldgeom/prim/formula.h
+- [[step_2]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,15 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[Diagnostic]] - degree 25, connects to 9 communities
+- [[Answer_1]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 75"
-location: "L56"
+community: "Community 92"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_92
 ---
 
 # path
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:56)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:73)
 
 ```cpp
-  std::vector<const fg::io::Occurrence*> path;
+  std::vector<const Occurrence*> path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[Placed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_92

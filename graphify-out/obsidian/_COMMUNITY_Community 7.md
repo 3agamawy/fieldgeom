@@ -21,7 +21,7 @@ Where its members come from:
 - [[dot-follow_item()]] - code - src/step/reader_impl.h
 - [[dot-follow_optional()]] - code - src/step/reader_impl.h
 - [[dot-frame()]] - code - src/step/reader_impl.h
-- [[dot-get()_2]] - code - src/step/reader_impl.h
+- [[dot-get()_4]] - code - src/step/reader_impl.h
 - [[dot-is()]] - code - src/step/reader_impl.h
 - [[dot-label()]] - code - src/step/reader_impl.h
 - [[dot-missing_face()]] - code - src/step/reader_impl.h
@@ -35,12 +35,12 @@ Where its members come from:
 - [[dot-target()]] - code - src/step/reader_impl.h
 - [[dot-unit_factor()]] - code - src/step/reader_impl.h
 - [[dot-unusable()]] - code - src/step/reader_impl.h
-- [[dot-use()_3]] - code - src/step/reader_impl.h
+- [[dot-use()_6]] - code - src/step/reader_impl.h
 - [[dot-vertex()]] - code - src/step/reader_impl.h
 - [[Context_4]] - code
 - [[Context_5]] - code
 - [[Context_6]] - code
-- [[Face_23]] - code
+- [[Face_27]] - code
 - [[Inst_1]] - code - src/step/reader_impl.h
 - [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
 - [[Readerbound()]] - code - src/step/reader_topology.cpp
@@ -78,7 +78,7 @@ Where its members come from:
 - [[string_view_29]] - code
 - [[uint32_t_47]] - code
 - [[uint32_t_48]] - code
-- [[vector_79]] - code
+- [[vector_82]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,24 +93,23 @@ SORT file.name ASC
 - 22 edges to [[_COMMUNITY_Community 149]]
 - 12 edges to [[_COMMUNITY_Community 10]]
 - 7 edges to [[_COMMUNITY_Community 168]]
-- 6 edges to [[_COMMUNITY_Community 154]]
 - 6 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 154]]
 - 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 187]]
 - 2 edges to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 265]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
 - [[Inst_1]] - degree 52, connects to 6 communities
-- [[reader_topology.cpp]] - degree 15, connects to 6 communities
 - [[dot-diag()]] - degree 30, connects to 4 communities
 - [[dot-reported()]] - degree 26, connects to 4 communities
+- [[reader_topology.cpp]] - degree 15, connects to 4 communities
 - [[Readerplacement_frame()]] - degree 11, connects to 4 communities

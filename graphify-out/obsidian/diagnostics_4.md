@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L44"
+community: "Community 34"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_34
 ---
 
 # diagnostics
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:44)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:118)
 
 ```cpp
   fg::Diagnostics diagnostics;
@@ -22,6 +22,6 @@ in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:44](vscode://file/C:/Us
 <!-- context:end -->
 
 ## Connections
-- [[Solid_1]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_34

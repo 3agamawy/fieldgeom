@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 111"
-location: "L19"
+community: "Community 140"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_140
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:19)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:111)
 
 ```cpp
-  Vec3 lo{};
+  P<R> lo, hi;  // a box around it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box3]] - `defines` [EXTRACTED]
+- [[FaceT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_140

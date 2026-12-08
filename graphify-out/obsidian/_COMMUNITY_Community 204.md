@@ -21,10 +21,10 @@ Where its members come from:
 - [[parent]] - code - src/brep/check.cpp
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_25]] - code
-- [[uint8_t_4]] - code
+- [[uint32_t_24]] - code
+- [[uint8_t_6]] - code
 - [[uses_3]] - code - src/brep/check.cpp
-- [[vector_43]] - code
+- [[vector_38]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)

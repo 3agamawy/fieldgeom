@@ -47,9 +47,9 @@ std::vector<fs::path> sample_files() {
 
 ## Connections
 - [[TEST()_6]] - `calls` [EXTRACTED]
-- [[path_6]] - `references` [EXTRACTED]
+- [[path_4]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
 - [[top_folder()]] - `calls` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_156

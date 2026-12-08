@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_scene.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 223"
-location: "L61"
+community: "Community 218"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_218
 ---
 
 # into()
@@ -14,27 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:61)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:156)
 
 ```cpp
-FG_HD void into(const Placed& s, double px, double py, double pz, double* q) {
-  if (s.still != 0) {
-    q[0] = px;
-    q[1] = py;
-    q[2] = pz;
-    return;
+// The point in the leaf's own frame. Near numbers are subtracted, so nothing is lost there.
+FG_HD V into(const Step& l, const Point& p) {
+  const V d{(p.hi.x - l.at[0]) + (p.lo.x - l.rest[0]), (p.hi.y - l.at[1]) + (p.lo.y - l.rest[1]),
+            (p.hi.z - l.at[2]) + (p.lo.z - l.rest[2])};
+  if (l.upright != 0U) {
+    return d;
   }
-  for (int i = 0; i < 3; ++i) {
-    q[i] = (s.turn[3 * i] * px + s.turn[3 * i + 1] * py + s.turn[3 * i + 2] * pz) + s.move[i];
-  }
+  return {l.turn[0] * d.x + l.turn[1] * d.y + l.turn[2] * d.z,
+          l.turn[4] * d.x + l.turn[5] * d.y + l.turn[6] * d.z,
+          l.turn[8] * d.x + l.turn[9] * d.y + l.turn[10] * d.z};
 }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[FG_HD_2]] - `references` [EXTRACTED]
-- [[Placed_2]] - `references` [EXTRACTED]
-- [[brick_scene.h]] - `contains` [EXTRACTED]
-- [[lookup()]] - `calls` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_218

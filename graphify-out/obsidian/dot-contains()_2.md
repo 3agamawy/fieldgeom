@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 108"
+community: "Community 177"
 location: "L40"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_108
+  - community/Community_177
 ---
 
 # .contains()
@@ -26,4 +26,4 @@ tags:
 - [[Interval]] - `method` [EXTRACTED]
 - [[TEST()_6]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_108
+#graphify/code #graphify/INFERRED #community/Community_177

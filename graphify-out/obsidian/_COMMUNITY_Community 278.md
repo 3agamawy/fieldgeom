@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Split]] - code - src/boundary/curves.h
-- [[slope]] - code - src/boundary/curves.h
+- [[slope_1]] - code - src/boundary/curves.h
 - [[t_1]] - code - src/boundary/curves.h
 
 ## Live Query (requires Dataview plugin)

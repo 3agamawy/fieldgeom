@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
-location: "L161"
+community: "Community 111"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # score_pose()
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:161](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:161)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:253](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:253)
 
 ```cpp
-// `reach`: reach_of(body).
+// `reach`: reach_of(body). `designs` can be null.
 template <bool kFine>
-FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball* body,
+FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
+                           const prim::formula::View* designs, const Ball* body,
                            std::uint32_t balls, float reach, const Pose& pose) {
   const double w = static_cast<double>(pose.turn[0]);
   const double x = static_cast<double>(pose.turn[1]);
@@ -52,6 +53,11 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball
     }
     score_solid<kFine>(solid, i, body, balls, place, turned, o);
   }
+  if (designs != nullptr) {
+    const prim::formula::View design = designs[pose.design];
+    const double place[3] = {pose.x, pose.y, pose.z};
+    score_design(DesignScorer{design, count, body, place, turn, o}, balls);
+  }
   o.known.at_least = smaller(o.known.at_least, o.vague);
   return o;
 }
@@ -60,14 +66,16 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[FG_HD_3]] - `references` [EXTRACTED]
-- [[Placed_5]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
+- [[Placed_4]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
+- [[View_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]
 - [[full_score()]] - `calls` [EXTRACTED]
+- [[score_design()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_111

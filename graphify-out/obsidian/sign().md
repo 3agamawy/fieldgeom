@@ -25,7 +25,7 @@ int sign(double x) { return (x > 0.0) - (x < 0.0); }
 - [[exact_product()]] - `calls` [EXTRACTED]
 - [[exact_quotient()]] - `calls` [EXTRACTED]
 - [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()]] - `calls` [EXTRACTED]
+- [[exact_sum()_1]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

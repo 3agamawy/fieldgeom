@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 147"
-location: "L657"
+community: "Community 25"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_25
 ---
 
 # .size_of()
@@ -14,16 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:657](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:657)
+in [[formula.cpp]] · [src/compile/formula.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:153)
 
 ```cpp
-  double size_of(std::size_t corner) const { return unit_ * cells_[cell_of_[corner]].size; }
+  static double size_of(const Shape& s) {
+    return std::fabs(s.k[0]) + std::fabs(s.k[1]) + std::fabs(s.k[2]) + std::fabs(s.k[3]);
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-place_corners()]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
+- [[dot-crossed()]] - `calls` [EXTRACTED]
+- [[dot-find_one()]] - `calls` [EXTRACTED]
+- [[dot-rounded()]] - `calls` [EXTRACTED]
+- [[dot-same()]] - `calls` [EXTRACTED]
+- [[Plates]] - `method` [EXTRACTED]
+- [[Shape_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_25

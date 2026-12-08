@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 273"
-location: "L37"
+community: "Community 214"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_273
+  - community/Community_214
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:37)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:56)
 
 ```cpp
-  Frame3 at;
+  float at[3];            // the origin of the shape, from the design's centre
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Place]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_273
+#graphify/code #graphify/EXTRACTED #community/Community_214

@@ -84,11 +84,11 @@ FG_HD NearT<R> near_to(const CurveT<R>& k, const P<R>& n, const P<R>& p) {
 - [[across()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[held()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

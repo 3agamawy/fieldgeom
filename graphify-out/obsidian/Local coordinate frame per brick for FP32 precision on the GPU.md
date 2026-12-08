@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 242"
 location: "L25"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_242
 ---
 
 # Local coordinate frame per brick for FP32 precision on the GPU
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:25](vscode://file/C:/Users/3agamawy/fiel
 - [[P3 GPU evaluation]] - `conceptually_related_to` [EXTRACTED]
 - [[float64 runs at 132 of the float32 rate on the GTX 1080]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_242

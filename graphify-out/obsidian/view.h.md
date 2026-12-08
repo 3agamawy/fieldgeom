@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 87"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_26
 ---
 
 # view.h
@@ -117,10 +117,10 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_26

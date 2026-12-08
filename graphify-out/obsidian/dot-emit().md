@@ -29,6 +29,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:229](vscode://file/C:/Users/3agam
 - [[Box3]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Op_1]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
+- [[Slot_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

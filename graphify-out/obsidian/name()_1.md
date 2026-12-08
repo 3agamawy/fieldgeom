@@ -40,8 +40,8 @@ std::string_view name(Shape s) {
 <!-- context:end -->
 
 ## Connections
-- [[Shape_11]] - `references` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

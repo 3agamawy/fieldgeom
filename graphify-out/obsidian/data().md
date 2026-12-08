@@ -23,8 +23,8 @@ std::string data(const std::string& name) { return std::string(FG_TEST_DATA_DIR)
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()_2]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

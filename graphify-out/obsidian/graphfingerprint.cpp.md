@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 187"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_24
 ---
 
 # graph/fingerprint.cpp
@@ -482,7 +482,7 @@ Opening comment:
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[collect()_1]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `contains` [EXTRACTED]
+- [[fingerprint()]] - `contains` [EXTRACTED]
 - [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[from_axis()]] - `contains` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
@@ -497,6 +497,6 @@ Opening comment:
 - [[steps()_1]] - `contains` [EXTRACTED]
 - [[turned()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_24

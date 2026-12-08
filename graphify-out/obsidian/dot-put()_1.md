@@ -23,7 +23,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:76](vscode://file/C:/Use
 
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
+- [[dot-face()_4]] - `calls` [EXTRACTED]
 - [[dot-length()]] - `calls` [EXTRACTED]
 - [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]

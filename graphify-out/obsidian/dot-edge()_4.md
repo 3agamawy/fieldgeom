@@ -58,6 +58,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:578](vscode://file/C:/
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[make_stretch()_1]] - `calls` [EXTRACTED]
 - [[pieces_of()]] - `calls` [INFERRED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

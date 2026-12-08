@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L441"
+location: "L531"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:441](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:441)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:531](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:531)
 
 ```text
   bool score(std::span<const Ball> body, std::span<const Pose> poses, float tolerance,
@@ -24,8 +24,10 @@ tags:
     const std::size_t n = runs.size();
     const auto balls = static_cast<unsigned>(body.size());
     // Short enough for Windows, which stops a card that is busy for two seconds.
+    const bool with = design_count_ != 0;
+    const std::size_t work = 1 + places_ / 4 + (with ? most_steps_ / 16 : 0);
     const std::size_t most =
-        std::clamp<std::size_t>((std::size_t{1} << 23) / balls / (1 + places_ / 4), 256, 1U << 18);
+        std::clamp<std::size_t>((std::size_t{1} << 23) / balls / work, 256, 1U << 18);
     const float reach = brep::brick::reach_of(body);
     run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
     run_.put(nearest_, std::vector<Score>(n));
@@ -33,6 +35,8 @@ tags:
     std::vector<unsigned> counts(3 * n + 1, 0U);
     std::fill_n(counts.begin(), n, ordered(brep::brick::kFar));
     run_.put(counts_, counts);
+    const bool here =
+        !poses.empty() && kept_.data() == poses.data() && kept_.size() == poses.size();
     poses_.resize(most);
     said_.resize(most);
     open_.resize(kOpenRoom);
@@ -43,25 +47,32 @@ tags:
     while (run_.ok() && take(first, count)) {
       for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
         const auto some = static_cast<unsigned>(std::min(most, end - first));
-        run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
-                              cudaMemcpyHostToDevice));
+        const Pose* const at = here ? kept_poses_.data() + first : poses_.data();
+        if (!here) {
+          run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
+                                cudaMemcpyHostToDevice));
+        }
         if (!run_.ok()) {
           break;
         }
         const Again again = none_again(some);
-        const auto quick = alone_ ? score_poses<true, false> : score_poses<false, false>;
-        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, poses_.data(),
+        const auto quick = with     ? score_poses<false, false, true>
+                           : alone_ ? score_poses<true, false, false>
+                                    : score_poses<false, false, false>;
+        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, at,
                                              again, 0U, some, static_cast<unsigned>(first),
                                              tolerance, board, said_.data());
         run_.check(cudaGetLastError());
-        const auto fine = alone_ ? score_poses<true, true> : score_poses<false, true>;
+        const auto fine = with     ? score_poses<false, true, true>
+                          : alone_ ? score_poses<true, true, false>
+                                   : score_poses<false, true, false>;
         in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach,
-                                                 poses_.data(), again, from, n_again,
+                                                 at, again, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
                                                  said_.data());
         });
-        keep_nearest<<<(some + 127U) / 128U, 128>>>(poses_.data(), some, board, said_.data());
+        keep_nearest<<<(some + 127U) / 128U, 128>>>(at, some, board, said_.data());
         run_.check(cudaGetLastError());
         run_.check(cudaDeviceSynchronize());
       }
@@ -90,12 +101,13 @@ tags:
 ## Connections
 - [[dot-check()]] - `calls` [INFERRED]
 - [[dot-copy()_3]] - `calls` [INFERRED]
+- [[dot-data()_2]] - `calls` [EXTRACTED]
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
 - [[dot-none_again()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
 - [[dot-put()_3]] - `calls` [INFERRED]
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
-- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
@@ -106,7 +118,7 @@ tags:
 - [[merge()]] - `calls` [INFERRED]
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]
 

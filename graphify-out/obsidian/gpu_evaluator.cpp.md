@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 124"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_124
 ---
 
 # gpu_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 188 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 215 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
@@ -28,10 +29,12 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (188 lines)
+> [!abstract]- Full source (215 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
+>
+> #include "formula_evaluator.h"
 >
 > #include <algorithm>
 > #include <chrono>
@@ -200,21 +203,46 @@ Opening comment:
 >   return impl_->use;
 > }
 >
-> std::shared_ptr<GpuEvaluator> GpuKeeper::get(const std::shared_ptr<const compile::Program>& program,
->                                              unsigned threads, std::string& why) {
+> std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 >   const std::lock_guard<std::mutex> lock(mutex_);
->   if (program_ != program) {
->     evaluator_ = nullptr;  // the room on the card first
->     why_.clear();
+>   if (!tried_) {
+>     tried_ = true;
 >     try {
->       evaluator_ = GpuEvaluator::create(program, threads, why_);
+>       made_ = GpuEvaluator::create(scene_->field(), threads_, why_);
 >     } catch (const std::bad_alloc&) {
 >       why_ = "there is not enough memory for it";  // the reference needs far less
 >     }
->     program_ = program;
 >   }
->   why = why_;
->   return evaluator_;
+>   if (made_ == nullptr) why = why_;
+>   return made_;
+> }
+> std::shared_ptr<GpuEvaluator> DesignBricks::made() const {
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   return made_;
+> }
+>
+> std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
+>                                               unsigned threads, std::string& why) {
+>   const std::lock_guard<std::mutex> lock(mutex_);
+>   if (program_ != scene->program) {
+>     kept_ = {};  // the room on the card first
+>     bricks_ = std::make_shared<DesignBricks>(scene, threads);
+>     program_ = scene->program;
+>   }
+>   const bool design = scene->faces != nullptr;
+>   Kept& k = kept_[static_cast<std::size_t>(design ? way : Way::Faces)];
+>   if (!k.tried) {
+>     k.tried = true;
+>     if (design && way != Way::Faces) {
+>       k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? bricks_ : nullptr, threads,
+>                                              card_, k.why);
+>     }
+>     if (k.evaluator == nullptr && (!design || way != Way::Formula)) {
+>       k.evaluator = bricks_->get(k.why);
+>     }
+>   }
+>   why = k.evaluator != nullptr ? "" : k.why;
+>   return k.evaluator;
 > }
 >
 > }  // namespace fg::api
@@ -222,14 +250,16 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_1]] - `contains` [EXTRACTED]
-- [[dot-eval()]] - `contains` [EXTRACTED]
+- [[dot-create()_2]] - `contains` [EXTRACTED]
+- [[dot-eval()_1]] - `contains` [EXTRACTED]
 - [[dot-get()_1]] - `contains` [EXTRACTED]
-- [[dot-range()]] - `contains` [EXTRACTED]
-- [[dot-use()]] - `contains` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[dot-get()_3]] - `contains` [EXTRACTED]
+- [[dot-made()]] - `contains` [EXTRACTED]
+- [[dot-range()_1]] - `contains` [EXTRACTED]
+- [[Clock_1]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
+- [[GpuEvaluatoruse()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
@@ -237,11 +267,12 @@ Opening comment:
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
+- [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[impl_]] - `contains` [EXTRACTED]
 - [[new]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_124

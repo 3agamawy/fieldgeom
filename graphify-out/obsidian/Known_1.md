@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 12"
-location: "L95"
+community: "Community 111"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_111
 ---
 
 # known
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:95)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:78)
 
 ```cpp
-  // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
-  // rectangle in the two angles. Empty on a torus: the face is that rectangle.
-  std::vector<KnownPoint> known;
+  Score known;         // at_least: of the balls that are not left to the reference
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[PoseScore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_111

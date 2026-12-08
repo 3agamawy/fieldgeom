@@ -34,6 +34,6 @@ struct XFace {
 - [[same]] - `defines` [EXTRACTED]
 - [[surface_4]] - `defines` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_125

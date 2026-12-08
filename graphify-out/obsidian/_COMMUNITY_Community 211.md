@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 13
 ---
 
 # Community 211
 
-**Members:** 6 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Seen]] - code - src/mesh/elements.h
-- [[distance_2]] - code - src/mesh/elements.h
-- [[normal_2]] - code - src/mesh/elements.h
-- [[point_3]] - code - src/mesh/elements.h
-- [[radius_2]] - code - src/mesh/elements.h
-- [[toward]] - code - src/mesh/elements.h
+- [[Foot_1]] - code - include/fieldgeom/prim/formula.h
+- [[View_1]] - code - include/fieldgeom/prim/formula.h
+- [[at_5]] - code - include/fieldgeom/prim/formula.h
+- [[centre_1]] - code - include/fieldgeom/prim/formula.h
+- [[count_7]] - code - include/fieldgeom/prim/formula.h
+- [[evaluate()_1]] - code - include/fieldgeom/prim/formula.h
+- [[face_14]] - code - include/fieldgeom/prim/formula.h
+- [[out_3]] - code - include/fieldgeom/prim/formula.h
+- [[point()]] - code - include/fieldgeom/prim/formula.h
+- [[run()_2]] - code - include/fieldgeom/prim/formula.h
+- [[step_at()]] - code - include/fieldgeom/prim/formula.h
+- [[steps]] - code - include/fieldgeom/prim/formula.h
+- [[uint32_t_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 10 edges to [[_COMMUNITY_Community 163]]
+- 8 edges to [[_COMMUNITY_Community 218]]
+- 7 edges to [[_COMMUNITY_Community 188]]
+- 2 edges to [[_COMMUNITY_Community 214]]
+- 1 edge to [[_COMMUNITY_Community 283]]
+- 1 edge to [[_COMMUNITY_Community 260]]
+- 1 edge to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[Seen]] - degree 7, connects to 2 communities
+- [[uint32_t_26]] - degree 11, connects to 6 communities
+- [[run()_2]] - degree 13, connects to 4 communities
+- [[View_1]] - degree 11, connects to 3 communities
+- [[evaluate()_1]] - degree 6, connects to 3 communities
+- [[step_at()]] - degree 6, connects to 3 communities

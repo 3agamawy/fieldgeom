@@ -53,7 +53,7 @@ FG_HD void feet_of(const FaceT<R>& f, const Corners<R>& cell, const P<R>& q, R H
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[cross()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

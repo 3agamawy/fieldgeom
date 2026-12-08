@@ -32,7 +32,7 @@ struct Exact {
 - [[exact_product()]] - `references` [EXTRACTED]
 - [[exact_quotient()]] - `references` [EXTRACTED]
 - [[exact_sqrt()]] - `references` [EXTRACTED]
-- [[exact_sum()]] - `references` [EXTRACTED]
+- [[exact_sum()_1]] - `references` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[rounded_1]] - `defines` [EXTRACTED]
 

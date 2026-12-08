@@ -43,7 +43,7 @@ class Nearest {
 ## Connections
 - [[dot-foot()]] - `method` [EXTRACTED]
 - [[dot-offer()]] - `method` [EXTRACTED]
-- [[Foot_1]] - `references` [EXTRACTED]
+- [[Foot_2]] - `references` [EXTRACTED]
 - [[any_]] - `defines` [EXTRACTED]
 - [[key_]] - `defines` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]

@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 86 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 88 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
@@ -25,11 +27,9 @@ Recent commits:
 - 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
-- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
-- and 15 earlier
+- and 17 earlier
 
-> [!abstract]- Full source (86 lines)
+> [!abstract]- Full source (88 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -76,6 +76,7 @@ Recent commits:
 >   src/brep/bricks_build.cpp
 >   src/brep/bricks_score.cpp
 >   src/compile/compile.cpp
+>   src/compile/formula.cpp
 >   src/eval/reference.cpp
 >   src/query/query.cpp
 >   src/feature/check.cpp
@@ -93,6 +94,7 @@ Recent commits:
 >   src/step/reader_geometry.cpp
 >   src/step/reader_topology.cpp
 >   src/step/reader_assembly.cpp
+>   src/api/formula_evaluator.cpp
 >   src/api/gpu_evaluator.cpp
 >   src/api/scene.cpp
 >   src/api/engine.cpp)

@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 27"
-location: "L133"
+community: "Community 188"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_188
 ---
 
 # Slot
@@ -14,28 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:133)
+`fg::prim::formula::Slot` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:394](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:394)
 
 ```cpp
-// The position of a result on the tape, and a world box that contains the solid it stands for.
 struct Slot {
-  std::uint32_t at = 0;
-  Box3 box = Box3::everything();
+  float lo, hi;
+  std::uint32_t facts;
+  std::uint32_t step;  // the one that decides
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-emit()]] - `references` [EXTRACTED]
-- [[dot-face_set()]] - `references` [EXTRACTED]
-- [[dot-lower()]] - `references` [EXTRACTED]
-- [[dot-negate()]] - `references` [EXTRACTED]
-- [[dot-primitive()]] - `references` [EXTRACTED]
-- [[dot-push()_1]] - `references` [EXTRACTED]
-- [[Box3]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
-- [[box_11]] - `defines` [EXTRACTED]
-- [[compile.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[at_least()]] - `references` [EXTRACTED]
+- [[facts]] - `defines` [EXTRACTED]
+- [[finish()]] - `references` [EXTRACTED]
+- [[greatest()]] - `references` [EXTRACTED]
+- [[grown()_1]] - `references` [EXTRACTED]
+- [[hi_2]] - `defines` [EXTRACTED]
+- [[inside()_2]] - `references` [EXTRACTED]
+- [[least()_2]] - `references` [EXTRACTED]
+- [[lo_2]] - `defines` [EXTRACTED]
+- [[negated()]] - `references` [EXTRACTED]
+- [[outside()]] - `references` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
+- [[step_1]] - `defines` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_188

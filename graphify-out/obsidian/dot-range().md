@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 124"
-location: "L27"
+community: "Community 217"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_217
 ---
 
 # .range()
@@ -14,26 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::range` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:27)
+`fg::api::FormulaEvaluator::range` · in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:32)
 
 ```cpp
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:160):
+Defined at [src/api/formula_evaluator.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:141):
 
 ```cpp
-void GpuEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out) const {
-  impl_->reference->range(boxes, out);
+void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out) const {
+  reference_->range(boxes, out);
 }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-range()_2]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[GpuEvaluator]] - `method` [EXTRACTED]
+- [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[Range]] - `references` [EXTRACTED]
-- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_217

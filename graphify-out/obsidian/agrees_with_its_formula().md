@@ -2,7 +2,7 @@
 source_file: "tests/boundary_test.cpp"
 type: "code"
 community: "Community 22"
-location: "L61"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:61)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:100](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:100)
 
 ```cpp
 // The formula knows the side of every point and never gives too large a distance. Where it can
@@ -29,11 +29,13 @@ void agrees_with_its_formula(const std::string& name, const fg::compile::Program
   EXPECT_LE(info.tolerance, 2e-6) << name;
   std::size_t wrong = 0;
   std::size_t exact_before = 0;
+  Quick quick(formula);
   std::size_t exact = 0;
   const std::vector<Vec3> points = points_around(t, fg::test::full_tier() ? 100000 : 6000);
   for (const Vec3& p : points) {
     const fg::eval::Detail f = fg::eval::evaluate(formula, p);
     const fg::eval::Sample s = fg::eval::evaluate(*t.program, p).sample;
+    quick.ask(name, p, s);
     const double allowed = s.error_bound + f.field.rad() + 1e-9;
     const bool side = std::fabs(s.value) <= allowed || (s.value < 0.0) == (f.field.mid() < 0.0);
     const bool bound = std::fabs(f.field.mid()) <= std::fabs(s.value) + allowed;
@@ -52,7 +54,10 @@ void agrees_with_its_formula(const std::string& name, const fg::compile::Program
   std::cout << "[ measured ] " << name << ": " << info.faces << " faces, " << t.model->edges.size()
             << " edges, " << t.model->vertices.size() << " corners in " << 1e3 * t.seconds
             << " ms; exact at " << exact << " of " << points.size() << " points, before at "
-            << exact_before << "\n";
+            << exact_before << "\n[ measured ]   the formula in float32: exact at " << quick.exact
+            << ", only the side at " << quick.side << ", largest bound " << quick.most << " mm\n";
+  EXPECT_EQ(quick.wrong, 0U) << name;
+  EXPECT_LE(quick.most, 2e-3) << name;
 }
 ```
 <!-- context:end -->
@@ -62,11 +67,11 @@ void agrees_with_its_formula(const std::string& name, const fg::compile::Program
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[points_around()_1]] - `calls` [EXTRACTED]
+- [[points_around()]] - `calls` [EXTRACTED]
 - [[string_70]] - `references` [EXTRACTED]
-- [[to_string()_4]] - `calls` [INFERRED]
+- [[to_string()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

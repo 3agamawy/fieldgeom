@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # surface.cpp
@@ -876,8 +876,8 @@ Opening comment:
 - [[extract()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
-- [[meet()_1]] - `contains` [EXTRACTED]
-- [[span_26]] - `imports` [EXTRACTED]
+- [[meet()]] - `contains` [EXTRACTED]
+- [[span_28]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_1]] - `imports` [EXTRACTED]
 - [[unit()_6]] - `contains` [EXTRACTED]
@@ -885,4 +885,4 @@ Opening comment:
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

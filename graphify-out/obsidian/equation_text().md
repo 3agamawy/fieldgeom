@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 175"
+community: "Community 78"
 location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_78
 ---
 
 # equation_text()
@@ -53,12 +53,12 @@ std::string equation_text(const Model& m, const Fingerprint& print) {
 
 ## Connections
 - [[Fingerprint]] - `references` [EXTRACTED]
-- [[Model_6]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
+- [[string_82]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_78

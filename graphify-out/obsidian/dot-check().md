@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L129"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:129)
+`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:130)
 
 ```text
   void check(cudaError_t e) {
@@ -37,7 +37,7 @@ tags:
 - [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[dot-take()_4]] - `calls` [EXTRACTED]
-- [[dot-use()_2]] - `calls` [INFERRED]
+- [[dot-use()_5]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
 - [[cudaError_t]] - `references` [EXTRACTED]
 

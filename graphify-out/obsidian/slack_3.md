@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 48"
-location: "L55"
+community: "Community 239"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_239
 ---
 
 # slack
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:55)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:51)
 
 ```cpp
-  brick::View shape{};  // all but the four arrays
-  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
+  std::vector<std::uint32_t> leaf;  // of each place
+  double slack = 0.0;               // what the gaps of the files add to every bound
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_239

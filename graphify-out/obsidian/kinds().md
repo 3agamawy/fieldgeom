@@ -33,6 +33,6 @@ std::string kinds(const Count* counts, int n, Name name) {
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

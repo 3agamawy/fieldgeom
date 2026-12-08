@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Face_9]] - code
 - [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_5]] - code
+- [[Model_6]] - code
 - [[Surface_9]] - code
 - [[Twin]] - code - tests/brep_support.h
 - [[chart()]] - code - tests/brep_support.h
 - [[face_cloud()]] - code - tests/brep_support.h
 - [[face_loops()]] - code - tests/brep_support.h
-- [[g_1]] - code - tests/brep_support.h
+- [[g]] - code - tests/brep_support.h
 - [[loop_points()]] - code - tests/brep_support.h
 - [[on_twin_surface()]] - code - tests/brep_support.h
 - [[root_2]] - code - tests/brep_support.h
@@ -43,17 +43,16 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 74]]
 - 5 edges to [[_COMMUNITY_Community 93]]
 - 5 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[face_cloud()]] - degree 14, connects to 6 communities
+- [[face_cloud()]] - degree 14, connects to 5 communities
+- [[Twin]] - degree 11, connects to 5 communities
 - [[loop_points()]] - degree 8, connects to 5 communities
 - [[on_twin_surface()]] - degree 7, connects to 5 communities
 - [[winding()]] - degree 13, connects to 4 communities
-- [[Twin]] - degree 11, connects to 4 communities

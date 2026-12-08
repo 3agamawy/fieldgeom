@@ -19,11 +19,11 @@ Where its members come from:
 - [[TEST()_6]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
-- [[path_6]] - code
+- [[path_4]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_25]] - code
+- [[string_19]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_28]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +34,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 177]]
 - 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
 - [[TEST()_6]] - degree 10, connects to 4 communities

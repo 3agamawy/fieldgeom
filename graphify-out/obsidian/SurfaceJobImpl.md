@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 159"
-location: "L283"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:283](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:283)
+`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:301)
 
 ```cpp
 // ------------------------------------------------------------------------------ surface
@@ -31,19 +31,43 @@ struct SurfaceJob::Impl final : Job::Core {
       failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
       return JobState::Failed;
     }
-    const Chosen chosen(keeper.get(), *scene, true, threads, use);
-    mesh::Surface out = mesh::extract(*scene->field(), *chosen.evaluator, options, *this);
-    if (cancelled()) return JobState::Cancelled;
+    if (scene->faces == nullptr || simple(*scene->program)) {
+      draw(Way::Formula, *scene->program);
+      const bool good = surface.suspect == 0 && surface.open == 0 && !surface.triangles.empty();
+      if (cancelled() || good || scene->exact() == nullptr) return end();
+    }
+    draw(Way::Faces, *scene->field());
+    return end();
+  }
+
+ private:
+  // Pieces that run into each other, like the walls and corners of a rounded pocket, have seams
+  // that the faces do not have, and the picture from the formula is slow there.
+  static bool simple(const compile::Program& design) {
+    compile::Formula formula;
+    std::string why;
+    return design.leaves.size() <= kMostSimple && compile::make_formula(design, formula, why) &&
+           formula.plates.empty();
+  }
+  void draw(Way way, const compile::Program& program) {
+    const Chosen chosen(keeper.get(), scene, way, threads, use);
+    surface = mesh::extract(program, *chosen.evaluator, options, *this);
     chosen.report(use);
-    surface = std::move(out);
-    return JobState::Succeeded;
+  }
+  JobState end() {
+    if (!cancelled()) return JobState::Succeeded;
+    surface = {};
+    return JobState::Cancelled;
   }
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-draw()]] - `method` [EXTRACTED]
+- [[dot-end()]] - `method` [EXTRACTED]
 - [[dot-run()_7]] - `method` [EXTRACTED]
+- [[dot-simple()]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
@@ -57,6 +81,6 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[surface_8]] - `defines` [EXTRACTED]
 - [[threads_2]] - `defines` [EXTRACTED]
-- [[use_4]] - `defines` [EXTRACTED]
+- [[use_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

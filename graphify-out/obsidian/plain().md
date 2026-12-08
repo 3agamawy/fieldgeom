@@ -24,7 +24,7 @@ bool plain(const PEdge& e) { return e.pieces == kNoIndex && e.st.kind != CurveKi
 ## Connections
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]

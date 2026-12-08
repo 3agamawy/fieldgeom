@@ -61,13 +61,13 @@ class Reference final : public Evaluator {
 
 ## Connections
 - [[dot-Reference()]] - `method` [EXTRACTED]
-- [[dot-eval()_3]] - `method` [EXTRACTED]
-- [[dot-range()_2]] - `method` [EXTRACTED]
+- [[dot-eval()_4]] - `method` [EXTRACTED]
+- [[dot-range()_3]] - `method` [EXTRACTED]
 - [[Evaluator]] - `inherits` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[program_]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
 - [[threads_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

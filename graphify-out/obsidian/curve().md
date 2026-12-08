@@ -106,7 +106,7 @@ struct Writer {
 - [[UseT]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 - [[entry()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[span()]] - `calls` [EXTRACTED]

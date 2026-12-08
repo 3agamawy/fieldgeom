@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/api/scene.h"
+type: "code"
+community: "Community 44"
+location: "L57"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_44
+---
+
+# .asked()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::DesignFaces::asked` · in [[scene.h]] · [include/fieldgeom/api/scene.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:57)
+
+```cpp
+  bool asked() const;  // somebody needed them
+```
+<!-- context:end -->
+
+## Connections
+- [[DesignFaces]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_44

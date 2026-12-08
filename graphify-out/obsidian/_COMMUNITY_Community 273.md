@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 273
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Place]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[at_7]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[box_12]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[solid_8]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[uint32_t_36]] - code
+- [[Op_2]] - code - include/fieldgeom/prim/formula.h
+- [[kLoad]] - code - include/fieldgeom/prim/formula.h
+- [[kMaxLeaf]] - code - include/fieldgeom/prim/formula.h
+- [[kMaxTop]] - code - include/fieldgeom/prim/formula.h
+- [[kMinLeaf]] - code - include/fieldgeom/prim/formula.h
+- [[kMinTop]] - code - include/fieldgeom/prim/formula.h
+- [[kOffset]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[Place]] - degree 7, connects to 3 communities
+- [[Op_2]] - degree 7, connects to 1 community

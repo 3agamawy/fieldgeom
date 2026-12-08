@@ -61,6 +61,6 @@ void Sha256::block(const std::uint8_t* p) {
 ## Connections
 - [[Sha256]] - `method` [EXTRACTED]
 - [[sha256.cpp]] - `contains` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint8_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

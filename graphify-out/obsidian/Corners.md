@@ -105,7 +105,7 @@ struct Corners {
 - [[dot-beats()]] - `method` [EXTRACTED]
 - [[dot-beats_box()]] - `method` [EXTRACTED]
 - [[dot-beats_ring()]] - `method` [EXTRACTED]
-- [[dot-corners()_1]] - `references` [EXTRACTED]
+- [[dot-corners()_2]] - `references` [EXTRACTED]
 - [[dot-feet()]] - `references` [EXTRACTED]
 - [[dot-measure()]] - `method` [EXTRACTED]
 - [[dot-start()_1]] - `method` [EXTRACTED]

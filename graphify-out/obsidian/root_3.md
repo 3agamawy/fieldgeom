@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/shape.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 188"
-location: "L61"
+community: "Community 254"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_254
 ---
 
 # root
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.h]] · [include/fieldgeom/graph/shape.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/shape.h:61)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:122)
 
 ```cpp
-  NodeId root;
+  std::uint32_t root = kNoComponent;  // the root component the patch is under, when there is one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape]] - `defines` [EXTRACTED]
+- [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_254

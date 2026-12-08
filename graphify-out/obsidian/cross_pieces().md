@@ -84,7 +84,7 @@ bool cross_pieces(const FaceSet::Data& d, const PEdge& e, const Path& path, int&
 - [[Path]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[crossings()_1]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [EXTRACTED]
 - [[point_at()_2]] - `calls` [INFERRED]
 - [[read_ends()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 26"
+community: "Community 133"
 location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_133
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:475](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/Community_133

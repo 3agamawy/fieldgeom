@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 44"
-location: "L63"
+community: "Community 39"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_39
 ---
 
 # exact
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:63)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:152)
 
 ```cpp
-  // A shape file only: the same part as one solid with exact distances
-  // (fieldgeom/boundary/table.h). Null when its faces could not be worked out: scene.no_faces in
-  // the diagnostics says why.
-  std::shared_ptr<const compile::Program> exact;
+  PartsT<double> exact;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Batch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_39

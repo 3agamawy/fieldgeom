@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 187"
+community: "Community 24"
 location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_24
 ---
 
 # number()
@@ -33,6 +33,6 @@ std::string number(double v, double per = 1e9) {
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[place_text()]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_24

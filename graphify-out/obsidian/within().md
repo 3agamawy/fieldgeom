@@ -1,0 +1,35 @@
+---
+source_file: "include/fieldgeom/prim/formula.h"
+type: "code"
+community: "Community 163"
+location: "L183"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_163
+---
+
+# within()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:183)
+
+```cpp
+// And x where it is between them, or else the end that it is beyond.
+FG_HD float within(const Step& l, float x, float k, std::uint32_t low, std::uint32_t high) {
+  return beyond(l, x, k, high) > 0.0F ? k : (beyond(l, -x, k, low) > 0.0F ? -k : x);
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[beyond()]] - `calls` [EXTRACTED]
+- [[foot()_2]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_163

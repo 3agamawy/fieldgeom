@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L26"
+community: "Community 34"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_34
 ---
 
 # program
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:26)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:120](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:120)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
+  std::shared_ptr<const fg::compile::Program> program;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_34

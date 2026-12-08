@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
-location: "L69"
+community: "Community 111"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # PoseScore
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::PoseScore` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:69)
+`fg::brep::brick::PoseScore` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:77)
 
 ```cpp
 // What one pose says.
@@ -32,9 +32,9 @@ struct PoseScore {
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
 - [[is_open()]] - `references` [EXTRACTED]
-- [[known_3]] - `defines` [EXTRACTED]
-- [[open_4]] - `defines` [EXTRACTED]
+- [[known_1]] - `defines` [EXTRACTED]
+- [[open_2]] - `defines` [EXTRACTED]
 - [[score_solid()]] - `references` [EXTRACTED]
 - [[vague]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_111

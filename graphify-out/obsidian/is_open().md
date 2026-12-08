@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
-location: "L214"
+community: "Community 111"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # is_open()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:214](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:214)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:312](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:312)
 
 ```cpp
 // Turns what a pose says into what it adds to its run. True: it belongs on the open list. `listed`
@@ -24,9 +24,11 @@ FG_HD bool is_open(const PoseScore& o) { return o.open < o.known.clearance; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_3]] - `references` [EXTRACTED]
+- [[FG_HD_1]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[full_score()]] - `calls` [EXTRACTED]
+- [[score()]] - `calls` [INFERRED]
+- [[score_poses()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_111

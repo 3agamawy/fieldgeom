@@ -30,9 +30,9 @@ std::string num(double v) {
 
 ## Connections
 - [[box_text()]] - `calls` [EXTRACTED]
-- [[point()_1]] - `calls` [EXTRACTED]
+- [[point()_2]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

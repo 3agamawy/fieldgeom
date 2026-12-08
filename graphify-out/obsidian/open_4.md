@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 29"
-location: "L71"
+community: "Community 214"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_214
 ---
 
 # open
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:71)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:68)
 
 ```cpp
-  Score known;         // at_least: of the balls that are not left to the reference
-  float open = kFar;   // of those that are
+  // Faces of a cut that are beyond the whole part, a bit for each: there the cut goes on without
+  // end.
+  std::uint32_t open;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PoseScore]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_214

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 16"
+community: "Community 242"
 location: "L828"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_242
 ---
 
 # GPU bricks and local frames (P3): data is re-expressed relative to the brick origin in float64, then rounded to FP32
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:828](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
 - [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_242

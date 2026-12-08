@@ -27,7 +27,7 @@ bool has_axis(compile::LeafKind k) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_1]] - `calls` [EXTRACTED]
+- [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[LeafKind]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]

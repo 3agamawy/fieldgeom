@@ -36,7 +36,7 @@ Where its members come from:
 - [[Polyline]] - code
 - [[Spline_1]] - code
 - [[SplineReader]] - code
-- [[TEST()_25]] - code - tests/spline_test.cpp
+- [[TEST()_24]] - code - tests/spline_test.cpp
 - [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
 - [[by_definition()]] - code - tests/spline_test.cpp
 - [[cubic()]] - code - tests/spline_test.cpp
@@ -59,25 +59,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 173]]
+- 10 edges to [[_COMMUNITY_Community 87]]
 - 8 edges to [[_COMMUNITY_Community 72]]
 - 7 edges to [[_COMMUNITY_Community 67]]
 - 5 edges to [[_COMMUNITY_Community 154]]
 - 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Community 230]]
 - 3 edges to [[_COMMUNITY_Community 127]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 34, connects to 12 communities
-- [[TEST()_25]] - degree 41, connects to 5 communities
+- [[BSplineCurve]] - degree 34, connects to 11 communities
+- [[TEST()_24]] - degree 41, connects to 5 communities
 - [[by_definition()]] - degree 7, connects to 3 communities
 - [[distance_to_polyline()]] - degree 5, connects to 3 communities
 - [[distance_to_segment()]] - degree 4, connects to 2 communities

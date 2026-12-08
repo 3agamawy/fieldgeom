@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 159"
-location: "L93"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,31 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:93)
+in [[engine.cpp]] · [src/api/engine.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:112)
 
 ```cpp
-  Chosen(GpuKeeper* keeper, const Scene& scene, bool faces, unsigned threads, GpuUse& use) {
-    const auto& program = faces ? scene.field() : scene.program;
-    if (keeper != nullptr) card = keeper->get(program, threads, use.why);
+  Chosen(GpuKeeper* keeper, const std::shared_ptr<const Scene>& scene, Way way, unsigned threads,
+         GpuUse& use) {
+    if (keeper != nullptr) card = keeper->get(scene, way, threads, use.why);
     if (card != nullptr) {
       before = card->use();
       evaluator = card;
-    } else if (faces && scene.exact != nullptr) {
-      evaluator = std::make_shared<DesignEvaluator>(scene, threads);
+    } else if (way != Way::Formula && scene->faces != nullptr) {
+      evaluator = std::make_shared<DesignEvaluator>(*scene, way == Way::Faces, threads);
     } else {
-      evaluator = eval::make_reference_evaluator(program, threads);
+      evaluator = eval::make_reference_evaluator(scene->program, threads);
     }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-field()_1]] - `calls` [INFERRED]
-- [[dot-get()_1]] - `calls` [INFERRED]
+- [[dot-get()_3]] - `calls` [INFERRED]
 - [[Chosen]] - `method` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[Scene_2]] - `references` [EXTRACTED]
-- [[use_4]] - `calls` [EXTRACTED]
+- [[Way]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
+- [[use_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

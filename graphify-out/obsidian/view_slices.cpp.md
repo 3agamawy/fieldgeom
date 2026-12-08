@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 212"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_212
 ---
 
 # view_slices.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 316 lines
+File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 318 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
 - 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
@@ -31,7 +32,7 @@ Opening comment:
 // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 ```
 
-> [!abstract]- Full source (316 lines)
+> [!abstract]- Full source (318 lines)
 > ```cpp
 > // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 > #include <algorithm>
@@ -163,7 +164,7 @@ Opening comment:
 >   // Every point shows its own bound.
 >   eval::EvalOptions options;
 >   const bool several =
->       scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->exact != nullptr);
+>       scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->faces != nullptr);
 >   options.within_mm = several ? 0.001 : 0.0;
 >   const auto job = engine.evaluate(scene, std::move(all), options);
 >   const api::JobState state = job->wait();
@@ -212,7 +213,9 @@ Opening comment:
 >   }
 >   // What the field cannot answer, as building it found.
 >   j.key("diagnostics").begin_array();
->   for (const Diagnostic& d : scene.diagnostics.items()) {
+>   Diagnostics found = scene.diagnostics;
+>   scene.no_faces(found);
+>   for (const Diagnostic& d : found.items()) {
 >     j.begin_object();
 >     j.key("severity").text(to_string(d.severity));
 >     j.key("code").text(d.code);
@@ -354,7 +357,7 @@ Opening comment:
 
 ## Connections
 - [[Fingerprint_2]] - `imports` [EXTRACTED]
-- [[Model_22]] - `imports` [EXTRACTED]
+- [[Model_11]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -375,4 +378,4 @@ Opening comment:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_212

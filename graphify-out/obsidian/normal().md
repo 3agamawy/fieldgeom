@@ -42,7 +42,7 @@ Vec3 normal(const Carrier& c, const Vec3& p) {
 ## Connections
 - [[dot-faces()]] - `calls` [INFERRED]
 - [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-join()_1]] - `calls` [INFERRED]
+- [[dot-join()_2]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -54,6 +54,6 @@ Vec3 normal(const Carrier& c, const Vec3& p) {
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

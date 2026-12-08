@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 25"
+community: "Community 122"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_122
 ---
 
 # decided
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:48](vscode://file/C:/Users/3
 ## Connections
 - [[PVertex]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_122

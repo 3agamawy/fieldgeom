@@ -303,7 +303,7 @@ Opening comment:
 - [[exact_product()]] - `contains` [EXTRACTED]
 - [[exact_quotient()]] - `contains` [EXTRACTED]
 - [[exact_sqrt()]] - `contains` [EXTRACTED]
-- [[exact_sum()]] - `contains` [EXTRACTED]
+- [[exact_sum()_1]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]

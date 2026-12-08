@@ -642,7 +642,7 @@ Recent commits:
 - [[many()]] - `contains` [EXTRACTED]
 - [[measure()]] - `contains` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
-- [[point()_1]] - `contains` [EXTRACTED]
+- [[point()_2]] - `contains` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[report_json()]] - `contains` [EXTRACTED]
 - [[report_text()]] - `contains` [EXTRACTED]

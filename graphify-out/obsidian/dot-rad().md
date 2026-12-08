@@ -26,10 +26,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-add()_6]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [EXTRACTED]
 - [[Interval]] - `method` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [INFERRED]
-- [[ask()_1]] - `calls` [INFERRED]
+- [[ask()_2]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
 - [[evaluate_with()]] - `calls` [INFERRED]
 - [[rad()]] - `calls` [INFERRED]

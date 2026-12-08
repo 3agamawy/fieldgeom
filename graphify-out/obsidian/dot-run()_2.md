@@ -103,13 +103,13 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/
 
 ## Connections
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
-- [[dot-corners()]] - `calls` [EXTRACTED]
+- [[dot-corners()_1]] - `calls` [EXTRACTED]
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
-- [[grown()_2]] - `calls` [EXTRACTED]
+- [[grown()_3]] - `calls` [EXTRACTED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[norm()_4]] - `calls` [INFERRED]
@@ -118,6 +118,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

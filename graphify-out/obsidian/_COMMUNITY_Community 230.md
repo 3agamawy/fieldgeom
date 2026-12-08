@@ -16,18 +16,18 @@ Where its members come from:
 ## Members
 - [[Curve_1]] - code - include/fieldgeom/brep/model.h
 - [[Found]] - code - tests/spline_test.cpp
-- [[Model_10]] - code
-- [[curve_7]] - code - tests/spline_test.cpp
+- [[Model_9]] - code
+- [[curve_6]] - code - tests/spline_test.cpp
 - [[edge_5]] - code - tests/spline_test.cpp
 - [[frame_4]] - code - include/fieldgeom/brep/model.h
-- [[kind_13]] - code - include/fieldgeom/brep/model.h
-- [[model_11]] - code - tests/spline_test.cpp
+- [[kind_12]] - code - include/fieldgeom/brep/model.h
+- [[model_10]] - code - tests/spline_test.cpp
 - [[one_edge()]] - code - tests/spline_test.cpp
 - [[one_spline_edge()]] - code - tests/spline_test.cpp
 - [[parameter_of()]] - code - src/brep/check.cpp
 - [[params_2]] - code - include/fieldgeom/brep/model.h
 - [[point_at()_1]] - code - src/brep/check.cpp
-- [[source_8]] - code - include/fieldgeom/brep/model.h
+- [[source_7]] - code - include/fieldgeom/brep/model.h
 - [[spline]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
@@ -38,18 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 72]]
 - 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
 - [[Curve_1]] - degree 20, connects to 9 communities

@@ -31,11 +31,11 @@ struct Accounting {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[P1.9 census, accounting, diagnostics]] - `implements` [INFERRED]
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `rationale_for` [INFERRED]
-- [[ignored_3]] - `defines` [EXTRACTED]
+- [[ignored_2]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[instances_3]] - `defines` [EXTRACTED]
 - [[reported_1]] - `defines` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
-- [[used_3]] - `defines` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[used_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

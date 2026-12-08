@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/engine_race.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp) · 189 lines
+File [bench/engine_race.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp) · 221 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
 
 Opening comment:
@@ -28,7 +29,11 @@ Opening comment:
 // Our half of the comparison with Open CASCADE (tools/race.py, docs/reports/RACE.md): for every
 // file the seconds to open it, to bring it to the GPU, to answer the points in <folder>/<name>.pts
 // and to make the triangles for the picture. Each is the middle one of three runs, except the
-// triangles, which are made once.
+// triangles, which are made once. `both_cpu` and `both_gpu` are opening and answering on a scene
+// that is new each time: what a design has to work out for its first question is in them, and not
+// in the others. `left`: points that the GPU left to the processor. `table`: some of them needed
+// the faces of the design. `alone_gpu` is `both_gpu` with the formula alone, which is certain of
+// the distance at `alone_sure` points and has the side and a safe bound at the others.
 //
 //   fg_engine_race <folder> <threads> <file> ...     one line of JSON for each file
 //
@@ -38,14 +43,18 @@ Opening comment:
 //   fg_engine_race --processor <threads> <design> <solid>     seconds on one thread and on all
 ```
 
-> [!abstract]- Full source (189 lines)
+> [!abstract]- Full source (221 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
 > // Our half of the comparison with Open CASCADE (tools/race.py, docs/reports/RACE.md): for every
 > // file the seconds to open it, to bring it to the GPU, to answer the points in <folder>/<name>.pts
 > // and to make the triangles for the picture. Each is the middle one of three runs, except the
-> // triangles, which are made once.
+> // triangles, which are made once. `both_cpu` and `both_gpu` are opening and answering on a scene
+> // that is new each time: what a design has to work out for its first question is in them, and not
+> // in the others. `left`: points that the GPU left to the processor. `table`: some of them needed
+> // the faces of the design. `alone_gpu` is `both_gpu` with the formula alone, which is certain of
+> // the distance at `alone_sure` points and has the side and a safe bound at the others.
 > //
 > //   fg_engine_race <folder> <threads> <file> ...     one line of JSON for each file
 > //
@@ -159,7 +168,7 @@ Opening comment:
 >     if (!alone) {
 >       points = read_points(folder + "/" + name.substr(0, name.find(".shape")) + ".pts");
 >     } else if (scene != nullptr && scene->program != nullptr) {
->       points = make_points(scene->field()->bounds, 10000);
+>       points = make_points(scene->program->bounds, 10000);
 >     }
 >     if (scene == nullptr || scene->program == nullptr || points.empty()) {
 >       std::printf("{\"name\": \"%s\", \"ok\": false}\n", name.c_str());
@@ -174,14 +183,33 @@ Opening comment:
 >     // A scene that is opened again is new to the GPU.
 >     std::array<double, 3> preparing{};
 >     bool used = true;
->     for (double& t : preparing) {
+>     std::size_t left = 0;
+>     std::size_t run = 0;
+>     const double both_gpu = middle_of_three([&] {
 >       open();
 >       const auto job = gpu->evaluate(scene, points, quick);
 >       job->wait();
->       t = job->gpu().preparing;
+>       preparing[run++] = job->gpu().preparing;
 >       used = used && job->gpu().used;
->     }
+>       left = job->gpu().left;
+>     });
 >     std::sort(preparing.begin(), preparing.end());
+>     const bool table = scene->faces != nullptr && scene->faces->asked();
+>     std::size_t alone_sure = 0;
+>     const double alone_gpu = middle_of_three([&] {
+>       open();
+>       fg::eval::EvalOptions bound = quick;
+>       bound.certify = fg::eval::Certify::None;
+>       const auto job = gpu->evaluate(scene, points, bound);
+>       job->wait();
+>       alone_sure = static_cast<std::size_t>(
+>           std::count_if(job->samples().begin(), job->samples().end(),
+>                         [](const auto& s) { return s.status == fg::eval::Status::Certified; }));
+>     });
+>     const double both_cpu = middle_of_three([&] {
+>       open();
+>       cpu->evaluate(scene, points)->wait();
+>     });
 >
 >     std::vector<fg::eval::Sample> slow;
 >     std::vector<fg::eval::Sample> fast;
@@ -194,13 +222,19 @@ Opening comment:
 >     const double gpu_asking = middle_of_three([&] { ask(gpu, quick, fast); });
 >     std::size_t triangles = 0;
 >     double tolerance = 0.0;
+>     double farthest = 0.0;
+>     std::size_t suspect = 0;
 >     const auto draw = [&](const auto& engine) {
 >       const auto job = engine->surface(scene);
 >       if (job->wait() != JobState::Succeeded) return;
 >       triangles = job->surface().triangles.size() / 3;
 >       tolerance = job->surface().tolerance;
+>       farthest = job->surface().farthest;
+>       suspect = static_cast<std::size_t>(job->surface().suspect);
 >     };
+>     open();
 >     const double cpu_drawing = alone ? 0.0 : once([&] { draw(cpu); });
+>     open();
 >     const double gpu_drawing = once([&] { draw(gpu); });
 >
 >     // 100 times the points, for the GPU only: it is made for many.
@@ -222,9 +256,12 @@ Opening comment:
 >         "{\"name\": \"%s\", \"ok\": true, \"gpu\": %s, \"points\": %zu, \"sure\": %zu, "
 >         "\"open\": %.6g, \"prepare\": %.6g, \"ask_cpu\": %.6g, \"ask_gpu\": %.6g, "
 >         "\"ask_gpu_100x\": %.6g, \"draw_cpu\": %.6g, \"draw_gpu\": %.6g, \"triangles\": %zu, "
->         "\"tolerance\": %.6g}\n",
+>         "\"tolerance\": %.6g, \"both_cpu\": %.6g, \"both_gpu\": %.6g, \"left\": %zu, "
+>         "\"table\": %s, \"farthest\": %.6g, \"suspect\": %zu, \"alone_gpu\": %.6g, \"alone_sure\": "
+>         "%zu}\n",
 >         name.c_str(), used ? "true" : "false", points.size(), sure, opening, preparing[1],
->         cpu_asking, gpu_asking, gpu_many, cpu_drawing, gpu_drawing, triangles, tolerance);
+>         cpu_asking, gpu_asking, gpu_many, cpu_drawing, gpu_drawing, triangles, tolerance, both_cpu,
+>         both_gpu, left, table ? "true" : "false", farthest, suspect, alone_gpu, alone_sure);
 >     std::fflush(stdout);
 >   }
 >   return 0;
@@ -234,7 +271,7 @@ Opening comment:
 
 ## Connections
 - [[Array_10]] - `imports` [EXTRACTED]
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -250,7 +287,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[read_points()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

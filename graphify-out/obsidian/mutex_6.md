@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 109"
+source_file: "src/api/gpu_evaluator.h"
+type: "code"
+community: "Community 142"
+location: "L75"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_142
 ---
 
 # mutex
@@ -13,12 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::mutex` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:75)
+
+```cpp
+  std::mutex mutex;
+```
 <!-- context:end -->
 
 ## Connections
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
-- [[engine.cpp]] - `imports` [EXTRACTED]
-- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
+- [[FormulaCard]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_142

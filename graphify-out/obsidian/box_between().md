@@ -29,7 +29,7 @@ inline NodeId box_between(Graph& g, Vec3 lo, Vec3 hi) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[moved()]] - `calls` [EXTRACTED]
+- [[moved()_1]] - `calls` [EXTRACTED]
 - [[part_twin()]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 

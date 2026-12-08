@@ -479,9 +479,9 @@ Opening comment:
 
 ## Connections
 - [[Block]] - `contains` [EXTRACTED]
-- [[TEST()_9]] - `contains` [EXTRACTED]
+- [[TEST()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[block_with_hole()]] - `contains` [EXTRACTED]
+- [[block_with_hole()_1]] - `contains` [EXTRACTED]
 - [[build()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -490,7 +490,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 159"
-location: "L88"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,25 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:88)
+in [[engine.cpp]] · [src/api/engine.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:107)
 
 ```cpp
 // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
 struct Chosen {
   std::shared_ptr<eval::Evaluator> evaluator;
-  std::shared_ptr<GpuEvaluator> card;
+  std::shared_ptr<CardEvaluator> card;
   GpuUse before;
 
-  Chosen(GpuKeeper* keeper, const Scene& scene, bool faces, unsigned threads, GpuUse& use) {
-    const auto& program = faces ? scene.field() : scene.program;
-    if (keeper != nullptr) card = keeper->get(program, threads, use.why);
+  Chosen(GpuKeeper* keeper, const std::shared_ptr<const Scene>& scene, Way way, unsigned threads,
+         GpuUse& use) {
+    if (keeper != nullptr) card = keeper->get(scene, way, threads, use.why);
     if (card != nullptr) {
       before = card->use();
       evaluator = card;
-    } else if (faces && scene.exact != nullptr) {
-      evaluator = std::make_shared<DesignEvaluator>(scene, threads);
+    } else if (way != Way::Formula && scene->faces != nullptr) {
+      evaluator = std::make_shared<DesignEvaluator>(*scene, way == Way::Faces, threads);
     } else {
-      evaluator = eval::make_reference_evaluator(program, threads);
+      evaluator = eval::make_reference_evaluator(scene->program, threads);
     }
   }
   // What was used since.
@@ -51,13 +51,13 @@ struct Chosen {
 ## Connections
 - [[dot-Chosen()]] - `method` [EXTRACTED]
 - [[dot-report()_1]] - `method` [EXTRACTED]
+- [[CardEvaluator]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[before]] - `defines` [EXTRACTED]
-- [[card_1]] - `defines` [EXTRACTED]
+- [[card]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[evaluator_1]] - `defines` [EXTRACTED]
+- [[evaluator_2]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

@@ -29,14 +29,14 @@ struct Edge {
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
 - [[Use]] - `references` [EXTRACTED]
-- [[array_6]] - `references` [EXTRACTED]
+- [[array_4]] - `references` [EXTRACTED]
 - [[c0]] - `defines` [EXTRACTED]
 - [[c1_1]] - `defines` [EXTRACTED]
-- [[curve_6]] - `defines` [EXTRACTED]
+- [[curve_5]] - `defines` [EXTRACTED]
 - [[t0_4]] - `defines` [EXTRACTED]
 - [[t1_4]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[use_5]] - `defines` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[use_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

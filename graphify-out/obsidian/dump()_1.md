@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 162"
-location: "L92"
+community: "Community 59"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_59
 ---
 
 # dump()
@@ -14,53 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:92)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:44)
 
 ```cpp
-// Everything the brick of a point lists, and what each entry says about the point.
-void dump(const fg::brep::Bricks& bricks, const Vec3& at) {
-  const brick::View view = bricks.view();
-  const std::uint32_t index = brick::cell_at(view, at.x, at.y, at.z);
-  if (index == brick::kNoCell) {
-    return;
+std::string dump(const ExchangeFile& f) {
+  std::string out;
+  for (const Instance& i : f.instances) {
+    if (!out.empty()) out.push_back('\n');
+    out += fg::step::to_text(f, i);
   }
-  const brick::Cell& cell = view.cells[index];
-  std::printf("        its brick: centre (%.4f, %.4f, %.4f), side %u, %u entries, error %.3g\n",
-              cell.x, cell.y, cell.z, cell.side, cell.count, static_cast<double>(cell.error));
-  if (cell.side == brick::kAllRedo) {
-    return;
-  }
-  const brick::V3 p{static_cast<float>(at.x - cell.x), static_cast<float>(at.y - cell.y),
-                    static_cast<float>(at.z - cell.z)};
-  const float* v = view.words + cell.first;
-  for (std::uint32_t i = 0; i < cell.count; ++i) {
-    const std::uint32_t head = brick::word(v);
-    const std::uint32_t kind = head & 15U;
-    const std::uint32_t face = brick::word(v + 1);
-    if (kind <= brick::kTorus) {
-      const std::uint32_t voting = brick::word(v + 2);
-      const float* numbers = v + 3;
-      const float* votes = numbers + brick::size_of_face(kind);
-      v = votes + voting;
-      const brick::FootF f = brick::foot_of(head, numbers, p);
-      const int told = voting != 0U ? brick::vote(head, votes, p, f, view.allow) : -1;
-      std::printf("        face %u kind %u: off %.6f valid %d, %u votes say %d\n", face, kind,
-                  static_cast<double>(f.off), f.valid ? 1 : 0, head >> 16, told);
-    } else {
-      const brick::Near n = brick::nearby(head, v + 2, p);
-      v += 2 + brick::size_of(head);
-      std::printf("        face %u kind %u flags %u: distance %.6f w %.4g\n", face, kind,
-                  (head >> 4) & 63U, static_cast<double>(n.dist), static_cast<double>(n.w));
-    }
-  }
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[speed_check.cpp]] - `contains` [EXTRACTED]
+- [[ExchangeFile]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[part21_test.cpp]] - `contains` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_59

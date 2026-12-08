@@ -106,9 +106,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:411](vscode://file/C:/Users/3agamawy
 - [[dot-place()]] - `calls` [EXTRACTED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[norm()_4]] - `calls` [INFERRED]
-- [[size_5]] - `calls` [EXTRACTED]
+- [[size_6]] - `calls` [EXTRACTED]
 - [[unit()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

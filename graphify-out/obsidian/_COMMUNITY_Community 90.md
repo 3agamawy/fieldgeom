@@ -23,14 +23,14 @@ Where its members come from:
 - [[State_1]] - code - include/fieldgeom/feature/check.h
 - [[Status]] - code - include/fieldgeom/feature/check.h
 - [[Waiting_2]] - code - include/fieldgeom/feature/check.h
-- [[faces_14]] - code - include/fieldgeom/feature/check.h
+- [[faces_17]] - code - include/fieldgeom/feature/check.h
 - [[feature_6]] - code - include/fieldgeom/feature/check.h
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
-- [[state_6]] - code - include/fieldgeom/feature/check.h
-- [[string_86]] - code
+- [[state_8]] - code - include/fieldgeom/feature/check.h
+- [[string_90]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_91]] - code
+- [[vector_93]] - code
 - [[what_1]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -52,4 +52,4 @@ SORT file.name ASC
 - [[Status]] - degree 12, connects to 3 communities
 - [[Coverage]] - degree 6, connects to 3 communities
 - [[State_1]] - degree 8, connects to 1 community
-- [[state_6]] - degree 2, connects to 1 community
+- [[state_8]] - degree 2, connects to 1 community

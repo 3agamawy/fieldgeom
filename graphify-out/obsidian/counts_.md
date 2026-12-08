@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L580"
+community: "Community 132"
+location: "L683"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_132
 ---
 
 # counts_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:580](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:580)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:683](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:683)
 
 ```text
   OnCard::Array<unsigned> counts_;
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:580](vscode://file/C:/Users/3
 ## Connections
 - [[Engine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_132

@@ -29,7 +29,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:344](vscode://file/C:/User
 
 ## Connections
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

@@ -20,14 +20,14 @@ Where its members come from:
 - [[count_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[first]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_9]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_14]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_8]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_12]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[r]] - code - include/fieldgeom/brep/brick_parts.h
 - [[s1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[sense_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[sense]] - code - include/fieldgeom/brep/brick_parts.h
 - [[tip]] - code - include/fieldgeom/brep/brick_parts.h
 - [[z_5]] - code - include/fieldgeom/brep/brick_parts.h
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes

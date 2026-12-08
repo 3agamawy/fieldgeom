@@ -19,7 +19,7 @@ Where its members come from:
 - [[dot-classify()_1]] - code - src/step/schema.h
 - [[dot-ent()]] - code - src/step/reader_impl.h
 - [[dot-find()_4]] - code - src/step/schema.h
-- [[dot-get()_3]] - code - src/step/schema.h
+- [[dot-get()_5]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
 - [[dot-is_a()]] - code - src/step/schema.h
 - [[dot-offset()]] - code - src/step/schema.h
@@ -84,11 +84,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 149]]
 - 12 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 87]]
 - 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes

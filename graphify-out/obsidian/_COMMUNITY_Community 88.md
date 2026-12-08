@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # Community 88
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,30 +27,27 @@ Where its members come from:
 - [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
 - [[dot-result()]] - code - include/fieldgeom/api/engine.h
 - [[dot-surface()]] - code - include/fieldgeom/api/engine.h
-- [[dot-version()]] - code - include/fieldgeom/api/engine.h
-- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
 - [[Engine_1]] - code - include/fieldgeom/api/engine.h
+- [[Engine_8]] - code
+- [[EngineEngine()]] - code - src/api/engine.cpp
+- [[Enginecreate()]] - code - src/api/engine.cpp
 - [[Engineimport_file()]] - code - src/api/engine.cpp
 - [[Engineload_file()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
 - [[GpuKeeper_1]] - code - include/fieldgeom/api/engine.h
 - [[ImportJob]] - code - include/fieldgeom/api/engine.h
 - [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
 - [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
-- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
 - [[config_]] - code - include/fieldgeom/api/engine.h
+- [[gpu]] - code - include/fieldgeom/api/engine.h
 - [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[keeper_]] - code - include/fieldgeom/api/engine.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[max_bytes]] - code - include/fieldgeom/io/importer.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
-- [[patch_6]] - code - include/fieldgeom/api/engine.h
-- [[shared_ptr_26]] - code
-- [[string_84]] - code
-- [[uint16_t_1]] - code
-- [[unique_ptr_12]] - code
-- [[vector_89]] - code
+- [[shared_ptr_28]] - code
+- [[string_88]] - code
+- [[threads_3]] - code - include/fieldgeom/api/engine.h
+- [[unique_ptr_14]] - code
+- [[vector_91]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,25 +57,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 109]]
-- 8 edges to [[_COMMUNITY_Community 150]]
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 150]]
+- 5 edges to [[_COMMUNITY_Community 109]]
 - 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 3]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 266]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 282]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[Engine_1]] - degree 33, connects to 9 communities
-- [[ImportOptions]] - degree 11, connects to 5 communities
+- [[Engine_1]] - degree 33, connects to 11 communities
+- [[ImporterRegistry]] - degree 16, connects to 4 communities
 - [[ImportJob]] - degree 9, connects to 4 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[Engineload_file()]] - degree 8, connects to 2 communities
+- [[Engineload_file()]] - degree 8, connects to 4 communities
+- [[Engineimport_file()]] - degree 8, connects to 3 communities

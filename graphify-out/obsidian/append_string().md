@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.cpp"
+source_file: "src/core/json.cpp"
 type: "code"
-community: "Community 153"
-location: "L50"
+community: "Community 19"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_19
 ---
 
 # append_string()
@@ -14,41 +14,52 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.cpp]] · [bench/harness.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:50)
+in [[json.cpp]] · [src/core/json.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json.cpp:42)
 
 ```cpp
-void append_string(std::string& out, std::string_view text) {
-  out.push_back('"');
-  for (const char c : text) {
-    const auto code = static_cast<unsigned char>(c);
-    if (c == '"') {
-      out += "\\\"";
-    } else if (c == '\\') {
-      out += "\\\\";
+void append_string(std::string& out, std::string_view value) {
+  static const char kHex[] = "0123456789abcdef";
+  out += '"';
+  for (std::size_t i = 0; i < value.size();) {
+    const unsigned char c = static_cast<unsigned char>(value[i]);
+    if (c == '"' || c == '\\') {
+      out += '\\';
+      out += static_cast<char>(c);
+      ++i;
     } else if (c == '\n') {
       out += "\\n";
-    } else if (c == '\r') {
-      out += "\\r";
+      ++i;
     } else if (c == '\t') {
       out += "\\t";
-    } else if (code < 0x20) {
-      char buffer[8];
-      std::snprintf(buffer, sizeof(buffer), "\\u%04x", static_cast<unsigned>(code));
-      out += buffer;
+      ++i;
+    } else if (c < 0x20 || c == 0x7F || c == '<') {
+      out += "\\u00";
+      out += kHex[c >> 4];
+      out += kHex[c & 15];
+      ++i;
+    } else if (c < 0x80) {
+      out += static_cast<char>(c);
+      ++i;
+    } else if (const std::size_t n = utf8_length(value, i); n != 0) {
+      out.append(value, i, n);
+      i += n;
     } else {
-      out.push_back(c);
+      out += "\\ufffd";
+      ++i;
     }
   }
-  out.push_back('"');
+  out += '"';
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[append_key()]] - `calls` [EXTRACTED]
-- [[harness.cpp]] - `contains` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
-- [[string_view_11]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [EXTRACTED]
+- [[JsonWriterkey()]] - `calls` [EXTRACTED]
+- [[JsonWritertext()]] - `calls` [EXTRACTED]
+- [[json.cpp]] - `contains` [EXTRACTED]
+- [[json_string()]] - `calls` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
+- [[utf8_length()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_19

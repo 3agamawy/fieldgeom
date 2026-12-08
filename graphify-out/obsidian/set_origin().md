@@ -31,7 +31,7 @@ void set_origin(OwnVectors& o, std::span<const Vec3> points, double radius) {
 ## Connections
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[pointers_of()]] - `calls` [INFERRED]

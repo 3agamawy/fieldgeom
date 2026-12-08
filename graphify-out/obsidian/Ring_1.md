@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 142"
+community: "Community 12"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_12
 ---
 
 # ring
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:82](vscode://file/C:/Users/3
 ## Connections
 - [[KnownPoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_12

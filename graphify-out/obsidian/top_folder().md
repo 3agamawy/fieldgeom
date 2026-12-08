@@ -26,9 +26,9 @@ std::string top_folder(const fs::path& path) {
 
 ## Connections
 - [[TEST()_6]] - `calls` [EXTRACTED]
-- [[path_6]] - `references` [EXTRACTED]
+- [[path_4]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
 - [[sample_files()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_156

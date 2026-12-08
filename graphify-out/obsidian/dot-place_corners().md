@@ -103,13 +103,13 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:540](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-run()_4]] - `calls` [EXTRACTED]
-- [[dot-size_of()]] - `calls` [EXTRACTED]
+- [[dot-size_of()_1]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [INFERRED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
-- [[size_5]] - `calls` [EXTRACTED]
+- [[size_6]] - `calls` [EXTRACTED]
 - [[unit()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

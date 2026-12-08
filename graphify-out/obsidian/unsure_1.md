@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 104"
-location: "L241"
+community: "Community 111"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_111
 ---
 
 # unsure
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:241](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:241)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:65)
 
-```text
-  unsigned* unsure;
+```cpp
+  float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
+  std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
+  std::uint32_t unsure = 0;               // poses that may be, which nobody can tell
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Board]] - `defines` [EXTRACTED]
+- [[Score]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_111

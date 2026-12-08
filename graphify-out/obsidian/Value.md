@@ -63,7 +63,7 @@ struct Value {
 - [[ValueKind]] - `references` [EXTRACTED]
 - [[append_value()]] - `references` [EXTRACTED]
 - [[aux]] - `defines` [EXTRACTED]
-- [[kind_10]] - `defines` [EXTRACTED]
+- [[kind_9]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
 - [[uint32_t_11]] - `references` [EXTRACTED]

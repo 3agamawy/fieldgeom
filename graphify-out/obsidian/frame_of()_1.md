@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 124"
-location: "L28"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:28)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:30)
 
 ```cpp
 // The leaf's own frame in the world. False: it is scaled.
@@ -35,7 +35,7 @@ bool frame_of(const compile::Placement& place, Frame3& out) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_1]] - `calls` [EXTRACTED]
+- [[dot-create()_2]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Placement_2]] - `references` [EXTRACTED]

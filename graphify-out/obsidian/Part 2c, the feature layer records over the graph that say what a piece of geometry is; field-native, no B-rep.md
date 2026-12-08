@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 31"
+community: "Community 178"
 location: "L188"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_178
 ---
 
 # Part 2c, the feature layer: records over the graph that say what a piece of geometry is; field-native, no B-rep
@@ -30,4 +30,4 @@ Open in VS Code: [docs/specs/P2.md:188](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 - [[The feature catalogue holes, pockets, slots, steps, bosses, ribs, chamfers, fillets, patterns, shells, drafts, threads and more]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_31
+#graphify/concept #graphify/EXTRACTED #community/Community_178

@@ -33,10 +33,10 @@ FG_HD Answer lookup(const View& view, double px, double py, double pz) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [EXTRACTED]
+- [[evaluate()_3]] - `calls` [EXTRACTED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 44"
-location: "L56"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:56)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:75)
 
 ```cpp
   std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid

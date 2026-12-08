@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 28
 ---
 
 # Community 18
 
-**Members:** 36 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,27 +29,19 @@ Where its members come from:
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
 - [[Node_5]] - code
 - [[Reader_1]] - code - src/graph/shape.cpp
-- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_6]] - code
-- [[array_6]] - code
+- [[Shape_11]] - code
 - [[from_json()]] - code - src/graph/shape.cpp
-- [[hash_1]] - code - include/fieldgeom/graph/graph.h
-- [[hex_of()]] - code - src/graph/shape.cpp
 - [[hex_to()]] - code - src/graph/shape.cpp
 - [[initializer_list]] - code
 - [[known_kinds()]] - code - src/graph/shape.cpp
-- [[looks_like_shape()]] - code - src/graph/shape.cpp
 - [[node_lines_]] - code - src/graph/shape.cpp
 - [[ok_]] - code - src/graph/shape.cpp
-- [[shape.cpp]] - code - src/graph/shape.cpp
-- [[string_33]] - code
-- [[string_view_14]] - code
-- [[to_json()_1]] - code - src/graph/shape.cpp
+- [[string_26]] - code
+- [[string_view_13]] - code
 - [[type_name()]] - code - src/graph/shape.cpp
-- [[uint32_t_21]] - code
-- [[uint64_t_14]] - code
-- [[uint8_t_3]] - code
-- [[vector_35]] - code
+- [[uint32_t_19]] - code
+- [[uint64_t_16]] - code
+- [[vector_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,28 +52,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 3 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 33]]
 - 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Community 267]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[to_json()_1]] - degree 13, connects to 7 communities
 - [[dot-read()_2]] - degree 13, connects to 4 communities
-- [[ResourceId]] - degree 9, connects to 4 communities
-- [[shape.cpp]] - degree 14, connects to 3 communities
+- [[Reader_1]] - degree 20, connects to 3 communities
 - [[dot-datum()]] - degree 10, connects to 3 communities
+- [[dot-feature()]] - degree 10, connects to 3 communities
+- [[from_json()]] - degree 7, connects to 3 communities

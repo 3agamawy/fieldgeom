@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 38"
-location: "L46"
+community: "Community 163"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_163
 ---
 
 # outline()
@@ -14,43 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:46)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:188](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:188)
 
 ```cpp
-bool outline(const Carrier& c, const Frame3& axis, Outline& out) {
-  const Vec3 l = to_local(axis, c.f.origin);
-  out = Outline{};
-  out.z = l.z;
-  if (c.kind == SurfaceKind::Plane) {
-    out.dp = 1.0;
-    return parallel(c.f.z, axis.z);
-  }
-  if (ring(l) > kSame || (c.kind != SurfaceKind::Sphere && !parallel(c.f.z, axis.z))) {
-    return false;
-  }
-  if (c.kind == SurfaceKind::Sphere || c.kind == SurfaceKind::Torus) {
-    out.round = true;
-    out.p = c.big;
-    out.r = c.r;
-    return true;
-  }
-  const double len = std::sqrt(1.0 + c.k * c.k);  // a cylinder is a cone that does not grow
-  out.p = c.r;
-  out.dp = c.k / len;
-  out.dz = (dot(c.f.z, axis.z) > 0.0 ? 1.0 : -1.0) / len;
-  return true;
+// How far q is outside the outline of a plate, seen from above.
+FG_HD float outline(const float* k, V q) {
+  const float a = abs_of(q.x) - k[0];
+  const float b = abs_of(q.y) - k[1];
+  return (a > 0.0F && b > 0.0F ? length(a, b) : max_of(a, b)) - k[3];
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Carrier]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Outline]] - `references` [EXTRACTED]
-- [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()]] - `calls` [EXTRACTED]
-- [[parallel()]] - `calls` [EXTRACTED]
-- [[ring()]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[V]] - `references` [EXTRACTED]
+- [[abs_of()]] - `calls` [EXTRACTED]
+- [[beside()]] - `calls` [EXTRACTED]
+- [[distance()]] - `calls` [EXTRACTED]
+- [[foot()_2]] - `calls` [EXTRACTED]
+- [[length()_1]] - `calls` [EXTRACTED]
+- [[max_of()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_163

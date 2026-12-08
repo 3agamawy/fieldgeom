@@ -74,7 +74,7 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[dot-point3()]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Context_5]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]

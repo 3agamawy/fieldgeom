@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 701 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 705 lines
 
 Recent commits:
 
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
 - 2026-12-07 · `ff1c3f2cb` · Tests: a limit on leftover points, and a solid inside another
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -33,7 +34,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (701 lines)
+> [!abstract]- Full source (705 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -702,7 +703,7 @@ Opening comment:
 >         open.push_back({i, -brick::kFar, 0, i % 2 == 0 ? 1U : 0U});
 >         some[m.poses[i].run].unsure += i % 2 == 0 ? 1 : 0;
 >       } else {
->         merge(some[m.poses[i].run], add_pose(full_score(&alone, 1, m.body.data(),
+>         merge(some[m.poses[i].run], add_pose(full_score(&alone, 1, nullptr, m.body.data(),
 >                                                         static_cast<std::uint32_t>(m.body.size()),
 >                                                         brick::reach_of(m.body), m.poses[i]),
 >                                              i, kTolerance, false));
@@ -728,6 +729,10 @@ Opening comment:
 >   EXPECT_EQ(fg::brep::check_poses(body, poses, 1), "");
 >   EXPECT_NE(fg::brep::check_poses({}, poses, 1), "");
 >   EXPECT_NE(fg::brep::check_poses(body, poses, 0), "");
+>   poses[0].design = 2;
+>   EXPECT_EQ(fg::brep::check_poses(body, poses, 1), "");
+>   EXPECT_EQ(fg::brep::check_poses(body, poses, 1, 3), "");
+>   EXPECT_NE(fg::brep::check_poses(body, poses, 1, 2), "");
 >   poses[0].turn[0] = 0.0F;
 >   EXPECT_NE(fg::brep::check_poses(body, poses, 1), "");
 >   poses[0].turn[0] = 1.0F;
@@ -740,10 +745,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Group_1]] - `contains` [EXTRACTED]
+- [[Group_2]] - `contains` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_17]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -753,7 +758,7 @@ Opening comment:
 - [[bricks_of()]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()_1]] - `contains` [EXTRACTED]
+- [[compare()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[frame()]] - `contains` [EXTRACTED]
@@ -767,9 +772,9 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[report()]] - `contains` [EXTRACTED]
 - [[stand()]] - `contains` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

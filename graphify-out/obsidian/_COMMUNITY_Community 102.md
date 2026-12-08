@@ -26,7 +26,7 @@ Where its members come from:
 - [[expect_diagnostics()]] - code - tests/reader_test.cpp
 - [[expected_files()]] - code - tests/reader_test.cpp
 - [[file_label()]] - code - tests/reader_test.cpp
-- [[group_2]] - code - tests/reader_test.cpp
+- [[group_3]] - code - tests/reader_test.cpp
 - [[instances]] - code - tests/reader_test.cpp
 - [[name_3]] - code - tests/reader_test.cpp
 - [[occurrences]] - code - tests/reader_test.cpp
@@ -42,19 +42,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 138]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 125]]
+- 8 edges to [[_COMMUNITY_Community 173]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 138]]
 - 3 edges to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 237]]
 - 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 16, connects to 5 communities
+- [[XFile]] - degree 16, connects to 6 communities
 - [[expect_diagnostics()]] - degree 6, connects to 4 communities
+- [[TEST_P()]] - degree 9, connects to 3 communities
 - [[expect_accounting()]] - degree 4, connects to 3 communities
-- [[TEST_P()]] - degree 9, connects to 2 communities
 - [[expected_files()]] - degree 5, connects to 2 communities

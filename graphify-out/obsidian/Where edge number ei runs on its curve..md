@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Expected Geometry Data"
+community: "Community 288"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_288
 ---
 
 # Where edge number ei runs on its curve.
@@ -28,4 +28,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[dot-range_of()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/rationale #graphify/EXTRACTED #community/Community_288

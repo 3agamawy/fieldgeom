@@ -38,7 +38,7 @@ std::uint32_t Reader::component_for_group(std::uint32_t g) {
 ## Connections
 - [[dot-component_for_product()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_13]] - `references` [EXTRACTED]

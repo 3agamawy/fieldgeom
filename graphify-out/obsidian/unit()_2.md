@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 268"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_268
 ---
 
 # unit()
@@ -27,7 +27,7 @@ Vec3 unit(const Vec3& v) {
 ## Connections
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[dot-normal_of()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -38,4 +38,4 @@ Vec3 unit(const Vec3& v) {
 - [[left_of()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_268

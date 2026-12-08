@@ -19,7 +19,7 @@ Where its members come from:
 - [[closed_1]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_5]] - code - tests/reader_test.cpp
+- [[faces_6]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
 - [[id_3]] - code - tests/reader_test.cpp
 - [[is_void]] - code - tests/reader_test.cpp
@@ -27,7 +27,7 @@ Where its members come from:
 - [[misoriented]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
 - [[open_loops]] - code - tests/reader_test.cpp
-- [[v_1]] - code - tests/reader_test.cpp
+- [[v_2]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 237]]
-- 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 172]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
-- [[XShell]] - degree 18, connects to 4 communities
+- [[XShell]] - degree 18, connects to 5 communities
 - [[f]] - degree 2, connects to 1 community

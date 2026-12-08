@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 133"
+community: "Community 47"
 location: "L210"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # Building on Windows with tools/build.ps1
@@ -27,4 +27,4 @@ Open in VS Code: [README.md:260](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_47

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 9"
+community: "Community 91"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_91
 ---
 
 # placed()
@@ -49,9 +49,9 @@ inline Placed placed(const View& view, const Frame3& at, const Box3& box) {
 - [[Placed_2]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[placed()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_91

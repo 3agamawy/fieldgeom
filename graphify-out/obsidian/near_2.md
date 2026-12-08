@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
 community: "Community 120"
-location: "L126"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:126)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:121)
 
 ```cpp
   Anchors<float> near;
@@ -22,6 +22,6 @@ in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:126](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[VoteSum]] - `defines` [EXTRACTED]
+- [[CellSum]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

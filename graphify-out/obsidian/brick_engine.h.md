@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 40"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # brick_engine.h
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 86 lines
+File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 102 lines
 
 Recent commits:
 
+- 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
@@ -33,7 +35,7 @@ Opening comment:
 // use it, and without the toolkit it still builds: create() then returns null and says why.
 ```
 
-> [!abstract]- Full source (86 lines)
+> [!abstract]- Full source (102 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -53,6 +55,7 @@ Opening comment:
 > #include "fieldgeom/brep/bricks.h"
 > #include "fieldgeom/core/ivec.h"
 > #include "fieldgeom/core/vec.h"
+> #include "fieldgeom/prim/formula.h"
 >
 > namespace fg::gpu {
 >
@@ -87,6 +90,8 @@ Opening comment:
 >   // Score::solid are then numbers of places.
 >   static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
 >                                            std::span<const Place> places, std::string& why);
+>   // No solids: for designs alone.
+>   static std::unique_ptr<BrickEngine> empty(std::string& why, int device = 0);
 >   virtual ~BrickEngine() = default;
 >   virtual std::string device() const = 0;
 >   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
@@ -97,6 +102,18 @@ Opening comment:
 >                      std::span<const brep::brick::Pose> poses, float tolerance,
 >                      const TakePoses& take, std::span<brep::brick::Score> runs,
 >                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
+>   // Copies poses to the card, where they stay: while score() is given the same span it does not
+>   // copy them again. Poses that were changed have to be kept again.
+>   virtual bool keep(std::span<const brep::brick::Pose> poses, std::string& why) = 0;
+>   // Designs by their formulas, in place of those before. They are only copied, so thousands of
+>   // versions take milliseconds. From then on score() holds every pose against its Pose::design too,
+>   // beside the solids, which stay as they are.
+>   virtual bool designs(std::span<const prim::formula::View> designs, std::string& why) = 0;
+>   virtual std::size_t designs() const = 0;
+>   // As prim::formula::evaluate, for one of the designs.
+>   virtual bool evaluate(std::uint32_t design, std::span<const Vec3> points,
+>                         std::span<prim::formula::Answer> out, BrickTimes& times,
+>                         std::string& why) = 0;
 >   // The bricks, back from the card. Bricks::set is left alone. Not for joined solids.
 >   virtual bool copy(brep::Bricks& out, std::string& why) = 0;
 > };
@@ -111,6 +128,7 @@ Opening comment:
 > // Scores all poses on all engines at once: one for each card, each with the bricks of the same
 > // solid or solids. A card that is done takes the next poses, so a faster one does more. The scores
 > // do not depend on how many there are. `solids` are the solids themselves, for what is left over.
+> // Every engine must hold the same designs, or none.
 > bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
 >            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
 >            float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,
@@ -130,21 +148,26 @@ Opening comment:
 - [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]
 - [[TakePoses]] - `contains` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
+- [[design_speed.cpp]] - `imports` [EXTRACTED]
+- [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
+- [[primformula.h]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
-- [[span_26]] - `imports` [EXTRACTED]
+- [[span_28]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

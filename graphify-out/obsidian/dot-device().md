@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 162"
-location: "L54"
+community: "Community 69"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_69
 ---
 
 # .device()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::device` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:54)
+`fg::gpu::BrickEngine::device` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:57)
 
 ```cpp
   virtual std::string device() const = 0;
@@ -25,4 +25,4 @@ tags:
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[run()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_69

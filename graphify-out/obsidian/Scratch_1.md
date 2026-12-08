@@ -44,7 +44,7 @@ struct Scratch {
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[hits]] - `defines` [EXTRACTED]
 - [[met]] - `defines` [EXTRACTED]
-- [[near_3]] - `defines` [EXTRACTED]
+- [[near_4]] - `defines` [EXTRACTED]
 - [[near_stamp]] - `defines` [EXTRACTED]
 - [[ray]] - `defines` [EXTRACTED]
 - [[scratch_for()]] - `references` [EXTRACTED]
@@ -52,8 +52,8 @@ struct Scratch {
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 - [[uses_2]] - `defines` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 26"
+community: "Community 16"
 location: "L1193"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_16
 ---
 
 # Bao, Shen, Wang 2025: Point Containment Queries on Trimmed Surfaces
@@ -53,4 +53,4 @@ Groups it belongs to:
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 - [[Why small errors in the in-trim test are harmless delta is added to the error bound]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_26
+#graphify/paper #graphify/EXTRACTED #community/Community_16

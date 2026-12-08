@@ -1,0 +1,41 @@
+---
+source_file: "src/compile/formula.cpp"
+type: "code"
+community: "Community 25"
+location: "L94"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_25
+---
+
+# Plate
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[formula.cpp]] · [src/compile/formula.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:94)
+
+```cpp
+  struct Plate {
+    Shape shape;
+    std::vector<Formula::From> faces;
+  };
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-crossed()]] - `references` [EXTRACTED]
+- [[dot-deepen()]] - `references` [EXTRACTED]
+- [[dot-find()_6]] - `references` [EXTRACTED]
+- [[dot-rounded()]] - `references` [EXTRACTED]
+- [[dot-slot()]] - `references` [EXTRACTED]
+- [[dot-use()_3]] - `references` [EXTRACTED]
+- [[From]] - `references` [EXTRACTED]
+- [[Plates]] - `contains` [EXTRACTED]
+- [[Shape_1]] - `references` [EXTRACTED]
+- [[faces_10]] - `defines` [EXTRACTED]
+- [[shape_19]] - `defines` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -103,13 +103,13 @@ class Checker {
 
 ## Connections
 - [[dot-Checker()]] - `method` [EXTRACTED]
-- [[dot-face()_1]] - `method` [EXTRACTED]
+- [[dot-face()_2]] - `method` [EXTRACTED]
 - [[dot-of()_1]] - `method` [EXTRACTED]
 - [[dot-sampled_leaf()]] - `method` [EXTRACTED]
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[LeafTally]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_10]] - `references` [EXTRACTED]
+- [[Shape_16]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[leaves_]] - `defines` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
@@ -117,7 +117,7 @@ class Checker {
 - [[program__2]] - `defines` [EXTRACTED]
 - [[tallies_]] - `defines` [EXTRACTED]
 - [[uint32_t_28]] - `references` [EXTRACTED]
-- [[uint64_t_17]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

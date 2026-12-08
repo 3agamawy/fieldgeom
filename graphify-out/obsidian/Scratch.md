@@ -28,13 +28,13 @@ struct Scratch {
 
 ## Connections
 - [[LeafSample]] - `references` [EXTRACTED]
-- [[Slot_1]] - `references` [EXTRACTED]
+- [[Slot_2]] - `references` [EXTRACTED]
 - [[at_point]] - `defines` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[over_box]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[samples_6]] - `defines` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

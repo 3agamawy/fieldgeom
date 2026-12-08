@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 131"
-location: "L167"
+community: "Community 69"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_69
 ---
 
 # .empty()
@@ -14,23 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::empty` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:167)
+`fg::gpu::BrickEngine::empty` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:55)
 
-```text
-  void empty() {
-    for (const auto& [bytes, p] : kept_) {
-      cudaFree(p);
-    }
-    kept_.clear();
-  }
+```cpp
+  // No solids: for designs alone.
+  static std::unique_ptr<BrickEngine> empty(std::string& why, int device = 0);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-make()]] - `calls` [INFERRED]
-- [[dot-ok()_1]] - `calls` [EXTRACTED]
-- [[dot-take()_4]] - `calls` [EXTRACTED]
-- [[dot-~OnCard()]] - `calls` [EXTRACTED]
-- [[OnCard]] - `method` [EXTRACTED]
+- [[BrickEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_69

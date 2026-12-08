@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/api/scene.h"
+type: "code"
+community: "Community 44"
+location: "L62"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_44
+---
+
+# tried_
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[scene.h]] · [include/fieldgeom/api/scene.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:62)
+
+```cpp
+  mutable bool tried_ = false;
+```
+<!-- context:end -->
+
+## Connections
+- [[DesignFaces]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_44

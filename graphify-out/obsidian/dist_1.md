@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 198"
-location: "L291"
+community: "Community 195"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/Community_195
 ---
 
 # dist
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:291](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:291)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:188](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:188)
 
 ```cpp
   R dist;
@@ -22,6 +22,6 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:291](vscode://file
 <!-- context:end -->
 
 ## Connections
-- [[NearT]] - `defines` [EXTRACTED]
+- [[FootT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/Community_195

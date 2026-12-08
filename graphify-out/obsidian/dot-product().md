@@ -38,6 +38,6 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:143](vsco
 - [[dot-product()]] - `calls` [EXTRACTED]
 - [[dot-sum()]] - `calls` [EXTRACTED]
 - [[dot-take()_1]] - `calls` [EXTRACTED]
-- [[Formula]] - `method` [EXTRACTED]
+- [[Formula_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_136

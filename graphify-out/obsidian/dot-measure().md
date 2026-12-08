@@ -32,6 +32,6 @@ tags:
 - [[Anchors]] - `references` [EXTRACTED]
 - [[Corners]] - `method` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

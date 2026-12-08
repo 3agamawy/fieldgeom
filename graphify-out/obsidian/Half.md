@@ -26,13 +26,13 @@ struct Half {
 
 ## Connections
 - [[dot-from()]] - `references` [EXTRACTED]
-- [[dot-join()_1]] - `references` [EXTRACTED]
+- [[dot-join()_2]] - `references` [EXTRACTED]
 - [[dot-leaving()]] - `references` [EXTRACTED]
 - [[dot-to()]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[edge_3]] - `defines` [EXTRACTED]
-- [[side_5]] - `defines` [EXTRACTED]
+- [[side_4]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

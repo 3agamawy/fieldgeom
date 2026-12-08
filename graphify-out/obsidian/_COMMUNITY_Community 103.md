@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 21
 ---
 
 # Community 103
 
-**Members:** 35 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add_leaf()]] - code - src/mesh/elements.h
 - [[dot-blob()]] - code - src/mesh/elements.h
 - [[dot-same_skin()]] - code - src/mesh/elements.h
-- [[dot-see()]] - code - src/mesh/elements.h
 - [[dot-size()_4]] - code - src/mesh/elements.h
-- [[Arc_1]] - code - src/mesh/elements.h
-- [[Blob]] - code - src/mesh/elements.h
-- [[BoxPart]] - code - src/mesh/elements.h
 - [[Element]] - code - src/mesh/elements.h
 - [[Elements]] - code - src/mesh/elements.h
-- [[ElementsElements()]] - code - src/mesh/elements.cpp
-- [[Kind_3]] - code - src/mesh/elements.h
 - [[Place_2]] - code - src/mesh/elements.h
-- [[Plane_1]] - code - src/mesh/elements.h
-- [[Seen_2]] - code
-- [[Segment]] - code - src/mesh/elements.h
-- [[at()]] - code - src/mesh/elements.cpp
 - [[c]] - code - src/mesh/elements.h
-- [[elements.cpp]] - code - src/mesh/elements.cpp
 - [[flipped]] - code - src/mesh/elements.h
 - [[leaf_1]] - code - src/mesh/elements.h
 - [[level_2]] - code - src/mesh/elements.h
@@ -45,9 +33,7 @@ Where its members come from:
 - [[size_t_2]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t_1]] - code
-- [[uint32_t_2]] - code
-- [[unit()]] - code - src/mesh/elements.cpp
-- [[v]] - code - src/mesh/elements.h
+- [[v_1]] - code - src/mesh/elements.h
 - [[vector_3]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -58,20 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 277]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[Elements]] - degree 13, connects to 3 communities
-- [[elements.cpp]] - degree 10, connects to 3 communities
-- [[dot-see()]] - degree 9, connects to 2 communities
-- [[dot-add_leaf()]] - degree 7, connects to 2 communities
-- [[ElementsElements()]] - degree 4, connects to 2 communities
+- [[Elements]] - degree 13, connects to 5 communities
+- [[Element]] - degree 8, connects to 2 communities
+- [[Place_2]] - degree 9, connects to 1 community

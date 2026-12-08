@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[DESIGNS|docs/reports/DESIGNS.md]] › Parts designed here: exact distances, on the GPU
+> [!quote] [[DESIGNS_1|docs/reports/DESIGNS.md]] › Parts designed here: exact distances, on the GPU
 > **How a design is answered**
 >
 > - On the processor the formula answers where it is certain of its distance, and the table answers

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 198"
-location: "L293"
+community: "Community 94"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_198
+  - community/Community_94
 ---
 
 # on
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:293](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:293)
+in [[curves.h]] · [src/boundary/curves.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:58)
 
 ```cpp
-  bool on;  // it may speak: the nearest point is between the ends, or another link goes on there
+  std::vector<std::uint32_t> on;  // the surfaces that hold the curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearT]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_198
+#graphify/code #graphify/EXTRACTED #community/Community_94

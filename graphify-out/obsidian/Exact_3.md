@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 190"
-location: "L65"
+community: "Community 159"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_159
 ---
 
 # Exact
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:65)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:52)
 
 ```cpp
-// None: report what min and max give by themselves. Witness: also try the witness check
-// (section 6.2), which turns many bounds into certified distances. Exact is reserved: until the
-// search behind it exists it behaves like Witness.
-enum class Certify : std::uint8_t { None, Witness, Exact };
+  Formula,  // the formula alone
+  Exact,    // the formula, and its faces for what that is not certain of
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Certify]] - `case_of` [EXTRACTED]
+- [[Way]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_159

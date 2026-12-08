@@ -104,7 +104,7 @@ std::uint32_t Reader::spline(Inst c) {
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-follow_item()]] - `calls` [EXTRACTED]
-- [[dot-get()_2]] - `calls` [EXTRACTED]
+- [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-number()_1]] - `calls` [EXTRACTED]

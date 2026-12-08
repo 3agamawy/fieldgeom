@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 175
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_11]] - code
-- [[Model_6]] - code
-- [[edge_text()]] - code - src/brep/fingerprint_text.cpp
-- [[equation_text()]] - code - src/brep/fingerprint_text.cpp
-- [[fine()]] - code - src/brep/fingerprint_text.cpp
-- [[fingerprint_text.cpp]] - code - src/brep/fingerprint_text.cpp
-- [[mm()]] - code - src/brep/fingerprint_text.cpp
-- [[number()_2]] - code - src/brep/fingerprint_text.cpp
-- [[place()_1]] - code - src/brep/fingerprint_text.cpp
-- [[plain()_1]] - code - src/brep/fingerprint_text.cpp
-- [[read_edge()]] - code - src/brep/fingerprint_text.cpp
-- [[read_equation()]] - code - src/brep/fingerprint_text.cpp
-- [[read_face()]] - code - src/brep/fingerprint_text.cpp
-- [[read_spline()]] - code - src/brep/fingerprint_text.cpp
-- [[string_31]] - code
-- [[surface_text()]] - code - src/brep/fingerprint_text.cpp
-- [[way()]] - code - src/brep/fingerprint_text.cpp
+- [[Engine_3]] - code
+- [[Loaded_1]] - code - tests/cli_test.cpp
+- [[Scene_12]] - code
+- [[data()_1]] - code - tests/cli_test.cpp
+- [[engine_4]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
+- [[load_path()]] - code - tests/cli_test.cpp
+- [[path_7]] - code
+- [[read_file()_2]] - code - tests/cli_test.cpp
+- [[scene_13]] - code - tests/cli_test.cpp
+- [[shape()]] - code - tests/cli_test.cpp
+- [[shared_ptr_15]] - code
+- [[string_24]] - code
+- [[unique_ptr_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 173]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 252]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[fingerprint_text.cpp]] - degree 22, connects to 6 communities
-- [[read_spline()]] - degree 6, connects to 3 communities
-- [[edge_text()]] - degree 10, connects to 2 communities
-- [[equation_text()]] - degree 8, connects to 2 communities
-- [[read_equation()]] - degree 7, connects to 2 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[load()]] - degree 6, connects to 2 communities
+- [[load_path()]] - degree 6, connects to 2 communities
+- [[data()_1]] - degree 4, connects to 2 communities
+- [[fresh_folder()]] - degree 4, connects to 2 communities

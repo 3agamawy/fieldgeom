@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 638 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 756 lines
 
 Recent commits:
 
+- 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
@@ -32,7 +34,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (638 lines)
+> [!abstract]- Full source (756 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -60,6 +62,7 @@ Opening comment:
 > using brep::brick::Pose;
 > using brep::brick::Score;
 > using brep::brick::View;
+> using Formula = prim::formula::View;
 > using Clock = std::chrono::steady_clock;
 >
 > inline double since(Clock::time_point from) {
@@ -223,12 +226,13 @@ Opening comment:
 >   std::string why_;
 > };
 >
-> // The solids of a kernel. One that is where it was read comes with the call, which is quicker
+> // The solids of a kernel, and the designs or null. One that is where it was read comes with the call, which is quicker
 > // than reading it from a list, and all the code for places falls away.
 > struct Solids {
 >   View alone;
 >   const Placed* list;
 >   unsigned count;
+>   const Formula* designs;
 > };
 > __device__ inline Placed only(const Solids& solids) {
 >   Placed one{};
@@ -269,6 +273,16 @@ Opening comment:
 >   }
 > }
 >
+> __global__ void ask_design(const Formula* designs, unsigned design, const double* points,
+>                            prim::formula::Answer* out, unsigned count) {
+>   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+>   if (i < count) {
+>     const Formula view = designs[design];
+>     const double* p = points + 3 * i;
+>     out[i] = evaluate(view, prim::formula::point(view, p[0], p[1], p[2]));
+>   }
+> }
+>
 > // The scores of all runs while they are being worked out.
 > struct Board {
 >   unsigned long long* best;  // key() of the nearest pose of each run
@@ -296,7 +310,8 @@ Opening comment:
 >   return (static_cast<unsigned long long>(ordered(s.clearance)) << 32) | s.pose;
 > }
 >
-> template <bool kAlone, bool kAgain>
+> // kDesigns: there are designs. Without them all their code falls away.
+> template <bool kAlone, bool kAgain, bool kDesigns>
 > __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
 >                             const Pose* poses, Again again, unsigned from, unsigned n,
 >                             unsigned first, float tolerance, Board board, Score* said) {
@@ -309,9 +324,11 @@ Opening comment:
 >   brep::brick::PoseScore o;
 >   if constexpr (kAlone) {
 >     const Placed one = only(solids);
->     o = brep::brick::score_pose<kAgain>(&one, 1, body, balls, reach, poses[i]);
+>     o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, poses[i]);
 >   } else {
->     o = brep::brick::score_pose<kAgain>(solids.list, solids.count, body, balls, reach, poses[i]);
+>     o = brep::brick::score_pose<kAgain>(solids.list, solids.count,
+>                                         kDesigns ? solids.designs : nullptr, body, balls, reach,
+>                                         poses[i]);
 >   }
 >   if (!kAgain && is_open(o)) {
 >     again.add(i);
@@ -365,11 +382,15 @@ Opening comment:
 >         answers_(run_),
 >         body_(run_),
 >         poses_(run_),
+>         kept_poses_(run_),
 >         said_(run_),
 >         nearest_(run_),
 >         best_(run_),
 >         counts_(run_),
->         open_(run_) {
+>         open_(run_),
+>         steps_(run_),
+>         designs_(run_),
+>         said_design_(run_) {
 >     use();
 >   }
 >   ~Engine() override { use(); }
@@ -423,6 +444,66 @@ Opening comment:
 >     return ready(all);
 >   }
 >   int card() const { return device_; }
+>   // For designs alone.
+>   bool no_solids() { return ready(std::vector<Placed>{}); }
+>
+>   bool designs(std::span<const Formula> designs, std::string& why) override {
+>     use();
+>     std::vector<prim::formula::Step> steps;
+>     std::vector<std::size_t> at;
+>     for (const Formula& d : designs) {
+>       at.push_back(steps.size());
+>       steps.insert(steps.end(), d.steps, d.steps + d.count);
+>     }
+>     const prim::formula::Step* all_steps = run_.put(steps_, steps);
+>     std::vector<Formula> views(designs.begin(), designs.end());
+>     for (std::size_t i = 0; i < views.size(); ++i) {
+>       views[i].steps = all_steps + at[i];
+>     }
+>     run_.put(designs_, views);
+>     design_count_ = run_.ok() ? views.size() : 0;
+>     most_steps_ = 0;
+>     for (const Formula& v : views) {
+>       most_steps_ = std::max<std::size_t>(most_steps_, v.count);
+>     }
+>     why = run_.why();
+>     return run_.ok();
+>   }
+>   std::size_t designs() const override { return design_count_; }
+>
+>   bool evaluate(std::uint32_t design, std::span<const Vec3> points,
+>                 std::span<prim::formula::Answer> out, BrickTimes& times, std::string& why) override {
+>     use();
+>     times = {};
+>     if (design >= design_count_) {
+>       why = "there is no such design";
+>       return false;
+>     }
+>     const Clock::time_point start = Clock::now();
+>     const std::size_t n = std::min(points.size(), out.size());
+>     const std::size_t most = kBatch / (1 + most_steps_ / 32);
+>     points_.resize(std::min(most, n));
+>     said_design_.resize(std::min(most, n));
+>     for (std::size_t at = 0; at < n && run_.ok(); at += most) {
+>       const std::size_t count = std::min(most, n - at);
+>       run_.check(cudaMemcpy(points_.data(), points.data() + at, count * sizeof(Vec3),
+>                             cudaMemcpyHostToDevice));
+>       const Clock::time_point kernel = Clock::now();
+>       if (run_.ok()) {
+>         ask_design<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
+>             designs_.data(), design, reinterpret_cast<const double*>(points_.data()),
+>             said_design_.data(), static_cast<unsigned>(count));
+>         run_.check(cudaGetLastError());
+>         run_.check(cudaDeviceSynchronize());
+>       }
+>       times.kernel += since(kernel);
+>       run_.check(cudaMemcpy(out.data() + at, said_design_.data(),
+>                             count * sizeof(prim::formula::Answer), cudaMemcpyDeviceToHost));
+>     }
+>     times.total = since(start);
+>     why = run_.why();
+>     return run_.ok();
+>   }
 >
 >   std::string device() const override { return name_; }
 >   const std::string& why() const { return run_.why(); }
@@ -474,6 +555,17 @@ Opening comment:
 >     return run_.ok();
 >   }
 >
+>   bool keep(std::span<const Pose> poses, std::string& why) override {
+>     use();
+>     kept_ = {};
+>     run_.put(kept_poses_, std::vector<Pose>(poses.begin(), poses.end()));
+>     why = run_.why();
+>     if (run_.ok()) {
+>       kept_ = poses;
+>     }
+>     return run_.ok();
+>   }
+>
 >   bool score(std::span<const Ball> body, std::span<const Pose> poses, float tolerance,
 >              const TakePoses& take, std::span<Score> runs, std::vector<Open>& open,
 >              std::string& why) override {
@@ -481,8 +573,10 @@ Opening comment:
 >     const std::size_t n = runs.size();
 >     const auto balls = static_cast<unsigned>(body.size());
 >     // Short enough for Windows, which stops a card that is busy for two seconds.
+>     const bool with = design_count_ != 0;
+>     const std::size_t work = 1 + places_ / 4 + (with ? most_steps_ / 16 : 0);
 >     const std::size_t most =
->         std::clamp<std::size_t>((std::size_t{1} << 23) / balls / (1 + places_ / 4), 256, 1U << 18);
+>         std::clamp<std::size_t>((std::size_t{1} << 23) / balls / work, 256, 1U << 18);
 >     const float reach = brep::brick::reach_of(body);
 >     run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
 >     run_.put(nearest_, std::vector<Score>(n));
@@ -490,6 +584,8 @@ Opening comment:
 >     std::vector<unsigned> counts(3 * n + 1, 0U);
 >     std::fill_n(counts.begin(), n, ordered(brep::brick::kFar));
 >     run_.put(counts_, counts);
+>     const bool here =
+>         !poses.empty() && kept_.data() == poses.data() && kept_.size() == poses.size();
 >     poses_.resize(most);
 >     said_.resize(most);
 >     open_.resize(kOpenRoom);
@@ -500,25 +596,32 @@ Opening comment:
 >     while (run_.ok() && take(first, count)) {
 >       for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
 >         const auto some = static_cast<unsigned>(std::min(most, end - first));
->         run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
->                               cudaMemcpyHostToDevice));
+>         const Pose* const at = here ? kept_poses_.data() + first : poses_.data();
+>         if (!here) {
+>           run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
+>                                 cudaMemcpyHostToDevice));
+>         }
 >         if (!run_.ok()) {
 >           break;
 >         }
 >         const Again again = none_again(some);
->         const auto quick = alone_ ? score_poses<true, false> : score_poses<false, false>;
->         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, poses_.data(),
+>         const auto quick = with     ? score_poses<false, false, true>
+>                            : alone_ ? score_poses<true, false, false>
+>                                     : score_poses<false, false, false>;
+>         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, at,
 >                                              again, 0U, some, static_cast<unsigned>(first),
 >                                              tolerance, board, said_.data());
 >         run_.check(cudaGetLastError());
->         const auto fine = alone_ ? score_poses<true, true> : score_poses<false, true>;
+>         const auto fine = with     ? score_poses<false, true, true>
+>                           : alone_ ? score_poses<true, true, false>
+>                                    : score_poses<false, true, false>;
 >         in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
 >           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach,
->                                                  poses_.data(), again, from, n_again,
+>                                                  at, again, from, n_again,
 >                                                  static_cast<unsigned>(first), tolerance, board,
 >                                                  said_.data());
 >         });
->         keep_nearest<<<(some + 127U) / 128U, 128>>>(poses_.data(), some, board, said_.data());
+>         keep_nearest<<<(some + 127U) / 128U, 128>>>(at, some, board, said_.data());
 >         run_.check(cudaGetLastError());
 >         run_.check(cudaDeviceSynchronize());
 >       }
@@ -575,7 +678,7 @@ Opening comment:
 >                                      fine_of(t, parts, run_.put(face_at_, t.face_at))});
 >   }
 >
->   Solids solids() const { return {view_, placed_.data(), places_}; }
+>   Solids solids() const { return {view_, placed_.data(), places_, designs_.data()}; }
 >
 >   bool ready() {
 >     alone_ = true;
@@ -610,11 +713,18 @@ Opening comment:
 >   OnCard::Array<Answer> answers_;
 >   OnCard::Array<Ball> body_;
 >   OnCard::Array<Pose> poses_;
+>   OnCard::Array<Pose> kept_poses_;
+>   std::span<const Pose> kept_;  // where they came from. Never read
 >   OnCard::Array<Score> said_;
 >   OnCard::Array<Score> nearest_;
 >   OnCard::Array<unsigned long long> best_;
 >   OnCard::Array<unsigned> counts_;
 >   OnCard::Array<Open> open_;
+>   OnCard::Array<prim::formula::Step> steps_;
+>   OnCard::Array<Formula> designs_;
+>   OnCard::Array<prim::formula::Answer> said_design_;
+>   std::size_t design_count_ = 0;
+>   std::size_t most_steps_ = 0;  // of any design
 > };
 >
 > int devices() {
@@ -653,6 +763,16 @@ Opening comment:
 >   return good ? std::move(engine) : nullptr;
 > }
 >
+> std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int device) {
+>   if (!card_there(device, why)) {
+>     return nullptr;
+>   }
+>   auto engine = std::make_unique<Engine>(device);
+>   const bool good = engine->no_solids();
+>   why = engine->why();
+>   return good ? std::move(engine) : nullptr;
+> }
+>
 > std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<BrickEngine>> solids,
 >                                                std::span<const Place> places, std::string& why) {
 >   if (solids.empty() || solids[0] == nullptr) {
@@ -679,14 +799,17 @@ Opening comment:
 - [[Again]] - `contains` [EXTRACTED]
 - [[Board]] - `contains` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `contains` [EXTRACTED]
-- [[BrickEnginecreate()]] - `contains` [EXTRACTED]
+- [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
+- [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
 - [[Clock]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
+- [[Formula_2]] - `contains` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[Solids]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[ask()]] - `contains` [EXTRACTED]
+- [[ask_design()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
@@ -703,9 +826,9 @@ Opening comment:
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
 - [[step()]] - `contains` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()]] - `contains` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

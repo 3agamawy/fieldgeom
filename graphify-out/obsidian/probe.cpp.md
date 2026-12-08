@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 82"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_26
 ---
 
 # probe.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 334 lines
+File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 339 lines
 
 Recent commits:
 
+- 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
 
-> [!abstract]- Full source (334 lines)
+> [!abstract]- Full source (339 lines)
 > ```cpp
 > #include "probe.h"
 >
@@ -309,7 +310,7 @@ Recent commits:
 >   if (scene == nullptr) return 1;
 >   // What the field cannot answer, said once, before the answers.
 >   for (const Diagnostic& d : scene->diagnostics.items()) {
->     if (d.severity != Severity::Info || d.code == "scene.no_faces") {
+>     if (d.severity != Severity::Info) {
 >       err += std::string("fg probe: ") + to_string(d.severity) + " " + d.code + ": " + d.message +
 >              (d.effect.empty() ? "" : " (" + d.effect + ")") + "\n";
 >     }
@@ -338,6 +339,11 @@ Recent commits:
 >   // The nearest surface point is given for a single point only: it costs a second evaluation.
 >   std::optional<query::Closest> closest;
 >   if (!from_file) closest = query::closest_point(*scene->field(), points[0]);
+>   Diagnostics none;
+>   scene->no_faces(none);
+>   for (const Diagnostic& d : none.items()) {
+>     err += "fg probe: info " + d.code + ": " + d.message + " (" + d.effect + ")" + "\n";
+>   }
 >
 >   if (json) {
 >     JsonWriter w;
@@ -366,7 +372,7 @@ Recent commits:
 
 ## Connections
 - [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `rationale_for` [INFERRED]
-- [[Model_22]] - `imports` [EXTRACTED]
+- [[Model_11]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -392,4 +398,4 @@ Recent commits:
 - [[write_json()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_26

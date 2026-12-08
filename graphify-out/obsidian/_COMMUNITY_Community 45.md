@@ -23,9 +23,9 @@ Where its members come from:
 - [[Featuresfind()]] - code - src/graph/feature.cpp
 - [[Owner]] - code - include/fieldgeom/graph/feature.h
 - [[Relation]] - code - include/fieldgeom/graph/feature.h
-- [[face_21]] - code - include/fieldgeom/feature/check.h
-- [[face_22]] - code - include/fieldgeom/graph/feature.h
-- [[faces_9]] - code - include/fieldgeom/graph/feature.h
+- [[face_24]] - code - include/fieldgeom/feature/check.h
+- [[face_25]] - code - include/fieldgeom/graph/feature.h
+- [[faces_12]] - code - include/fieldgeom/graph/feature.h
 - [[feature_2]] - code - include/fieldgeom/graph/feature.h
 - [[feature_3]] - code - include/fieldgeom/graph/feature.h
 - [[id_13]] - code - include/fieldgeom/graph/feature.h
@@ -33,7 +33,7 @@ Where its members come from:
 - [[kind_21]] - code - include/fieldgeom/graph/feature.h
 - [[kind_22]] - code - include/fieldgeom/graph/feature.h
 - [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_28]] - code - include/fieldgeom/graph/feature.h
+- [[name_27]] - code - include/fieldgeom/graph/feature.h
 - [[node_13]] - code - include/fieldgeom/graph/feature.h
 - [[note_3]] - code - include/fieldgeom/graph/feature.h
 - [[number_1]] - code - include/fieldgeom/graph/feature.h
@@ -45,11 +45,11 @@ Where its members come from:
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
-- [[string_62]] - code
+- [[string_64]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
-- [[to_2]] - code - include/fieldgeom/graph/feature.h
+- [[to_4]] - code - include/fieldgeom/graph/feature.h
 - [[uint32_t_40]] - code
-- [[v_5]] - code - include/fieldgeom/graph/feature.h
+- [[v_6]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 22"
-location: "L172"
+community: "Community 163"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_163
 ---
 
 # foot()
@@ -14,44 +14,107 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:172)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:259](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:259)
 
 ```cpp
-Foot foot(Shape s, const Params& k, const IVec3& p) {
-  switch (s) {
-    case Shape::Plane:
-      return plane_foot(k, p);
-    case Shape::Sphere:
-      return sphere_foot(k, p);
-    case Shape::Box:
-      return box_foot(k, p);
-    case Shape::Cylinder:
-      return cylinder_foot(k, p);
-    case Shape::Capsule:
-      return capsule_foot(k, p);
-    case Shape::Cone:
-      return cone_foot(k, p);
-    case Shape::Torus:
-      return torus_foot(k, p);
-  }
-  return {};
-}
+FG_HD Foot foot(const Step& l, V q) {
+  const float* k = l.k;
+  const float rho = length(q.x, q.y);
+  const float ux = rho > 0.0F ? q.x / rho : 1.0F;
+  const float uy = rho > 0.0F ? q.y / rho : 0.0F;
+  // In the half-plane through the axis: (r, z) of the foot and of its normal.
+  const auto around = [&](float r, float z, float nr, float nz, std::uint32_t face) {
+    return Foot{{r * ux, r * uy, z}, {nr * ux, nr * uy, nz}, face};
+  };
+  switch (l.shape) {
+    case 0: {
+      const float d = k[0] * q.x + k[1] * q.y + k[2] * q.z - k[3];
+      return {{q.x - d * k[0], q.y - d * k[1], q.z - d * k[2]}, {k[0], k[1], k[2]}, 0U};
+    }
+    case 1:
+    case 4: {
+      const float h = l.shape == 1U ? 0.0F : k[1];
+      const float zc = min_of(max_of(q.z, -h), h);
+      const float n = length({q.x, q.y, q.z - zc});
+      const V u = n > 0.0F ? V{q.x / n, q.y / n, (q.z - zc) / n} : V{1.0F, 0.0F, 0.0F};
+      const std::uint32_t face = l.shape == 1U ? 0U : (q.z < -h ? 1U : (q.z > h ? 2U : 0U));
+      return {{k[0] * u.x, k[0] * u.y, zc + k[0] * u.z}, u, face};
+    }
+    case 2: {
+      const float c[3] = {q.x, q.y, q.z};
+      float g[3];
+      float ex[3];
+      int axis = 0;
+      bool outside = false;
+      for (int i = 0; i < 3; ++i) {
+        const auto low = static_cast<std::uint32_t>(2 * i);
+        ex[i] = max_of(beyond(l, -c[i], k[i], low), beyond(l, c[i], k[i], low + 1U));
+        g[i] = within(l, c[i], k[i], low, low + 1U);
+        axis = !outside && ex[i] > (i == 0 ? -kFar : (ex[i] > 0.0F ? 0.0F : ex[axis])) ? i : axis;
+        outside = outside || ex[i] > 0.0F;
+      }
+      if (!outside) {
+        const auto low = static_cast<std::uint32_t>(2 * axis);
+        g[axis] = beyond(l, c[axis], k[axis], low + 1U) > beyond(l, -c[axis], k[axis], low)
+                      ? k[axis]
+                      : -k[axis];
+      }
+      float out[3];
+      for (int i = 0; i < 3; ++i) {
+        out[i] = i == axis || ex[i] > 0.0F ? (g[i] < 0.0F ? -1.0F : 1.0F) : 0.0F;
+      }
+      return {{g[0], g[1], g[2]},
+              {out[0], out[1], out[2]},
+              static_cast<std::uint32_t>(2 * axis) + (out[axis] > 0.0F ? 1U : 0U)};
+    }
+    case 3: {
+      const float dr = rho - k[0];
+      const float high = beyond(l, q.z, k[1], 2U);
+      const float dz = max_of(beyond(l, -q.z, k[1], 1U), high);
+      if (dr >= 0.0F || dr >= dz) {
+        const float z = within(l, q.z, k[1], 1U, 2U);
+        return around(k[0], z, 1.0F, dz > 0.0F ? (z < 0.0F ? -1.0F : 1.0F) : 0.0F, 0U);
+      }
+      const bool top = high == dz;
+      return around(rho, top ? k[1] : -k[1], 0.0F, top ? 1.0F : -1.0F, top ? 2U : 1U);
+    }
+    case 5: {
+      const float run = k[1] - k[0];
+      const float rise = 2.0F * k[2];
+      const float a = rho - k[0];
+      const float b = q.z + k[2];
+      const float slope = length(run, rise);
+      const float t = min_of(max_of((a * run + b * rise) / (run * run + rise * rise), 0.0F), 1.0F);
+      const float side = length(a - t * run, b - t * rise);
+      const float bottom = length(max_of(a, 0.0F), b);
+      const float top = length(max_of(rho - k[1], 0.0F), q.z - k[2]);
+      if (side <= bottom && side <= top) {
+        const float end = t <= 0.0F ? -1.0F : (t >= 1.0F ? 1.0F : 0.0F);
+        return around(k[0] + t * run, t * rise - k[2], rise / slope, end - run / slope, 0U);
+      }
+      return bottom <= top ? around(min_of(rho, k[0]), -k[2], 0.0F, -1.0F, 1U)
+                           : around(min_of(rho, k[1]), k[2], 0.0F, 1.0F, 2U);
+    }
+    case kTorus: {
+      const float w = rho - k[0];
 ```
+*… 53 more lines: [include/fieldgeom/prim/formula.h:259-391](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:259)*
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
-- [[Shape_11]] - `references` [EXTRACTED]
-- [[box_foot()]] - `calls` [EXTRACTED]
-- [[capsule_foot()]] - `calls` [EXTRACTED]
-- [[cone_foot()]] - `calls` [EXTRACTED]
-- [[cylinder_foot()]] - `calls` [EXTRACTED]
-- [[eval()]] - `calls` [EXTRACTED]
-- [[plane_foot()]] - `calls` [EXTRACTED]
-- [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[sphere_foot()]] - `calls` [EXTRACTED]
-- [[torus_foot()]] - `calls` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[V]] - `references` [EXTRACTED]
+- [[abs_of()]] - `calls` [EXTRACTED]
+- [[around_low_end()]] - `calls` [EXTRACTED]
+- [[beyond()]] - `calls` [EXTRACTED]
+- [[length()_1]] - `calls` [EXTRACTED]
+- [[max_of()]] - `calls` [EXTRACTED]
+- [[min_of()]] - `calls` [EXTRACTED]
+- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[outline()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
+- [[within()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_163

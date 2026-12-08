@@ -108,9 +108,9 @@ struct Star {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[corner_2]] - `defines` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[hole_1]] - `defines` [EXTRACTED]
+- [[hole]] - `defines` [EXTRACTED]
 - [[kHalf]] - `defines` [EXTRACTED]
 - [[kSides]] - `defines` [EXTRACTED]
-- [[vector_53]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_262

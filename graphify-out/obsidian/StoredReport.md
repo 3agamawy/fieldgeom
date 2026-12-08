@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 264"
+community: "Community 50"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_50
 ---
 
 # StoredReport
@@ -29,4 +29,4 @@ class StoredReport : public testing::TestWithParam<std::string> {};
 - [[TestWithParamstdstring]] - `inherits` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_50

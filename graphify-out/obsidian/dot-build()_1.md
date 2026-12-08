@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 202"
-location: "L47"
+community: "Community 69"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_69
 ---
 
 # .build()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::build` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:47)
+`fg::gpu::BrickEngine::build` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:48)
 
 ```cpp
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
@@ -26,4 +26,4 @@ tags:
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_69

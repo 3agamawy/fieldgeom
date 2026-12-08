@@ -40,7 +40,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[JsonReader]] - `references` [EXTRACTED]
 - [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_18]] - `references` [EXTRACTED]
+- [[Shape_22]] - `references` [EXTRACTED]
 - [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 66"
-location: "L37"
+community: "Community 34"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_34
 ---
 
 # tolerance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:37)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:116)
 
 ```cpp
-  double tolerance;
+  double tolerance = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plan]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_34

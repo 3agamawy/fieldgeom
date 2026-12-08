@@ -27,8 +27,11 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
   };
   const Clock::time_point start = Clock::now();
   report = {};
-  why =
-      engines.empty() ? "no graphics card was given" : brep::check_poses(body, poses, runs.size());
+  why = engines.empty() ? "no graphics card was given"
+                        : brep::check_poses(body, poses, runs.size(), engines[0]->designs());
+  for (const BrickEngine* e : engines) {
+    if (e->designs() != engines[0]->designs()) why = "the cards do not hold the same designs";
+  }
   if (!why.empty()) {
     return false;
   }
@@ -90,7 +93,7 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
 - [[merge()]] - `calls` [INFERRED]
 - [[score.cpp]] - `contains` [EXTRACTED]
 - [[span_21]] - `references` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
-- [[vector_57]] - `references` [EXTRACTED]
+- [[string_53]] - `references` [EXTRACTED]
+- [[vector_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

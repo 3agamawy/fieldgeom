@@ -27,7 +27,7 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:126](vsco
 
 ## Connections
 - [[dot-atom()]] - `calls` [EXTRACTED]
-- [[Formula]] - `method` [EXTRACTED]
+- [[Formula_1]] - `method` [EXTRACTED]
 - [[string_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_136

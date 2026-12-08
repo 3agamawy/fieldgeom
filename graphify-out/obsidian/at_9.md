@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 48"
-location: "L317"
+community: "Community 25"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_25
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:317)
+in [[formula.cpp]] · [src/compile/formula.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:24)
 
 ```cpp
-    Vec3 at;
+  double at[3] = {0.0, 0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[One]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_25

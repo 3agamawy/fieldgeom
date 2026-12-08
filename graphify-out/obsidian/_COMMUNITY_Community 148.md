@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 20
 ---
 
 # Community 148
 
-**Members:** 14 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_3]] - code
-- [[Scene_6]] - code
-- [[Surface_6]] - code
-- [[base64()]] - code - apps/fg/view_slices.cpp
-- [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
-- [[put()]] - code - apps/fg/view_slices.cpp
-- [[put_f32()]] - code - apps/fg/view_slices.cpp
-- [[put_f32_up()]] - code - apps/fg/view_slices.cpp
-- [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_6]] - code
-- [[string_17]] - code
-- [[vector_22]] - code
-- [[vector()_1]] - code - apps/fg/view_slices.cpp
-- [[view_slices_json()]] - code - apps/fg/view_slices.cpp
+- [[dot-batch()_1]] - code - src/api/formula_evaluator.h
+- [[dot-use()_1]] - code - src/api/formula_evaluator.h
+- [[Formula_3]] - code
+- [[FormulaEvaluator]] - code - src/api/formula_evaluator.h
+- [[Scene_8]] - code
+- [[card__1]] - code - src/api/formula_evaluator.h
+- [[exact_]] - code - src/api/formula_evaluator.h
+- [[faces__1]] - code - src/api/formula_evaluator.h
+- [[formula_]] - code - src/api/formula_evaluator.h
+- [[id_]] - code - src/api/formula_evaluator.h
+- [[mutex_1]] - code
+- [[mutex__2]] - code - src/api/formula_evaluator.h
+- [[reference_]] - code - src/api/formula_evaluator.h
+- [[scene__1]] - code - src/api/formula_evaluator.h
+- [[shared_ptr_9]] - code
+- [[size_t_9]] - code
+- [[threads__2]] - code - src/api/formula_evaluator.h
+- [[uint64_t_9]] - code
+- [[unique_ptr_4]] - code
+- [[waited_]] - code - src/api/formula_evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +43,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 212]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 217]]
 
 ## Top bridge nodes
-- [[view_slices_json()]] - degree 16, connects to 7 communities
-- [[evaluate_slices()]] - degree 8, connects to 4 communities
-- [[vector()_1]] - degree 4, connects to 3 communities
-- [[put()]] - degree 6, connects to 1 community
-- [[base64()]] - degree 4, connects to 1 community
+- [[FormulaEvaluator]] - degree 30, connects to 7 communities

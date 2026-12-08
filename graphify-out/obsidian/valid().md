@@ -23,7 +23,7 @@ bool valid(const Model& m, const CoEdge& ce) { return ce.edge < m.edges.size(); 
 
 ## Connections
 - [[CoEdge]] - `references` [EXTRACTED]
-- [[Model_3]] - `references` [EXTRACTED]
+- [[Model_4]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]

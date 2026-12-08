@@ -14,10 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-add()_7]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_8]] - code - tools/gen_step_fixtures.py
 - [[dot-close()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-context()]] - code - tools/gen_step_fixtures.py
 - [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
@@ -34,7 +34,7 @@ Where its members come from:
 - [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
 - [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
 - [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_2]] - code - tools/gen_step_fixtures.py
+- [[Shape_3]] - code - tools/gen_step_fixtures.py
 - [[Units_1]] - code - tools/gen_step_fixtures.py
 - [[Writer_1]] - code - tools/gen_step_fixtures.py
 - [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
@@ -68,7 +68,7 @@ SORT file.name ASC
 - 21 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
 - 20 edges to [[_COMMUNITY_Community 23]]
 - 8 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 270]]
 
 ## Top bridge nodes
 - [[write_parts()]] - degree 46, connects to 4 communities

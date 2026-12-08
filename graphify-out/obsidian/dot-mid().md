@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[dot-add_leaf()]] - `calls` [INFERRED]
-- [[dot-corners()]] - `calls` [INFERRED]
+- [[dot-corners()_1]] - `calls` [INFERRED]
 - [[dot-edge_entries()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]

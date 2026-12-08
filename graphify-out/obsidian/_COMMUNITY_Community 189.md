@@ -17,7 +17,7 @@ Where its members come from:
 - [[Named]] - code - apps/fg/probe.cpp
 - [[Node_8]] - code
 - [[Part_6]] - code
-- [[face_13]] - code - apps/fg/probe.cpp
+- [[face_12]] - code - apps/fg/probe.cpp
 - [[feature_1]] - code - apps/fg/probe.cpp
 - [[info_1]] - code - apps/fg/probe.cpp
 - [[node_7]] - code - apps/fg/probe.cpp
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[Named]] - degree 17, connects to 5 communities

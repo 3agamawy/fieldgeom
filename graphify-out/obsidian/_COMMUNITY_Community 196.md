@@ -14,20 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ADamagedTextDoesNoHarm]] - code
-- [[APartThatIsAThousandthLongerHasAnotherOne]] - code
-- [[APartThatIsNotAllThereSaysSo]] - code
-- [[DifferentPartsHaveDifferentOnes]] - code
-- [[EveryNumberOfThePartCounts]] - code
-- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
-- [[Model_9]] - code
-- [[TEST()_10]] - code - tests/fingerprint_test.cpp
-- [[TheEquationGivesTheDistancesOfTheEngine]] - code
-- [[code_of()]] - code - tests/fingerprint_test.cpp
-- [[mirrored()]] - code - tests/fingerprint_test.cpp
-- [[model_of()]] - code - tests/fingerprint_test.cpp
-- [[stretched()]] - code - tests/fingerprint_test.cpp
-- [[string_40]] - code
+- [[dot-__init__()]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()_3]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,20 +37,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 163]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 22, connects to 9 communities
-- [[model_of()]] - degree 6, connects to 2 communities
-- [[stretched()]] - degree 4, connects to 2 communities
-- [[code_of()]] - degree 4, connects to 1 community
-- [[mirrored()]] - degree 3, connects to 1 community
+- [[express_attrs.py]] - degree 14, connects to 3 communities

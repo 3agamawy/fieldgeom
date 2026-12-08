@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
 community: "Community 29"
-location: "L155"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:155)
+in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:161)
 
 ```cpp
 std::size_t settle(const FaceSet& set, std::span<const Ball> body, std::span<const Pose> poses,
@@ -28,18 +28,19 @@ std::size_t settle(const FaceSet& set, std::span<const Ball> body, std::span<con
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[FaceSet_10]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Stand]] - `references` [EXTRACTED]
-- [[ask()_1]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [INFERRED]
+- [[ask()_2]] - `calls` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[merge()]] - `calls` [INFERRED]
 - [[on_threads()]] - `calls` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
-- [[size_t_22]] - `references` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
 - [[span_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

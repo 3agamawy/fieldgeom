@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 131"
-location: "L531"
+community: "Community 124"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_124
 ---
 
 # .use()
@@ -14,21 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::use` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:531](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:531)
+`fg::api::GpuEvaluator::use` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:41)
 
-```text
-  // The card of this engine, for the thread that asks.
-  void use() { run_.check(cudaSetDevice(device_)); }
+```cpp
+  GpuUse use() const override;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Engine()]] - `calls` [EXTRACTED]
-- [[dot-check()]] - `calls` [INFERRED]
-- [[dot-copy()_2]] - `calls` [EXTRACTED]
-- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
-- [[dot-score()_1]] - `calls` [EXTRACTED]
-- [[dot-~Engine()]] - `calls` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
+- [[GpuEvaluator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_124

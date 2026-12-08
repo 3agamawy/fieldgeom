@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 10"
-location: "L61"
+community: "Community 124"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_124
 ---
 
 # .get()
@@ -14,15 +14,52 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Schema::get` · in [[schema.h]] · [src/step/schema.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:61)
+`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:84)
 
 ```cpp
-  static const Schema& get();
+  std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
+                                     unsigned threads, std::string& why);
+```
+
+Defined at [src/api/gpu_evaluator.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:191):
+
+```cpp
+std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
+                                              unsigned threads, std::string& why) {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  if (program_ != scene->program) {
+    kept_ = {};  // the room on the card first
+    bricks_ = std::make_shared<DesignBricks>(scene, threads);
+    program_ = scene->program;
+  }
+  const bool design = scene->faces != nullptr;
+  Kept& k = kept_[static_cast<std::size_t>(design ? way : Way::Faces)];
+  if (!k.tried) {
+    k.tried = true;
+    if (design && way != Way::Faces) {
+      k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? bricks_ : nullptr, threads,
+                                             card_, k.why);
+    }
+    if (k.evaluator == nullptr && (!design || way != Way::Formula)) {
+      k.evaluator = bricks_->get(k.why);
+    }
+  }
+  why = k.evaluator != nullptr ? "" : k.why;
+  return k.evaluator;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[AttrsAttrs()]] - `calls` [EXTRACTED]
-- [[Schema]] - `method` [EXTRACTED]
+- [[dot-Chosen()]] - `calls` [INFERRED]
+- [[dot-create()_1]] - `calls` [EXTRACTED]
+- [[dot-get()_1]] - `calls` [INFERRED]
+- [[CardEvaluator]] - `references` [EXTRACTED]
+- [[GpuKeeper]] - `method` [EXTRACTED]
+- [[Scene_5]] - `references` [EXTRACTED]
+- [[Way]] - `references` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_124

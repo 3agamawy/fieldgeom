@@ -40,7 +40,7 @@ Vec3 Curve::at(double t) const {
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()]] - `calls` [INFERRED]
+- [[dot-keep()_1]] - `calls` [INFERRED]
 - [[dot-leaving()]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[dot-stretches()]] - `calls` [INFERRED]

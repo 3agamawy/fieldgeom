@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/score.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # score.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/score.cpp) · 76 lines
+File [src/gpu/score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/score.cpp) · 79 lines
 
 Recent commits:
 
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (76 lines)
+> [!abstract]- Full source (79 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include <algorithm>
@@ -52,8 +53,11 @@ Opening comment:
 >   };
 >   const Clock::time_point start = Clock::now();
 >   report = {};
->   why =
->       engines.empty() ? "no graphics card was given" : brep::check_poses(body, poses, runs.size());
+>   why = engines.empty() ? "no graphics card was given"
+>                         : brep::check_poses(body, poses, runs.size(), engines[0]->designs());
+>   for (const BrickEngine* e : engines) {
+>     if (e->designs() != engines[0]->designs()) why = "the cards do not hold the same designs";
+>   }
 >   if (!why.empty()) {
 >     return false;
 >   }
@@ -116,4 +120,4 @@ Opening comment:
 - [[score()_1]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L239"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:239](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:239)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:251](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:251)
 
 ```text
   unsigned* low;             // Score::at_least, as ordered()

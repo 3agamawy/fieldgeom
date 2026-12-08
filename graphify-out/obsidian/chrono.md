@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 40"
+community: "Community 26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # chrono
@@ -21,7 +21,9 @@ tags:
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
+- [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[engine_race.cpp]] - `imports` [EXTRACTED]
+- [[formula_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[harness.cpp]] - `imports` [EXTRACTED]
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
@@ -30,4 +32,4 @@ tags:
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/Community_26

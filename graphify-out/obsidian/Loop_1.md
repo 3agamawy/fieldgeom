@@ -25,12 +25,12 @@ in [[table.cpp]] · [src/boundary/table.cpp:527](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-join()_1]] - `references` [EXTRACTED]
+- [[dot-join()_2]] - `references` [EXTRACTED]
 - [[dot-split()_1]] - `references` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
 - [[Face_1]] - `references` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[halves]] - `defines` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

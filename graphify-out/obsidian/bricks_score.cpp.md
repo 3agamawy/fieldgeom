@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
-community: "Community 29"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_26
 ---
 
 # bricks_score.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 186 lines
+File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 192 lines
 
 Recent commits:
 
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (186 lines)
+> [!abstract]- Full source (192 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include <algorithm>
@@ -114,7 +115,8 @@ Opening comment:
 >
 > }  // namespace
 >
-> std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs) {
+> std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs,
+>                         std::size_t designs) {
 >   if (body.empty()) {
 >     return "the body has no balls";
 >   }
@@ -135,6 +137,9 @@ Opening comment:
 >       return "pose " + std::to_string(i) +
 >              (p.run >= runs ? " names a run that is not there" : " is not a place and a turn");
 >     }
+>     if (designs != 0 && p.design >= designs) {
+>       return "pose " + std::to_string(i) + " names a design that is not there";
+>     }
 >   }
 >   return {};
 > }
@@ -147,7 +152,8 @@ Opening comment:
 >
 > void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
 >            std::span<const Pose> poses, float tolerance, std::span<Score> runs,
->            std::vector<Open>& open, unsigned threads) {
+>            std::vector<Open>& open, unsigned threads,
+>            std::span<const prim::formula::View> designs) {
 >   const auto count = static_cast<std::uint32_t>(solids.size());
 >   const auto balls = static_cast<std::uint32_t>(body.size());
 >   const float reach = brick::reach_of(body);
@@ -165,7 +171,8 @@ Opening comment:
 >       for (std::size_t i = at; i < std::min(poses.size(), at + kShare); ++i) {
 >         const auto index = static_cast<std::uint32_t>(i);
 >         const brick::PoseScore o =
->             full_score(solids.data(), count, body.data(), balls, reach, poses[i]);
+>             full_score(solids.data(), count, designs.empty() ? nullptr : designs.data(),
+>                        body.data(), balls, reach, poses[i]);
 >         const bool listed = is_open(o);
 >         const Score s = add_pose(o, index, tolerance, listed);
 >         if (listed) {
@@ -220,7 +227,7 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_1]] - `contains` [EXTRACTED]
+- [[ask()_2]] - `contains` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[check_poses()]] - `contains` [EXTRACTED]
@@ -230,4 +237,4 @@ Opening comment:
 - [[settle()_1]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_26

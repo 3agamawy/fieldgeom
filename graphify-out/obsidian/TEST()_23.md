@@ -44,7 +44,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[exact_product()]] - `calls` [EXTRACTED]
 - [[exact_quotient()]] - `calls` [EXTRACTED]
 - [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()]] - `calls` [EXTRACTED]
+- [[exact_sum()_1]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 - [[one_step_wide()]] - `calls` [EXTRACTED]
 - [[pick()]] - `calls` [EXTRACTED]

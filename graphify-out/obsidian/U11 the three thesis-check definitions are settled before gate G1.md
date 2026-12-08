@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 26"
+community: "Community 133"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_133
 ---
 
 # U11: the three thesis-check definitions are settled before gate G1
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:22](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Equal accuracy needs a definition before the voxel baseline is built]] - `conceptually_related_to` [INFERRED]
 - [[GATE G1 thesis check, the GPU engine about 10x the CPU reference at equal error]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/Community_133

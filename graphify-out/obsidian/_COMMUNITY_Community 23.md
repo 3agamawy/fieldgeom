@@ -54,7 +54,7 @@ Where its members come from:
 - [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
 - [[frustum_solid()]] - code - tools/gen_step_fixtures.py
 - [[neg()]] - code - tools/gen_step_fixtures.py
-- [[point()]] - code - tools/gen_step_fixtures.py
+- [[point()_1]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
 - [[sphere_solid()]] - code - tools/gen_step_fixtures.py
@@ -73,8 +73,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 67 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
 - 20 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
 - 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 192]]
 
 ## Top bridge nodes

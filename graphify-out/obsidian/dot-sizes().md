@@ -70,7 +70,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:276](vscode://file/C:/Users/3agam
 - [[Node_11]] - `references` [EXTRACTED]
 - [[Params_1]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
-- [[number()_5]] - `calls` [EXTRACTED]
+- [[number()_4]] - `calls` [EXTRACTED]
 - [[sizes_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

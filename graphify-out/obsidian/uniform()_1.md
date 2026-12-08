@@ -26,7 +26,7 @@ double uniform(std::mt19937_64& rng, double lo, double hi) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
 - [[mt19937_64_9]] - `references` [EXTRACTED]
 - [[random_vec()]] - `calls` [EXTRACTED]

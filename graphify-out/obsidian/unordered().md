@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
-location: "L253"
+community: "Community 131"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_131
 ---
 
 # unordered()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:253)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:265](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:265)
 
 ```text
 __host__ __device__ inline float unordered(unsigned u) {
@@ -30,4 +30,4 @@ __host__ __device__ inline float unordered(unsigned u) {
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_131

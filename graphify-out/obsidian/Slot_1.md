@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 51"
-location: "L37"
+community: "Community 27"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_27
 ---
 
 # Slot
@@ -14,35 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:37)
+in [[compile.cpp]] · [src/compile/compile.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:133)
 
 ```cpp
+// The position of a result on the tape, and a world box that contains the solid it stands for.
 struct Slot {
-  Interval f;
-  bool lower_ok = false;
-  bool upper_ok = false;
-  std::uint32_t winner = 0;  // the leaf that decides the value
-  bool took_b = false;       // Min and Max: the winner is under operand b
-  bool flipped = false;      // an odd number of Neg between the winner and here
+  std::uint32_t at = 0;
+  Box3 box = Box3::everything();
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Interval]] - `references` [EXTRACTED]
-- [[Scratch]] - `references` [EXTRACTED]
-- [[f_3]] - `defines` [EXTRACTED]
-- [[flipped_1]] - `defines` [EXTRACTED]
-- [[lower_ok_2]] - `defines` [EXTRACTED]
-- [[max_of()]] - `references` [EXTRACTED]
-- [[min_of()]] - `references` [EXTRACTED]
-- [[neg_of()]] - `references` [EXTRACTED]
-- [[offset_of()]] - `references` [EXTRACTED]
-- [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_4]] - `references` [EXTRACTED]
-- [[took_b]] - `defines` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
-- [[upper_ok_2]] - `defines` [EXTRACTED]
-- [[winner]] - `defines` [EXTRACTED]
+- [[dot-emit()]] - `references` [EXTRACTED]
+- [[dot-face_set()]] - `references` [EXTRACTED]
+- [[dot-lower()]] - `references` [EXTRACTED]
+- [[dot-negate()]] - `references` [EXTRACTED]
+- [[dot-primitive()]] - `references` [EXTRACTED]
+- [[dot-push()_1]] - `references` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[at_10]] - `defines` [EXTRACTED]
+- [[box_10]] - `defines` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_27

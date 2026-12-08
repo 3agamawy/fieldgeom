@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L407"
+community: "Community 104"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_104
 ---
 
 # .evaluate()
@@ -14,37 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:407](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:407)
+`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:436](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:436)
 
 ```text
-  bool evaluate(std::span<const Vec3> points, std::span<Answer> out, BrickTimes& times,
-                std::string& why) override {
+  bool evaluate(std::uint32_t design, std::span<const Vec3> points,
+                std::span<prim::formula::Answer> out, BrickTimes& times, std::string& why) override {
     use();
-    const Clock::time_point start = Clock::now();
     times = {};
+    if (design >= design_count_) {
+      why = "there is no such design";
+      return false;
+    }
+    const Clock::time_point start = Clock::now();
     const std::size_t n = std::min(points.size(), out.size());
-    const std::size_t most = kBatch / (1 + places_ / 4);
+    const std::size_t most = kBatch / (1 + most_steps_ / 32);
     points_.resize(std::min(most, n));
-    answers_.resize(std::min(most, n));
+    said_design_.resize(std::min(most, n));
     for (std::size_t at = 0; at < n && run_.ok(); at += most) {
       const std::size_t count = std::min(most, n - at);
       run_.check(cudaMemcpy(points_.data(), points.data() + at, count * sizeof(Vec3),
                             cudaMemcpyHostToDevice));
-      run_.check(cudaDeviceSynchronize());
       const Clock::time_point kernel = Clock::now();
-      const auto* at_points = reinterpret_cast<const double*>(points_.data());
-      const Again again = none_again(count);
-      const auto quick = alone_ ? ask<true, false> : ask<false, false>;
-      quick<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
-          solids(), at_points, answers_.data(), again, 0U, static_cast<unsigned>(count));
-      run_.check(cudaGetLastError());
-      const auto fine = alone_ ? ask<true, true> : ask<false, true>;
-      in_pieces(again, 1U << 18, [&](unsigned from, unsigned some) {
-        fine<<<(some + 255U) / 256U, 256>>>(solids(), at_points, answers_.data(), again, from, some);
-      });
+      if (run_.ok()) {
+        ask_design<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
+            designs_.data(), design, reinterpret_cast<const double*>(points_.data()),
+            said_design_.data(), static_cast<unsigned>(count));
+        run_.check(cudaGetLastError());
+        run_.check(cudaDeviceSynchronize());
+      }
       times.kernel += since(kernel);
-      run_.check(cudaMemcpy(out.data() + at, answers_.data(), count * sizeof(Answer),
-                            cudaMemcpyDeviceToHost));
+      run_.check(cudaMemcpy(out.data() + at, said_design_.data(),
+                            count * sizeof(prim::formula::Answer), cudaMemcpyDeviceToHost));
     }
     times.total = since(start);
     why = run_.why();
@@ -55,18 +55,21 @@ tags:
 
 ## Connections
 - [[dot-check()]] - `calls` [INFERRED]
+- [[dot-data()_2]] - `calls` [EXTRACTED]
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
 - [[dot-none_again()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
-- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
-- [[Answer]] - `references` [EXTRACTED]
+- [[Answer_2]] - `references` [EXTRACTED]
 - [[BrickTimes]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[ask_design()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_104

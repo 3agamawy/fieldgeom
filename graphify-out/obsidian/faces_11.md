@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 61"
-location: "L31"
+community: "Community 44"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_44
 ---
 
 # faces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:31)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:80)
 
 ```cpp
-  std::uint32_t faces = 0;
+  // A shape file only. Null for an import.
+  std::shared_ptr<const DesignFaces> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShellCheck]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -31,6 +31,6 @@ struct Relation {
 - [[RelationKind]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[kind_22]] - `defines` [EXTRACTED]
-- [[to_2]] - `defines` [EXTRACTED]
+- [[to_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

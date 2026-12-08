@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_1]] - `references` [EXTRACTED]
+- [[dot-face()_2]] - `references` [EXTRACTED]
 - [[dot-of()_1]] - `references` [EXTRACTED]
 - [[check()_2]] - `references` [EXTRACTED]
 - [[note()]] - `references` [EXTRACTED]

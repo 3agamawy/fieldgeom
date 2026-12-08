@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 20"
-location: "L598"
+community: "Community 25"
+location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_25
 ---
 
 # .join()
@@ -14,72 +14,77 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:598](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:598)
+in [[formula.cpp]] · [src/compile/formula.cpp:433](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:433)
 
 ```cpp
-  // The loops of one surface, with the face on their left.
-  std::vector<Loop> join(std::uint32_t carrier, bool out, const std::vector<Half>& halves) const {
-    std::map<std::uint32_t, std::vector<std::size_t>> starts;
-    std::map<std::uint32_t, std::vector<std::size_t>> ends;
-    for (std::size_t i = 0; i < halves.size(); ++i) {
-      starts[from(halves[i])].push_back(i);
-      ends[to(halves[i])].push_back(i);
-    }
-    std::vector<std::size_t> next(halves.size(), halves.size());
-    for (const auto& [at, in] : ends) {
-      std::vector<std::size_t> leave = starts[at];
-      if (leave.size() != in.size()) {
-        throw Refused{"the faces do not close at " + place(corners_[at].p)};
+  // A whole chain of joins, or of cuts, at once. The negative of one is the other.
+  bool join(std::uint32_t i, bool flip, int waiting, int level) {
+    const bool least = (program_.tape[i].op == Op::Min) != flip;
+    std::vector<std::pair<std::uint32_t, bool>> open{{i, flip}};
+    std::vector<std::pair<std::uint32_t, bool>> others;
+    std::vector<Group> same[2];  // by flip
+    while (!open.empty()) {
+      auto [at, turned] = open.back();
+      open.pop_back();
+      while (program_.tape[at].op == Op::Neg) {
+        at = program_.tape[at].a;
+        turned = !turned;
       }
-      const Vec3 n = (out ? 1.0 : -1.0) * normal(carriers_[carrier], corners_[at].p);
-      for (const std::size_t i : in) {
-        // Between the edge that leaves and the one that arrives lies the face, so the right one
-        // is the first that is met turning clockwise.
-        std::size_t best = 0;
-        if (leave.size() > 1) {
-          const Vec3 back = leaving(halves[i], false);
-          double least = 2.0 * kTurn;
-          for (std::size_t j = 0; j < leave.size(); ++j) {
-            const Vec3 d = leaving(halves[leave[j]], true);
-            double turn = std::atan2(dot(n, cross(d, back)), dot(d, back));
-            if (turn <= 1e-9) turn += kTurn;
-            if (turn < least) {
-              least = turn;
-              best = j;
-            }
-          }
+      const Instr& in = program_.tape[at];
+      if ((in.op == Op::Min || in.op == Op::Max) && ((in.op == Op::Min) != turned) == least) {
+        open.emplace_back(in.b, turned);
+        open.emplace_back(in.a, turned);
+      } else if (in.op == Op::Leaf) {
+        same[turned ? 1 : 0].push_back({in.a, shape_of(program_.leaves[in.a])});
+      } else {
+        others.emplace_back(at, turned);
+      }
+      if (others.size() + same[0].size() + same[1].size() + open.size() > kMostSteps) {
+        why_ = "it has too many shapes";
+        return false;
+      }
+    }
+    bool first = true;
+    for (const auto& [at, turned] : others) {
+      if (!add(at, turned, waiting + (first ? 0 : 1), level + 1)) return false;
+      if (!first) {
+        f::Step s{};
+        s.op = least ? f::kMinTop : f::kMaxTop;
+        s.upright = 1;
+        out_.steps.push_back(s);
+        out_.from.push_back(0);
+      }
+      first = false;
+    }
+    const auto put = [&](const Shape& s, std::uint32_t from, bool turned) {
+      leaf(s, from, turned, first ? f::kLoad : (least ? f::kMinLeaf : f::kMaxLeaf));
+      first = false;
+    };
+    for (const bool turned : {false, true}) {
+      std::vector<Group>& group = same[turned ? 1 : 0];
+      // Only where the boxes are joined: metal by a union, or air by cuts.
+      if (least != turned) {
+        for (Plates::Plate& p : Plates(group).find()) {
+          put(p.shape, Formula::kPlateFrom + static_cast<std::uint32_t>(out_.plates.size()),
+              turned);
+          out_.plates.push_back(std::move(p.faces));
         }
-        next[i] = leave[best];
-        leave.erase(leave.begin() + static_cast<std::ptrdiff_t>(best));
+      }
+      for (const Group& g : group) {
+        if (!g.used) put(g.shape, g.leaf, turned);
       }
     }
-    std::vector<Loop> loops;
-    std::vector<char> done(halves.size(), 0);
-    for (std::size_t i = 0; i < halves.size(); ++i) {
-      if (done[i] != 0) continue;
-      Loop loop;
-      for (std::size_t j = i; done[j] == 0; j = next[j]) {
-        done[j] = 1;
-        loop.halves.push_back(halves[j]);
-      }
-      loops.push_back(std::move(loop));
-    }
-    return loops;
+    return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-faces()]] - `calls` [EXTRACTED]
-- [[dot-from()]] - `calls` [EXTRACTED]
-- [[dot-leaving()]] - `calls` [EXTRACTED]
-- [[dot-to()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
-- [[Half]] - `references` [EXTRACTED]
-- [[Loop_1]] - `references` [EXTRACTED]
-- [[normal()]] - `calls` [INFERRED]
-- [[place()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[dot-Plates()]] - `calls` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-leaf()_2]] - `calls` [EXTRACTED]
+- [[Maker]] - `method` [EXTRACTED]
+- [[shape_of()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_25

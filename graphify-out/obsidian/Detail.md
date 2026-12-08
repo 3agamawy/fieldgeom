@@ -37,11 +37,11 @@ struct Detail {
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[closest_3]] - `defines` [EXTRACTED]
 - [[distance_6]] - `defines` [EXTRACTED]
-- [[evaluate()_1]] - `references` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_1]] - `defines` [EXTRACTED]
 - [[has_closest_1]] - `defines` [EXTRACTED]
-- [[sample_12]] - `defines` [EXTRACTED]
+- [[sample_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

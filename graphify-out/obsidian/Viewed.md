@@ -44,7 +44,7 @@ struct Viewed {
 - [[solids_2]] - `defines` [EXTRACTED]
 - [[spline_edges]] - `defines` [EXTRACTED]
 - [[status_2]] - `defines` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
 - [[uint64_t_3]] - `references` [EXTRACTED]
 - [[warnings]] - `defines` [EXTRACTED]
 

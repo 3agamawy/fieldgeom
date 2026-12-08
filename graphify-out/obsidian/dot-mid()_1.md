@@ -23,6 +23,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-add()_6]] - `calls` [INFERRED]
 - [[dot-add_leaf()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [EXTRACTED]
@@ -31,7 +32,7 @@ tags:
 - [[Interval]] - `method` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [INFERRED]
 - [[aim()]] - `calls` [INFERRED]
-- [[ask()_1]] - `calls` [INFERRED]
+- [[ask()_2]] - `calls` [INFERRED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[check()_1]] - `calls` [INFERRED]
 - [[cone_foot()]] - `calls` [INFERRED]
@@ -42,6 +43,7 @@ tags:
 - [[frame_of()_1]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[roots()]] - `calls` [INFERRED]
+- [[shape_of()_1]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_22

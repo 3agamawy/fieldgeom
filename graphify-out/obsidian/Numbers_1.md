@@ -22,7 +22,7 @@ using Numbers = std::vector<std::int64_t>;
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_3]] - `references` [EXTRACTED]
+- [[dot-face()_4]] - `references` [EXTRACTED]
 - [[Counter]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 

@@ -29,11 +29,11 @@ Foot plane_foot(const Params& k, const IVec3& p) {
 
 ## Connections
 - [[dot-mid()]] - `calls` [INFERRED]
-- [[Foot_1]] - `references` [EXTRACTED]
+- [[Foot_2]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_1]] - `references` [EXTRACTED]
 - [[direction()]] - `calls` [INFERRED]
-- [[foot()_2]] - `calls` [EXTRACTED]
+- [[foot()_3]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sqr_norm()]] - `calls` [INFERRED]
 

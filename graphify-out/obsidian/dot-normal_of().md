@@ -41,11 +41,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:419](vscode://file/C:/User
 
 ## Connections
 - [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_2]] - `calls` [EXTRACTED]
+- [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[unit()_2]] - `calls` [EXTRACTED]
 

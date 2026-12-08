@@ -22,6 +22,6 @@ in [[reference.cpp]] · [src/eval/reference.cpp:41](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Slot_1]] - `defines` [EXTRACTED]
+- [[Slot_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

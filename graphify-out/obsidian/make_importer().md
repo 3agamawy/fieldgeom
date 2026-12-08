@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 150"
+community: "Community 266"
 location: "L646"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_266
 ---
 
 # make_importer()
@@ -24,6 +24,6 @@ std::unique_ptr<io::Importer> make_importer() { return std::make_unique<StepImpo
 ## Connections
 - [[Importer]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[unique_ptr_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_266

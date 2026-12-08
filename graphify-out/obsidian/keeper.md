@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 109"
-location: "L241"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:241](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:241)
+in [[engine.cpp]] · [src/api/engine.cpp:260](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:260)
 
 ```cpp
   std::shared_ptr<GpuKeeper> keeper;

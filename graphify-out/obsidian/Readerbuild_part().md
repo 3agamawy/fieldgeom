@@ -71,7 +71,7 @@ void Reader::build_part(std::uint32_t g) {
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-solid()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]
-- [[dot-use()_3]] - `calls` [EXTRACTED]
+- [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_13]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 80"
-location: "L110"
+community: "Community 28"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_28
 ---
 
 # .empty()
@@ -14,15 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::Features::empty` · in [[feature.h]] · [include/fieldgeom/graph/feature.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:110)
+`fg::gpu::OnCard::empty` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:168)
 
-```cpp
-  bool empty() const { return list.empty() && datums.empty(); }
+```text
+  void empty() {
+    for (const auto& [bytes, p] : kept_) {
+      cudaFree(p);
+    }
+    kept_.clear();
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-empty()_1]] - `calls` [EXTRACTED]
-- [[Features]] - `method` [EXTRACTED]
+- [[dot-make()]] - `calls` [INFERRED]
+- [[dot-ok()_1]] - `calls` [EXTRACTED]
+- [[dot-take()_4]] - `calls` [EXTRACTED]
+- [[dot-~OnCard()]] - `calls` [EXTRACTED]
+- [[OnCard]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_28

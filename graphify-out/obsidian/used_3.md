@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 62"
-location: "L110"
+community: "Community 250"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_250
 ---
 
 # used
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:110)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:41)
 
 ```cpp
-  std::uint64_t used = 0;
+  std::size_t in_gaps = 0;   // off by more than the bound, and by no more than the file's gaps
+  double used = 0.0;         // the largest part of a stated bound that was needed
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `defines` [EXTRACTED]
+- [[Tally_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_250

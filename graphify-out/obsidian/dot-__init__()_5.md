@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L105"
+community: "Community 32"
+location: "L961"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_32
 ---
 
 # .__init__()
@@ -14,25 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:105](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:105)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:961](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:961)
 
 ```python
-    def __init__(self, kind, o, axis, ref, params=()):
-        self.kind, self.o, self.axis, self.ref = kind, o, axis, ref
-        self.params = tuple(float(p) for p in params)
-        self.written = None
-        self.omit = ''
-        self.data = None  # a B-spline curve: (degree, points, weights or None, knots)
-        if kind == 'line':
-            self.frame = (o, unit(axis), None, None)
+    def __init__(self, title, ap='AP214'):
+        self.title, self.ap = title, ap
+        self.items = []
+        self.next = 10
+        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
+                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
+                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
+                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
+        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
+        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
+        if ap == 'AP203':
+            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
+            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
         else:
-            self.frame = make_frame(o, axis, ref)
+            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
+            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Geo]] - `method` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[dot-add()_8]] - `calls` [EXTRACTED]
+- [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_32

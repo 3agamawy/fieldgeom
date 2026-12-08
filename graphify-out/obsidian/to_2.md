@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 45"
-location: "L67"
+community: "Community 253"
+location: "L460"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_253
 ---
 
 # to
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:67)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:460](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:460)
 
 ```cpp
-  FeatureId to;
+  V to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Relation]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_253

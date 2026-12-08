@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 277
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Walk]] - code - src/boundary/curves.cpp
-- [[closed_4]] - code - src/boundary/curves.cpp
-- [[points_8]] - code - src/boundary/curves.cpp
-- [[ways_1]] - code - src/boundary/curves.cpp
+- [[Arc_3]] - code - src/mesh/elements.h
+- [[Blob]] - code - src/mesh/elements.h
+- [[BoxPart]] - code - src/mesh/elements.h
+- [[Kind_3]] - code - src/mesh/elements.h
+- [[Plane_4]] - code - src/mesh/elements.h
+- [[Segment]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[Walk]] - degree 8, connects to 3 communities
+- [[Kind_3]] - degree 6, connects to 1 community

@@ -53,9 +53,9 @@ std::size_t utf8_length(std::string_view s, std::size_t i) {
 <!-- context:end -->
 
 ## Connections
-- [[append_string()_1]] - `calls` [EXTRACTED]
+- [[append_string()]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

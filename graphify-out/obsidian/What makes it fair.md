@@ -2,7 +2,7 @@
 source_file: "speedtest/README.md"
 type: "document"
 community: "Community 276"
-location: "L14"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[speedtestREADME|speedtest/README.md]] › Speed test: your GPU against the GTX 1080
+> [!quote] [[speedtestREADME|speedtest/README.md]] › Speed test: your GPU against the GTX 1080, old method against new
 > **What makes it fair**
 >
 > The test uses 8 processor threads, as on the development computer. Then a temporary Windows power
@@ -24,10 +24,10 @@ tags:
 > every job.
 >
 
-Open in VS Code: [speedtest/README.md:14](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/README.md:14)
+Open in VS Code: [speedtest/README.md:28](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/README.md:28)
 <!-- context:end -->
 
 ## Connections
-- [[Speed test your GPU against the GTX 1080]] - `contains` [EXTRACTED]
+- [[Speed test your GPU against the GTX 1080, old method against new]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_276

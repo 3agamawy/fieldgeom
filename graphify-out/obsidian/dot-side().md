@@ -35,6 +35,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:109](vscode://file/C:/Users/3agamawy
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Side]] - `references` [EXTRACTED]
 - [[same()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

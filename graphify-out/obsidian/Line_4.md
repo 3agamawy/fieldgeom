@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/diagnostic.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 260"
-location: "L32"
+community: "Community 253"
+location: "L462"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_253
 ---
 
 # line
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:32)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:462](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:462)
 
 ```cpp
-  std::uint64_t entity_id = 0;  // 0: not about one instance
-  std::string entity_type;      // may be empty
-  std::uint32_t line = 0;       // line in the file, from 1. 0: unknown
+  V main;  // off an edge of a shape: the way to the one of its faces that is farther off
+  V line;  // where two planes meet that give lo: the way there, or nothing
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostic]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_253

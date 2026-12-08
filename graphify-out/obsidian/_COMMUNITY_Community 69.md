@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 39
 ---
 
 # Community 69
 
-**Members:** 15 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,45 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[TEST()_24]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
+- [[dot-build()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-copy()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-create()_3]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-designs()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-device()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-empty()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-join()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-keep()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-score()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[Case_2]] - code - bench/design_speed.cpp
+- [[Clock_5]] - code - bench/design_speed.cpp
+- [[Formula_11]] - code
+- [[check()_4]] - code - bench/design_speed.cpp
+- [[compare()_2]] - code - bench/design_speed.cpp
+- [[design_speed.cpp]] - code - bench/design_speed.cpp
+- [[fail()]] - code - bench/design_speed.cpp
+- [[formula_10]] - code - bench/design_speed.cpp
+- [[load()_1]] - code - bench/design_speed.cpp
+- [[main()_9]] - code - bench/design_speed.cpp
+- [[name_30]] - code - bench/design_speed.cpp
+- [[on_gpu()]] - code - bench/design_speed.cpp
+- [[passes()]] - code - bench/design_speed.cpp
+- [[poses_2]] - code - bench/design_speed.cpp
+- [[prepare()_1]] - code - bench/design_speed.cpp
+- [[shape_23]] - code - bench/design_speed.cpp
+- [[since()_3]] - code - bench/design_speed.cpp
+- [[size_t_30]] - code
+- [[span_24]] - code
+- [[steady()]] - code - bench/design_speed.cpp
+- [[string_76]] - code
+- [[table_1]] - code - bench/design_speed.cpp
+- [[time_point_3]] - code
+- [[tool()_1]] - code - bench/design_speed.cpp
+- [[unique_ptr_12]] - code
+- [[vector_81]] - code
+- [[versions()]] - code - bench/design_speed.cpp
+- [[whole()]] - code - bench/design_speed.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,12 +62,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 184]]
-- 3 edges to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 202]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 239]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[TEST()_24]] - degree 25, connects to 6 communities
+- [[BrickEngine]] - degree 32, connects to 8 communities
+- [[design_speed.cpp]] - degree 32, connects to 6 communities
+- [[Case_2]] - degree 17, connects to 3 communities
+- [[check()_4]] - degree 13, connects to 3 communities
+- [[passes()]] - degree 8, connects to 3 communities

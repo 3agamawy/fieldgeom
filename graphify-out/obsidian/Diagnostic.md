@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 260"
+community: "Community 84"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_84
 ---
 
 # Diagnostic
@@ -40,7 +40,7 @@ struct Diagnostic {
 - [[Lowering]] - `references` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
-- [[code_5]] - `defines` [EXTRACTED]
+- [[code_6]] - `defines` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
 - [[effect]] - `defines` [EXTRACTED]
 - [[entity_id_1]] - `defines` [EXTRACTED]
@@ -48,12 +48,12 @@ struct Diagnostic {
 - [[error()_1]] - `references` [EXTRACTED]
 - [[error()]] - `references` [EXTRACTED]
 - [[first()]] - `references` [EXTRACTED]
-- [[line_4]] - `defines` [EXTRACTED]
+- [[line_5]] - `defines` [EXTRACTED]
 - [[message]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
-- [[uint64_t_35]] - `references` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint64_t_36]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_84

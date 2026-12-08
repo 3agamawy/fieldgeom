@@ -64,12 +64,12 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()]] - `calls` [INFERRED]
+- [[dot-corners()_1]] - `calls` [INFERRED]
 - [[dot-edge_entries()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[edge_sign()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]

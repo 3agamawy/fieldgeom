@@ -16,17 +16,17 @@ Where its members come from:
 ## Members
 - [[Loaded]] - code - tests/face_set_test.cpp
 - [[at()_1]] - code - tests/face_set_test.cpp
-- [[box_6]] - code - tests/face_set_test.cpp
+- [[box_5]] - code - tests/face_set_test.cpp
 - [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_2]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
+- [[diagnostics_3]] - code - tests/face_set_test.cpp
+- [[file_2]] - code - tests/face_set_test.cpp
 - [[model_7]] - code - tests/face_set_test.cpp
-- [[program_3]] - code - tests/face_set_test.cpp
+- [[program_4]] - code - tests/face_set_test.cpp
 - [[result_2]] - code - tests/face_set_test.cpp
-- [[set_1]] - code - tests/face_set_test.cpp
-- [[shared_ptr_12]] - code
-- [[string_32]] - code
-- [[tolerance_2]] - code - tests/face_set_test.cpp
+- [[set_2]] - code - tests/face_set_test.cpp
+- [[shared_ptr_16]] - code
+- [[string_25]] - code
+- [[tolerance_3]] - code - tests/face_set_test.cpp
 - [[twin_1]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -39,11 +39,11 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 75]]

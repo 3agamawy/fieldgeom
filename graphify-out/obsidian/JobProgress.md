@@ -33,7 +33,7 @@ struct JobProgress {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[fraction]] - `defines` [EXTRACTED]
 - [[stage]] - `defines` [EXTRACTED]
-- [[state_5]] - `defines` [EXTRACTED]
-- [[string_68]] - `references` [EXTRACTED]
+- [[state_7]] - `defines` [EXTRACTED]
+- [[string_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

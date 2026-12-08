@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 148"
+community: "Community 212"
 location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_212
 ---
 
 # evaluate_slices()
@@ -30,7 +30,7 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
   // Every point shows its own bound.
   eval::EvalOptions options;
   const bool several =
-      scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->exact != nullptr);
+      scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->faces != nullptr);
   options.within_mm = several ? 0.001 : 0.0;
   const auto job = engine.evaluate(scene, std::move(all), options);
   const api::JobState state = job->wait();
@@ -52,13 +52,13 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
 <!-- context:end -->
 
 ## Connections
-- [[Engine_3]] - `references` [EXTRACTED]
+- [[Engine_5]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [INFERRED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_15]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
+- [[shared_ptr_18]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_212

@@ -33,7 +33,7 @@ struct Features {
 <!-- context:end -->
 
 ## Connections
-- [[dot-empty()_1]] - `method` [EXTRACTED]
+- [[dot-empty()_2]] - `method` [EXTRACTED]
 - [[dot-find()_1]] - `method` [EXTRACTED]
 - [[dot-find_datum()]] - `method` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
@@ -48,8 +48,8 @@ struct Features {
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [INFERRED]
-- [[uint64_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_88]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Shape_12]] - code
-- [[block_with_hole()_1]] - code - tests/feature_test.cpp
-- [[compiled()]] - code - tests/feature_test.cpp
-- [[must()]] - code - tests/feature_test.cpp
-- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
-- [[shared_ptr_14]] - code
-- [[vector_54]] - code
+- [[FORMULA_9]] - document - docs/reports/FORMULA.md
+- [[How it works]] - document - docs/reports/FORMULA.md
+- [[Simulated toolpaths]] - document - docs/reports/FORMULA.md
+- [[Single distances]] - document - docs/reports/FORMULA.md
+- [[The formula of a design on the GPU]] - document - docs/reports/FORMULA.md
+- [[The same test on an RTX 5070]] - document - docs/reports/FORMULA.md
+- [[What it does not do_1]] - document - docs/reports/FORMULA.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +28,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_269
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-
-## Top bridge nodes
-- [[must()]] - degree 8, connects to 4 communities
-- [[block_with_hole()_1]] - degree 7, connects to 4 communities
-- [[compiled()]] - degree 5, connects to 3 communities
-- [[plate_with_two_holes()]] - degree 5, connects to 2 communities

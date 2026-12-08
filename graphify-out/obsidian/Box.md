@@ -65,12 +65,12 @@ struct Box {
 ## Connections
 - [[dot-Box()_1]] - `method` [EXTRACTED]
 - [[dot-with()]] - `method` [EXTRACTED]
-- [[a_5]] - `defines` [EXTRACTED]
-- [[b_4]] - `defines` [EXTRACTED]
-- [[curve_8]] - `defines` [EXTRACTED]
+- [[a_4]] - `defines` [EXTRACTED]
+- [[b_3]] - `defines` [EXTRACTED]
+- [[curve_9]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
+- [[string_75]] - `references` [EXTRACTED]
 - [[text_1]] - `defines` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
+- [[uint64_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

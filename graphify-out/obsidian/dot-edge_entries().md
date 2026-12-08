@@ -61,7 +61,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:438](vscode://file/C:/User
 - [[dot-has_ends()]] - `calls` [EXTRACTED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-normal_of()]] - `calls` [EXTRACTED]
-- [[dot-use()_1]] - `calls` [EXTRACTED]
+- [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L315"
+community: "Community 132"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_132
 ---
 
 # Engine
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:315)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:330](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:330)
 
 ```text
 class Engine final : public BrickEngine {
@@ -34,11 +34,15 @@ class Engine final : public BrickEngine {
         answers_(run_),
         body_(run_),
         poses_(run_),
+        kept_poses_(run_),
         said_(run_),
         nearest_(run_),
         best_(run_),
         counts_(run_),
-        open_(run_) {
+        open_(run_),
+        steps_(run_),
+        designs_(run_),
+        said_design_(run_) {
     use();
   }
   ~Engine() override { use(); }
@@ -92,40 +96,39 @@ class Engine final : public BrickEngine {
     return ready(all);
   }
   int card() const { return device_; }
-
-  std::string device() const override { return name_; }
-  const std::string& why() const { return run_.why(); }
-
-  bool copy(brep::Bricks& out, std::string& why) override {
+  // For designs alone.
 ```
-*… 188 more lines: [src/gpu/brick_engine.cu:315-582](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:315)*
+*… 281 more lines: [src/gpu/brick_engine.cu:330-690](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:330)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Engine()]] - `method` [EXTRACTED]
 - [[dot-card()]] - `method` [EXTRACTED]
 - [[dot-copy()_2]] - `method` [EXTRACTED]
+- [[dot-designs()_1]] - `method` [EXTRACTED]
 - [[dot-device()_1]] - `method` [EXTRACTED]
 - [[dot-evaluate()_2]] - `method` [EXTRACTED]
 - [[dot-in_pieces()]] - `method` [EXTRACTED]
-- [[dot-keep()_1]] - `method` [EXTRACTED]
-- [[dot-load()_1]] - `method` [EXTRACTED]
+- [[dot-keep()_2]] - `method` [EXTRACTED]
+- [[dot-load()_2]] - `method` [EXTRACTED]
 - [[dot-make()]] - `method` [EXTRACTED]
+- [[dot-no_solids()]] - `method` [EXTRACTED]
 - [[dot-none_again()]] - `method` [EXTRACTED]
 - [[dot-ready()]] - `method` [EXTRACTED]
 - [[dot-score()_1]] - `method` [EXTRACTED]
 - [[dot-solids()_1]] - `method` [EXTRACTED]
 - [[dot-stand()]] - `method` [EXTRACTED]
-- [[dot-use()_2]] - `method` [EXTRACTED]
+- [[dot-use()_5]] - `method` [EXTRACTED]
 - [[dot-why()]] - `method` [EXTRACTED]
 - [[dot-~Engine()]] - `method` [EXTRACTED]
-- [[Answer]] - `references` [EXTRACTED]
+- [[Answer_2]] - `references` [EXTRACTED]
 - [[Array]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `inherits` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[Fine_2]] - `references` [EXTRACTED]
+- [[Formula_2]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
 - [[Placed_3]] - `references` [EXTRACTED]
@@ -134,7 +137,7 @@ class Engine final : public BrickEngine {
 - [[Tree]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
+- [[View_2]] - `references` [EXTRACTED]
 - [[again_]] - `defines` [EXTRACTED]
 - [[again_count_]] - `defines` [EXTRACTED]
 - [[alone_]] - `defines` [EXTRACTED]
@@ -144,11 +147,15 @@ class Engine final : public BrickEngine {
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[counts_]] - `defines` [EXTRACTED]
 - [[curves_]] - `defines` [EXTRACTED]
+- [[design_count_]] - `defines` [EXTRACTED]
 - [[face_at_]] - `defines` [EXTRACTED]
 - [[faces_]] - `defines` [EXTRACTED]
 - [[fine_]] - `defines` [EXTRACTED]
 - [[kBatch]] - `defines` [EXTRACTED]
 - [[kOpenRoom]] - `defines` [EXTRACTED]
+- [[kept_]] - `defines` [EXTRACTED]
+- [[kept_poses_]] - `defines` [EXTRACTED]
+- [[most_steps_]] - `defines` [EXTRACTED]
 - [[name_]] - `defines` [EXTRACTED]
 - [[nearest_]] - `defines` [EXTRACTED]
 - [[open_]] - `defines` [EXTRACTED]
@@ -158,12 +165,16 @@ class Engine final : public BrickEngine {
 - [[poses_]] - `defines` [EXTRACTED]
 - [[run_]] - `defines` [EXTRACTED]
 - [[said_]] - `defines` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
-- [[size_t_21]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[said_design_]] - `defines` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
+- [[step()]] - `references` [EXTRACTED]
+- [[steps_]] - `defines` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_132

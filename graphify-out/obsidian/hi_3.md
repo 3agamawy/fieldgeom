@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.h"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 171"
-location: "L53"
+community: "Community 215"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_215
 ---
 
 # hi
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.h]] · [src/boundary/curves.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:53)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:58)
 
 ```cpp
-  double lo = 0.0;  // the stretch of the parameter that matters
-  double hi = kTurn;
+  const char* id;           // SolidCraft's name of the case
+  double volume;            // their volume_mm3
+  double lo[3], hi[3];      // their bbox
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `defines` [EXTRACTED]
+- [[Case_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_215

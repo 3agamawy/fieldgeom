@@ -30,11 +30,11 @@ struct FaceFrom {
 - [[dot-origin()]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[face_28]] - `defines` [EXTRACTED]
+- [[face_32]] - `defines` [EXTRACTED]
 - [[instance_2]] - `defines` [EXTRACTED]
 - [[named()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[source_12]] - `defines` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

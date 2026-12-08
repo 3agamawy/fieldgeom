@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 146"
 location: "L909"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_146
 ---
 
 # .u8()
@@ -35,6 +35,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:909](vscode://file/C:/
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
+- [[uint8_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_146

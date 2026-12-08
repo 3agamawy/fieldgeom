@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[score()]] - `references` [EXTRACTED]
+- [[Runs]] - `references` [EXTRACTED]
+- [[make_points()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

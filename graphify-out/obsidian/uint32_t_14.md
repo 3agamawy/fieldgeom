@@ -23,9 +23,9 @@ tags:
 - [[dot-edge()_3]] - `references` [EXTRACTED]
 - [[dot-edge_entries()]] - `references` [EXTRACTED]
 - [[dot-operator=()]] - `references` [EXTRACTED]
-- [[dot-use()_1]] - `references` [EXTRACTED]
+- [[dot-use()_4]] - `references` [EXTRACTED]
 - [[Filler]] - `references` [EXTRACTED]
-- [[Point]] - `references` [EXTRACTED]
+- [[Point_1]] - `references` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

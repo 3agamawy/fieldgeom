@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 111"
+community: "Community 38"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_38
 ---
 
 # size_of()
@@ -28,4 +28,4 @@ Vec3 size_of(const Box3& b) { return b.hi - b.lo; }
 - [[follow()]] - `calls` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_38

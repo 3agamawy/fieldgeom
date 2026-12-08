@@ -29,7 +29,7 @@ struct CellSum {
 - [[Anchors]] - `references` [EXTRACTED]
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[near_1]] - `defines` [EXTRACTED]
+- [[near_2]] - `defines` [EXTRACTED]
 - [[upper_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

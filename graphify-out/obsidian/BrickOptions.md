@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 162"
+community: "Community 158"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_158
 ---
 
 # BrickOptions
@@ -48,8 +48,8 @@ struct BrickOptions {
 - [[most_error]] - `defines` [EXTRACTED]
 - [[motion_options()]] - `references` [EXTRACTED]
 - [[simulate()]] - `references` [EXTRACTED]
-- [[threads_3]] - `defines` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[threads_1]] - `defines` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_158

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 99"
-location: "L70"
+community: "Community 207"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_207
 ---
 
 # from
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:70)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:91)
 
 ```cpp
-  // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
-  std::shared_ptr<const std::vector<FaceFrom>> from;
+  Vec3 from;  // the ends of the part, and of what stands in for it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_207

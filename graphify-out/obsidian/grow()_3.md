@@ -104,7 +104,7 @@ void grow(Exec& run, const Plan& plan, const PartsT<float>& parts, const PartsT<
 ## Connections
 - [[dot-H()]] - `calls` [INFERRED]
 - [[dot-centre()_1]] - `calls` [INFERRED]
-- [[dot-corners()_1]] - `calls` [INFERRED]
+- [[dot-corners()_2]] - `calls` [INFERRED]
 - [[dot-decide()]] - `calls` [INFERRED]
 - [[dot-face_of()]] - `calls` [INFERRED]
 - [[dot-faces_from()]] - `calls` [INFERRED]

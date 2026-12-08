@@ -1,33 +1,31 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Expected Geometry Data
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 22
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 20
 <!-- context:end -->
 
 ## Members
-- [[dot-range_of()]] - code - tools/gen_step_fixtures.py
 - [[Counts and defects of one shell, found here without reference to the C++ reader.]] - rationale - tools/gen_step_fixtures.py
 - [[The transform first b, then a.]] - rationale - tools/gen_step_fixtures.py
 - [[What a reader holds after converting a written value (v  k)  k.]] - rationale - tools/gen_step_fixtures.py
-- [[Where edge number ei runs on its curve.]] - rationale - tools/gen_step_fixtures.py
 - [[Writes one solid. Returns (its instance, what the tests expect of it).]] - rationale - tools/gen_step_fixtures.py
 - [[compose()_1]] - code - tools/gen_step_fixtures.py
-- [[edge_range()]] - code - tools/gen_step_fixtures.py
 - [[emit_solid()]] - code - tools/gen_step_fixtures.py
 - [[expand()]] - code - tools/gen_step_fixtures.py
 - [[find()]] - code - tools/gen_step_fixtures.py
 - [[flag()]] - code - tools/gen_step_fixtures.py
+- [[frame_of()_3]] - code - tools/gen_step_fixtures.py
 - [[grow()_1]] - code - tools/gen_step_fixtures.py
 - [[lengths()]] - code - tools/gen_step_fixtures.py
 - [[open_shell()]] - code - tools/gen_step_fixtures.py
@@ -47,9 +45,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 16 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
 - 8 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
 - [[emit_solid()]] - degree 20, connects to 3 communities

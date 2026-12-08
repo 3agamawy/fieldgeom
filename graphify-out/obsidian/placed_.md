@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L569"
+community: "Community 132"
+location: "L670"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_132
 ---
 
 # placed_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:569](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:569)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:670](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:670)
 
 ```text
   OnCard::Array<Placed> placed_;
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:569](vscode://file/C:/Users/3
 ## Connections
 - [[Engine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_132

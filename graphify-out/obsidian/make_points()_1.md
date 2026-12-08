@@ -2,7 +2,7 @@
 source_file: "bench/engine_race.cpp"
 type: "code"
 community: "Community 228"
-location: "L57"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:57)
+in [[engine_race.cpp]] · [bench/engine_race.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:61)
 
 ```cpp
 // Points in the box and a fifth of its size around it, the same ones every time.
@@ -40,7 +40,7 @@ std::vector<fg::Vec3> make_points(const fg::Box3& box, std::size_t count) {
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
 - [[main()_4]] - `calls` [EXTRACTED]
 - [[processor()]] - `calls` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

@@ -48,14 +48,14 @@ struct Tables {
 - [[ends_3]] - `defines` [EXTRACTED]
 - [[entries_2]] - `defines` [EXTRACTED]
 - [[face_at_1]] - `defines` [EXTRACTED]
-- [[faces_12]] - `defines` [EXTRACTED]
+- [[faces_15]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
 - [[plan_2]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_78]] - `references` [EXTRACTED]
-- [[view_2]] - `defines` [EXTRACTED]
+- [[vector_80]] - `references` [EXTRACTED]
+- [[view_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

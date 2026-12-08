@@ -1,11 +1,11 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
 community: "Community 124"
-location: "L25"
+location: "L30"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_124
 ---
 
@@ -14,67 +14,111 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::eval` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:25)
+`fg::api::FormulaEvaluator::eval` · in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:30)
 
 ```cpp
   void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:117):
+Defined at [src/api/formula_evaluator.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:64):
 
 ```cpp
-void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
-                        std::span<eval::Sample> out) const {
-  const std::lock_guard<std::mutex> lock(impl_->mutex);
+void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
+                            std::span<eval::Sample> out) const {
+  const std::lock_guard<std::mutex> lock(mutex_);
   const std::size_t n = std::min(points.size(), out.size());
   if (n == 0) return;
-  std::vector<brep::brick::Answer> answers(n);
+  std::vector<f::Answer> answers(n);
   gpu::BrickTimes times;
   std::string why;
-  if (!(options.within_mm > 0.0) || !impl_->card->evaluate(points.first(n), answers, times, why)) {
-    std::fill(answers.begin(), answers.end(), brep::brick::Answer{});
-    if (!why.empty()) impl_->use.why = why;  // the reference answers them all
+  bool asked = false;
+  if (options.within_mm > 0.0) {
+    const std::lock_guard<std::mutex> card(card_->mutex);
+    asked = load(why) && card_->engine->evaluate(0, points.first(n), answers, times, why);
   }
+  if (!why.empty()) use_.why = why;  // the processor answers them all
   std::vector<std::size_t> left;
   for (std::size_t i = 0; i < n; ++i) {
-    const brep::brick::Answer& a = answers[i];
-    // What the caller allows is on top of the gaps of the file, which the reference's own bound
-    // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
-    const double bound = static_cast<double>(a.bound) + impl_->slack;
-    if (a.state != brep::brick::kCertified || static_cast<double>(a.bound) > options.within_mm) {
+    const f::Answer& a = answers[i];
+    const double lo = a.lo;
+    const double hi = a.hi;
+    // What is so near for its distance is also in the right direction, to a few degrees.
+    const bool near = a.state == f::kExact || hi - lo <= 1e-3 * std::fabs(0.5 * (lo + hi));
+    const bool exact = asked && near && 0.5 * (hi - lo) <= options.within_mm;
+    // Without a certificate the side and one end will do.
+    const bool side = asked && options.certify == eval::Certify::None && (lo > 0.0 || hi < 0.0);
+    if (!exact && !side) {
       left.push_back(i);
       continue;
     }
-    const compile::FaceFrom face =
-        compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
+    const compile::Formula::From from = formula_.source(a.step, a.face);
+    const compile::FaceFrom face = compile::named(scene_->program->leaves[from.leaf], from.face);
     eval::Sample& s = out[i];
-    s.value = a.value;
-    s.error_bound = bound;
+    s.value = exact ? 0.5 * (lo + hi) : (lo > 0.0 ? lo : hi);
+    s.error_bound = exact ? 0.5 * (hi - lo) : 0.0;
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
     s.patch = {face.source.v, face.face, face.instance};
-    s.status = eval::Status::Certified;
+    s.status = exact ? eval::Status::Certified : eval::Status::BoundOnly;
   }
-  impl_->use.points += n;
-  impl_->use.left += left.size();
+  use_.points += n;
   if (left.empty()) return;
   const Clock::time_point start = Clock::now();
-  std::vector<Vec3> ask(left.size());
+  std::vector<Vec3> ask;
   std::vector<eval::Sample> said(left.size());
-  for (std::size_t k = 0; k < left.size(); ++k) ask[k] = points[left[k]];
-  impl_->reference->eval(ask, options, said);
-  for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
-  impl_->use.asking += std::chrono::duration<double>(Clock::now() - start).count();
+  for (const std::size_t i : left) ask.push_back(points[i]);
+  if (asked && faces_ != nullptr && options.certify != eval::Certify::None) {
+    waited_ += left.size();
+    const std::shared_ptr<GpuEvaluator> bricks =
+        waited_ > kMany ? faces_->get(why) : faces_->made();
+    if (bricks != nullptr) {
+      const std::size_t before = bricks->use().left;
+      bricks->eval(ask, options, said);
+      for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
+      use_.left += bricks->use().left - before;
+      use_.asking += since(start);
+      return;
+    }
+  }
+  use_.left += left.size();
+  reference_->eval(ask, options, said);
+  std::vector<std::size_t> open;
+  ask.clear();
+  for (std::size_t k = 0; k < left.size(); ++k) {
+    out[left[k]] = said[k];
+    if (faces_ != nullptr && options.certify != eval::Certify::None &&
+        said[k].status != eval::Status::Certified) {
+      open.push_back(left[k]);
+      ask.push_back(points[left[k]]);
+    }
+  }
+  if (!open.empty() && scene_->exact() != nullptr) {
+    if (exact_ == nullptr) exact_ = eval::make_reference_evaluator(scene_->exact(), threads_);
+    said.resize(open.size());
+    exact_->eval(ask, options, said);
+    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = said[k];
+  }
+  use_.asking += since(start);
 }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-eval()_1]] - `calls` [INFERRED]
+- [[dot-eval()_3]] - `calls` [INFERRED]
+- [[dot-evaluate()_1]] - `calls` [INFERRED]
+- [[dot-exact()_1]] - `calls` [INFERRED]
+- [[dot-get()_1]] - `calls` [INFERRED]
+- [[dot-load()_1]] - `calls` [INFERRED]
+- [[dot-made()]] - `calls` [INFERRED]
+- [[dot-source()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[GpuEvaluator]] - `method` [EXTRACTED]
+- [[FormulaEvaluator]] - `method` [EXTRACTED]
+- [[GpuEvaluator]] - `references` [INFERRED]
 - [[Sample_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/INFERRED #community/Community_124

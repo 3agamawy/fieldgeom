@@ -2,7 +2,7 @@
 source_file: "bench/engine_race.cpp"
 type: "code"
 community: "Community 228"
-location: "L88"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:88)
+in [[engine_race.cpp]] · [bench/engine_race.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:92)
 
 ```cpp
 int main(int argc, char** argv) {
@@ -49,7 +49,7 @@ int main(int argc, char** argv) {
     if (!alone) {
       points = read_points(folder + "/" + name.substr(0, name.find(".shape")) + ".pts");
     } else if (scene != nullptr && scene->program != nullptr) {
-      points = make_points(scene->field()->bounds, 10000);
+      points = make_points(scene->program->bounds, 10000);
     }
     if (scene == nullptr || scene->program == nullptr || points.empty()) {
       std::printf("{\"name\": \"%s\", \"ok\": false}\n", name.c_str());
@@ -64,45 +64,45 @@ int main(int argc, char** argv) {
     // A scene that is opened again is new to the GPU.
     std::array<double, 3> preparing{};
     bool used = true;
-    for (double& t : preparing) {
+    std::size_t left = 0;
+    std::size_t run = 0;
+    const double both_gpu = middle_of_three([&] {
       open();
       const auto job = gpu->evaluate(scene, points, quick);
       job->wait();
-      t = job->gpu().preparing;
+      preparing[run++] = job->gpu().preparing;
       used = used && job->gpu().used;
-    }
+      left = job->gpu().left;
+    });
     std::sort(preparing.begin(), preparing.end());
+    const bool table = scene->faces != nullptr && scene->faces->asked();
+    std::size_t alone_sure = 0;
+    const double alone_gpu = middle_of_three([&] {
+      open();
+      fg::eval::EvalOptions bound = quick;
+      bound.certify = fg::eval::Certify::None;
+      const auto job = gpu->evaluate(scene, points, bound);
+      job->wait();
+      alone_sure = static_cast<std::size_t>(
+          std::count_if(job->samples().begin(), job->samples().end(),
+                        [](const auto& s) { return s.status == fg::eval::Status::Certified; }));
+    });
+    const double both_cpu = middle_of_three([&] {
+      open();
+      cpu->evaluate(scene, points)->wait();
+    });
 
     std::vector<fg::eval::Sample> slow;
     std::vector<fg::eval::Sample> fast;
     const auto ask = [&](const auto& engine, const fg::eval::EvalOptions& options, auto& out) {
       const auto job = engine->evaluate(scene, points, options);
       job->wait();
-      out.assign(job->samples().begin(), job->samples().end());
-    };
-    const double cpu_asking = middle_of_three([&] { ask(cpu, {}, slow); });
-    const double gpu_asking = middle_of_three([&] { ask(gpu, quick, fast); });
-    std::size_t triangles = 0;
-    double tolerance = 0.0;
-    const auto draw = [&](const auto& engine) {
-      const auto job = engine->surface(scene);
-      if (job->wait() != JobState::Succeeded) return;
-      triangles = job->surface().triangles.size() / 3;
-      tolerance = job->surface().tolerance;
-    };
-    const double cpu_drawing = alone ? 0.0 : once([&] { draw(cpu); });
-    const double gpu_drawing = once([&] { draw(gpu); });
-
-    // 100 times the points, for the GPU only: it is made for many.
-    std::vector<fg::Vec3> many;
-    for (int k = 0; k < 100; ++k) many.insert(many.end(), points.begin(), points.end());
-    const double gpu_many = middle_of_three([&] { gpu->evaluate(scene, many, quick)->wait(); });
 ```
-*… 22 more lines: [bench/engine_race.cpp:88-189](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:88)*
+*… 50 more lines: [bench/engine_race.cpp:92-221](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:92)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-field()_1]] - `calls` [INFERRED]
+- [[DesignFaces]] - `references` [INFERRED]
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
 - [[make_points()_1]] - `calls` [EXTRACTED]
 - [[middle_of_three()]] - `calls` [EXTRACTED]

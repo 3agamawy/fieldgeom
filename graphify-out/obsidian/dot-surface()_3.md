@@ -56,13 +56,13 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:93](vscode://file/C:/Use
 
 ## Connections
 - [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
+- [[dot-face()_4]] - `calls` [EXTRACTED]
 - [[dot-length()]] - `calls` [EXTRACTED]
 - [[dot-point()]] - `calls` [EXTRACTED]
 - [[dot-put()_1]] - `calls` [EXTRACTED]
 - [[dot-two_way()]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Surface_14]] - `references` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[Surface_15]] - `references` [EXTRACTED]
+- [[dot()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

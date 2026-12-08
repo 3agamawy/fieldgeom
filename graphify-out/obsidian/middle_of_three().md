@@ -2,7 +2,7 @@
 source_file: "bench/engine_race.cpp"
 type: "code"
 community: "Community 228"
-location: "L41"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:41)
+in [[engine_race.cpp]] · [bench/engine_race.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:45)
 
 ```cpp
 template <class Work>

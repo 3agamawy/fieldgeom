@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 217"
-location: "L37"
+community: "Community 54"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_54
 ---
 
 # Share
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:37)
+in [[engine.cpp]] · [src/api/engine.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:38)
 
 ```cpp
 // One step of a job that has several: its progress is a share of the whole.
@@ -41,6 +41,6 @@ class Share final : public JobContext {
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[from_]] - `defines` [EXTRACTED]
-- [[to_]] - `defines` [EXTRACTED]
+- [[to__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_54

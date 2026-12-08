@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 44"
-location: "L48"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Scene` · in [[scene.h]] · [include/fieldgeom/api/scene.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:48)
+`fg::api::Scene` · in [[scene.h]] · [include/fieldgeom/api/scene.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:67)
 
 ```cpp
 struct Scene {
@@ -29,14 +29,20 @@ struct Scene {
   std::vector<SceneOccurrence> occurrences;
   // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
   std::shared_ptr<const compile::Program> program;
-  // A shape file only: the same part as one solid with exact distances
-  // (fieldgeom/boundary/table.h). Null when its faces could not be worked out: scene.no_faces in
-  // the diagnostics says why.
-  std::shared_ptr<const compile::Program> exact;
-  // What to ask about distances. The engine's jobs ask program first where that is quicker.
-  const std::shared_ptr<const compile::Program>& field() const {
-    return exact != nullptr ? exact : program;
+  // A shape file only. Null for an import.
+  std::shared_ptr<const DesignFaces> faces;
+  // The same part as one solid with exact distances, for a shape file. The first call works out its
+  // faces, which can take a second. Null: there are none, and no_faces() says why.
+  std::shared_ptr<const compile::Program> exact() const {
+    return faces != nullptr ? faces->get() : nullptr;
   }
+  // What to ask about distances. The engine's jobs ask program first where that is quicker.
+  std::shared_ptr<const compile::Program> field() const {
+    const std::shared_ptr<const compile::Program> e = exact();
+    return e != nullptr ? e : program;
+  }
+  // scene.no_faces, once the faces were needed and could not be worked out.
+  void no_faces(Diagnostics& out) const;
   // What building the field found, after the import's own diagnostics: face_set.* for what a
   // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
   // scene.part_not_placed, scene.bad_occurrence.
@@ -46,8 +52,11 @@ struct Scene {
 <!-- context:end -->
 
 ## Connections
+- [[dot-exact()_1]] - `method` [EXTRACTED]
 - [[dot-field()_1]] - `method` [EXTRACTED]
+- [[dot-no_faces()]] - `method` [EXTRACTED]
 - [[As built in step 2 an import becomes one field, apiScene]] - `implements` [INFERRED]
+- [[DesignFaces]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `rationale_for` [INFERRED]
 - [[Features_5]] - `references` [EXTRACTED]
@@ -55,20 +64,23 @@ struct Scene {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
+- [[Sceneno_faces()]] - `method` [EXTRACTED]
 - [[SceneOccurrence]] - `references` [EXTRACTED]
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
-- [[diagnostics_5]] - `defines` [EXTRACTED]
-- [[exact_6]] - `defines` [EXTRACTED]
+- [[diagnostics_6]] - `defines` [EXTRACTED]
+- [[faces_11]] - `defines` [EXTRACTED]
 - [[features_6]] - `defines` [EXTRACTED]
 - [[graph_4]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
 - [[occurrences_1]] - `defines` [EXTRACTED]
-- [[program_5]] - `defines` [EXTRACTED]
+- [[probe()_1]] - `references` [INFERRED]
+- [[program_7]] - `defines` [EXTRACTED]
 - [[root_6]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
 - [[solids_5]] - `defines` [EXTRACTED]
-- [[vector_52]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
+- [[view_slices_json()]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

@@ -19,11 +19,11 @@ Where its members come from:
 - [[RepInfo]] - code - src/step/reader_impl.h
 - [[Usage]] - code - src/step/reader_impl.h
 - [[built_]] - code - src/step/reader_impl.h
-- [[child_3]] - code - src/step/reader_impl.h
+- [[child_2]] - code - src/step/reader_impl.h
 - [[child_group]] - code - src/step/reader_impl.h
-- [[component_3]] - code - src/step/reader_impl.h
+- [[component_1]] - code - src/step/reader_impl.h
 - [[done]] - code - src/step/reader_impl.h
-- [[group_3]] - code - src/step/reader_impl.h
+- [[group_4]] - code - src/step/reader_impl.h
 - [[inst]] - code - src/step/reader_impl.h
 - [[int32_t_1]] - code
 - [[item_1]] - code - src/step/reader_impl.h
@@ -33,7 +33,7 @@ Where its members come from:
 - [[origin_3]] - code - src/step/reader_impl.h
 - [[parent_3]] - code - src/step/reader_impl.h
 - [[parent_group]] - code - src/step/reader_impl.h
-- [[part_10]] - code - src/step/reader_impl.h
+- [[part_11]] - code - src/step/reader_impl.h
 - [[placed_9]] - code - src/step/reader_impl.h
 - [[products]] - code - src/step/reader_impl.h
 - [[rep]] - code - src/step/reader_impl.h
@@ -43,7 +43,7 @@ Where its members come from:
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid_1]] - code - src/step/reader_impl.h
-- [[vector_69]] - code
+- [[vector_70]] - code
 
 ## Live Query (requires Dataview plugin)
 

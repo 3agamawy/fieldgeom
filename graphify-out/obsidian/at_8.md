@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 29"
-location: "L249"
+community: "Community 24"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_24
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:249](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:249)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:25)
 
 ```cpp
-  Frame3 at;
+  Frame3 at;                     // a leaf's own frame. A plane: a point on it, and its normal as z
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stand]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_24

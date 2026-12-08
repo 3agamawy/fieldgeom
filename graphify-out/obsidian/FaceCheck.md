@@ -35,7 +35,7 @@ struct FaceCheck {
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_1]] - `references` [EXTRACTED]
+- [[dot-face()_2]] - `references` [EXTRACTED]
 - [[Expect]] - `references` [EXTRACTED]
 - [[FaceName]] - `references` [EXTRACTED]
 - [[Status]] - `references` [EXTRACTED]

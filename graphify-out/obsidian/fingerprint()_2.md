@@ -44,9 +44,9 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_15]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[code_of()_1]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
 - [[equation_text()]] - `calls` [INFERRED]
 - [[in_frame()]] - `calls` [EXTRACTED]
 - [[own_frame()]] - `calls` [INFERRED]

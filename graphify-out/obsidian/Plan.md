@@ -54,8 +54,8 @@ struct Plan {
 - [[most_error_1]] - `defines` [EXTRACTED]
 - [[same_2]] - `defines` [EXTRACTED]
 - [[sides()]] - `references` [EXTRACTED]
-- [[slack_5]] - `defines` [EXTRACTED]
-- [[tolerance_4]] - `defines` [EXTRACTED]
+- [[slack_6]] - `defines` [EXTRACTED]
+- [[tolerance_5]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[worth_1]] - `defines` [EXTRACTED]
 

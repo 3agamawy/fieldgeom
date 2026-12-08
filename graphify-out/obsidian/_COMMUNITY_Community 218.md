@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_2]] - code - include/fieldgeom/io/importer.h
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_4]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[function_2]] - code
-- [[importer.cpp]] - code - src/io/importer.cpp
-- [[measure()]] - code - src/io/report.cpp
-- [[to_string()_2]] - code - src/io/importer.cpp
-- [[uint64_t_18]] - code
-- [[visit()]] - code - src/io/importer.cpp
+- [[FG_HD_2]] - code
+- [[Point]] - code - include/fieldgeom/prim/formula.h
+- [[exact_sum()]] - code - include/fieldgeom/prim/formula.h
+- [[hi_5]] - code - include/fieldgeom/prim/formula.h
+- [[into()]] - code - include/fieldgeom/prim/formula.h
+- [[lo_5]] - code - include/fieldgeom/prim/formula.h
+- [[moved()]] - code - include/fieldgeom/prim/formula.h
+- [[near_of()_1]] - code - include/fieldgeom/prim/formula.h
+- [[off_at()]] - code - include/fieldgeom/prim/formula.h
+- [[out_of()]] - code - include/fieldgeom/prim/formula.h
+- [[read()_1]] - code - include/fieldgeom/prim/formula.h
+- [[times()_1]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 33 edges to [[_COMMUNITY_Community 163]]
+- 15 edges to [[_COMMUNITY_Community 188]]
+- 8 edges to [[_COMMUNITY_Community 211]]
+- 5 edges to [[_COMMUNITY_Community 214]]
+- 2 edges to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[visit()]] - degree 7, connects to 3 communities
-- [[measure()]] - degree 4, connects to 3 communities
-- [[Treatment]] - degree 8, connects to 2 communities
-- [[importer.cpp]] - degree 4, connects to 2 communities
+- [[read()_1]] - degree 16, connects to 5 communities
+- [[FG_HD_2]] - degree 35, connects to 4 communities
+- [[Point]] - degree 11, connects to 3 communities
+- [[near_of()_1]] - degree 11, connects to 3 communities
+- [[off_at()]] - degree 7, connects to 2 communities

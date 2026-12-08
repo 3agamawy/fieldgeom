@@ -20,6 +20,6 @@ tags:
 - [[dot-metric()]] - `references` [EXTRACTED]
 - [[dot-no_accuracy()]] - `references` [EXTRACTED]
 - [[append_key()]] - `references` [EXTRACTED]
-- [[append_string()]] - `references` [EXTRACTED]
+- [[append_string()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

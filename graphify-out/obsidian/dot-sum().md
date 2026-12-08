@@ -35,6 +35,6 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:131](vsco
 ## Connections
 - [[dot-product()]] - `calls` [EXTRACTED]
 - [[dot-take()_1]] - `calls` [EXTRACTED]
-- [[Formula]] - `method` [EXTRACTED]
+- [[Formula_1]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_136

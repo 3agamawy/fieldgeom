@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Ignored_1]] - code - src/step/reader_impl.h
 - [[Reported]] - code - src/step/reader_impl.h
-- [[State_2]] - code - src/step/reader_impl.h
+- [[State_3]] - code - src/step/reader_impl.h
 - [[Unseen]] - code - src/step/reader_impl.h
 - [[Used_1]] - code - src/step/reader_impl.h
 
@@ -31,4 +31,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[State_2]] - degree 5, connects to 1 community
+- [[State_3]] - degree 5, connects to 1 community

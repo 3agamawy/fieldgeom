@@ -59,13 +59,13 @@ in [[table.cpp]] · [src/boundary/table.cpp:833](vscode://file/C:/Users/3agamawy
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-on_face()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[FaceSet_6]] - `references` [EXTRACTED]
+- [[FaceSet_8]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
 - [[overlap()]] - `calls` [EXTRACTED]
 - [[place()]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[value()]] - `calls` [INFERRED]
+- [[value()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

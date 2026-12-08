@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 34 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 39 lines
 
 Recent commits:
 
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
 - 2026-12-07 · `986ce8b68` · bench: fg_speed_check, the graphics card against all cores at the same error
 - 2026-12-05 · `29f2f83ea` · bench: time per answer for the bracket and the assembly
@@ -28,7 +29,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (34 lines)
+> [!abstract]- Full source (39 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -54,6 +55,11 @@ Opening comment:
 > add_executable(fg_engine_race engine_race.cpp)
 > target_link_libraries(fg_engine_race PRIVATE fieldgeom::fieldgeom)
 > fg_set_compiler_flags(fg_engine_race)
+>
+> # Designs on the graphics card by their formulas alone, next to their tables and bricks.
+> add_executable(fg_design_speed design_speed.cpp)
+> target_link_libraries(fg_design_speed PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_design_speed)
 >
 > # The harness itself is tested: with a filter that matches nothing it must still write a valid
 > # document with an empty result list.

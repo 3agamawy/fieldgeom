@@ -29,7 +29,7 @@ tags:
 - [[Null]] - `case_of` [EXTRACTED]
 - [[Number]] - `case_of` [EXTRACTED]
 - [[Object]] - `case_of` [EXTRACTED]
-- [[String_91]] - `case_of` [EXTRACTED]
+- [[String_95]] - `case_of` [EXTRACTED]
 - [[type_name()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_267

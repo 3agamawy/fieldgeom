@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine_none.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp) · 24 lines
+File [src/gpu/brick_engine_none.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp) · 28 lines
 
 Recent commits:
 
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
@@ -29,7 +30,7 @@ Opening comment:
 // Built in place of brick_engine.cu when there is no CUDA toolkit.
 ```
 
-> [!abstract]- Full source (24 lines)
+> [!abstract]- Full source (28 lines)
 > ```cpp
 > // Built in place of brick_engine.cu when there is no CUDA toolkit.
 > #include "fieldgeom/gpu/brick_engine.h"
@@ -42,6 +43,10 @@ Opening comment:
 > }
 > std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, double&,
 >                                                 std::string& why, int) {
+>   why = "built without the CUDA toolkit";
+>   return nullptr;
+> }
+> std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int) {
 >   why = "built without the CUDA toolkit";
 >   return nullptr;
 > }
@@ -60,7 +65,8 @@ Opening comment:
 
 ## Connections
 - [[BrickEnginebuild()]] - `contains` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
+- [[BrickEnginecreate()]] - `contains` [EXTRACTED]
+- [[BrickEngineempty()]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[devices()_1]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 23
 ---
 
 # Community 145
 
-**Members:** 19 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
-- [[dot-report()_3]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[all_messages()]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()]] - code - tests/part21_test.cpp
-- [[dump()]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[many_instances()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_16]] - code
-- [[string_view_5]] - code
-- [[vector_19]] - code
-- [[vector_20]] - code
-- [[wrap()]] - code - tests/part21_test.cpp
+- [[dot-bytes()]] - code - include/fieldgeom/brep/bricks.h
+- [[dot-data()]] - code - src/brep/bricks_build.cpp
+- [[dot-view()]] - code - include/fieldgeom/brep/bricks.h
+- [[Bricks]] - code - include/fieldgeom/brep/bricks.h
+- [[Bricksview()]] - code - src/brep/bricks_build.cpp
+- [[Cell_2]] - code
+- [[FaceSet_4]] - code
+- [[Fine_4]] - code
+- [[Placed_5]] - code
+- [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
+- [[cells_1]] - code - include/fieldgeom/brep/bricks.h
+- [[evaluate()]] - code - src/brep/bricks_build.cpp
+- [[fine_3]] - code - include/fieldgeom/brep/bricks.h
+- [[grid]] - code - include/fieldgeom/brep/bricks.h
+- [[nodes_1]] - code - include/fieldgeom/brep/bricks.h
+- [[set_1]] - code - include/fieldgeom/brep/bricks.h
+- [[shape_8]] - code - include/fieldgeom/brep/bricks.h
+- [[shared_ptr_8]] - code
+- [[slack_1]] - code - include/fieldgeom/brep/bricks.h
+- [[span_7]] - code
+- [[tables_3]] - code - include/fieldgeom/brep/bricks.h
+- [[vector_21]] - code
+- [[words]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,29 +46,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 186]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 269]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 265]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 162]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 170]]
+- 2 edges to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 250]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 268]]
+- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 202]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 21, connects to 14 communities
-- [[first()]] - degree 6, connects to 4 communities
-- [[codes()]] - degree 6, connects to 3 communities
-- [[all_messages()]] - degree 5, connects to 3 communities
-- [[dump()]] - degree 4, connects to 3 communities
+- [[Bricks]] - degree 40, connects to 11 communities
+- [[evaluate()]] - degree 8, connects to 3 communities
+- [[Bricksview()]] - degree 4, connects to 2 communities
+- [[Tables_1]] - degree 2, connects to 1 community
+- [[dot-data()]] - degree 2, connects to 1 community

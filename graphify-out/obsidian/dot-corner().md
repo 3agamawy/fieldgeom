@@ -44,6 +44,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:240](vscode://file/C:/Users/3agamawy
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

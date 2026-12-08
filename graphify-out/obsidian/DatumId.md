@@ -29,7 +29,7 @@ struct DatumId {
 - [[Featuresfind_datum()]] - `references` [EXTRACTED]
 - [[RemoveDatum]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[uint64_t_34]] - `references` [EXTRACTED]
-- [[v_6]] - `defines` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
+- [[v_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

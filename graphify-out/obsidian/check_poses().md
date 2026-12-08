@@ -17,7 +17,8 @@ tags:
 in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:86)
 
 ```cpp
-std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs) {
+std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs,
+                        std::size_t designs) {
   if (body.empty()) {
     return "the body has no balls";
   }
@@ -38,6 +39,9 @@ std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses,
       return "pose " + std::to_string(i) +
              (p.run >= runs ? " names a run that is not there" : " is not a place and a turn");
     }
+    if (designs != 0 && p.design >= designs) {
+      return "pose " + std::to_string(i) + " names a design that is not there";
+    }
   }
   return {};
 }
@@ -48,8 +52,8 @@ std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses,
 - [[Ball]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
 - [[span_20]] - `references` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[string_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

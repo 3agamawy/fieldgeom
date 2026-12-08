@@ -34,7 +34,7 @@ Where its members come from:
 - [[exact_product()]] - code - tests/interval_test.cpp
 - [[exact_quotient()]] - code - tests/interval_test.cpp
 - [[exact_sqrt()]] - code - tests/interval_test.cpp
-- [[exact_sum()]] - code - tests/interval_test.cpp
+- [[exact_sum()_1]] - code - tests/interval_test.cpp
 - [[interval_test.cpp]] - code - tests/interval_test.cpp
 - [[mt19937_64_8]] - code
 - [[one_step_wide()]] - code - tests/interval_test.cpp
@@ -53,14 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 10 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[TEST()_23]] - degree 24, connects to 2 communities
-- [[interval_test.cpp]] - degree 20, connects to 2 communities
+- [[interval_test.cpp]] - degree 20, connects to 3 communities
+- [[TEST()_23]] - degree 24, connects to 1 community
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

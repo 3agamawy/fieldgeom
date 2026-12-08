@@ -18,7 +18,7 @@ tags:
 
 ## Connections
 - [[gen_step_fixtures.py]] - `imports` [EXTRACTED]
-- [[main()_7]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 - [[prep()]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]

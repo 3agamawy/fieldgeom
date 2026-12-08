@@ -22,6 +22,6 @@ in [[kernel_test.cpp]] · [tests/kernel_test.cpp:123](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Case_3]] - `defines` [EXTRACTED]
+- [[Case_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

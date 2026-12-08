@@ -24,6 +24,6 @@ in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:33](vscode://file/C:
 
 ## Connections
 - [[Plan]] - `defines` [EXTRACTED]
-- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

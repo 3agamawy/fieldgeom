@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 163"
+community: "Community 78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_78
 ---
 
 # AMirroredPartHasAnotherOneUnlessItIsTheSamePart
@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_10]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `references` [EXTRACTED]
+- [[TEST()_28]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_78

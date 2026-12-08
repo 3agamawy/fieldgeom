@@ -41,14 +41,14 @@ struct Curve {
 - [[conic_polyline()]] - `references` [EXTRACTED]
 - [[frame_4]] - `defines` [EXTRACTED]
 - [[has_data()]] - `references` [EXTRACTED]
-- [[kind_13]] - `defines` [EXTRACTED]
+- [[kind_12]] - `defines` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()]] - `references` [EXTRACTED]
 - [[params_2]] - `defines` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]
 - [[read_spline()]] - `references` [EXTRACTED]
-- [[source_8]] - `defines` [EXTRACTED]
+- [[source_7]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

@@ -25,6 +25,6 @@ in [[reference.cpp]] · [src/eval/reference.cpp:255](vscode://file/C:/Users/3aga
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

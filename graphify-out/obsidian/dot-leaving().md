@@ -30,12 +30,12 @@ in [[table.cpp]] · [src/boundary/table.cpp:544](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-at()]] - `calls` [INFERRED]
-- [[dot-join()_1]] - `calls` [EXTRACTED]
+- [[dot-join()_2]] - `calls` [EXTRACTED]
 - [[dot-speed()]] - `calls` [INFERRED]
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[unit()_1]] - `calls` [INFERRED]
+- [[unit()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

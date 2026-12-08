@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 12"
-location: "L89"
+community: "Community 169"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_169
 ---
 
 # g
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:89)
+in [[brep_support.h]] · [tests/brep_support.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:50)
 
 ```cpp
-  bool exact = false;  // evaluated. Otherwise only the box counts
-  bool boxed = false;  // `box` contains the whole face
-  SurfaceGeom g;
+  Graph g;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Twin]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_169

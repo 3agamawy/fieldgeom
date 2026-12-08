@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 89"
-location: "L718"
+community: "Community 44"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_44
 ---
 
 # why_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:718](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:718)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:64)
 
 ```cpp
-  std::string why_;
+  mutable std::string why_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `defines` [EXTRACTED]
+- [[DesignFaces]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -44,6 +44,6 @@ bool common_point(const Carrier& a, const Carrier& b, const Carrier& c, Vec3& p)
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
-- [[value()]] - `calls` [EXTRACTED]
+- [[value()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

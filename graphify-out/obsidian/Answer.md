@@ -32,23 +32,20 @@ struct Answer {
 <!-- context:end -->
 
 ## Connections
-- [[dot-evaluate()_2]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
 - [[answer_at()]] - `references` [EXTRACTED]
-- [[ask()]] - `references` [EXTRACTED]
 - [[bound_2]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
-- [[face_15]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
 - [[gx_1]] - `defines` [EXTRACTED]
 - [[gy_1]] - `defines` [EXTRACTED]
 - [[gz_1]] - `defines` [EXTRACTED]
 - [[may_look_again()]] - `references` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[solid_4]] - `defines` [EXTRACTED]
-- [[state_4]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
-- [[value_5]] - `defines` [EXTRACTED]
+- [[solid_6]] - `defines` [EXTRACTED]
+- [[state_5]] - `defines` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_236

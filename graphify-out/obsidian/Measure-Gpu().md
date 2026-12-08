@@ -2,7 +2,7 @@
 source_file: "speedtest/run.ps1"
 type: "code"
 community: "Community 257"
-location: "L79"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,38 +14,57 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[run.ps1]] · [speedtest/run.ps1:79](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/run.ps1:79)
+in [[run.ps1]] · [speedtest/run.ps1:114](vscode://file/C:/Users/3agamawy/fieldgeom/speedtest/run.ps1:114)
 
 ```powershell
-# ------------------------------------------------------------------------------------- the jobs
 function Measure-Gpu {
-  $designs = Get-ChildItem "$here\parts\*.shape.json" | ForEach-Object { $_.FullName }
-  $solids = Get-ChildItem "$here\parts\*.step" | ForEach-Object { $_.FullName }
-  $rows = @(& $race - 8 @designs @solids | ForEach-Object {
-      $row = $_ | ConvertFrom-Json
-      Write-Host ("  {0}" -f $row.name)
-      $row
-    })
-  if ($rows.Count -ne 20 -or @($rows | Where-Object { -not $_.gpu }).Count -gt 0) {
-    throw 'The GPU was not used. It has to be an NVIDIA GPU with an up-to-date driver.'
-  }
-  $fields = @($rows | Where-Object { $_.name -like '*.shape' })
-  $steps = @($rows | Where-Object { $_.name -notlike '*.shape' })
-  Say '  8,000 simulated toolpaths on two parts'
-  $text = & $sims --runs 8000 "$here\parts\milled_part.step" "$here\parts\rounded_pocket.step"
-  $found = @($text | Select-String 'card\(s\)\s+([\d.]+) simulations/s\s+([\d.]+) million.*different scores (\d+)')
-  if ($found.Count -ne 2) { throw "The simulations did not run: $($text -join ' ')" }
+  $designs = @(Get-ChildItem "$here\parts\*.shape.json" | ForEach-Object { $_.FullName })
+  $state = @{ watch = $null; busy = @() }
+  $rows = @()
+  try {
+    & $sims --gpu $Seconds --runs 1000 @designs | ForEach-Object {
+      if ($_ -match '^# (.*)') {
+        $words = $Matches[1]
+        if ($state.watch) { $state.busy += , (Stop-Watch $state.watch); $state.watch = $null }
+        if ($words -match '^GPU ONLY, ') {
+          $state.watch = Start-Watch
+          Say "  $words, about $([Math]::Ceiling($Seconds * $designs.Count)) seconds. The GPU should be near 100% now." Green
+        } else { Say "  $words" White }
+      } elseif ($_ -match '^\{') {
+        $row = $_ | ConvertFrom-Json
+        Write-Host ("    {0}" -f $row.name)
+        $rows += $row
+      }
+    }
+  } finally { if ($state.watch) { Stop-Watch $state.watch | Out-Null } }
+  if ($rows.Count -ne $designs.Count) { throw 'The simulations did not run to the end.' }
+  $old = Measure-Race $oldRace $designs 'Distances and pictures, old method'
+  $new = Measure-Race $race $designs 'Distances and pictures, new method'
   $wrong = 0
-  foreach ($f in $found) { $wrong += [int]$f.Matches[0].Groups[3].Value }
-  foreach ($r in $rows) { $wrong += $r.points - $r.sure }
+  foreach ($r in $rows) { $wrong += $r.wrong }
+  foreach ($r in @($old) + @($new)) { $wrong += $r.points - $r.sure }
+  $some = @($rows | Where-Object { $_.versions_old -gt 0 })
   [ordered]@{
-    simulations  = Average ($found | ForEach-Object { [double]::Parse($_.Matches[0].Groups[1].Value, $invariant) })
-    million      = 1000 * (Average ($rows | ForEach-Object { $_.ask_gpu_100x }))
-    few          = 1000 * (Average ($rows | ForEach-Object { $_.ask_gpu }))
-    ready_field  = 1000 * (Average ($fields | ForEach-Object { $_.open + $_.prepare }))
-    ready_step   = 1000 * (Average ($steps | ForEach-Object { $_.open + $_.prepare }))
-    picture      = 1000 * (Average ($rows | ForEach-Object { $_.draw_gpu }))
+    gpu_old      = Rate ($rows | ForEach-Object { $_.gpu_old })
+    gpu_new      = Rate ($rows | ForEach-Object { $_.gpu_new })
+    all_old      = Rate ($rows | ForEach-Object { $_.all_old })
+    all_new      = Rate ($rows | ForEach-Object { $_.all_new })
+    versions_old = Rate ($some | ForEach-Object { $_.versions_old })
+    versions_new = Rate ($some | ForEach-Object { $_.versions_new })
+    ready_old    = 1000 * (Average ($old | ForEach-Object { $_.open + $_.prepare }))
+    ready_new    = 1000 * (Average ($new | ForEach-Object { $_.open + $_.prepare }))
+    exact_old    = 1000 * (Average ($old | ForEach-Object { $_.open + $_.prepare + $_.ask_gpu }))
+    exact_new    = 1000 * (Average ($new | ForEach-Object { $_.both_gpu }))
+    quick_new    = 1000 * (Average ($new | ForEach-Object { $_.alone_gpu }))
+    million_old  = 1000 * (Average ($old | ForEach-Object { $_.ask_gpu_100x }))
+    million_new  = 1000 * (Average ($new | ForEach-Object { $_.ask_gpu_100x }))
+    picture_old  = 1000 * (Average ($old | ForEach-Object { $_.draw_gpu }))
+    picture_new  = 1000 * (Average ($new | ForEach-Object { $_.draw_gpu }))
+    busy_old     = $state.busy[0]
+    busy_new     = $state.busy[1]
+    unsure       = 100 * (Average ($rows | ForEach-Object { $_.unsure / $_.places }))
     wrong        = $wrong
+    parts        = $rows
   }
 }
 ```
@@ -53,7 +72,11 @@ function Measure-Gpu {
 
 ## Connections
 - [[Average()]] - `calls` [EXTRACTED]
+- [[Measure-Race()]] - `calls` [EXTRACTED]
+- [[Rate()]] - `calls` [EXTRACTED]
 - [[Say()]] - `calls` [EXTRACTED]
+- [[Start-Watch()]] - `calls` [EXTRACTED]
+- [[Stop-Watch()]] - `calls` [EXTRACTED]
 - [[run.ps1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_257

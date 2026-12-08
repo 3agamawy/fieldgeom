@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L205"
+location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Again` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:205](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:205)
+`fg::gpu::Again` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:207](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:207)
 
 ```text
 // What the first run could not answer, for a second one with brick_fine.h.
@@ -28,7 +28,7 @@ struct Again {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `method` [EXTRACTED]
+- [[dot-add()_7]] - `method` [EXTRACTED]
 - [[dot-in_pieces()]] - `references` [EXTRACTED]
 - [[dot-none_again()]] - `references` [EXTRACTED]
 - [[ask()]] - `references` [EXTRACTED]

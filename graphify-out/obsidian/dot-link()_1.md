@@ -54,7 +54,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:388](vscode://file/C:/User
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[unit()_2]] - `calls` [EXTRACTED]

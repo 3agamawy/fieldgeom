@@ -44,7 +44,7 @@ inline bool inside(const Case& c, Vec3 p) {
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 

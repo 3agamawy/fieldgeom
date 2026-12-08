@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 6"
-location: "L26"
+community: "Community 91"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_91
 ---
 
 # first
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:26)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:68)
 
 ```cpp
-  std::uint32_t first = 0;  // its control points are number first to first + degree
+  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
+  std::uint32_t first = 0;                        // leaf: its items are order[first .. first+count)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece]] - `defines` [EXTRACTED]
+- [[Node_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_91

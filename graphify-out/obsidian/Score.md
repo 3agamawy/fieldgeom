@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 104"
-location: "L47"
+community: "Community 111"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_111
 ---
 
 # Score
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:47)
+`fg::brep::brick::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:55)
 
 ```cpp
 // The clearance of a ball is the distance of its centre less its radius: negative when it cuts in.
@@ -28,7 +28,7 @@ struct Score {
   std::uint32_t pose = kNoPose;  // where it is: which pose, which ball, which face
   std::uint32_t ball = 0;
   std::uint32_t face = 0;
-  std::uint32_t solid = 0;                // and of which solid
+  std::uint32_t solid = 0;                // and of which solid. Their count: of the design
   float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
   std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
   std::uint32_t unsure = 0;               // poses that may be, which nobody can tell
@@ -42,14 +42,14 @@ struct Score {
 - [[Engine]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
-- [[ask()_1]] - `references` [EXTRACTED]
+- [[ask()_2]] - `references` [EXTRACTED]
 - [[at_least]] - `defines` [EXTRACTED]
 - [[ball_1]] - `defines` [EXTRACTED]
 - [[bound_1]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[clearance]] - `defines` [EXTRACTED]
 - [[face_3]] - `defines` [EXTRACTED]
-- [[gouging]] - `defines` [EXTRACTED]
+- [[gouging_1]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
@@ -60,7 +60,8 @@ struct Score {
 - [[pose_1]] - `defines` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[solid_3]] - `defines` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[unsure]] - `defines` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[unsure_1]] - `defines` [EXTRACTED]
+- [[whole()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_111

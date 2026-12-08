@@ -5,7 +5,7 @@ community: "Community 130"
 location: "L225"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_130
 ---
 
@@ -75,7 +75,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   if (scene == nullptr) return 1;
   // What the field cannot answer, said once, before the answers.
   for (const Diagnostic& d : scene->diagnostics.items()) {
-    if (d.severity != Severity::Info || d.code == "scene.no_faces") {
+    if (d.severity != Severity::Info) {
       err += std::string("fg probe: ") + to_string(d.severity) + " " + d.code + ": " + d.message +
              (d.effect.empty() ? "" : " (" + d.effect + ")") + "\n";
     }
@@ -98,7 +98,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   const std::span<const eval::Sample> samples = job->samples();
   if (const api::GpuUse& use = job->gpu(); gpu) {
 ```
-*… 28 more lines: [apps/fg/probe.cpp:225-332](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:225)*
+*… 33 more lines: [apps/fg/probe.cpp:225-337](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:225)*
 <!-- context:end -->
 
 ## Connections
@@ -106,15 +106,16 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[dot-items()]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
+- [[Scene]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
 - [[number()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()_3]] - `calls` [INFERRED]
-- [[string_9]] - `references` [EXTRACTED]
-- [[to_string()_4]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
+- [[string_10]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `calls` [INFERRED]
 - [[vector_14]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/INFERRED #community/Community_130

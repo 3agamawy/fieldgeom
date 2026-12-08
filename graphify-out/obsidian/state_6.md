@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 90"
-location: "L57"
+community: "Community 260"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_260
 ---
 
 # state
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:57)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:111)
 
 ```cpp
-  State state = State::NotChecked;
+  std::uint32_t state;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Status]] - `defines` [EXTRACTED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_260

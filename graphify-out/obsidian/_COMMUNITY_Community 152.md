@@ -34,9 +34,9 @@ Where its members come from:
 - [[inverse()]] - code - include/fieldgeom/core/vec.h
 - [[pair_key()]] - code - src/step/reader_assembly.cpp
 - [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_23]] - code
+- [[string_17]] - code
 - [[uint32_t_13]] - code
-- [[uint64_t_10]] - code
+- [[uint64_t_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,15 +48,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 41 edges to [[_COMMUNITY_Community 7]]
 - 20 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 187]]
 - 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 
@@ -65,4 +65,4 @@ SORT file.name ASC
 - [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
 - [[Readerplacement_from_relationship()]] - degree 18, connects to 3 communities
 - [[Readerresolve_mapped()]] - degree 7, connects to 3 communities
-- [[Readerbuild_part()]] - degree 10, connects to 2 communities
+- [[inverse()]] - degree 5, connects to 3 communities

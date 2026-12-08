@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 60
 ---
 
 # Community 25
 
-**Members:** 28 nodes
+**Members:** 60 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,66 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetData]] - code - src/brep/face_set_data.h
-- [[Node_1]] - code - src/brep/face_set_data.h
-- [[PVertex]] - code - src/brep/face_set_data.h
-- [[TrimUse]] - code - src/brep/face_set_data.h
-- [[along]] - code - src/brep/face_set_data.h
-- [[box_9]] - code - src/brep/face_set_data.h
-- [[boxes]] - code - src/brep/face_set_data.h
-- [[child_2]] - code - src/brep/face_set_data.h
-- [[count_8]] - code - src/brep/face_set_data.h
-- [[curves_2]] - code - src/brep/face_set_data.h
-- [[decided]] - code - src/brep/face_set_data.h
-- [[edge_6]] - code - src/brep/face_set_data.h
-- [[edges_3]] - code - src/brep/face_set_data.h
-- [[exact_4]] - code - src/brep/face_set_data.h
-- [[faces_8]] - code - src/brep/face_set_data.h
-- [[first_5]] - code - src/brep/face_set_data.h
-- [[flip]] - code - src/brep/face_set_data.h
-- [[info_2]] - code - src/brep/face_set_data.h
-- [[nodes_2]] - code - src/brep/face_set_data.h
-- [[normal_4]] - code - src/brep/face_set_data.h
-- [[of_model]] - code - src/brep/face_set_data.h
-- [[order_1]] - code - src/brep/face_set_data.h
-- [[point_5]] - code - src/brep/face_set_data.h
-- [[reach_4]] - code - src/brep/face_set_data.h
-- [[slack_2]] - code - src/brep/face_set_data.h
-- [[uint32_t_33]] - code
-- [[vector_50]] - code
-- [[vertices_2]] - code - src/brep/face_set_data.h
+- [[dot-Maker()]] - code - src/compile/formula.cpp
+- [[dot-Plates()]] - code - src/compile/formula.cpp
+- [[dot-add()_6]] - code - src/compile/formula.cpp
+- [[dot-along()_1]] - code - src/compile/formula.cpp
+- [[dot-at()_3]] - code - src/compile/formula.cpp
+- [[dot-corners()]] - code - src/compile/formula.cpp
+- [[dot-crossed()]] - code - src/compile/formula.cpp
+- [[dot-deepen()]] - code - src/compile/formula.cpp
+- [[dot-face()_1]] - code - src/compile/formula.cpp
+- [[dot-find()_6]] - code - src/compile/formula.cpp
+- [[dot-find_one()]] - code - src/compile/formula.cpp
+- [[dot-is()_1]] - code - src/compile/formula.cpp
+- [[dot-join()_1]] - code - src/compile/formula.cpp
+- [[dot-leaf()_2]] - code - src/compile/formula.cpp
+- [[dot-open_faces()]] - code - src/compile/formula.cpp
+- [[dot-rounded()]] - code - src/compile/formula.cpp
+- [[dot-same()]] - code - src/compile/formula.cpp
+- [[dot-same_turn()]] - code - src/compile/formula.cpp
+- [[dot-size_of()]] - code - src/compile/formula.cpp
+- [[dot-slot()]] - code - src/compile/formula.cpp
+- [[dot-source()]] - code - include/fieldgeom/compile/formula.h
+- [[dot-turned()]] - code - src/compile/formula.cpp
+- [[dot-use()_3]] - code - src/compile/formula.cpp
+- [[Formula]] - code - include/fieldgeom/compile/formula.h
+- [[Formula_8]] - code
+- [[From]] - code - include/fieldgeom/compile/formula.h
+- [[Group_1]] - code - src/compile/formula.cpp
+- [[Maker]] - code - src/compile/formula.cpp
+- [[Op_5]] - code
+- [[Plate]] - code - src/compile/formula.cpp
+- [[Plates]] - code - src/compile/formula.cpp
+- [[Shape_1]] - code - src/compile/formula.cpp
+- [[at_9]] - code - src/compile/formula.cpp
+- [[bounded_]] - code - src/compile/formula.cpp
+- [[centre_2]] - code - include/fieldgeom/compile/formula.h
+- [[face_17]] - code - include/fieldgeom/compile/formula.h
+- [[faces_10]] - code - src/compile/formula.cpp
+- [[formula.cpp]] - code - src/compile/formula.cpp
+- [[k_4]] - code - src/compile/formula.cpp
+- [[kPlateFrom]] - code - include/fieldgeom/compile/formula.h
+- [[kSame]] - code - src/compile/formula.cpp
+- [[kind_15]] - code - src/compile/formula.cpp
+- [[leaf_5]] - code - include/fieldgeom/compile/formula.h
+- [[leaf_6]] - code - src/compile/formula.cpp
+- [[make_formula()]] - code - src/compile/formula.cpp
+- [[plates_1]] - code - include/fieldgeom/compile/formula.h
+- [[round_2]] - code - src/compile/formula.cpp
+- [[shape_18]] - code - src/compile/formula.cpp
+- [[shape_19]] - code - src/compile/formula.cpp
+- [[shape_of()_1]] - code - src/compile/formula.cpp
+- [[size_t_20]] - code
+- [[step_of()]] - code - src/compile/formula.cpp
+- [[steps_1]] - code - include/fieldgeom/compile/formula.h
+- [[string_43]] - code
+- [[turn_4]] - code - src/compile/formula.cpp
+- [[uint32_t_35]] - code
+- [[uint32_t_36]] - code
+- [[used_2]] - code - src/compile/formula.cpp
+- [[vector_47]] - code
+- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,20 +83,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 214]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 216]]
 
 ## Top bridge nodes
-- [[FaceSetData]] - degree 22, connects to 5 communities
-- [[Node_1]] - degree 9, connects to 3 communities
-- [[PVertex]] - degree 7, connects to 3 communities
-- [[TrimUse]] - degree 6, connects to 3 communities
-- [[uint32_t_33]] - degree 5, connects to 2 communities
+- [[Formula]] - degree 11, connects to 3 communities
+- [[formula.cpp]] - degree 11, connects to 2 communities
+- [[shape_of()_1]] - degree 6, connects to 2 communities
+- [[Maker]] - degree 10, connects to 1 community
+- [[dot-add()_6]] - degree 9, connects to 1 community

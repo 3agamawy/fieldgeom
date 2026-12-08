@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/core/own_frame.h"
 type: "code"
-community: "Community 154"
-location: "L35"
+community: "Community 155"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_155
 ---
 
 # origin
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:35)
+in [[own_frame.h]] · [include/fieldgeom/core/own_frame.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/own_frame.h:31)
 
 ```cpp
-  Vec3 origin{};
+  Vec3 origin;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `defines` [EXTRACTED]
+- [[OwnVectors]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_155

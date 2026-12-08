@@ -22,6 +22,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:289](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Point]] - `defines` [EXTRACTED]
+- [[Point_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

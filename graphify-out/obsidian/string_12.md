@@ -19,7 +19,7 @@ tags:
 ## Connections
 - [[dot-Formula()]] - `references` [EXTRACTED]
 - [[dot-word()]] - `references` [EXTRACTED]
-- [[Formula]] - `references` [EXTRACTED]
+- [[Formula_1]] - `references` [EXTRACTED]
 - [[part_of()]] - `references` [EXTRACTED]
 - [[parts()]] - `references` [EXTRACTED]
 

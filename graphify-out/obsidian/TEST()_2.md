@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 132"
-location: "L326"
+community: "Community 13"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_13
 ---
 
 # TEST()
@@ -14,55 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326)
+in [[feature_test.cpp]] · [tests/feature_test.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Bezier.ThePiecesAreTheCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326): --------------------------------------------------------------------------------- the pieces
-- [`Bezier.TheDistanceIntervalContainsTheSlowSearch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:384): --------------------------------------------------------------- criterion 30, nearest point
-- [`Bezier.CrossingsOfAPlaneAreTheSignChanges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:443): ------------------------------------------------------------ criterion 30, crossing a plane
-- [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
-- [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
-- [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
-- [`Bezier.AnEllipseInPiecesIsTheEllipse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:790)
-- [`Bezier.AShortArcStaysWithinItsBound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:871): Every point of a part of a curve is within the stated distance of the segment or arc that stands in for it, and every point of that is as near to the part.
+- [`Features.TheCatalogueHasEveryStandardKindOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:130): ------------------------------------------------------------------------------ the catalogue
+- [`Features.SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:180): ---------------------------------------------------------------------------- the shape file
+- [`Features.RecordsThatAreNotInOrderAreRefusedWithTheirReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:222)
+- [`History.ARefusedCommandChangesNothingAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:260): ----------------------------------------------------------------------- commands and history
+- [`History.UndoAndRedoGiveEveryRevisionBackByteForByte`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:303)
+- [`FeatureLayer.TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:343): ------------------------------------------------------------------- criterion 25: the hole test
+- [`FeatureLayer.AHoleThatBreaksOutOfTheBlockIsNeverCalledOk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:468): --------------------------------------------------- criterion 26: the hole that is too wide
+- [`FeatureLayer.AReferenceIsFoundByItsNameOrReportedNeverGuessed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:552)
+- [`FeatureLayer.EverySurfaceIsInAFeatureOrListedAsUnrecognised`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:679)
+- [`FeatureLayer.AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/feature_test.cpp:762): A feature declared by hand on faces of an imported solid: the names resolve, a flat face is looked at with the field, and what cannot be looked at is said, not passed.
 <!-- context:end -->
 
 ## Connections
-- [[AShortArcStaysWithinItsBound]] - `references` [EXTRACTED]
-- [[AnEllipseInPiecesIsTheEllipse]] - `references` [EXTRACTED]
-- [[Bezier]] - `references` [EXTRACTED]
-- [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
-- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
-- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
-- [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
-- [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
-- [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
-- [[at_1]] - `calls` [EXTRACTED]
-- [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [EXTRACTED]
-- [[circle_spline()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[crossings()_1]] - `calls` [INFERRED]
-- [[curve()_1]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[end_of()_1]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[inflate()]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[on_stand_in()]] - `calls` [EXTRACTED]
-- [[point_at()_2]] - `calls` [INFERRED]
-- [[query_point()]] - `calls` [EXTRACTED]
-- [[random_direction()]] - `calls` [EXTRACTED]
-- [[random_frame()]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_spline()]] - `calls` [EXTRACTED]
-- [[random_turn()]] - `calls` [EXTRACTED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[size_2]] - `calls` [EXTRACTED]
-- [[start_of()_1]] - `calls` [INFERRED]
-- [[to_segment()]] - `calls` [EXTRACTED]
-- [[to_stand_in()]] - `calls` [EXTRACTED]
-- [[travel_at()]] - `calls` [INFERRED]
+- [[AFeatureOnAnImportedSolidIsCheckedAsFarAsTheFieldAllows]] - `references` [EXTRACTED]
+- [[AHoleThatBreaksOutOfTheBlockIsNeverCalledOk]] - `references` [EXTRACTED]
+- [[AReferenceIsFoundByItsNameOrReportedNeverGuessed]] - `references` [EXTRACTED]
+- [[ARefusedCommandChangesNothingAndSaysWhy]] - `references` [EXTRACTED]
+- [[EverySurfaceIsInAFeatureOrListedAsUnrecognised]] - `references` [EXTRACTED]
+- [[FeatureLayer]] - `references` [EXTRACTED]
+- [[Features_2]] - `references` [EXTRACTED]
+- [[History]] - `references` [EXTRACTED]
+- [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[TheCatalogueHasEveryStandardKindOnce]] - `references` [EXTRACTED]
+- [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - `references` [EXTRACTED]
+- [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - `references` [EXTRACTED]
+- [[block_with_hole()]] - `calls` [EXTRACTED]
+- [[compiled()]] - `calls` [EXTRACTED]
+- [[count()]] - `calls` [INFERRED]
+- [[data()]] - `calls` [EXTRACTED]
+- [[feature_test.cpp]] - `contains` [EXTRACTED]
+- [[how]] - `calls` [INFERRED]
+- [[must()]] - `calls` [EXTRACTED]
+- [[plate_with_two_holes()]] - `calls` [EXTRACTED]
+- [[same_bits()]] - `calls` [EXTRACTED]
+- [[state_8]] - `calls` [INFERRED]
+- [[status_of()]] - `calls` [EXTRACTED]
+- [[stored()]] - `calls` [EXTRACTED]
+- [[text_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 252"
-location: "L68"
+community: "Community 121"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_121
 ---
 
 # open
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:68)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:53)
 
 ```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
+  std::uint64_t open = 0;  // places left out because the side of a point is not known
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_121

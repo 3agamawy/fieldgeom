@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 154"
-location: "L27"
+community: "Community 177"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_177
 ---
 
 # norm()
@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:69)
 
 ```cpp
-inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
+inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
-- [[any_perpendicular()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [EXTRACTED]
-- [[make_frame()]] - `calls` [INFERRED]
-- [[orthonormality_error()]] - `calls` [INFERRED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[direction()]] - `calls` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
+- [[sqr_norm()]] - `calls` [EXTRACTED]
+- [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_177

@@ -216,7 +216,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[from_box()]] - `contains` [EXTRACTED]
-- [[into()]] - `contains` [EXTRACTED]
+- [[into()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[lookup()]] - `contains` [EXTRACTED]
 - [[placed()_2]] - `contains` [EXTRACTED]

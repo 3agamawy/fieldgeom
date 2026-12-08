@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 124"
-location: "L35"
+community: "Community 239"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_239
 ---
 
 # impl_
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:35)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:46)
 
 ```cpp
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:44):
+Defined at [src/api/gpu_evaluator.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:46):
 
 ```cpp
 struct GpuEvaluator::Impl {
@@ -41,18 +41,18 @@ struct GpuEvaluator::Impl {
 - [[GpuEvaluator]] - `defines` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[card]] - `defines` [EXTRACTED]
+- [[card_1]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[leaf_2]] - `defines` [EXTRACTED]
-- [[mutex_4]] - `defines` [EXTRACTED]
-- [[mutex]] - `references` [EXTRACTED]
-- [[program_2]] - `defines` [EXTRACTED]
+- [[leaf_3]] - `defines` [EXTRACTED]
+- [[mutex_7]] - `defines` [EXTRACTED]
+- [[mutex_3]] - `references` [EXTRACTED]
+- [[program_5]] - `defines` [EXTRACTED]
 - [[reference_1]] - `defines` [EXTRACTED]
-- [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
-- [[use_2]] - `defines` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[slack_3]] - `defines` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[unique_ptr_8]] - `references` [EXTRACTED]
+- [[use_5]] - `defines` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_239

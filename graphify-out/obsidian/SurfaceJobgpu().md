@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 159"
-location: "L310"
+community: "Community 109"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_109
 ---
 
 # SurfaceJob::gpu()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::gpu` · in [[engine.cpp]] · [src/api/engine.cpp:310](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:310)
+`fg::api::SurfaceJob::gpu` · in [[engine.cpp]] · [src/api/engine.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:349)
 
 ```cpp
 const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
@@ -26,4 +26,4 @@ const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_109

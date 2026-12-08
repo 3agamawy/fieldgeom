@@ -103,7 +103,7 @@ struct Builder {
 
 ## Connections
 - [[dot-bound_only()]] - `method` [EXTRACTED]
-- [[dot-corners()]] - `method` [EXTRACTED]
+- [[dot-corners()_1]] - `method` [EXTRACTED]
 - [[dot-edge()_4]] - `method` [EXTRACTED]
 - [[dot-hierarchies()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
@@ -115,8 +115,8 @@ struct Builder {
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[vector_94]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

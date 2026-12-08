@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 144"
+community: "Community 137"
 location: "L17"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_137
 ---
 
 # Source of truth: analytic composite fields
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:17](vscode://file/C:/Users/3agamawy/fiel
 - [[Design principles]] - `references` [INFERRED]
 - [[fieldgeom column STEP read-only and STL, faces become field leaves, an analytic field graph, batch f(p) with distance, face id and bound, Booleans are min and max, a GPU brick cache with a ce_f3cefd06]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_144
+#graphify/rationale #graphify/EXTRACTED #community/Community_137

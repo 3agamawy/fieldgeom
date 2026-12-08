@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 108"
 location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_108
 ---
 
 # .one_root()
@@ -70,6 +70,6 @@ in [[bezier.cpp]] · [src/brep/bezier.cpp:224](vscode://file/C:/Users/3agamawy/f
 - [[dot-solve()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Isolator]] - `method` [EXTRACTED]
-- [[value()_1]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_108

@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/boundary_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp) · 280 lines
+File [tests/boundary_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp) · 629 lines
 
 Recent commits:
 
+- 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
+- 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 
 Opening comment:
@@ -27,7 +29,7 @@ Opening comment:
 // against the STEP version of the same part.
 ```
 
-> [!abstract]- Full source (280 lines)
+> [!abstract]- Full source (629 lines)
 > ```cpp
 > // The table of a designed part (fieldgeom/boundary/table.h): against the design's own formula, and
 > // against the STEP version of the same part.
@@ -35,6 +37,7 @@ Opening comment:
 >
 > #include <algorithm>
 > #include <cmath>
+> #include <cstring>
 > #include <fstream>
 > #include <iostream>
 > #include <iterator>
@@ -45,7 +48,10 @@ Opening comment:
 >
 > #include "brep_support.h"
 > #include "fieldgeom/boundary/table.h"
+> #include "fieldgeom/brep/brick_score.h"
+> #include "fieldgeom/compile/formula.h"
 > #include "fieldgeom/eval/evaluator.h"
+> #include "fieldgeom/gpu/brick_engine.h"
 > #include "fieldgeom/graph/shape.h"
 >
 > namespace {
@@ -64,6 +70,41 @@ Opening comment:
 >   EXPECT_TRUE(fg::graph::from_json(text, shape, diagnostics)) << name;
 >   return fg::compile::compile(shape.graph, shape.root).program;
 > }
+>
+> // The formula in float32, as the GPU runs it (prim/formula.h), held against the true distance.
+> struct Quick {
+>   fg::compile::Formula formula;
+>   std::size_t asked = 0;
+>   std::size_t exact = 0;
+>   std::size_t side = 0;  // of the others, those that know the side
+>   std::size_t wrong = 0;
+>   double most = 0.0;  // the largest bound of an exact answer
+>
+>   explicit Quick(const fg::compile::Program& program) {
+>     std::string why;
+>     EXPECT_TRUE(fg::compile::make_formula(program, formula, why)) << why;
+>   }
+>   void ask(const std::string& name, const Vec3& p, const fg::eval::Sample& truth) {
+>     namespace f = fg::prim::formula;
+>     const f::View view = formula.view();
+>     const f::Answer a = f::evaluate(view, f::point(view, p.x, p.y, p.z));
+>     const double lo = a.lo;
+>     const double hi = a.hi;
+>     const double allowed = truth.error_bound;
+>     const bool right = lo <= truth.value + allowed && hi >= truth.value - allowed;
+>     if (a.state == f::kExact) {
+>       exact += 0.5 * (hi - lo) <= 1e-3 ? 1 : 0;
+>       most = std::max(most, 0.5 * (hi - lo));
+>     } else if (a.state == f::kSide) {
+>       ++side;
+>     }
+>     ++asked;
+>     if (!right && ++wrong <= 3) {
+>       ADD_FAILURE() << name << " at (" << p.x << ", " << p.y << ", " << p.z << "): float32 " << lo
+>                     << " to " << hi << ", the truth " << truth.value;
+>     }
+>   }
+> };
 >
 > // Half of the points anywhere around the part, half close to its surface.
 > std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
@@ -99,11 +140,13 @@ Opening comment:
 >   EXPECT_LE(info.tolerance, 2e-6) << name;
 >   std::size_t wrong = 0;
 >   std::size_t exact_before = 0;
+>   Quick quick(formula);
 >   std::size_t exact = 0;
 >   const std::vector<Vec3> points = points_around(t, fg::test::full_tier() ? 100000 : 6000);
 >   for (const Vec3& p : points) {
 >     const fg::eval::Detail f = fg::eval::evaluate(formula, p);
 >     const fg::eval::Sample s = fg::eval::evaluate(*t.program, p).sample;
+>     quick.ask(name, p, s);
 >     const double allowed = s.error_bound + f.field.rad() + 1e-9;
 >     const bool side = std::fabs(s.value) <= allowed || (s.value < 0.0) == (f.field.mid() < 0.0);
 >     const bool bound = std::fabs(f.field.mid()) <= std::fabs(s.value) + allowed;
@@ -122,7 +165,10 @@ Opening comment:
 >   std::cout << "[ measured ] " << name << ": " << info.faces << " faces, " << t.model->edges.size()
 >             << " edges, " << t.model->vertices.size() << " corners in " << 1e3 * t.seconds
 >             << " ms; exact at " << exact << " of " << points.size() << " points, before at "
->             << exact_before << "\n";
+>             << exact_before << "\n[ measured ]   the formula in float32: exact at " << quick.exact
+>             << ", only the side at " << quick.side << ", largest bound " << quick.most << " mm\n";
+>   EXPECT_EQ(quick.wrong, 0U) << name;
+>   EXPECT_LE(quick.most, 2e-3) << name;
 > }
 >
 > TEST(Boundary, EveryDesignAgreesWithItsFormula) {
@@ -136,6 +182,302 @@ Opening comment:
 >     const auto formula = design(name);
 >     ASSERT_NE(formula, nullptr) << name;
 >     agrees_with_its_formula(name, *formula, fg::boundary::build(*formula));
+>   }
+> }
+>
+> // Pockets that are drawn as boxes, cylinders, rings and balls become one shape in the formula, in
+> // whatever direction they go, and its answers are those of the table. With one piece a little off
+> // they stay as they are drawn, and are right too.
+> TEST(Boundary, APocketDrawnInPiecesBecomesOneShape) {
+>   struct Case {
+>     const char* name;
+>     double x, y;   // to the centres of the corners
+>     double r, e;   // the radius of the corners and of the edge at the floor
+>     double shift;  // of one corner
+>     std::size_t steps;
+>   };
+>   for (const Case& c : {Case{"corners", 12.0, 6.0, 4.0, 0.0, 0.0, 2},
+>                         {"slot", 12.0, 0.0, 4.0, 0.0, 0.0, 2},
+>                         {"slot across", 0.0, 7.0, 4.0, 0.0, 0.0, 2},
+>                         {"floor", 12.0, 6.0, 5.0, 2.0, 0.0, 2},
+>                         {"slot with floor", 9.0, 0.0, 5.0, 1.5, 0.0, 2},
+>                         {"round", 0.0, 0.0, 7.0, 2.0, 0.0, 2},
+>                         {"ball-nosed", 12.0, 6.0, 3.0, 3.0, 0.0, 2},
+>                         {"one piece off", 12.0, 6.0, 4.0, 0.0, 1e-3, 7}}) {
+>     for (int way = 0; way < 4; ++way) {
+>       Graph g;
+>       // The pocket goes down from z = 20 to z = 4, and 8 mm up out of the block.
+>       std::vector<double> turn;
+>       if (way == 1) turn = {1.0, 0.0, 0.0, 0.0, -1.0, 0.0, 0.0, 0.0, -1.0};
+>       if (way == 2) turn = {0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0};
+>       if (way == 3) turn = {0.6, 0.8, 0.0, 0.8, -0.6, 0.0, 0.0, 0.0, -1.0};
+>       const auto put = [&](NodeId n, double x, double y, double z, int along) {
+>         std::vector<fg::graph::Scalar> args{x, y, z};
+>         if (along == 0) args.insert(args.end(), {0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0});
+>         if (along == 1) args.insert(args.end(), {0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0});
+>         return g.add(Kind::Transform, std::span<const NodeId>(&n, 1), args);
+>       };
+>       std::vector<NodeId> pieces;
+>       const auto plate = [&](double r, double low) {
+>         const double h = 28.0 - low;
+>         const double z = 0.5 * (28.0 + low);
+>         if (c.x > 0.0) {
+>           pieces.push_back(
+>               put(g.add(Kind::Box, {},
+>                         {2.0 * (c.x + (c.y > 0.0 ? r : 0.0)), 2.0 * (c.y > 0.0 ? c.y : r), h}),
+>                   0.0, 0.0, z, 2));
+>         }
+>         if (c.y > 0.0 && (c.x == 0.0 || r > 0.0)) {
+>           pieces.push_back(
+>               put(g.add(Kind::Box, {},
+>                         {2.0 * (c.x > 0.0 ? c.x : r), 2.0 * (c.y + (c.x > 0.0 ? r : 0.0)), h}),
+>                   0.0, 0.0, z, 2));
+>         }
+>         for (int i = 0; i < 4 && r > 0.0; ++i) {
+>           if ((c.x == 0.0 && (i & 1) != 0) || (c.y == 0.0 && (i & 2) != 0)) continue;
+>           pieces.push_back(put(g.add(Kind::Cylinder, {}, {2.0 * r, h}),
+>                                (i & 1) != 0 ? c.x : -c.x - (i == 0 ? c.shift : 0.0),
+>                                (i & 2) != 0 ? c.y : -c.y, z, 2));
+>         }
+>       };
+>       plate(c.r, 4.0 + c.e);
+>       if (c.e > 0.0) {
+>         plate(c.r - c.e, 4.0);
+>         const double z = 4.0 + c.e;
+>         for (const double s : {-1.0, 1.0}) {
+>           if (c.y > 0.0)
+>             pieces.push_back(put(g.add(Kind::Cylinder, {}, {2.0 * c.e, 2.0 * c.y}),
+>                                  s * (c.x + c.r - c.e), 0.0, z, 1));
+>           if (c.x > 0.0)
+>             pieces.push_back(put(g.add(Kind::Cylinder, {}, {2.0 * c.e, 2.0 * c.x}), 0.0,
+>                                  s * (c.y + c.r - c.e), z, 0));
+>         }
+>         for (int i = 0; i < 4; ++i) {
+>           if ((c.x == 0.0 && (i & 1) != 0) || (c.y == 0.0 && (i & 2) != 0)) continue;
+>           const NodeId n = c.r > c.e ? g.add(Kind::Torus, {}, {2.0 * (c.r - c.e), 2.0 * c.e})
+>                                      : g.add(Kind::Sphere, {}, {2.0 * c.e});
+>           pieces.push_back(put(n, (i & 1) != 0 ? c.x : -c.x, (i & 2) != 0 ? c.y : -c.y, z, 2));
+>         }
+>       }
+>       const NodeId pocket = g.add(Kind::Union, pieces, std::span<const fg::graph::Scalar>());
+>       const NodeId block = put(g.add(Kind::Box, {}, {50.0, 40.0, 20.0}), 0.0, 0.0, 10.0, 2);
+>       NodeId root = g.add(Kind::Difference, {block, pocket}, {});
+>       if (!turn.empty()) {
+>         std::vector<fg::graph::Scalar> args{3.0, -2.0, 5.0};
+>         args.insert(args.end(), turn.begin(), turn.end());
+>         const NodeId straight = root;
+>         root = g.add(Kind::Transform, std::span<const NodeId>(&straight, 1), args);
+>       }
+>       const std::string name = std::string(c.name) + ", way " + std::to_string(way);
+>       const fg::compile::Compiled made = fg::compile::compile(g, root);
+>       ASSERT_NE(made.program, nullptr) << name << ": " << made.diagnostics[0].message;
+>       Quick quick(*made.program);
+>       EXPECT_EQ(quick.formula.steps.size(), c.steps) << name;
+>       const fg::boundary::Table table = fg::boundary::build(*made.program);
+>       if (c.shift != 0.0) {
+>         // No table: surfaces that almost touch. The formula needs none. The reference knows.
+>         std::mt19937_64 rng(0x5eed'0ff0);
+>         const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
+>         const Vec3 mid = 0.5 * (made.program->bounds.lo + made.program->bounds.hi);
+>         for (int i = 0; i < 4000; ++i) {
+>           const Vec3 p = mid + Vec3{30.0 * any(), 30.0 * any(), 30.0 * any()};
+>           const fg::eval::Sample s = fg::eval::evaluate(*made.program, p).sample;
+>           if (s.status == Status::Certified) quick.ask(name, p, s);
+>         }
+>         EXPECT_GE(quick.asked, 2000U) << name;
+>         EXPECT_EQ(quick.wrong, 0U) << name;
+>         continue;
+>       }
+>       ASSERT_NE(table.program, nullptr) << name << ": " << table.why;
+>       namespace f = fg::prim::formula;
+>       const f::View view = quick.formula.view();
+>       std::size_t off_leaf = 0;
+>       std::size_t other_face = 0;
+>       for (const Vec3& p : points_around(table, 2000)) {
+>         const fg::eval::Sample s = fg::eval::evaluate(*table.program, p).sample;
+>         quick.ask(name, p, s);
+>         // The nearest place is on the face of the drawing that the answer names. At an edge it can
+>         // be either of two, and a floor that several pieces make is named after one of them.
+>         const f::Answer a = f::evaluate(view, f::point(view, p.x, p.y, p.z));
+>         if (a.state == f::kExact) {
+>           const fg::compile::Formula::From from = quick.formula.source(a.step, a.face);
+>           const Vec3 at = p - (0.5 * (a.lo + a.hi)) * Vec3{a.gx, a.gy, a.gz};
+>           const auto said = fg::compile::leaf_eval(*made.program, from.leaf, at);
+>           const bool floor = a.step == 1 && a.face < 2;
+>           off_leaf += !floor && std::fabs(said.value.mid()) > 2e-3 ? 1 : 0;
+>           other_face += said.face != from.face ? 1 : 0;
+>         }
+>       }
+>       EXPECT_EQ(off_leaf, 0U) << name;
+>       EXPECT_EQ(quick.wrong, 0U) << name;
+>       EXPECT_LE(quick.most, 2e-3) << name;
+>       if (c.steps == 2) {
+>         EXPECT_GE(quick.exact, 1940U) << name;
+>         EXPECT_LE(other_face, 600U) << name;
+>         std::cout << "[ measured ] " << name << ": exact at " << quick.exact << " of "
+>                   << quick.asked << ", " << quick.side << " know the side, other face "
+>                   << other_face << "\n";
+>       }
+>     }
+>   }
+> }
+>
+> // Designs on the GPU by their formulas alone, many at once, with a solid beside them whose bricks
+> // were made before: the GPU gives the bits of the processor, and the true least clearance of every
+> // motion is where its score says.
+> TEST(Boundary, ManyDesignsAreScoredByTheirFormulas) {
+>   namespace brick = fg::brep::brick;
+>   struct One {
+>     std::shared_ptr<const fg::compile::Program> program;
+>     fg::boundary::Table table;
+>     fg::compile::Formula formula;
+>   };
+>   std::vector<One> all;
+>   std::vector<fg::prim::formula::View> views;
+>   for (const char* name : {"shape/block_with_hole", "shape/demo_block", "shape/milled_part",
+>                            "shape/rounded_pocket", "oracle/40-box-sphere-torus"}) {
+>     One one;
+>     one.program = design(name);
+>     ASSERT_NE(one.program, nullptr) << name;
+>     one.table = fg::boundary::build(*one.program);
+>     ASSERT_NE(one.table.solid, nullptr) << name;
+>     std::string why;
+>     ASSERT_TRUE(fg::compile::make_formula(*one.program, one.formula, why)) << why;
+>     all.push_back(std::move(one));
+>   }
+>   for (const One& one : all) views.push_back(one.formula.view());
+>   // The "fixture" is the first design by its bricks, off to one side.
+>   const auto bricks = fg::brep::build_bricks(all[0].table.solid, fg::brep::motion_options());
+>   ASSERT_NE(bricks, nullptr);
+>   fg::Frame3 aside;
+>   aside.origin = {70.0, 10.0, 0.0};
+>   const fg::Box3 box = all[0].table.solid->info().bounds;
+>   const std::vector<brick::Placed> fixture{brick::placed(bricks->view(), aside, box)};
+>
+>   // A slim tool in a holder that starts at points around each design.
+>   std::vector<brick::Ball> body;
+>   for (int i = 0; i < 8; ++i)
+>     body.push_back({0.0F, 0.0F, 2.0F + 2.0F * static_cast<float>(i), 2.0F});
+>   for (int i = 0; i < 3; ++i) {
+>     body.push_back({0.0F, 0.0F, 28.0F + 5.0F * static_cast<float>(i), 8.0F});
+>   }
+>   constexpr int kRuns = 60;
+>   constexpr int kSteps = 12;
+>   std::mt19937_64 rng(0x5eed'90de);
+>   const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
+>   std::vector<brick::Pose> poses;
+>   for (std::uint32_t d = 0; d < all.size(); ++d) {
+>     for (int r = 0; r < kRuns; ++r) {
+>       Vec3 at = points_around(all[d].table, kRuns)[static_cast<std::size_t>(r)];
+>       const Vec3 way{0.3 * any(), 0.3 * any(), 0.1 * any()};
+>       const bool upright = r % 2 == 0;
+>       float turn[4] = {1.0F, 0.0F, 0.0F, 0.0F};
+>       for (int k = 0; k < 4 && !upright; ++k) turn[k] = static_cast<float>(any());
+>       for (int i = 0; i < kSteps; ++i, at = at + way) {
+>         poses.push_back({at.x,
+>                          at.y,
+>                          at.z,
+>                          {turn[0], turn[1], turn[2], turn[3]},
+>                          d * kRuns + static_cast<std::uint32_t>(r),
+>                          d});
+>       }
+>     }
+>   }
+>   constexpr float kTolerance = 0.01F;
+>   for (const bool with : {false, true}) {
+>     const std::span<const brick::Placed> solids(fixture.data(), with ? 1 : 0);
+>     const fg::brep::Stand stand{all[0].table.solid.get(), aside};
+>     const std::span<const fg::brep::Stand> stands(&stand, with ? 1 : 0);
+>     std::vector<brick::Score> here(all.size() * kRuns);
+>     std::vector<brick::Open> open;
+>     ASSERT_EQ(fg::brep::check_poses(body, poses, here.size(), views.size()), "");
+>     fg::brep::score(solids, body, poses, kTolerance, here, open, 4, views);
+>     fg::brep::settle(stands, body, poses, kTolerance, here, open, 4);
+>
+>     std::size_t gouging = 0;
+>     std::size_t unsure = 0;
+>     std::size_t vague = 0;
+>     std::vector<double> least(here.size(), 1e30);
+>     std::vector<std::uint32_t> sure(here.size());   // poses that certainly cut in
+>     std::vector<std::uint32_t> maybe(here.size());  // and those that may
+>     for (const brick::Pose& p : poses) {
+>       const Vec3 v{p.turn[1], p.turn[2], p.turn[3]};
+>       const double w = p.turn[0];
+>       double one = 1e30;
+>       for (const brick::Ball& ball : body) {
+>         const Vec3 b{ball.x, ball.y, ball.z};
+>         const Vec3 c =
+>             Vec3{p.x, p.y, p.z} + b + (2.0 / (w * w + dot(v, v))) * cross(v, w * b + cross(v, b));
+>         double d = fg::eval::evaluate(*all[p.design].table.program, c).sample.value;
+>         if (with) d = std::min(d, all[0].table.solid->eval(to_local(aside, c)).value.mid());
+>         one = std::min(one, d - static_cast<double>(ball.radius));
+>       }
+>       least[p.run] = std::min(least[p.run], one);
+>       sure[p.run] += one < -static_cast<double>(kTolerance) - 1e-3 ? 1 : 0;
+>       maybe[p.run] += one < -static_cast<double>(kTolerance) + 1e-3 ? 1 : 0;
+>     }
+>     for (std::size_t i = 0; i < here.size(); ++i) {
+>       const brick::Score& s = here[i];
+>       const std::string where = "motion " + std::to_string(i) + (with ? " with the fixture" : "");
+>       EXPECT_GE(least[i], static_cast<double>(s.at_least) - 1e-5) << where;
+>       EXPECT_LE(least[i], static_cast<double>(s.clearance + s.bound) + 1e-5) << where;
+>       EXPECT_LE(s.gouging, maybe[i]) << where;
+>       EXPECT_GE(s.gouging + s.unsure, sure[i]) << where;
+>       gouging += s.gouging;
+>       unsure += s.unsure;
+>       vague += s.at_least < s.clearance - 2e-3F ? 1 : 0;
+>     }
+>     EXPECT_GT(gouging, 100U);
+>     EXPECT_LT(unsure * 10, poses.size());
+>     std::cout << "[ measured ] " << all.size() << " designs by formula" << (with ? ", fixture" : "")
+>               << ": " << poses.size() << " poses, " << gouging << " cut in, " << unsure
+>               << " unsure; " << vague << " of " << here.size() << " motions have a wide answer\n";
+>
+>     std::string why;
+>     std::shared_ptr<fg::gpu::BrickEngine> engine;
+>     if (with) {
+>       std::shared_ptr<fg::gpu::BrickEngine> made = fg::gpu::BrickEngine::create(*bricks, why);
+>       const fg::gpu::Place place{0, aside, box};
+>       if (made != nullptr) engine = fg::gpu::BrickEngine::join({made}, std::span(&place, 1), why);
+>     } else {
+>       engine = fg::gpu::BrickEngine::empty(why);
+>     }
+>     if (engine == nullptr) {
+>       ASSERT_EQ(fg::gpu::devices(), 0) << why;
+>       std::cout << "[ measured ] no GPU: " << why << "\n";
+>       continue;
+>     }
+>     ASSERT_TRUE(engine->designs(views, why)) << why;
+>     std::vector<brick::Score> there(here.size());
+>     fg::gpu::ScoreReport report;
+>     fg::gpu::BrickEngine* const engines[] = {engine.get()};
+>     ASSERT_TRUE(fg::gpu::score(engines, stands, body, poses, kTolerance, there, 4, report, why))
+>         << why;
+>     EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Score)), 0);
+>     // The same from poses that stay on the GPU, and after other poses in between.
+>     ASSERT_TRUE(engine->keep(poses, why)) << why;
+>     const std::vector<brick::Pose> others(poses.begin() + 100, poses.end());
+>     for (const bool other : {false, true, false}) {
+>       std::fill(there.begin(), there.end(), brick::Score{});
+>       const std::span<const brick::Pose> now = other ? others : poses;
+>       ASSERT_TRUE(fg::gpu::score(engines, stands, body, now, kTolerance, there, 4, report, why))
+>           << why;
+>       EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Score)) != 0,
+>                 other);
+>     }
+>     for (std::uint32_t d = 0; d < views.size(); ++d) {
+>       const std::vector<Vec3> points = points_around(all[d].table, 20000);
+>       std::vector<fg::prim::formula::Answer> got(points.size());
+>       fg::gpu::BrickTimes times;
+>       ASSERT_TRUE(engine->evaluate(d, points, got, times, why)) << why;
+>       std::size_t different = 0;
+>       for (std::size_t i = 0; i < points.size(); ++i) {
+>         const Vec3& p = points[i];
+>         const auto a = evaluate(views[d], fg::prim::formula::point(views[d], p.x, p.y, p.z));
+>         different += std::memcmp(&a, &got[i], sizeof(a)) != 0 ? 1 : 0;
+>       }
+>       EXPECT_EQ(different, 0U) << "design " << d;
+>     }
 >   }
 > }
 >
@@ -201,6 +543,8 @@ Opening comment:
 >   const auto half = [&](int lo, int hi) { return 0.5 * (lo + upto(hi - lo + 1)); };
 >   std::map<std::string, std::pair<int, std::string>> refused;
 >   int given = 0;
+>   std::size_t quick_exact = 0;
+>   std::size_t quick_wrong = 0;
 >   std::size_t wrong = 0;
 >   std::size_t asked = 0;
 >   const int designs = fg::test::full_tier() ? 3000 : 150;
@@ -268,9 +612,11 @@ Opening comment:
 >       continue;
 >     }
 >     ++given;
+>     Quick quick(*formula);
 >     for (const Vec3& p : points_around(t, t.model->splines.empty() ? 400 : 60)) {
 >       const fg::eval::Detail f = fg::eval::evaluate(*formula, p);
 >       const fg::eval::Sample s = fg::eval::evaluate(*t.program, p).sample;
+>       quick.ask("design " + std::to_string(n), p, s);
 >       const double allowed = s.error_bound + f.field.rad() + 1e-9;
 >       const bool right =
 >           (std::fabs(s.value) <= allowed || (s.value < 0.0) == (f.field.mid() < 0.0)) &&
@@ -284,8 +630,13 @@ Opening comment:
 >                       << "), the table " << s.value << " +- " << s.error_bound;
 >       }
 >     }
+>     quick_exact += quick.exact;
+>     quick_wrong += quick.wrong;
 >   }
 >   EXPECT_EQ(wrong, 0U);
+>   EXPECT_EQ(quick_wrong, 0U);
+>   std::cout << "[ measured ] their formulas in float32: exact at " << quick_exact << " of " << asked
+>             << " points, " << quick_wrong << " wrong\n";
 >   EXPECT_GE(given, designs * 8 / 10);
 >   std::cout << "[ measured ] random designs: " << given << " of " << designs << " got a table, "
 >             << wrong << " wrong answers at " << asked << " points\n";
@@ -313,11 +664,16 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_19]] - `contains` [EXTRACTED]
+- [[Quick]] - `contains` [EXTRACTED]
+- [[TEST()_18]] - `contains` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[brick_engine.h]] - `imports` [EXTRACTED]
+- [[brick_score.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[compileformula.h]] - `imports` [EXTRACTED]
+- [[cstring]] - `imports` [EXTRACTED]
 - [[design()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
@@ -325,11 +681,11 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
-- [[points_around()_1]] - `contains` [EXTRACTED]
+- [[points_around()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_92]] - `imports` [EXTRACTED]
+- [[string_96]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
-- [[vector_95]] - `imports` [EXTRACTED]
+- [[vector_98]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

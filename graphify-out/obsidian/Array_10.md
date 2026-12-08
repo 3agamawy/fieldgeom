@@ -23,6 +23,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[curves.cpp]] - `imports` [EXTRACTED]
 - [[engine_race.cpp]] - `imports` [EXTRACTED]
+- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]

@@ -18,6 +18,7 @@ tags:
 
 ## Connections
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[engine_race.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]

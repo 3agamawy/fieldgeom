@@ -1,12 +1,12 @@
 ---
-source_file: "src/prim/primitive.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 22"
-location: "L197"
+community: "Community 27"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_27
 ---
 
 # number()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primitive.cpp]] · [src/prim/primitive.cpp:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:197)
+in [[compile.cpp]] · [src/compile/compile.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:29)
 
 ```cpp
 std::string number(double x) {
@@ -26,9 +26,9 @@ std::string number(double x) {
 <!-- context:end -->
 
 ## Connections
-- [[check()_3]] - `calls` [EXTRACTED]
-- [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[size_error()]] - `calls` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[dot-sizes()]] - `calls` [EXTRACTED]
+- [[dot-transform_of()]] - `calls` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_27

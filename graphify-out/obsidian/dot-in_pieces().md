@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L521"
+community: "Community 104"
+location: "L622"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_104
 ---
 
 # .in_pieces()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::in_pieces` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:521](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:521)
+`fg::gpu::Engine::in_pieces` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:622](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:622)
 
 ```text
   // Runs `go` over the list, in pieces that are short enough for Windows.
@@ -39,4 +39,4 @@ tags:
 - [[Again]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_104

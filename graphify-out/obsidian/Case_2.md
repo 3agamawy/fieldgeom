@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 215"
-location: "L55"
+community: "Community 69"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_69
 ---
 
 # Case
@@ -14,24 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:55)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:285)
 
 ```cpp
+// ------------------------------------------------------------------------- two GPUs, two ways
 struct Case {
-  const char* id;           // SolidCraft's name of the case
-  double volume;            // their volume_mm3
-  double lo[3], hi[3];      // their bbox
-  NodeId (*build)(Graph&);  // the part, built here; a tool that cuts through reaches 1 mm beyond
+  std::string name;
+  fg::graph::Shape shape;
+  fg::compile::Formula formula;
+  fg::boundary::Table table;
+  std::vector<brick::Pose> poses;  // half of the runs from above, half from all sides
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[file_of()]] - `references` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
-- [[id_11]] - `defines` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[volume]] - `defines` [EXTRACTED]
+- [[Formula_11]] - `references` [EXTRACTED]
+- [[Pose]] - `references` [EXTRACTED]
+- [[Shape_22]] - `references` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
+- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[formula_10]] - `defines` [EXTRACTED]
+- [[load()_1]] - `references` [EXTRACTED]
+- [[name_30]] - `defines` [EXTRACTED]
+- [[poses_2]] - `defines` [EXTRACTED]
+- [[prepare()_1]] - `references` [EXTRACTED]
+- [[shape_23]] - `defines` [EXTRACTED]
+- [[steady()]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
+- [[table_1]] - `defines` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
+- [[versions()]] - `references` [EXTRACTED]
+- [[whole()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_69

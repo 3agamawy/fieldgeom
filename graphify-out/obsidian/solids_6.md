@@ -22,6 +22,6 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:320](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[Group_1]] - `defines` [EXTRACTED]
+- [[Group_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

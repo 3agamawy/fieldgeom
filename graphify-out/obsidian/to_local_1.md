@@ -24,13 +24,12 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:48](vscode://file/C:/Us
 
 ## Connections
 - [[Placement]] - `defines` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
-- [[meet()]] - `calls` [INFERRED]
+- [[meet()_1]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [INFERRED]
-- [[outline()]] - `calls` [INFERRED]
+- [[outline()_1]] - `calls` [INFERRED]
 - [[pipe_and_bend()]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
 - [[same()]] - `calls` [INFERRED]
-- [[value()]] - `calls` [INFERRED]
+- [[value()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_38

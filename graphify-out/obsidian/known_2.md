@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 254"
-location: "L92"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:92)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:117)
 
 ```cpp
   bool known = false;       // false: the patch does not belong to a solid of this scene

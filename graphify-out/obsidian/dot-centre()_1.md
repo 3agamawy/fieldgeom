@@ -22,10 +22,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()_1]] - `calls` [EXTRACTED]
+- [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[dot-is_open()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_6]] - `references` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[low()_2]] - `calls` [EXTRACTED]

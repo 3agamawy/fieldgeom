@@ -33,7 +33,7 @@ struct Motion {
 - [[motion_of()]] - `references` [EXTRACTED]
 - [[poses_1]] - `defines` [EXTRACTED]
 - [[runs_2]] - `defines` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[size_t_27]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

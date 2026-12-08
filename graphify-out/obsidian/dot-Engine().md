@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L317"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:317)
+`fg::gpu::Engine::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:332](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:332)
 
 ```text
   explicit Engine(int device)
@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-use()_2]] - `calls` [EXTRACTED]
+- [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

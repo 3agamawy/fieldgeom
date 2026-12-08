@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L215"
+location: "L217"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:215)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:217](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:217)
 
 ```text
 // The first run, kAgain false, takes `count` points. The second takes those on the list, from
@@ -44,9 +44,9 @@ __global__ void ask(Solids solids, const double* points, Answer* out, Again agai
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `calls` [INFERRED]
+- [[dot-add()_7]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
-- [[Answer]] - `references` [EXTRACTED]
+- [[Answer_2]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[may_look_again()]] - `calls` [INFERRED]

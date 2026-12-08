@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 86"
-location: "L403"
+community: "Community 51"
+location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_51
 ---
 
 # evaluate()
@@ -14,112 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:403](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:403)
+in [[reference.cpp]] · [src/eval/reference.cpp:295](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:295)
 
 ```cpp
-template <class Ask = NoVote>
-FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack,
-                      const Ask& ask = {}) {
-  Answer o;
-  if (cell.side == kAllRedo) {
-    o.face = kNoList;
-    return o;
-  }
-  const float error = cell.error;
-  float plus = kFar;   // the nearest feature that says outside
-  float minus = kFar;  // and the nearest that says inside
-  float best = kFar;
-  float unsure = kFar;  // the nearest face whose trim float32 cannot decide
-  float boxed = kFar;   // the nearest box with something in it that float32 cannot answer
-  float dark = kFar;    // the nearest face that is not evaluated
-  float open = kFar;    // the nearest of those three kinds, and the way off it
-  V3 off_open{0.0F, 0.0F, 0.0F};
-  std::uint32_t nearest = 0;
-  float extra = 0.0F;
-  V3 g{0.0F, 0.0F, 1.0F};
-  V3 normal{0.0F, 0.0F, 1.0F};
-  const float* v = words + cell.first;
-  for (std::uint32_t i = 0; i < cell.count; ++i) {
-    const std::uint32_t head = word(v);
-    const std::uint32_t kind = head & 15U;
-    const std::uint32_t face = word(v + 1);
-    float dist;
-    float w;
-    float sure;  // how large w must be to be believed
-    V3 y;
-    V3 up;
-    if (kind <= kTorus) {
-      const std::uint32_t voting = word(v + 2);
-      const float* numbers = v + 3;
-      const float* votes = numbers + size_of_face(kind);
-      v = votes + voting;
-      const FootF f = foot_of(head, numbers, p);
-      dist = size(f.off);
-      if (!f.valid || dist > best + 8.0F * error + allow) {
-        continue;
-      }
-      if (voting != 0U) {
-        int told = vote(head, votes, p, f, allow);
-        told = told == kUnsure ? ask(face) : told;
-        if (told == kOut) {
-          continue;
-        }
-        if (told == kUnsure) {
-          unsure = smaller(unsure, dist);
-          if (dist < open) {
-            open = dist;
-            off_open = f.off * f.n;
-          }
-          continue;
-        }
-        extra = told == kBeside ? allow : extra;
-      }
-      w = f.s;
-      sure = error;
-      y = f.off * f.n;
-      up = f.sense * f.n;
-    } else {
-      const Near n = nearby(head, v + 2, p);
-      v += 2 + size_of(head);
-      if (kind == kRedo || kind == kDark) {
-        float& least = kind == kRedo ? boxed : dark;
-        least = smaller(least, n.dist);
-        if (n.dist < open) {
-          open = n.dist;
-          off_open = n.y;
-        }
-        continue;
-      }
-      dist = n.dist;
-      w = n.w;
-      sure = error + 0.001F * dist;
-      y = n.y;
-      up = n.y;
-    }
-    if (!(w < -sure)) {
+Detail evaluate(const Program& program, const Vec3& p, const EvalOptions& options) {
+  Scratch scratch;
+  return evaluate_with(program, p, options, true, scratch);
+}
 ```
-*… 79 more lines: [include/fieldgeom/brep/brick_kernel.h:402-560](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:402)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-word()_1]] - `calls` [INFERRED]
-- [[Cell]] - `references` [EXTRACTED]
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[V3]] - `references` [EXTRACTED]
-- [[along()_1]] - `calls` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[foot_of()]] - `calls` [EXTRACTED]
-- [[larger()]] - `calls` [EXTRACTED]
-- [[lookup()_1]] - `calls` [EXTRACTED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
-- [[second_look()]] - `calls` [INFERRED]
-- [[side_of()_1]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [INFERRED]
-- [[size()]] - `calls` [EXTRACTED]
-- [[size_of()_1]] - `calls` [EXTRACTED]
-- [[size_of_face()]] - `calls` [EXTRACTED]
-- [[smaller()]] - `calls` [EXTRACTED]
-- [[vote()]] - `calls` [EXTRACTED]
+- [[Detail]] - `references` [EXTRACTED]
+- [[EvalOptions]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[TEST()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[evaluate_with()]] - `calls` [EXTRACTED]
+- [[reference.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_51

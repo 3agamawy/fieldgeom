@@ -1,12 +1,12 @@
 ---
-source_file: "docs/reports/DESIGNS.md"
+source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 58"
-location: "L40"
+community: "Community 269"
+location: "L53"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_269
 ---
 
 # What it does not do
@@ -14,24 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[DESIGNS|docs/reports/DESIGNS.md]] › Parts designed here: exact distances, on the GPU
+> [!quote] [[FORMULA_9|docs/reports/FORMULA.md]] › The formula of a design on the GPU
 > **What it does not do**
 >
-> - **The check is by samples, not a proof.** A finished table must be closed, and it is held against
->   the formula on both sides of its faces. A mistake smaller than the samples could pass.
-> - **Surfaces that touch are the hard part.** Where the numbers cannot tell, the design is refused.
-> - **No table for a design with an offset** (`rc_chassis`, `one_of_everything`).
-> - **No table for a design that holds a STEP solid**, such as soft jaws cut from a part
->   (`OPEN_QUESTIONS.md`, B14).
-> - **Edges that are no line, circle or ellipse are fitted** to within 0.000001 mm, and the processor
->   is slow near them.
-> - **The whole table is made again after every change.** Item 2 is about that.
+> - **It slows down with the number of shapes.** At 18 shapes the bricks are 2 to 3 times as fast, once
+>   they are made. For many toolpaths on one complex design that does not change, bricks stay better.
+> - **Other pockets drawn in pieces**, such as an L, keep their seams, and tool places near those can be
+>   unsure.
+> - **The stated error grows with the size of the part.** `milled_part` is 100 mm long and has
+>   the 0.0015 mm above. Larger parts are not measured.
+> - **No design that holds a STEP solid** (B14).
+> - **`18-hole-features` is a weak spot.** From above it does 6,925 toolpaths a second by its formula
+>   and 13,390 by bricks, and 60,082 of 2,048,000 places are unsure. Not understood yet.
+>
+> `fg` and the engine's interface ask the formula first (`RACE.md`).
+>
 
-Open in VS Code: [docs/reports/DESIGNS.md:40](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/DESIGNS.md:40)
+Open in VS Code: [docs/reports/FORMULA.md:53](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:53)
 <!-- context:end -->
 
 ## Connections
-- [[Parts designed here exact distances, on the GPU]] - `contains` [EXTRACTED]
-- [[one_of_everything()]] - `references` [INFERRED]
+- [[The formula of a design on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_269

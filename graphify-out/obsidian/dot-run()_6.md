@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 217"
-location: "L244"
+community: "Community 54"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_54
 ---
 
 # .run()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:244)
+`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:263)
 
 ```cpp
   JobState run() {
@@ -27,9 +27,8 @@ tags:
       return JobState::Failed;
     }
     // Without a certificate the caller asks for what min and max give by themselves.
-    const bool faces = options.certify != eval::Certify::None;
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, *scene, faces, threads,
-                        use);
+    const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
+    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
     const eval::Evaluator* evaluator = chosen.evaluator.get();
     // In pieces, so that the job can be cancelled and can say how far it is.
     const std::size_t piece =
@@ -51,9 +50,9 @@ tags:
 
 ## Connections
 - [[dot-cancelled()_4]] - `calls` [EXTRACTED]
-- [[dot-eval()_2]] - `calls` [INFERRED]
+- [[dot-eval()_3]] - `calls` [INFERRED]
 - [[dot-report()_5]] - `calls` [EXTRACTED]
 - [[EvalJobImpl]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_54

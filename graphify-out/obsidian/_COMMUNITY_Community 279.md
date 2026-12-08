@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 279
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Corner]] - code - src/boundary/table.cpp
-- [[p_8]] - code - src/boundary/table.cpp
-- [[slope_1]] - code - src/boundary/table.cpp
+- [[Tally_1]] - code - tests/solid_leaf_test.cpp
+- [[certified_1]] - code - tests/solid_leaf_test.cpp
+- [[failures]] - code - tests/solid_leaf_test.cpp
+- [[points_9]] - code - tests/solid_leaf_test.cpp
+- [[twin_certified]] - code - tests/solid_leaf_test.cpp
+- [[widest]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Corner]] - degree 5, connects to 3 communities
+- [[Tally_1]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "B-spline Forms"
-location: "L67"
+community: "Community 218"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-spline_Forms
+  - community/Community_218
 ---
 
 # exact_sum()
@@ -14,22 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:67)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:137)
 
 ```cpp
-Exact exact_sum(double x, double y) {
-  const double s = x + y;
-  const double bb = s - x;
-  const double e = (x - (s - bb)) + (y - bb);  // Knuth's two-sum: s + e is the exact sum
-  return {s, sign(e)};
+// a + b without rounding: the sum and what it leaves.
+FG_HD float exact_sum(float a, float b, float& rest) {
+  const float s = a + b;
+  const float bb = s - a;
+  rest = (a - (s - bb)) + (b - bb);
+  return s;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[sign()]] - `calls` [EXTRACTED]
+- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[moved()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-spline_Forms
+#graphify/code #graphify/EXTRACTED #community/Community_218

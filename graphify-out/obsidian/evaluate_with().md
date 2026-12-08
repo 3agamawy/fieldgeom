@@ -92,7 +92,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
-- [[dot-eval()_3]] - `calls` [EXTRACTED]
+- [[dot-eval()_4]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[Detail]] - `references` [EXTRACTED]
@@ -100,9 +100,9 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[Program]] - `references` [EXTRACTED]
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
+- [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[run()_5]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51
