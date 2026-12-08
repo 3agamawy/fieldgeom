@@ -21,7 +21,7 @@ tags:
 > `ENVIRONMENT.md` has said since the first gate. Nothing system-wide. I will do this at the start of
 > the bindings work unless you object.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:195](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:195)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:206](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:206)
 <!-- context:end -->
 
 ## Connections

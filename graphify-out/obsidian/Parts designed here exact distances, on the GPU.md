@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/DESIGNS.md`
+> [!quote] [[DESIGNS|docs/reports/DESIGNS.md]]
 > **Parts designed here: exact distances, on the GPU**
 >
 > 2026-12-07. First of the three items agreed after step 5 (`TASKS.md`), through a table of faces,

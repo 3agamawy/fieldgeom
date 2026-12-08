@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 222 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 223 lines
 
 Recent commits:
 
+- 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
 - 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
-- 2026-12-07 · `8a668d4ec` · Docs: step 5, stage 3
-- and 28 earlier
+- and 29 earlier
 
 ### Full text
 
@@ -166,8 +166,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 - [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
 - [!] A closed shell whose faces cross (A7): the small check exists for solids with freeform faces
   since 2026-12-08. Run it on every solid?
-- [!] 62 BenchCAD files whose solids are not closed as written (A10): read the ones that need no
-  repair? Turn mirrored fillets round with a warning?
+- [!] 62 BenchCAD files that our reader refuses as not closed (A10). Open CASCADE reads 61 of them
+  as valid. Read the 39 that need no repair? Take the outline's direction from the neighbours, with
+  a warning, in the other 22?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system

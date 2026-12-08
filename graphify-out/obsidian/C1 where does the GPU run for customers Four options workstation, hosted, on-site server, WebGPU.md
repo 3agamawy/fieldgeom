@@ -17,12 +17,10 @@ tags:
 **Why:** Recommendation: keep all four possible and decide after GATE 1 with measurements
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › A. Affecting Phase 1 results now
-> | What the file does | Files | What we could do |
-> |---|---|---|
-> | An edge is used four times: two parts of a solid touch along a line | 27 | Read it as valid: each pair of faces is told apart by direction and angle. No repair of the file |
-> | The same, and loops whose edges are not listed in order | 12 | The same, and put the edges of a loop in order |
-> | Two faces disagree about which side is outside (mirrored fillets) | 22 | Turn the face round, with a warning. That is a repair, and the brief rules out healing |
-> | Both the first and the third | 1 | Both |
+> **A10. Solids that our reader refuses as not closed: your decision, found 2026-12-08.** In the
+> BenchCAD edit set 62 files (4.2%) have a solid that breaks the rule for a closed solid as we read
+> it: every edge joins two faces, and the two run along it in opposite directions. So no point gets a
+> side. All were written by Open CASCADE.
 
 Open in VS Code: [docs/OPEN_QUESTIONS.md:146](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:146)
 <!-- context:end -->

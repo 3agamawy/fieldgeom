@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 401 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 412 lines
 
 Recent commits:
 
+- 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
-- 2026-12-06 · `bc95b2c7d` · docs: open questions on the toolpath format and on output without G-code
-- and 16 earlier
+- and 17 earlier
 
 ### Full text
 
@@ -145,6 +145,8 @@ meaning, and the engine still answers "certified".
   finds 10 coil springs in the BenchCAD set. In some the wire is clearly thicker than the gap between
   the end coils. In the others neighbouring turns overlap by about 0.003 mm. All ten now give no
   side. Before the check, the sides next to the overlap were wrong and called certain.
+- The set has 26 spring files. 12 torsion springs and 3 coil springs get every answer. These 10
+  coil springs run through themselves. One coil spring is invalid for Open CASCADE too (A10).
 - Your choice: should every solid be searched this way? It costs a little loading time. And should a
   solid like these springs count as one body, the union of what overlaps? That is more work.
 
@@ -172,16 +174,25 @@ files: what the reader reported, and the status of the field at 200 seeded point
   (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
   18.0% unknown, 0.2% bound-only.
 
-**A10. Solids that are not closed as written: your decision, found 2026-12-08.** In the BenchCAD
-edit set 62 files (4.2%) have a solid whose faces do not fit together by the rules of the format, so
-no inside is defined and no point gets a side. All were written by Open CASCADE. Three kinds:
+**A10. Solids that our reader refuses as not closed: your decision, found 2026-12-08.** In the
+BenchCAD edit set 62 files (4.2%) have a solid that breaks the rule for a closed solid as we read
+it: every edge joins two faces, and the two run along it in opposite directions. So no point gets a
+side. All were written by Open CASCADE.
 
-| What the file does | Files | What we could do |
-|---|---|---|
-| An edge is used four times: two parts of a solid touch along a line | 27 | Read it as valid: each pair of faces is told apart by direction and angle. No repair of the file |
-| The same, and loops whose edges are not listed in order | 12 | The same, and put the edges of a loop in order |
-| Two faces disagree about which side is outside (mirrored fillets) | 22 | Turn the face round, with a warning. That is a repair, and the brief rules out healing |
-| Both the first and the third | 1 | Both |
+Checked again the same day, after you asked whether the fault is the files' or ours:
+
+- A count from the text of the files alone, without the engine, marks the same 62 of the 1,490
+  files and no other. In the other 1,428 files all 215,861 edges between two faces keep the rule.
+  Both checks are ours and read the rule the same way.
+- Open CASCADE reads 61 of the 62 as valid solids, and their volumes fit its own count of points
+  inside. So these parts have a clear inside. "Faulty" fits one file of the 62.
+
+| What the file does | Files | The file or us | What we could do |
+|---|---|---|---|
+| An edge is used four times: two parts of a solid touch along a line | 27 | Us. Open CASCADE keeps the edge with its four faces and calls the solid valid | Read it as valid: each pair of faces is told apart by direction and angle. No repair of the file |
+| The same, and loops whose edges are not listed in order | 12 | Us, as above | The same, and put the edges of a loop in order |
+| One face runs round its outline the other way from all its neighbours. In 20 of 23 files it is a face on a torus: bent rods, turned parts, rounded edges | 22 | Not settled. Open CASCADE calls them valid. Whether it corrects them while reading could not be found out: its switches for that did not answer from Python. Torus faces as such are not the cause: 92 of them in 61 other files keep the rule | Take the direction from the neighbours, with a warning. A repair if the file is at fault, and the brief rules out healing |
+| The same, and loops not in order (a coil spring) | 1 | The file. Open CASCADE calls it invalid too | Keep refusing it |
 
 - Until you decide, they load, say what is wrong with them, and give no side.
 - Besides these, one closed part (2 files, the same solid) has no answer: an edge on a hyperbola
