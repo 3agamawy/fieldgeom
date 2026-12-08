@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 171"
+community: "Community 38"
 location: "L62"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_171
+  - community/Community_38
 ---
 
 # .speed()
@@ -44,4 +44,4 @@ double Curve::speed() const {
 - [[crossings()]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_171
+#graphify/code #graphify/INFERRED #community/Community_38

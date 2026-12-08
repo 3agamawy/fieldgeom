@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 26
 ---
 
 # Community 71
 
-**Members:** 19 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -33,6 +33,13 @@ Where its members come from:
 - [[SeverityNames]] - code
 - [[StandardExamples]] - code
 - [[TEST()_26]] - code - tests/core_test.cpp
+- [[bytes_of()]] - code - tests/core_test.cpp
+- [[mt19937_64_9]] - code
+- [[random_vec()]] - code - tests/core_test.cpp
+- [[span_23]] - code
+- [[string_75]] - code
+- [[uint8_t_7]] - code
+- [[uniform()_1]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
 - 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Damage Records]]
-- 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[TEST()_26]] - degree 31, connects to 11 communities
+- [[TEST()_26]] - degree 31, connects to 7 communities
+- [[random_vec()]] - degree 5, connects to 2 communities
+- [[bytes_of()]] - degree 5, connects to 1 community
+- [[uniform()_1]] - degree 4, connects to 1 community

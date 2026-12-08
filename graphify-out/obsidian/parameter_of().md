@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 230"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_230
 ---
 
 # parameter_of()
@@ -67,4 +67,4 @@ double parameter_of(const Curve& c, Vec3 p) noexcept {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_230

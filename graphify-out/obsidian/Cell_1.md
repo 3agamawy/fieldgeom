@@ -35,8 +35,8 @@ struct Cell {
 - [[near_count]] - `defines` [EXTRACTED]
 - [[size_5]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
-- [[x_12]] - `defines` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[x_13]] - `defines` [EXTRACTED]
 - [[y_9]] - `defines` [EXTRACTED]
 - [[z_11]] - `defines` [EXTRACTED]
 

@@ -38,10 +38,10 @@ struct Tally {
 - [[has]] - `defines` [EXTRACTED]
 - [[samples_5]] - `defines` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
-- [[shows_1]] - `defines` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[uint8_t_4]] - `references` [EXTRACTED]
-- [[unknown_4]] - `defines` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[shows]] - `defines` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
+- [[unknown_3]] - `defines` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

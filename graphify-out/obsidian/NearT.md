@@ -33,6 +33,6 @@ struct NearT {
 - [[dist_1]] - `defines` [EXTRACTED]
 - [[on_1]] - `defines` [EXTRACTED]
 - [[w]] - `defines` [EXTRACTED]
-- [[x_7]] - `defines` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_198

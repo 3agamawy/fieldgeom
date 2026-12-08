@@ -353,10 +353,10 @@ Opening comment:
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_91]] - `imports` [EXTRACTED]
+- [[string_92]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[update_wanted()_1]] - `contains` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
-- [[walk()]] - `contains` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
+- [[walk()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

@@ -44,6 +44,6 @@ fg::io::ImportResult tower(std::uint32_t levels) {
 - [[TEST()_28]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

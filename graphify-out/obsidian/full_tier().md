@@ -39,7 +39,7 @@ inline bool full_tier() {
 - [[TEST()_18]] - `calls` [INFERRED]
 - [[TEST()_15]] - `calls` [INFERRED]
 - [[TEST()_27]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[TEST()_16]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[expect_honest()]] - `calls` [INFERRED]

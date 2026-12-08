@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Diagnostics Test Helpers"
-location: "L58"
+community: "Community 240"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_240
 ---
 
 # unit()
@@ -14,24 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:58](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:58)
+in [[prim_support.h]] · [tests/prim_support.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:56)
 
-```python
-def unit(a):
-    return div(a, norm(a))
+```cpp
+// 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+inline double unit(std::mt19937_64& rng) {
+  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_5]] - `calls` [EXTRACTED]
-- [[dot-seg()]] - `calls` [EXTRACTED]
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[curve_tangent()]] - `calls` [EXTRACTED]
-- [[div()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_240

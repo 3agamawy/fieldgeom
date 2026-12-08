@@ -51,6 +51,6 @@ std::shared_ptr<GpuEvaluator> GpuKeeper::get(const std::shared_ptr<const compile
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

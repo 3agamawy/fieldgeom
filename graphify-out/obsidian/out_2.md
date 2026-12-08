@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 187"
-location: "L293"
+community: "Community 15"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_15
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:293)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:61)
 
 ```cpp
-  std::string out;
+  std::string out, err;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Writer]] - `defines` [EXTRACTED]
+- [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_15

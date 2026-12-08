@@ -32,7 +32,7 @@ Where its members come from:
 - [[cross()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[curve()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[distance_error()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[dot()]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dot()_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[entry()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[face()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[feet_of()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -42,14 +42,14 @@ Where its members come from:
 - [[length()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[most()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[near_to()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[norm()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[operator+()]] - code - include/fieldgeom/brep/brick_parts.h
+- [[norm()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[operator+()_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[root()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[span()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[spread()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[times()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[upper]] - code - include/fieldgeom/brep/brick_parts.h
-- [[x]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[y]] - code - include/fieldgeom/brep/brick_parts.h
 - [[z_1]] - code - include/fieldgeom/brep/brick_parts.h
 
@@ -65,7 +65,7 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_Community 95]]
 - 6 edges to [[_COMMUNITY_Community 120]]
 - 6 edges to [[_COMMUNITY_Community 140]]
-- 4 edges to [[_COMMUNITY_Community 182]]
+- 5 edges to [[_COMMUNITY_Community 182]]
 - 3 edges to [[_COMMUNITY_Community 195]]
 - 2 edges to [[_COMMUNITY_Community 66]]
 - 2 edges to [[_COMMUNITY_Community 198]]
@@ -73,7 +73,6 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 205]]
-- 1 edge to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 86]]

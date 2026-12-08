@@ -36,9 +36,9 @@ struct Shell {
 - [[closed_3]] - `defines` [EXTRACTED]
 - [[faces_6]] - `defines` [EXTRACTED]
 - [[is_void_1]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

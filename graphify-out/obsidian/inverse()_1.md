@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Diagnostics Test Helpers"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Diagnostics_Test_Helpers
 ---
 
 # inverse()
@@ -25,8 +25,8 @@ def inverse(f):
 <!-- context:end -->
 
 ## Connections
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[place()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

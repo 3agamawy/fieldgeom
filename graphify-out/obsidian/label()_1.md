@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 69"
-location: "L47"
+community: "Community 53"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_53
 ---
 
 # label()
@@ -14,23 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:47)
+in [[features.cpp]] · [apps/fg/features.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:33)
 
 ```cpp
-inline std::string label(const Case& c) {
-  std::string s(fg::prim::name(c.shape));
-  for (int i = 0; i < fg::prim::param_count(c.shape); ++i) {
-    s += ' ' + std::to_string(c.k[static_cast<std::size_t>(i)]);
-  }
-  return s;
+// A label in front of a line of a feature, as wide as the widest of the fixed ones.
+std::string label(std::string_view text) {
+  std::string out = "      " + std::string(text);
+  out.resize(std::max<std::size_t>(out.size() + 1, 15), ' ');
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [INFERRED]
-- [[prim_support.h]] - `contains` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[features.cpp]] - `contains` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
+- [[string_view_27]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_53

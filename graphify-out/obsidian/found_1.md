@@ -30,10 +30,10 @@ enum class Found : std::uint8_t {
 
 ## Connections
 - [[ByName]] - `case_of` [EXTRACTED]
-- [[Missing_3]] - `case_of` [EXTRACTED]
+- [[Missing_2]] - `case_of` [EXTRACTED]
 - [[NotFound]] - `case_of` [EXTRACTED]
 - [[Resolved]] - `references` [EXTRACTED]
-- [[Waiting_1]] - `case_of` [EXTRACTED]
+- [[Waiting]] - `case_of` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

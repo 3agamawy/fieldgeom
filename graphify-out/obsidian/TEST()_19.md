@@ -36,7 +36,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
 - [[design()]] - `calls` [EXTRACTED]
 - [[half_2]] - `calls` [INFERRED]
-- [[points_around()]] - `calls` [EXTRACTED]
+- [[points_around()_1]] - `calls` [EXTRACTED]
 - [[to_string()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

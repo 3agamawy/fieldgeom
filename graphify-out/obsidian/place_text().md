@@ -34,10 +34,10 @@ std::string place_text(const Frame3& f) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[number()_3]] - `calls` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

@@ -58,12 +58,12 @@ Where its members come from:
 - [[levels_]] - code - include/fieldgeom/core/json.h
 - [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out_]] - code - include/fieldgeom/core/json.h
-- [[size_t_12]] - code
-- [[string_37]] - code
+- [[size_t_14]] - code
 - [[string_38]] - code
-- [[string_view_16]] - code
+- [[string_39]] - code
+- [[string_view_15]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_38]] - code
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -80,9 +80,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 

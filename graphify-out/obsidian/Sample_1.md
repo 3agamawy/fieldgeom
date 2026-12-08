@@ -35,8 +35,8 @@ struct Sample {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[error_bound]] - `defines` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
-- [[gradient_1]] - `defines` [EXTRACTED]
-- [[patch_2]] - `defines` [EXTRACTED]
+- [[gradient]] - `defines` [EXTRACTED]
+- [[patch_3]] - `defines` [EXTRACTED]
 - [[status_3]] - `defines` [EXTRACTED]
 - [[value_1]] - `defines` [EXTRACTED]
 

@@ -58,6 +58,6 @@ struct Chosen {
 - [[card_1]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[evaluator_1]] - `defines` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

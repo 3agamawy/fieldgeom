@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 93"
+community: "Community 169"
 location: "L226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_169
 ---
 
 # face_loops()
@@ -28,13 +28,13 @@ inline LoopPoints face_loops(const brep::Model& m, const brep::Face& face, int p
 <!-- context:end -->
 
 ## Connections
-- [[Face_26]] - `references` [EXTRACTED]
+- [[Face_9]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_5]] - `references` [EXTRACTED]
 - [[TEST()_15]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[loop_points()]] - `calls` [EXTRACTED]
 - [[to_boundary()]] - `calls` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_169

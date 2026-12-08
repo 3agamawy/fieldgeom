@@ -157,9 +157,9 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [INFERRED]
 - [[archivePROJECT_BRIEF_v2_step_first_draft]] - `references` [INFERRED]
-- [[build.ps1]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
+- [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_47

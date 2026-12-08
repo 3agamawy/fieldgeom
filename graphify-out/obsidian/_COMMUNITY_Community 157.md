@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 45
 ---
 
 # Community 157
 
-**Members:** 22 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Filler()]] - code - src/brep/bricks_build.cpp
+- [[dot-add()_4]] - code - src/brep/bricks_build.cpp
 - [[dot-add()_5]] - code - src/brep/bricks_build.cpp
 - [[dot-all()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-box()]] - code - src/brep/bricks_build.cpp
@@ -29,13 +31,34 @@ Where its members come from:
 - [[dot-normal_of()]] - code - src/brep/bricks_build.cpp
 - [[dot-tip()]] - code - src/brep/bricks_build.cpp
 - [[dot-use()_1]] - code - src/brep/bricks_build.cpp
+- [[Corner_1]] - code - src/brep/bricks_build.cpp
 - [[Filler]] - code - src/brep/bricks_build.cpp
+- [[Point]] - code - src/brep/bricks_build.cpp
+- [[Points]] - code - src/brep/bricks_build.cpp
+- [[Tables_3]] - code
+- [[all]] - code - src/brep/bricks_build.cpp
+- [[at_2]] - code - src/brep/bricks_build.cpp
+- [[bend()]] - code - src/brep/bricks_build.cpp
+- [[bricks_build.cpp]] - code - src/brep/bricks_build.cpp
+- [[by_1]] - code - src/brep/bricks_build.cpp
+- [[chain_of()]] - code - src/brep/bricks_build.cpp
 - [[chains_]] - code - src/brep/bricks_build.cpp
+- [[condition_variable_1]] - concept
+- [[corners_of()]] - code - src/brep/bricks_build.cpp
+- [[cusp_side()]] - code - src/brep/bricks_build.cpp
 - [[first_]] - code - src/brep/bricks_build.cpp
 - [[flat()]] - code - src/brep/bricks_build.cpp
+- [[grows_at()]] - code - src/brep/bricks_build.cpp
+- [[left]] - code - src/brep/bricks_build.cpp
+- [[left_of()]] - code - src/brep/bricks_build.cpp
 - [[mid_]] - code - src/brep/bricks_build.cpp
+- [[name_15]] - code - src/brep/bricks_build.cpp
+- [[normal]] - code - src/brep/bricks_build.cpp
 - [[plain()]] - code - src/brep/bricks_build.cpp
-- [[unit()]] - code - src/brep/bricks_build.cpp
+- [[uint32_t_14]] - code
+- [[unit()_2]] - code - src/brep/bricks_build.cpp
+- [[unordered_map_3]] - code
+- [[x_8]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,26 +68,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 12]]
-- 12 edges to [[_COMMUNITY_Community 219]]
-- 8 edges to [[_COMMUNITY_Community 211]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 251]]
+- 15 edges to [[_COMMUNITY_Community 154]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 89]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 162]]
+- 4 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 142]]
+- 4 edges to [[_COMMUNITY_Community 268]]
 - 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 215]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Filler]] - degree 28, connects to 7 communities
-- [[unit()]] - degree 12, connects to 5 communities
-- [[flat()]] - degree 10, connects to 5 communities
-- [[dot-normal_of()]] - degree 8, connects to 4 communities
-- [[dot-edge_entries()]] - degree 12, connects to 3 communities
+- [[bricks_build.cpp]] - degree 30, connects to 9 communities
+- [[chain_of()]] - degree 11, connects to 6 communities
+- [[left_of()]] - degree 9, connects to 5 communities
+- [[Filler]] - degree 28, connects to 4 communities
+- [[corners_of()]] - degree 13, connects to 4 communities

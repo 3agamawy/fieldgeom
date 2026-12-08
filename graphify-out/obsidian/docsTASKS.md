@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 207 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 210 lines
 
 Recent commits:
 
+- 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
 - 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `995d6a2df` · docs: step 5 stage 2 measured
 - 2026-12-07 · `5b1539496` · docs: the fingerprint of a part is asked for (U30)
 - 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
-- and 22 earlier
+- and 23 earlier
 
 ### Full text
 
@@ -124,6 +124,9 @@ are confirmed with you before it starts, and each ends with a stop to show the r
     fail at all 5,000 points when the old mistake (G31) is put back
 - [ ] 2. Small changes, with a fixture: only what changed is prepared again. With it, simulations
   that an AI can call, with an engine that stays loaded (B15)
+  - [ ] First, agreed on 2026-12-07: the raw formula of a design runs on the GPU and answers what it
+    is certain of. The table is only made where exact distances are needed and the formula is not
+    certain. Measured against the table before it is relied on
   - [ ] Look at this with it: where surfaces that touch leave a doubt, give up only the area around
     that spot and keep the rest of the table, instead of refusing all of it
 - [ ] 3. Freeform faces

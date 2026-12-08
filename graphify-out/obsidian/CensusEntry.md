@@ -35,15 +35,15 @@ struct CensusEntry {
 - [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - `implements` [INFERRED]
 - [[P1.9 census, accounting, diagnostics]] - `implements` [INFERRED]
 - [[Treatment]] - `references` [EXTRACTED]
-- [[count_11]] - `defines` [EXTRACTED]
+- [[count_10]] - `defines` [EXTRACTED]
 - [[ignored_4]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[kind_24]] - `defines` [EXTRACTED]
 - [[reported_2]] - `defines` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
 - [[type_2]] - `defines` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 - [[used_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

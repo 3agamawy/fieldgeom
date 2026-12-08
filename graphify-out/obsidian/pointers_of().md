@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 180"
+community: "Community 41"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_41
 ---
 
 # pointers_of()
@@ -87,14 +87,14 @@ OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[set_origin()]] - `calls` [INFERRED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_63]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Community_41

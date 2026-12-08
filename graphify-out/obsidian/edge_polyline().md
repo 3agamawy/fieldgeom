@@ -56,7 +56,7 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[holds_apex()]] - `calls` [EXTRACTED]

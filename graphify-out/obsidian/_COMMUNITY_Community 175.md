@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_9]] - code
+- [[Face_11]] - code
 - [[Model_6]] - code
 - [[edge_text()]] - code - src/brep/fingerprint_text.cpp
 - [[equation_text()]] - code - src/brep/fingerprint_text.cpp
@@ -22,13 +22,13 @@ Where its members come from:
 - [[fingerprint_text.cpp]] - code - src/brep/fingerprint_text.cpp
 - [[mm()]] - code - src/brep/fingerprint_text.cpp
 - [[number()_2]] - code - src/brep/fingerprint_text.cpp
-- [[place()]] - code - src/brep/fingerprint_text.cpp
+- [[place()_1]] - code - src/brep/fingerprint_text.cpp
 - [[plain()_1]] - code - src/brep/fingerprint_text.cpp
 - [[read_edge()]] - code - src/brep/fingerprint_text.cpp
 - [[read_equation()]] - code - src/brep/fingerprint_text.cpp
 - [[read_face()]] - code - src/brep/fingerprint_text.cpp
 - [[read_spline()]] - code - src/brep/fingerprint_text.cpp
-- [[string_29]] - code
+- [[string_31]] - code
 - [[surface_text()]] - code - src/brep/fingerprint_text.cpp
 - [[way()]] - code - src/brep/fingerprint_text.cpp
 
@@ -41,19 +41,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 154]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 180]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 230]]
 - 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[fingerprint_text.cpp]] - degree 22, connects to 5 communities
+- [[fingerprint_text.cpp]] - degree 22, connects to 6 communities
 - [[read_spline()]] - degree 6, connects to 3 communities
 - [[edge_text()]] - degree 10, connects to 2 communities
 - [[equation_text()]] - degree 8, connects to 2 communities

@@ -34,8 +34,8 @@ std::vector<Status> check(const graph::Shape& shape, const compile::Program* pro
 - [[CheckOptions]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Shape_10]] - `references` [EXTRACTED]
-- [[Status_7]] - `references` [EXTRACTED]
+- [[Status_6]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 20"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_20
 ---
 
 # .side()
@@ -35,6 +35,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:109](vscode://file/C:/Users/3agamawy
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Side]] - `references` [EXTRACTED]
 - [[same()]] - `calls` [INFERRED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_20

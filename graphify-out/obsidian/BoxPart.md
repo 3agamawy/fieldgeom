@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 258"
+community: "Community 103"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_103
 ---
 
 # BoxPart
@@ -25,4 +25,4 @@ in [[elements.h]] · [src/mesh/elements.h:22](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Kind_3]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_103

@@ -61,6 +61,6 @@ int inspect(const std::vector<std::string>& args, std::string& out, std::string&
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[run()_3]] - `calls` [EXTRACTED]
 - [[string_50]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_133

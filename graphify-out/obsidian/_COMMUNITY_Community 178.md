@@ -21,15 +21,15 @@ Where its members come from:
 - [[Eval]] - code
 - [[OffsetsScaleAndComplement]] - code
 - [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_10]] - code - tests/eval_test.cpp
+- [[TEST()_9]] - code - tests/eval_test.cpp
 - [[TheBlockWithAHole]] - code
 - [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
 - [[TouchingPartsReportABoundOnly]] - code
 - [[UnionOfTwoSpheres]] - code
 - [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
 - [[block_2]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[g_1]] - code - tests/eval_test.cpp
+- [[block_with_hole()]] - code - tests/eval_test.cpp
+- [[g_2]] - code - tests/eval_test.cpp
 - [[hole]] - code - tests/eval_test.cpp
 - [[part_4]] - code - tests/eval_test.cpp
 
@@ -41,13 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 21, connects to 5 communities
+- [[TEST()_9]] - degree 21, connects to 5 communities
 - [[Block]] - degree 8, connects to 2 communities
-- [[block_with_hole()_1]] - degree 3, connects to 1 community
+- [[block_with_hole()]] - degree 3, connects to 1 community

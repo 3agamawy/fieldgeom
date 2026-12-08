@@ -19,7 +19,7 @@ Where its members come from:
 - [[EveryNumberCounts]] - code
 - [[Part_1]] - code - tests/shape_fingerprint_test.cpp
 - [[ShapeFingerprint]] - code
-- [[TEST()_6]] - code - tests/shape_fingerprint_test.cpp
+- [[TEST()_7]] - code - tests/shape_fingerprint_test.cpp
 - [[TheFormulaHasTheSurfaceOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter]] - code
 - [[WhatHasNoFormulaSaysSo]] - code
@@ -29,7 +29,7 @@ Where its members come from:
 - [[parts()]] - code - tests/shape_fingerprint_test.cpp
 - [[placed()]] - code - tests/shape_fingerprint_test.cpp
 - [[root_1]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_27]] - code
+- [[vector_30]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,10 +46,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 85]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[TEST()_6]] - degree 15, connects to 3 communities
+- [[TEST()_7]] - degree 15, connects to 3 communities
 - [[parts()]] - degree 8, connects to 3 communities
 - [[placed()]] - degree 5, connects to 3 communities
 - [[Part_1]] - degree 8, connects to 2 communities

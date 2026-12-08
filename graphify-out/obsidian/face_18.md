@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 39"
-location: "L159"
+community: "Community 258"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_258
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:159)
+in [[table.cpp]] · [src/boundary/table.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:54)
 
 ```cpp
-  const u32* face;
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_258

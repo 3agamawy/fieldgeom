@@ -17,20 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Enginecreate()]] - `references` [EXTRACTED]
-- [[Engineevaluate()]] - `references` [EXTRACTED]
-- [[Engineimport()]] - `references` [EXTRACTED]
-- [[Engineimport_file()]] - `references` [EXTRACTED]
-- [[Engineload()]] - `references` [EXTRACTED]
-- [[Engineload_file()]] - `references` [EXTRACTED]
-- [[Enginesurface()]] - `references` [EXTRACTED]
-- [[EvalJobEvalJob()]] - `references` [EXTRACTED]
-- [[ImportJobImpl]] - `references` [EXTRACTED]
-- [[ImportJobImportJob()]] - `references` [EXTRACTED]
-- [[ImporterRegistryadd()]] - `references` [EXTRACTED]
-- [[JobJob()]] - `references` [EXTRACTED]
-- [[LoadJobImpl]] - `references` [EXTRACTED]
-- [[LoadJobLoadJob()]] - `references` [EXTRACTED]
-- [[SurfaceJobSurfaceJob()]] - `references` [EXTRACTED]
+- [[ImporterRegistry]] - `references` [EXTRACTED]
+- [[Job]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

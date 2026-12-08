@@ -36,8 +36,8 @@ tags:
 - [[inst]] - `defines` [EXTRACTED]
 - [[mapped_1]] - `defines` [EXTRACTED]
 - [[solids_7]] - `defines` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 - [[usage_1]] - `defines` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

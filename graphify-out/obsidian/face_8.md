@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 17"
-location: "L33"
+community: "Community 142"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_142
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:33)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:58)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
+  std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
+  std::uint32_t v1 = kNoIndex;                   // and where it ends
+  std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_142

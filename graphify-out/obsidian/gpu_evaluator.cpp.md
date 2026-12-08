@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # gpu_evaluator.cpp
@@ -227,7 +227,7 @@ Opening comment:
 - [[dot-get()_1]] - `contains` [EXTRACTED]
 - [[dot-range()]] - `contains` [EXTRACTED]
 - [[dot-use()]] - `contains` [EXTRACTED]
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_3]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -237,11 +237,11 @@ Opening comment:
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[impl_]] - `contains` [EXTRACTED]
 - [[new]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

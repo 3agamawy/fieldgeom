@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 47"
+community: "Community 133"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # Status: early development; P1 and fg are done; the engine does not produce a field yet
@@ -15,11 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom
-> **Status:** early development, on the CPU. Steps 1 and 2 of Phase 1 are done. The engine reads a
-> STEP file (P1), turns each solid into a distance field with a certified error bound, and answers
-> queries on it: `fg probe` at any point, slices in `fg view`. Parts can also be written directly as
-> fields, in the engine's own shape file, with named parameters and features that check themselves.
-> Faces on B-spline surfaces are not converted yet (P5), and nothing runs on the GPU yet (P3).
+> **Status:** early development. The engine reads STEP files and its own shape files, turns each part
+> into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
+> `fg probe` at any point, slices and surfaces in `fg view`. Faces on B-spline surfaces are not
+> converted yet (P5).
 
 Open in VS Code: [README.md:13](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:13)
 <!-- context:end -->
@@ -28,4 +27,4 @@ Open in VS Code: [README.md:13](vscode://file/C:/Users/3agamawy/fieldgeom/README
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_133

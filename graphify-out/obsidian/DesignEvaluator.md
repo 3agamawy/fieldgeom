@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
+community: "Community 221"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_221
 ---
 
 # DesignEvaluator
@@ -57,8 +57,8 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[dot-range()_3]] - `method` [EXTRACTED]
 - [[Evaluator]] - `inherits` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[faces_]] - `defines` [EXTRACTED]
+- [[faces__1]] - `defines` [EXTRACTED]
 - [[formula_]] - `defines` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_221

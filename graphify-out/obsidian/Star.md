@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 262"
 location: "L906"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_262
 ---
 
 # Star
@@ -111,6 +111,6 @@ struct Star {
 - [[hole_1]] - `defines` [EXTRACTED]
 - [[kHalf]] - `defines` [EXTRACTED]
 - [[kSides]] - `defines` [EXTRACTED]
-- [[vector_81]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_262

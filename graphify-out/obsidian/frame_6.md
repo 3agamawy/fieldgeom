@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 35"
-location: "L100"
+community: "Community 247"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_247
 ---
 
 # frame
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:100)
+in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h:25)
 
 ```cpp
-  Frame3 frame;
+  std::string missing;    // what, when it is not complete
+  std::string equation;   // the text, with the code in it
+  Frame3 frame;           // the part's own frame, in the coordinates of the model
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[Fingerprint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_247

@@ -329,12 +329,12 @@ Opening comment:
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape()_2]] - `contains` [EXTRACTED]
-- [[string_91]] - `imports` [EXTRACTED]
+- [[string_92]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[triangle()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 - [[volume()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

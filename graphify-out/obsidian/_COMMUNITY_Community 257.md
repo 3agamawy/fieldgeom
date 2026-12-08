@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 257
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Grow]] - code - src/graph/fingerprint.cpp
-- [[Leaf_4]] - code - src/graph/fingerprint.cpp
-- [[Max_1]] - code - src/graph/fingerprint.cpp
-- [[Min_1]] - code - src/graph/fingerprint.cpp
-- [[Negate]] - code - src/graph/fingerprint.cpp
-- [[Op]] - code - src/graph/fingerprint.cpp
+- [[Average()]] - code - speedtest/run.ps1
+- [[Get-Lead()]] - code - speedtest/run.ps1
+- [[Limit-Processor()]] - code - speedtest/run.ps1
+- [[Measure-Gpu()]] - code - speedtest/run.ps1
+- [[Measure-Processor()]] - code - speedtest/run.ps1
+- [[Num()_1]] - code - speedtest/run.ps1
+- [[Restore-Plan()]] - code - speedtest/run.ps1
+- [[Say()]] - code - speedtest/run.ps1
+- [[Set-Clock()]] - code - speedtest/run.ps1
+- [[run.ps1]] - code - speedtest/run.ps1
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +31,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_257
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-
-## Top bridge nodes
-- [[Op]] - degree 7, connects to 2 communities

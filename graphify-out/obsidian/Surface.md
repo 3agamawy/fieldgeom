@@ -39,7 +39,7 @@ struct Surface {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[array_8]] - `references` [EXTRACTED]
-- [[box_16]] - `defines` [EXTRACTED]
+- [[box_17]] - `defines` [EXTRACTED]
 - [[boxed_1]] - `defines` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[frame_9]] - `defines` [EXTRACTED]

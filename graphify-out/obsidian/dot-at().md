@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 171"
+community: "Community 38"
 location: "L60"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_171
+  - community/Community_38
 ---
 
 # .at()
@@ -51,4 +51,4 @@ Vec3 Curve::at(double t) const {
 - [[fit()]] - `calls` [INFERRED]
 - [[followed()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_171
+#graphify/code #graphify/INFERRED #community/Community_38

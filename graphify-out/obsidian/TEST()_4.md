@@ -81,10 +81,10 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[load_path()]] - `calls` [EXTRACTED]
 - [[next_text()]] - `calls` [EXTRACTED]
 - [[number_at()]] - `calls` [EXTRACTED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
-- [[scene_10]] - `calls` [EXTRACTED]
-- [[shape()_1]] - `calls` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
+- [[scene_8]] - `calls` [EXTRACTED]
+- [[shape()]] - `calls` [EXTRACTED]
 - [[unbase64()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_15

@@ -676,7 +676,7 @@ Opening comment:
 - [[Case_3]] - `contains` [EXTRACTED]
 - [[TEST()_14]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_1]] - `contains` [EXTRACTED]
+- [[at()_3]] - `contains` [EXTRACTED]
 - [[brute_nearest()_1]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -687,7 +687,7 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[implicit()]] - `contains` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[make_stretch()]] - `contains` [EXTRACTED]
 - [[poly()]] - `contains` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
@@ -696,6 +696,6 @@ Opening comment:
 - [[random_frame()_1]] - `contains` [EXTRACTED]
 - [[random_surface()]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

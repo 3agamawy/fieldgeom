@@ -30,8 +30,8 @@ Frame3 any_place(std::mt19937_64& rng) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [INFERRED]
 - [[mt19937_64_1]] - `references` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 

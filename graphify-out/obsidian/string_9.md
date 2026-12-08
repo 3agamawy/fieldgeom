@@ -20,7 +20,7 @@ tags:
 - [[Named]] - `references` [EXTRACTED]
 - [[probe()_1]] - `references` [EXTRACTED]
 - [[read_points()]] - `references` [EXTRACTED]
-- [[text_of()_2]] - `references` [EXTRACTED]
+- [[text_of()_1]] - `references` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

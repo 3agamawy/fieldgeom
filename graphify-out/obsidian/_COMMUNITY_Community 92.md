@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 20
 ---
 
 # Community 92
 
-**Members:** 12 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,6 +15,7 @@ Where its members come from:
 
 ## Members
 - [[AModelWithoutSolidsHasNoBox]] - code
+- [[Box_1]] - code - tests/report_test.cpp
 - [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
 - [[NamesTheFileWithoutItsFolders]] - code
 - [[NothingInAStringCanEndAScriptBlock]] - code
@@ -26,6 +27,13 @@ Where its members come from:
 - [[TheLayoutIsFixed]] - code
 - [[TheTextFormSaysTheSame]] - code
 - [[TheTotalBoxHoldsEveryPlacedPart]] - code
+- [[Transform_4]] - code - include/fieldgeom/core/vec.h
+- [[max_3]] - code - tests/report_test.cpp
+- [[min_3]] - code - tests/report_test.cpp
+- [[placed_10]] - code - tests/report_test.cpp
+- [[uint32_t_56]] - code
+- [[uint64_t_37]] - code
+- [[walk()_1]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,9 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[TEST()_30]] - degree 16, connects to 3 communities
+- [[TEST()_30]] - degree 16, connects to 2 communities
+- [[walk()_1]] - degree 8, connects to 2 communities
+- [[Box_1]] - degree 7, connects to 2 communities
+- [[Transform_4]] - degree 4, connects to 2 communities

@@ -30,25 +30,25 @@ Where its members come from:
 - [[feature_3]] - code - include/fieldgeom/graph/feature.h
 - [[id_13]] - code - include/fieldgeom/graph/feature.h
 - [[inputs_1]] - code - include/fieldgeom/graph/feature.h
-- [[kind_20]] - code - include/fieldgeom/graph/feature.h
 - [[kind_21]] - code - include/fieldgeom/graph/feature.h
+- [[kind_22]] - code - include/fieldgeom/graph/feature.h
 - [[makers]] - code - include/fieldgeom/graph/feature.h
 - [[name_28]] - code - include/fieldgeom/graph/feature.h
 - [[node_13]] - code - include/fieldgeom/graph/feature.h
 - [[note_3]] - code - include/fieldgeom/graph/feature.h
+- [[number_1]] - code - include/fieldgeom/graph/feature.h
 - [[number_2]] - code - include/fieldgeom/graph/feature.h
 - [[number_3]] - code - include/fieldgeom/graph/feature.h
-- [[number_4]] - code - include/fieldgeom/graph/feature.h
 - [[origin_2]] - code - include/fieldgeom/graph/feature.h
 - [[owner_3]] - code - include/fieldgeom/feature/check.h
 - [[relations]] - code - include/fieldgeom/graph/feature.h
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
-- [[string_65]] - code
+- [[string_62]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
 - [[to_2]] - code - include/fieldgeom/graph/feature.h
-- [[uint32_t_44]] - code
+- [[uint32_t_40]] - code
 - [[v_5]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -59,8 +59,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 186]]
-- 5 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 80]]
 - 5 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 3 edges to [[_COMMUNITY_Community 57]]
 - 2 edges to [[_COMMUNITY_Community 35]]
@@ -70,7 +70,6 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 216]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 248]]
 
 ## Top bridge nodes
 - [[Feature]] - degree 24, connects to 7 communities

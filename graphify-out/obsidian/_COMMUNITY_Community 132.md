@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 17
 ---
 
 # Community 132
 
-**Members:** 7 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_6]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[name_8]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_7]] - code
-- [[string_view_6]] - code
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[AShortArcStaysWithinItsBound]] - code
+- [[AnEllipseInPiecesIsTheEllipse]] - code
+- [[Bezier]] - code
+- [[Brute_1]] - code - tests/bezier_test.cpp
+- [[CrossingsOfAPlaneAreTheSignChanges]] - code
+- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - code
+- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - code
+- [[PointsWhereEveryPlaceIsAsNear]] - code
+- [[TEST()_2]] - code - tests/bezier_test.cpp
+- [[TheDistanceIntervalContainsTheSlowSearch]] - code
+- [[ThePiecesAreTheCurve]] - code
+- [[at_1]] - code - tests/bezier_test.cpp
+- [[brute_nearest()]] - code - tests/bezier_test.cpp
+- [[circle_spline()]] - code - tests/bezier_test.cpp
+- [[distance]] - code - tests/bezier_test.cpp
+- [[size_2]] - code - tests/bezier_test.cpp
+- [[t]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 27]]
+- 13 edges to [[_COMMUNITY_Community 141]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 
 ## Top bridge nodes
-- [[Size]] - degree 5, connects to 1 community
-- [[sizes_of()]] - degree 5, connects to 1 community
-- [[string_view_6]] - degree 2, connects to 1 community
+- [[TEST()_2]] - degree 35, connects to 6 communities
+- [[brute_nearest()]] - degree 6, connects to 3 communities
+- [[circle_spline()]] - degree 3, connects to 2 communities
+- [[Brute_1]] - degree 4, connects to 1 community
+- [[at_1]] - degree 2, connects to 1 community

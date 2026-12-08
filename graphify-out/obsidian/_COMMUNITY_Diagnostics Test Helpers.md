@@ -1,18 +1,18 @@
 ---
 type: community
-members: 35
+members: 39
 ---
 
 # Diagnostics Test Helpers
 
-**Members:** 35 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 34
+- [[gen_step_fixtures.py|tools/gen_step_fixtures.py]]: 38
 - names from outside the repository: 1
 <!-- context:end -->
 
@@ -28,6 +28,7 @@ Where its members come from:
 - [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
 - [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
 - [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
+- [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - rationale - tools/gen_step_fixtures.py
 - [[add()]] - code - tools/gen_step_fixtures.py
 - [[box_void_solid()]] - code - tools/gen_step_fixtures.py
 - [[bspline_surface()]] - code - tools/gen_step_fixtures.py
@@ -38,20 +39,23 @@ Where its members come from:
 - [[curve_point()]] - code - tools/gen_step_fixtures.py
 - [[curve_tangent()]] - code - tools/gen_step_fixtures.py
 - [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_2]] - code - tools/gen_step_fixtures.py
+- [[dot()_3]] - code - tools/gen_step_fixtures.py
 - [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
 - [[frame_of()_3]] - code - tools/gen_step_fixtures.py
-- [[make_frame()]] - code - tools/gen_step_fixtures.py
+- [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
+- [[inverse()_1]] - code - tools/gen_step_fixtures.py
+- [[make_frame()_1]] - code - tools/gen_step_fixtures.py
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py
 - [[norm()_3]] - code - tools/gen_step_fixtures.py
 - [[point_line_distance()]] - code - tools/gen_step_fixtures.py
+- [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_point()]] - code - tools/gen_step_fixtures.py
 - [[sub()]] - code - tools/gen_step_fixtures.py
 - [[surf_project()]] - code - tools/gen_step_fixtures.py
 - [[tw()]] - code - tools/gen_step_fixtures.py
-- [[unit()_3]] - code - tools/gen_step_fixtures.py
+- [[unit()_4]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,13 +65,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 23]]
-- 30 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 13 edges to [[_COMMUNITY_Community 32]]
+- 67 edges to [[_COMMUNITY_Community 23]]
+- 21 edges to [[_COMMUNITY_Community 32]]
+- 17 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 6 edges to [[_COMMUNITY_Community 270]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[add()]] - degree 21, connects to 3 communities
-- [[math]] - degree 19, connects to 3 communities
+- [[gen_step_fixtures.py]] - degree 75, connects to 10 communities
 - [[check_solid()]] - degree 16, connects to 3 communities
-- [[sub()]] - degree 16, connects to 3 communities
-- [[sphere_bands_solid()]] - degree 15, connects to 3 communities
+- [[add()]] - degree 21, connects to 2 communities
+- [[math]] - degree 19, connects to 2 communities
+- [[sub()]] - degree 16, connects to 2 communities

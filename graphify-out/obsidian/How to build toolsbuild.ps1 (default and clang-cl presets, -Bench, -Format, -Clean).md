@@ -31,7 +31,7 @@ Open in VS Code: [docs/ENVIRONMENT.md:93](vscode://file/C:/Users/3agamawy/fieldg
 
 ## Connections
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - `references` [INFERRED]
-- [[build.ps1]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
+- [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_47

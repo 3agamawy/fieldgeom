@@ -23,13 +23,13 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 
 ## Connections
 - [[dot-node()]] - `calls` [INFERRED]
-- [[Kind_16]] - `references` [EXTRACTED]
+- [[Kind_18]] - `references` [EXTRACTED]
 - [[describe()_2]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
 - [[known_kinds()]] - `calls` [INFERRED]
-- [[string_view_23]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [INFERRED]
+- [[string_view_24]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

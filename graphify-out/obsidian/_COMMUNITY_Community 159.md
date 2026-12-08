@@ -32,17 +32,17 @@ Where its members come from:
 - [[device]] - code - include/fieldgeom/api/engine.h
 - [[evaluator_1]] - code - src/api/engine.cpp
 - [[keeper_1]] - code - src/api/engine.cpp
-- [[left]] - code - include/fieldgeom/api/engine.h
-- [[options_3]] - code - src/api/engine.cpp
-- [[points_4]] - code - include/fieldgeom/api/engine.h
+- [[left_1]] - code - include/fieldgeom/api/engine.h
+- [[options_2]] - code - src/api/engine.cpp
+- [[points_5]] - code - include/fieldgeom/api/engine.h
 - [[preparing]] - code - include/fieldgeom/api/engine.h
-- [[scene_5]] - code - src/api/engine.cpp
+- [[scene_9]] - code - src/api/engine.cpp
 - [[surface_8]] - code - src/api/engine.cpp
-- [[threads_1]] - code - src/api/engine.cpp
-- [[uint64_t_15]] - code
+- [[threads_2]] - code - src/api/engine.cpp
+- [[uint64_t_12]] - code
 - [[use_4]] - code - src/api/engine.cpp
 - [[used]] - code - include/fieldgeom/api/engine.h
-- [[why_2]] - code - include/fieldgeom/api/engine.h
+- [[why_1]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,19 +52,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 88]]
+- 12 edges to [[_COMMUNITY_Community 109]]
 - 4 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
 - [[GpuUse]] - degree 19, connects to 5 communities
-- [[SurfaceJobImpl]] - degree 15, connects to 4 communities
 - [[SurfaceJob]] - degree 8, connects to 4 communities
+- [[SurfaceJobImpl]] - degree 15, connects to 3 communities
 - [[Chosen]] - degree 10, connects to 3 communities
 - [[dot-Chosen()]] - degree 7, connects to 3 communities

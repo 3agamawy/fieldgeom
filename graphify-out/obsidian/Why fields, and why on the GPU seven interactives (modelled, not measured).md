@@ -15,13 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom
-> **Status:** early development, on the CPU. Steps 1 and 2 of Phase 1 are done. The engine reads a
-> STEP file (P1), turns each solid into a distance field with a certified error bound, and answers
-> queries on it: `fg probe` at any point, slices in `fg view`. Parts can also be written directly as
-> fields, in the engine's own shape file, with named parameters and features that check themselves.
-> Faces on B-spline surfaces are not converted yet (P5), and nothing runs on the GPU yet (P3).
+> **Speed:** [[RACE|measured against Open CASCADE and CadQuery]]. To compare your own
+> GPU with ours, run the [[speedtestREADME|speed test]]. It needs only Windows and an NVIDIA driver.
 
-Open in VS Code: [README.md:17](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:17)
+Open in VS Code: [README.md:18](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:18)
 <!-- context:end -->
 
 ## Connections

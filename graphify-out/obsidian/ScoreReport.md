@@ -31,7 +31,7 @@ struct ScoreReport {
 - [[brick_engine.h]] - `contains` [EXTRACTED]
 - [[open_3]] - `defines` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
-- [[seconds_1]] - `defines` [EXTRACTED]
+- [[seconds]] - `defines` [EXTRACTED]
 - [[settling]] - `defines` [EXTRACTED]
 - [[size_t_20]] - `references` [EXTRACTED]
 

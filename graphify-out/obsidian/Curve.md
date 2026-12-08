@@ -56,7 +56,7 @@ struct Curve {
 - [[kind_11]] - `defines` [EXTRACTED]
 - [[lo_3]] - `defines` [EXTRACTED]
 - [[on]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

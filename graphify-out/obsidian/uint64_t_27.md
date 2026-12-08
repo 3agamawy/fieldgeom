@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_67
 ---
 
 # uint64_t
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[error()_1]] - `references` [EXTRACTED]
+- [[Box]] - `references` [EXTRACTED]
+- [[Fault]] - `references` [EXTRACTED]
+- [[Ring]] - `references` [EXTRACTED]
+- [[count_at()]] - `references` [EXTRACTED]
+- [[find_curve()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_67

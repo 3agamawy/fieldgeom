@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 111"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_111
 ---
 
 # add_line()
@@ -50,14 +50,14 @@ void add_line(const Vec3& p, const Vec3& direction, const Box3& where, std::vect
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Curve_8]] - `references` [EXTRACTED]
+- [[Curve_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 - [[frame_about()]] - `calls` [EXTRACTED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()]] - `calls` [EXTRACTED]
 - [[meet()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_111

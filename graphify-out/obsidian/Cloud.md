@@ -27,8 +27,8 @@ struct Cloud {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cover]] - `defines` [EXTRACTED]
-- [[nearest()]] - `references` [EXTRACTED]
+- [[cover_1]] - `defines` [EXTRACTED]
+- [[nearest()_1]] - `references` [EXTRACTED]
 - [[points_7]] - `defines` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]

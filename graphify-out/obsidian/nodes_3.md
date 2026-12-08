@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 25"
-location: "L156"
+community: "Community 48"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_48
 ---
 
 # nodes
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:156)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:51)
 
 ```cpp
-  std::vector<std::uint32_t> exact;     // the faces that are evaluated
-  std::vector<std::uint32_t> boxes;     // the faces that are not, with a box
-  std::vector<Node> nodes;              // the hierarchy over `exact`. nodes[0] is the root
+  std::vector<std::uint32_t> nodes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetData]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_48

@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/vec.cpp"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 87"
-location: "L25"
+community: "Diagnostics Test Helpers"
+location: "L62"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_87
+  - graphify/EXTRACTED
+  - community/Diagnostics_Test_Helpers
 ---
 
 # make_frame()
@@ -14,41 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.cpp]] · [src/core/vec.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:25)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:62](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:62)
 
-```cpp
-bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
-  if (!is_finite(origin) || !is_finite(axis) || !is_finite(ref)) return false;
-  const double na = norm(axis);
-  const double nr = norm(ref);
-  if (!(na > 0.0) || !(nr > 0.0) || !std::isfinite(na) || !std::isfinite(nr)) return false;
-  const Vec3 z = axis / na;
-  const Vec3 r = ref / nr;
-  const double c = dot(z, r);
-  const Vec3 xr = r - c * z;
-  const double nx = norm(xr);
-  // Parallel within rounding: there is no x direction to keep.
-  if (!(nx > 1e-12)) return false;
-  const Vec3 x = xr / nx;
-  out = {origin, x, cross(z, x), z};
-  skew = std::fabs(c);
-  return true;
-}
+```python
+def make_frame(o, axis, ref):
+    """The same arithmetic, in the same order, as fg::make_frame: (origin, x, y, z)."""
+    z = div(axis, norm(axis))
+    r = div(ref, norm(ref))
+    c = dot(z, r)
+    xr = sub(r, mul(z, c))
+    x = div(xr, norm(xr))
+    return (o, x, cross(z, x), z)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-frame()_1]] - `calls` [INFERRED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Readerframe()]] - `calls` [INFERRED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[any_place()_1]] - `calls` [INFERRED]
-- [[any_place()_2]] - `calls` [INFERRED]
-- [[any_place()]] - `calls` [INFERRED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[is_finite()]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[vec.cpp]] - `contains` [EXTRACTED]
+- [[dot-__init__()_5]] - `calls` [EXTRACTED]
+- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - `rationale_for` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
+- [[div()]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
+- [[frame_of()_3]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[mul()]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
+- [[sub()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -25,8 +25,8 @@ std::string mm(double v) { return number(v, 1e6); }
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

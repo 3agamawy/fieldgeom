@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 87"
+community: "Community 104"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_104
 ---
 
 # step()
@@ -30,4 +30,4 @@ __global__ void step(F f, unsigned n) {
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_104

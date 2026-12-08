@@ -28,6 +28,6 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 <!-- context:end -->
 
 ## Connections
-- [[make_frame()]] - `rationale_for` [EXTRACTED]
+- [[make_frame()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

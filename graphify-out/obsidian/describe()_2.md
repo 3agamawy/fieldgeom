@@ -29,10 +29,10 @@ std::string describe(const Node& n) {
 
 ## Connections
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_12]] - `references` [EXTRACTED]
 - [[check_node()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `calls` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

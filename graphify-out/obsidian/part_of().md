@@ -32,9 +32,9 @@ Part part_of(const std::string& name) {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[parts()]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

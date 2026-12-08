@@ -26,7 +26,7 @@ struct NearEdges {
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_5]] - `references` [EXTRACTED]
+- [[Nearest_6]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[near_4]] - `defines` [EXTRACTED]

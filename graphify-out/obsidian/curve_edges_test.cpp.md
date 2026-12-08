@@ -713,7 +713,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[as_splines()]] - `contains` [EXTRACTED]
 - [[ask_refused()]] - `contains` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()_4]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cases()_1]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
@@ -731,7 +731,7 @@ Opening comment:
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_91]] - `imports` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[string_92]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

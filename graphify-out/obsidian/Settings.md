@@ -34,12 +34,12 @@ struct Settings {
 - [[bricks_1]] - `defines` [EXTRACTED]
 - [[check_1]] - `defines` [EXTRACTED]
 - [[only_build]] - `defines` [EXTRACTED]
-- [[points_5]] - `defines` [EXTRACTED]
+- [[points_6]] - `defines` [EXTRACTED]
 - [[raster]] - `defines` [EXTRACTED]
 - [[run()_1]] - `references` [EXTRACTED]
 - [[runs_1]] - `defines` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_t_12]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

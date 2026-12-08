@@ -35,7 +35,7 @@ struct SliceRequest {
 - [[height]] - `defines` [EXTRACTED]
 - [[nx]] - `defines` [EXTRACTED]
 - [[ny]] - `defines` [EXTRACTED]
-- [[plane_1]] - `defines` [EXTRACTED]
+- [[plane_2]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[slice_points()]] - `references` [EXTRACTED]

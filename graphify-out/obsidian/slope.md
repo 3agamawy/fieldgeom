@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 171"
+community: "Community 278"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_278
 ---
 
 # slope
@@ -24,4 +24,4 @@ in [[curves.h]] · [src/boundary/curves.h:74](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Split]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_278

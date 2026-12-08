@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
 - [[Smoke]] - code
-- [[TEST()_12]] - code - tests/smoke_test.cpp
+- [[TEST()_11]] - code - tests/smoke_test.cpp
 - [[Version]] - code - include/fieldgeom/version.h
 - [[VersionMatchesBuild]] - code
+- [[harness.cpp]] - code - bench/harness.cpp
 - [[major_version]] - code - include/fieldgeom/version.h
 - [[minor_version]] - code - include/fieldgeom/version.h
 - [[patch_version]] - code - include/fieldgeom/version.h
+- [[psapi]] - concept
+- [[resource_1]] - concept
 - [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[version()]] - code - src/version.cpp
-- [[version.cpp]] - code - src/version.cpp
 - [[version.h]] - code - include/fieldgeom/version.h
-- [[version_string()]] - code - src/version.cpp
+- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,16 +36,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 153]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 7 edges to [[_COMMUNITY_Community 153]]
+- 5 edges to [[_COMMUNITY_Community 173]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 219]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
+- [[harness.cpp]] - degree 30, connects to 9 communities
 - [[smoke_test.cpp]] - degree 6, connects to 3 communities
 - [[version.h]] - degree 6, connects to 2 communities
-- [[version_string()]] - degree 3, connects to 2 communities
-- [[version.cpp]] - degree 5, connects to 1 community
-- [[Project version 0.0.1, passed to the library as definitions]] - degree 3, connects to 1 community

@@ -29,13 +29,13 @@ struct Fingerprint {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `references` [EXTRACTED]
+- [[TEST()_10]] - `references` [EXTRACTED]
 - [[brepfingerprint.h]] - `contains` [EXTRACTED]
 - [[code_4]] - `defines` [EXTRACTED]
 - [[complete_4]] - `defines` [EXTRACTED]
 - [[equation]] - `defines` [EXTRACTED]
 - [[equation_text()]] - `references` [EXTRACTED]
-- [[frame_4]] - `defines` [EXTRACTED]
+- [[frame_6]] - `defines` [EXTRACTED]
 - [[missing_1]] - `defines` [EXTRACTED]
 - [[string_52]] - `references` [EXTRACTED]
 

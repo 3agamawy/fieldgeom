@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 228
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Crossing_1]] - code - src/mesh/surface.cpp
-- [[Triangle_1]] - code - src/mesh/surface.cpp
-- [[array_6]] - code
-- [[c_1]] - code - src/mesh/surface.cpp
-- [[cells_4]] - code - src/mesh/surface.cpp
-- [[crossing_2]] - code - src/mesh/surface.cpp
-- [[n_3]] - code - src/mesh/surface.cpp
-- [[p_6]] - code - src/mesh/surface.cpp
-- [[patch_5]] - code - src/mesh/surface.cpp
-- [[suspect_1]] - code - src/mesh/surface.cpp
+- [[Clock_1]] - code - bench/engine_race.cpp
+- [[engine_race.cpp]] - code - bench/engine_race.cpp
+- [[main()_4]] - code - bench/engine_race.cpp
+- [[make_points()_1]] - code - bench/engine_race.cpp
+- [[middle_of_three()]] - code - bench/engine_race.cpp
+- [[once()]] - code - bench/engine_race.cpp
+- [[processor()]] - code - bench/engine_race.cpp
+- [[read_points()_1]] - code - bench/engine_race.cpp
+- [[size_t_18]] - code
+- [[string_48]] - code
+- [[vector_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,11 +34,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 173]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Crossing_1]] - degree 10, connects to 4 communities
-- [[Triangle_1]] - degree 6, connects to 1 community
+- [[engine_race.cpp]] - degree 19, connects to 4 communities
+- [[make_points()_1]] - degree 7, connects to 2 communities
+- [[main()_4]] - degree 7, connects to 1 community
+- [[read_points()_1]] - degree 5, connects to 1 community

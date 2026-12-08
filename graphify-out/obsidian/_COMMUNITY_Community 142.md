@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 16
 ---
 
 # Community 142
 
-**Members:** 21 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-rollback()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[KnownPoint]] - code - src/brep/face_set_data.h
+- [[Nearest_5]] - code
+- [[PEdge]] - code - src/brep/face_set_data.h
+- [[box_4]] - code - src/brep/face_set_data.h
+- [[face_8]] - code - src/brep/face_set_data.h
+- [[inside]] - code - src/brep/face_set_data.h
+- [[nearest_on()_1]] - code - src/brep/face_set_data.h
+- [[pieces_1]] - code - src/brep/face_set_data.h
+- [[point_1]] - code - src/brep/face_set_data.h
+- [[ring_1]] - code - src/brep/face_set_data.h
+- [[seam]] - code - src/brep/face_set_data.h
+- [[st]] - code - src/brep/face_set_data.h
+- [[uint8_t]] - code
+- [[uses_1]] - code - src/brep/face_set_data.h
+- [[v0_1]] - code - src/brep/face_set_data.h
+- [[v1_1]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,14 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 62 edges to [[_COMMUNITY_Community 111]]
-- 34 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 157]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[dot-run()]] - degree 20, connects to 3 communities
-- [[dot-resync()]] - degree 14, connects to 3 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[dot-shown()]] - degree 10, connects to 3 communities
-- [[dot-fail_expected()]] - degree 8, connects to 3 communities
+- [[PEdge]] - degree 26, connects to 8 communities
+- [[KnownPoint]] - degree 7, connects to 3 communities
+- [[nearest_on()_1]] - degree 7, connects to 3 communities

@@ -29,7 +29,7 @@ void score(const Bricks& bricks, std::span<const Ball> body, std::span<const Pos
 - [[Ball]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Placed_7]] - `references` [EXTRACTED]
+- [[Placed_6]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 96"
+community: "Community 2"
 location: "L205"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_2
 ---
 
 # D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2
@@ -41,4 +41,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:378](vscode://file/C:/Users/3agamawy/fi
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_96
+#graphify/concept #graphify/EXTRACTED #community/Community_2

@@ -102,7 +102,7 @@ bool Reader::placement_from_relationship(Inst rr, std::uint32_t child_group,
 - [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[Transform_2]] - `references` [EXTRACTED]
+- [[Transform_1]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [INFERRED]
 - [[inverse()]] - `calls` [INFERRED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]

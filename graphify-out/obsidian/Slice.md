@@ -34,8 +34,8 @@ struct Slice {
 - [[at_4]] - `defines` [EXTRACTED]
 - [[axis_2]] - `defines` [EXTRACTED]
 - [[request]] - `defines` [EXTRACTED]
-- [[samples_4]] - `defines` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[samples_3]] - `defines` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

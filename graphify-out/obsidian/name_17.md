@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 153"
-location: "L63"
+community: "Community 172"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_172
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:63)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:74)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Result]] - `defines` [EXTRACTED]
+- [[XSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_172

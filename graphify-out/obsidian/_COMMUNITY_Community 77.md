@@ -25,7 +25,7 @@ Where its members come from:
 - [[dot-usable()]] - code - src/api/scene.cpp
 - [[Builder_4]] - code - src/api/scene.cpp
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
-- [[Scene_15]] - code
+- [[Scene_17]] - code
 - [[add_capped()]] - code - src/api/scene.cpp
 - [[describe()_3]] - code - src/api/scene.cpp
 - [[occurrence()]] - code - src/api/scene.cpp
@@ -36,8 +36,8 @@ Where its members come from:
 - [[rank_]] - code - src/api/scene.cpp
 - [[resources()]] - code - src/api/scene.cpp
 - [[string_80]] - code
-- [[uint32_t_52]] - code
-- [[uint64_t_35]] - code
+- [[uint32_t_50]] - code
+- [[uint64_t_31]] - code
 - [[vector_84]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -51,7 +51,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 150]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 254]]
 - 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 17]]
@@ -61,4 +61,4 @@ SORT file.name ASC
 - [[describe()_3]] - degree 4, connects to 3 communities
 - [[path_text()]] - degree 5, connects to 2 communities
 - [[dot-unite()]] - degree 7, connects to 1 community
-- [[Scene_15]] - degree 7, connects to 1 community
+- [[Scene_17]] - degree 7, connects to 1 community

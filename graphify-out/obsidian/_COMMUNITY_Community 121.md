@@ -21,17 +21,17 @@ Where its members come from:
 - [[normals]] - code - include/fieldgeom/mesh/surface.h
 - [[note_1]] - code - include/fieldgeom/mesh/surface.h
 - [[open_2]] - code - include/fieldgeom/mesh/surface.h
-- [[patch_3]] - code - include/fieldgeom/mesh/surface.h
+- [[patch_4]] - code - include/fieldgeom/mesh/surface.h
 - [[patches]] - code - include/fieldgeom/mesh/surface.h
-- [[points_2]] - code - include/fieldgeom/mesh/surface.h
+- [[points_3]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_3]] - code
-- [[suspect]] - code - include/fieldgeom/mesh/surface.h
+- [[string_4]] - code
+- [[suspect_1]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles]] - code - include/fieldgeom/mesh/surface.h
-- [[uint64_t_7]] - code
-- [[vector_5]] - code
+- [[uint64_t_5]] - code
+- [[vector_10]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,9 +42,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Surface_1]] - degree 21, connects to 4 communities

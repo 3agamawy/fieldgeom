@@ -32,7 +32,7 @@ struct PoseScore {
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
 - [[is_open()]] - `references` [EXTRACTED]
-- [[known_2]] - `defines` [EXTRACTED]
+- [[known_3]] - `defines` [EXTRACTED]
 - [[open_4]] - `defines` [EXTRACTED]
 - [[score_solid()]] - `references` [EXTRACTED]
 - [[vague]] - `defines` [EXTRACTED]

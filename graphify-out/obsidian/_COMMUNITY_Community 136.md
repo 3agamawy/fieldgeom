@@ -26,9 +26,9 @@ Where its members come from:
 - [[Formula]] - code - tests/shape_fingerprint_test.cpp
 - [[i_]] - code - tests/shape_fingerprint_test.cpp
 - [[p__1]] - code - tests/shape_fingerprint_test.cpp
-- [[size_t_4]] - code
-- [[string_11]] - code
-- [[text_]] - code - tests/shape_fingerprint_test.cpp
+- [[size_t_6]] - code
+- [[string_12]] - code
+- [[text__1]] - code - tests/shape_fingerprint_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +38,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[Formula]] - degree 16, connects to 2 communities
-- [[string_11]] - degree 5, connects to 1 community
+- [[string_12]] - degree 5, connects to 1 community
 - [[dot-at()_2]] - degree 2, connects to 1 community

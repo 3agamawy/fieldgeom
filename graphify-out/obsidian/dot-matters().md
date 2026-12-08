@@ -30,8 +30,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:202](vscode://file/C:/Users/3agamawy
 - [[dot-stretch()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[grown()]] - `calls` [EXTRACTED]
-- [[holds()]] - `calls` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
+- [[holds()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

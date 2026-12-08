@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 96"
+community: "Community 47"
 location: "L1044"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_47
 ---
 
 # Keeter 2018: Implicit kernels for solid modeling (libfive talk slides)
@@ -47,4 +47,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1044](vscode://file/C:/Users/3agamaw
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
 - [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_96
+#graphify/paper #graphify/EXTRACTED #community/Community_47

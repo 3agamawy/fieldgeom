@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 214"
+community: "Community 225"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_214
+  - community/Community_225
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -50,4 +50,4 @@ target_compile_definitions(
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_214
+#graphify/concept #graphify/INFERRED #community/Community_225

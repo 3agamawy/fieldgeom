@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 111"
 location: "L614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_111
 ---
 
 # meet()
@@ -105,7 +105,7 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 - [[dot-curves()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_8]] - `references` [EXTRACTED]
+- [[Curve_3]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
@@ -115,13 +115,13 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 - [[outline()]] - `calls` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 - [[value()]] - `calls` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_111

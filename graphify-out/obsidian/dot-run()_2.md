@@ -112,12 +112,12 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/
 - [[grown()_2]] - `calls` [EXTRACTED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

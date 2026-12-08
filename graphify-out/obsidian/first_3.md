@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 225"
-location: "L63"
+community: "Community 17"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_17
 ---
 
 # first
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:63)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:40)
 
 ```cpp
-  std::uint32_t type = 0;   // index into ExchangeFile::names
-  std::uint32_t first = 0;  // its parameters are values[first .. first + count)
+  // The edges of the face that are within reach: Scratch::uses[first .. first+count), positions
+  // in PFace::trim.
+  std::uint32_t first = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Record]] - `defines` [EXTRACTED]
+- [[Hit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_17

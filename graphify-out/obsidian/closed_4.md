@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 277"
 location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_277
 ---
 
 # closed
@@ -24,4 +24,4 @@ in [[curves.cpp]] · [src/boundary/curves.cpp:247](vscode://file/C:/Users/3agama
 ## Connections
 - [[Walk]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_277

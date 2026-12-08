@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 39
 ---
 
 # Community 43
 
-**Members:** 35 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,7 +24,7 @@ Where its members come from:
 - [[Expected cusp height R - sqrt(R2 - (s2)2) = 0.000625097686779504 mm]] - concept - docs/specs/C1.md
 - [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - rationale - docs/specs/P2.md
 - [[GoogleTest cases are discovered by CTest and labelled unit]] - concept - tests/CMakeLists.txt
-- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
 - [[M1 was the closed-form cusp test, 0.6251 um]] - concept - docs/archive/PROJECT_BRIEF_v1.md
 - [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
 - [[P2 criterion 7 the sign equals the Boolean twin's at 100,000 points per model]] - concept - docs/specs/P2.md
@@ -32,15 +32,19 @@ Where its members come from:
 - [[P2 tests by module]] - concept - docs/specs/TEST_PLAN.md
 - [[Process P5 each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends]] - rationale - docs/DECISIONS.md
 - [[Property tests on random scenes of two to eight primitives]] - concept - docs/specs/C1.md
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
 - [[Rule 1 tests before implementation]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 2 every tolerance is derived, not chosen]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 3 references are independent, never the same code path]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
 - [[T4 property tests use a small in-house seeded generator]] - rationale - docs/DECISIONS.md
 - [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
 - [[Test tiers unit, property quick, property full, samples, Python, benchmark]] - concept - docs/specs/TEST_PLAN.md
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
+- [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - concept - docs/specs/C1.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
 - [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
 - [[The revolved 2D profile moves out of P2 and is built with C1 or P5, whichever comes first]] - rationale - docs/specs/P2.md
 - [[The witness check moves into P2]] - rationale - docs/specs/P2.md
@@ -58,21 +62,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 16]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 16]]
 - 5 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 133]]
 - 4 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - degree 4, connects to 3 communities
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - degree 4, connects to 3 communities
 - [[C1 cusp test and sweep tests]] - degree 9, connects to 2 communities
 - [[specsTEST_PLAN]] - degree 9, connects to 2 communities
-- [[Test rules (seven)]] - degree 8, connects to 2 communities
-- [[M1 was the closed-form cusp test, 0.6251 um]] - degree 4, connects to 2 communities
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - degree 5, connects to 2 communities
+- [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - degree 4, connects to 2 communities

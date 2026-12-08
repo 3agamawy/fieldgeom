@@ -108,7 +108,7 @@ struct Writer {
 - [[dot-write()]] - `method` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[no_cone]] - `defines` [EXTRACTED]
-- [[out_2]] - `defines` [EXTRACTED]
-- [[string_36]] - `references` [EXTRACTED]
+- [[out_3]] - `defines` [EXTRACTED]
+- [[string_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

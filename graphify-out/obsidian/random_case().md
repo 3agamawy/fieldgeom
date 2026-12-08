@@ -37,8 +37,8 @@ Case random_case(std::mt19937_64& rng, CurveKind kind) {
 - [[TEST()_14]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[mt19937_64_3]] - `references` [EXTRACTED]
 - [[random_frame()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_240

@@ -17,8 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[full_score()]] - `references` [EXTRACTED]
-- [[score_pose()]] - `references` [EXTRACTED]
-- [[score_solid()]] - `references` [EXTRACTED]
+- [[score()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

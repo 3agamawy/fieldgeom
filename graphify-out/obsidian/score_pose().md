@@ -61,13 +61,13 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_3]] - `references` [EXTRACTED]
-- [[Placed_6]] - `references` [EXTRACTED]
+- [[Placed_5]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]
 - [[full_score()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

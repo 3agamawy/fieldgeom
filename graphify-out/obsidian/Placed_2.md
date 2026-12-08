@@ -39,11 +39,11 @@ struct Placed {
 - [[lookup()]] - `references` [EXTRACTED]
 - [[more]] - `defines` [EXTRACTED]
 - [[move]] - `defines` [EXTRACTED]
-- [[placed()_1]] - `references` [EXTRACTED]
+- [[placed()_2]] - `references` [EXTRACTED]
 - [[still]] - `defines` [EXTRACTED]
 - [[turn_2]] - `defines` [EXTRACTED]
 - [[turn_out()]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[view_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

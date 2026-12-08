@@ -32,6 +32,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:724](vscode://file/C:/Users/3agamawy
 - [[Side]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[value()]] - `calls` [INFERRED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

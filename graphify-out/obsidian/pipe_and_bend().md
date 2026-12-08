@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 111"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_111
 ---
 
 # pipe_and_bend()
@@ -66,17 +66,17 @@ bool pipe_and_bend(const Carrier& pipe, const Carrier& bend, const Box3& where,
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_8]] - `references` [EXTRACTED]
+- [[Curve_3]] - `references` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [EXTRACTED]
 - [[frame_about()]] - `calls` [EXTRACTED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()]] - `calls` [EXTRACTED]
 - [[meet()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
-- [[unit()_4]] - `calls` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_111

@@ -563,7 +563,7 @@ Opening comment:
 - [[both()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()_1]] - `contains` [EXTRACTED]
+- [[compare()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -573,10 +573,10 @@ Opening comment:
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[only()_1]] - `contains` [EXTRACTED]
 - [[place()_2]] - `contains` [EXTRACTED]
-- [[placed()_2]] - `contains` [EXTRACTED]
+- [[placed()_1]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_91]] - `imports` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[string_92]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -31,6 +31,6 @@ struct TrimUse {
 - [[along]] - `defines` [EXTRACTED]
 - [[edge_6]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 137"
+community: "Community 82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_82
 ---
 
 # utility
@@ -40,4 +40,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_137
+#graphify/concept #graphify/EXTRACTED #community/Community_82

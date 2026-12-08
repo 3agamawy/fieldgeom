@@ -33,6 +33,6 @@ struct PieceTangent {
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[nearest_on()_2]] - `references` [EXTRACTED]
 - [[only]] - `defines` [EXTRACTED]
-- [[way_1]] - `defines` [EXTRACTED]
+- [[way]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/fetch_refs.py"
+source_file: "bench/engine_race.cpp"
 type: "code"
-community: "Community 64"
-location: "L50"
+community: "Community 228"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_228
 ---
 
 # main()
@@ -14,57 +14,100 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fetch_refs.py]] · [tools/fetch_refs.py:50](vscode://file/C:/Users/3agamawy/fieldgeom/tools/fetch_refs.py:50)
+in [[engine_race.cpp]] · [bench/engine_race.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:88)
 
-```python
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="", help="only fetch entries whose file name contains this text")
-    args = ap.parse_args()
+```cpp
+int main(int argc, char** argv) {
+  if (argc < 4) {
+    std::fprintf(stderr, "fg_engine_race <folder> <threads> <file> ...\n");
+    return 1;
+  }
+  const std::string folder = argv[1];
+  if (folder == "--processor") {
+    return argc < 5 ? 1
+                    : processor(static_cast<unsigned>(std::max(1, std::atoi(argv[2]))), argv[3],
+                                argv[4]);
+  }
+  const bool alone = folder == "-";
+  fg::api::EngineConfig config;
+  config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[2])));
+  const auto cpu = fg::api::Engine::create(config);
+  config.gpu = true;
+  const auto gpu = fg::api::Engine::create(config);
+  bool warm = false;
+  for (int a = 3; a < argc; ++a) {
+    const std::filesystem::path file = argv[a];
+    const std::string name = file.stem().string();
+    std::shared_ptr<const fg::api::Scene> scene;
+    const auto open = [&] {
+      const auto job = cpu->load_file(file.string());
+      job->wait();
+      scene = job->scene();
+    };
+    const double opening = middle_of_three(open);
+    std::vector<fg::Vec3> points;
+    if (!alone) {
+      points = read_points(folder + "/" + name.substr(0, name.find(".shape")) + ".pts");
+    } else if (scene != nullptr && scene->program != nullptr) {
+      points = make_points(scene->field()->bounds, 10000);
+    }
+    if (scene == nullptr || scene->program == nullptr || points.empty()) {
+      std::printf("{\"name\": \"%s\", \"ok\": false}\n", name.c_str());
+      continue;
+    }
+    fg::eval::EvalOptions quick;
+    quick.within_mm = 1e-3;
+    if (!warm) {  // starting the GPU is not part of any job
+      gpu->evaluate(scene, points, quick)->wait();
+      warm = true;
+    }
+    // A scene that is opened again is new to the GPU.
+    std::array<double, 3> preparing{};
+    bool used = true;
+    for (double& t : preparing) {
+      open();
+      const auto job = gpu->evaluate(scene, points, quick);
+      job->wait();
+      t = job->gpu().preparing;
+      used = used && job->gpu().used;
+    }
+    std::sort(preparing.begin(), preparing.end());
 
-    last_hit: dict[str, float] = {}
-    results = []
-    for name, url in read_manifest():
-        if args.only and args.only.lower() not in name.lower():
-            continue
-        dest = REFS / name
-        if dest.exists():
-            results.append((name, "present", f"{dest.stat().st_size} bytes"))
-            continue
-        host = urllib.parse.urlsplit(url).netloc
-        wait = PER_HOST_DELAY_S - (time.monotonic() - last_hit.get(host, -1e9))
-        if wait > 0:
-            time.sleep(wait)
-        try:
-            data, ctype, final_url = fetch(url)
-        except urllib.error.HTTPError as e:
-            results.append((name, "FAILED", f"HTTP {e.code} {e.reason}"))
-            continue
-        except Exception as e:  # noqa: BLE001 - report every failure, keep going
-            results.append((name, "FAILED", f"{type(e).__name__}: {e}"))
-            continue
-        finally:
-            last_hit[host] = time.monotonic()
-        if data[:5] != b"%PDF-":
-            head = data[:60].decode("latin-1", "replace").replace("\n", " ")
-            results.append((name, "FAILED", f"not a PDF (type {ctype!r}, final URL {final_url}, starts {head!r})"))
-            continue
-        dest.write_bytes(data)
-        results.append((name, "downloaded", f"{len(data)} bytes"))
+    std::vector<fg::eval::Sample> slow;
+    std::vector<fg::eval::Sample> fast;
+    const auto ask = [&](const auto& engine, const fg::eval::EvalOptions& options, auto& out) {
+      const auto job = engine->evaluate(scene, points, options);
+      job->wait();
+      out.assign(job->samples().begin(), job->samples().end());
+    };
+    const double cpu_asking = middle_of_three([&] { ask(cpu, {}, slow); });
+    const double gpu_asking = middle_of_three([&] { ask(gpu, quick, fast); });
+    std::size_t triangles = 0;
+    double tolerance = 0.0;
+    const auto draw = [&](const auto& engine) {
+      const auto job = engine->surface(scene);
+      if (job->wait() != JobState::Succeeded) return;
+      triangles = job->surface().triangles.size() / 3;
+      tolerance = job->surface().tolerance;
+    };
+    const double cpu_drawing = alone ? 0.0 : once([&] { draw(cpu); });
+    const double gpu_drawing = once([&] { draw(gpu); });
 
-    width = max((len(r[0]) for r in results), default=10)
-    for name, status, note in results:
-        print(f"{name:<{width}}  {status:<10}  {note}")
-    return 0
+    // 100 times the points, for the GPU only: it is made for many.
+    std::vector<fg::Vec3> many;
+    for (int k = 0; k < 100; ++k) many.insert(many.end(), points.begin(), points.end());
+    const double gpu_many = middle_of_three([&] { gpu->evaluate(scene, many, quick)->wait(); });
 ```
+*… 22 more lines: [bench/engine_race.cpp:88-189](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:88)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-e()]] - `indirect_call` [INFERRED]
-- [[argparse]] - `calls` [EXTRACTED]
-- [[fetch()]] - `calls` [EXTRACTED]
-- [[fetch_refs.py]] - `contains` [EXTRACTED]
-- [[read_manifest()]] - `calls` [EXTRACTED]
-- [[time]] - `calls` [EXTRACTED]
+- [[dot-field()_1]] - `calls` [INFERRED]
+- [[engine_race.cpp]] - `contains` [EXTRACTED]
+- [[make_points()_1]] - `calls` [EXTRACTED]
+- [[middle_of_three()]] - `calls` [EXTRACTED]
+- [[once()]] - `calls` [EXTRACTED]
+- [[processor()]] - `calls` [EXTRACTED]
+- [[read_points()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_228

@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[build.ps1]] · [tools/build.ps1:41](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1:41)
+in [[toolsbuild.ps1]] · [tools/build.ps1:41](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1:41)
 
 ```powershell
 function Import-MsvcEnvironment {
@@ -42,6 +42,6 @@ function Import-MsvcEnvironment {
 <!-- context:end -->
 
 ## Connections
-- [[build.ps1]] - `contains` [EXTRACTED]
+- [[toolsbuild.ps1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

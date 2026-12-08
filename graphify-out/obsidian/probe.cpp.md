@@ -366,7 +366,7 @@ Recent commits:
 
 ## Connections
 - [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `rationale_for` [INFERRED]
-- [[Model_21]] - `imports` [EXTRACTED]
+- [[Model_22]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
@@ -386,7 +386,7 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
-- [[text_of()_2]] - `contains` [EXTRACTED]
+- [[text_of()_1]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
 - [[write_json()]] - `contains` [EXTRACTED]

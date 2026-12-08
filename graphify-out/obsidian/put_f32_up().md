@@ -30,7 +30,7 @@ void put_f32_up(std::vector<unsigned char>& out, double v) {
 
 ## Connections
 - [[put()]] - `calls` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 130"
+community: "Community 186"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_186
 ---
 
 # edited()
@@ -82,8 +82,8 @@ bool edited(const std::string& file, const std::vector<std::string>& sets,
 - [[dot-params()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
 - [[load_model()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[text_of()_1]] - `calls` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
+- [[text_of()_2]] - `calls` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_186

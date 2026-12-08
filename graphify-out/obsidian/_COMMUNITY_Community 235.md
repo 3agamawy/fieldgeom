@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 235
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,13 +16,12 @@ Where its members come from:
 ## Members
 - [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
 - [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
-- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
 - [[html_text()]] - code - apps/fg/cli.cpp
 - [[index_page()]] - code - apps/fg/cli.cpp
 - [[run()_3]] - code - apps/fg/cli.cpp
 - [[string_50]] - code
 - [[string_view_22]] - code
-- [[vector_51]] - code
+- [[vector_48]] - code
 - [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -33,8 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 133]]
-- 4 edges to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 159]]
@@ -43,7 +42,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 214]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes

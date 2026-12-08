@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 155"
+community: "Community 151"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_151
 ---
 
 # fingerprint_code()
@@ -35,12 +35,12 @@ std::string fingerprint_code(std::string prefix, std::span<const std::int64_t> n
 
 ## Connections
 - [[Sha256]] - `references` [INFERRED]
-- [[code_of()]] - `calls` [INFERRED]
-- [[fingerprint()]] - `calls` [INFERRED]
-- [[int64_t_3]] - `references` [EXTRACTED]
+- [[code_of()_1]] - `calls` [INFERRED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[int64_t_2]] - `references` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
-- [[span_13]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[span_12]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_151

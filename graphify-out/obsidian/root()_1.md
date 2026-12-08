@@ -27,7 +27,7 @@ FG_HD float root(float x) { return sqrtf(x); }
 - [[foot_of()]] - `calls` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_2]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

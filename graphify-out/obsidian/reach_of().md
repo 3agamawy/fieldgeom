@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 251"
+community: "Community 29"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_29
 ---
 
 # reach_of()
@@ -32,7 +32,7 @@ inline float reach_of(std::span<const Ball> body) {
 - [[Ball]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[span_18]] - `references` [EXTRACTED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[span_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_29

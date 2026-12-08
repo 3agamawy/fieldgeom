@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 20"
-location: "L39"
+community: "Community 111"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_111
 ---
 
 # holds()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:39)
+in [[curves.cpp]] · [src/boundary/curves.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:27)
 
 ```cpp
 bool holds(const Box3& b, const Vec3& p) {
@@ -25,10 +25,11 @@ bool holds(const Box3& b, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-in_piece()]] - `calls` [EXTRACTED]
-- [[dot-matters()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[table.cpp]] - `contains` [EXTRACTED]
+- [[add_round()]] - `calls` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[followed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_111

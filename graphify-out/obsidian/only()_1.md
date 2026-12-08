@@ -26,7 +26,7 @@ fg::compile::Resources only(const std::shared_ptr<const FaceSet>& set) {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_13]] - `references` [EXTRACTED]
+- [[FaceSet_12]] - `references` [EXTRACTED]
 - [[Resources_1]] - `references` [EXTRACTED]
 - [[TEST()_16]] - `calls` [EXTRACTED]
 - [[both()_1]] - `calls` [EXTRACTED]

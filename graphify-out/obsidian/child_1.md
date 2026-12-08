@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 25"
-location: "L67"
+community: "Community 248"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_248
 ---
 
 # child
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:67)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:45)
 
 ```cpp
-  std::uint32_t child[2] = {kNoIndex, kNoIndex};  // kNoIndex: a leaf
+  std::uint32_t parent = 0;  // index into Assembly::components: the component that uses
+  std::uint32_t child = 0;   // index into that component's children
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Node_1]] - `defines` [EXTRACTED]
+- [[SceneOccurrence]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_248

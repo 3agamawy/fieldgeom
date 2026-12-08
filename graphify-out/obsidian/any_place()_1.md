@@ -33,8 +33,8 @@ Frame3 any_place(std::mt19937_64& rng) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [INFERRED]
+- [[make_frame()]] - `calls` [INFERRED]
 - [[mt19937_64_2]] - `references` [EXTRACTED]
-- [[shape()]] - `calls` [EXTRACTED]
+- [[shape()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

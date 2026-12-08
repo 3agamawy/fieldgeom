@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 4
 ---
 
 # Community 137
 
-**Members:** 42 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,48 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[10,000 corrupted copies no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s]] - concept - docs/reports/P1.md
-- [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - concept - docs/OPEN_QUESTIONS.md
-- [[Criterion 33 passes 0 disagreements at 3,158,380 points; certified points on the 1,588 public files from 81.8% to 90.3%, fully certified files from 1,248 to 1,399, none lost]] - concept - docs/reports/P2.md
-- [[E12 the test on real files reports two widest bounds of all certified points, and of those whose side is known too]] - rationale - docs/DECISIONS.md
-- [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - rationale - docs/DECISIONS.md
-- [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - rationale - docs/DECISIONS.md
 - [[FileSourceFileSource()]] - code - src/io/source.cpp
 - [[MemorySourceMemorySource()]] - code - src/io/source.cpp
-- [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
-- [[P1 criterion 2 damaged input (10,000 randomly corrupted copies, no crash and no hang)]] - concept - docs/specs/P1.md
-- [[P2 criterion 33, real files 0 sign disagreements, every fully certified file still is, no face left out only because of an edge of these kinds]] - concept - docs/specs/P2.md
-- [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
-- [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - concept - docs/reports/P2.md
-- [[brepcheck.h]] - code - include/fieldgeom/brep/check.h
-- [[brepmodel.h]] - code - include/fieldgeom/brep/model.h
-- [[core_test.cpp]] - code - tests/core_test.cpp
-- [[cstddef]] - concept
-- [[cstdio]] - concept
-- [[diagnostic.h]] - code - include/fieldgeom/core/diagnostic.h
-- [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - concept - tests/CMakeLists.txt
-- [[importer.h]] - code - include/fieldgeom/io/importer.h
-- [[job.h]] - code - include/fieldgeom/core/job.h
-- [[json_value.h]] - code - include/fieldgeom/core/json_value.h
-- [[part21.h]] - code - include/fieldgeom/step/part21.h
-- [[part21_test.cpp]] - code - tests/part21_test.cpp
-- [[reader.h]] - code - include/fieldgeom/step/reader.h
-- [[reader_fuzz_test.cpp]] - code - tests/reader_fuzz_test.cpp
-- [[reader_impl.h]] - code - src/step/reader_impl.h
-- [[real_files_test.cpp]] - code - tests/real_files_test.cpp
-- [[schema.h]] - code - src/step/schema.h
-- [[shape.cpp]] - code - src/graph/shape.cpp
 - [[source.cpp]] - code - src/io/source.cpp
-- [[source.h]] - code - include/fieldgeom/io/source.h
-- [[spline_test.cpp]] - code - tests/spline_test.cpp
-- [[string_12]] - code
-- [[string_view_33]] - concept
-- [[tessellate.h]] - code - include/fieldgeom/brep/tessellate.h
-- [[testsCMakeLists.txt]] - document - tests/CMakeLists.txt
-- [[unordered_map_5]] - concept
-- [[unordered_set_1]] - concept
-- [[utility]] - concept
-- [[vector_94]] - concept
+- [[string_13]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,88 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 61 edges to [[_COMMUNITY_Community 82]]
-- 55 edges to [[_COMMUNITY_Community 40]]
-- 45 edges to [[_COMMUNITY_Community 87]]
-- 31 edges to [[_COMMUNITY_Community 173]]
-- 12 edges to [[_COMMUNITY_Community 70]]
-- 10 edges to [[_COMMUNITY_Community 67]]
-- 10 edges to [[_COMMUNITY_Community 138]]
-- 10 edges to [[_COMMUNITY_Community 186]]
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 135]]
-- 7 edges to [[_COMMUNITY_Community 145]]
-- 7 edges to [[_COMMUNITY_Community 153]]
-- 7 edges to [[_COMMUNITY_Community 133]]
-- 6 edges to [[_COMMUNITY_Community 150]]
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 245]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Damage Records]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 158]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 156]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 3 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 265]]
-- 2 edges to [[_COMMUNITY_Community 218]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 180]]
-- 2 edges to [[_COMMUNITY_Community 267]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 168]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Damage Records]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[vector_94]] - degree 81, connects to 15 communities
-- [[utility]] - degree 22, connects to 14 communities
-- [[importer.h]] - degree 39, connects to 11 communities
-- [[brepmodel.h]] - degree 32, connects to 11 communities
-- [[cstdio]] - degree 17, connects to 10 communities
+- [[source.cpp]] - degree 12, connects to 7 communities
+- [[string_13]] - degree 3, connects to 1 community

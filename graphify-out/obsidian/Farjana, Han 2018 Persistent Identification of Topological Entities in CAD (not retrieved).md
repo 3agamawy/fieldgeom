@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 2"
+community: "Community 26"
 location: "L1147"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_26
 ---
 
 # Farjana, Han 2018: Persistent Identification of Topological Entities in CAD (not retrieved)
@@ -43,4 +43,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:1147](vscode://file/C:/Users/3agamaw
 - [[Reference documents and reading rules (brief section 11)]] - `cites` [EXTRACTED]
 - [[U12 naming of faces that an edit splits or merges is done in M7]] - `conceptually_related_to` [INFERRED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_2
+#graphify/paper #graphify/EXTRACTED #community/Community_26

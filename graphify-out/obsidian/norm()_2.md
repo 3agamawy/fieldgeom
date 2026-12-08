@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 251"
-location: "L145"
+community: "Community 154"
+location: "L27"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_251
+  - graphify/EXTRACTED
+  - community/Community_154
 ---
 
 # norm()
@@ -14,64 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:145)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:27)
 
 ```cpp
-FG_HD float norm(V3 a) { return root(dot(a, a)); }
+inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `calls` [INFERRED]
-- [[dot-add()_4]] - `calls` [INFERRED]
-- [[dot-build()_2]] - `calls` [INFERRED]
-- [[dot-corners()]] - `calls` [INFERRED]
-- [[dot-find_crossings()]] - `calls` [INFERRED]
-- [[dot-link()_1]] - `calls` [INFERRED]
-- [[dot-make_triangles()]] - `calls` [INFERRED]
-- [[dot-normal_of()]] - `calls` [INFERRED]
-- [[dot-place_corners()]] - `calls` [INFERRED]
-- [[dot-run()_2]] - `calls` [INFERRED]
-- [[dot-upper()]] - `calls` [INFERRED]
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `calls` [INFERRED]
-- [[TEST()_2]] - `calls` [INFERRED]
-- [[TEST()_27]] - `calls` [INFERRED]
-- [[V3]] - `references` [EXTRACTED]
-- [[along()_1]] - `calls` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [INFERRED]
-- [[chain_of()]] - `calls` [INFERRED]
-- [[corners_of()]] - `calls` [INFERRED]
-- [[dot()_1]] - `calls` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [EXTRACTED]
-- [[expect_honest()]] - `calls` [INFERRED]
-- [[extract()]] - `calls` [INFERRED]
-- [[finish_radial()]] - `calls` [EXTRACTED]
-- [[from_axis()]] - `calls` [INFERRED]
-- [[grow()_3]] - `calls` [INFERRED]
-- [[make_runs()]] - `calls` [INFERRED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [INFERRED]
-- [[own_frame()]] - `calls` [INFERRED]
-- [[place_text()]] - `calls` [INFERRED]
-- [[placed()_1]] - `calls` [INFERRED]
-- [[pointers_of()]] - `calls` [INFERRED]
-- [[prepare_sphere()]] - `calls` [INFERRED]
-- [[random_direction()]] - `calls` [INFERRED]
-- [[reach_of()]] - `calls` [INFERRED]
-- [[root()_1]] - `calls` [EXTRACTED]
-- [[sample()]] - `calls` [INFERRED]
-- [[score_solid()]] - `calls` [INFERRED]
-- [[set_origin()]] - `calls` [INFERRED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[stretch_box()]] - `calls` [INFERRED]
-- [[to_segment()]] - `calls` [INFERRED]
-- [[to_stand_in()]] - `calls` [INFERRED]
-- [[travel()]] - `calls` [INFERRED]
-- [[travel_at()]] - `calls` [INFERRED]
-- [[unit()]] - `calls` [INFERRED]
-- [[unit()_6]] - `calls` [INFERRED]
-- [[vote()]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[any_perpendicular()]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [INFERRED]
+- [[orthonormality_error()]] - `calls` [INFERRED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_154

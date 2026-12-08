@@ -80,6 +80,6 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[quarter()]] - `calls` [EXTRACTED]
 - [[read_file()_5]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[uniform()_1]] - `calls` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

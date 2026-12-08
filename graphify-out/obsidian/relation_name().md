@@ -37,8 +37,8 @@ std::string_view relation_name(RelationKind k) {
 - [[dot-feature()]] - `calls` [INFERRED]
 - [[RelationKind]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [INFERRED]
+- [[string_view_25]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [INFERRED]
 - [[validate()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

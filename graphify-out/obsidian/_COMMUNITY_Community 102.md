@@ -31,7 +31,7 @@ Where its members come from:
 - [[name_3]] - code - tests/reader_test.cpp
 - [[occurrences]] - code - tests/reader_test.cpp
 - [[parts]] - code - tests/reader_test.cpp
-- [[size_t]] - code
+- [[size_t_1]] - code
 - [[testingTestWithParamstdsize_t]] - code
 
 ## Live Query (requires Dataview plugin)

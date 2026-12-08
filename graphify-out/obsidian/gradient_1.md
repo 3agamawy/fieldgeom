@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 118"
-location: "L51"
+community: "Community 122"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_122
 ---
 
 # gradient
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:51)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:57)
 
 ```cpp
-  double value = 0.0;        // field value in mm, negative inside
-  double error_bound = 0.0;  // >= 0, mm; what it means depends on the status
-  Vec3 gradient;             // gradient of the winning leaf, in world axes
+  Vec3 gradient;                  // unit vector: the direction in which the distance grows
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_122

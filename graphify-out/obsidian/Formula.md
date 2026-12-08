@@ -115,8 +115,8 @@ class Formula {
 - [[i_]] - `defines` [EXTRACTED]
 - [[p__1]] - `defines` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_4]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[text_]] - `defines` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
+- [[text__1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_136

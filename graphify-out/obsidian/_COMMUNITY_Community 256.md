@@ -14,8 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_16]] - code
-- [[Model_11]] - code
+- [[Face_17]] - code
+- [[Model_12]] - code
 - [[brepmodel.cpp]] - code - src/brep/model.cpp
 - [[is_exact()]] - code - src/brep/model.cpp
 
@@ -27,9 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes

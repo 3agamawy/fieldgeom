@@ -46,13 +46,13 @@ struct GpuEvaluator::Impl {
 - [[leaf_2]] - `defines` [EXTRACTED]
 - [[mutex_4]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
-- [[program_3]] - `defines` [EXTRACTED]
+- [[program_2]] - `defines` [EXTRACTED]
 - [[reference_1]] - `defines` [EXTRACTED]
 - [[shared_ptr_3]] - `references` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
 - [[uint32_t_8]] - `references` [EXTRACTED]
-- [[unique_ptr_1]] - `references` [EXTRACTED]
+- [[unique_ptr_2]] - `references` [EXTRACTED]
 - [[use_2]] - `defines` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

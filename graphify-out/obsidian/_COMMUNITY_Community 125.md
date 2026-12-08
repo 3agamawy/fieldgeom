@@ -24,8 +24,8 @@ Where its members come from:
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[surface_4]] - code - tests/reader_test.cpp
-- [[uint64_t_8]] - code
-- [[vector_7]] - code
+- [[uint64_t_6]] - code
+- [[vector_12]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -46,8 +46,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[uint64_t_8]] - degree 11, connects to 8 communities
-- [[vector_7]] - degree 9, connects to 5 communities
+- [[uint64_t_6]] - degree 11, connects to 8 communities
+- [[vector_12]] - degree 9, connects to 5 communities
 - [[XFace]] - degree 9, connects to 2 communities
 - [[XLoop]] - degree 8, connects to 1 community
 - [[XCoEdge]] - degree 5, connects to 1 community

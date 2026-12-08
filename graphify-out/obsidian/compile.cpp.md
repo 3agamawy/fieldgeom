@@ -584,7 +584,7 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
-- [[is_primitive()_1]] - `contains` [EXTRACTED]
+- [[is_primitive()_2]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
 - [[number()_5]] - `contains` [EXTRACTED]
@@ -592,7 +592,7 @@ Opening comment:
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
-- [[string_91]] - `imports` [EXTRACTED]
+- [[string_92]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
 - [[to_world()_1]] - `contains` [EXTRACTED]
 

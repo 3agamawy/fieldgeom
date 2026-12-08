@@ -20,7 +20,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-world_box()]] - `references` [EXTRACTED]
 - [[Readerplacement_frame()]] - `references` [EXTRACTED]
 - [[finish_placement()]] - `references` [EXTRACTED]
-- [[frame_of()]] - `references` [EXTRACTED]
+- [[frame_of()_1]] - `references` [EXTRACTED]
 - [[to_own()]] - `references` [EXTRACTED]
 - [[to_world()_1]] - `references` [EXTRACTED]
 

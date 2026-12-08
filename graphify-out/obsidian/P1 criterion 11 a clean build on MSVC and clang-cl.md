@@ -24,6 +24,6 @@ Open in VS Code: [docs/specs/P1.md:171](vscode://file/C:/Users/3agamawy/fieldgeo
 
 ## Connections
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
-- [[build.ps1]] - `implements` [INFERRED]
+- [[toolsbuild.ps1]] - `implements` [INFERRED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_47

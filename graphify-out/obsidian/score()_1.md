@@ -90,7 +90,7 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
 - [[merge()]] - `calls` [INFERRED]
 - [[score.cpp]] - `contains` [EXTRACTED]
 - [[span_21]] - `references` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 - [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

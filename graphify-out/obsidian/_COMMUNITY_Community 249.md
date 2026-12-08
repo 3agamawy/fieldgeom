@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 249
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Flat]] - code - src/boundary/curves.cpp
 - [[Outline]] - code - src/boundary/curves.cpp
 - [[dp]] - code - src/boundary/curves.cpp
 - [[dz]] - code - src/boundary/curves.cpp
-- [[p_7]] - code - src/boundary/curves.cpp
+- [[meet_flat()]] - code - src/boundary/curves.cpp
+- [[p_5]] - code - src/boundary/curves.cpp
+- [[p_6]] - code - src/boundary/curves.cpp
 - [[r_2]] - code - src/boundary/curves.cpp
 - [[round]] - code - src/boundary/curves.cpp
 - [[z_12]] - code - src/boundary/curves.cpp
+- [[z_13]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 
 ## Top bridge nodes
+- [[meet_flat()]] - degree 7, connects to 2 communities
 - [[Outline]] - degree 9, connects to 1 community
+- [[Flat]] - degree 4, connects to 1 community

@@ -27,6 +27,6 @@ Open in VS Code: [docs/DECISIONS.md:56](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[How to build toolsbuild.ps1 (default and clang-cl presets, -Bench, -Format, -Clean)]] - `references` [INFERRED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
-- [[build.ps1]] - `rationale_for` [EXTRACTED]
+- [[toolsbuild.ps1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_47

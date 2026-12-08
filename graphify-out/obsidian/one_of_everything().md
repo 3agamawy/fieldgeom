@@ -52,7 +52,7 @@ Shape one_of_everything() {
 ## Connections
 - [[Graph]] - `references` [INFERRED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[Shape_16]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[TEST()_20]] - `calls` [EXTRACTED]
 - [[What it does not do_1]] - `references` [INFERRED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]

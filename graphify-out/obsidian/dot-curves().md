@@ -48,7 +48,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:260](vscode://file/C:/Users/3agamawy
 - [[dot-keep()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[grown()]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[meet()]] - `calls` [INFERRED]
 - [[overlap()]] - `calls` [EXTRACTED]
 

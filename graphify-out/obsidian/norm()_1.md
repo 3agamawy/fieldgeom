@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 22"
-location: "L69"
+community: "Community 11"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_11
 ---
 
 # norm()
@@ -14,19 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:69)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:47)
 
 ```cpp
-inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
+template <class R>
+FG_HD R norm(const P<R>& a) {
+  return root(dot(a, a));
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[direction()]] - `calls` [EXTRACTED]
-- [[ivec.h]] - `contains` [EXTRACTED]
-- [[sqr_norm()]] - `calls` [EXTRACTED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[dot-beats()]] - `calls` [EXTRACTED]
+- [[dot-measure()]] - `calls` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[across()]] - `calls` [EXTRACTED]
+- [[axial()]] - `calls` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
+- [[foot()_1]] - `calls` [EXTRACTED]
+- [[near_to()]] - `calls` [EXTRACTED]
+- [[root()]] - `calls` [EXTRACTED]
+- [[spread()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_11

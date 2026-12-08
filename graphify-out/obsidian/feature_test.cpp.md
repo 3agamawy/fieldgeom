@@ -836,7 +836,7 @@ Opening comment:
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[TEST()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[block_with_hole()]] - `contains` [EXTRACTED]
+- [[block_with_hole()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compiled()]] - `contains` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -862,8 +862,8 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()]] - `contains` [EXTRACTED]
-- [[string_91]] - `imports` [EXTRACTED]
+- [[string_92]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

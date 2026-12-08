@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 13
 ---
 
 # Community 190
 
-**Members:** 16 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_3]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_9]] - code
-- [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_4]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_7]] - code
-- [[read_file()_3]] - code - tests/cli_test.cpp
-- [[scene_10]] - code - tests/cli_test.cpp
-- [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_13]] - code
-- [[string_39]] - code
-- [[unique_ptr_6]] - code
+- [[dot-eval()_3]] - code - src/eval/reference.cpp
+- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
+- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
+- [[Exact_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[None_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_8]] - code
+- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
+- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
+- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
+- [[gradient_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[span_13]] - code
+- [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,14 +36,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 82]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[data()_1]] - degree 4, connects to 2 communities
-- [[fresh_folder()]] - degree 4, connects to 2 communities
+- [[EvalOptions]] - degree 16, connects to 7 communities
+- [[dot-eval()_3]] - degree 6, connects to 3 communities
+- [[Certify]] - degree 6, connects to 2 communities
+- [[span_13]] - degree 2, connects to 1 community

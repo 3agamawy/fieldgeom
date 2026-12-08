@@ -1,8 +1,8 @@
 ---
-source_file: "tools/samples_census.py"
+source_file: "tools/extract_ref_text.py"
 type: "code"
 community: "Community 64"
-location: "L18"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,70 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[samples_census.py]] · [tools/samples_census.py:18](vscode://file/C:/Users/3agamawy/fieldgeom/tools/samples_census.py:18)
+in [[extract_ref_text.py]] · [tools/extract_ref_text.py:22](vscode://file/C:/Users/3agamawy/fieldgeom/tools/extract_ref_text.py:22)
 
 ```python
-def main(argv):
-    if len(argv) < 3:
-        print(__doc__)
-        return 1
-    fg, files = os.path.abspath(argv[1]), argv[2:]
-    faces, edges = collections.Counter(), collections.Counter()
-    types = collections.Counter()      # type -> instances reported
-    in_files = collections.Counter()   # type -> files it was reported in
-    codes = collections.Counter()
-    code_files = collections.Counter()
-    totals = collections.Counter()
-    slowest = (0.0, '')
-    for path in files:
-        start = time.perf_counter()
-        run = subprocess.run([fg, 'inspect', path, '--json'], capture_output=True)
-        took = time.perf_counter() - start
-        slowest = max(slowest, (took, path))
-        if run.returncode not in (0, 2):
-            print('FAILED (exit %d): %s: %s' % (run.returncode, path,
-                                               run.stderr.decode('utf-8', 'replace').strip()))
-            totals['files that could not be read'] += 1
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="")
+    args = ap.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    for pdf in sorted(REFS.glob("*.pdf")):
+        if args.only and args.only.lower() not in pdf.name.lower():
             continue
-        report = json.loads(run.stdout.decode('utf-8'))
-        s = report['summary']
-        totals['files'] += 1
-        for key in ('parts', 'solids', 'solids_closed', 'faces', 'edges', 'faces_not_exact',
-                    'errors', 'warnings'):
-            totals[key] += s[key]
-        totals['files without a solid'] += 1 if s['solids'] == 0 else 0
-        totals['edges not measured'] += s['box']['edges_not_measured']
-        faces.update(s['faces_by_kind'])
-        edges.update(s['edges_by_kind'])
-        for c in report['census']:
-            if c['treatment'] in ('unsupported', 'unknown', 'deferred') and c['reported']:
-                name = '%s (%s)' % (c['type'], c['treatment'])
-                types[name] += c['reported']
-                in_files[name] += 1
-        for c in report['diagnostics']['by_code']:
-            codes[c['code']] += c['count']
-            code_files[c['code']] += 1
-
-    print('totals: ' + ', '.join('%d %s' % (v, k) for k, v in totals.items()))
-    for title, kinds in (('faces', faces), ('edges', edges)):
-        n = sum(kinds.values()) or 1
-        print('%s by kind: ' % title + ', '.join(
-            '%s %d (%.1f%%)' % (k, v, 100.0 * v / n) for k, v in kinds.most_common() if v))
-    print('slowest file: %.2f s for %s (the whole tool run, starting the program included)' % slowest)
-    print('reported instead of converted (instances, files):')
-    for name, n in types.most_common():
-        print('  %7d  %3d  %s' % (n, in_files[name], name))
-    print('diagnostics (count, files):')
-    for code, n in codes.most_common():
-        print('  %7d  %3d  %s' % (n, code_files[code], code))
+        dest = OUT / (pdf.stem + ".txt")
+        if dest.exists() and dest.stat().st_mtime >= pdf.stat().st_mtime:
+            continue
+        try:
+            reader = PdfReader(str(pdf))
+            parts = []
+            for i, page in enumerate(reader.pages, start=1):
+                try:
+                    text = page.extract_text() or ""
+                except Exception as e:  # noqa: BLE001
+                    text = f"[page {i}: extraction failed: {e}]"
+                parts.append(f"\n===== page {i} =====\n{text}")
+            body = "".join(parts)
+            dest.write_text(body, encoding="utf-8", errors="replace")
+            title = (reader.metadata.title if reader.metadata else None) or ""
+            print(f"{pdf.name}: {len(reader.pages)} pages, {len(body)} chars, title={title!r}")
+        except Exception as e:  # noqa: BLE001
+            print(f"{pdf.name}: FAILED {type(e).__name__}: {e}")
     return 0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[collections]] - `calls` [EXTRACTED]
-- [[samples_census.py]] - `contains` [EXTRACTED]
-- [[subprocess]] - `calls` [EXTRACTED]
-- [[time]] - `calls` [EXTRACTED]
+- [[dot-e()]] - `indirect_call` [INFERRED]
+- [[argparse]] - `calls` [EXTRACTED]
+- [[extract_ref_text.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

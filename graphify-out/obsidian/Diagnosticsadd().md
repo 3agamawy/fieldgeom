@@ -36,7 +36,7 @@ void Diagnostics::add(Diagnostic d) {
 - [[Severity]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_23]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
 - [[string_view_12]] - `references` [EXTRACTED]
 - [[uint32_t_15]] - `references` [EXTRACTED]
 

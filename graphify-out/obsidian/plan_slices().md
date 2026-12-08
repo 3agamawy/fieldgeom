@@ -70,7 +70,7 @@ Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) 
 
 ## Connections
 - [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - `rationale_for` [INFERRED]
-- [[Scene_4]] - `references` [EXTRACTED]
+- [[Scene_6]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `shares_data_with` [INFERRED]
 - [[view()]] - `calls` [INFERRED]

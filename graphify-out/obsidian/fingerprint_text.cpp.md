@@ -453,7 +453,7 @@ Opening comment:
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
 - [[number()_2]] - `contains` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 - [[plain()_1]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `contains` [EXTRACTED]
 - [[read_equation()]] - `contains` [EXTRACTED]
@@ -462,7 +462,7 @@ Opening comment:
 - [[surface_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_94]] - `imports` [EXTRACTED]
+- [[vector_95]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

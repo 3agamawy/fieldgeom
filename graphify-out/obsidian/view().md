@@ -116,7 +116,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[plan_slices()]] - `calls` [INFERRED]
 - [[run()_3]] - `calls` [EXTRACTED]
 - [[string_50]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 136"
-location: "L186"
+community: "Community 110"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_110
 ---
 
 # text_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:186](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:186)
+in [[json_value.cpp]] · [src/core/json_value.cpp:416](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:416)
 
 ```cpp
-  std::string text_;
+  std::string_view text_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[Parser]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_110

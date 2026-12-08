@@ -19,7 +19,7 @@ Where its members come from:
 - [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
 - [[below()]] - code - tests/reader_fuzz_test.cpp
 - [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[mt19937_64_7]] - code
+- [[mt19937_64_6]] - code
 - [[read_file()_4]] - code - tests/reader_fuzz_test.cpp
 - [[size_t_19]] - code
 - [[string_51]] - code
@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes

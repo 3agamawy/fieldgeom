@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 44"
+community: "Community 254"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_254
 ---
 
 # PatchInfo
@@ -34,16 +34,16 @@ struct PatchInfo {
 - [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - `rationale_for` [INFERRED]
 - [[Named]] - `references` [EXTRACTED]
 - [[describe()_3]] - `references` [EXTRACTED]
-- [[face_20]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
 - [[has_face]] - `defines` [EXTRACTED]
-- [[known_3]] - `defines` [EXTRACTED]
+- [[known_2]] - `defines` [EXTRACTED]
 - [[part_8]] - `defines` [EXTRACTED]
-- [[path_9]] - `defines` [EXTRACTED]
+- [[path_8]] - `defines` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
-- [[root_5]] - `defines` [EXTRACTED]
+- [[root_4]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[solid_10]] - `defines` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[solid_7]] - `defines` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_254

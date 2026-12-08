@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 119"
+community: "Community 253"
 location: "L155"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_119
+  - community/Community_253
 ---
 
 # F11: closest_point gives a point only where the witness check certifies it
@@ -42,4 +42,4 @@ Open in VS Code: [docs/DECISIONS.md:155](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[closest_point()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_119
+#graphify/rationale #graphify/INFERRED #community/Community_253

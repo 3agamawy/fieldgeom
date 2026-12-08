@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Parsed]] - code - tests/part21_test.cpp
 - [[diags_1]] - code - tests/part21_test.cpp
-- [[file_1]] - code - tests/part21_test.cpp
+- [[file_2]] - code - tests/part21_test.cpp
 - [[parse()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -27,7 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 59]]

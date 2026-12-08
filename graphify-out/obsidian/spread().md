@@ -69,6 +69,6 @@ FG_HD R spread(const FaceT<R>& f, const P<R>& c, R H, bool& round) {
 - [[least()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
 - [[most()]] - `calls` [EXTRACTED]
-- [[norm()]] - `calls` [EXTRACTED]
+- [[norm()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

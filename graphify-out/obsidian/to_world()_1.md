@@ -37,7 +37,7 @@ IVec3 to_world(const Placement& place, const IVec3& q) {
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Placement_2]] - `references` [EXTRACTED]
-- [[collect()_1]] - `calls` [INFERRED]
+- [[collect()]] - `calls` [INFERRED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]

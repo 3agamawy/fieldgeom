@@ -33,7 +33,7 @@ struct ImportOptions {
 - [[Engineload_file()]] - `references` [EXTRACTED]
 - [[R9 the reader stops after a fixed amount of work per file and says so]] - `rationale_for` [INFERRED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[max_bytes_1]] - `defines` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[max_bytes]] - `defines` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

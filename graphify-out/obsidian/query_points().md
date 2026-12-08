@@ -37,7 +37,7 @@ inline std::vector<Vec3> query_points(const Case& c, std::mt19937_64& rng, int c
 - [[TEST()_24]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_3]] - `calls` [EXTRACTED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[random_point()]] - `calls` [EXTRACTED]
 - [[vector_36]] - `references` [EXTRACTED]

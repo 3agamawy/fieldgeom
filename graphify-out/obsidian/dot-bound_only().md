@@ -29,7 +29,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:649](vscode://file/C:/
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `rationale_for` [INFERRED]
-- [[Face_24]] - `references` [EXTRACTED]
+- [[Face_25]] - `references` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
 - [[string_87]] - `references` [EXTRACTED]
 

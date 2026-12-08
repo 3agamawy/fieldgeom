@@ -50,7 +50,7 @@ double farthest_drawn_point(const Drawn& d, std::size_t count) {
 - [[TEST()_17]] - `calls` [EXTRACTED]
 - [[distance_to_true()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
 - [[triangle()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

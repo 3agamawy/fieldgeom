@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 29"
-location: "L248"
+community: "Community 248"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_248
 ---
 
 # set
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:248](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:248)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:38)
 
 ```cpp
-  const FaceSet* set = nullptr;
+  std::uint32_t solid = 0;  // index into the part's Model::solids
+  graph::NodeId node;       // its FaceSet node
+  std::shared_ptr<const brep::FaceSet> set;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stand]] - `defines` [EXTRACTED]
+- [[SceneSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_248

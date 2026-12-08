@@ -14,19 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-all()]] - code - src/brep/bricks_build.cpp
-- [[dot-copy()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-data()]] - code - src/brep/bricks_build.cpp
-- [[dot-grow()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-put()]] - code - src/brep/bricks_build.cpp
-- [[dot-resize()]] - code - src/brep/bricks_build.cpp
-- [[Array_1]] - code - src/brep/bricks_build.cpp
-- [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
-- [[Bricksview()]] - code - src/brep/bricks_build.cpp
-- [[size_t_15]] - code
-- [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_47]] - code
+- [[Case_2]] - code - tests/oracle_test.cpp
+- [[OutsideCheck]] - code
+- [[TEST()_12]] - code - tests/oracle_test.cpp
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
+- [[file_of()]] - code - tests/oracle_test.cpp
+- [[hi_4]] - code - tests/oracle_test.cpp
+- [[id_11]] - code - tests/oracle_test.cpp
+- [[lo_4]] - code - tests/oracle_test.cpp
+- [[path_1]] - code
+- [[read_file()_3]] - code - tests/oracle_test.cpp
+- [[string_45]] - code
+- [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,18 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 179]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[vector_47]] - degree 10, connects to 5 communities
-- [[Bricksview()]] - degree 4, connects to 3 communities
-- [[size_t_15]] - degree 6, connects to 2 communities
-- [[Bricksbytes()]] - degree 3, connects to 2 communities
-- [[Array_1]] - degree 9, connects to 1 community
+- [[Case_2]] - degree 6, connects to 1 community
+- [[TEST()_12]] - degree 6, connects to 1 community
+- [[file_of()]] - degree 4, connects to 1 community
+- [[read_file()_3]] - degree 4, connects to 1 community

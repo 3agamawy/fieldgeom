@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 211"
+community: "Community 111"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_111
 ---
 
 # Box3
@@ -82,26 +82,27 @@ struct Box3 {
 - [[finite()]] - `references` [EXTRACTED]
 - [[follow()]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
-- [[grown()_1]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
+- [[grown()_1]] - `references` [EXTRACTED]
 - [[grown()_2]] - `references` [EXTRACTED]
-- [[hi_5]] - `defines` [EXTRACTED]
-- [[holds()_1]] - `references` [EXTRACTED]
+- [[hi_1]] - `defines` [EXTRACTED]
 - [[holds()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[holds()_1]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_5]] - `defines` [EXTRACTED]
+- [[lo_1]] - `defines` [EXTRACTED]
+- [[make_points()_1]] - `references` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
 - [[meet()]] - `references` [EXTRACTED]
 - [[overlap()]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
-- [[placed()_1]] - `references` [EXTRACTED]
+- [[placed()_2]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
-- [[points_around()_1]] - `references` [EXTRACTED]
+- [[points_around()]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
 - [[size_of()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_111

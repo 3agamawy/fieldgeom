@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 223"
+community: "Community 29"
 location: "L86"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_223
+  - community/Community_29
 ---
 
 # score_solid()
@@ -97,12 +97,12 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_3]] - `references` [EXTRACTED]
-- [[Placed_6]] - `references` [EXTRACTED]
+- [[Placed_5]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [INFERRED]
 - [[may_look_again()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[root()_1]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
@@ -110,6 +110,6 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 - [[size()]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_223
+#graphify/code #graphify/INFERRED #community/Community_29

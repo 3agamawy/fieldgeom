@@ -22,9 +22,9 @@ Where its members come from:
 - [[assembly_1]] - code - include/fieldgeom/io/importer.h
 - [[cancelled_2]] - code - include/fieldgeom/io/importer.h
 - [[census]] - code - include/fieldgeom/io/importer.h
-- [[count_11]] - code - include/fieldgeom/io/importer.h
-- [[diagnostics_5]] - code - include/fieldgeom/io/importer.h
-- [[file_4]] - code - include/fieldgeom/io/importer.h
+- [[count_10]] - code - include/fieldgeom/io/importer.h
+- [[diagnostics_6]] - code - include/fieldgeom/io/importer.h
+- [[file_5]] - code - include/fieldgeom/io/importer.h
 - [[ignored_3]] - code - include/fieldgeom/io/importer.h
 - [[ignored_4]] - code - include/fieldgeom/io/importer.h
 - [[instances_3]] - code - include/fieldgeom/io/importer.h
@@ -34,7 +34,7 @@ Where its members come from:
 - [[reported_2]] - code - include/fieldgeom/io/importer.h
 - [[treatment_1]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_29]] - code
+- [[uint64_t_25]] - code
 - [[used_3]] - code - include/fieldgeom/io/importer.h
 - [[used_4]] - code - include/fieldgeom/io/importer.h
 
@@ -50,30 +50,32 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 135]]
 - 4 edges to [[_COMMUNITY_Community 150]]
 - 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 133]]
+- 3 edges to [[_COMMUNITY_Community 75]]
 - 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 2 edges to [[_COMMUNITY_Community 76]]
 - 2 edges to [[_COMMUNITY_Community 218]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 128]]
 - 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
 - [[ImportResult]] - degree 53, connects to 24 communities
 - [[CensusEntry]] - degree 14, connects to 4 communities
 - [[Accounting]] - degree 9, connects to 2 communities
-- [[uint64_t_29]] - degree 4, connects to 2 communities
+- [[uint64_t_25]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

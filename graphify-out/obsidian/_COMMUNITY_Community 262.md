@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 262
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Context_2]] - code - src/step/reader_impl.h
-- [[Units_5]] - code
-- [[stated_2]] - code - src/step/reader_impl.h
-- [[units_4]] - code - src/step/reader_impl.h
+- [[dot-Star()]] - code - tests/face_set_test.cpp
+- [[dot-distance()]] - code - tests/face_set_test.cpp
+- [[Star]] - code - tests/face_set_test.cpp
+- [[corner_2]] - code - tests/face_set_test.cpp
+- [[hole_1]] - code - tests/face_set_test.cpp
+- [[kHalf]] - code - tests/face_set_test.cpp
+- [[kSides]] - code - tests/face_set_test.cpp
+- [[vector_53]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Context_2]] - degree 4, connects to 1 community
+- [[Star]] - degree 10, connects to 3 communities
+- [[dot-distance()]] - degree 2, connects to 1 community
+- [[vector_53]] - degree 2, connects to 1 community

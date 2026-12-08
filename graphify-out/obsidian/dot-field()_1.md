@@ -5,7 +5,7 @@ community: "Community 44"
 location: "L65"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_44
 ---
 
@@ -29,7 +29,8 @@ tags:
 - [[dot-run()_7]] - `calls` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Scene]] - `method` [EXTRACTED]
+- [[main()_4]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[shared_ptr_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/INFERRED #community/Community_44

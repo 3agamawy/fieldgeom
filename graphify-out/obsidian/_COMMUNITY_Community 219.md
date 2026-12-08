@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_4]] - code - src/brep/bricks_build.cpp
-- [[dot-operator=()]] - code - src/brep/bricks_build.cpp
-- [[Point]] - code - src/brep/bricks_build.cpp
-- [[Points]] - code - src/brep/bricks_build.cpp
-- [[all]] - code - src/brep/bricks_build.cpp
-- [[at_5]] - code - src/brep/bricks_build.cpp
-- [[by_1]] - code - src/brep/bricks_build.cpp
-- [[name_22]] - code - src/brep/bricks_build.cpp
-- [[normal_2]] - code - src/brep/bricks_build.cpp
-- [[uint32_t_34]] - code
-- [[unordered_map_3]] - code
-- [[x_9]] - code - src/brep/bricks_build.cpp
+- [[dot-all()_2]] - code - bench/harness.h
+- [[Benchmark]] - code - bench/harness.h
+- [[Registry]] - code - bench/harness.h
+- [[benchmarks_]] - code - bench/harness.h
+- [[body_1]] - code - bench/harness.h
+- [[function_3]] - code
+- [[is_selected()]] - code - bench/harness.cpp
+- [[name_21]] - code - bench/harness.h
+- [[peak_memory_bytes()]] - code - bench/harness.cpp
+- [[run()_2]] - code - bench/harness.cpp
+- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[uint64_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 215]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 251]]
+- 5 edges to [[_COMMUNITY_Community 251]]
+- 4 edges to [[_COMMUNITY_Community 153]]
+- 4 edges to [[_COMMUNITY_Community 214]]
+- 3 edges to [[_COMMUNITY_Community 238]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Point]] - degree 12, connects to 3 communities
-- [[Points]] - degree 10, connects to 2 communities
-- [[dot-add()_4]] - degree 4, connects to 2 communities
-- [[uint32_t_34]] - degree 10, connects to 1 community
-- [[dot-operator=()]] - degree 2, connects to 1 community
+- [[run_benchmarks()]] - degree 13, connects to 6 communities
+- [[run()_2]] - degree 8, connects to 4 communities
+- [[Registry]] - degree 8, connects to 3 communities
+- [[Benchmark]] - degree 8, connects to 2 communities
+- [[is_selected()]] - degree 4, connects to 2 communities

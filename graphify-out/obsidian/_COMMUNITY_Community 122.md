@@ -27,9 +27,9 @@ Where its members come from:
 - [[closed]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_1]] - code - include/fieldgeom/brep/face_set.h
 - [[exact_2]] - code - include/fieldgeom/brep/face_set.h
-- [[face_5]] - code - include/fieldgeom/brep/face_set.h
+- [[face_6]] - code - include/fieldgeom/brep/face_set.h
 - [[faces_3]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
+- [[gradient_1]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
 - [[id]] - code - include/fieldgeom/brep/face_set.h
 - [[inside_out]] - code - include/fieldgeom/brep/face_set.h
@@ -51,11 +51,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
 - [[FaceSetSample]] - degree 15, connects to 5 communities

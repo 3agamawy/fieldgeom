@@ -58,7 +58,7 @@ struct Scene {
 - [[SceneOccurrence]] - `references` [EXTRACTED]
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
-- [[diagnostics_4]] - `defines` [EXTRACTED]
+- [[diagnostics_5]] - `defines` [EXTRACTED]
 - [[exact_6]] - `defines` [EXTRACTED]
 - [[features_6]] - `defines` [EXTRACTED]
 - [[graph_4]] - `defines` [EXTRACTED]
@@ -69,6 +69,6 @@ struct Scene {
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[shared_ptr_18]] - `references` [EXTRACTED]
 - [[solids_5]] - `defines` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 22
 ---
 
 # Community 84
 
-**Members:** 31 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,29 +21,20 @@ Where its members come from:
 - [[dot-total()]] - code - include/fieldgeom/core/diagnostic.h
 - [[CodeCount]] - code - include/fieldgeom/core/diagnostic.h
 - [[Counts]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
 - [[Diagnostics]] - code - include/fieldgeom/core/diagnostic.h
 - [[Diagnosticsby_code()]] - code - src/core/diagnostic.cpp
-- [[code_6]] - code - include/fieldgeom/core/diagnostic.h
 - [[code_7]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[kept]] - code - include/fieldgeom/core/diagnostic.h
 - [[kept_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[less]] - code
-- [[line_6]] - code - include/fieldgeom/core/diagnostic.h
 - [[map_3]] - code
 - [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
-- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_31]] - code
+- [[size_t_30]] - code
 - [[string_81]] - code
 - [[total_2]] - code - include/fieldgeom/core/diagnostic.h
 - [[total_3]] - code - include/fieldgeom/core/diagnostic.h
 - [[totals_]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_54]] - code
-- [[uint64_t_38]] - code
+- [[uint64_t_35]] - code
 - [[vector_87]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -54,36 +45,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 158]]
-- 7 edges to [[_COMMUNITY_Community 145]]
+- 6 edges to [[_COMMUNITY_Community 158]]
+- 5 edges to [[_COMMUNITY_Community 145]]
 - 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 260]]
 - 3 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 265]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 245]]
@@ -93,7 +80,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Diagnostics]] - degree 57, connects to 24 communities
-- [[Diagnostic]] - degree 25, connects to 8 communities
 - [[dot-has_errors()]] - degree 8, connects to 6 communities
 - [[dot-total()]] - degree 7, connects to 3 communities
-- [[uint64_t_38]] - degree 6, connects to 1 community
+- [[uint64_t_35]] - degree 6, connects to 2 communities
+- [[Diagnosticsby_code()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 211"
-location: "L15"
+community: "Community 111"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_111
 ---
 
 # unit()
@@ -14,19 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.cpp]] · [src/mesh/elements.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:15)
+in [[curves.cpp]] · [src/boundary/curves.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:484)
 
 ```cpp
-Vec3 unit(const Vec3& v, const Vec3& otherwise) {
-  const double l = norm(v);
-  return l > 0.0 && std::isfinite(l) ? v / l : otherwise;
-}
+Vec3 unit(const Vec3& v) { return v / norm(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `calls` [EXTRACTED]
+- [[dot-faces()]] - `calls` [INFERRED]
+- [[dot-leaving()]] - `calls` [INFERRED]
+- [[dot-stretch()]] - `calls` [INFERRED]
+- [[dot-take_apart()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[elements.cpp]] - `contains` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[frame_about()]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[normal()]] - `calls` [EXTRACTED]
+- [[pipe_and_bend()]] - `calls` [EXTRACTED]
+- [[plane_cylinder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_111

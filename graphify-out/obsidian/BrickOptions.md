@@ -40,7 +40,7 @@ struct BrickOptions {
 - [[brick_tables()]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_1]] - `defines` [EXTRACTED]
+- [[cells_2]] - `defines` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
 - [[entries]] - `defines` [EXTRACTED]
 - [[far_error]] - `defines` [EXTRACTED]
@@ -48,7 +48,7 @@ struct BrickOptions {
 - [[most_error]] - `defines` [EXTRACTED]
 - [[motion_options()]] - `references` [EXTRACTED]
 - [[simulate()]] - `references` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
 - [[uint32_t_17]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 

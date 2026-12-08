@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 20"
-location: "L71"
+community: "Community 204"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_204
 ---
 
 # forward
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:71)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:30)
 
 ```cpp
-  bool out = true;      // the surface's normal points out of the material
-  bool forward = true;  // the loop runs along the curve
+  std::vector<std::uint32_t> uses;        // per edge
+  std::vector<std::uint32_t> forward;     // per edge: uses in the edge's own direction
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Use]] - `defines` [EXTRACTED]
+- [[Scratch_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_204

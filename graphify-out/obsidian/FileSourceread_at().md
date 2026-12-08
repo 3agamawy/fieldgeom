@@ -32,7 +32,7 @@ std::size_t FileSource::read_at(std::uint64_t offset, std::span<char> out) {
 
 ## Connections
 - [[FileSource]] - `method` [EXTRACTED]
-- [[size_t_32]] - `references` [EXTRACTED]
+- [[size_t_33]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
 - [[span_24]] - `references` [EXTRACTED]
 - [[uint64_t_40]] - `references` [EXTRACTED]

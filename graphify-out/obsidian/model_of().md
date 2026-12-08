@@ -27,8 +27,8 @@ Model model_of(const std::string& file) {
 
 ## Connections
 - [[Model_9]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [EXTRACTED]
-- [[code_of()_1]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[string_40]] - `references` [EXTRACTED]

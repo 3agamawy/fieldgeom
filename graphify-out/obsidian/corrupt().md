@@ -56,7 +56,7 @@ void corrupt(std::string& text, std::mt19937_64& rng) {
 ## Connections
 - [[TEST()_13]] - `calls` [EXTRACTED]
 - [[below()]] - `calls` [EXTRACTED]
-- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[mt19937_64_6]] - `references` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 - [[string_51]] - `references` [EXTRACTED]
 

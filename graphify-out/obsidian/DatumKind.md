@@ -30,7 +30,7 @@ enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 ## Connections
 - [[Axis_3]] - `case_of` [EXTRACTED]
 - [[Datum]] - `references` [EXTRACTED]
-- [[Frame_7]] - `case_of` [EXTRACTED]
+- [[Frame_8]] - `case_of` [EXTRACTED]
 - [[Plane_5]] - `case_of` [EXTRACTED]
 - [[Point_8]] - `case_of` [EXTRACTED]
 - [[datum_arg_count()]] - `references` [EXTRACTED]

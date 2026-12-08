@@ -29,7 +29,7 @@ struct OwnVectors {
 ## Connections
 - [[Pointer]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[collect()]] - `references` [EXTRACTED]
+- [[collect()_1]] - `references` [EXTRACTED]
 - [[origin_1]] - `defines` [EXTRACTED]
 - [[own_frame()]] - `references` [EXTRACTED]
 - [[own_frame.h]] - `contains` [EXTRACTED]
@@ -39,6 +39,6 @@ struct OwnVectors {
 - [[set_origin()]] - `references` [EXTRACTED]
 - [[smallest_group()]] - `references` [EXTRACTED]
 - [[spare]] - `defines` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

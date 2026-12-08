@@ -42,7 +42,7 @@ struct GpuKeeper {
 - [[mutex_]] - `defines` [EXTRACTED]
 - [[program__1]] - `defines` [EXTRACTED]
 - [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 - [[why_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

@@ -45,8 +45,8 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:419](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

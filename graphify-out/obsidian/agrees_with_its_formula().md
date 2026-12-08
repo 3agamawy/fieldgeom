@@ -65,8 +65,8 @@ void agrees_with_its_formula(const std::string& name, const fg::compile::Program
 - [[TEST()_19]] - `calls` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[points_around()]] - `calls` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[points_around()_1]] - `calls` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 - [[to_string()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 277"
 location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_277
 ---
 
 # Walk
@@ -31,8 +31,8 @@ struct Walk {
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()]] - `references` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[points_8]] - `defines` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 - [[ways_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_277

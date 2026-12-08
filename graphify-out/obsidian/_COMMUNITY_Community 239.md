@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[NearEdges]] - code - src/brep/face_set_build.cpp
-- [[Nearest_5]] - code
+- [[Nearest_6]] - code
 - [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
 - [[near_4]] - code - src/brep/face_set_build.cpp
 - [[only]] - code - include/fieldgeom/brep/bezier.h
-- [[way_1]] - code - include/fieldgeom/brep/bezier.h
+- [[way]] - code - include/fieldgeom/brep/bezier.h
 - [[ways]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 132"
 location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_132
 ---
 
 # TEST()
@@ -42,16 +42,16 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [EXTRACTED]
 - [[circle_spline()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
 - [[crossings()_1]] - `calls` [INFERRED]
 - [[curve()_1]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[end_of()_1]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[norm()_2]] - `calls` [INFERRED]
+- [[norm()_4]] - `calls` [INFERRED]
 - [[on_stand_in()]] - `calls` [EXTRACTED]
-- [[point_at()_1]] - `calls` [INFERRED]
+- [[point_at()_2]] - `calls` [INFERRED]
 - [[query_point()]] - `calls` [EXTRACTED]
 - [[random_direction()]] - `calls` [EXTRACTED]
 - [[random_frame()]] - `calls` [EXTRACTED]
@@ -65,4 +65,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[to_stand_in()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_132

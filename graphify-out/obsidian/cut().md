@@ -61,7 +61,7 @@ bool cut(const At& at, bool straight, double s0, double s1, double tol, std::vec
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[distance_to_chord()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]

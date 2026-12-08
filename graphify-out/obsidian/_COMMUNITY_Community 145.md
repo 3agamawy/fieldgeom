@@ -28,10 +28,10 @@ Where its members come from:
 - [[many_instances()]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_14]] - code
-- [[string_view_7]] - code
-- [[vector_16]] - code
-- [[vector_17]] - code
+- [[string_16]] - code
+- [[string_view_5]] - code
+- [[vector_19]] - code
+- [[vector_20]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -42,10 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 137]]
+- 7 edges to [[_COMMUNITY_Community 82]]
 - 7 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 130]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 260]]
+- 2 edges to [[_COMMUNITY_Community 186]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 149]]
@@ -53,17 +54,17 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 161]]
 - 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 269]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 156]]
 - 1 edge to [[_COMMUNITY_Community 265]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 21, connects to 13 communities
+- [[dot-items()]] - degree 21, connects to 14 communities
+- [[first()]] - degree 6, connects to 4 communities
 - [[codes()]] - degree 6, connects to 3 communities
-- [[first()]] - degree 6, connects to 3 communities
 - [[all_messages()]] - degree 5, connects to 3 communities
 - [[dump()]] - degree 4, connects to 3 communities

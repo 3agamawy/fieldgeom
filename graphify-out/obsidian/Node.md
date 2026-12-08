@@ -44,10 +44,10 @@ struct Node {
 - [[id_5]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
 - [[kind_8]] - `defines` [EXTRACTED]
-- [[name_13]] - `defines` [EXTRACTED]
+- [[name_12]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

@@ -26,13 +26,13 @@ Where its members come from:
 - [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
 - [[at_4]] - code - apps/fg/view.h
 - [[axis_2]] - code - apps/fg/view.h
-- [[list_4]] - code - apps/fg/view.h
+- [[list_3]] - code - apps/fg/view.h
 - [[note_2]] - code - apps/fg/view.h
 - [[plan_slices()]] - code - apps/fg/view_slices.cpp
 - [[request]] - code - apps/fg/view.h
-- [[samples_4]] - code - apps/fg/view.h
-- [[string_45]] - code
-- [[vector_46]] - code
+- [[samples_3]] - code - apps/fg/view.h
+- [[string_44]] - code
+- [[vector_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[Slices]] - degree 10, connects to 3 communities

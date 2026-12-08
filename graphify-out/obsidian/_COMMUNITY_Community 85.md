@@ -46,7 +46,7 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Community 35]]
 - 7 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 163]]
 - 1 edge to [[_COMMUNITY_Community 58]]

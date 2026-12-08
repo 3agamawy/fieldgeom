@@ -19,7 +19,7 @@ tags:
 > [fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/). The last three show
 > what step 2 built and what its tests measured.
 
-Open in VS Code: [README.md:88](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:88)
+Open in VS Code: [README.md:89](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:89)
 <!-- context:end -->
 
 ## Connections

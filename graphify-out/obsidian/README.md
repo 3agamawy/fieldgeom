@@ -1,11 +1,11 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 47"
+community: "Community 133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # README.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 314 lines
+File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 316 lines
 
 Recent commits:
 
+- 2026-12-07 · `a0760bb4c` · Speed test: compare another GPU with the GTX 1080
 - 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
 - 2026-12-06 · `3693c6f36` · README: the shape file's node kinds as accepted today
 - 2026-12-06 · `c59db88bf` · README: step 2 done, with its interactive and measured results
@@ -41,11 +42,13 @@ adaptive grid is kept only as a cache derived from the analytic fields.
 The aim is one kernel for design, machining and inspection: the same field graph that defines a
 part is what gets machined, simulated and measured.
 
-**Status:** early development, on the CPU. Steps 1 and 2 of Phase 1 are done. The engine reads a
-STEP file (P1), turns each solid into a distance field with a certified error bound, and answers
-queries on it: `fg probe` at any point, slices in `fg view`. Parts can also be written directly as
-fields, in the engine's own shape file, with named parameters and features that check themselves.
-Faces on B-spline surfaces are not converted yet (P5), and nothing runs on the GPU yet (P3).
+**Status:** early development. The engine reads STEP files and its own shape files, turns each part
+into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
+`fg probe` at any point, slices and surfaces in `fg view`. Faces on B-spline surfaces are not
+converted yet (P5).
+
+**Speed:** [[RACE|measured against Open CASCADE and CadQuery]]. To compare your own
+GPU with ours, run the [[speedtestREADME|speed test]]. It needs only Windows and an NVIDIA driver.
 
 ##### Why fields, and why on the GPU
 
@@ -358,4 +361,4 @@ errors, and 1 when it could not be read at all.
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_133

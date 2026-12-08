@@ -93,21 +93,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 144]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 188]]
+- 14 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 144]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 133]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 242]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
 - [[Step 4 GPU speed check at equal error bound]] - degree 7, connects to 3 communities
-- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 3 communities
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
+- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 3 communities
+- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 2 communities
 - [[interactivesREADME]] - degree 5, connects to 2 communities
-- [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - degree 5, connects to 2 communities
+- [[Caution any measured speedup is a GTX 1080 number, a generation NVIDIA no longer develops for]] - degree 4, connects to 2 communities

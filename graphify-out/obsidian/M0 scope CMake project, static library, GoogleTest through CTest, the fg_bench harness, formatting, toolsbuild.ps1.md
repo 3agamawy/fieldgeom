@@ -35,7 +35,7 @@ Open in VS Code: [docs/specs/M0.md:5](vscode://file/C:/Users/3agamawy/fieldgeom/
 ## Connections
 - [[GoogleTest 1.18.0 (BSD-3-Clause, tests only)]] - `references` [INFERRED]
 - [[Milestones M0 to M7]] - `references` [INFERRED]
-- [[build.ps1]] - `references` [EXTRACTED]
 - [[specsM0]] - `references` [EXTRACTED]
+- [[toolsbuild.ps1]] - `references` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_47

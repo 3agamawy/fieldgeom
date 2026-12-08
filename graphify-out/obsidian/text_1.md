@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 18"
-location: "L25"
+community: "Community 67"
+location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_67
 ---
 
 # text
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:25)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:444](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:444)
 
 ```cpp
-  bool is_count = false;         // Number: written as plain digits that fit 64 bits, as an id is
-  std::uint64_t count = 0;       // the digits, when is_count
-  std::string text;              // String, as UTF-8
+  std::string text;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `defines` [EXTRACTED]
+- [[Box]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_67

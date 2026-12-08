@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 133"
+community: "Community 144"
 location: "L129"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_133
+  - community/Community_144
 ---
 
 # Two layers of edge pieces: drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends
@@ -48,4 +48,4 @@ Groups it belongs to:
 - [[R4 B-spline curves of edges are read as data, for drawing and measuring only]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_133
+#graphify/concept #graphify/INFERRED #community/Community_144

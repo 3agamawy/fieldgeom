@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 114"
-location: "L30"
+community: "Community 252"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_252
 ---
 
 # seconds
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:30)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:70)
 
 ```cpp
-  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
-  std::string why;                                  // why there is no table
-  double seconds = 0.0;                             // what it took
+  std::size_t open = 0;   // poses with a ball that only the reference can answer
+  std::size_t asked = 0;  // those it was asked about, because they can change a score
+  double seconds = 0.0;   // in all
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[ScoreReport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_252

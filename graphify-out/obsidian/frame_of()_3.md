@@ -26,6 +26,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1113](vscode://file/C
 
 ## Connections
 - [[emit_solid()]] - `contains` [EXTRACTED]
-- [[make_frame()]] - `calls` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

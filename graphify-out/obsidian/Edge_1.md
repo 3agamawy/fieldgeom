@@ -1,0 +1,42 @@
+---
+source_file: "src/boundary/table.cpp"
+type: "code"
+community: "Community 222"
+location: "L74"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_222
+---
+
+# Edge
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[table.cpp]] · [src/boundary/table.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:74)
+
+```cpp
+struct Edge {
+  std::uint32_t curve = 0;
+  double t0 = 0.0, t1 = 0.0;
+  std::uint32_t c0 = 0, c1 = 0;
+  std::array<Use, 2> use;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[Builder]] - `references` [EXTRACTED]
+- [[Use]] - `references` [EXTRACTED]
+- [[array_6]] - `references` [EXTRACTED]
+- [[c0]] - `defines` [EXTRACTED]
+- [[c1_1]] - `defines` [EXTRACTED]
+- [[curve_6]] - `defines` [EXTRACTED]
+- [[t0_4]] - `defines` [EXTRACTED]
+- [[t1_4]] - `defines` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[use_5]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_222

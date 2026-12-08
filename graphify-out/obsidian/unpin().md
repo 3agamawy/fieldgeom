@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine_none.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 202"
-location: "L22"
+community: "Community 104"
+location: "L636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_104
 ---
 
 # unpin()
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:22)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:636](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:636)
 
-```cpp
-void unpin(void*) {}
+```text
+void unpin(void* memory) { cudaFreeHost(memory); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_104

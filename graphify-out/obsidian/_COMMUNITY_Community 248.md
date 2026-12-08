@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 248
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[missing_2]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_24]] - code
-- [[waiting]] - code - include/fieldgeom/graph/feature.h
+- [[FaceSet_8]] - code
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_1]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
+- [[node_10]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_7]] - code - include/fieldgeom/api/scene.h
+- [[set_2]] - code - include/fieldgeom/api/scene.h
+- [[solid_6]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 
 ## Top bridge nodes
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[uint64_t_24]] - degree 5, connects to 2 communities
-- [[dot-total()_1]] - degree 3, connects to 1 community
+- [[SceneSolid]] - degree 10, connects to 3 communities
+- [[SceneOccurrence]] - degree 7, connects to 3 communities
+- [[uint32_t_32]] - degree 3, connects to 1 community

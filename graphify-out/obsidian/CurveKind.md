@@ -37,7 +37,7 @@ enum class CurveKind : std::uint8_t {
 - [[Curve]] - `references` [EXTRACTED]
 - [[Ellipse]] - `case_of` [EXTRACTED]
 - [[Hyperbola]] - `case_of` [EXTRACTED]
-- [[Line_7]] - `case_of` [EXTRACTED]
+- [[Line_5]] - `case_of` [EXTRACTED]
 - [[Parabola]] - `case_of` [EXTRACTED]
 - [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
@@ -47,7 +47,7 @@ enum class CurveKind : std::uint8_t {
 - [[has_frame()]] - `references` [EXTRACTED]
 - [[is_conic()]] - `references` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
-- [[make_stretch()_1]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
 - [[to_string()_3]] - `references` [EXTRACTED]
 

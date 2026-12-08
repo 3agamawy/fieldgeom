@@ -24,7 +24,7 @@ Where its members come from:
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
 - [[name_6]] - code - tests/reader_test.cpp
-- [[p_2]] - code - tests/reader_test.cpp
+- [[p_3]] - code - tests/reader_test.cpp
 - [[solids_3]] - code - tests/reader_test.cpp
 - [[stated_1]] - code - tests/reader_test.cpp
 - [[surfaces]] - code - tests/reader_test.cpp

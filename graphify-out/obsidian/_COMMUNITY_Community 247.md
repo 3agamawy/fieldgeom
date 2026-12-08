@@ -18,7 +18,7 @@ Where its members come from:
 - [[code_4]] - code - include/fieldgeom/brep/fingerprint.h
 - [[complete_4]] - code - include/fieldgeom/brep/fingerprint.h
 - [[equation]] - code - include/fieldgeom/brep/fingerprint.h
-- [[frame_4]] - code - include/fieldgeom/brep/fingerprint.h
+- [[frame_6]] - code - include/fieldgeom/brep/fingerprint.h
 - [[missing_1]] - code - include/fieldgeom/brep/fingerprint.h
 - [[string_52]] - code
 

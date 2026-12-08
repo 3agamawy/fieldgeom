@@ -45,7 +45,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheCatalogueHasEveryStandardKindOnce]] - `references` [EXTRACTED]
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - `references` [EXTRACTED]
 - [[UndoAndRedoGiveEveryRevisionBackByteForByte]] - `references` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[compiled()]] - `calls` [EXTRACTED]
 - [[count()]] - `calls` [INFERRED]
 - [[data()]] - `calls` [EXTRACTED]

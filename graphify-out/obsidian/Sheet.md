@@ -35,10 +35,10 @@ struct Sheet {
 - [[count_2]] - `defines` [EXTRACTED]
 - [[flat_1]] - `defines` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
-- [[n_1]] - `defines` [EXTRACTED]
-- [[p_1]] - `defines` [EXTRACTED]
-- [[patch_1]] - `defines` [EXTRACTED]
+- [[n_2]] - `defines` [EXTRACTED]
+- [[p_2]] - `defines` [EXTRACTED]
+- [[patch_2]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

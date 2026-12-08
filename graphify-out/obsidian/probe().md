@@ -29,7 +29,7 @@ eval::Sample probe(const compile::Program& program, const Vec3& p,
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[F10 queries take the compiled program, not a scene object]] - `rationale_for` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Sample_5]] - `references` [EXTRACTED]
+- [[Sample_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice()]] - `calls` [EXTRACTED]

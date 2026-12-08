@@ -26,7 +26,7 @@ Where its members come from:
 - [[import()]] - code - tests/reader_test.cpp
 - [[read_file()]] - code - tests/reader_test.cpp
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_6]] - code
+- [[string_7]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -46,6 +46,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[TEST()]] - degree 15, connects to 4 communities
 - [[import()]] - degree 6, connects to 3 communities
-- [[string_6]] - degree 6, connects to 2 communities
+- [[string_7]] - degree 6, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
 - [[read_file()]] - degree 5, connects to 1 community

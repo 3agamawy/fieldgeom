@@ -381,7 +381,7 @@ Recent commits:
 - [[finding()]] - `contains` [EXTRACTED]
 - [[joined()]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
-- [[label()]] - `contains` [EXTRACTED]
+- [[label()_1]] - `contains` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
 - [[node_text()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]

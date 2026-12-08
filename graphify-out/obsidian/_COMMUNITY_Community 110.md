@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 110
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-account()]] - code - src/step/reader_impl.h
-- [[dot-for_each_ref()]] - code - src/step/reader_impl.h
-- [[dot-info()_3]] - code - src/step/reader.cpp
-- [[dot-read_header()]] - code - src/step/reader_impl.h
-- [[dot-records_of()]] - code - include/fieldgeom/step/part21.h
-- [[dot-run()_1]] - code - src/step/reader_impl.h
-- [[dot-target()_1]] - code - include/fieldgeom/step/part21.h
-- [[dot-type_text()]] - code - src/step/reader_impl.h
-- [[ReaderReader()]] - code - src/step/reader.cpp
-- [[Readerdiag()]] - code - src/step/reader.cpp
-- [[Readerenum_text()]] - code - src/step/reader.cpp
-- [[Readeris_view()]] - code - src/step/reader.cpp
-- [[Readerlabel()]] - code - src/step/reader.cpp
-- [[Readerrole()]] - code - src/step/reader.cpp
-- [[Readersrc()]] - code - src/step/reader.cpp
-- [[Readertarget()]] - code - src/step/reader.cpp
-- [[Readertext()]] - code - src/step/reader.cpp
-- [[Readertype_text()]] - code - src/step/reader.cpp
-- [[attrs()]] - code - src/step/reader.cpp
-- [[int64_t]] - code
-- [[read()]] - code - src/step/reader.cpp
-- [[reader.cpp]] - code - src/step/reader.cpp
-- [[string]] - code
-- [[string_view_3]] - code
+- [[dot-append_utf8()]] - code - src/core/json_value.cpp
+- [[dot-array()]] - code - src/core/json_value.cpp
+- [[dot-document()]] - code - src/core/json_value.cpp
+- [[dot-fail()_2]] - code - src/core/json_value.cpp
+- [[dot-hex4()]] - code - src/core/json_value.cpp
+- [[dot-more()]] - code - src/core/json_value.cpp
+- [[dot-number()_3]] - code - src/core/json_value.cpp
+- [[dot-object()]] - code - src/core/json_value.cpp
+- [[dot-peek()_1]] - code - src/core/json_value.cpp
+- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
+- [[dot-string()]] - code - src/core/json_value.cpp
+- [[dot-utf8()]] - code - src/core/json_value.cpp
+- [[dot-value()_1]] - code - src/core/json_value.cpp
+- [[dot-word()_1]] - code - src/core/json_value.cpp
+- [[Parser]] - code - src/core/json_value.cpp
+- [[at_]] - code - src/core/json_value.cpp
+- [[line__1]] - code - src/core/json_value.cpp
+- [[line_start__1]] - code - src/core/json_value.cpp
+- [[size_t_3]] - code
+- [[string_1]] - code
+- [[text_]] - code - src/core/json_value.cpp
+- [[uint32_t_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,28 +45,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 149]]
-- 19 edges to [[_COMMUNITY_Community 7]]
-- 16 edges to [[_COMMUNITY_Community 8]]
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 150]]
-- 6 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 11 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
-- [[reader.cpp]] - degree 38, connects to 11 communities
-- [[dot-for_each_ref()]] - degree 9, connects to 4 communities
-- [[Readerdiag()]] - degree 8, connects to 4 communities
-- [[Readerrole()]] - degree 8, connects to 4 communities
-- [[ReaderReader()]] - degree 7, connects to 4 communities
+- [[Parser]] - degree 25, connects to 2 communities
+- [[dot-word()_1]] - degree 6, connects to 2 communities
+- [[dot-value()_1]] - degree 12, connects to 1 community
+- [[dot-object()]] - degree 9, connects to 1 community
+- [[dot-array()]] - degree 8, connects to 1 community
