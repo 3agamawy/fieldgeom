@@ -249,10 +249,10 @@ namespace fg::brep {
 struct SourceRef { std::uint64_t entity_id; std::string_view entity_type; };   // "#1234", "ADVANCED_FACE"
 
 enum class SurfaceKind : std::uint8_t { Plane, Cylinder, Cone, Sphere, Torus,      // exact in P2
-                                        BSpline, Revolution, Extrusion,            // P5
+                                        BSpline, Revolution, Extrusion,            // 4.10
                                         Unsupported };
 enum class CurveKind : std::uint8_t { Line, Circle, Ellipse,                       // exact in P2
-                                      BSpline,                                     // P5
+                                      BSpline,                                     // part 2d
                                       Unsupported };
 
 struct Surface { SurfaceKind kind; Frame3 frame; std::array<double, 4> params; SourceRef source; };
@@ -440,6 +440,12 @@ through neither. When all six are given up there is no answer from rays. What is
 ray that runs almost along a face of a file with large gaps can cross the surface farther from the
 edge than `4 x tau` and still pass through the gap (`OPEN_QUESTIONS.md`).
 
+**The walk (since the freeform faces, 4.10).** A ray is also given up when it may meet a freeform
+face, because such a face has no ray test. The leaf then walks from `p` along a straight line: every
+step is 0.9 times the distance that is certainly clear of the surface, so no step can cross it and
+every place on the way has the same side as `p`. The walk ends at the first place whose side is
+certain from its nearest face. When no direction ends at such a place, the side stays open.
+
 **Checks at import.** A shell is accepted as closed and oriented when every edge is used exactly
 twice, once in each direction. The Euler characteristic is computed and reported. Whether the
 normals point outward is checked by evaluating the sign at a point outside the bounding box. An
@@ -489,12 +495,7 @@ distance from `p` to the bounding volume of any bound-only face.
 So a model with a few unsupported faces loads, is exact and certified everywhere those faces
 cannot matter, and says "unknown" in the regions near them. The API reports every such face with
 its STEP entity id and type, and the UI lists them and can show the affected regions. Nothing is
-dropped and nothing is guessed. P5 turns B-spline faces from bound-only into evaluated faces
-(section 4.10).
-
-Expect this on real parts before P5. A hole drilled across a cylinder, or a blend between two
-fillets, is usually exported with B-spline curves or surfaces. How often this occurs in your files
-is the first thing the P1 inspection tool will report.
+dropped and nothing is guessed.
 
 As built in step 2: the volume of a bound-only face is one box. For a B-spline surface it is the
 box of its control points, whose numbers are not validated before P5. A face on a surface of
@@ -510,6 +511,11 @@ the reason ("an edge of it ..."). A refused curve whose numbers are sound is box
 points and its face is bound-only. One whose numbers are not sound has no box: on a sphere or a
 torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
 the whole solid has no answer (`DECISIONS.md`, E7).
+
+As built with the freeform faces (item 3, 2026-12-08): faces on B-spline surfaces and on surfaces of
+revolution and of linear extrusion are evaluated (section 4.10). What stays bound-only is a face
+whose surface is refused there, and a face whose loops do not close. Offset surfaces and the other
+kinds in `SurfaceKind::Unsupported` still have no box.
 
 ### 4.7 Ranges, the face hierarchy and per-cell face lists
 
@@ -580,15 +586,44 @@ back into part, solid, face and the path of occurrences. Nothing is dropped in s
 
 ### 4.10 Freeform faces (P5)
 
-A trimmed B-spline face has no closed-form foot points. P5 searches the face's parameter domain
-with certified bounds, following Snyder 1992: boxes of the domain are split, each with a lower
-bound on the distance from the control points that enclose that piece of surface, and an upper
-bound from an actual point of the face. The result has status bound-only while the two bounds
-differ by more than the requested tolerance, and becomes certified once an interval Newton step
-proves a unique foot point inside a box. Johnson and Cohen 2005 add a pruning test based on the
-range of surface normals. Surfaces of revolution and of linear extrusion reduce to a 2D profile
-problem, the same one that tool profiles pose. The `Profile2D` code is built with whichever of P5
-and C1 comes first.
+A trimmed B-spline face has no closed formula for its nearest point. As built in item 3
+(`brep/patch.h`, `src/brep/patch.cpp`, `src/brep/patch_trim.cpp`, report: `reports/FREEFORM.md`):
+
+**One kind of surface.** Every freeform surface is turned into a grid of Bezier patches, with
+weights where it has them. A B-spline surface is cut at its knots. A surface of linear extrusion is
+its profile times a line. A surface of revolution is four quarter arcs times its profile. All three
+are the same surface as the file's, up to rounding. An endless surface is cut at the box of the
+face's boundary. A profile that meets its axis is cut there.
+
+**Nearest point.** Pieces of the patches are searched, best first, and cut in halves:
+
+- The control points give a box and a plane that bound the distance to a piece from below. A place
+  found on the surface by a few Newton steps bounds it from above.
+- Around its nearest place the squared distance minus a constant is itself a polynomial. When the
+  second differences of its control values prove it convex, the piece has one low point. If that
+  point lies in the face, the piece is done. If it lies outside, the piece's nearest place is on the
+  face's boundary, which the edges answer.
+- Where neither holds, cutting goes on until the two bounds are within 5e-5 mm. The search stops
+  after 4,000 cuts and then says how far it got: the answer's error bound is what is left.
+
+**Trim.** Every edge of the face is followed on the surface, so it is known as a line in the
+surface's two parameters, within a stated width. A place is inside, outside or too near to such a
+line to tell. Seams and poles are crossed while following. "Too near to tell" never becomes a
+guess: the place then counts for the lower bound and not for the upper one.
+
+**Refused, with the reason in the diagnostic:** degrees above 16, weights that are not positive,
+hyperbolas and parabolas as profiles, loops that do not close, and a profile that passes over the
+same points twice when nothing says which time is meant.
+
+**A surface that passes through itself** has no clear inside, and the rule of section 4.4 then calls
+wrong sides certain. Solids with freeform faces are therefore searched when they are prepared, from
+up to 144 places: a walk moves away from the surface without ever crossing it, so in a sound solid it
+stays on one side. When it meets both, the solid gets no side and the diagnostic
+`face_set.crossing`. Finding nothing proves nothing, and solids without freeform faces are not
+searched yet (`OPEN_QUESTIONS.md`, A7).
+
+**On the GPU** a freeform face is a set of boxes that says "ask the processor here". The answers are
+the same, and they come at the processor's speed. The search itself does not run on the GPU yet.
 
 ### 4.11 What the tests must show before any of this is relied on
 

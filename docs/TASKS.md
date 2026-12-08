@@ -101,13 +101,16 @@ are confirmed with you before it starts, and each ends with a stop to show the r
   - [x] Simulations as a job of the engine, from Python and as `fg simulate`
   - [x] Look at this with it: where surfaces that touch leave a doubt, give up only the area around
     that spot and keep the rest of the table, instead of refusing all of it
-- [ ] 3. Freeform faces
+- [x] 3. Freeform faces, on the processor (2026-12-08, `reports/FREEFORM.md`). Two of the three marks
+  passed. The third, under 1% of the points without a side, stands at 5.0%: what is left are files
+  whose solids are not closed or run through themselves (`OPEN_QUESTIONS.md`, A7 and A10)
 
 Proposed in the review, not agreed:
 
 - [ ] An engine without a GPU answers from the bricks on the processor (B16). No date
 - [ ] Speed: what the measurements point to (`reports/STEP5.md`, "Where the time goes")
 - [ ] A time limit for the second look on the GPU
+- [ ] Freeform faces computed on the GPU itself. Today the processor answers near them
 
 Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 
@@ -127,7 +130,11 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 - [x] Open CASCADE in tests only (A5): run on 2026-12-06 on the BenchCAD edit set, 19
   disagreements in 26,956,671 points, all Open CASCADE's (`reports/P2.md`, "After part 2d")
 - [x] Loose bounds on the mid-plane of the cross-hole model (A9): fixed 2026-12-06 (E16)
-- [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)- [!] A closed shell whose faces cross is still answered as certified (A7): build the small check?
+- [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
+- [!] A closed shell whose faces cross (A7): the small check exists for solids with freeform faces
+  since 2026-12-08. Run it on every solid?
+- [!] 62 BenchCAD files whose solids are not closed as written (A10): read the ones that need no
+  repair? Turn mirrored fillets round with a warning?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
@@ -185,10 +192,10 @@ None of these blocks P1 or P2.
   - [x] 2b. Fields without STEP: the shape file (criteria 23 and 24)
   - [x] 2c. Feature layer (criteria 25 to 29)
   - [ ] Python bindings (criterion 19): deferred until you say go
-- [~] P3. GPU evaluation. Step 4 built the bricks and the card for one solid. Not yet in the engine
-  API, `fg view` or `fg probe`
+- [x] P3. GPU evaluation: bricks, whole scenes, designs by their formula, simulations
+  (`reports/STEP5.md`, `reports/SIMULATE.md`). Open: several GPUs, and memory for the largest parts
 - [!] P4. Upload and viewer. Needs the Node.js install approved first
-- [ ] P5. Freeform faces
+- [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
 - [ ] P6. Hardening on real files
 - [ ] GATE 1. Stop for your review of Phase 1
 

@@ -9,8 +9,8 @@ section 10) answered have been removed. The decisions are recorded in `DECISIONS
 **A1. One more real STEP file: a part with freeform surfaces.** Three files were asked for in
 `samples/step/`. Two of yours arrived on 2026-12-04, and both were read without an error.
 
-- Still wanted: a part with freeform surfaces. Without one, P5 (freeform faces) is tested on
-  public files only.
+- Still wanted: a part with freeform surfaces. Freeform faces are built (2026-12-08,
+  `reports/FREEFORM.md`) and tested on public files only.
 - What real files are for: the test files I generate prove the reader agrees with my reading of the
   format. Only files from real CAD systems prove it agrees with them.
 - Your files are private and secret (`DECISIONS.md`, U16). They stay on this computer only:
@@ -108,6 +108,12 @@ meaning, and the engine still answers "certified".
     files).
 - Until one of them exists, the three files are kept apart on this computer and the tests do not
   read them.
+- **2026-12-08: the small size exists for solids with freeform faces** (`DECISIONS.md`, G43). It
+  finds 10 coil springs in the BenchCAD set. In some the wire is clearly thicker than the gap between
+  the end coils. In the others neighbouring turns overlap by about 0.003 mm. All ten now give no
+  side. Before the check, the sides next to the overlap were wrong and called certain.
+- Your choice: should every solid be searched this way? It costs a little loading time. And should a
+  solid like these springs count as one body, the union of what overlaps? That is more work.
 
 **A8. What is not evaluated yet, besides B-splines.** Measured on 2026-12-06 on the 1,588 public
 files: what the reader reported, and the status of the field at 200 seeded points a file, in a box
@@ -118,11 +124,11 @@ files: what the reader reported, and the status of the field at 200 seeded point
 - **Hyperbola and parabola edges** (a plane cutting a cone): 36 files. `specs/P1.md` lists them as
   unsupported and no plan item reads them. **Answered on 2026-12-06: yes, read them in part 2d
   together with the B-spline edge curves.** The estimate for them is to be given at the 2d gate.
-- Surfaces of revolution: 18 files. They come with P5, like surfaces of extrusion (`DECISIONS.md`,
-  F2).
+- Surfaces of revolution: 18 files. **Read since 2026-12-08**, like surfaces of extrusion and
+  B-spline surfaces (`reports/FREEFORM.md`).
 - Shells reported as faulty (not closed, more than two faces on an edge, faces that disagree about
-  the outside, loops that do not close): 66 files, 64 of them in the BenchCAD set. Not examined
-  yet: which are faults of the file and which of our reading. For P6.
+  the outside, loops that do not close): 66 files, 64 of them in the BenchCAD set. Examined on
+  2026-12-08 for the 62 that give no side in the comparison with Open CASCADE, see A10.
 - Not solids, and not converted by design: wireframe in 20 files, meshes in 16, surface models and
   open shells in 14. **Decided on 2026-12-06: not now.** They are added afterwards only if a part
   of yours needs one. What each would involve was told to you in chat that day: a mesh needs a
@@ -132,6 +138,21 @@ files: what the reader reported, and the status of the field at 200 seeded point
   warning 38.8% (103 files), a kind that is not supported 21.4% (118), B-spline surfaces 32.8%
   (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
   18.0% unknown, 0.2% bound-only.
+
+**A10. Solids that are not closed as written: your decision, found 2026-12-08.** In the BenchCAD
+edit set 62 files (4.2%) have a solid whose faces do not fit together by the rules of the format, so
+no inside is defined and no point gets a side. All were written by Open CASCADE. Three kinds:
+
+| What the file does | Files | What we could do |
+|---|---|---|
+| An edge is used four times: two parts of a solid touch along a line | 27 | Read it as valid: each pair of faces is told apart by direction and angle. No repair of the file |
+| The same, and loops whose edges are not listed in order | 12 | The same, and put the edges of a loop in order |
+| Two faces disagree about which side is outside (mirrored fillets) | 22 | Turn the face round, with a warning. That is a repair, and the brief rules out healing |
+| Both the first and the third | 1 | Both |
+
+- Until you decide, they load, say what is wrong with them, and give no side.
+- Besides these, one closed part (2 files, the same solid) has no answer: an edge on a hyperbola
+  with a half-axis of 0.00003 mm that reaches out 86 mm, which the edge code refuses.
 
 **A9. Loose bounds on the mid-plane of a model with B-spline edges. Found 2026-12-06, after part
 2d. Fixed the same day (`DECISIONS.md`, E16): on the plane z = 0 all 6,400 points are now

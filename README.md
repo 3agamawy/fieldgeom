@@ -12,8 +12,8 @@ part is what gets machined, simulated and measured.
 
 **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
-`fg probe` at any point, slices and surfaces in `fg view`. Faces on B-spline surfaces are not
-converted yet (P5).
+`fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
+surfaces of revolution and extrusion) are [read too](docs/reports/FREEFORM.md).
 
 **Speed:** [measured against Open CASCADE and CadQuery](docs/reports/RACE.md). To compare your own
 GPU with ours, run the [speed test](speedtest/README.md). It needs only Windows and an NVIDIA driver.
@@ -160,13 +160,13 @@ Measured, with details in [`docs/reports/P2.md`](docs/reports/P2.md):
   file's own gaps, which are measured and added.
 - **Sign:** 0 disagreements with an independent ray count on 1,588 public STEP files (NIST,
   STEPcode, SolidCraft and the BenchCAD edit set, none of them in this repository). Certified
-  points per folder: benchcad 91.6%, nist 99.3%, solidcraft 86.4%, stepcode-data 50.0%. The rest
-  lies next to B-spline surfaces, which are read in P5.
+  points per folder: benchcad 95.2%, nist 100.0%, solidcraft 100.0%, stepcode-data 99.8%. Nearly all
+  of the rest belongs to files whose solids are not closed or run through themselves.
 - **Against Open CASCADE:** on the 745 before/after pairs of the BenchCAD edit set, 26,956,671
   points were classified by both. They disagreed at 19. Each was checked by hand against the
   part's own geometry, and each was an error of Open CASCADE's. Open CASCADE was used in a test
   script only. It is not part of fieldgeom.
-- **Build:** 366 of 366 tests pass on MSVC and clang-cl, and both compilers give the same bits.
+- **Build:** 443 of 443 tests pass on MSVC and clang-cl, and both compilers give the same bits.
 
 [Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
 and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)
@@ -203,11 +203,10 @@ at each step, it is being built in this order (details in
 | **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([report](docs/reports/P2.md)) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([report](docs/reports/STEP3.md)) |
-| **Gate** | Step 4 starts on the owner's word | the project is here |
-| **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | |
+| **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([report](docs/reports/STEP4.md)) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([GPU](docs/reports/STEP5.md), [formula](docs/reports/FORMULA.md), [simulations](docs/reports/SIMULATE.md), [freeform faces](docs/reports/FREEFORM.md)) |
 
-Deferred until these steps have been reviewed: the full web viewer (P4), freeform faces (P5),
-hardening on real files (P6), and the Python bindings.
+Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 
 ## All phases
 
@@ -218,9 +217,9 @@ hardening on real files (P6), and the Python bindings.
 | P0 | Repository, build, test runner, benchmark harness | done |
 | P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([report](docs/reports/P1.md)) |
 | P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([report](docs/reports/P2.md)) |
-| P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | |
+| P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | done ([report](docs/reports/STEP5.md)) |
 | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
-| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | edges on B-spline curves done in step 2; the surfaces not started |
+| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU ([report](docs/reports/FREEFORM.md)); near such faces the GPU asks the CPU |
 | P6 | Hardening on real files and larger assemblies | |
 | Gate 1 | Review of Phase 1 | |
 
