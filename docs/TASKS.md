@@ -133,8 +133,9 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 - [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
 - [!] A closed shell whose faces cross (A7): the small check exists for solids with freeform faces
   since 2026-12-08. Run it on every solid?
-- [!] 62 BenchCAD files whose solids are not closed as written (A10): read the ones that need no
-  repair? Turn mirrored fillets round with a warning?
+- [!] 62 BenchCAD files that our reader refuses as not closed (A10). Open CASCADE reads 61 of them
+  as valid. Read the 39 that need no repair? Take the outline's direction from the neighbours, with
+  a warning, in the other 22?
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
