@@ -11,6 +11,7 @@
 #include "fieldgeom/core/job.h"
 #include "fieldgeom/graph/shape.h"
 #include "fieldgeom/step/reader.h"
+#include "gpu_evaluator.h"
 
 namespace fg::api {
 
@@ -48,6 +49,40 @@ class Share final : public JobContext {
 };
 
 }  // namespace
+
+namespace {
+
+// The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
+struct Chosen {
+  std::shared_ptr<eval::Evaluator> evaluator;
+  std::shared_ptr<GpuEvaluator> card;
+  GpuUse before;
+
+  Chosen(GpuKeeper* keeper, const std::shared_ptr<const compile::Program>& program,
+         unsigned threads, GpuUse& use) {
+    if (keeper != nullptr) card = keeper->get(program, threads, use.why);
+    if (card != nullptr) {
+      before = card->use();
+      evaluator = card;
+    } else {
+      evaluator = eval::make_reference_evaluator(program, threads);
+    }
+  }
+  // What was used since.
+  void report(GpuUse& use) const {
+    if (card == nullptr) return;
+    use = card->use();
+    use.preparing = before.points == 0 ? use.preparing : 0.0;
+    use.points -= before.points;
+    use.left -= before.left;
+    use.asking -= before.asking;
+  }
+};
+
+}  // namespace
+
+Engine::Engine(const EngineConfig& config)
+    : config_(config), keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr) {}
 
 // What every job has: its progress, its cancel flag, its failure and its thread.
 struct Job::Core : JobContext {
@@ -169,6 +204,8 @@ struct EvalJob::Impl final : Job::Core {
   eval::EvalOptions options;
   unsigned threads = 1;
   std::vector<eval::Sample> samples;
+  std::shared_ptr<GpuKeeper> keeper;
+  GpuUse use;
 
   JobState run() {
     if (scene == nullptr) {
@@ -179,10 +216,12 @@ struct EvalJob::Impl final : Job::Core {
       failure = "the scene has no field to evaluate";
       return JobState::Failed;
     }
-    const std::unique_ptr<eval::Evaluator> evaluator =
-        eval::make_reference_evaluator(scene->program, threads);
+    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene->program, threads,
+                        use);
+    const eval::Evaluator* evaluator = chosen.evaluator.get();
     // In pieces, so that the job can be cancelled and can say how far it is.
-    const std::size_t piece = std::size_t{1024} * threads;
+    const std::size_t piece =
+        chosen.card != nullptr ? std::size_t{1} << 21 : std::size_t{1024} * threads;
     std::vector<eval::Sample> out(points.size());
     for (std::size_t at = 0; at < points.size(); at += piece) {
       if (cancelled()) return JobState::Cancelled;
@@ -191,6 +230,7 @@ struct EvalJob::Impl final : Job::Core {
                       std::span<eval::Sample>(out).subspan(at, n));
       report("evaluating", static_cast<double>(at + n) / static_cast<double>(points.size()));
     }
+    chosen.report(use);
     samples = std::move(out);
     return JobState::Succeeded;
   }
@@ -201,6 +241,7 @@ EvalJob::EvalJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
 std::span<const eval::Sample> EvalJob::samples() const {
   return static_cast<const Impl&>(*core_).samples;
 }
+const GpuUse& EvalJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
 
 // ------------------------------------------------------------------------------ surface
 struct SurfaceJob::Impl final : Job::Core {
@@ -208,16 +249,18 @@ struct SurfaceJob::Impl final : Job::Core {
   mesh::SurfaceOptions options;
   unsigned threads = 1;
   mesh::Surface surface;
+  std::shared_ptr<GpuKeeper> keeper;
+  GpuUse use;
 
   JobState run() {
     if (scene == nullptr || scene->program == nullptr) {
       failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
       return JobState::Failed;
     }
-    const std::unique_ptr<eval::Evaluator> evaluator =
-        eval::make_reference_evaluator(scene->program, threads);
-    mesh::Surface out = mesh::extract(*scene->program, *evaluator, options, *this);
+    const Chosen chosen(keeper.get(), scene->program, threads, use);
+    mesh::Surface out = mesh::extract(*scene->program, *chosen.evaluator, options, *this);
     if (cancelled()) return JobState::Cancelled;
+    chosen.report(use);
     surface = std::move(out);
     return JobState::Succeeded;
   }
@@ -228,6 +271,7 @@ SurfaceJob::SurfaceJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
 const mesh::Surface& SurfaceJob::surface() const {
   return static_cast<const Impl&>(*core_).surface;
 }
+const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
 
 // ---------------------------------------------------------------------------- importers
 void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
@@ -341,6 +385,7 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
   job->points = std::move(points);
   job->options = options;
   job->threads = config_.threads;
+  job->keeper = keeper_;
   job->start("evaluation", [job] { return job->run(); });
   return std::unique_ptr<EvalJob>(new EvalJob(std::move(impl)));
 }
@@ -352,6 +397,7 @@ std::unique_ptr<SurfaceJob> Engine::surface(std::shared_ptr<const Scene> scene,
   job->scene = std::move(scene);
   job->options = options;
   job->threads = config_.threads;
+  job->keeper = keeper_;
   job->start("surface", [job] { return job->run(); });
   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
 }

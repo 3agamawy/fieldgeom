@@ -68,6 +68,9 @@ struct EvalOptions {
   Certify certify = Certify::Witness;
   double exact_tolerance_mm = 0.0;
   std::uint32_t exact_budget = 0;
+  // Above 0: a certified value may have a bound up to this. An engine with a graphics card then
+  // answers there (api::EngineConfig). 0: the answers are those of the reference.
+  double within_mm = 0.0;
 };
 
 class Evaluator {
@@ -75,6 +78,8 @@ class Evaluator {
   virtual void eval(std::span<const Vec3> points, const EvalOptions& options,
                     std::span<Sample> out) const = 0;
   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+  // How many points to ask for at once, so that a caller can look up in between.
+  virtual std::size_t batch() const { return 8192; }
   virtual ~Evaluator() = default;
 };
 

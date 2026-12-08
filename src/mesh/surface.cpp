@@ -27,6 +27,8 @@ constexpr std::uint32_t kNone = 0xffffffffU;
 class Field {
  public:
   Field(const eval::Evaluator& evaluator, JobContext& job) : evaluator_(evaluator), job_(job) {}
+  // How far off a certified value may be. The bound says it, and it counts.
+  void within(double mm) { within_ = mm; }
 
   // One sample per point. After a cancel the samples are empty ones.
   std::vector<eval::Sample> ask(std::span<const Vec3> points, eval::Certify certify) {
@@ -43,7 +45,8 @@ class Field {
     m.samples.resize(base + fresh.size());
     eval::EvalOptions options;
     options.certify = certify;
-    constexpr std::size_t kPiece = 8192;
+    options.within_mm = within_;
+    const std::size_t kPiece = evaluator_.batch();
     for (std::size_t from = 0; from < fresh.size() && !job_.cancelled(); from += kPiece) {
       const std::size_t n = std::min(kPiece, fresh.size() - from);
       evaluator_.eval(std::span<const Vec3>(fresh).subspan(from, n), options,
@@ -135,6 +138,7 @@ class Field {
   };
   const eval::Evaluator& evaluator_;
   JobContext& job_;
+  double within_ = 0.0;
   Memory plain_;
   Memory certified_;
 };
@@ -229,6 +233,13 @@ class Builder {
     const Vec3 size = program.bounds.hi - program.bounds.lo;
     longest_ = std::max({size.x, size.y, size.z});
     out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
+    field_.within(out_.tolerance / 4);
+    only_solids_ = std::none_of(program.tape.begin(), program.tape.end(), [](const auto& i) {
+      return i.op != compile::Op::Leaf && i.op != compile::Op::Min;
+    });
+    for (std::uint32_t e = 0; e < elements_.size(); ++e) {
+      only_solids_ = only_solids_ && elements_.blob(e);
+    }
     // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
     // that its planes do not fall into the planes of a symmetric part.
     const double side = 1.1 * longest_;
@@ -336,6 +347,12 @@ class Builder {
     const double reach = 1.7320508075688772 * half;
     const double thin = out_.tolerance;
     bool ok = cell.size <= units_ / 8;
+    if (only_solids_) {
+      // Nothing to see here that the field does not say: grow() asks it next, and it is as near as
+      // the nearest solid.
+      for (std::uint32_t i = 0; i < cell.near_count; ++i) near_.push_back(near_[cell.near + i]);
+      return ok && cell.size <= std::max(1U, units_ / 128);
+    }
     struct Kept {
       Seen seen;
       std::uint32_t element;
@@ -783,6 +800,7 @@ class Builder {
   JobContext& job_;
   Surface out_;
   double longest_ = 0.0;
+  bool only_solids_ = false;  // the shape is imported solids and nothing else
   std::uint32_t units_ = 16;  // smallest cells along the side of the octree, a power of two
   double unit_ = 0.0;         // mm
   Vec3 origin_;

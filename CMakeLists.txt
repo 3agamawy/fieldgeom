@@ -58,6 +58,7 @@ add_library(
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
+  src/api/gpu_evaluator.cpp
   src/api/scene.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)

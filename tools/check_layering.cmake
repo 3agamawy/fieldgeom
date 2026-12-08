@@ -18,7 +18,7 @@ set(FG_DEPS_feature core graph prim brep compile eval)
 set(FG_DEPS_mesh core graph prim brep compile eval query)
 set(FG_DEPS_io core brep)
 set(FG_DEPS_step core brep io)
-set(FG_DEPS_api core graph prim brep compile eval query feature mesh io step)
+set(FG_DEPS_api core graph prim brep gpu compile eval query feature mesh io step)
 
 set(bad 0)
 foreach(module IN LISTS FG_MODULES)
