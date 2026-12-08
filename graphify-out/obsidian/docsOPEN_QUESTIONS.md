@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 418 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 420 lines
 
 Recent commits:
 
+- 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
 - 2026-12-07 · `0f976e243` · Docs: what a fixture that may change asks of the engine (B14)
 - 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
-- 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- and 18 earlier
+- and 19 earlier
 
 ### Full text
 
@@ -150,8 +150,10 @@ meaning, and the engine still answers "certified".
 - **Answered the same day: such a solid counts as one body**, the union of what overlaps
   (`DECISIONS.md`, G46). All ten now get an answer. 198,550 points judged against a fine mesh, 0
   wrong. At 1 of 200,000 points the side is open: it lies on the surface within its error bound.
-- Still your choice: should every solid be searched this way, and not only those with freeform
-  faces? It costs a little loading time.
+- **For later (your word, 2026-12-08: "keep as is, but save that as a question for later"):** should
+  every solid be searched this way, and not only those with freeform faces? Until then, a solid with
+  only flat and round faces that overlap can still get a wrong side that is called certain. The
+  search costs a little loading time. To be asked again when P6 (hardening on real files) starts.
 
 **A8. What is not evaluated yet, besides B-splines.** Measured on 2026-12-06 on the 1,588 public
 files: what the reader reported, and the status of the field at 200 seeded points a file, in a box

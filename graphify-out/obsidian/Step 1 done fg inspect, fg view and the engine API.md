@@ -14,12 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Why fields, and why on the GPU › 7. Why fields through the whole stack
-> All fourteen interactives, with their explanations, are on one page:
-> [fieldgeom explained](https://3agamawy.github.io/fieldgeom/interactives/). The last three show
-> what step 2 built and what its tests measured.
+> [!quote] [[README|README.md]] › fieldgeom › Phase 1 build plan (current order)
+> | Step | What it delivers | Status |
+> |---|---|---|
+> | **1. Finish P1, with a first view** | `fg inspect` reports a STEP file's units, parts and assembly tree, faces and edges by kind, whether each solid is a valid closed shell, its real tolerance, and everything unsupported. `fg view model.step` writes a self-contained HTML page with a 3D outline of the model's edges beside that report | done |
+> | **Gate S1** | Hard stop. The views and sample files are checked before step 2 starts | passed |
+> | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
+> | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
+> | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
+> | **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_11\|formula]], [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
 
-Open in VS Code: [README.md:89](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:89)
+Open in VS Code: [README.md:204](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:204)
 <!-- context:end -->
 
 ## Connections

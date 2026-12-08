@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 315 lines
+File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 320 lines
 
 Recent commits:
 
+- 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-07 · `a0760bb4c` · Speed test: compare another GPU with the GTX 1080
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-04 · `0b0d62616` · docs: research/references lists the reference papers with links
 - 2026-12-04 · `975a5106d` · docs: README shows interactives 7 and 8 under the GPU comparison
-- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
-- and 2 earlier
+- and 3 earlier
 
 ### Full text
 
@@ -46,7 +46,10 @@ part is what gets machined, simulated and measured.
 **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
 `fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
-surfaces of revolution and extrusion) are [[FREEFORM_1|read too]].
+surfaces of revolution and extrusion) are [[FREEFORM_1|read too]]. So are solids that
+touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
+`fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
+its fixture.
 
 **Speed:** [[RACE|measured against Open CASCADE and CadQuery]]. To compare your own
 GPU with ours, run the [[speedtestREADME|speed test]]. It needs only Windows and an NVIDIA driver.
@@ -237,7 +240,7 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_11\|formula]], [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
 
 Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 
@@ -332,7 +335,9 @@ errors, and 1 when it could not be read at all.
 | `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, face-set fields, field graph and shape file, feature layer, evaluator, engine API |
 | `apps/fg/` | the `fg` command-line tool and the page that `fg view` writes |
 | `tests/` | unit tests; generated STEP test files in `tests/data/step/`, example shape files in `tests/data/shape/` |
+| `python/` | the Python package: simulations of a tool against a part and its fixture |
 | `bench/` | benchmark harness |
+| `speedtest/` | the speed test for your own GPU |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
 | `docs/interactives/` | the interactive pages shown above (explainers, step 2, test results), and their pictures |

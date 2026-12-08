@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Trying it
-> Open the written page in a browser. `fg view` takes several files at once and then also writes an
-> index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
-> errors, and 1 when it could not be read at all.
+> [!quote] [[README|README.md]] › fieldgeom › All phases › Phase 1: STEP in, distance-field engine, see it
+> | Item | Content | Status |
+> |---|---|---|
+> | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
 
-Open in VS Code: [README.md:291](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:291)
+Open in VS Code: [README.md:224](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:224)
 <!-- context:end -->
 
 ## Connections

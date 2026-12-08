@@ -19,12 +19,8 @@ tags:
 >   pieces. Both pieces reported each crossing, one as certain and one not, and counted over the
 >   whole edge that could not be settled. My first suspicion (a seam vertex) was wrong. The same
 >   flaw gave bounds up to 5.3 mm on test models whose arcs are written as B-spline curves.
-> - **Why it matters:** an axis-aligned slice through a hole is the most natural one to look at, and
->   the goal is submicron.
-> - **Plan (the user's word, 2026-12-06):** first run the outside check (A5) and the BenchCAD score,
->   see what else turns up, and then decide the fixes together.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:190](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:190)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:191](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:191)
 <!-- context:end -->
 
 ## Connections

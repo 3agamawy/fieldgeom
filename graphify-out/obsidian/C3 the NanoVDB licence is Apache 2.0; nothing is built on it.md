@@ -20,7 +20,7 @@ tags:
 > 2026-12-03. That is permissive. Nothing is built on it. Gate G1 compares it with a hash grid, and
 > the choice is yours then.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:361](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:361)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:363](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:363)
 <!-- context:end -->
 
 ## Connections

@@ -17,6 +17,7 @@ File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) ·
 
 Recent commits:
 
+- 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
-- 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
-- and 30 earlier
+- and 31 earlier
 
 ### Full text
 
@@ -166,8 +166,8 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
   disagreements in 26,956,671 points, all Open CASCADE's (`reports/P2.md`, "After part 2d")
 - [x] Loose bounds on the mid-plane of the cross-hole model (A9): fixed 2026-12-06 (E16)
 - [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
-- [!] A closed shell whose faces cross (A7): the small check exists for solids with freeform faces
-  since 2026-12-08. Run it on every solid?
+- [ ] For later, by your word of 2026-12-08: run the check for a surface that passes through itself on
+  every solid, and not only on those with freeform faces (A7)? Ask again when P6 starts
 - [x] 62 BenchCAD files that our reader refused as not closed (A10): 61 are read since 2026-12-08
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces

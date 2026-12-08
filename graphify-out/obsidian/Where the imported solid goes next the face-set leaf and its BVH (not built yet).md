@@ -22,7 +22,7 @@ tags:
 > tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
 > because they lie on a B-spline surface or have a B-spline edge.
 
-Open in VS Code: [README.md:110](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:110)
+Open in VS Code: [README.md:111](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:111)
 <!-- context:end -->
 
 ## Connections
