@@ -272,16 +272,10 @@ change first, by what the user puts first. Whether a fixture holds the part (vib
 cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
 user: judged by clearance alone, less fixture always looks better.
 
-**B15. Simulations that an AI can call. Agreed on 2026-12-07, together with "small changes, with a
-fixture". Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
-speed check only. It is not in the engine's interface, not in `fg`, and there is no Python module
-yet. Every `fg` command also starts from nothing: 100,000 points take 0.6 to 1.2 s as a command.
-Of that, 0.2 to 0.6 s is starting the GPU and preparing the part, and 0.4 to 0.7 s is text read
-and written, while the GPU answers 60 to 170 million points a second once a part is prepared
-(`reports/STEP5.md`). What it asks for: a job in the interface (poses in, scores out, with progress
-and cancel), a command for it, and an engine that stays loaded between calls and is asked without
-text in between. The measure of "small changes, with a fixture" (simulations a second over many
-versions of a design) needs the same way in.
+**B15. Simulations that an AI can call. Done on 2026-12-08 (`reports/SIMULATE.md`).** A job in the
+engine's interface, a Python module and `fg simulate`. The engine stays loaded, and so do the
+fixture and the motions on the GPU. Left for later: flat end mills, the way between two places of a
+motion, versions of the fixture in one call, and a run on several GPUs.
 
 **B16. An engine without a GPU. Proposed in the same review, not agreed. No date.** The bricks run
 on the processor with the same bits as on the GPU: 17 to 28 million points a second on three public
