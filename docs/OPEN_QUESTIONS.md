@@ -117,8 +117,10 @@ meaning, and the engine still answers "certified".
 - **Answered the same day: such a solid counts as one body**, the union of what overlaps
   (`DECISIONS.md`, G46). All ten now get an answer. 198,550 points judged against a fine mesh, 0
   wrong. At 1 of 200,000 points the side is open: it lies on the surface within its error bound.
-- Still your choice: should every solid be searched this way, and not only those with freeform
-  faces? It costs a little loading time.
+- **For later (your word, 2026-12-08: "keep as is, but save that as a question for later"):** should
+  every solid be searched this way, and not only those with freeform faces? Until then, a solid with
+  only flat and round faces that overlap can still get a wrong side that is called certain. The
+  search costs a little loading time. To be asked again when P6 (hardening on real files) starts.
 
 **A8. What is not evaluated yet, besides B-splines.** Measured on 2026-12-06 on the 1,588 public
 files: what the reader reported, and the status of the field at 200 seeded points a file, in a box

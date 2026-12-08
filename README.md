@@ -13,7 +13,10 @@ part is what gets machined, simulated and measured.
 **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
 `fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
-surfaces of revolution and extrusion) are [read too](docs/reports/FREEFORM.md).
+surfaces of revolution and extrusion) are [read too](docs/reports/FREEFORM.md). So are solids that
+touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
+`fg simulate` and a Python package [run many toolpaths](docs/reports/SIMULATE.md) against a part and
+its fixture.
 
 **Speed:** [measured against Open CASCADE and CadQuery](docs/reports/RACE.md). To compare your own
 GPU with ours, run the [speed test](speedtest/README.md). It needs only Windows and an NVIDIA driver.
@@ -299,7 +302,9 @@ errors, and 1 when it could not be read at all.
 | `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, face-set fields, field graph and shape file, feature layer, evaluator, engine API |
 | `apps/fg/` | the `fg` command-line tool and the page that `fg view` writes |
 | `tests/` | unit tests; generated STEP test files in `tests/data/step/`, example shape files in `tests/data/shape/` |
+| `python/` | the Python package: simulations of a tool against a part and its fixture |
 | `bench/` | benchmark harness |
+| `speedtest/` | the speed test for your own GPU |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
 | `docs/interactives/` | the interactive pages shown above (explainers, step 2, test results), and their pictures |

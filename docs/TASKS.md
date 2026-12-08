@@ -133,8 +133,8 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
   disagreements in 26,956,671 points, all Open CASCADE's (`reports/P2.md`, "After part 2d")
 - [x] Loose bounds on the mid-plane of the cross-hole model (A9): fixed 2026-12-06 (E16)
 - [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
-- [!] A closed shell whose faces cross (A7): the small check exists for solids with freeform faces
-  since 2026-12-08. Run it on every solid?
+- [ ] For later, by your word of 2026-12-08: run the check for a surface that passes through itself on
+  every solid, and not only on those with freeform faces (A7)? Ask again when P6 starts
 - [x] 62 BenchCAD files that our reader refused as not closed (A10): 61 are read since 2026-12-08
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
