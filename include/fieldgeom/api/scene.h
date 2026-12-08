@@ -57,6 +57,14 @@ struct Scene {
   std::vector<SceneOccurrence> occurrences;
   // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
   std::shared_ptr<const compile::Program> program;
+  // A shape file only: the same part as one solid with exact distances
+  // (fieldgeom/boundary/table.h). Null when its faces could not be worked out: scene.no_faces in
+  // the diagnostics says why.
+  std::shared_ptr<const compile::Program> exact;
+  // What to ask about distances. The engine's jobs ask program first where that is quicker.
+  const std::shared_ptr<const compile::Program>& field() const {
+    return exact != nullptr ? exact : program;
+  }
   // What building the field found, after the import's own diagnostics: face_set.* for what a
   // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
   // scene.part_not_placed, scene.bad_occurrence.

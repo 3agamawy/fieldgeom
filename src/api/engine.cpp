@@ -52,18 +52,52 @@ class Share final : public JobContext {
 
 namespace {
 
+// The processor's answers for a design whose faces are known. Where the formula is sure of its
+// distance, that is the answer: it is quick and has the least rounding. The faces answer the rest.
+class DesignEvaluator final : public eval::Evaluator {
+ public:
+  DesignEvaluator(const Scene& scene, unsigned threads)
+      : formula_(eval::make_reference_evaluator(scene.program, threads)),
+        faces_(eval::make_reference_evaluator(scene.exact, threads)) {}
+
+  void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
+            std::span<eval::Sample> out) const override {
+    formula_->eval(points, options, out);
+    std::vector<std::size_t> open;
+    std::vector<Vec3> at;
+    for (std::size_t k = 0; k < points.size(); ++k) {
+      if (out[k].status == eval::Status::Certified) continue;
+      open.push_back(k);
+      at.push_back(points[k]);
+    }
+    if (open.empty()) return;
+    std::vector<eval::Sample> answers(open.size());
+    faces_->eval(at, options, answers);
+    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = answers[k];
+  }
+  void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
+    faces_->range(boxes, out);
+  }
+
+ private:
+  std::shared_ptr<eval::Evaluator> formula_;
+  std::shared_ptr<eval::Evaluator> faces_;
+};
+
 // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
 struct Chosen {
   std::shared_ptr<eval::Evaluator> evaluator;
   std::shared_ptr<GpuEvaluator> card;
   GpuUse before;
 
-  Chosen(GpuKeeper* keeper, const std::shared_ptr<const compile::Program>& program,
-         unsigned threads, GpuUse& use) {
+  Chosen(GpuKeeper* keeper, const Scene& scene, bool faces, unsigned threads, GpuUse& use) {
+    const auto& program = faces ? scene.field() : scene.program;
     if (keeper != nullptr) card = keeper->get(program, threads, use.why);
     if (card != nullptr) {
       before = card->use();
       evaluator = card;
+    } else if (faces && scene.exact != nullptr) {
+      evaluator = std::make_shared<DesignEvaluator>(scene, threads);
     } else {
       evaluator = eval::make_reference_evaluator(program, threads);
     }
@@ -216,7 +250,9 @@ struct EvalJob::Impl final : Job::Core {
       failure = "the scene has no field to evaluate";
       return JobState::Failed;
     }
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene->program, threads,
+    // Without a certificate the caller asks for what min and max give by themselves.
+    const bool faces = options.certify != eval::Certify::None;
+    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, *scene, faces, threads,
                         use);
     const eval::Evaluator* evaluator = chosen.evaluator.get();
     // In pieces, so that the job can be cancelled and can say how far it is.
@@ -257,8 +293,8 @@ struct SurfaceJob::Impl final : Job::Core {
       failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
       return JobState::Failed;
     }
-    const Chosen chosen(keeper.get(), scene->program, threads, use);
-    mesh::Surface out = mesh::extract(*scene->program, *chosen.evaluator, options, *this);
+    const Chosen chosen(keeper.get(), *scene, true, threads, use);
+    mesh::Surface out = mesh::extract(*scene->field(), *chosen.evaluator, options, *this);
     if (cancelled()) return JobState::Cancelled;
     chosen.report(use);
     surface = std::move(out);

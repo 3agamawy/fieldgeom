@@ -545,10 +545,11 @@ struct Loaded {
   std::unique_ptr<fg::api::Engine> engine;
   std::shared_ptr<const fg::api::Scene> scene;
 };
-Loaded load_path(const std::string& path, unsigned threads = 3) {
+Loaded load_path(const std::string& path, unsigned threads = 3, bool gpu = false) {
   Loaded out;
   fg::api::EngineConfig config;
   config.threads = threads;
+  config.gpu = gpu;
   out.engine = fg::api::Engine::create(config);
   const auto job = out.engine->load_file(path);
   EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
@@ -633,7 +634,10 @@ TEST(Slices, EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits) {
       ASSERT_EQ(patch.size(), points.size() * 4);
       ASSERT_EQ(status.size(), points.size());
       for (std::size_t k = 0; k < points.size(); ++k) {
-        const fg::eval::Sample probe = fg::query::probe(*m.scene->program, points[k]);
+        fg::eval::Sample probe = fg::query::probe(*m.scene->program, points[k]);
+        if (probe.status != fg::eval::Status::Certified) {
+          probe = fg::query::probe(*m.scene->field(), points[k]);  // a design: its faces answer
+        }
         ASSERT_EQ(s.samples[k], probe) << "slice " << s.axis << " at " << s.at << ", point " << k;
         const double stored = number_at<double>(value, k);
         ASSERT_EQ(std::memcmp(&stored, &probe.value, sizeof stored), 0);
@@ -705,7 +709,7 @@ TEST(Cli, ViewDrawsTheSurfaceOfAShapeFile) {
   const std::string file = shape("block_with_hole.shape.json");
   Ran r = run({"view", file, "--out", dir.string(), "--slices", "1"});
   EXPECT_EQ(r.code, 0) << r.err;
-  const Loaded m = load_path(file);
+  const Loaded m = load_path(file, 3, true);  // as the command does
   const auto job = m.engine->surface(m.scene);
   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
   const fg::mesh::Surface& s = job->surface();

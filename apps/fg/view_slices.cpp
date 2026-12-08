@@ -123,10 +123,12 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
     all.insert(all.end(), points.begin(), points.end());
   }
   if (all.empty()) return true;
-  // One solid is quick with every bit. The time for several is the sum of theirs, so there the
-  // GPU may answer, if the engine has one. Every point shows its own bound.
+  // One solid is quick with every bit. The time for several is the sum of theirs, and a design
+  // can have fitted edges, which are slow. So there the GPU may answer, if the engine has one.
+  // Every point shows its own bound.
   eval::EvalOptions options;
-  const bool several = scene->program != nullptr && scene->program->leaves.size() > 1;
+  const bool several =
+      scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->exact != nullptr);
   options.within_mm = several ? 0.001 : 0.0;
   const auto job = engine.evaluate(scene, std::move(all), options);
   const api::JobState state = job->wait();

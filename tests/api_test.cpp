@@ -320,13 +320,19 @@ TEST(Engine, AShapeFileLoadsAsTheFieldOfItsGraph) {
   ASSERT_NE(again->scene()->program, nullptr);
   EXPECT_EQ(again->scene()->graph, scene->graph);
 
-  // It is evaluated as a job like any other scene.
+  // It is evaluated as a job like any other scene. The formula answers where it is sure of the
+  // distance, and the faces of the part answer everywhere else.
+  ASSERT_NE(scene->exact, nullptr);
   const std::vector<fg::Vec3> points = some_points(500, 7);
   const auto eval = engine->evaluate(scene, points);
   ASSERT_EQ(eval->wait(), JobState::Succeeded) << eval->failure();
   ASSERT_EQ(eval->samples().size(), points.size());
   for (std::size_t k = 0; k < points.size(); ++k) {
-    ASSERT_EQ(eval->samples()[k], fg::query::probe(*scene->program, points[k])) << k;
+    fg::eval::Sample want = fg::query::probe(*scene->program, points[k]);
+    if (want.status != fg::eval::Status::Certified)
+      want = fg::query::probe(*scene->exact, points[k]);
+    ASSERT_EQ(eval->samples()[k], want) << k;
+    ASSERT_EQ(want.status, fg::eval::Status::Certified) << k;
   }
 }
 
@@ -470,6 +476,64 @@ TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {
   EXPECT_LT(other_face, points_in_all / 100);
   std::cout << "[ measured ] the card and the reference agree at " << points_in_all
             << " points; they name another face at " << other_face << "\n";
+}
+
+// A part that was designed here runs on the GPU as a solid from a file does, and gives the
+// distances of the STEP version of the same part. A pocket with a rounded floor has no such
+// version: there the processor is asked.
+TEST(Engine, ADesignedPartRunsOnTheGraphicsCard) {
+  fg::api::EngineConfig with;
+  with.threads = 4;
+  with.gpu = true;
+  const auto card = fg::api::Engine::create(with);
+  const std::string shapes = std::string(FG_TEST_DATA_DIR) + "/shape/";
+  for (const auto& [name, other] :
+       {std::pair{"milled_part", data("milled_part.stp")},
+        std::pair{"rounded_pocket", shapes + "rounded_pocket.shape.json"}}) {
+    const auto design = card->load_file(shapes + name + ".shape.json");
+    const auto step = card->load_file(other);
+    ASSERT_EQ(design->wait(), fg::api::JobState::Succeeded);
+    ASSERT_EQ(step->wait(), fg::api::JobState::Succeeded);
+    const auto scene = design->scene();
+    ASSERT_NE(scene->exact, nullptr);
+    const fg::Box3 box = scene->exact->bounds;
+    std::mt19937_64 rng(0x5eed'de51);
+    const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+    std::vector<fg::Vec3> points(50000);
+    for (fg::Vec3& p : points) {
+      const fg::Vec3 size = box.hi - box.lo;
+      p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+    }
+    const auto right = card->evaluate(step->scene(), points);
+    fg::eval::EvalOptions options;
+    options.within_mm = 1e-3;
+    const auto quick = card->evaluate(scene, points, options);
+    ASSERT_EQ(right->wait(), fg::api::JobState::Succeeded);
+    ASSERT_EQ(quick->wait(), fg::api::JobState::Succeeded);
+    if (!quick->gpu().used) GTEST_SKIP() << quick->gpu().why;
+    EXPECT_LT(quick->gpu().left, points.size() / 10);
+    std::size_t wrong = 0;
+    std::size_t good = 0;
+    std::size_t unnamed = 0;
+    for (std::size_t i = 0; i < points.size(); ++i) {
+      const fg::eval::Sample& a = right->samples()[i];
+      const fg::eval::Sample& b = quick->samples()[i];
+      const double off = std::fabs(a.value - b.value);
+      wrong +=
+          b.status != fg::eval::Status::Certified || off > a.error_bound + b.error_bound ? 1 : 0;
+      good +=
+          b.status == fg::eval::Status::Certified && off <= 1e-3 && b.error_bound <= 1.1e-3 ? 1 : 0;
+      // The face is named by the piece of the design that makes it.
+      const fg::graph::Node* const node = scene->graph.find({b.patch.node});
+      unnamed += node == nullptr || node->kind > fg::graph::Kind::Torus ? 1 : 0;
+    }
+    EXPECT_EQ(wrong, 0U);
+    EXPECT_EQ(unnamed, 0U);
+    EXPECT_GE(good, points.size() / 100 * 99);
+    std::cout << "[ measured ] " << name << " on the GPU: " << good << " of " << points.size()
+              << " points within 0.001 mm, " << wrong << " wrong, " << quick->gpu().left
+              << " left to the reference, prepared in " << quick->gpu().preparing << " s\n";
+  }
 }
 
 TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {

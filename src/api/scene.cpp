@@ -5,6 +5,7 @@
 #include <span>
 #include <utility>
 
+#include "fieldgeom/boundary/table.h"
 #include "fieldgeom/graph/shape.h"
 
 namespace fg::api {
@@ -242,6 +243,16 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
   compile::Compiled compiled = compile::compile(scene->graph, scene->root);
   for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
   scene->program = std::move(compiled.program);
+  if (scene->program == nullptr) return scene;
+  if (job.cancelled()) return nullptr;
+  job.report("working out the faces", 0.6);
+  boundary::Table table = boundary::build(*scene->program);
+  scene->exact = std::move(table.program);
+  if (scene->exact == nullptr) {
+    scene->diagnostics.add(Severity::Info, "scene.no_faces", {}, 0,
+                           "the faces of the design were not worked out: " + table.why,
+                           "near edges a distance can be too small, and is then marked as a bound");
+  }
   return scene;
 }
 
