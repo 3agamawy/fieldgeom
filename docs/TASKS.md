@@ -93,8 +93,10 @@ are confirmed with you before it starts, and each ends with a stop to show the r
   that an AI can call, with an engine that stays loaded (B15)
   - [x] First, agreed on 2026-12-07: the raw formula of a design runs on the GPU and answers what it
     is certain of. Measured against the table: ready in under 1 ms, 0 wrong (`reports/FORMULA.md`)
-  - [ ] The engine asks the formula first. The table is only made where exact distances are needed
-    and the formula is not certain
+  - [x] The engine asks the formula first. The table is only made where exact distances are needed
+    and the formula is not certain (`reports/RACE.md`)
+  - [ ] The last 1% of the distances without the table, and the two weak spots: `milled_part` is
+    slower by its formula, and `18-hole-features` has many unsure places
   - [ ] Look at this with it: where surfaces that touch leave a doubt, give up only the area around
     that spot and keep the rest of the table, instead of refusing all of it
 - [ ] 3. Freeform faces

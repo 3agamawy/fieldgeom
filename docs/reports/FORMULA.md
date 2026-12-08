@@ -59,7 +59,10 @@ surface to tell. The table still answers those.
 - **The stated error grows with the size of the part.** `milled_part` is 100 mm long and has
   the 0.0015 mm above. Larger parts are not measured.
 - **No design that holds a STEP solid** (B14).
-- **Not in `fg` or the engine's interface yet.** The tests and `fg_design_speed` use it.
+- **`18-hole-features` is a weak spot.** From above it does 6,925 toolpaths a second by its formula
+  and 13,390 by bricks, and 60,082 of 2,048,000 places are unsure. Not understood yet.
+
+`fg` and the engine's interface ask the formula first (`RACE.md`).
 
 ## The same test on an RTX 5070
 
