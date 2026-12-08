@@ -1,18 +1,152 @@
 {
-  "gpu": "GTX 1080",
-  "driver": "560.94",
-  "cpu": "Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz",
-  "processor": {
-    "one": 0.225768,
-    "all": 0.213898
-  },
-  "gpu_jobs": {
-    "simulations": 12352.65,
-    "million": 61.7517,
-    "few": 0.907,
-    "ready_field": 79.8907,
-    "ready_step": 23.3239,
-    "picture": 739.9993,
-    "wrong": 0
-  }
+    "gpu":  "GTX 1080",
+    "driver":  "560.94",
+    "cpu":  "Intel(R) Core(TM) i7-8700K CPU @ 3.70GHz",
+    "processor":  {
+                      "one":  0.225378,
+                      "all":  0.214524
+                  },
+    "gpu_jobs":  {
+                     "gpu_old":  15500.30747171176,
+                     "gpu_new":  14614.822806727749,
+                     "all_old":  12908.249784061956,
+                     "all_new":  12294.232635563745,
+                     "versions_old":  8.6387000730940553,
+                     "versions_new":  4107.89825004646,
+                     "ready_old":  84.984250000000017,
+                     "ready_new":  0.65372,
+                     "exact_old":  85.885529999999989,
+                     "exact_new":  55.15251,
+                     "quick_new":  1.6799300000000001,
+                     "million_old":  61.66182,
+                     "million_new":  71.882989999999992,
+                     "picture_old":  746.74650000000008,
+                     "picture_new":  473.52663,
+                     "busy_old":  97,
+                     "busy_new":  97,
+                     "unsure":  0.22446289062499997,
+                     "wrong":  0,
+                     "parts":  [
+                                   {
+                                       "name":  "03-box-through-hole",
+                                       "gpu_old":  17792.7,
+                                       "gpu_new":  41714.6,
+                                       "all_old":  14315.2,
+                                       "all_new":  27367,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "10-rect-pattern-holes",
+                                       "gpu_old":  16709,
+                                       "gpu_new":  13984.7,
+                                       "all_old":  13755.7,
+                                       "all_new":  11947.5,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "11-circular-pattern-flange",
+                                       "gpu_old":  17417.2,
+                                       "gpu_new":  16178.7,
+                                       "all_old":  14111.6,
+                                       "all_new":  13370,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "13-combine-join",
+                                       "gpu_old":  13709.3,
+                                       "gpu_new":  39240.9,
+                                       "all_old":  11669.6,
+                                       "all_new":  25843.9,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "18-hole-features",
+                                       "gpu_old":  17568.6,
+                                       "gpu_new":  10383,
+                                       "all_old":  14292.7,
+                                       "all_new":  9163.84,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  22503,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "40-box-sphere-torus",
+                                       "gpu_old":  14516.2,
+                                       "gpu_new":  29638.2,
+                                       "all_old":  12286.6,
+                                       "all_new":  21241.5,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "block_with_hole",
+                                       "gpu_old":  20660.6,
+                                       "gpu_new":  37371.1,
+                                       "all_old":  16380.6,
+                                       "all_new":  25574.9,
+                                       "versions_old":  43.4634,
+                                       "versions_new":  21609.1,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "demo_block",
+                                       "gpu_old":  17759.1,
+                                       "gpu_new":  26555.4,
+                                       "all_old":  14316.4,
+                                       "all_new":  19961.1,
+                                       "versions_old":  26.0281,
+                                       "versions_new":  11314.6,
+                                       "places":  1024000,
+                                       "unsure":  99,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "milled_part",
+                                       "gpu_old":  9645.05,
+                                       "gpu_new":  3599.05,
+                                       "all_old":  8608.51,
+                                       "all_new":  3424.63,
+                                       "versions_old":  3.49838,
+                                       "versions_new":  1678.86,
+                                       "places":  1024000,
+                                       "unsure":  383,
+                                       "wrong":  0
+                                   },
+                                   {
+                                       "name":  "rounded_pocket",
+                                       "gpu_old":  15494,
+                                       "gpu_new":  34310,
+                                       "all_old":  12958.1,
+                                       "all_new":  23663.8,
+                                       "versions_old":  0,
+                                       "versions_new":  0,
+                                       "places":  1024000,
+                                       "unsure":  0,
+                                       "wrong":  0
+                                   }
+                               ]
+                 }
 }
