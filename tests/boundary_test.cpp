@@ -421,6 +421,17 @@ TEST(Boundary, ManyDesignsAreScoredByTheirFormulas) {
     ASSERT_TRUE(fg::gpu::score(engines, stands, body, poses, kTolerance, there, 4, report, why))
         << why;
     EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Score)), 0);
+    // The same from poses that stay on the GPU, and after other poses in between.
+    ASSERT_TRUE(engine->keep(poses, why)) << why;
+    const std::vector<brick::Pose> others(poses.begin() + 100, poses.end());
+    for (const bool other : {false, true, false}) {
+      std::fill(there.begin(), there.end(), brick::Score{});
+      const std::span<const brick::Pose> now = other ? others : poses;
+      ASSERT_TRUE(fg::gpu::score(engines, stands, body, now, kTolerance, there, 4, report, why))
+          << why;
+      EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Score)) != 0,
+                other);
+    }
     for (std::uint32_t d = 0; d < views.size(); ++d) {
       const std::vector<Vec3> points = points_around(all[d].table, 20000);
       std::vector<fg::prim::formula::Answer> got(points.size());

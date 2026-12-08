@@ -5,6 +5,12 @@
 // second. The table gives the true answers.
 //
 //   fg_design_speed [--runs n] <design.shape.json> ...
+//
+// speedtest/run.ps1 compares two GPUs with one line of JSON for each design. First the toolpaths of
+// all designs are made. Then, for that many seconds for each design and way, the GPU has nothing to
+// wait for: the toolpaths are in its memory, and the processor only starts it again.
+//
+//   fg_design_speed --gpu <seconds> [--runs n] <design.shape.json> ...
 #include <algorithm>
 #include <chrono>
 #include <cmath>
@@ -275,14 +281,279 @@ bool check(const std::string& file, std::size_t runs, fg::gpu::BrickEngine& form
   return good;
 }
 
+// ------------------------------------------------------------------------- two GPUs, two ways
+struct Case {
+  std::string name;
+  fg::graph::Shape shape;
+  fg::compile::Formula formula;
+  fg::boundary::Table table;
+  std::vector<brick::Pose> poses;  // half of the runs from above, half from all sides
+};
+
+std::unique_ptr<fg::gpu::BrickEngine> on_gpu(const fg::boundary::Table& table, std::string& why) {
+  if (table.solid == nullptr) {
+    why = table.why;
+    return nullptr;
+  }
+  const auto tables = fg::brep::brick_tables(*table.solid, fg::brep::motion_options());
+  double built = 0.0;
+  return tables != nullptr ? fg::gpu::BrickEngine::build(*tables, built, why) : nullptr;
+}
+
+bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& c,
+             std::string& why) {
+  const std::size_t from = file.find_last_of("/\\") + 1;
+  c.name = file.substr(from, file.find(".shape", from) - from);
+  std::ifstream in(file, std::ios::binary);
+  const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+  fg::Diagnostics diagnostics;
+  why = "not a design";
+  if (!fg::graph::from_json(text, c.shape, diagnostics)) {
+    return false;
+  }
+  const auto program = fg::compile::compile(c.shape.graph, c.shape.root).program;
+  if (program == nullptr || !fg::compile::make_formula(*program, c.formula, why)) {
+    return false;
+  }
+  c.table = fg::boundary::build(*program);
+  if (c.table.solid == nullptr) {
+    why = c.table.why;
+    return false;
+  }
+  const auto bricks = fg::brep::build_bricks(c.table.solid, fg::brep::motion_options());
+  if (bricks == nullptr) {
+    why = "no bricks";
+    return false;
+  }
+  c.poses = passes(*bricks, runs / 2, false, threads);
+  std::vector<brick::Pose> rest = passes(*bricks, runs - runs / 2, true, threads);
+  for (brick::Pose& p : rest) {
+    p.run += static_cast<std::uint32_t>(runs / 2);
+  }
+  c.poses.insert(c.poses.end(), rest.begin(), rest.end());
+  return true;
+}
+
+// The design on the GPU: by its table in an engine of its own, or by its formula in `formulas`.
+fg::gpu::BrickEngine* load(const Case& c, bool table, fg::gpu::BrickEngine& formulas,
+                           std::unique_ptr<fg::gpu::BrickEngine>& own, std::string& why) {
+  own = nullptr;  // the room first
+  if (table) {
+    own = on_gpu(c.table, why);
+    return own.get();
+  }
+  const fg::prim::formula::View view = c.formula.view();
+  return formulas.designs(std::span(&view, 1), why) ? &formulas : nullptr;
+}
+
+// Simulations a second of the GPU alone.
+double steady(fg::gpu::BrickEngine& engine, const Case& c, std::span<const brick::Ball> body,
+              std::size_t runs, double seconds, std::string& why) {
+  std::size_t done = 0;
+  Clock::time_point start;
+  for (int round = -1; round < 1 || since(start) < seconds; ++round) {
+    if (round == 0) {  // the one before made room
+      start = Clock::now();
+      done = 0;
+    }
+    bool handed = false;
+    const fg::gpu::TakePoses all = [&](std::size_t& first, std::size_t& count) {
+      first = 0;
+      count = handed ? 0 : c.poses.size();
+      handed = true;
+      return count != 0;
+    };
+    std::vector<brick::Score> scores(runs);
+    std::vector<brick::Open> open;
+    if (!engine.score(body, c.poses, kTolerance, all, scores, open, why)) {
+      return 0.0;
+    }
+    done += runs;
+  }
+  return static_cast<double>(done) / since(start);
+}
+
+// Simulations a second when every toolpath is looked over, copied, and settled in full.
+double whole(fg::gpu::BrickEngine& engine, const Case& c, bool table,
+             std::span<const brick::Ball> body, std::vector<brick::Score>& scores, unsigned threads,
+             std::string& why) {
+  const fg::brep::Stand stand{c.table.solid.get(), {}};
+  fg::gpu::BrickEngine* const engines[] = {&engine};
+  // Another span than the one that is on the GPU.
+  const std::vector<brick::Pose> poses = c.poses;
+  std::vector<double> took;
+  for (int round = 0; round < 6; ++round) {
+    fg::gpu::ScoreReport report;
+    if (!fg::gpu::score(engines, std::span(&stand, table ? 1 : 0), body, poses, kTolerance, scores,
+                        threads, report, why)) {
+      return 0.0;
+    }
+    if (round != 0) {
+      took.push_back(report.seconds);
+    }
+  }
+  std::sort(took.begin(), took.end());
+  return static_cast<double>(scores.size()) / took[2];
+}
+
+// Versions of a design a second, each with one simulation. 0: it has no parameter.
+double versions(const Case& c, bool table, std::size_t count, fg::gpu::BrickEngine& by_formula,
+                std::span<const brick::Ball> body, unsigned threads, std::string& why) {
+  if (c.shape.graph.params().empty()) {
+    return 0.0;
+  }
+  const fg::graph::Param first = c.shape.graph.params()[0];
+  const std::size_t runs = c.poses.size() / (kRaster * kRaster);
+  std::vector<brick::Pose> poses;
+  for (std::uint32_t k = 0; k < count; ++k) {
+    const std::size_t from = (k % runs) * kRaster * kRaster;
+    for (std::size_t i = 0; i < kRaster * kRaster; ++i) {
+      poses.push_back(c.poses[from + i]);
+      poses.back().run = table ? 0U : k;
+      poses.back().design = table ? 0U : k;
+    }
+  }
+  const Clock::time_point start = Clock::now();
+  std::vector<fg::compile::Formula> formulas(count);
+  std::vector<fg::prim::formula::View> views;
+  fg::gpu::ScoreReport report;
+  for (std::size_t k = 0; k < count; ++k) {
+    fg::graph::Shape version = c.shape;
+    fg::Diagnostics diagnostics;
+    const fg::graph::Command change = fg::graph::SetParam{
+        first.id, first.value * (1.0 - 0.1 * static_cast<double>(k) / static_cast<double>(count))};
+    if (!fg::graph::apply(version, std::span(&change, 1), diagnostics)) {
+      why = "a version is not possible";
+      return 0.0;
+    }
+    const auto program = fg::compile::compile(version.graph, version.root).program;
+    if (program == nullptr) {
+      why = "a version is not possible";
+      return 0.0;
+    }
+    if (!table) {
+      if (!fg::compile::make_formula(*program, formulas[k], why)) {
+        return 0.0;
+      }
+      views.push_back(formulas[k].view());
+      continue;
+    }
+    const fg::boundary::Table made = fg::boundary::build(*program);
+    const auto engine = on_gpu(made, why);
+    if (engine == nullptr) {
+      return 0.0;
+    }
+    const fg::brep::Stand stand{made.solid.get(), {}};
+    fg::gpu::BrickEngine* const engines[] = {engine.get()};
+    std::vector<brick::Score> score(1);
+    if (!fg::gpu::score(engines, std::span(&stand, 1), body,
+                        std::span(poses).subspan(k * kRaster * kRaster, kRaster * kRaster),
+                        kTolerance, score, threads, report, why)) {
+      return 0.0;
+    }
+  }
+  if (!table) {
+    fg::gpu::BrickEngine* const engines[] = {&by_formula};
+    std::vector<brick::Score> scores(count);
+    if (!by_formula.designs(views, why) ||
+        !fg::gpu::score(engines, {}, body, poses, kTolerance, scores, threads, report, why)) {
+      return 0.0;
+    }
+  }
+  return static_cast<double>(count) / since(start);
+}
+
+int compare(std::span<const std::string> files, std::size_t runs, double seconds,
+            fg::gpu::BrickEngine& formulas, unsigned threads) {
+  const std::vector<brick::Ball> body = tool();
+  std::vector<Case> cases(files.size());
+  std::string why;
+  const auto stop = [&](const std::string& name) {
+    std::printf("# %s: %s\n", name.c_str(), why.c_str());
+    return 1;
+  };
+  const auto say = [](const char* what) {
+    std::printf("# %s\n", what);
+    std::fflush(stdout);
+  };
+  say("Making the toolpaths. This is the processor's work, and it is not measured.");
+  for (std::size_t i = 0; i < files.size(); ++i) {
+    if (!prepare(files[i], runs, threads, cases[i], why)) {
+      return stop(files[i]);
+    }
+  }
+  struct Row {
+    double gpu[2]{};
+    double all[2]{};
+    double versions[2]{};
+  };
+  std::vector<Row> rows(files.size());
+  std::unique_ptr<fg::gpu::BrickEngine> own;
+  for (const int way : {0, 1}) {
+    say(way == 0 ? "GPU ONLY, OLD METHOD" : "GPU ONLY, NEW METHOD");
+    for (std::size_t i = 0; i < files.size(); ++i) {
+      const Case& c = cases[i];
+      fg::gpu::BrickEngine* const engine = load(c, way == 0, formulas, own, why);
+      if (engine != nullptr && engine->keep(c.poses, why)) {
+        rows[i].gpu[way] = steady(*engine, c, body, runs, seconds, why);
+      }
+      if (rows[i].gpu[way] == 0.0) {
+        return stop(c.name);
+      }
+    }
+  }
+  say("GPU ONLY IS OVER. Now the whole job, with the processor's part.");
+  for (std::size_t i = 0; i < files.size(); ++i) {
+    const Case& c = cases[i];
+    Row& r = rows[i];
+    std::vector<brick::Score> old(runs);
+    std::vector<brick::Score> now(runs);
+    for (const int way : {0, 1}) {
+      fg::gpu::BrickEngine* const engine = load(c, way == 0, formulas, own, why);
+      if (engine != nullptr) {
+        r.all[way] = whole(*engine, c, way == 0, body, way == 0 ? old : now, threads, why);
+      }
+    }
+    if (r.all[0] == 0.0 || r.all[1] == 0.0) {
+      return stop(c.name);
+    }
+    // Both state what they are certain of. That must not exclude each other.
+    std::size_t wrong = 0;
+    std::size_t unsure = 0;
+    for (std::size_t k = 0; k < runs; ++k) {
+      wrong += now[k].at_least > old[k].clearance + old[k].bound + 1e-5F ||
+                       now[k].clearance + now[k].bound < old[k].at_least - 1e-5F
+                   ? 1
+                   : 0;
+      unsure += now[k].unsure;
+    }
+    r.versions[0] = versions(c, true, 5, formulas, body, threads, why);
+    r.versions[1] = versions(c, false, 1000, formulas, body, threads, why);
+    if (!c.shape.graph.params().empty() && (r.versions[0] == 0.0 || r.versions[1] == 0.0)) {
+      return stop(c.name);
+    }
+    std::printf(
+        "{\"name\": \"%s\", \"gpu_old\": %.6g, \"gpu_new\": %.6g, \"all_old\": %.6g, "
+        "\"all_new\": %.6g, \"versions_old\": %.6g, \"versions_new\": %.6g, \"places\": %zu, "
+        "\"unsure\": %zu, \"wrong\": %zu}\n",
+        c.name.c_str(), r.gpu[0], r.gpu[1], r.all[0], r.all[1], r.versions[0], r.versions[1],
+        c.poses.size(), unsure, wrong);
+    std::fflush(stdout);
+  }
+  return 0;
+}
+
 }  // namespace
 
 int main(int argc, char** argv) {
   std::size_t runs = 2000;
+  double seconds = 0.0;
   std::vector<std::string> files;
   for (int i = 1; i < argc; ++i) {
     if (std::strcmp(argv[i], "--runs") == 0 && i + 1 < argc) {
       runs = std::max<std::size_t>(1, std::strtoul(argv[++i], nullptr, 10));
+    } else if (std::strcmp(argv[i], "--gpu") == 0 && i + 1 < argc) {
+      seconds = std::strtod(argv[++i], nullptr);
     } else {
       files.emplace_back(argv[i]);
     }
@@ -293,8 +564,11 @@ int main(int argc, char** argv) {
     std::printf("%s\n", engine == nullptr ? why.c_str() : "which designs?");
     return 2;
   }
-  std::printf("%s\n", engine->device().c_str());
   const unsigned threads = std::min(8U, std::max(1U, std::thread::hardware_concurrency()));
+  if (seconds > 0.0) {
+    return compare(files, runs, seconds, *engine, threads);
+  }
+  std::printf("%s\n", engine->device().c_str());
   bool good = true;
   for (const std::string& f : files) {
     good = check(f, runs, *engine, threads) && good;

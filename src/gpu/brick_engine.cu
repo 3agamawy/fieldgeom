@@ -344,6 +344,7 @@ class Engine final : public BrickEngine {
         answers_(run_),
         body_(run_),
         poses_(run_),
+        kept_poses_(run_),
         said_(run_),
         nearest_(run_),
         best_(run_),
@@ -516,6 +517,17 @@ class Engine final : public BrickEngine {
     return run_.ok();
   }
 
+  bool keep(std::span<const Pose> poses, std::string& why) override {
+    use();
+    kept_ = {};
+    run_.put(kept_poses_, std::vector<Pose>(poses.begin(), poses.end()));
+    why = run_.why();
+    if (run_.ok()) {
+      kept_ = poses;
+    }
+    return run_.ok();
+  }
+
   bool score(std::span<const Ball> body, std::span<const Pose> poses, float tolerance,
              const TakePoses& take, std::span<Score> runs, std::vector<Open>& open,
              std::string& why) override {
@@ -534,6 +546,8 @@ class Engine final : public BrickEngine {
     std::vector<unsigned> counts(3 * n + 1, 0U);
     std::fill_n(counts.begin(), n, ordered(brep::brick::kFar));
     run_.put(counts_, counts);
+    const bool here =
+        !poses.empty() && kept_.data() == poses.data() && kept_.size() == poses.size();
     poses_.resize(most);
     said_.resize(most);
     open_.resize(kOpenRoom);
@@ -544,8 +558,11 @@ class Engine final : public BrickEngine {
     while (run_.ok() && take(first, count)) {
       for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
         const auto some = static_cast<unsigned>(std::min(most, end - first));
-        run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
-                              cudaMemcpyHostToDevice));
+        const Pose* const at = here ? kept_poses_.data() + first : poses_.data();
+        if (!here) {
+          run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
+                                cudaMemcpyHostToDevice));
+        }
         if (!run_.ok()) {
           break;
         }
@@ -553,7 +570,7 @@ class Engine final : public BrickEngine {
         const auto quick = with     ? score_poses<false, false, true>
                            : alone_ ? score_poses<true, false, false>
                                     : score_poses<false, false, false>;
-        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, poses_.data(),
+        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, at,
                                              again, 0U, some, static_cast<unsigned>(first),
                                              tolerance, board, said_.data());
         run_.check(cudaGetLastError());
@@ -562,11 +579,11 @@ class Engine final : public BrickEngine {
                                    : score_poses<false, true, false>;
         in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach,
-                                                 poses_.data(), again, from, n_again,
+                                                 at, again, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
                                                  said_.data());
         });
-        keep_nearest<<<(some + 127U) / 128U, 128>>>(poses_.data(), some, board, said_.data());
+        keep_nearest<<<(some + 127U) / 128U, 128>>>(at, some, board, said_.data());
         run_.check(cudaGetLastError());
         run_.check(cudaDeviceSynchronize());
       }
@@ -658,6 +675,8 @@ class Engine final : public BrickEngine {
   OnCard::Array<Answer> answers_;
   OnCard::Array<Ball> body_;
   OnCard::Array<Pose> poses_;
+  OnCard::Array<Pose> kept_poses_;
+  std::span<const Pose> kept_;  // where they came from. Never read
   OnCard::Array<Score> said_;
   OnCard::Array<Score> nearest_;
   OnCard::Array<unsigned long long> best_;

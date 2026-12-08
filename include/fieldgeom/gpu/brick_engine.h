@@ -63,6 +63,9 @@ class BrickEngine {
                      std::span<const brep::brick::Pose> poses, float tolerance,
                      const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
+  // Copies poses to the card, where they stay: while score() is given the same span it does not
+  // copy them again. Poses that were changed have to be kept again.
+  virtual bool keep(std::span<const brep::brick::Pose> poses, std::string& why) = 0;
   // Designs by their formulas, in place of those before. They are only copied, so thousands of
   // versions take milliseconds. From then on score() holds every pose against its Pose::design too,
   // beside the solids, which stay as they are.
