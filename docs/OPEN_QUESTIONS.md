@@ -272,8 +272,8 @@ change first, by what the user puts first. Whether a fixture holds the part (vib
 cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
 user: judged by clearance alone, less fixture always looks better.
 
-**B15. Simulations that an AI can call. Proposed in the review of step 5 on 2026-12-07, not agreed.
-Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
+**B15. Simulations that an AI can call. Agreed on 2026-12-07, together with "small changes, with a
+fixture". Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
 speed check only. It is not in the engine's interface, not in `fg`, and there is no Python module
 yet. Every `fg` command also starts from nothing: 100,000 points take 0.6 to 1.2 s as a command.
 Of that, 0.2 to 0.6 s is starting the GPU and preparing the part, and 0.4 to 0.7 s is text read
