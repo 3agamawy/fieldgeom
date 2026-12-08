@@ -123,7 +123,12 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
     all.insert(all.end(), points.begin(), points.end());
   }
   if (all.empty()) return true;
-  const auto job = engine.evaluate(scene, std::move(all));
+  // One solid is quick with every bit. The time for several is the sum of theirs, so there the
+  // GPU may answer, if the engine has one. Every point shows its own bound.
+  eval::EvalOptions options;
+  const bool several = scene->program != nullptr && scene->program->leaves.size() > 1;
+  options.within_mm = several ? 0.001 : 0.0;
+  const auto job = engine.evaluate(scene, std::move(all), options);
   const api::JobState state = job->wait();
   if (state != api::JobState::Succeeded) {
     why = state == api::JobState::Failed ? job->failure() : "cancelled";

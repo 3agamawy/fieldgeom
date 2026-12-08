@@ -27,9 +27,11 @@ const char* const kUsage =
     "                    [--slices <n>]  cuts through the field per axis, 0 to 25 (default: 5)\n"
     "                    [--surface]     a shaded surface for STEP files too (slow: each takes\n"
     "                                    from seconds to minutes). Shape files always have one\n"
+    "                    [--no-gpu]      draw the surface on the processor, not the GPU\n"
     "  fg probe <file> <x> <y> <z>       the signed distance to a model at a point, in mm\n"
     "  fg probe <file> --points <file>   the same at every point of a text file\n"
     "                  [--json]\n"
+    "                  [--gpu]           on the GPU, within 0.001 mm: for many points\n"
     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
     "                                    which surfaces belong to none\n"
     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
@@ -137,6 +139,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   std::string dir = "out/view";
   unsigned per_axis = 5;
   bool with_surface = false;
+  bool gpu = true;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--out" && i + 1 < args.size()) {
       dir = args[++i];
@@ -149,6 +152,8 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       }
     } else if (args[i] == "--surface") {
       with_surface = true;
+    } else if (args[i] == "--no-gpu") {
+      gpu = false;
     } else if (!args[i].starts_with("--")) {
       files.push_back(args[i]);
     } else {
@@ -170,6 +175,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
   // The slices are many points: they are split over the processors. No result depends on it.
   api::EngineConfig config;
   config.threads = std::max(1U, std::thread::hardware_concurrency());
+  config.gpu = gpu;
   const auto engine = api::Engine::create(config);
   std::vector<Viewed> rows;
   std::set<std::string> used_names;
@@ -216,12 +222,17 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     std::unique_ptr<api::SurfaceJob> drawing;
     const mesh::Surface* surface = nullptr;
     std::string no_surface;
+    std::string drawn_by;
     if (shape || with_surface) {
       drawing = engine->surface(scene);
       const api::JobState drawn = drawing->wait();
       if (drawn == api::JobState::Succeeded) {
         surface = &drawing->surface();
         no_surface = surface->note;
+        // Which one drew it, and if the GPU was wanted and not used, why.
+        const api::GpuUse& use = drawing->gpu();
+        drawn_by = use.used ? " on the GPU" : " on the processor";
+        if (!use.why.empty()) drawn_by += " (GPU: " + use.why + ")";
       } else {
         no_surface = drawn == api::JobState::Failed ? drawing->failure() : "cancelled";
       }
@@ -301,13 +312,14 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     v.status = !has_shape ? "no solid" : v.note.empty() ? "loaded" : "partly";
     if (v.errors != 0 && code == 0) code = 2;
     if (!has_shape) code = 1;
-    out +=
-        file + ": " + v.status + " -> " + target.generic_string() + "  (" +
-        std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
-        std::to_string(slices.list.size()) + " slices, " +
-        (surface == nullptr ? "" : std::to_string(surface->triangles.size() / 3) + " triangles, ") +
-        std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
-        (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
+    out += file + ": " + v.status + " -> " + target.generic_string() + "  (" +
+           std::to_string(v.edges) + " edges, " + std::to_string(v.not_drawn) + " not drawn, " +
+           std::to_string(slices.list.size()) + " slices, " +
+           (surface == nullptr
+                ? ""
+                : std::to_string(surface->triangles.size() / 3) + " triangles" + drawn_by + ", ") +
+           std::to_string(v.errors) + " errors, " + std::to_string(v.warnings) + " warnings)" +
+           (v.note.empty() ? "" : "  left out: " + v.note) + "\n";
     rows.push_back(v);
   }
   if (files.size() > 1) {

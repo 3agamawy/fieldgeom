@@ -77,7 +77,7 @@ TEST(Cli, SaysHowItIsUsed) {
   r = run({"version"});
   EXPECT_EQ(r.code, 0);
   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("engine interface 0.3.0"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("engine interface 0.4.0"), std::string::npos) << r.out;
 }
 
 TEST(Cli, WrongUsageIsAnErrorWithAReason) {
@@ -215,6 +215,13 @@ TEST(Cli, ProbeReadsManyPointsFromAFile) {
   r = run({"probe", data("box.stp"), "--points", points.string()});
   EXPECT_EQ(r.code, 0) << r.err;
   EXPECT_EQ(count(r.out, "status       certified"), 3u) << r.out;
+
+  // With or without a graphics card: an answer for every point, and a word on who gave them.
+  r = run({"probe", data("box.stp"), "--points", points.string(), "--gpu"});
+  EXPECT_EQ(r.code, 0) << r.err;
+  EXPECT_EQ(count(r.out, "status       certified"), 3u) << r.out;
+  EXPECT_NE(r.err.find("fg probe: the GPU answered "), std::string::npos) << r.err;
+  EXPECT_NE(r.err.find(" of 3 point(s)"), std::string::npos) << r.err;
 
   // A line that is not a point stops the command and is named.
   {
@@ -731,7 +738,11 @@ TEST(Cli, ViewDrawsTheSurfaceOfAShapeFile) {
   // A STEP file gets one only when asked.
   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0"});
   EXPECT_EQ(r.out.find("triangles"), std::string::npos) << r.out;
+  r = run(
+      {"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface", "--no-gpu"});
+  EXPECT_NE(r.out.find(" triangles on the processor, "), std::string::npos) << r.out;
   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface"});
+  EXPECT_NE(r.out.find(" triangles on the "), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("triangles"), std::string::npos) << r.out;
   EXPECT_EQ(r.code, 0) << r.out;
   fs::remove_all(dir);

@@ -1,10 +1,12 @@
 #include "probe.h"
 
+#include <algorithm>
 #include <charconv>
 #include <cmath>
 #include <fstream>
 #include <optional>
 #include <string_view>
+#include <thread>
 
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/api/scene.h"
@@ -19,9 +21,13 @@ namespace {
 
 const char* const kProbeUsage =
     "usage:\n"
-    "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--json]\n"
-    "  fg probe <file> --points <file> [--set <name>=<value>]... [--json]\n"
-    "coordinates are in millimetres; a points file holds three numbers per line\n";
+    "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--gpu] [--json]\n"
+    "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
+    "coordinates are in millimetres; a points file holds three numbers per line\n"
+    "--gpu: answers within 0.001 mm from the GPU, where it can give them\n";
+
+// What --gpu asks for (docs/reports/STEP5.md, stage 3).
+constexpr double kGpuWithin = 0.001;
 
 // A finite number that is the whole of `text`.
 bool number(std::string_view text, double& out) {
@@ -225,11 +231,14 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   std::string points_file;
   bool from_file = false;
   bool json = false;
+  bool gpu = false;
   std::vector<std::string> numbers;
   std::vector<std::string> sets;
   for (std::size_t i = 1; i < args.size(); ++i) {
     if (args[i] == "--json") {
       json = true;
+    } else if (args[i] == "--gpu") {
+      gpu = true;
     } else if (args[i] == "--set") {
       if (i + 1 == args.size()) return usage("--set takes name=value");
       sets.push_back(args[++i]);
@@ -261,7 +270,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     points.push_back({v[0], v[1], v[2]});
   }
 
-  const auto engine = api::Engine::create();
+  // Many points are split over the processors. No result depends on it.
+  api::EngineConfig config;
+  config.threads = from_file ? std::max(1U, std::thread::hardware_concurrency()) : 1U;
+  config.gpu = gpu;
+  const auto engine = api::Engine::create(config);
   const std::shared_ptr<const api::Scene> scene =
       load_model(*engine, file, sets, "fg probe", err).scene;
   if (scene == nullptr) return 1;
@@ -278,7 +291,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     return 2;
   }
 
-  const auto job = engine->evaluate(scene, points);
+  eval::EvalOptions options;
+  options.within_mm = gpu ? kGpuWithin : 0.0;
+  const auto job = engine->evaluate(scene, points, options);
   const api::JobState evaluated = job->wait();
   if (evaluated != api::JobState::Succeeded) {
     err += "fg probe: " +
@@ -286,6 +301,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     return 1;
   }
   const std::span<const eval::Sample> samples = job->samples();
+  if (const api::GpuUse& use = job->gpu(); gpu) {
+    err += "fg probe: the GPU answered " + std::to_string(use.points - use.left) + " of " +
+           std::to_string(points.size()) + " point(s)" + (use.why.empty() ? "" : ": " + use.why) +
+           "\n";
+  }
   // The nearest surface point is given for a single point only: it costs a second evaluation.
   std::optional<query::Closest> closest;
   if (!from_file) closest = query::closest_point(*scene->program, points[0]);
