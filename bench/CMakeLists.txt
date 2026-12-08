@@ -28,6 +28,11 @@ add_executable(fg_design_speed design_speed.cpp)
 target_link_libraries(fg_design_speed PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_design_speed)
 
+# Where the formula of a design is not exact.
+add_executable(fg_formula_gaps formula_gaps.cpp)
+target_link_libraries(fg_formula_gaps PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_formula_gaps)
+
 # The harness itself is tested: with a filter that matches nothing it must still write a valid
 # document with an empty result list.
 add_test(

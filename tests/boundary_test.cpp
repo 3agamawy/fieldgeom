@@ -43,38 +43,58 @@ std::shared_ptr<const fg::compile::Program> design(const std::string& name) {
   return fg::compile::compile(shape.graph, shape.root).program;
 }
 
-// The formula in float32, as the GPU runs it (prim/formula.h), held against the true distance.
+// The formula in float32, as the GPU runs it (prim/formula.h), held against the true distance. With
+// the edges of the design and without them.
 struct Quick {
   fg::compile::Formula formula;
+  fg::compile::Formula with_edges;
+  std::vector<fg::prim::formula::Active> map;
   std::size_t asked = 0;
   std::size_t exact = 0;
+  std::size_t exact_by_edges = 0;
   std::size_t side = 0;  // of the others, those that know the side
   std::size_t wrong = 0;
-  double most = 0.0;  // the largest bound of an exact answer
+  std::size_t other_bits = 0;  // where leaving out the shapes that do not matter changes the value
+  double most = 0.0;           // the largest bound of an exact answer
 
   explicit Quick(const fg::compile::Program& program) {
     std::string why;
     EXPECT_TRUE(fg::compile::make_formula(program, formula, why)) << why;
+    with_edges = formula;
+    fg::compile::make_edges(program, with_edges);
+    if (formula.cell[0] > 0.0F) {
+      map.resize(fg::prim::formula::kMapCells);
+      for (std::uint32_t i = 0; i < map.size(); ++i) map[i] = map_cell(formula.view(), i);
+    }
   }
   void ask(const std::string& name, const Vec3& p, const fg::eval::Sample& truth) {
     namespace f = fg::prim::formula;
     const f::View view = formula.view();
-    const f::Answer a = f::evaluate(view, f::point(view, p.x, p.y, p.z));
-    const double lo = a.lo;
-    const double hi = a.hi;
-    const double allowed = truth.error_bound;
-    const bool right = lo <= truth.value + allowed && hi >= truth.value - allowed;
-    if (a.state == f::kExact) {
-      exact += 0.5 * (hi - lo) <= 1e-3 ? 1 : 0;
-      most = std::max(most, 0.5 * (hi - lo));
-    } else if (a.state == f::kSide) {
-      ++side;
+    f::View mapped = with_edges.view();
+    mapped.map = map.empty() ? nullptr : map.data();
+    const f::Point at = f::point(view, p.x, p.y, p.z);
+    const f::Slot all = f::run(view, at);
+    const f::Slot some = f::run(mapped, at);
+    other_bits += std::memcmp(&all, &some, sizeof all) == 0 ? 0 : 1;
+    for (const bool edges : {false, true}) {
+      const f::Answer a = f::evaluate(edges ? mapped : view, at);
+      const double lo = a.lo;
+      const double hi = a.hi;
+      const double allowed = truth.error_bound;
+      const bool right = lo <= truth.value + allowed && hi >= truth.value - allowed;
+      if (a.state == f::kExact) {
+        (edges ? exact_by_edges : exact) += 0.5 * (hi - lo) <= 1e-3 ? 1 : 0;
+        most = std::max(most, 0.5 * (hi - lo));
+      } else if (a.state == f::kSide && !edges) {
+        ++side;
+      }
+      if (!right && ++wrong <= 3) {
+        ADD_FAILURE() << name << " at (" << p.x << ", " << p.y << ", " << p.z << "): float32 " << lo
+                      << " to " << hi << (edges ? " by the edges" : "") << ", the truth "
+                      << truth.value;
+      }
     }
     ++asked;
-    if (!right && ++wrong <= 3) {
-      ADD_FAILURE() << name << " at (" << p.x << ", " << p.y << ", " << p.z << "): float32 " << lo
-                    << " to " << hi << ", the truth " << truth.value;
-    }
   }
 };
 
@@ -101,9 +121,10 @@ std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
 }
 
 // The formula knows the side of every point and never gives too large a distance. Where it can
-// certify its distance, the table has the same.
+// certify its distance, the table has the same. `by_edges`: the share of the points, half of them
+// close to the surface, where float32 with the edges is exact.
 void agrees_with_its_formula(const std::string& name, const fg::compile::Program& formula,
-                             const fg::boundary::Table& t) {
+                             const fg::boundary::Table& t, double by_edges = 0.985) {
   ASSERT_NE(t.program, nullptr) << name << ": " << t.why;
   const fg::brep::FaceSetInfo& info = t.solid->info();
   EXPECT_TRUE(info.closed) << name;
@@ -138,8 +159,12 @@ void agrees_with_its_formula(const std::string& name, const fg::compile::Program
             << " edges, " << t.model->vertices.size() << " corners in " << 1e3 * t.seconds
             << " ms; exact at " << exact << " of " << points.size() << " points, before at "
             << exact_before << "\n[ measured ]   the formula in float32: exact at " << quick.exact
-            << ", only the side at " << quick.side << ", largest bound " << quick.most << " mm\n";
+            << ", only the side at " << quick.side << ", with the edges exact at "
+            << quick.exact_by_edges << ", largest bound " << quick.most << " mm\n";
   EXPECT_EQ(quick.wrong, 0U) << name;
+  EXPECT_EQ(quick.other_bits, 0U) << name;
+  EXPECT_GE(static_cast<double>(quick.exact_by_edges), by_edges * static_cast<double>(quick.asked))
+      << name;
   EXPECT_LE(quick.most, 2e-3) << name;
 }
 
@@ -315,9 +340,9 @@ TEST(Boundary, ManyDesignsAreScoredByTheirFormulas) {
     ASSERT_NE(one.table.solid, nullptr) << name;
     std::string why;
     ASSERT_TRUE(fg::compile::make_formula(*one.program, one.formula, why)) << why;
+    EXPECT_TRUE(fg::compile::make_edges(*one.program, one.formula)) << name;
     all.push_back(std::move(one));
   }
-  for (const One& one : all) views.push_back(one.formula.view());
   // The "fixture" is the first design by its bricks, off to one side.
   const auto bricks = fg::brep::build_bricks(all[0].table.solid, fg::brep::motion_options());
   ASSERT_NE(bricks, nullptr);
@@ -357,6 +382,12 @@ TEST(Boundary, ManyDesignsAreScoredByTheirFormulas) {
   }
   constexpr float kTolerance = 0.01F;
   for (const bool with : {false, true}) {
+    // With the fixture some of the designs go without their edges.
+    views.clear();
+    for (One& one : all) {
+      one.formula.with_edges = !with || views.size() % 2 == 0;
+      views.push_back(one.formula.view());
+    }
     const std::span<const brick::Placed> solids(fixture.data(), with ? 1 : 0);
     const fg::brep::Stand stand{all[0].table.solid.get(), aside};
     const std::span<const fg::brep::Stand> stands(&stand, with ? 1 : 0);
@@ -560,7 +591,8 @@ TEST(Boundary, EdgesWithoutAClosedFormAreFitted) {
   const auto b = fg::compile::compile(g, cut).program;
   ASSERT_TRUE(a != nullptr && b != nullptr);
   agrees_with_its_formula("crossing holes", *a, fg::boundary::build(*a));
-  agrees_with_its_formula("cut ring", *b, fg::boundary::build(*b));
+  // Nearly all of its edges are curves that the formula only knows the room of.
+  agrees_with_its_formula("cut ring", *b, fg::boundary::build(*b), 0.75);
 }
 
 // The pass mark of the item: no wrong answer against the STEP version of the same part, which Open
@@ -664,6 +696,8 @@ TEST(Boundary, ATableOfARandomDesignIsRight) {
   std::size_t without_exact = 0;
   int given = 0;
   std::size_t quick_exact = 0;
+  std::size_t by_edges = 0;
+  std::size_t other_bits = 0;
   std::size_t quick_wrong = 0;
   std::size_t wrong = 0;
   std::size_t asked = 0;
@@ -720,12 +754,15 @@ TEST(Boundary, ATableOfARandomDesignIsRight) {
       }
     }
     quick_exact += quick.exact;
+    by_edges += quick.exact_by_edges;
+    other_bits += quick.other_bits;
     quick_wrong += quick.wrong;
   }
   EXPECT_EQ(wrong, 0U);
   EXPECT_EQ(quick_wrong, 0U);
+  EXPECT_EQ(other_bits, 0U);
   std::cout << "[ measured ] their formulas in float32: exact at " << quick_exact << " of " << asked
-            << " points, " << quick_wrong << " wrong\n";
+            << " points, with the edges at " << by_edges << ", " << quick_wrong << " wrong\n";
   EXPECT_GE(given, designs * 8 / 10);
   std::cout << "[ measured ] random designs: " << given << " of " << designs << " got a table, "
             << wrong << " wrong answers at " << asked << " points, " << open

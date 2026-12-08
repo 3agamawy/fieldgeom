@@ -30,6 +30,7 @@ std::shared_ptr<FormulaEvaluator> FormulaEvaluator::create(std::shared_ptr<const
   const Clock::time_point start = Clock::now();
   auto out = std::make_shared<FormulaEvaluator>();
   if (!compile::make_formula(*scene->program, out->formula_, why)) return nullptr;
+  compile::make_edges(*scene->program, out->formula_);
   out->card_ = std::move(card);
   {
     const std::lock_guard<std::mutex> lock(out->card_->mutex);

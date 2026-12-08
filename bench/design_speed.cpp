@@ -12,6 +12,7 @@
 //
 //   fg_design_speed --gpu <seconds> [--runs n] <design.shape.json> ...
 #include <algorithm>
+#include <atomic>
 #include <chrono>
 #include <cmath>
 #include <cstdio>
@@ -315,6 +316,7 @@ bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& 
   if (program == nullptr || !fg::compile::make_formula(*program, c.formula, why)) {
     return false;
   }
+  fg::compile::make_edges(*program, c.formula);
   c.table = fg::boundary::build(*program);
   if (c.table.solid == nullptr) {
     why = c.table.why;
@@ -417,26 +419,46 @@ double versions(const Case& c, bool table, std::size_t count, fg::gpu::BrickEngi
   std::vector<fg::compile::Formula> formulas(count);
   std::vector<fg::prim::formula::View> views;
   fg::gpu::ScoreReport report;
-  for (std::size_t k = 0; k < count; ++k) {
+  const auto make = [&](std::size_t k) -> std::shared_ptr<const fg::compile::Program> {
     fg::graph::Shape version = c.shape;
     fg::Diagnostics diagnostics;
     const fg::graph::Command change = fg::graph::SetParam{
         first.id, first.value * (1.0 - 0.1 * static_cast<double>(k) / static_cast<double>(count))};
-    if (!fg::graph::apply(version, std::span(&change, 1), diagnostics)) {
+    return fg::graph::apply(version, std::span(&change, 1), diagnostics)
+               ? fg::compile::compile(version.graph, version.root).program
+               : nullptr;
+  };
+  if (!table) {
+    std::atomic<std::size_t> next{0};
+    std::atomic<bool> good{true};
+    std::vector<std::jthread> pool;
+    for (unsigned t = 0; t < std::max(1U, threads); ++t) {
+      pool.emplace_back([&] {
+        for (std::size_t k = next++; k < count; k = next++) {
+          const auto program = make(k);
+          std::string ignored;
+          if (program == nullptr || !fg::compile::make_formula(*program, formulas[k], ignored)) {
+            good = false;
+            return;
+          }
+          fg::compile::make_edges(*program, formulas[k]);
+        }
+      });
+    }
+    pool.clear();
+    if (!good) {
       why = "a version is not possible";
       return 0.0;
     }
-    const auto program = fg::compile::compile(version.graph, version.root).program;
+    for (const fg::compile::Formula& f : formulas) {
+      views.push_back(f.view());
+    }
+  }
+  for (std::size_t k = 0; k < count && table; ++k) {
+    const auto program = make(k);
     if (program == nullptr) {
       why = "a version is not possible";
       return 0.0;
-    }
-    if (!table) {
-      if (!fg::compile::make_formula(*program, formulas[k], why)) {
-        return 0.0;
-      }
-      views.push_back(formulas[k].view());
-      continue;
     }
     const fg::boundary::Table made = fg::boundary::build(*program);
     const auto engine = on_gpu(made, why);

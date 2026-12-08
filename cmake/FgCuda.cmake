@@ -34,6 +34,7 @@ function(fg_add_gpu target)
             include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_parts.h
             include/fieldgeom/brep/brick_score.h include/fieldgeom/brep/brick_tree.h
             include/fieldgeom/brep/bricks.h include/fieldgeom/prim/formula.h
+            include/fieldgeom/prim/formula_edges.h
     COMMENT "Building the graphics card part"
     VERBATIM)
   target_sources(${target} PRIVATE "${object}")

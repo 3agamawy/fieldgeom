@@ -44,6 +44,7 @@ add_library(
   src/brep/bricks_score.cpp
   src/compile/compile.cpp
   src/compile/formula.cpp
+  src/compile/formula_edges.cpp
   src/eval/reference.cpp
   src/query/query.cpp
   src/feature/check.cpp

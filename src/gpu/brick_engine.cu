@@ -19,10 +19,12 @@ namespace fg::gpu {
 using brep::brick::Answer;
 using brep::brick::Ball;
 using brep::brick::Cell;
+using brep::brick::Later;
 using brep::brick::Open;
 using brep::brick::Placed;
 using brep::brick::Pose;
 using brep::brick::Poses;
+using brep::brick::PoseScore;
 using brep::brick::Score;
 using brep::brick::View;
 using Formula = prim::formula::View;
@@ -236,13 +238,26 @@ __global__ void ask(Solids solids, const double* points, Answer* out, Again agai
   }
 }
 
-__global__ void ask_design(const Formula* designs, unsigned design, const double* points,
+template <prim::formula::Look kLook>
+__global__ __launch_bounds__(256, 2) void ask_design(const Formula* designs, unsigned design, const double* points,
                            prim::formula::Answer* out, unsigned count) {
   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
   if (i < count) {
     const Formula view = designs[design];
     const double* p = points + 3 * i;
-    out[i] = evaluate(view, prim::formula::point(view, p[0], p[1], p[2]));
+    out[i] = prim::formula::evaluate<kLook>(view, prim::formula::point(view, p[0], p[1], p[2]));
+  }
+}
+
+__global__ void map_designs(const Formula* designs, prim::formula::Active* out, unsigned from,
+                            unsigned count) {
+  const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
+  if (i < count) {
+    const unsigned at = from + i;
+    const Formula view = designs[at / prim::formula::kMapCells];
+    if (view.map != nullptr) {
+      out[at] = map_cell(view, at % prim::formula::kMapCells);
+    }
   }
 }
 
@@ -273,39 +288,30 @@ __device__ inline unsigned long long key(const Score& s) {
   return (static_cast<unsigned long long>(ordered(s.clearance)) << 32) | s.pose;
 }
 
-// kDesigns: there are designs. Without them all their code falls away.
-template <bool kAlone, bool kAgain, bool kDesigns>
-__global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
-                            Poses poses, unsigned base, Again again, unsigned from,
-                            unsigned n, unsigned first, float tolerance, Board board, Score* said) {
-  const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
-  if (k >= n) {
-    return;
-  }
-  const unsigned i = kAgain ? again.list[from + k] : k;
-  const Pose pose = poses[base + i];
-  const unsigned run = pose.run;
-  brep::brick::PoseScore o;
-  if constexpr (kAlone) {
-    const Placed one = only(solids);
-    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose);
-  } else {
-    o = brep::brick::score_pose<kAgain>(solids.list, solids.count,
-                                        kDesigns ? solids.designs : nullptr, body, balls, reach,
-                                        pose);
-  }
-  if (!kAgain && is_open(o)) {
-    again.add(i);
-    return;
-  }
+// What the tool is tried in. The code for everything else falls away: what a lane could need takes
+// room from the lanes next to it.
+enum Field { kAloneSolid, kSolids, kDesigns, kSolidsAndDesigns };
+// A pose that needs closer looks at its design.
+struct Saved {
+  PoseScore o;
+  Later later;
+  unsigned pose;
+};
+struct Looks {
+  Saved* list;
+  unsigned* count;
+};
+
+__device__ inline void post(const PoseScore& o, unsigned i, unsigned pose, unsigned run,
+                            float tolerance, const Board& board, Score* said) {
   unsigned slot = board.open_room;
   if (is_open(o)) {
     slot = atomicAdd(board.open_count, 1U);
   }
   const bool listed = slot < board.open_room;
-  const Score s = add_pose(o, first + i, tolerance, listed);
+  const Score s = add_pose(o, pose, tolerance, listed);
   if (listed) {
-    board.open[slot] = {first + i, o.open, s.gouging, s.unsure};
+    board.open[slot] = {pose, o.open, s.gouging, s.unsure};
   }
   said[i] = s;
   if (s.pose != brep::brick::kNoPose) {
@@ -317,6 +323,55 @@ __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, flo
   }
   if (s.unsure != 0U) {
     atomicAdd(board.unsure + run, 1U);
+  }
+}
+
+template <Field kField, bool kAgain>
+__global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
+                            Poses poses, unsigned base, Again again, Looks looks, unsigned from,
+                            unsigned n, unsigned first, float tolerance, Board board, Score* said) {
+  const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
+  if (k >= n) {
+    return;
+  }
+  const unsigned i = kAgain ? again.list[from + k] : k;
+  const Pose pose = poses[base + i];
+  const unsigned run = pose.run;
+  PoseScore o;
+  Later later;
+  if constexpr (kField == kAloneSolid) {
+    const Placed one = only(solids);
+    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose, later);
+  } else {
+    o = brep::brick::score_pose<kAgain>(
+        kField == kDesigns ? nullptr : solids.list, kField == kDesigns ? 0U : solids.count,
+        kField == kSolids ? nullptr : solids.designs, body, balls, reach, pose, later);
+  }
+  if (!kAgain && (is_open(o) || later.count > Later::kMost)) {
+    again.add(i);
+  } else if (!kAgain && needs_look(o, later)) {
+    looks.list[atomicAdd(looks.count, 1U)] = {o, later, i};
+  } else {
+    post(o, i, first + i, pose.run, tolerance, board, said);
+  }
+}
+
+template <prim::formula::Look kLook>
+__global__ __launch_bounds__(128, 4) void look_at_designs(Solids solids, const Ball* body, Poses poses, unsigned base,
+                                Again again, Looks looks, unsigned from, unsigned n, unsigned first,
+                                float tolerance, Board board, Score* said) {
+  const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
+  if (k >= n) {
+    return;
+  }
+  const Saved saved = looks.list[from + k];
+  PoseScore o = saved.o;
+  const Pose pose = poses[base + saved.pose];
+  const Formula design = solids.designs[pose.design];
+  if (brep::brick::look_closer<kLook>(design, body, pose, saved.later, solids.count, o)) {
+    post(o, saved.pose, first + saved.pose, pose.run, tolerance, board, said);
+  } else {
+    again.add(saved.pose);
   }
 }
 
@@ -343,6 +398,7 @@ class Engine final : public BrickEngine {
         fine_(run_),
         again_(run_),
         again_count_(run_),
+        saved_(run_),
         placed_(run_),
         points_(run_),
         answers_(run_),
@@ -355,6 +411,8 @@ class Engine final : public BrickEngine {
         counts_(run_),
         open_(run_),
         steps_(run_),
+        edges_(run_),
+        map_(run_),
         designs_(run_),
         said_design_(run_) {
     use();
@@ -416,20 +474,40 @@ class Engine final : public BrickEngine {
   bool designs(std::span<const Formula> designs, std::string& why) override {
     use();
     std::vector<prim::formula::Step> steps;
+    std::vector<prim::formula::Edge> edges(1);  // never empty: without any the pointer is still one
     std::vector<std::size_t> at;
+    std::vector<std::size_t> edges_at;
     for (const Formula& d : designs) {
       at.push_back(steps.size());
       steps.insert(steps.end(), d.steps, d.steps + d.count);
+      edges_at.push_back(edges.size());
+      edges.insert(edges.end(), d.edges, d.edges + d.edge_count);
     }
+    edges.emplace_back();
     const prim::formula::Step* all_steps = run_.put(steps_, steps);
+    const prim::formula::Edge* all_edges = run_.put(edges_, edges);
+    const std::size_t cells = designs.size() * prim::formula::kMapCells;
+    map_.resize(cells);
     std::vector<Formula> views(designs.begin(), designs.end());
     for (std::size_t i = 0; i < views.size(); ++i) {
       views[i].steps = all_steps + at[i];
+      views[i].edges = views[i].edges != nullptr ? all_edges + edges_at[i] : nullptr;
+      views[i].map =
+          views[i].cell[0] > 0.0F ? map_.data() + i * prim::formula::kMapCells : nullptr;
     }
     run_.put(designs_, views);
+    for (std::size_t from = 0; from < cells && run_.ok(); from += kBatch) {
+      const auto count = static_cast<unsigned>(std::min(kBatch, cells - from));
+      map_designs<<<(count + 255U) / 256U, 256>>>(designs_.data(), map_.data(),
+                                                  static_cast<unsigned>(from), count);
+      run_.check(cudaGetLastError());
+      run_.check(cudaDeviceSynchronize());
+    }
     design_count_ = run_.ok() ? views.size() : 0;
     most_steps_ = 0;
+    rims_ = false;
     for (const Formula& v : views) {
+      rims_ = rims_ || v.edges == nullptr || v.spaces != 0U;
       most_steps_ = std::max<std::size_t>(most_steps_, v.count);
     }
     why = run_.why();
@@ -456,7 +534,8 @@ class Engine final : public BrickEngine {
                             cudaMemcpyHostToDevice));
       const Clock::time_point kernel = Clock::now();
       if (run_.ok()) {
-        ask_design<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
+        const auto ask = rims_ ? ask_design<prim::formula::kAll> : ask_design<prim::formula::kEdges>;
+        ask<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
             designs_.data(), design, reinterpret_cast<const double*>(points_.data()),
             said_design_.data(), static_cast<unsigned>(count));
         run_.check(cudaGetLastError());
@@ -509,7 +588,7 @@ class Engine final : public BrickEngine {
           solids(), at_points, answers_.data(), again, 0U, static_cast<unsigned>(count));
       run_.check(cudaGetLastError());
       const auto fine = alone_ ? ask<true, true> : ask<false, true>;
-      in_pieces(again, 1U << 18, [&](unsigned from, unsigned some) {
+      in_pieces(again.count, 1U << 18, [&](unsigned from, unsigned some) {
         fine<<<(some + 255U) / 256U, 256>>>(solids(), at_points, answers_.data(), again, from, some);
       });
       times.kernel += since(kernel);
@@ -541,8 +620,10 @@ class Engine final : public BrickEngine {
     // Short enough for Windows, which stops a card that is busy for two seconds.
     const bool with = design_count_ != 0;
     const std::size_t work = 1 + places_ / 4 + (with ? most_steps_ / 16 : 0);
-    const std::size_t most =
-        std::clamp<std::size_t>((std::size_t{1} << 23) / balls / work, 256, 1U << 18);
+    // Designs alone are quick, and large portions leave fewer lanes waiting at their ends.
+    const std::size_t more = with && places_ == 0 ? 2 : 0;
+    const std::size_t most = std::clamp<std::size_t>((std::size_t{1} << (23 + more)) / balls / work,
+                                                     256, std::size_t{1} << (18 + more));
     const float reach = brep::brick::reach_of(body);
     run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
     run_.put(nearest_, std::vector<Score>(n));
@@ -555,6 +636,7 @@ class Engine final : public BrickEngine {
     Poses there = poses;
     poses_.resize(most);
     said_.resize(most);
+    saved_.resize(with ? most : 1);
     open_.resize(kOpenRoom);
     const Board board{best_.data(),    counts_.data(), counts_.data() + n, counts_.data() + 2 * n,
                       nearest_.data(), open_.data(),   counts_.data() + 3 * n, kOpenRoom};
@@ -579,17 +661,32 @@ class Engine final : public BrickEngine {
           break;
         }
         const Again again = none_again(some);
-        const auto quick = with     ? score_poses<false, false, true>
-                           : alone_ ? score_poses<true, false, false>
-                                    : score_poses<false, false, false>;
-        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base, again, 0U, some, static_cast<unsigned>(first),
+        const Looks looks{saved_.data(), again_count_.data() + 1};
+        const auto quick = with && places_ == 0 ? score_poses<kDesigns, false>
+                           : with               ? score_poses<kSolidsAndDesigns, false>
+                           : alone_             ? score_poses<kAloneSolid, false>
+                                                : score_poses<kSolids, false>;
+        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
+                                             again, looks, 0U, some, static_cast<unsigned>(first),
                                              tolerance, board, said_.data());
         run_.check(cudaGetLastError());
-        const auto fine = with     ? score_poses<false, true, true>
-                          : alone_ ? score_poses<true, true, false>
-                                   : score_poses<false, true, false>;
-        in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
-          fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base, again, from, n_again,
+        if (with) {
+          const auto look = rims_ ? look_at_designs<prim::formula::kAll>
+                                  : look_at_designs<prim::formula::kEdges>;
+          in_pieces(looks.count, 1U << 16, [&](unsigned from, unsigned n_looks) {
+            look<<<(n_looks + 127U) / 128U, 128>>>(solids(), body_.data(), there, base, again,
+                                                   looks, from, n_looks,
+                                                   static_cast<unsigned>(first), tolerance, board,
+                                                   said_.data());
+          });
+        }
+        const auto fine = with && places_ == 0 ? score_poses<kDesigns, true>
+                          : with               ? score_poses<kSolidsAndDesigns, true>
+                          : alone_             ? score_poses<kAloneSolid, true>
+                                               : score_poses<kSolids, true>;
+        in_pieces(again.count, 1U << 14, [&](unsigned from, unsigned n_again) {
+          fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
+                                                 again, looks, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
                                                  said_.data());
         });
@@ -624,13 +721,13 @@ class Engine final : public BrickEngine {
   // An empty list with room for `most`.
   Again none_again(std::size_t most) {
     again_.resize(most);
-    run_.put(again_count_, std::vector<unsigned>{0U});
+    run_.put(again_count_, std::vector<unsigned>{0U, 0U});  // and for Looks
     return {again_.data(), again_count_.data()};
   }
   // Runs `go` over the list, in pieces that are short enough for Windows.
   template <class Go>
-  void in_pieces(const Again& again, unsigned piece, const Go& go) {
-    const unsigned n = run_.read(again.count);
+  void in_pieces(const unsigned* count, unsigned piece, const Go& go) {
+    const unsigned n = run_.read(count);
     for (unsigned from = 0; from < n && run_.ok(); from += piece) {
       go(from, std::min(piece, n - from));
       run_.check(cudaGetLastError());
@@ -677,8 +774,10 @@ class Engine final : public BrickEngine {
   OnCard::Array<brep::brick::Fine> fine_;
   OnCard::Array<unsigned> again_;
   OnCard::Array<unsigned> again_count_;
+  OnCard::Array<Saved> saved_;
   OnCard::Array<Placed> placed_;
   unsigned places_ = 0;
+  bool rims_ = false;  // there is a design whose edges are not all known
   bool alone_ = false;  // one solid, where it was read
   std::vector<std::shared_ptr<BrickEngine>> solids_;
   OnCard::Array<Vec3> points_;
@@ -693,6 +792,8 @@ class Engine final : public BrickEngine {
   OnCard::Array<unsigned> counts_;
   OnCard::Array<Open> open_;
   OnCard::Array<prim::formula::Step> steps_;
+  OnCard::Array<prim::formula::Edge> edges_;
+  OnCard::Array<prim::formula::Active> map_;
   OnCard::Array<Formula> designs_;
   OnCard::Array<prim::formula::Answer> said_design_;
   std::size_t design_count_ = 0;

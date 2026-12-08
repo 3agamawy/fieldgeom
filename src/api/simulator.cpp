@@ -48,7 +48,9 @@ Version make_version(const Simulation& ask, std::size_t row) {
     if (scene == nullptr) return out;
     out.program = scene->program;
   }
-  compile::make_formula(*out.program, out.formula, out.why);
+  if (compile::make_formula(*out.program, out.formula, out.why)) {
+    compile::make_edges(*out.program, out.formula);
+  }
   return out;
 }
 
