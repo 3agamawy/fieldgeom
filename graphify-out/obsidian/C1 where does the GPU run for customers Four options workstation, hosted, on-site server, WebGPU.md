@@ -20,7 +20,7 @@ tags:
 >
 > **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:246](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:246)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:273](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:273)
 <!-- context:end -->
 
 ## Connections

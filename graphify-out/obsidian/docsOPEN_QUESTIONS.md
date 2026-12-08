@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 338 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 365 lines
 
 Recent commits:
 
+- 2026-12-07 · `0f976e24` · Docs: what a fixture that may change asks of the engine (B14)
 - 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 - 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
 - 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
 - 2026-12-05 · `6660b26d` · docs: A8, what is not evaluated yet besides B-splines, measured on the public files
-- 2026-12-05 · `ddac65b8` · docs: the BenchCAD score waits for B-splines and CadQuery; A7 listed as waiting
-- and 10 earlier
+- and 11 earlier
 
 ### Full text
 
@@ -274,6 +274,33 @@ part" across both. Directions, none tried:
   brief rules out, has to be drawn first.
 - Keep two codes with two meanings: one for how a part is made, one for its shape.
 - Compare two parts through their fields within a tolerance, without a code.
+
+**B14. A fixture that the search may change. Nothing to decide yet. Raised by you on 2026-12-07 so
+that the engine allows for it.** A fixture normally stays as it is and is prepared once. But it may
+have to change when that gives a better toolpath (U28, and your word of 2026-12-07). The plan
+already fits: a setup names its fixture as a node of the field graph, like a part, and an operation
+names the faces it cuts (`ARCHITECTURE.md`, section 12.4). What the engine has to keep to, so that
+nothing is redone later:
+
+- Every solid is prepared on its own and placed separately: part, fixture, each clamp. That is so
+  for STEP solids since step 5, stage 3. Parts designed here have to go on the GPU the same way
+  (B12), so that a designed fixture and a STEP part run together.
+- A fixture that the engine makes will often be cut from the part's own shape, like soft jaws: a
+  block with the part taken out. So a design that holds a STEP solid should be possible on the GPU.
+  To be checked when B12 is planned: it may change its cost.
+- A rebuild after a small change adds the new cells and leaves the old ones alone. Then several
+  versions of a fixture or a part can be on the GPU at once and share what they have in common,
+  which a search over many versions needs. The stock that is cut away in Phase 2 changes in the same
+  way.
+- Later, and small: an arrangement of the solids for each simulation (`brick::Pose` has a field to
+  spare for it), and a safety distance for each solid in place of one tolerance for all.
+
+A first idea for the choice itself, not agreed: run the search with the fixture and with the part
+alone, which is the best that any fixture allows for room around the tool, and compare the two on
+the faces the setup cuts. A small gap: the fixture stays. A large one: change it, the cheapest
+change first, by what the user puts first. Whether a fixture holds the part (vibration, stability)
+cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
+user: judged by clearance alone, less fixture always looks better.
 
 ##### C. Product questions that do not block Phase 1
 
