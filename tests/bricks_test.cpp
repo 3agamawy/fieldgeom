@@ -320,6 +320,9 @@ struct Group {
     Vec3 turn;  // a rotation vector, in radians
   };
   std::vector<One> solids;
+  // Of the points, at most this share may be left to the reference. Without a limit a kernel
+  // that answered nothing would pass.
+  double most_left = 0.15;
 };
 fg::Frame3 frame(const Group::One& o) {
   fg::Frame3 f;
@@ -381,8 +384,11 @@ std::vector<Group> groups() {
       {"apart", {{"bracket.stp", {}, {}}, {"torus.stp", {3.0 * big, big, 0.0}, {0.3, 0.2, -0.5}}}},
       {"touching", {{"box.stp", {}, {}}, {"box.stp", {size.x, 0.0, 0.0}, {}}}},
       {"almost touching", {{"box.stp", {}, {}}, {"box.stp", {size.x + 1e-5, 0.0, 0.0}, {}}}},
-      {"the same twice", {{"box.stp", {}, {}}, {"box.stp", {}, {}}}},
+      {"the same twice", {{"box.stp", {}, {}}, {"box.stp", {}, {}}}, 0.6},
       {"crossing", {{"box.stp", {}, {}}, {"box.stp", 0.4 * size, {0.4, -0.7, 0.2}}}},
+      // wedge.stp is 8 x 20 x 4 mm and lies wholly in the material of the box, 4 mm from its
+      // nearest side. Every point near it is inside the box and near another solid.
+      {"one in another", {{"box.stp", {}, {}}, {"wedge.stp", {10.0, 5.0, 4.0}, {}}}, 0.5},
       {"many",
        {{"bracket.stp", {}, {}},
         {"cylinder_cut.stp", {0.3 * big, 0.0, 0.0}, {1.0, 0.0, 0.3}},
@@ -435,6 +441,8 @@ TEST(Bricks, SeveralSolidsAreAnsweredAsOne) {
     }
     EXPECT_EQ(wrong, 0U) << group.name;
     EXPECT_LE(worst_bound, 1.1e-3) << group.name;
+    EXPECT_LE(static_cast<double>(left), group.most_left * static_cast<double>(s.points.size()))
+        << group.name;
     std::cout << "[ measured ] " << group.name << ": " << s.points.size() << " points, "
               << 100.0 * static_cast<double>(left) / static_cast<double>(s.points.size())
               << "% left to the reference, largest bound " << worst_bound << " mm\n";
