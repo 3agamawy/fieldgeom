@@ -123,6 +123,6 @@ class Plates {
 - [[Plate]] - `contains` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 - [[kSame]] - `defines` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

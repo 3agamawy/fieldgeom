@@ -2,7 +2,7 @@
 source_file: "tests/boundary_test.cpp"
 type: "code"
 community: "Community 247"
-location: "L54"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:54)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:59)
 
 ```cpp
   void ask(const std::string& name, const Vec3& p, const fg::eval::Sample& truth) {
@@ -41,10 +41,9 @@ in [[boundary_test.cpp]] · [tests/boundary_test.cpp:54](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[dot-view()_1]] - `calls` [INFERRED]
 - [[Quick]] - `method` [EXTRACTED]
-- [[Sample_11]] - `references` [EXTRACTED]
+- [[Sample_12]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_247

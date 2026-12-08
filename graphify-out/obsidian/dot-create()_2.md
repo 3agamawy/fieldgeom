@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 124"
+community: "Community 308"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_308
 ---
 
 # .create()
@@ -22,7 +22,7 @@ tags:
                                               unsigned threads, std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:59):
+Defined at [src/api/gpu_evaluator.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:45):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile::Program> program,
@@ -91,9 +91,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[frame_of()_1]] - `calls` [EXTRACTED]
+- [[frame_of()_1]] - `calls` [INFERRED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_308

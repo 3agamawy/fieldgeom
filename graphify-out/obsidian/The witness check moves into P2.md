@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 16"
 location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_16
 ---
 
 # The witness check moves into P2
@@ -31,4 +31,4 @@ Open in VS Code: [docs/specs/P2.md:34](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[P2 foundation Interval, primitives, graph, compile, the CPU evaluator with the witness check, probe and closest point]] - `references` [EXTRACTED]
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

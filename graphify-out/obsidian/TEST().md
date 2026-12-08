@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 107"
-location: "L65"
+community: "Community 128"
+location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_128
 ---
 
 # TEST()
@@ -14,43 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:467](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:467)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
-- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
-- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
-- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
-- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
-- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
-- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
-- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
-- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
-- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
+- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:432)
+- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:467): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
+- [`Reader.ABSplineSurfaceKeepsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:538)
+- [`Reader.ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:593)
+- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:610): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
+- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:645)
+- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:668)
 <!-- context:end -->
 
 ## Connections
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
-- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
-- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
-- [[Eval]] - `references` [EXTRACTED]
-- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
-- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
-- [[TheBlockWithAHole]] - `references` [EXTRACTED]
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
-- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[block_with_hole()_1]] - `calls` [EXTRACTED]
-- [[build()_1]] - `calls` [EXTRACTED]
-- [[changes_sign_near()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_scene()]] - `calls` [INFERRED]
-- [[surface_cloud()]] - `calls` [INFERRED]
+- [[ABSplineSurfaceKeepsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
+- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
+- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
+- [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [INFERRED]
+- [[Reader_2]] - `references` [EXTRACTED]
+- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
+- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
+- [[expect_accounting()]] - `calls` [EXTRACTED]
+- [[import()]] - `calls` [EXTRACTED]
+- [[near_5]] - `calls` [INFERRED]
+- [[read_file()]] - `calls` [EXTRACTED]
+- [[reader_test.cpp]] - `contains` [EXTRACTED]
+- [[spline_surface()]] - `calls` [EXTRACTED]
+- [[with_spline_surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_128

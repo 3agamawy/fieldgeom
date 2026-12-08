@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L534"
+location: "L627"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:534](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:534)
+in [[table.cpp]] · [src/boundary/table.cpp:627](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:627)
 
 ```cpp
     Vec3 probe;

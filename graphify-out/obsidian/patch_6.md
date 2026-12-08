@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 272"
-location: "L33"
+community: "Community 294"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_294
 ---
 
 # patch
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:33)
+in [[query.h]] · [include/fieldgeom/query/query.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:34)
 
 ```cpp
-  std::uint16_t patch = 0;
+  double distance = 0.0;     // from p to the surface, mm, never negative
+  double error_bound = 0.0;  // of the distance, with the meaning the status gives it
+  eval::PatchId patch;       // the surface the point lies on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ApiVersion]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_294

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 36
 ---
 
 # Community 39
 
-**Members:** 42 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,12 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Batch]] - code - include/fieldgeom/brep/brick_tree.h
-- [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
-- [[cell_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_9]] - code - include/fieldgeom/brep/brick_tree.h
-- [[error_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[exact_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_21]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cell_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[exact_7]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_23]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item]] - code - include/fieldgeom/brep/brick_tree.h
@@ -41,21 +38,18 @@ Where its members come from:
 - [[part_10]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
-- [[parts_4]] - code - include/fieldgeom/brep/brick_tree.h
-- [[place_8]] - code - include/fieldgeom/brep/brick_tree.h
+- [[parts_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[rim_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg_of]] - code - include/fieldgeom/brep/brick_tree.h
-- [[side_7]] - code - include/fieldgeom/brep/brick_tree.h
-- [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[stay]] - code - include/fieldgeom/brep/brick_tree.h
 - [[use_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[use0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,12 +60,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 66]]
 - 3 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 306]]
+- 1 edge to [[_COMMUNITY_Community 282]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[Batch]] - degree 61, connects to 6 communities
-- [[Fate]] - degree 8, connects to 2 communities
+- [[Batch]] - degree 61, connects to 7 communities

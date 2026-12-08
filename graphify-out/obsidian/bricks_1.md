@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 162"
-location: "L329"
+community: "Community 137"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_137
 ---
 
 # bricks
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:329)
+in [[simulator.h]] · [src/api/simulator.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:33)
 
 ```cpp
-  bool show_gaps = false;  // also print the points that are right only within the file's gaps
-  fg::brep::BrickOptions bricks;
+    std::shared_ptr<const brep::Bricks> bricks;            // on the processor,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[Solid_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_137

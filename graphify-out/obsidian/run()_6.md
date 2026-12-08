@@ -89,6 +89,6 @@ def run(folder):
 - [[parts_of()]] - `calls` [EXTRACTED]
 - [[race.py]] - `contains` [EXTRACTED]
 - [[struct]] - `calls` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[walk()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

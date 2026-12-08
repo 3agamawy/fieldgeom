@@ -27,8 +27,6 @@ FG_HD float larger(float a, float b) { return a < b ? b : a; }
 - [[evaluate()_3]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[lookup()]] - `calls` [INFERRED]
-- [[reach_of()]] - `calls` [INFERRED]
-- [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

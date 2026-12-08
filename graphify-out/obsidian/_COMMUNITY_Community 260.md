@@ -19,8 +19,8 @@ Where its members come from:
 - [[gx_2]] - code - include/fieldgeom/prim/formula.h
 - [[gy_2]] - code - include/fieldgeom/prim/formula.h
 - [[gz_2]] - code - include/fieldgeom/prim/formula.h
-- [[hi_7]] - code - include/fieldgeom/prim/formula.h
-- [[lo_8]] - code - include/fieldgeom/prim/formula.h
+- [[hi_8]] - code - include/fieldgeom/prim/formula.h
+- [[lo_9]] - code - include/fieldgeom/prim/formula.h
 - [[state_6]] - code - include/fieldgeom/prim/formula.h
 - [[step_2]] - code - include/fieldgeom/prim/formula.h
 

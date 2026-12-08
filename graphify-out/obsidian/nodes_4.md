@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 91"
-location: "L103"
+community: "Community 170"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_170
 ---
 
 # nodes
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:103)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:121)
 
 ```cpp
-  // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
-  // by one. nodes[0] is the root, and `order` holds positions in `trim`.
-  std::vector<Node> nodes;
+  const std::uint32_t* nodes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_170

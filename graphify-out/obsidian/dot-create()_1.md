@@ -59,10 +59,10 @@ std::shared_ptr<FormulaEvaluator> FormulaEvaluator::create(std::shared_ptr<const
 - [[DesignBricks]] - `references` [EXTRACTED]
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
+- [[Scene_17]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
-- [[since()_2]] - `calls` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[since()_3]] - `calls` [EXTRACTED]
+- [[string_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_259

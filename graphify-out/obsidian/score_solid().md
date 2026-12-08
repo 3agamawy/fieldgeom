@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L94"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:94)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:128)
 
 ```cpp
 // Puts what the pose says about one solid into `o`. kFine: with the second look of brick_fine.h.
@@ -97,17 +97,15 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
-- [[Placed_4]] - `references` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[larger()]] - `calls` [INFERRED]
+- [[larger]] - `calls` [INFERRED]
 - [[may_look_again()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
-- [[side_of()]] - `calls` [INFERRED]
-- [[size_2]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

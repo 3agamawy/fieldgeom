@@ -58,7 +58,7 @@ struct BSplineCurve {
 - [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
 - [[vector_39]] - `references` [EXTRACTED]

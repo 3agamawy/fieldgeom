@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 96"
+community: "Community 97"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_97
 ---
 
 # JsonValue
@@ -53,21 +53,29 @@ struct JsonValue {
 - [[dot-small()]] - `references` [EXTRACTED]
 - [[dot-value()_1]] - `references` [EXTRACTED]
 - [[JsonValueget()]] - `method` [EXTRACTED]
+- [[TEST()_3]] - `references` [INFERRED]
 - [[Type]] - `defines` [EXTRACTED]
+- [[add_motion()]] - `references` [EXTRACTED]
 - [[count_12]] - `defines` [EXTRACTED]
 - [[flag_1]] - `defines` [EXTRACTED]
 - [[is_count]] - `defines` [EXTRACTED]
 - [[items]] - `defines` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
 - [[line_8]] - `defines` [EXTRACTED]
+- [[list()]] - `references` [EXTRACTED]
 - [[members]] - `defines` [EXTRACTED]
 - [[number_4]] - `defines` [EXTRACTED]
+- [[number()_6]] - `references` [EXTRACTED]
+- [[number_or()]] - `references` [EXTRACTED]
+- [[numbers()]] - `references` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
-- [[text_3]] - `defines` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
-- [[vector_97]] - `references` [EXTRACTED]
+- [[place_of()]] - `references` [EXTRACTED]
+- [[simulate()_1]] - `references` [INFERRED]
+- [[string_96]] - `references` [EXTRACTED]
+- [[text_4]] - `defines` [EXTRACTED]
+- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
+- [[vector_102]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_97

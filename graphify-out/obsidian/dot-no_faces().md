@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 44"
-location: "L92"
+community: "Community 58"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_58
 ---
 
 # .no_faces()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Scene::no_faces` · in [[scene.h]] · [include/fieldgeom/api/scene.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:92)
+`fg::api::Scene::no_faces` · in [[scene.h]] · [include/fieldgeom/api/scene.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:107)
 
 ```cpp
   // scene.no_faces, once the faces were needed and could not be worked out.
@@ -23,6 +23,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[How a design is answered]] - `references` [INFERRED]
 - [[Scene]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 222
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[Edge_1]] - code - src/boundary/table.cpp
 - [[Use]] - code - src/boundary/table.cpp
+- [[array_8]] - code
 - [[c0]] - code - src/boundary/table.cpp
 - [[c1_1]] - code - src/boundary/table.cpp
 - [[carrier_3]] - code - src/boundary/table.cpp
@@ -23,8 +24,8 @@ Where its members come from:
 - [[forward_1]] - code - src/boundary/table.cpp
 - [[out_4]] - code - src/boundary/table.cpp
 - [[probe_2]] - code - src/boundary/table.cpp
-- [[t0_4]] - code - src/boundary/table.cpp
-- [[t1_4]] - code - src/boundary/table.cpp
+- [[t0_3]] - code - src/boundary/table.cpp
+- [[t1_3]] - code - src/boundary/table.cpp
 - [[use_4]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -36,10 +37,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[Edge_1]] - degree 11, connects to 3 communities
 - [[Use]] - degree 9, connects to 3 communities
+- [[Edge_1]] - degree 11, connects to 2 communities

@@ -22,5 +22,7 @@ tags:
 - [[bricks_score.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
+- [[simulator.cpp]] - `imports` [EXTRACTED]
+- [[table.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_26

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L77"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::PoseScore` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:77)
+`fg::brep::PoseScore` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:111)
 
 ```cpp
 // What one pose says.

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/step/part21.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 149"
-location: "L68"
+community: "Community 14"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_14
 ---
 
 # id
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:68)
+in [[history.h]] · [include/fieldgeom/graph/history.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:26)
 
 ```cpp
-  std::uint64_t id = 0;
+struct SetParam {  // "graph.set_param"
+  ParamId id;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Instance]] - `defines` [EXTRACTED]
+- [[SetParam]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_14

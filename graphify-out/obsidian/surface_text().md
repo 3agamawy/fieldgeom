@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 78"
+community: "Community 240"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_240
 ---
 
 # surface_text()
@@ -45,14 +45,14 @@ std::string surface_text(const Model& m, const Face& f) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_28]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
+- [[Face_16]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[mm()]] - `calls` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_240

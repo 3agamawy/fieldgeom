@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 196
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()]] - code - tools/express_attrs.py
-- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
-- [[Entity]] - code - tools/express_attrs.py
-- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[cmd_check()]] - code - tools/express_attrs.py
-- [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()]] - code - tools/express_attrs.py
-- [[express_attrs.py]] - code - tools/express_attrs.py
-- [[full_order()]] - code - tools/express_attrs.py
-- [[main()_3]] - code - tools/express_attrs.py
-- [[parse_schema()]] - code - tools/express_attrs.py
-- [[re]] - concept
-- [[strip_comments()]] - code - tools/express_attrs.py
-- [[table_full()]] - code - tools/express_attrs.py
+- [[dot-Builder()]] - code - src/boundary/table.cpp
+- [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
+- [[FaceSet_8]] - code
+- [[Impl_1]] - code
+- [[Impl_2]] - code
+- [[Memory]] - code - include/fieldgeom/boundary/table.h
+- [[Memory_4]] - code
+- [[Table]] - code - include/fieldgeom/boundary/table.h
+- [[build()]] - code - src/boundary/table.cpp
+- [[model_8]] - code - include/fieldgeom/boundary/table.h
+- [[points_around()]] - code - tests/boundary_test.cpp
+- [[program_5]] - code - include/fieldgeom/boundary/table.h
+- [[seconds]] - code - include/fieldgeom/boundary/table.h
+- [[shared_ptr_16]] - code
+- [[solid_6]] - code - include/fieldgeom/boundary/table.h
+- [[string_29]] - code
+- [[unique_ptr_8]] - code
+- [[vector_34]] - code
+- [[why_4]] - code - include/fieldgeom/boundary/table.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[express_attrs.py]] - degree 14, connects to 3 communities
+- [[Table]] - degree 18, connects to 5 communities
+- [[points_around()]] - degree 7, connects to 5 communities
+- [[build()]] - degree 6, connects to 2 communities
+- [[dot-Builder()]] - degree 4, connects to 2 communities
+- [[Memory]] - degree 4, connects to 1 community

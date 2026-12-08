@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 88 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 94 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
-- and 17 earlier
+- and 18 earlier
 
-> [!abstract]- Full source (88 lines)
+> [!abstract]- Full source (94 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -97,9 +97,11 @@ Recent commits:
 >   src/api/formula_evaluator.cpp
 >   src/api/gpu_evaluator.cpp
 >   src/api/scene.cpp
+>   src/api/simulator.cpp
 >   src/api/engine.cpp)
 > add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 > target_include_directories(fieldgeom PUBLIC include)
+> set_target_properties(fieldgeom PROPERTIES POSITION_INDEPENDENT_CODE ON) # for python/
 > target_compile_definitions(
 >   fieldgeom
 >   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
@@ -118,6 +120,10 @@ Recent commits:
 > endif()
 > if(FG_BUILD_TESTS)
 >   add_subdirectory(tests)
+> endif()
+> option(FG_BUILD_PYTHON "Build the Python module" ON)
+> if(FG_BUILD_PYTHON)
+>   add_subdirectory(python)
 > endif()
 > ```
 <!-- context:end -->

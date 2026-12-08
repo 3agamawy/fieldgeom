@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 56
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - code
 - [[ADesignGivesTheDistancesOfItsStepVersion]] - code
 - [[ADesignWithoutATableSaysWhy]] - code
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - code
 - [[APocketDrawnInPiecesBecomesOneShape]] - code
 - [[ATableOfARandomDesignIsRight]] - code
 - [[Boundary_1]] - code
 - [[EdgesWithoutAClosedFormAreFitted]] - code
 - [[EveryDesignAgreesWithItsFormula]] - code
 - [[ManyDesignsAreScoredByTheirFormulas]] - code
-- [[TEST()_18]] - code - tests/boundary_test.cpp
-- [[design()]] - code - tests/boundary_test.cpp
-- [[half_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[shared_ptr_27]] - code
-- [[string_70]] - code
+- [[TEST()_21]] - code - tests/boundary_test.cpp
+- [[rest]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 214]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 274]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[TEST()_18]] - degree 15, connects to 5 communities
-- [[design()]] - degree 5, connects to 2 communities
-- [[string_70]] - degree 3, connects to 2 communities
-- [[half_2]] - degree 2, connects to 1 community
+- [[TEST()_21]] - degree 19, connects to 8 communities
+- [[rest]] - degree 2, connects to 1 community

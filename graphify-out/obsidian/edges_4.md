@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 60"
+community: "Community 21"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_21
 ---
 
 # edges
@@ -24,4 +24,4 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:174](vscode://file/C:/User
 ## Connections
 - [[Model]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_21

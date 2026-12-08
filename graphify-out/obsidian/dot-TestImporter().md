@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 235"
-location: "L52"
+community: "Diagnostic Severity"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Diagnostic_Severity
 ---
 
 # .TestImporter()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:52)
+in [[api_test.cpp]] · [tests/api_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:55)
 
 ```cpp
   explicit TestImporter(std::shared_ptr<Seen> seen) : seen_(std::move(seen)) {}
@@ -24,6 +24,6 @@ in [[api_test.cpp]] · [tests/api_test.cpp:52](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Seen_1]] - `references` [EXTRACTED]
 - [[TestImporter]] - `method` [EXTRACTED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

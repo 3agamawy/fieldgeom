@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 120"
-location: "L137"
+community: "Community 132"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_132
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:137)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:210](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:210)
 
-```cpp
-  int count;
+```text
+  unsigned* count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Anchors]] - `defines` [EXTRACTED]
+- [[Again]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_132

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 104"
-location: "L277"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,28 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:277)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:278](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:278)
 
 ```text
 // kDesigns: there are designs. Without them all their code falls away.
 template <bool kAlone, bool kAgain, bool kDesigns>
 __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
-                            const Pose* poses, Again again, unsigned from, unsigned n,
-                            unsigned first, float tolerance, Board board, Score* said) {
+                            Poses poses, unsigned base, Again again, unsigned from,
+                            unsigned n, unsigned first, float tolerance, Board board, Score* said) {
   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
   if (k >= n) {
     return;
   }
   const unsigned i = kAgain ? again.list[from + k] : k;
-  const unsigned run = poses[i].run;
+  const Pose pose = poses[base + i];
+  const unsigned run = pose.run;
   brep::brick::PoseScore o;
   if constexpr (kAlone) {
     const Placed one = only(solids);
-    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, poses[i]);
+    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose);
   } else {
     o = brep::brick::score_pose<kAgain>(solids.list, solids.count,
                                         kDesigns ? solids.designs : nullptr, body, balls, reach,
-                                        poses[i]);
+                                        pose);
   }
   if (!kAgain && is_open(o)) {
     again.add(i);
@@ -70,7 +71,7 @@ __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, flo
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
-- [[Pose]] - `references` [EXTRACTED]
+- [[Poses_1]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 159"
-location: "L108"
+community: "Community 304"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_304
 ---
 
 # evaluator
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:108)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:90)
 
 ```cpp
-  std::shared_ptr<eval::Evaluator> evaluator;
+    std::shared_ptr<CardEvaluator> evaluator;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Chosen]] - `defines` [EXTRACTED]
+- [[Kept_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_304

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 34"
-location: "L122"
+community: "Community 207"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_207
 ---
 
 # box
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:122)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:100)
 
 ```cpp
-  Box3 box;
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+  Box3 box;   // contains the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_207

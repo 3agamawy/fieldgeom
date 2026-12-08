@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 252"
-location: "L42"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:42)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:43)
 
 ```cpp
 std::size_t count(std::string_view text, std::string_view what) {
@@ -29,10 +29,10 @@ std::size_t count(std::string_view text, std::string_view what) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_5]] - `calls` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [INFERRED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_21]] - `references` [EXTRACTED]
-- [[string_view_20]] - `references` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

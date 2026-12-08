@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 187"
+community: "Community 24"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_24
 ---
 
 # frame_of()
@@ -29,8 +29,8 @@ Frame3 frame_of(const Graph& g, const Node& n) {
 - [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Node_6]] - `references` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
+- [[Node_7]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_24

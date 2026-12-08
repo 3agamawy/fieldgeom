@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 109"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_109
 ---
 
 # engine.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 480 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 518 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
@@ -26,7 +27,7 @@ Recent commits:
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
 - 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
-> [!abstract]- Full source (480 lines)
+> [!abstract]- Full source (518 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -43,6 +44,7 @@ Recent commits:
 > #include "fieldgeom/graph/shape.h"
 > #include "fieldgeom/step/reader.h"
 > #include "gpu_evaluator.h"
+> #include "simulator.h"
 >
 > namespace fg::api {
 >
@@ -107,10 +109,12 @@ Recent commits:
 >     if (open.empty() || !known()) return;
 >     std::vector<eval::Sample> answers(open.size());
 >     faces_->eval(at, options, answers);
->     for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = answers[k];
+>     for (std::size_t k = 0; k < open.size(); ++k) {
+>       if (answers[k].status == eval::Status::Certified) out[open[k]] = answers[k];
+>     }
 >   }
 >   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
->     (boxes_ && known() ? faces_ : formula_)->range(boxes, out);
+>     (boxes_ && design_->whole() && known() ? faces_ : formula_)->range(boxes, out);
 >   }
 >
 >  private:
@@ -165,7 +169,9 @@ Recent commits:
 > }  // namespace
 >
 > Engine::Engine(const EngineConfig& config)
->     : config_(config), keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr) {}
+>     : config_(config),
+>       keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr),
+>       simulator_(std::make_shared<Simulator>(config.gpu)) {}
 >
 > // What every job has: its progress, its cancel flag, its failure and its thread.
 > struct Job::Core : JobContext {
@@ -344,7 +350,7 @@ Recent commits:
 >     if (scene->faces == nullptr || simple(*scene->program)) {
 >       draw(Way::Formula, *scene->program);
 >       const bool good = surface.suspect == 0 && surface.open == 0 && !surface.triangles.empty();
->       if (cancelled() || good || scene->exact() == nullptr) return end();
+>       if (cancelled() || good || scene->field() == scene->program) return end();
 >     }
 >     draw(Way::Faces, *scene->field());
 >     return end();
@@ -377,6 +383,29 @@ Recent commits:
 >   return static_cast<const Impl&>(*core_).surface;
 > }
 > const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
+>
+> // ----------------------------------------------------------------------------- simulate
+> struct SimulateJob::Impl final : Job::Core {
+>   Simulation simulation;
+>   SimulationResult result;
+>   unsigned threads = 1;
+>   std::shared_ptr<Simulator> simulator;
+>
+>   JobState run() {
+>     SimulationResult out;
+>     if (!simulator->run(simulation, threads, *this, out, failure)) {
+>       return failure.empty() ? JobState::Cancelled : JobState::Failed;
+>     }
+>     result = std::move(out);
+>     return JobState::Succeeded;
+>   }
+> };
+>
+> SimulateJob::SimulateJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+>
+> const SimulationResult& SimulateJob::result() const {
+>   return static_cast<const Impl&>(*core_).result;
+> }
 >
 > // ---------------------------------------------------------------------------- importers
 > void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
@@ -442,7 +471,7 @@ Recent commits:
 >   LoadJob::Impl* job = impl.get();
 >   job->source = std::move(source);
 >   const ImporterRegistry* importers = &importers_;
->   job->start("load", [job, importers, options] {
+>   job->start("load", [job, importers, options, threads = std::max(1U, config_.threads)] {
 >     // A shape file is the engine's own format, not an import: it is read here.
 >     if (io::ByteSource* from = job->source.get(); from != nullptr) {
 >       char head[64] = {};
@@ -450,7 +479,7 @@ Recent commits:
 >       if (graph::looks_like_shape(std::string_view(head, n))) {
 >         std::string text(static_cast<std::size_t>(from->size()), '\0');
 >         text.resize(from->read_at(0, text));
->         std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job);
+>         std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job, threads);
 >         if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
 >         job->scene = std::move(scene);
 >         return JobState::Succeeded;
@@ -507,6 +536,16 @@ Recent commits:
 >   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
 > }
 >
+> std::unique_ptr<SimulateJob> Engine::simulate(Simulation simulation) {
+>   auto impl = std::make_unique<SimulateJob::Impl>();
+>   SimulateJob::Impl* job = impl.get();
+>   job->simulation = std::move(simulation);
+>   job->threads = std::max(1U, config_.threads);
+>   job->simulator = simulator_;
+>   job->start("simulation", [job] { return job->run(); });
+>   return std::unique_ptr<SimulateJob>(new SimulateJob(std::move(impl)));
+> }
+>
 > }  // namespace fg::api
 > ```
 <!-- context:end -->
@@ -521,11 +560,13 @@ Recent commits:
 - [[Engineimport_file()]] - `contains` [EXTRACTED]
 - [[Engineload()]] - `contains` [EXTRACTED]
 - [[Engineload_file()]] - `contains` [EXTRACTED]
+- [[Enginesimulate()]] - `contains` [EXTRACTED]
 - [[Enginesurface()]] - `contains` [EXTRACTED]
 - [[EvalJobEvalJob()]] - `contains` [EXTRACTED]
 - [[EvalJobImpl]] - `contains` [EXTRACTED]
 - [[EvalJobgpu()]] - `contains` [EXTRACTED]
 - [[EvalJobsamples()]] - `contains` [EXTRACTED]
+- [[Formula_10]] - `imports` [EXTRACTED]
 - [[ImportJobImpl]] - `contains` [EXTRACTED]
 - [[ImportJobImportJob()]] - `contains` [EXTRACTED]
 - [[ImportJobresult()]] - `contains` [EXTRACTED]
@@ -543,6 +584,9 @@ Recent commits:
 - [[LoadJobscene()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Share]] - `contains` [EXTRACTED]
+- [[SimulateJobImpl]] - `contains` [EXTRACTED]
+- [[SimulateJobSimulateJob()]] - `contains` [EXTRACTED]
+- [[SimulateJobresult()]] - `contains` [EXTRACTED]
 - [[SurfaceJobImpl]] - `contains` [EXTRACTED]
 - [[SurfaceJobSurfaceJob()]] - `contains` [EXTRACTED]
 - [[SurfaceJobgpu()]] - `contains` [EXTRACTED]
@@ -550,16 +594,16 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
-- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[mutex_9]] - `imports` [EXTRACTED]
+- [[mutex_12]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
+- [[simulator.h]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
-- [[to_string()_2]] - `contains` [EXTRACTED]
+- [[to_string()_4]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_109

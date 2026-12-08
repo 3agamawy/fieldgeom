@@ -39,15 +39,15 @@ struct ShortArc {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[axis_1]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_8]] - `defines` [EXTRACTED]
+- [[box_11]] - `defines` [EXTRACTED]
 - [[centre]] - `defines` [EXTRACTED]
 - [[from_1]] - `defines` [EXTRACTED]
 - [[off_2]] - `defines` [EXTRACTED]
 - [[on_stand_in()]] - `references` [EXTRACTED]
-- [[radius_2]] - `defines` [EXTRACTED]
+- [[radius_3]] - `defines` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
 - [[to_1]] - `defines` [EXTRACTED]
 - [[to_stand_in()]] - `references` [EXTRACTED]
-- [[turn_1]] - `defines` [EXTRACTED]
+- [[turn_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 54"
-location: "L166"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core::start` · in [[engine.cpp]] · [src/api/engine.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:166)
+`fg::api::Job::Core::start` · in [[engine.cpp]] · [src/api/engine.cpp:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:171)
 
 ```cpp
   // Runs `work` on the job's own thread. It says how the job ended, and what it throws fails

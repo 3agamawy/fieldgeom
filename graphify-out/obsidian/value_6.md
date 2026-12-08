@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 236"
-location: "L106"
+community: "Community 20"
+location: "L132"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_236
+  - graphify/INFERRED
+  - community/Community_20
 ---
 
 # value
@@ -14,16 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:106)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:132)
 
 ```cpp
-  // Certified: the signed distance. Else: no surface is nearer than this, on either side, and g is
-  // the way off the nearest thing.
-  float value = 0.0F;
+  double value = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[dot-faces()]] - `calls` [INFERRED]
+- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
+- [[dot-in_piece()]] - `calls` [INFERRED]
+- [[dot-keep()_1]] - `calls` [INFERRED]
+- [[dot-on_face()]] - `calls` [INFERRED]
+- [[dot-stretch()]] - `calls` [INFERRED]
+- [[NewSize]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/INFERRED #community/Community_20

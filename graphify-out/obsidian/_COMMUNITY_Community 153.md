@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 19
 ---
 
 # Community 153
 
-**Members:** 8 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,11 +17,22 @@ Where its members come from:
 - [[dot-add()_2]] - code - bench/harness.h
 - [[dot-metric()]] - code - bench/harness.h
 - [[dot-no_accuracy()]] - code - bench/harness.h
+- [[BuildInfo]] - code - bench/harness.h
 - [[Context_3]] - code
-- [[function_1]] - code
+- [[append_key()]] - code - bench/harness.cpp
+- [[append_number()]] - code - bench/harness.cpp
+- [[append_string()]] - code - bench/harness.cpp
+- [[build_type]] - code - bench/harness.h
+- [[compiler]] - code - bench/harness.h
+- [[function]] - code
+- [[int64_t_2]] - code
+- [[library_version]] - code - bench/harness.h
 - [[main()]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
-- [[string_view_11]] - code
+- [[string_13]] - code
+- [[string_view_8]] - code
+- [[to_json()_1]] - code - bench/harness.cpp
+- [[vector_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 186]]
-- 3 edges to [[_COMMUNITY_Community 258]]
-- 2 edges to [[_COMMUNITY_Community 251]]
+- 7 edges to [[_COMMUNITY_Community 186]]
+- 4 edges to [[_COMMUNITY_Community 251]]
+- 4 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 238]]
 - 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[dot-add()_2]] - degree 5, connects to 3 communities
+- [[to_json()_1]] - degree 12, connects to 4 communities
+- [[BuildInfo]] - degree 6, connects to 2 communities
 - [[probe_model()]] - degree 6, connects to 2 communities
+- [[dot-add()_2]] - degree 5, connects to 2 communities
 - [[dot-metric()]] - degree 4, connects to 2 communities
-- [[dot-no_accuracy()]] - degree 4, connects to 2 communities
-- [[string_view_11]] - degree 4, connects to 1 community

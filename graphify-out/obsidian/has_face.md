@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 254"
-location: "L121"
+community: "Community 248"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_248
 ---
 
 # has_face
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:121](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:121)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:146](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:146)
 
 ```cpp
   std::uint32_t solid = 0;  // index into the part's Model::solids
@@ -26,4 +26,4 @@ in [[scene.h]] · [include/fieldgeom/api/scene.h:121](vscode://file/C:/Users/3ag
 ## Connections
 - [[PatchInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_248

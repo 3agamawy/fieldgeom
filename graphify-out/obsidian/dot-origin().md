@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L713"
+location: "L806"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:713](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:713)
+in [[table.cpp]] · [src/boundary/table.cpp:806](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:806)
 
 ```cpp
   // The piece that a face comes from: the first one with a face there, as a tie in the formula

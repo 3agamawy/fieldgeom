@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 39"
-location: "L159"
+community: "Community 283"
+location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_283
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:159)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:442](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:442)
 
 ```cpp
-  const u32* face;
+  std::uint32_t face;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Near_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_283

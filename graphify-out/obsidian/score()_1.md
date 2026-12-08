@@ -18,9 +18,9 @@ in [[score.cpp]] · [src/gpu/score.cpp:14](vscode://file/C:/Users/3agamawy/field
 
 ```cpp
 bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
-           std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
+           std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
            float tolerance, std::vector<Score>& runs, unsigned threads, ScoreReport& report,
-           std::string& why) {
+           std::string& why, const brep::brick::Go& go) {
   using Clock = std::chrono::steady_clock;
   const auto since = [](Clock::time_point from) {
     return std::chrono::duration<double>(Clock::now() - from).count();
@@ -37,7 +37,14 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
   }
   constexpr std::size_t kShare = std::size_t{1} << 18;
   std::atomic<std::size_t> next{0};
+  std::atomic<bool> stopped{false};
   const TakePoses take = [&](std::size_t& first, std::size_t& count) {
+    if (go && !go(std::min(1.0, static_cast<double>(next) / static_cast<double>(poses.size())))) {
+      stopped = true;
+    }
+    if (stopped) {
+      return false;
+    }
     first = next.fetch_add(kShare);
     count = first < poses.size() ? std::min(kShare, poses.size() - first) : 0;
     return count != 0;
@@ -62,6 +69,10 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
   for (std::thread& t : pool) {
     t.join();
   }
+  if (stopped) {
+    why.clear();
+    return false;
+  }
   std::fill(runs.begin(), runs.end(), Score{});
   std::vector<Open> open;
   for (const Part& part : parts) {
@@ -85,15 +96,16 @@ bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> s
 <!-- context:end -->
 
 ## Connections
+- [[dot-merge()]] - `calls` [INFERRED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `references` [EXTRACTED]
-- [[Pose]] - `references` [EXTRACTED]
+- [[Go]] - `references` [EXTRACTED]
+- [[Poses_4]] - `references` [EXTRACTED]
 - [[ScoreReport]] - `references` [EXTRACTED]
 - [[Stand]] - `references` [EXTRACTED]
-- [[merge()]] - `calls` [INFERRED]
 - [[score.cpp]] - `contains` [EXTRACTED]
-- [[span_21]] - `references` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

@@ -56,9 +56,9 @@ inline FacePoint surface_point(const brep::Surface& s, double u, double v) {
 
 ## Connections
 - [[FacePoint]] - `references` [EXTRACTED]
-- [[Surface_9]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [INFERRED]
-- [[TEST()_26]] - `calls` [INFERRED]
+- [[Surface_7]] - `references` [EXTRACTED]
+- [[TEST()_16]] - `calls` [INFERRED]
+- [[TEST()_28]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 64"
+community: "Community 171"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_171
 ---
 
 # pathlib
@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[__init__.py]] - `imports_from` [EXTRACTED]
 - [[extract_ref_text.py]] - `imports` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
+- [[test_fieldgeom.py]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_64
+#graphify/concept #graphify/EXTRACTED #community/Community_171

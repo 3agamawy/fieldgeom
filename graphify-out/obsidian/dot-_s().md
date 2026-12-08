@@ -29,6 +29,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:291](vscode://file/C:
 - [[dot-plane()]] - `calls` [EXTRACTED]
 - [[dot-sphere()]] - `calls` [EXTRACTED]
 - [[dot-torus()]] - `calls` [EXTRACTED]
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

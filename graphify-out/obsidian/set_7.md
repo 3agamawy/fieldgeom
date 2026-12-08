@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 186"
+source_file: "tests/curve_edges_test.cpp"
+type: "code"
+community: "Community 34"
+location: "L117"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_34
 ---
 
 # set
@@ -13,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::set` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:117)
+
+```cpp
+  std::shared_ptr<const FaceSet> set;
+```
 <!-- context:end -->
 
 ## Connections
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[feature.cpp]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Community_34

@@ -15,14 +15,14 @@ Where its members come from:
 
 ## Members
 - [[ReaderFuzz]] - code
-- [[TEST()_11]] - code - tests/reader_fuzz_test.cpp
+- [[TEST()_9]] - code - tests/reader_fuzz_test.cpp
 - [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
 - [[below()]] - code - tests/reader_fuzz_test.cpp
 - [[corrupt()]] - code - tests/reader_fuzz_test.cpp
 - [[mt19937_64_5]] - code
-- [[read_file()_4]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_18]] - code
-- [[string_42]] - code
+- [[read_file()_3]] - code - tests/reader_fuzz_test.cpp
+- [[size_t_20]] - code
+- [[string_41]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,10 +33,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[TEST()_11]] - degree 6, connects to 2 communities
+- [[TEST()_9]] - degree 6, connects to 2 communities
 - [[corrupt()]] - degree 5, connects to 1 community
 - [[below()]] - degree 4, connects to 1 community
-- [[read_file()_4]] - degree 3, connects to 1 community
+- [[read_file()_3]] - degree 3, connects to 1 community

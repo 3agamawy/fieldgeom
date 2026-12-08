@@ -34,6 +34,6 @@ void Reader::adopt(std::uint32_t component, std::uint32_t g) {
 - [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

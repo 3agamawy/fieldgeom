@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 142"
-location: "L66"
+community: "Community 148"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_148
 ---
 
 # threads_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:66)
+in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:45)
 
 ```cpp
-  unsigned threads_;
+  unsigned threads_ = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignBricks]] - `defines` [EXTRACTED]
+- [[FormulaEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_148

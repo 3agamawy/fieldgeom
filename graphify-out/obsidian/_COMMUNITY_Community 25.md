@@ -1,11 +1,11 @@
 ---
 type: community
-members: 60
+members: 62
 ---
 
 # Community 25
 
-**Members:** 60 nodes
+**Members:** 62 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -37,8 +37,9 @@ Where its members come from:
 - [[dot-source()]] - code - include/fieldgeom/compile/formula.h
 - [[dot-turned()]] - code - src/compile/formula.cpp
 - [[dot-use()_3]] - code - src/compile/formula.cpp
+- [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
 - [[Formula]] - code - include/fieldgeom/compile/formula.h
-- [[Formula_8]] - code
+- [[Formula_9]] - code
 - [[From]] - code - include/fieldgeom/compile/formula.h
 - [[Group_1]] - code - src/compile/formula.cpp
 - [[Maker]] - code - src/compile/formula.cpp
@@ -46,34 +47,35 @@ Where its members come from:
 - [[Plate]] - code - src/compile/formula.cpp
 - [[Plates]] - code - src/compile/formula.cpp
 - [[Shape_1]] - code - src/compile/formula.cpp
-- [[at_9]] - code - src/compile/formula.cpp
+- [[View_6]] - code
+- [[at_11]] - code - src/compile/formula.cpp
 - [[bounded_]] - code - src/compile/formula.cpp
 - [[centre_2]] - code - include/fieldgeom/compile/formula.h
-- [[face_17]] - code - include/fieldgeom/compile/formula.h
-- [[faces_10]] - code - src/compile/formula.cpp
+- [[face_18]] - code - include/fieldgeom/compile/formula.h
+- [[faces_9]] - code - src/compile/formula.cpp
 - [[formula.cpp]] - code - src/compile/formula.cpp
 - [[k_4]] - code - src/compile/formula.cpp
 - [[kPlateFrom]] - code - include/fieldgeom/compile/formula.h
 - [[kSame]] - code - src/compile/formula.cpp
 - [[kind_15]] - code - src/compile/formula.cpp
-- [[leaf_5]] - code - include/fieldgeom/compile/formula.h
-- [[leaf_6]] - code - src/compile/formula.cpp
+- [[leaf_6]] - code - include/fieldgeom/compile/formula.h
+- [[leaf_7]] - code - src/compile/formula.cpp
 - [[make_formula()]] - code - src/compile/formula.cpp
 - [[plates_1]] - code - include/fieldgeom/compile/formula.h
 - [[round_2]] - code - src/compile/formula.cpp
+- [[shape_17]] - code - src/compile/formula.cpp
 - [[shape_18]] - code - src/compile/formula.cpp
-- [[shape_19]] - code - src/compile/formula.cpp
-- [[shape_of()_1]] - code - src/compile/formula.cpp
-- [[size_t_20]] - code
+- [[shape_of()]] - code - src/compile/formula.cpp
+- [[size_t_22]] - code
 - [[step_of()]] - code - src/compile/formula.cpp
 - [[steps_1]] - code - include/fieldgeom/compile/formula.h
 - [[string_43]] - code
-- [[turn_4]] - code - src/compile/formula.cpp
-- [[uint32_t_35]] - code
-- [[uint32_t_36]] - code
+- [[turn_5]] - code - src/compile/formula.cpp
+- [[uint32_t_38]] - code
+- [[uint32_t_39]] - code
 - [[used_2]] - code - src/compile/formula.cpp
+- [[vector_46]] - code
 - [[vector_47]] - code
-- [[vector_48]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -83,18 +85,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 114]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 214]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 259]]
-- 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 216]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Formula]] - degree 11, connects to 3 communities
+- [[Formula]] - degree 11, connects to 2 communities
 - [[formula.cpp]] - degree 11, connects to 2 communities
-- [[shape_of()_1]] - degree 6, connects to 2 communities
+- [[shape_of()]] - degree 6, connects to 2 communities
 - [[Maker]] - degree 10, connects to 1 community
 - [[dot-add()_6]] - degree 9, connects to 1 community

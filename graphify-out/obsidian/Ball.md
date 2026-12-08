@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 29"
-location: "L37"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Ball` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:37)
+`fg::brep::brick::Ball` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:38)
 
 ```cpp
 struct Ball {
@@ -28,12 +28,15 @@ struct Ball {
 - [[dot-score()_1]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[Motion]] - `references` [EXTRACTED]
+- [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
+- [[ToolBalls]] - `references` [EXTRACTED]
 - [[ask()_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
+- [[fill()]] - `references` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
-- [[radius_3]] - `defines` [EXTRACTED]
+- [[radius_4]] - `defines` [EXTRACTED]
 - [[reach_of()]] - `references` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
@@ -48,6 +51,6 @@ struct Ball {
 - [[whole()]] - `references` [EXTRACTED]
 - [[x_15]] - `defines` [EXTRACTED]
 - [[y_12]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[z_15]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

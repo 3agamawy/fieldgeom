@@ -102,7 +102,7 @@ class Writer:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_9]] - `method` [EXTRACTED]
 - [[dot-add()_8]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]

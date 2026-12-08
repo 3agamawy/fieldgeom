@@ -58,10 +58,10 @@ std::uint32_t grow(std::vector<Node>& nodes, std::vector<std::uint32_t>& order, 
 
 ## Connections
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_18]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[grow()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
-- [[vector_94]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

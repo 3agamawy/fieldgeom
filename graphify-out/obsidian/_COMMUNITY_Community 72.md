@@ -31,7 +31,7 @@ Where its members come from:
 - [[stretch()]] - code - src/brep/tessellate.cpp
 - [[tessellate.cpp]] - code - src/brep/tessellate.cpp
 - [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_83]] - code
+- [[vector_87]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,12 +47,12 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 265]]
 - 4 edges to [[_COMMUNITY_Community 117]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 230]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
 - [[tessellate.cpp]] - degree 25, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 187"
+community: "Community 24"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_24
 ---
 
 # turned()
@@ -26,6 +26,6 @@ Vec3 turned(const Frame3& f, Vec3 d) { return d.x * f.x + d.y * f.y + d.z * f.z;
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[inside()_1]] - `calls` [EXTRACTED]
+- [[inside()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_24

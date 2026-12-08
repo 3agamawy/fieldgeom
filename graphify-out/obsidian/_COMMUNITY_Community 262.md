@@ -18,10 +18,10 @@ Where its members come from:
 - [[dot-distance()]] - code - tests/face_set_test.cpp
 - [[Star]] - code - tests/face_set_test.cpp
 - [[corner_2]] - code - tests/face_set_test.cpp
-- [[hole]] - code - tests/face_set_test.cpp
+- [[hole_1]] - code - tests/face_set_test.cpp
 - [[kHalf]] - code - tests/face_set_test.cpp
 - [[kSides]] - code - tests/face_set_test.cpp
-- [[vector_52]] - code
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,4 +38,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Star]] - degree 10, connects to 3 communities
 - [[dot-distance()]] - degree 2, connects to 1 community
-- [[vector_52]] - degree 2, connects to 1 community
+- [[vector_50]] - degree 2, connects to 1 community

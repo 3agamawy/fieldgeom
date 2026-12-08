@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 29"
-location: "L86"
+community: "Community 307"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_307
 ---
 
 # settling
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:86)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:85)
 
 ```cpp
   std::size_t asked = 0;  // those it was asked about, because they can change a score
@@ -26,4 +26,4 @@ in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:86](vscode://file
 ## Connections
 - [[ScoreReport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_307

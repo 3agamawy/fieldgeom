@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 54"
-location: "L141"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core` · in [[engine.cpp]] · [src/api/engine.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:141)
+`fg::api::Job::Core` · in [[engine.cpp]] · [src/api/engine.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:146)
 
 ```cpp
 // What every job has: its progress, its cancel flag, its failure and its thread.
@@ -96,14 +96,14 @@ struct Job::Core : JobContext {
 - [[dot-start()]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]
-- [[atomic_1]] - `references` [EXTRACTED]
+- [[atomic]] - `references` [EXTRACTED]
 - [[cancel]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[failure]] - `defines` [EXTRACTED]
-- [[mutex_8]] - `defines` [EXTRACTED]
-- [[mutex_2]] - `references` [EXTRACTED]
+- [[mutex_11]] - `defines` [EXTRACTED]
+- [[mutex_3]] - `references` [EXTRACTED]
 - [[progress]] - `defines` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
 - [[thread_2]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 

@@ -17,6 +17,7 @@ File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeL
 
 Recent commits:
 
+- 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `8a876e348` · fg fingerprint
 - 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
@@ -46,7 +47,7 @@ Opening comment:
 >   COMMENT "Embedding the page of fg view"
 >   VERBATIM)
 >
-> add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/view.cpp
+> add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/simulate.cpp fg/view.cpp
 >                           fg/view_slices.cpp ${FG_VIEW_INC})
 > target_include_directories(
 >   fg_cli

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_29
 ---
 
 # bricks_score.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 192 lines
+File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 206 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
@@ -28,7 +29,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (192 lines)
+> [!abstract]- Full source (206 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include <algorithm>
@@ -44,6 +45,7 @@ Opening comment:
 > using brick::kFar;
 > using brick::Open;
 > using brick::Pose;
+> using brick::Poses;
 > using brick::Score;
 >
 > namespace {
@@ -115,7 +117,7 @@ Opening comment:
 >
 > }  // namespace
 >
-> std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs,
+> std::string check_poses(std::span<const Ball> body, const Poses& poses, std::size_t runs,
 >                         std::size_t designs) {
 >   if (body.empty()) {
 >     return "the body has no balls";
@@ -129,31 +131,36 @@ Opening comment:
 >       return "ball " + std::to_string(i) + " is not a ball";
 >     }
 >   }
->   for (std::size_t i = 0; i < poses.size(); ++i) {
->     const Pose& p = poses[i];
+>   // One version stands for all: the others have the same places.
+>   if (poses.versions != 1 &&
+>       (poses.runs == 0 || runs != std::size_t{poses.versions} * poses.runs)) {
+>     return "the runs are not those of the versions";
+>   }
+>   const std::size_t own = poses.versions == 1 ? runs : poses.runs;
+>   for (std::size_t i = 0; i < poses.count && !poses.looked_over; ++i) {
+>     const Pose& p = poses.at[i];
 >     const float length = p.turn[0] * p.turn[0] + p.turn[1] * p.turn[1] + p.turn[2] * p.turn[2] +
 >                          p.turn[3] * p.turn[3];
->     if (p.run >= runs || !std::isfinite(p.x + p.y + p.z) || !(length > 1e-6F && length < 1e6F)) {
+>     if (p.run >= own || !std::isfinite(p.x + p.y + p.z) || !(length > 1e-6F && length < 1e6F)) {
 >       return "pose " + std::to_string(i) +
->              (p.run >= runs ? " names a run that is not there" : " is not a place and a turn");
+>              (p.run >= own ? " names a run that is not there" : " is not a place and a turn");
 >     }
->     if (designs != 0 && p.design >= designs) {
+>     if (designs != 0 && std::size_t{p.design} + (poses.versions - 1) >= designs) {
 >       return "pose " + std::to_string(i) + " names a design that is not there";
 >     }
 >   }
 >   return {};
 > }
 >
-> void score(const Bricks& bricks, std::span<const Ball> body, std::span<const Pose> poses,
->            float tolerance, std::span<Score> runs, std::vector<Open>& open, unsigned threads) {
+> void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses, float tolerance,
+>            std::span<Score> runs, std::vector<Open>& open, unsigned threads) {
 >   const brick::Placed alone = brick::placed(bricks.view());
 >   score(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
 > }
 >
-> void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
->            std::span<const Pose> poses, float tolerance, std::span<Score> runs,
->            std::vector<Open>& open, unsigned threads,
->            std::span<const prim::formula::View> designs) {
+> void score(std::span<const brick::Placed> solids, std::span<const Ball> body, const Poses& poses,
+>            float tolerance, std::span<Score> runs, std::vector<Open>& open, unsigned threads,
+>            std::span<const prim::formula::View> designs, const brick::Go& go) {
 >   const auto count = static_cast<std::uint32_t>(solids.size());
 >   const auto balls = static_cast<std::uint32_t>(body.size());
 >   const float reach = brick::reach_of(body);
@@ -163,22 +170,30 @@ Opening comment:
 >   };
 >   std::vector<Part> parts(std::max(1U, threads));
 >   std::atomic<std::size_t> next{0};
+>   std::atomic<bool> stopped{false};
 >   on_threads(static_cast<unsigned>(parts.size()), [&](unsigned number) {
 >     constexpr std::size_t kShare = 256;
 >     Part& part = parts[number];
 >     part.runs.resize(runs.size());
 >     for (std::size_t at = next.fetch_add(kShare); at < poses.size(); at = next.fetch_add(kShare)) {
+>       if (number == 0 && go && !go(static_cast<double>(at) / static_cast<double>(poses.size()))) {
+>         stopped = true;
+>       }
+>       if (stopped) {
+>         break;
+>       }
 >       for (std::size_t i = at; i < std::min(poses.size(), at + kShare); ++i) {
+>         const Pose pose = poses[i];
 >         const auto index = static_cast<std::uint32_t>(i);
 >         const brick::PoseScore o =
 >             full_score(solids.data(), count, designs.empty() ? nullptr : designs.data(),
->                        body.data(), balls, reach, poses[i]);
+>                        body.data(), balls, reach, pose);
 >         const bool listed = is_open(o);
 >         const Score s = add_pose(o, index, tolerance, listed);
 >         if (listed) {
 >           part.open.push_back({index, o.open, s.gouging, s.unsure});
 >         }
->         merge(part.runs[poses[i].run], s);
+>         merge(part.runs[pose.run], s);
 >       }
 >     }
 >   });
@@ -190,16 +205,16 @@ Opening comment:
 >   }
 > }
 >
-> std::size_t settle(const FaceSet& set, std::span<const Ball> body, std::span<const Pose> poses,
+> std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& poses,
 >                    float tolerance, std::span<Score> runs, std::span<const Open> open,
 >                    unsigned threads) {
 >   const Stand alone{&set, Frame3{}};
 >   return settle(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
 > }
 >
-> std::size_t settle(std::span<const Stand> solids, std::span<const Ball> body,
->                    std::span<const Pose> poses, float tolerance, std::span<Score> runs,
->                    std::span<const Open> open, unsigned threads) {
+> std::size_t settle(std::span<const Stand> solids, std::span<const Ball> body, const Poses& poses,
+>                    float tolerance, std::span<Score> runs, std::span<const Open> open,
+>                    unsigned threads) {
 >   std::vector<Open> ask_for;
 >   for (const Open& o : open) {
 >     if (o.floor < std::max(runs[poses[o.pose].run].clearance, -tolerance)) {
@@ -237,4 +252,4 @@ Opening comment:
 - [[settle()_1]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_29

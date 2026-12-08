@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 114"
-location: "L87"
+community: "Community 77"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_77
 ---
 
 # .Builder()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:87)
+in [[scene.cpp]] · [src/api/scene.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:25)
 
 ```cpp
-  explicit Builder(const compile::Program& design) : design_(design) {}
+  Builder(Scene& scene, JobContext& job) : s_(scene), job_(job) {}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `method` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
+- [[Builder_4]] - `method` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 44"
-location: "L80"
+community: "Community 292"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_292
 ---
 
 # faces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:80)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:25)
 
 ```cpp
-  // A shape file only. Null for an import.
-  std::shared_ptr<const DesignFaces> faces;
+  std::uint32_t faces = 0;       // faces of the solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_292

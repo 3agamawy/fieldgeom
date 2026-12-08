@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[peak_memory_bytes()]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[Diagnosticscount()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

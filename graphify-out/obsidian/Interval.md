@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 108"
+community: "Community 60"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_60
 ---
 
 # Interval
@@ -88,7 +88,7 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Slot_2]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `references` [EXTRACTED]
+- [[TEST()_25]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
@@ -103,7 +103,7 @@ class Interval {
 - [[half_width()_1]] - `references` [EXTRACTED]
 - [[horner()]] - `references` [EXTRACTED]
 - [[horner_slope()]] - `references` [EXTRACTED]
-- [[hull()]] - `references` [EXTRACTED]
+- [[hull()_1]] - `references` [EXTRACTED]
 - [[hull_of()]] - `references` [EXTRACTED]
 - [[intersect()]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
@@ -118,7 +118,7 @@ class Interval {
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]
 - [[one_step_wide()]] - `references` [EXTRACTED]
-- [[operator+()_2]] - `references` [EXTRACTED]
+- [[operator+()]] - `references` [EXTRACTED]
 - [[operator-()]] - `references` [EXTRACTED]
 - [[pick()]] - `references` [EXTRACTED]
 - [[point_at()]] - `references` [EXTRACTED]
@@ -131,15 +131,15 @@ class Interval {
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[rho_of()]] - `references` [EXTRACTED]
 - [[roots()]] - `references` [EXTRACTED]
-- [[sign_of()]] - `references` [EXTRACTED]
 - [[sign_of()_1]] - `references` [EXTRACTED]
+- [[sign_of()]] - `references` [EXTRACTED]
 - [[split()]] - `references` [EXTRACTED]
 - [[sqr()]] - `references` [EXTRACTED]
 - [[sqr_norm()]] - `references` [EXTRACTED]
 - [[sqrt()]] - `references` [EXTRACTED]
 - [[stationary()]] - `references` [EXTRACTED]
-- [[value()]] - `references` [EXTRACTED]
+- [[value()_1]] - `references` [EXTRACTED]
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_60

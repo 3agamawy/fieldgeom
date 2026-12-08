@@ -77,8 +77,9 @@ Opening comment:
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[simulator.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_view_33]] - `imports` [EXTRACTED]
+- [[string_view_34]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

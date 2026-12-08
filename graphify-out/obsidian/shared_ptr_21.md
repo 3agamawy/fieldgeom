@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 34"
+community: "Community 295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_295
 ---
 
 # shared_ptr
@@ -17,6 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `references` [EXTRACTED]
+- [[dot-DesignBricks()]] - `references` [EXTRACTED]
+- [[DesignBricks]] - `references` [EXTRACTED]
+- [[FormulaCard]] - `references` [EXTRACTED]
+- [[GpuKeeper]] - `references` [EXTRACTED]
+- [[Kept_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_295

@@ -27,9 +27,9 @@ std::string at(const Case& c, Vec3 p) {
 
 ## Connections
 - [[Case_1]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
+- [[TEST()_16]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

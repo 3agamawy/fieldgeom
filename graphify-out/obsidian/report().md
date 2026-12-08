@@ -28,7 +28,7 @@ void report(const std::string& name, const Bricks& b, const Tally& t) {
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[string_44]] - `references` [EXTRACTED]

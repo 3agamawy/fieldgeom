@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
-location: "L199"
+community: "Community 132"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_132
 ---
 
 # only()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:199](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:199)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:200](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:200)
 
 ```text
 __device__ inline Placed only(const Solids& solids) {
@@ -28,8 +28,8 @@ __device__ inline Placed only(const Solids& solids) {
 
 ## Connections
 - [[Solids]] - `references` [EXTRACTED]
-- [[ask()]] - `calls` [EXTRACTED]
+- [[ask()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_132

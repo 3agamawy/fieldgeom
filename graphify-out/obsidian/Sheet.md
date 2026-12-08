@@ -32,13 +32,13 @@ struct Sheet {
 - [[Builder_1]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[count_2]] - `defines` [EXTRACTED]
+- [[count]] - `defines` [EXTRACTED]
 - [[flat_1]] - `defines` [EXTRACTED]
 - [[meet()]] - `references` [EXTRACTED]
 - [[n_1]] - `defines` [EXTRACTED]
 - [[p_1]] - `defines` [EXTRACTED]
 - [[patch_1]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

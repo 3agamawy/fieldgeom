@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L412"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::designs` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:412](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:412)
+`fg::gpu::Engine::designs` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:416](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:416)
 
 ```text
   bool designs(std::span<const Formula> designs, std::string& why) override {
@@ -49,8 +49,8 @@ tags:
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Formula_2]] - `references` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

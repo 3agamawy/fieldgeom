@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 337 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 401 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (337 lines)
+> [!abstract]- Full source (401 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -34,6 +35,7 @@ Recent commits:
 > #include <utility>
 >
 > #include "fieldgeom/boundary/table.h"
+> #include "fieldgeom/graph/history.h"
 > #include "fieldgeom/graph/shape.h"
 >
 > namespace fg::api {
@@ -252,7 +254,8 @@ Recent commits:
 >   return scene;
 > }
 >
-> std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job) {
+> std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job,
+>                                          unsigned threads) {
 >   auto scene = std::make_shared<Scene>();
 >   scene->import.file.name = std::move(name);
 >   scene->import.file.format = "fieldgeom shape";
@@ -272,19 +275,81 @@ Recent commits:
 >   for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
 >   scene->program = std::move(compiled.program);
 >   if (scene->program == nullptr) return scene;
->   scene->faces = std::make_shared<const DesignFaces>(scene->program);
+>   scene->faces = std::make_shared<const DesignFaces>(scene->program, threads);
 >   return scene;
 > }
+>
+> std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize> sizes,
+>                                      std::string& why) {
+>   if (scene.faces == nullptr) {
+>     why = "only a design has parameters";
+>     return nullptr;
+>   }
+>   graph::Shape shape{scene.graph, scene.root, scene.features};
+>   std::vector<graph::Command> commands;
+>   for (const NewSize& size : sizes) {
+>     const graph::Param* param = nullptr;
+>     for (const graph::Param& p : shape.graph.params()) {
+>       if (p.name != size.name) continue;
+>       if (param != nullptr) {
+>         why = "the design has more than one parameter \"" + size.name + "\"";
+>         return nullptr;
+>       }
+>       param = &p;
+>     }
+>     if (param == nullptr) {
+>       why = "the design has no parameter \"" + size.name + "\"";
+>       return nullptr;
+>     }
+>     commands.push_back(graph::SetParam{param->id, size.value});
+>   }
+>   Diagnostics found;
+>   const auto said = [&found, &why](const char* otherwise) {
+>     why = found.items().empty() ? otherwise : found.items()[0].message;
+>   };
+>   if (!graph::apply(shape, commands, found)) {
+>     said("the change was refused");
+>     return nullptr;
+>   }
+>   compile::Compiled compiled = compile::compile(shape.graph, shape.root);
+>   if (compiled.program == nullptr) {
+>     for (Diagnostic& d : compiled.diagnostics) found.add(std::move(d));
+>     said("the changed design has no field");
+>     return nullptr;
+>   }
+>   auto out = std::make_shared<Scene>();
+>   out->import.file = scene.import.file;
+>   out->graph = std::move(shape.graph);
+>   out->root = shape.root;
+>   out->features = std::move(shape.features);
+>   for (Diagnostic& d : compiled.diagnostics) out->diagnostics.add(std::move(d));
+>   out->program = std::move(compiled.program);
+>   out->faces = std::make_shared<const DesignFaces>(out->program, scene.faces->threads(),
+>                                                    scene.faces->memory());
+>   return out;
+> }
+>
+> DesignFaces::DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads,
+>                          std::shared_ptr<boundary::Memory> memory)
+>     : design_(std::move(design)),
+>       threads_(threads),
+>       memory_(memory != nullptr ? std::move(memory) : std::make_shared<boundary::Memory>()) {}
 >
 > const std::shared_ptr<const compile::Program>& DesignFaces::get() const {
 >   const std::lock_guard<std::mutex> lock(mutex_);
 >   if (!tried_) {
->     boundary::Table table = boundary::build(*design_);
+>     boundary::Table table = boundary::build(*design_, threads_, memory_.get());
 >     made_ = std::move(table.program);
 >     why_ = made_ != nullptr ? "" : std::move(table.why);
 >     tried_ = true;
 >   }
 >   return made_;
+> }
+> bool DesignFaces::whole() const {
+>   const std::shared_ptr<const compile::Program>& made = get();
+>   if (made == nullptr) return false;
+>   const brep::FaceSetInfo& info = made->face_sets.at(0)->info();
+>   return info.exact == info.faces;
 > }
 > std::string DesignFaces::failed() const {
 >   const std::lock_guard<std::mutex> lock(mutex_);
@@ -368,22 +433,26 @@ Recent commits:
 
 ## Connections
 - [[Builder_4]] - `contains` [EXTRACTED]
+- [[DesignFacesDesignFaces()]] - `contains` [EXTRACTED]
 - [[DesignFacesasked()]] - `contains` [EXTRACTED]
 - [[DesignFacesfailed()]] - `contains` [EXTRACTED]
 - [[DesignFacesget()]] - `contains` [EXTRACTED]
+- [[DesignFaceswhole()]] - `contains` [EXTRACTED]
 - [[Sceneno_faces()]] - `contains` [EXTRACTED]
 - [[add_capped()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
+- [[changed()]] - `contains` [EXTRACTED]
 - [[describe()_3]] - `contains` [EXTRACTED]
-- [[map_5]] - `imports` [EXTRACTED]
+- [[history.h]] - `imports` [EXTRACTED]
+- [[map_7]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]
 - [[path_text()]] - `contains` [EXTRACTED]
 - [[resources()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_28]] - `imports` [EXTRACTED]
+- [[span_29]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

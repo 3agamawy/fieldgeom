@@ -65,7 +65,7 @@ def box_solid(name, lo, hi):
 - [[dot-line()_1]] - `calls` [INFERRED]
 - [[dot-plane()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_2]] - `calls` [EXTRACTED]
+- [[Solid_3]] - `calls` [EXTRACTED]
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L285"
+location: "L364"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:285)
+in [[table.cpp]] · [src/boundary/table.cpp:364](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:364)
 
 ```cpp
   void keep(Curve k, std::uint32_t a, std::uint32_t b,
@@ -58,9 +58,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:285](vscode://file/C:/Users/3agamawy
 - [[dot-curves()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Curve_4]] - `references` [EXTRACTED]
-- [[map]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[map_2]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[value_6]] - `calls` [INFERRED]
 - [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

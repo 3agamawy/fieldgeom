@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 13
 ---
 
 # Community 282
 
-**Members:** 5 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[edited()]] - code - apps/fg/model.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[string_50]] - code
-- [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_55]] - code
+- [[Plan]] - code - include/fieldgeom/brep/brick_tree.h
+- [[deepest_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[entries_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[eps]] - code - include/fieldgeom/brep/brick_tree.h
+- [[far_error_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[half_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[mid_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[most_cells]] - code - include/fieldgeom/brep/brick_tree.h
+- [[most_error_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[same_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[slack_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[tolerance_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[worth_1]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 10, connects to 7 communities
-- [[edited()]] - degree 7, connects to 3 communities
-- [[text_of()_2]] - degree 3, connects to 1 community
+- [[Plan]] - degree 23, connects to 5 communities

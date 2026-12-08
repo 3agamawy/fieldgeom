@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 188"
-location: "L621"
+community: "Community 24"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_24
 ---
 
 # inside()
@@ -14,17 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:621](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:621)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:39)
 
 ```cpp
-FG_HD bool inside(const Slot& s) { return (s.facts & kUpper) != 0U && s.hi < 0.0F; }
+Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
+  return {to_world(outer, scale * f.origin), turned(outer, f.x), turned(outer, f.y),
+          turned(outer, f.z)};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[finish()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
+- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[turned()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_24

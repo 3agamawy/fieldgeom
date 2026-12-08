@@ -23,7 +23,7 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 
 ## Connections
 - [[dot-node()]] - `calls` [INFERRED]
-- [[Kind_18]] - `references` [EXTRACTED]
+- [[Kind_19]] - `references` [EXTRACTED]
 - [[describe()_2]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]

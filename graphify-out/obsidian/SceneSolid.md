@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 248"
-location: "L35"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SceneSolid` · in [[scene.h]] · [include/fieldgeom/api/scene.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:35)
+`fg::api::SceneSolid` · in [[scene.h]] · [include/fieldgeom/api/scene.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:40)
 
 ```cpp
 // One solid of the import and the node that stands for it.
@@ -28,15 +28,15 @@ struct SceneSolid {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_10]] - `references` [EXTRACTED]
+- [[FaceSet_11]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
-- [[node_10]] - `defines` [EXTRACTED]
-- [[part_7]] - `defines` [EXTRACTED]
+- [[node_9]] - `defines` [EXTRACTED]
+- [[part_9]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[set_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[solid_8]] - `defines` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[set_5]] - `defines` [EXTRACTED]
+- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[solid_10]] - `defines` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_248

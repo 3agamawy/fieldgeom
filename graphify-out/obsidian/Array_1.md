@@ -47,6 +47,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:609](vscode://file/C:/User
 - [[dot-resize()]] - `method` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[v_]] - `defines` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[vector_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

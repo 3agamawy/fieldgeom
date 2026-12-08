@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 207"
-location: "L96"
+community: "Community 111"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_111
 ---
 
 # turn
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:96)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:45)
 
 ```cpp
-  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  double x, y, z;  // where the origin of the body is
+  float turn[4];   // how it is turned: a quaternion w x y z of any length but zero
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Pose]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_111

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 60"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_60
 ---
 
 # intersect()
@@ -38,4 +38,4 @@ bool intersect(Interval& a, const Interval& b) {
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_60

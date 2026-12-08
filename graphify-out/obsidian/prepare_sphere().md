@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 12"
 location: "L383"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_12
 ---
 
 # prepare_sphere()
@@ -43,7 +43,7 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_2]] - `calls` [EXTRACTED]
+- [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 - [[round_edges()]] - `calls` [EXTRACTED]
 - [[side_by_nearest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_12

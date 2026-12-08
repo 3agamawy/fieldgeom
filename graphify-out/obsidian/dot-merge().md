@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 20"
-location: "L487"
+community: "Community 29"
+location: "L580"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_20
+  - graphify/INFERRED
+  - community/Community_29
 ---
 
 # .merge()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:487](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:487)
+in [[table.cpp]] · [src/boundary/table.cpp:580](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:580)
 
 ```cpp
   // A surface that is no face there still cuts a curve. Two stretches that lie between the same
@@ -62,6 +62,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:487](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-run()_3]] - `calls` [EXTRACTED]
+- [[dot-score()_1]] - `calls` [INFERRED]
 - [[Builder]] - `method` [EXTRACTED]
+- [[score()]] - `calls` [INFERRED]
+- [[score()_1]] - `calls` [INFERRED]
+- [[settle()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/INFERRED #community/Community_29

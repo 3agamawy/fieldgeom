@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 92"
-location: "L48"
+community: "Community 69"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_69
 ---
 
 # name
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:48)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:286](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:286)
 
 ```cpp
-  std::uint32_t component = 0;  // index into Assembly::components
-  Transform to_parent;          // component coordinates to parent coordinates, millimetres
   std::string name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occurrence]] - `defines` [EXTRACTED]
+- [[Case_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_69

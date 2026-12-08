@@ -1,12 +1,11 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: ""
 type: "code"
-community: "Community 142"
-location: "L75"
+community: "Community 44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_44
 ---
 
 # mutex
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:75)
-
-```cpp
-  std::mutex mutex;
-```
+`std::mutex` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[FormulaCard]] - `defines` [EXTRACTED]
+- [[DesignFaces]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_44

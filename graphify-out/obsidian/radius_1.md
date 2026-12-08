@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 154"
-location: "L42"
+community: "Community 146"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_146
 ---
 
 # radius
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:42)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:82)
 
 ```cpp
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
-  double radius = 0.0;    // the smallest radius of curvature there. Infinite for a flat piece
+  double radius = 3.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[BallNoseTool]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_146

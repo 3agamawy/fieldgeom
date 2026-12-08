@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
+community: "Community 132"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_132
 ---
 
 # brick_engine.cu
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 756 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 766 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -34,7 +35,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (756 lines)
+> [!abstract]- Full source (766 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -60,6 +61,7 @@ Opening comment:
 > using brep::brick::Open;
 > using brep::brick::Placed;
 > using brep::brick::Pose;
+> using brep::brick::Poses;
 > using brep::brick::Score;
 > using brep::brick::View;
 > using Formula = prim::formula::View;
@@ -313,22 +315,23 @@ Opening comment:
 > // kDesigns: there are designs. Without them all their code falls away.
 > template <bool kAlone, bool kAgain, bool kDesigns>
 > __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
->                             const Pose* poses, Again again, unsigned from, unsigned n,
->                             unsigned first, float tolerance, Board board, Score* said) {
+>                             Poses poses, unsigned base, Again again, unsigned from,
+>                             unsigned n, unsigned first, float tolerance, Board board, Score* said) {
 >   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
 >   if (k >= n) {
 >     return;
 >   }
 >   const unsigned i = kAgain ? again.list[from + k] : k;
->   const unsigned run = poses[i].run;
+>   const Pose pose = poses[base + i];
+>   const unsigned run = pose.run;
 >   brep::brick::PoseScore o;
 >   if constexpr (kAlone) {
 >     const Placed one = only(solids);
->     o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, poses[i]);
+>     o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose);
 >   } else {
 >     o = brep::brick::score_pose<kAgain>(solids.list, solids.count,
 >                                         kDesigns ? solids.designs : nullptr, body, balls, reach,
->                                         poses[i]);
+>                                         pose);
 >   }
 >   if (!kAgain && is_open(o)) {
 >     again.add(i);
@@ -357,11 +360,13 @@ Opening comment:
 > }
 >
 > // Keeps what the nearest pose of each run says, if it is one of these.
-> __global__ void keep_nearest(const Pose* poses, unsigned n, Board board, const Score* said) {
+> __global__ void keep_nearest(Poses poses, unsigned base, unsigned n, Board board, const Score* said) {
 >   const unsigned i = blockIdx.x * blockDim.x + threadIdx.x;
->   if (i < n && said[i].pose != brep::brick::kNoPose &&
->       board.best[poses[i].run] == key(said[i])) {
->     board.nearest[poses[i].run] = said[i];
+>   if (i < n && said[i].pose != brep::brick::kNoPose) {
+>     const unsigned run = poses[base + i].run;
+>     if (board.best[run] == key(said[i])) {
+>       board.nearest[run] = said[i];
+>     }
 >   }
 > }
 >
@@ -566,7 +571,7 @@ Opening comment:
 >     return run_.ok();
 >   }
 >
->   bool score(std::span<const Ball> body, std::span<const Pose> poses, float tolerance,
+>   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
 >              const TakePoses& take, std::span<Score> runs, std::vector<Open>& open,
 >              std::string& why) override {
 >     use();
@@ -585,7 +590,8 @@ Opening comment:
 >     std::fill_n(counts.begin(), n, ordered(brep::brick::kFar));
 >     run_.put(counts_, counts);
 >     const bool here =
->         !poses.empty() && kept_.data() == poses.data() && kept_.size() == poses.size();
+>         poses.count != 0 && kept_.data() == poses.at && kept_.size() == poses.count;
+>     Poses there = poses;
 >     poses_.resize(most);
 >     said_.resize(most);
 >     open_.resize(kOpenRoom);
@@ -596,10 +602,17 @@ Opening comment:
 >     while (run_.ok() && take(first, count)) {
 >       for (const std::size_t end = first + count; first < end && run_.ok(); first += most) {
 >         const auto some = static_cast<unsigned>(std::min(most, end - first));
->         const Pose* const at = here ? kept_poses_.data() + first : poses_.data();
+>         unsigned base = static_cast<unsigned>(first);
+>         there.at = kept_poses_.data();
 >         if (!here) {
->           run_.check(cudaMemcpy(poses_.data(), poses.data() + first, some * sizeof(Pose),
->                                 cudaMemcpyHostToDevice));
+>           std::vector<Pose> made;
+>           for (unsigned i = 0; i < some && poses.versions != 1; ++i) {
+>             made.push_back(poses[first + i]);
+>           }
+>           run_.check(cudaMemcpy(poses_.data(), made.empty() ? poses.at + first : made.data(),
+>                                 some * sizeof(Pose), cudaMemcpyHostToDevice));
+>           there = Poses(std::span<const Pose>(poses_.data(), some));
+>           base = 0;
 >         }
 >         if (!run_.ok()) {
 >           break;
@@ -608,20 +621,18 @@ Opening comment:
 >         const auto quick = with     ? score_poses<false, false, true>
 >                            : alone_ ? score_poses<true, false, false>
 >                                     : score_poses<false, false, false>;
->         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, at,
->                                              again, 0U, some, static_cast<unsigned>(first),
+>         quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base, again, 0U, some, static_cast<unsigned>(first),
 >                                              tolerance, board, said_.data());
 >         run_.check(cudaGetLastError());
 >         const auto fine = with     ? score_poses<false, true, true>
 >                           : alone_ ? score_poses<true, true, false>
 >                                    : score_poses<false, true, false>;
 >         in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
->           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach,
->                                                  at, again, from, n_again,
+>           fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base, again, from, n_again,
 >                                                  static_cast<unsigned>(first), tolerance, board,
 >                                                  said_.data());
 >         });
->         keep_nearest<<<(some + 127U) / 128U, 128>>>(at, some, board, said_.data());
+>         keep_nearest<<<(some + 127U) / 128U, 128>>>(there, base, some, board, said_.data());
 >         run_.check(cudaGetLastError());
 >         run_.check(cudaDeviceSynchronize());
 >       }
@@ -808,7 +819,7 @@ Opening comment:
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[Solids]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()]] - `contains` [EXTRACTED]
+- [[ask()_1]] - `contains` [EXTRACTED]
 - [[ask_design()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
@@ -819,16 +830,16 @@ Opening comment:
 - [[devices()]] - `contains` [EXTRACTED]
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
-- [[map_5]] - `imports` [EXTRACTED]
+- [[map_7]] - `imports` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
 - [[pinned()]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
 - [[step()]] - `contains` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()]] - `contains` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_132

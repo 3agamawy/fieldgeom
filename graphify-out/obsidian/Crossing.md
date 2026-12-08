@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 6"
+community: "Community 309"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_309
 ---
 
 # Crossing
@@ -29,10 +29,10 @@ struct Crossing {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[at_13]] - `defines` [EXTRACTED]
+- [[at_14]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[certain]] - `defines` [EXTRACTED]
 - [[piece_2]] - `defines` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_309

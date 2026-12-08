@@ -18,6 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[TEST()_30]] - `references` [EXTRACTED]
+- [[__init__.py]] - `imports` [EXTRACTED]
 - [[document()]] - `calls` [EXTRACTED]
 - [[prep()]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 38"
-location: "L379"
+community: "Community 20"
+location: "L472"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_20
 ---
 
 # .stretch()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:379](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:379)
+in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:472)
 
 ```cpp
   void stretch(std::uint32_t n, double t0, double t1, std::uint32_t c0, std::uint32_t c1) {
@@ -98,7 +98,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:379](vscode://file/C:/Users/3agamawy
     }
     // Each stretch of material around the curve ends at two sheets. When they are the two halves
 ```
-*… 25 more lines: [src/boundary/table.cpp:379-483](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:379)*
+*… 25 more lines: [src/boundary/table.cpp:472-576](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:472)*
 <!-- context:end -->
 
 ## Connections
@@ -106,16 +106,14 @@ in [[table.cpp]] · [src/boundary/table.cpp:379](vscode://file/C:/Users/3agamawy
 - [[dot-at()]] - `calls` [INFERRED]
 - [[dot-inside()]] - `calls` [EXTRACTED]
 - [[dot-matters()]] - `calls` [EXTRACTED]
+- [[dot-place()]] - `calls` [INFERRED]
 - [[dot-radius()]] - `calls` [INFERRED]
 - [[dot-speed()]] - `calls` [INFERRED]
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[normal()]] - `calls` [INFERRED]
-- [[place()]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[unit()_4]] - `calls` [INFERRED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[value_6]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Community_20

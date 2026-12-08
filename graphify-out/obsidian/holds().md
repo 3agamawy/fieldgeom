@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L39"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:39)
+in [[table.cpp]] · [src/boundary/table.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:98)
 
 ```cpp
 bool holds(const Box3& b, const Vec3& p) {

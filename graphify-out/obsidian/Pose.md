@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
-location: "L42"
+community: "Community 111"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # Pose
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Pose` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:42)
+`fg::brep::brick::Pose` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:43)
 
 ```cpp
 struct Pose {
@@ -28,28 +28,23 @@ struct Pose {
 
 ## Connections
 - [[dot-keep()_2]] - `references` [EXTRACTED]
-- [[dot-score()_1]] - `references` [EXTRACTED]
 - [[Case_2]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[Motion]] - `references` [EXTRACTED]
+- [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
 - [[ask()_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[check_poses()]] - `references` [EXTRACTED]
 - [[design]] - `defines` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
-- [[keep_nearest()]] - `references` [EXTRACTED]
 - [[passes()]] - `references` [EXTRACTED]
+- [[pose_of()]] - `references` [EXTRACTED]
 - [[run]] - `defines` [EXTRACTED]
-- [[score()]] - `references` [EXTRACTED]
-- [[score()_1]] - `references` [EXTRACTED]
 - [[score_pose()]] - `references` [EXTRACTED]
-- [[score_poses()]] - `references` [EXTRACTED]
-- [[settle()_1]] - `references` [EXTRACTED]
-- [[turn_5]] - `defines` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
-- [[x_16]] - `defines` [EXTRACTED]
-- [[y_13]] - `defines` [EXTRACTED]
-- [[z_15]] - `defines` [EXTRACTED]
+- [[turn_1]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[x_2]] - `defines` [EXTRACTED]
+- [[y_2]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_111

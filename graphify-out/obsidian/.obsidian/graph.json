@@ -36,13 +36,6 @@
       }
     },
     {
-      "query": "tag:#community/Expected_Geometry_Data",
-      "color": {
-        "a": 1,
-        "rgb": 15896107
-      }
-    },
-    {
       "query": "tag:#community/Damage_Records",
       "color": {
         "a": 1,

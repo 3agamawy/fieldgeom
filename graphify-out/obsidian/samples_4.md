@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 296"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_296
 ---
 
 # samples
@@ -24,4 +24,4 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:62](vscode://file/C:/Users/3ag
 ## Connections
 - [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_296

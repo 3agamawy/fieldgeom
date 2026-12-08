@@ -17,11 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_2]] - `references` [EXTRACTED]
-- [[ParseOutcome]] - `references` [EXTRACTED]
-- [[append_key()]] - `references` [EXTRACTED]
-- [[append_number()]] - `references` [EXTRACTED]
-- [[append_string()_1]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

@@ -510,7 +510,7 @@ Opening comment:
 - [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - `references` [INFERRED]
 - [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - `references` [INFERRED]
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
-- [[TEST()_20]] - `contains` [EXTRACTED]
+- [[TEST()_22]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[bits()]] - `contains` [EXTRACTED]
 - [[block_with_hole()_2]] - `contains` [EXTRACTED]
@@ -532,7 +532,7 @@ Opening comment:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[stored()_1]] - `contains` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

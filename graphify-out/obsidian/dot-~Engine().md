@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L358"
+community: "Community 132"
+location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_132
 ---
 
 # .~Engine()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::~Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:358](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:358)
+`fg::gpu::Engine::~Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:362](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:362)
 
 ```text
   ~Engine() override { use(); }
@@ -25,4 +25,4 @@ tags:
 - [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_132

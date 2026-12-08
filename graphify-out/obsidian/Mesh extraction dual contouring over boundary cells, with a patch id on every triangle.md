@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 16"
+community: "Community 3"
 location: "L1354"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_3
 ---
 
 # Mesh extraction: dual contouring over boundary cells, with a patch id on every triangle
@@ -36,4 +36,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1354](vscode://file/C:/Users/3agamawy/fie
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_3

@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 104"
-location: "L217"
+community: "Community 111"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_111
 ---
 
 # ask()
@@ -14,42 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:217](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:217)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:224](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:224)
 
-```text
-// The first run, kAgain false, takes `count` points. The second takes those on the list, from
-// `from` on.
-template <bool kAlone, bool kAgain>
-__global__ void ask(Solids solids, const double* points, Answer* out, Again again, unsigned from,
-                    unsigned count) {
-  const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
-  if (k >= count) {
-    return;
+```cpp
+  // Everything that can be said about ball i.
+  FG_HD_MEMBER void ask(std::uint32_t i) const {
+    namespace f = prim::formula;
+    const f::Point p = centre(i);
+    const f::Answer a = f::evaluate(design, p);
+    const float radius = body[i].radius;
+    const bool exact = a.state == f::kExact;
+    if (a.hi < kFar) {
+      const float at = exact ? 0.5F * (a.hi + a.lo) : a.hi;
+      const float clearance = (at - radius) + 0.0F;
+      if (clearance < o.known.clearance) {
+        o.known.clearance = clearance;
+        o.known.bound = (exact ? 0.5F * (a.hi - a.lo) : 0.0F) + 4.8e-7F * (size(at) + radius);
+        o.known.ball = i;
+        o.known.face = 32U * a.step + a.face;
+        o.known.gx = a.gx;
+        o.known.gy = a.gy;
+        o.known.gz = a.gz;
+        o.known.solid = number;
+      }
+    }
+    float& into = exact ? o.known.at_least : o.vague;
+    into = smaller(into, a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar);
   }
-  const unsigned i = kAgain ? again.list[from + k] : k;
-  const double* p = points + 3 * i;
-  Answer a;
-  if constexpr (kAlone) {
-    const Placed one = only(solids);
-    a = brep::brick::lookup<kAgain>(&one, 1, p[0], p[1], p[2]);
-  } else {
-    a = brep::brick::lookup<kAgain>(solids.list, solids.count, p[0], p[1], p[2]);
-  }
-  out[i] = a;
-  if (!kAgain && (kAlone ? may_look_again(solids.alone, a) : a.state == brep::brick::kAskReference)) {
-    again.add(i);
-  }
-}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_7]] - `calls` [INFERRED]
-- [[Again]] - `references` [EXTRACTED]
-- [[Answer_2]] - `references` [EXTRACTED]
-- [[Solids]] - `references` [EXTRACTED]
-- [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[may_look_again()]] - `calls` [INFERRED]
-- [[only()]] - `calls` [EXTRACTED]
+- [[FG_HD_MEMBER]] - `references` [EXTRACTED]
+- [[brick_score.h]] - `contains` [EXTRACTED]
+- [[smaller()]] - `calls` [INFERRED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_111

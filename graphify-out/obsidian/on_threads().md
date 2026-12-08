@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
 community: "Community 29"
-location: "L21"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:21)
+in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:22)
 
 ```cpp
 // work(part) on so many threads.

@@ -18,9 +18,8 @@ tags:
 
 ```cpp
   // As brep::score, for the poses that `take` hands out. Only the scores come back.
-  virtual bool score(std::span<const brep::brick::Ball> body,
-                     std::span<const brep::brick::Pose> poses, float tolerance,
-                     const TakePoses& take, std::span<brep::brick::Score> runs,
+  virtual bool score(std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
+                     float tolerance, const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
 ```
 <!-- context:end -->

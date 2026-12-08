@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 38"
+community: "Community 275"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_275
 ---
 
 # .along()
@@ -44,4 +44,4 @@ Vec3 Curve::along(double t) const {
 - [[crossings()]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_275

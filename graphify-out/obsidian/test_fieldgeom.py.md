@@ -1,0 +1,120 @@
+---
+source_file: "python/test_fieldgeom.py"
+type: "code"
+community: "Community 171"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_171
+---
+
+# test_fieldgeom.py
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [python/test_fieldgeom.py](vscode://file/C:/Users/3agamawy/fieldgeom/python/test_fieldgeom.py) · 78 lines
+
+Recent commits:
+
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
+
+Opening comment:
+
+```python
+"""Run by ctest: python test_fieldgeom.py <tests/data>. The same module an AI would call."""
+```
+
+> [!abstract]- Full source (78 lines)
+> ```python
+> """Run by ctest: python test_fieldgeom.py <tests/data>. The same module an AI would call."""
+>
+> import sys
+> import time
+> from pathlib import Path
+>
+> import numpy as np
+>
+> import fieldgeom as fg
+>
+> data = Path(sys.argv[1])
+> engine = fg.Engine(threads=4)
+> part = engine.load(data / "shape" / "block_with_hole.shape.json")
+> clamp = engine.load(data / "shape" / "demo_block.shape.json")
+> vise = engine.load(data / "step" / "milled_part.stp")
+> assert part.is_design and not vise.is_design and len(part.sizes) == 1
+> name, size = next(iter(part.sizes.items()))
+>
+> # Distances are those of the reference.
+> rng = np.random.default_rng(7)
+> low, high = part.box
+> points = rng.uniform(low - 5, high + 5, (2000, 3))
+> quick, error, exact = engine.distances(part, points)
+> slow, slow_error, _ = engine.distances(part, points, within=0)
+> assert exact.all() and (np.abs(quick - slow) <= error + slow_error).all()
+>
+> tool = fg.ball_nose(radius=3, length=45, holder_radius=12, holder_length=60)
+> assert 0 < tool.miss < 1.5
+> runs, steps = 50, 64
+> start = rng.uniform(low - 10, high + 10, (runs, 1, 3))
+> places = start + rng.uniform(-1, 1, (runs, 1, 3)) * np.arange(steps)[None, :, None]
+> axes = np.broadcast_to(rng.normal(size=(runs, 1, 3)) * (0.3, 0.3, 0) + (0, 0, 1), places.shape)
+> motions = fg.Motions(tool, places, axes)
+> around = [(clamp, (high[0] + 40, 0, 0)), (vise, (low[0] - 80, 0, 0))]
+> values = size * np.linspace(1.0, 0.8, 200)
+> values[17] = np.nan
+>
+> first = engine.simulate(part, motions, around, {name: values})
+> assert first.clearance.shape == (200, runs) and first.prepared == 2
+> assert list(first.problems) == [17] and not first.clear()[17].any()
+> begin = time.perf_counter()
+> again = engine.simulate(part, motions, around, {name: values})
+> took = time.perf_counter() - begin
+> assert again.prepared == 0 and not again.copied
+> assert (again.clearance == first.clearance).all() and (again.at_least == first.at_least).all()
+>
+> # A changed part alone gives what it gives among the others.
+> one = engine.simulate(part.changed(**{name: values[150]}), motions, around)
+> assert (one.clearance[0] == first.clearance[150]).all() and (one.step[0] == first.step[150]).all()
+>
+> # The scores hold against distances asked one by one: no ball is nearer than they say.
+> q = fg.turns_to(axes)
+> w, v = q[..., None, :1], q[..., None, 1:]
+> b = tool.balls[:, :3].astype(float)
+> centres = places[:, :, None] + b + 2 * np.cross(v, w * b + np.cross(v, np.broadcast_to(b, (runs, steps) + b.shape)))
+> least = np.full(runs, np.inf)
+> for scene, at in [(part, (0, 0, 0))] + around:
+>     d, e, _ = engine.distances(scene, (centres - np.array(at)).reshape(-1, 3))
+>     least = np.minimum(least, (d.reshape(runs, steps, -1) - tool.balls[:, 3]).min(axis=(1, 2)))
+> alone = engine.simulate(part, motions, around)
+> assert (alone.at_least[0] <= least + 2e-3).all()
+> assert (least <= alone.clearance[0] + alone.bound[0] + 2e-3).all()
+>
+> for bad in (
+>     lambda: engine.load_bytes(b"nothing", "nothing.step"),
+>     lambda: part.changed(no_such_size=1.0),
+>     lambda: engine.simulate(vise, motions, sizes={name: [1.0]}),
+> ):
+>     try:
+>         bad()
+>     except fg.Error as e:
+>         assert str(e)
+>     else:
+>         raise AssertionError("that should have failed")
+> print(
+>     f"[ measured ] Python: {len(values)} versions with {runs} motions of {steps} places and a "
+>     f"fixture in {1e3 * took:.1f} ms on {again.device or 'the processor'}"
+> )
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Run by ctest python test_fieldgeom.py testsdata. The same module an AI…]] - `rationale_for` [EXTRACTED]
+- [[__init__.py]] - `imports` [EXTRACTED]
+- [[numpy]] - `imports` [EXTRACTED]
+- [[pathlib]] - `imports_from` [EXTRACTED]
+- [[sys]] - `imports` [EXTRACTED]
+- [[time]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_171

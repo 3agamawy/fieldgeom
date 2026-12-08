@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 16"
+community: "Community 3"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_3
 ---
 
 # docs/ARCHITECTURE.md
@@ -17,6 +17,7 @@ File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHI
 
 Recent commits:
 
+- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `b718c762d` · docs: step 2b as built, and its part of the report
 - 2026-12-05 · `04ba23d09` · docs: step 2a as built, and its report
 - 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-04 · `ade89c4d7` · docs: two references retrieved in a third try; four still missing
-- and 4 earlier
+- and 5 earlier
 
 ### Full text
 
@@ -135,7 +135,7 @@ New in this version:
 | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
 | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
 | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
-| client | bindings (P2) | Python `fieldgeom` | nanobind wrappers over the facade | api |
+| client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34) | api |
 | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
 | client | web (new, P4) | `web/`, TypeScript | browser UI | the service protocol only |
 
@@ -1601,4 +1601,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_16
+#graphify/document #graphify/EXTRACTED #community/Community_3

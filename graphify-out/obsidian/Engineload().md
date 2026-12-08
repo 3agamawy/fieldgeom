@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 150"
-location: "L409"
+community: "Community 266"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_266
 ---
 
 # Engine::load()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::load` · in [[engine.cpp]] · [src/api/engine.cpp:409](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:409)
+`fg::api::Engine::load` · in [[engine.cpp]] · [src/api/engine.cpp:437](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:437)
 
 ```cpp
 std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
@@ -23,7 +23,7 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
   LoadJob::Impl* job = impl.get();
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
-  job->start("load", [job, importers, options] {
+  job->start("load", [job, importers, options, threads = std::max(1U, config_.threads)] {
     // A shape file is the engine's own format, not an import: it is read here.
     if (io::ByteSource* from = job->source.get(); from != nullptr) {
       char head[64] = {};
@@ -31,7 +31,7 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
       if (graph::looks_like_shape(std::string_view(head, n))) {
         std::string text(static_cast<std::size_t>(from->size()), '\0');
         text.resize(from->read_at(0, text));
-        std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job);
+        std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job, threads);
         if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
         job->scene = std::move(scene);
         return JobState::Succeeded;
@@ -67,4 +67,4 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
 - [[shape_scene()]] - `calls` [INFERRED]
 - [[unique_ptr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_266

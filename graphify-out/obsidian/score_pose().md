@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L253"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:253](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:253)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:287](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:287)
 
 ```cpp
 // `reach`: reach_of(body). `designs` can be null.
@@ -67,15 +67,15 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
-- [[Placed_4]] - `references` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
-- [[View_3]] - `references` [EXTRACTED]
+- [[View_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]
 - [[full_score()]] - `calls` [EXTRACTED]
 - [[score_design()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

@@ -37,7 +37,7 @@ inline Interval sqr(const Interval& a) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_25]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[add_hyperbola()]] - `calls` [INFERRED]
 - [[add_parabola()]] - `calls` [INFERRED]

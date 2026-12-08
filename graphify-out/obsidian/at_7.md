@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 214"
-location: "L56"
+community: "Community 211"
+location: "L255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_211
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:56)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:255](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:255)
 
 ```cpp
-  float at[3];            // the origin of the shape, from the design's centre
+  V at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_211

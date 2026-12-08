@@ -94,11 +94,11 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
-- [[TEST()_28]] - `calls` [INFERRED]
+- [[Model_16]] - `references` [EXTRACTED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

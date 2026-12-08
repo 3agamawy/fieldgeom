@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L85"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:85)
+in [[table.cpp]] · [src/boundary/table.cpp:144](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:144)
 
 ```cpp
 class Builder {
  public:
-  explicit Builder(const compile::Program& design) : design_(design) {}
+  Builder(const compile::Program& design, unsigned threads, Memory::Impl* memory)
+      : design_(design), threads_(std::max(1U, threads)), memory_(memory) {}
 
   void run(Table& out) {
     if (design_.tape.empty()) throw Refused{"the design is empty"};
@@ -96,13 +97,12 @@ class Builder {
       case LeafKind::Cone: {
         // From the smaller end, with z towards the larger one.
         const bool up = v[1] > v[0];
-        Carrier c = round(SurfaceKind::Cone, up ? -v[2] : v[2], std::min(v[0], v[1]));
 ```
-*… 320 more lines: [src/boundary/table.cpp:85-484](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:85)*
+*… 320 more lines: [src/boundary/table.cpp:144-543](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:144)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_2]] - `method` [EXTRACTED]
+- [[dot-Builder()]] - `method` [EXTRACTED]
 - [[dot-corner()]] - `method` [EXTRACTED]
 - [[dot-curves()]] - `method` [EXTRACTED]
 - [[dot-faces()]] - `method` [EXTRACTED]
@@ -115,6 +115,7 @@ class Builder {
 - [[dot-keep()_1]] - `method` [EXTRACTED]
 - [[dot-leaving()]] - `method` [EXTRACTED]
 - [[dot-matters()]] - `method` [EXTRACTED]
+- [[dot-meeting()]] - `method` [EXTRACTED]
 - [[dot-merge()]] - `method` [EXTRACTED]
 - [[dot-on_face()]] - `method` [EXTRACTED]
 - [[dot-origin()]] - `method` [EXTRACTED]
@@ -132,6 +133,7 @@ class Builder {
 - [[Curve_4]] - `references` [EXTRACTED]
 - [[Edge_1]] - `references` [EXTRACTED]
 - [[Face_1]] - `contains` [EXTRACTED]
+- [[Impl_2]] - `references` [EXTRACTED]
 - [[Loop_1]] - `contains` [EXTRACTED]
 - [[Piece_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
@@ -139,13 +141,15 @@ class Builder {
 - [[cells_]] - `defines` [EXTRACTED]
 - [[corners_]] - `defines` [EXTRACTED]
 - [[edges_]] - `defines` [EXTRACTED]
-- [[int64_t_3]] - `references` [EXTRACTED]
-- [[map]] - `references` [EXTRACTED]
+- [[int64_t_4]] - `references` [EXTRACTED]
+- [[map_2]] - `references` [EXTRACTED]
+- [[memory_]] - `defines` [EXTRACTED]
 - [[pieces_]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
+- [[threads__2]] - `defines` [EXTRACTED]
 - [[truth_]] - `defines` [EXTRACTED]
 - [[tuple]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

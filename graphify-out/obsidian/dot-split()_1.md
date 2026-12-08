@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L650"
+location: "L743"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:650](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:650)
+in [[table.cpp]] · [src/boundary/table.cpp:743](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:743)
 
 ```cpp
   // Loops that bound one connected face go together. From a low point of each loop a straight
@@ -88,9 +88,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:650](vscode://file/C:/Users/3agamawy
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
-- [[crossings()]] - `calls` [INFERRED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

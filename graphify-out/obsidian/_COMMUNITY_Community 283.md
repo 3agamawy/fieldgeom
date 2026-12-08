@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Near_1]] - code - include/fieldgeom/prim/formula.h
 - [[e_2]] - code - include/fieldgeom/prim/formula.h
-- [[face_20]] - code - include/fieldgeom/prim/formula.h
+- [[face_21]] - code - include/fieldgeom/prim/formula.h
 - [[hair]] - code - include/fieldgeom/prim/formula.h
 - [[to_3]] - code - include/fieldgeom/prim/formula.h
 

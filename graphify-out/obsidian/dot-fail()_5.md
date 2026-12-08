@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L158"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core::fail` · in [[engine.cpp]] · [src/api/engine.cpp:158](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:158)
+`fg::api::Job::Core::fail` · in [[engine.cpp]] · [src/api/engine.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:163)
 
 ```cpp
   // For a job that has failed before it started, so that the caller has one way to learn of
@@ -31,7 +31,7 @@ tags:
 - [[Engineimport_file()]] - `calls` [EXTRACTED]
 - [[Engineload_file()]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
-- [[TEST()_27]] - `calls` [INFERRED]
-- [[string_88]] - `references` [EXTRACTED]
+- [[TEST()_29]] - `calls` [INFERRED]
+- [[string_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

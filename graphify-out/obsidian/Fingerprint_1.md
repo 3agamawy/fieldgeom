@@ -32,10 +32,10 @@ struct Fingerprint {
 ## Connections
 - [[code_1]] - `defines` [EXTRACTED]
 - [[complete_3]] - `defines` [EXTRACTED]
-- [[formula_5]] - `defines` [EXTRACTED]
+- [[formula_6]] - `defines` [EXTRACTED]
 - [[graphfingerprint.h]] - `contains` [EXTRACTED]
 - [[missing]] - `defines` [EXTRACTED]
-- [[place_7]] - `defines` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[place_8]] - `defines` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_233

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 147"
-location: "L230"
+community: "Community 196"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_196
 ---
 
 # .Builder()
@@ -14,41 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:230)
+in [[table.cpp]] · [src/boundary/table.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:146)
 
 ```cpp
-  Builder(const compile::Program& program, const eval::Evaluator& evaluator,
-          const SurfaceOptions& options, JobContext& job)
-      : elements_(program), field_(evaluator, job), options_(options), job_(job) {
-    const Vec3 size = program.bounds.hi - program.bounds.lo;
-    longest_ = std::max({size.x, size.y, size.z});
-    out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
-    field_.within(out_.tolerance / 4);
-    only_solids_ = std::none_of(program.tape.begin(), program.tape.end(), [](const auto& i) {
-      return i.op != compile::Op::Leaf && i.op != compile::Op::Min;
-    });
-    for (std::uint32_t e = 0; e < elements_.size(); ++e) {
-      only_solids_ = only_solids_ && elements_.blob(e);
-    }
-    // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
-    // that its planes do not fall into the planes of a symmetric part.
-    const double side = 1.1 * longest_;
-    while (side / units_ > 2.0 * out_.tolerance && units_ < 4096) units_ *= 2;
-    unit_ = side / units_;
-    out_.smallest_cell = unit_;
-    const Vec3 centre = 0.5 * (program.bounds.lo + program.bounds.hi);
-    origin_ = centre - Vec3{0.5 * side, 0.5 * side, 0.5 * side} + unit_ * Vec3{0.382, 0.414, 0.446};
-  }
+  Builder(const compile::Program& design, unsigned threads, Memory::Impl* memory)
+      : design_(design), threads_(std::max(1U, threads)), memory_(memory) {}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[Evaluator]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
+- [[Builder]] - `method` [EXTRACTED]
+- [[Impl_2]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[SurfaceOptions]] - `references` [EXTRACTED]
-- [[extract()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[build()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_196

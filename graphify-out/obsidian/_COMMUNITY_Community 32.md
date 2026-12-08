@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 40
 ---
 
 # Community 32
 
-**Members:** 42 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_8]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_9]] - code - tools/gen_step_fixtures.py
 - [[dot-add()_8]] - code - tools/gen_step_fixtures.py
 - [[dot-close()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-context()]] - code - tools/gen_step_fixtures.py
@@ -37,7 +37,6 @@ Where its members come from:
 - [[Shape_3]] - code - tools/gen_step_fixtures.py
 - [[Units_1]] - code - tools/gen_step_fixtures.py
 - [[Writer_1]] - code - tools/gen_step_fixtures.py
-- [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
 - [[bspline_curve()]] - code - tools/gen_step_fixtures.py
 - [[drop_context()]] - code - tools/gen_step_fixtures.py
 - [[end_patch()]] - code - tools/gen_step_fixtures.py
@@ -55,7 +54,6 @@ Where its members come from:
 - [[unknown()]] - code - tools/gen_step_fixtures.py
 - [[write_assembly()]] - code - tools/gen_step_fixtures.py
 - [[write_parts()]] - code - tools/gen_step_fixtures.py
-- [[write_spline()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,14 +63,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 20 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Expected Geometry Data]]
-- 2 edges to [[_COMMUNITY_Community 270]]
+- 18 edges to [[_COMMUNITY_Community 81]]
+- 18 edges to [[_COMMUNITY_Community 23]]
+- 15 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
 
 ## Top bridge nodes
-- [[write_parts()]] - degree 46, connects to 4 communities
-- [[write_assembly()]] - degree 14, connects to 4 communities
-- [[real()]] - degree 9, connects to 2 communities
-- [[write_spline()]] - degree 5, connects to 2 communities
+- [[write_parts()]] - degree 46, connects to 3 communities
+- [[write_assembly()]] - degree 14, connects to 3 communities
+- [[single()]] - degree 9, connects to 2 communities
 - [[Writer_1]] - degree 17, connects to 1 community
+- [[real()]] - degree 9, connects to 1 community

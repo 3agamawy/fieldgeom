@@ -57,7 +57,7 @@ void Reader::read_header() {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]

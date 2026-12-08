@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Expected Geometry Data"
+community: "Community 81"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_81
 ---
 
 # find()
@@ -27,4 +27,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:369](vscode://file/C:
 ## Connections
 - [[shell_stats()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/code #graphify/EXTRACTED #community/Community_81

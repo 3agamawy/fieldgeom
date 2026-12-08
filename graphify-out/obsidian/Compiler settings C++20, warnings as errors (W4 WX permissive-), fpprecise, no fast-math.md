@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "concept"
-community: "Community 16"
+community: "Community 36"
 location: "L30"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_16
+  - community/Community_36
 ---
 
 # Compiler settings: C++20, warnings as errors (/W4 /WX /permissive-), /fp:precise, no fast-math
@@ -32,4 +32,4 @@ Open in VS Code: [docs/specs/M0.md:30](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[T2 MSVC is the primary compiler, clang-cl the second]] - `references` [INFERRED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_16
+#graphify/concept #graphify/INFERRED #community/Community_36

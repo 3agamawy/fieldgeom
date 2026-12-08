@@ -463,15 +463,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_28]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()]] - `contains` [EXTRACTED]
-- [[any_place()_1]] - `contains` [EXTRACTED]
+- [[any()_1]] - `contains` [EXTRACTED]
+- [[any_place()_2]] - `contains` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()_1]] - `contains` [EXTRACTED]
+- [[code_of()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
@@ -479,9 +479,9 @@ Opening comment:
 - [[mirrored()]] - `contains` [EXTRACTED]
 - [[model_of()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[set_7]] - `imports` [EXTRACTED]
+- [[set_9]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

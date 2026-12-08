@@ -31,15 +31,15 @@ struct Settings {
 
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[bricks_1]] - `defines` [EXTRACTED]
+- [[bricks_2]] - `defines` [EXTRACTED]
 - [[check_1]] - `defines` [EXTRACTED]
 - [[only_build]] - `defines` [EXTRACTED]
-- [[points_6]] - `defines` [EXTRACTED]
+- [[points_5]] - `defines` [EXTRACTED]
 - [[raster]] - `defines` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
-- [[runs_1]] - `defines` [EXTRACTED]
+- [[run()]] - `references` [EXTRACTED]
+- [[runs_3]] - `defines` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

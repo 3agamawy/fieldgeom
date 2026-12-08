@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 69"
-location: "L79"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::copy` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:79)
+`fg::gpu::BrickEngine::copy` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:78)
 
 ```cpp
   // The bricks, back from the card. Bricks::set is left alone. Not for joined solids.
@@ -24,6 +24,6 @@ tags:
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

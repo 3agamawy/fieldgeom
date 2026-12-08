@@ -91,7 +91,7 @@ FG_HD Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[View_1]] - `references` [EXTRACTED]
 - [[at_least()]] - `calls` [EXTRACTED]
 - [[evaluate()_1]] - `calls` [EXTRACTED]
-- [[inside()_2]] - `calls` [EXTRACTED]
+- [[inside()_1]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
@@ -100,7 +100,7 @@ FG_HD Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[near_of()_1]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_1]] - `calls` [EXTRACTED]
 

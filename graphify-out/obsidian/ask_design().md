@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
-location: "L238"
+community: "Community 132"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_132
 ---
 
 # ask_design()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:238)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:239](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:239)
 
 ```text
 __global__ void ask_design(const Formula* designs, unsigned design, const double* points,
@@ -35,4 +35,4 @@ __global__ void ask_design(const Formula* designs, unsigned design, const double
 - [[Formula_2]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_132

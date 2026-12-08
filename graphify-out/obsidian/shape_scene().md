@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 150"
-location: "L227"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:227](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:227)
+in [[scene.cpp]] · [src/api/scene.cpp:228](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:228)
 
 ```cpp
-std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job) {
+std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job,
+                                         unsigned threads) {
   auto scene = std::make_shared<Scene>();
   scene->import.file.name = std::move(name);
   scene->import.file.format = "fieldgeom shape";
@@ -37,7 +38,7 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
   for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
   scene->program = std::move(compiled.program);
   if (scene->program == nullptr) return scene;
-  scene->faces = std::make_shared<const DesignFaces>(scene->program);
+  scene->faces = std::make_shared<const DesignFaces>(scene->program, threads);
   return scene;
 }
 ```
@@ -49,10 +50,10 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
 - [[Engineload()]] - `calls` [INFERRED]
 - [[H9 a shape file that cannot be read loads as a scene without a field]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
-- [[Scene_21]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

@@ -28,10 +28,10 @@ struct Slice {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_8]] - `references` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
 - [[SliceRequest]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
+- [[at_8]] - `defines` [EXTRACTED]
 - [[axis_2]] - `defines` [EXTRACTED]
 - [[request]] - `defines` [EXTRACTED]
 - [[samples_2]] - `defines` [EXTRACTED]

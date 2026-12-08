@@ -19,8 +19,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[dot-operator()()_7]] - `references` [EXTRACTED]
 - [[along()_1]] - `references` [EXTRACTED]
-- [[cross()_1]] - `references` [EXTRACTED]
-- [[dot()_1]] - `references` [EXTRACTED]
+- [[cross()_2]] - `references` [EXTRACTED]
+- [[dot()_4]] - `references` [EXTRACTED]
 - [[evaluate()_3]] - `references` [EXTRACTED]
 - [[finish_radial()]] - `references` [EXTRACTED]
 - [[foot_of()]] - `references` [EXTRACTED]

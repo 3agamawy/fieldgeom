@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 222"
-location: "L68"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:68)
+in [[table.cpp]] · [src/boundary/table.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:127)
 
 ```cpp
 // One of the two faces at an edge.
@@ -36,6 +36,6 @@ struct Use {
 - [[out_4]] - `defines` [EXTRACTED]
 - [[probe_2]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

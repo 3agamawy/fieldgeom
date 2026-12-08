@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 48"
-location: "L349"
+community: "Community 253"
+location: "L463"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_253
 ---
 
 # slack
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:349)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:463](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:463)
 
 ```cpp
-  std::vector<Vec3> points;  // near the solids, and near where they meet
-  double slack = 0.0;
+  V main;  // off an edge of a shape: the way to the one of its faces that is farther off
+  V line;  // where two planes meet that give lo: the way there, or nothing
+  float slack;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Standing]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_253

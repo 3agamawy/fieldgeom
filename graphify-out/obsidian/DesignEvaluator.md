@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 221"
-location: "L58"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:58)
+in [[engine.cpp]] · [src/api/engine.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:59)
 
 ```cpp
 // The processor's answers for a design whose faces are known. Where the formula is sure of its
@@ -41,10 +41,12 @@ class DesignEvaluator final : public eval::Evaluator {
     if (open.empty() || !known()) return;
     std::vector<eval::Sample> answers(open.size());
     faces_->eval(at, options, answers);
-    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = answers[k];
+    for (std::size_t k = 0; k < open.size(); ++k) {
+      if (answers[k].status == eval::Status::Certified) out[open[k]] = answers[k];
+    }
   }
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
-    (boxes_ && known() ? faces_ : formula_)->range(boxes, out);
+    (boxes_ && design_->whole() && known() ? faces_ : formula_)->range(boxes, out);
   }
 
  private:
@@ -78,7 +80,7 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[faces__2]] - `defines` [EXTRACTED]
 - [[formula__1]] - `defines` [EXTRACTED]
-- [[mutex_2]] - `references` [EXTRACTED]
+- [[mutex_3]] - `references` [EXTRACTED]
 - [[mutex__3]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads__3]] - `defines` [EXTRACTED]

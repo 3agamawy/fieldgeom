@@ -19,6 +19,7 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
@@ -29,6 +30,7 @@ tags:
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
+- [[simulator.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 

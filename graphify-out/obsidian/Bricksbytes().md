@@ -26,6 +26,6 @@ std::size_t Bricks::bytes() const {
 ## Connections
 - [[Bricks]] - `method` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[size_t_35]] - `references` [EXTRACTED]
+- [[size_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

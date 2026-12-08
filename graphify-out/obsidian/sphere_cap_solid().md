@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
+community: "Diagnostics Test Helpers"
 location: "L735"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Diagnostics_Test_Helpers
 ---
 
 # sphere_cap_solid()
@@ -38,13 +38,13 @@ def sphere_cap_solid(name):
 - [[dot-plane()]] - `calls` [INFERRED]
 - [[dot-sphere()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_2]] - `calls` [EXTRACTED]
+- [[Solid_3]] - `calls` [EXTRACTED]
 - [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - `rationale_for` [EXTRACTED]
-- [[add()]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

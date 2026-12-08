@@ -5,7 +5,7 @@ community: "Community 187"
 location: "L55"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_187
 ---
 
@@ -25,6 +25,7 @@ constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-place()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
 - [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
@@ -34,4 +35,4 @@ constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
 - [[vec.h]] - `contains` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/INFERRED #community/Community_187

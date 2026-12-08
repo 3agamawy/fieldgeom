@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L544"
+location: "L637"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:544](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:544)
+in [[table.cpp]] · [src/boundary/table.cpp:637](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:637)
 
 ```cpp
   // The way an edge leaves a corner: at its start when the loop runs along it.
@@ -36,6 +36,5 @@ in [[table.cpp]] · [src/boundary/table.cpp:544](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[unit()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

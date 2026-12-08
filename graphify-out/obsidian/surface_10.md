@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 189"
-location: "L103"
+community: "Community 21"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_21
 ---
 
 # surface
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:103)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:147)
 
 ```cpp
-  const char* surface = "";
+  std::uint32_t surface = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Face]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_21

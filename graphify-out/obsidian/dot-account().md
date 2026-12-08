@@ -113,7 +113,7 @@ void Reader::account() {
 - [[dot-for_each_ref()]] - `calls` [EXTRACTED]
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-role()]] - `calls` [EXTRACTED]
-- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[dot-type_text()]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]

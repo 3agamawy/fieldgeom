@@ -54,6 +54,6 @@ bool fit(const Carrier& a, const Carrier& b, const Walk& w, Curve& k) {
 - [[followed()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

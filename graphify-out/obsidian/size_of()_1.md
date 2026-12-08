@@ -34,7 +34,7 @@ FG_HD int size_of(std::uint32_t head) {
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[uint32_t_62]] - `references` [EXTRACTED]
 - [[vote()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

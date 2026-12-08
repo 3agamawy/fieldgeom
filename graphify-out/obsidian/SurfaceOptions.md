@@ -28,14 +28,14 @@ struct SurfaceOptions {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `references` [EXTRACTED]
+- [[dot-Builder()_1]] - `references` [EXTRACTED]
 - [[Builder_1]] - `references` [EXTRACTED]
 - [[Enginesurface()]] - `references` [EXTRACTED]
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
 - [[max_cells]] - `defines` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
-- [[tolerance_2]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[tolerance_1]] - `defines` [EXTRACTED]
+- [[uint32_t_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

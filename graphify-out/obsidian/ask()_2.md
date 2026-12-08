@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
 community: "Community 29"
-location: "L33"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:33)
+in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:34)
 
 ```cpp
 // What the reference says about a pose. Where it cannot tell either, the floor still holds.
@@ -81,6 +81,6 @@ Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose&
 - [[Stand]] - `references` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
-- [[span_20]] - `references` [EXTRACTED]
+- [[span_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

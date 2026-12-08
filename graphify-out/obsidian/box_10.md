@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 27"
-location: "L135"
+community: "Community 20"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_20
 ---
 
 # box
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:135)
+in [[table.cpp]] · [src/boundary/table.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:118)
 
 ```cpp
-  Box3 box = Box3::everything();
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slot_1]] - `defines` [EXTRACTED]
+- [[Piece_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_20

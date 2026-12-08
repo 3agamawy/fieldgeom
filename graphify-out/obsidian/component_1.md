@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 52"
-location: "L90"
+community: "Community 135"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_135
 ---
 
 # component
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:90)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:46)
 
 ```cpp
-    std::int32_t component = -1;  // of its first product, or the one made for it
+  std::uint32_t component = 0;  // index into Assembly::components
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group]] - `defines` [EXTRACTED]
+- [[Occurrence]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_135

@@ -28,7 +28,6 @@ const char* side_of(const eval::Sample& s) {
 ## Connections
 - [[Sample_6]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[score_solid()]] - `calls` [INFERRED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

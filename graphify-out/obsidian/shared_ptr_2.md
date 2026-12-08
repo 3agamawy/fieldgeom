@@ -17,8 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Compiled]] - `references` [EXTRACTED]
-- [[Leaf]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
+- [[DesignFacesDesignFaces()]] - `references` [EXTRACTED]
+- [[DesignFacesget()]] - `references` [EXTRACTED]
+- [[build_scene()]] - `references` [EXTRACTED]
+- [[changed()]] - `references` [EXTRACTED]
+- [[shape_scene()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

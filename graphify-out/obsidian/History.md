@@ -54,12 +54,12 @@ class History {
 - [[Historyredo()]] - `method` [EXTRACTED]
 - [[Historyundo()]] - `method` [EXTRACTED]
 - [[Shape_14]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `references` [EXTRACTED]
+- [[TEST()_1]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 - [[labels_]] - `defines` [EXTRACTED]
 - [[revisions_]] - `defines` [EXTRACTED]
-- [[size_t_14]] - `references` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 - [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_197

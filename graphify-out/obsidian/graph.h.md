@@ -223,7 +223,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_10]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Graph]] - `contains` [EXTRACTED]
 - [[Kind_2]] - `contains` [EXTRACTED]
 - [[Node]] - `contains` [EXTRACTED]
@@ -246,11 +246,11 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_28]] - `imports` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
-- [[string_view_33]] - `imports` [EXTRACTED]
+- [[span_29]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
+- [[string_view_34]] - `imports` [EXTRACTED]
 - [[variant]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

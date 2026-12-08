@@ -112,11 +112,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:473](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[grows_at()]] - `calls` [EXTRACTED]
 - [[left_of()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

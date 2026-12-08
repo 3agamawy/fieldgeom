@@ -16,17 +16,17 @@ Where its members come from:
 ## Members
 - [[Foot_1]] - code - include/fieldgeom/prim/formula.h
 - [[View_1]] - code - include/fieldgeom/prim/formula.h
-- [[at_5]] - code - include/fieldgeom/prim/formula.h
+- [[at_7]] - code - include/fieldgeom/prim/formula.h
 - [[centre_1]] - code - include/fieldgeom/prim/formula.h
-- [[count_7]] - code - include/fieldgeom/prim/formula.h
+- [[count_9]] - code - include/fieldgeom/prim/formula.h
 - [[evaluate()_1]] - code - include/fieldgeom/prim/formula.h
-- [[face_14]] - code - include/fieldgeom/prim/formula.h
+- [[face_13]] - code - include/fieldgeom/prim/formula.h
 - [[out_3]] - code - include/fieldgeom/prim/formula.h
 - [[point()]] - code - include/fieldgeom/prim/formula.h
-- [[run()_2]] - code - include/fieldgeom/prim/formula.h
+- [[run()_1]] - code - include/fieldgeom/prim/formula.h
 - [[step_at()]] - code - include/fieldgeom/prim/formula.h
 - [[steps]] - code - include/fieldgeom/prim/formula.h
-- [[uint32_t_26]] - code
+- [[uint32_t_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,8 +45,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[uint32_t_26]] - degree 11, connects to 6 communities
-- [[run()_2]] - degree 13, connects to 4 communities
+- [[uint32_t_31]] - degree 11, connects to 6 communities
+- [[run()_1]] - degree 13, connects to 4 communities
 - [[View_1]] - degree 11, connects to 3 communities
 - [[evaluate()_1]] - degree 6, connects to 3 communities
 - [[step_at()]] - degree 6, connects to 3 communities

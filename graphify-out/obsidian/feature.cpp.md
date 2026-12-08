@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_82
 ---
 
 # feature.cpp
@@ -487,8 +487,8 @@ Opening comment:
 - [[reaches()]] - `contains` [EXTRACTED]
 - [[relation_name()]] - `contains` [EXTRACTED]
 - [[resolve()]] - `contains` [EXTRACTED]
-- [[set_7]] - `imports` [EXTRACTED]
+- [[set_9]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[validate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_82

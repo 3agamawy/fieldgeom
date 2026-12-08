@@ -38,9 +38,9 @@ struct Datum {
 - [[args_2]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[id_17]] - `defines` [EXTRACTED]
-- [[kind_25]] - `defines` [EXTRACTED]
-- [[name_31]] - `defines` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[vector_88]] - `references` [EXTRACTED]
+- [[kind_26]] - `defines` [EXTRACTED]
+- [[name_33]] - `defines` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
+- [[vector_93]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

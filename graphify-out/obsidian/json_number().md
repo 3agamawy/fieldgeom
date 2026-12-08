@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L123"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:123)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:124)
 
 ```cpp
 // A number as the tool's JSON writes it.
@@ -30,8 +30,8 @@ std::string json_number(double v) {
 
 ## Connections
 - [[JsonWriter]] - `references` [INFERRED]
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

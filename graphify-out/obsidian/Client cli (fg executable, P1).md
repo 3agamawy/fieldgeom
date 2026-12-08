@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | client | bindings (P2) | Python `fieldgeom` | nanobind wrappers over the facade | api |
+> | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34) | api |
 
 Open in VS Code: [docs/ARCHITECTURE.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:105)
 <!-- context:end -->

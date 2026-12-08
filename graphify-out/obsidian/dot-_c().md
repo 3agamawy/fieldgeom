@@ -30,6 +30,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:287](vscode://file/C:
 - [[dot-line()_1]] - `calls` [EXTRACTED]
 - [[dot-parabola()]] - `calls` [EXTRACTED]
 - [[dot-spline()_1]] - `calls` [EXTRACTED]
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

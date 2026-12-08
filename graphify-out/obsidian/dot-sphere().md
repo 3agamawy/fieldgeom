@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
+community: "Diagnostics Test Helpers"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Diagnostics_Test_Helpers
 ---
 
 # .sphere()
@@ -25,9 +25,9 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:329](vscode://file/C:
 ## Connections
 - [[dot-_s()]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 - [[sphere_bands_solid()]] - `calls` [INFERRED]
 - [[sphere_cap_solid()]] - `calls` [INFERRED]
 - [[sphere_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

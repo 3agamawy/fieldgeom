@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 124"
+community: "Community 308"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_308
 ---
 
 # .get()
@@ -20,7 +20,7 @@ tags:
   std::shared_ptr<GpuEvaluator> get(std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:173):
+Defined at [src/api/gpu_evaluator.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:159):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
@@ -47,7 +47,7 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_308

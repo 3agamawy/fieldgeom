@@ -127,7 +127,7 @@ void Reader::read_structure() {
 - [[dot-resolve_mapped()]] - `calls` [EXTRACTED]
 - [[dot-resolve_usage()]] - `calls` [EXTRACTED]
 - [[dot-role()]] - `calls` [EXTRACTED]
-- [[dot-run()_1]] - `calls` [EXTRACTED]
+- [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[dot-scan_items()]] - `calls` [EXTRACTED]
 - [[dot-text()_1]] - `calls` [EXTRACTED]
 - [[dot-use()_6]] - `calls` [EXTRACTED]

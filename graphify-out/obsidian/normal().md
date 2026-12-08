@@ -40,10 +40,6 @@ Vec3 normal(const Carrier& c, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-faces()]] - `calls` [INFERRED]
-- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-join()_2]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[common_point()]] - `calls` [EXTRACTED]

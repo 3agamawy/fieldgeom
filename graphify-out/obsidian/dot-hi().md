@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 108"
+community: "Community 60"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_108
+  - community/Community_60
 ---
 
 # .hi()
@@ -33,7 +33,7 @@ tags:
 - [[FaceSetbuild()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
 - [[certainly_less()]] - `calls` [INFERRED]
@@ -45,12 +45,12 @@ tags:
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [INFERRED]
-- [[hull()]] - `calls` [INFERRED]
+- [[hull()_1]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
-- [[make_stretch()_1]] - `calls` [INFERRED]
+- [[make_stretch()]] - `calls` [INFERRED]
 - [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
@@ -66,11 +66,11 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[side_by_nearest()]] - `calls` [INFERRED]
-- [[sign_of()]] - `calls` [INFERRED]
 - [[sign_of()_1]] - `calls` [INFERRED]
+- [[sign_of()]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_108
+#graphify/code #graphify/INFERRED #community/Community_60

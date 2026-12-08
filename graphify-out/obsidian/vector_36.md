@@ -17,13 +17,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-inside()]] - `references` [EXTRACTED]
 - [[dot-join()_2]] - `references` [EXTRACTED]
 - [[dot-keep()_1]] - `references` [EXTRACTED]
+- [[dot-meeting()]] - `references` [EXTRACTED]
 - [[dot-on_face()]] - `references` [EXTRACTED]
 - [[dot-split()_1]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
 - [[Face_1]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
+- [[MemoryImpl]] - `references` [EXTRACTED]
 - [[Piece_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

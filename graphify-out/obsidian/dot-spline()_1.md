@@ -24,7 +24,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:310](vscode://file/C:
 
 ## Connections
 - [[dot-_c()]] - `calls` [EXTRACTED]
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [INFERRED]
 - [[sphere_bands_solid()]] - `calls` [INFERRED]
 - [[spline_geo()]] - `calls` [EXTRACTED]

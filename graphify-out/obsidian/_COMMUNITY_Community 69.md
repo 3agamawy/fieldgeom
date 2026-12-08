@@ -22,35 +22,35 @@ Where its members come from:
 - [[dot-empty()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[dot-join()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[dot-keep()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-load()_1]] - code - src/api/formula_evaluator.h
 - [[dot-score()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[Case_2]] - code - bench/design_speed.cpp
-- [[Clock_5]] - code - bench/design_speed.cpp
-- [[Formula_11]] - code
+- [[Formula_13]] - code
 - [[check()_4]] - code - bench/design_speed.cpp
 - [[compare()_2]] - code - bench/design_speed.cpp
-- [[design_speed.cpp]] - code - bench/design_speed.cpp
 - [[fail()]] - code - bench/design_speed.cpp
-- [[formula_10]] - code - bench/design_speed.cpp
-- [[load()_1]] - code - bench/design_speed.cpp
-- [[main()_9]] - code - bench/design_speed.cpp
-- [[name_30]] - code - bench/design_speed.cpp
+- [[formula_12]] - code - bench/design_speed.cpp
+- [[load()_2]] - code - bench/design_speed.cpp
+- [[main()_8]] - code - bench/design_speed.cpp
+- [[name_32]] - code - bench/design_speed.cpp
 - [[on_gpu()]] - code - bench/design_speed.cpp
 - [[passes()]] - code - bench/design_speed.cpp
-- [[poses_2]] - code - bench/design_speed.cpp
+- [[poses_6]] - code - bench/design_speed.cpp
 - [[prepare()_1]] - code - bench/design_speed.cpp
 - [[shape_23]] - code - bench/design_speed.cpp
-- [[since()_3]] - code - bench/design_speed.cpp
-- [[size_t_30]] - code
-- [[span_24]] - code
+- [[since()_4]] - code - bench/design_speed.cpp
+- [[size_t_33]] - code
+- [[span_25]] - code
 - [[steady()]] - code - bench/design_speed.cpp
-- [[string_76]] - code
+- [[string_81]] - code
+- [[string_82]] - code
 - [[table_1]] - code - bench/design_speed.cpp
-- [[time_point_3]] - code
+- [[time_point_4]] - code
 - [[tool()_1]] - code - bench/design_speed.cpp
-- [[unique_ptr_12]] - code
-- [[vector_81]] - code
+- [[unique_ptr_16]] - code
+- [[vector_85]] - code
 - [[versions()]] - code - bench/design_speed.cpp
 - [[whole()]] - code - bench/design_speed.cpp
 
@@ -62,30 +62,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 26]]
+- 16 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 29]]
 - 5 edges to [[_COMMUNITY_Community 131]]
 - 4 edges to [[_COMMUNITY_Community 202]]
-- 4 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 196]]
+- 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 162]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 145]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 239]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[BrickEngine]] - degree 32, connects to 8 communities
-- [[design_speed.cpp]] - degree 32, connects to 6 communities
-- [[Case_2]] - degree 17, connects to 3 communities
-- [[check()_4]] - degree 13, connects to 3 communities
-- [[passes()]] - degree 8, connects to 3 communities
+- [[BrickEngine]] - degree 34, connects to 9 communities
+- [[Case_2]] - degree 17, connects to 4 communities
+- [[passes()]] - degree 8, connects to 4 communities
+- [[check()_4]] - degree 12, connects to 3 communities
+- [[whole()]] - degree 9, connects to 3 communities

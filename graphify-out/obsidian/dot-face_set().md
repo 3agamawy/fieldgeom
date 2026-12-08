@@ -80,7 +80,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:343](vscode://file/C:/Users/3agam
 - [[Context_1]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_11]] - `references` [EXTRACTED]
+- [[Node_10]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L314"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:314](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:314)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:348](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:348)
 
 ```cpp
 // First without the second look, and then with it where that left the pose open.
@@ -29,16 +29,16 @@ inline PoseScore full_score(const Placed* solids, std::uint32_t count,
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[Placed_4]] - `references` [EXTRACTED]
+- [[Placed_3]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
-- [[View_3]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `calls` [INFERRED]
+- [[View_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]
 - [[is_open()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

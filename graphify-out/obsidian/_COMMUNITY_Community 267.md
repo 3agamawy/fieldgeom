@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Array_9]] - code - include/fieldgeom/core/json_value.h
+- [[Array_11]] - code - include/fieldgeom/core/json_value.h
 - [[Bool]] - code - include/fieldgeom/core/json_value.h
 - [[Null]] - code - include/fieldgeom/core/json_value.h
 - [[Number]] - code - include/fieldgeom/core/json_value.h
 - [[Object]] - code - include/fieldgeom/core/json_value.h
-- [[String_95]] - code - include/fieldgeom/core/json_value.h
+- [[String_100]] - code - include/fieldgeom/core/json_value.h
 - [[Type]] - code - include/fieldgeom/core/json_value.h
 
 ## Live Query (requires Dataview plugin)
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
 - [[Type]] - degree 9, connects to 2 communities

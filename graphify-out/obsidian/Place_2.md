@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "apps/fg/simulate.cpp"
 type: "code"
-community: "Community 103"
-location: "L60"
+community: "Community 97"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_97
 ---
 
 # Place
@@ -14,31 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::mesh::Elements::Place` · in [[elements.h]] · [src/mesh/elements.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:60)
+in [[simulate.cpp]] · [apps/fg/simulate.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/simulate.cpp:66)
 
 ```cpp
-  // A leaf in the world, in plain numbers: own = m * p + c, and an own length times `stretch` is
-  // a world length.
-  struct Place {
-    double m[3][3] = {};
-    Vec3 c;
-    double stretch = 1.0;
-    double level = 0.0;  // the surface is where the leaf's distance is this, in the leaf's lengths
-    std::uint32_t leaf = 0;
-    bool rounded = false;
-  };
+struct Place {
+  Vec3 at;
+  Vec3 axis{0.0, 0.0, 1.0};
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Elements]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[c]] - `defines` [EXTRACTED]
-- [[leaf_1]] - `defines` [EXTRACTED]
-- [[level_2]] - `defines` [EXTRACTED]
-- [[m]] - `defines` [EXTRACTED]
-- [[rounded]] - `defines` [EXTRACTED]
-- [[stretch_1]] - `defines` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[at_18]] - `defines` [EXTRACTED]
+- [[axis_4]] - `defines` [EXTRACTED]
+- [[place_of()]] - `references` [EXTRACTED]
+- [[simulate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_97

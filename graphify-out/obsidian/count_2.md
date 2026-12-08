@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 116"
-location: "L160"
+community: "Community 122"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_122
 ---
 
 # count
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:160)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:69)
 
 ```cpp
   std::uint32_t count = 0;
@@ -22,6 +22,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:160](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[Sheet]] - `defines` [EXTRACTED]
+- [[Node_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_122

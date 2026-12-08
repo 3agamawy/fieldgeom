@@ -33,7 +33,7 @@ Where its members come from:
 - [[kept__1]] - code - src/gpu/brick_engine.cu
 - [[multimap]] - code
 - [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_23]] - code
+- [[size_t_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,12 +44,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 19 edges to [[_COMMUNITY_Community 131]]
-- 3 edges to [[_COMMUNITY_Community 132]]
-- 3 edges to [[_COMMUNITY_Community 104]]
+- 6 edges to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[OnCard]] - degree 23, connects to 3 communities
-- [[size_t_23]] - degree 14, connects to 3 communities
+- [[OnCard]] - degree 23, connects to 2 communities
+- [[size_t_26]] - degree 14, connects to 2 communities
 - [[Array]] - degree 13, connects to 2 communities
 - [[dot-take()_4]] - degree 7, connects to 1 community
 - [[dot-grow()_2]] - degree 6, connects to 1 community

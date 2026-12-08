@@ -69,7 +69,7 @@ def cross_hole_solid(name, big, h, small, n=32):
 - [[dot-spline()_1]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A cylinder about z, from -h to h, with a hole drilled through it along x. The…]] - `rationale_for` [EXTRACTED]
-- [[Solid_2]] - `calls` [EXTRACTED]
+- [[Solid_3]] - `calls` [EXTRACTED]
 - [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[point()_1]] - `contains` [EXTRACTED]

@@ -82,7 +82,7 @@ void write_parts(JsonWriter& j, const ImportResult& r, const ModelExtent& x) {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[box()_1]] - `calls` [EXTRACTED]
+- [[box()_2]] - `calls` [EXTRACTED]
 - [[closed()]] - `calls` [EXTRACTED]
 - [[edges_by_kind()]] - `calls` [EXTRACTED]
 - [[faces_by_kind()]] - `calls` [EXTRACTED]

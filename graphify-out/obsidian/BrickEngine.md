@@ -37,9 +37,8 @@ class BrickEngine {
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
   // As brep::score, for the poses that `take` hands out. Only the scores come back.
-  virtual bool score(std::span<const brep::brick::Ball> body,
-                     std::span<const brep::brick::Pose> poses, float tolerance,
-                     const TakePoses& take, std::span<brep::brick::Score> runs,
+  virtual bool score(std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
+                     float tolerance, const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
   // Copies poses to the card, where they stay: while score() is given the same span it does not
   // copy them again. Poses that were changed have to be kept again.
@@ -82,11 +81,13 @@ class BrickEngine {
 - [[BrickEnginejoin()]] - `method` [EXTRACTED]
 - [[Engine]] - `inherits` [EXTRACTED]
 - [[FormulaCard]] - `references` [EXTRACTED]
+- [[Simulator]] - `references` [EXTRACTED]
+- [[Solid_1]] - `references` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
 - [[check()_4]] - `references` [EXTRACTED]
 - [[compare()_2]] - `references` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
-- [[load()_1]] - `references` [EXTRACTED]
+- [[load()_2]] - `references` [EXTRACTED]
 - [[on_gpu()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[steady()]] - `references` [EXTRACTED]

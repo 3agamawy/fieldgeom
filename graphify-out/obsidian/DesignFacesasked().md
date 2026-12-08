@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 44"
-location: "L265"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::asked` · in [[scene.cpp]] · [src/api/scene.cpp:265](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:265)
+`fg::api::DesignFaces::asked` · in [[scene.cpp]] · [src/api/scene.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:329)
 
 ```cpp
 bool DesignFaces::asked() const {

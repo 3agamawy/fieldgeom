@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 78"
+community: "Community 240"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_240
 ---
 
 # mm()
@@ -25,8 +25,8 @@ std::string mm(double v) { return number(v, 1e6); }
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_240

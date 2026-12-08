@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "Community 137"
+community: "Community 3"
 location: "L58"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_3
 ---
 
 # STEP, DWG, PDF and STL import were out of scope
@@ -25,4 +25,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:58](vscode://file/C:/Users/3a
 - [[STEP reading is our own and read-only parse STEP and convert it to fields]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_137
+#graphify/concept #graphify/EXTRACTED #community/Community_3

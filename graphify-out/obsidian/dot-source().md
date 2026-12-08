@@ -26,9 +26,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()]] - `calls` [INFERRED]
 - [[Formula]] - `method` [EXTRACTED]
 - [[From]] - `references` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

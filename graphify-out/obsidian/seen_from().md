@@ -35,10 +35,10 @@ std::uint64_t seen_from(const Model& m, Counter& counter, const Frame3& frame) {
 ## Connections
 - [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[mixed()]] - `calls` [INFERRED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

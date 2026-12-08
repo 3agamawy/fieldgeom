@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 124"
+community: "Community 26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_26
 ---
 
 # new
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_124
+#graphify/concept #graphify/EXTRACTED #community/Community_26

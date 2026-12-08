@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 282"
+community: "Community 186"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_186
 ---
 
 # text_of()
@@ -29,6 +29,6 @@ std::string text_of(double v) {
 ## Connections
 - [[edited()]] - `calls` [EXTRACTED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_186

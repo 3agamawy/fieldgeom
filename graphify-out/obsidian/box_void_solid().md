@@ -30,7 +30,7 @@ def box_void_solid(name):
 <!-- context:end -->
 
 ## Connections
-- [[add()]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]

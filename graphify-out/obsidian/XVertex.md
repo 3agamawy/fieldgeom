@@ -27,7 +27,7 @@ struct XVertex {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[id_2]] - `defines` [EXTRACTED]
+- [[id_1]] - `defines` [EXTRACTED]
 - [[p_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]

@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:332](vscode://file/C:
 ## Connections
 - [[dot-_s()]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
 - [[torus_piece_solid()]] - `calls` [INFERRED]
 - [[torus_solid()]] - `calls` [INFERRED]

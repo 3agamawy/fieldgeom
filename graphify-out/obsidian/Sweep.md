@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 176"
+community: "Community 311"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_311
 ---
 
 # Sweep
@@ -24,10 +24,10 @@ enum class Sweep : std::uint8_t { Minor, Half, Major, Full };  // less than half
 
 ## Connections
 - [[Full]] - `case_of` [EXTRACTED]
-- [[Half_1]] - `case_of` [EXTRACTED]
+- [[Half_2]] - `case_of` [EXTRACTED]
 - [[Major]] - `case_of` [EXTRACTED]
 - [[Minor]] - `case_of` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_311

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 75"
-location: "L157"
+community: "Community 71"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_71
 ---
 
 # TEST()
@@ -14,49 +14,62 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157)
+in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Assembly.EachSolidIsStoredOnceAndPlacedByItsOccurrences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157): ----------------------------------------------------------------------------- structure Three solids, nine placements: the file's parts are stored once and placed by Transform nodes, and the leaves of the program are the placed parts of the importer's own walk.
-- [`Assembly.ClearPointsAreCertifiedAndContactsAreBoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:194): ------------------------------------------------------------------- criteria 12 and 18 Where the nearest part's closest point is clear of the other parts the result is certified, equals the smallest part distance and names the right occurrence. Where that point lies on or in another part the result is bound-only. No result of any status says more than is true.
-- [`Scene.APartAloneIsItsSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:271): --------------------------------------------------------------------------- one part A file with one part and no assembly: the field is the solid itself, placed by nothing.
-- [`Scene.WhatASolidCannotAnswerIsInTheDiagnostics`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:310): ----------------------------------------------------------------- what cannot be answered The scene is built whatever the solids are like, and says what they cannot answer.
-- [`Scene.AnImportWithoutASolidHasNoProgram`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:333): An import without a solid has no field, and the scene says so.
-- [`Scene.AnAssemblyThatExpandsBeyondTheLimitIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:365): A file can place far more solids than it has lines. The solid is stored once whatever the number of placements, and beyond the limit no field is built and the scene says so.
-- [`Scene.AnAssemblyThatBreaksItsPromisesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:388): Importers promise an assembly without cycles and with every part in a component. A scene does not rely on it: what it cannot follow it leaves out, and it says so.
-- [`Scene.TheCycleFileGivesTheAssemblyWithoutTheCycle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:421): The file with a component that uses itself: the reader reports the cycle and leaves the use out, and the field is the rest of the assembly.
-- [`Scene.ACancelledJobBuildsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:431): A cancelled job publishes nothing.
-- [`Scene.BuildingTwiceGivesTheSameField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:440): The same file gives the same graph, the same program and the same answers every time.
+- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
+- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
+- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
+- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
+- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
+- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
+- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
+- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
+- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
+- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
+- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
+- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
+- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
+- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
+- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
+- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
+- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:351)
+- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:363)
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_5]] - `calls` [INFERRED]
-- [[ACancelledJobBuildsNothing]] - `references` [EXTRACTED]
-- [[APartAloneIsItsSolid]] - `references` [EXTRACTED]
-- [[AnAssemblyThatBreaksItsPromisesIsReported]] - `references` [EXTRACTED]
-- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - `references` [EXTRACTED]
-- [[AnImportWithoutASolidHasNoProgram]] - `references` [EXTRACTED]
-- [[Assembly]] - `references` [EXTRACTED]
-- [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
-- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
-- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
-- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
-- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
-- [[assembly_points()]] - `calls` [EXTRACTED]
-- [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[face_cloud()]] - `calls` [INFERRED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[names()]] - `calls` [EXTRACTED]
-- [[reference()]] - `calls` [EXTRACTED]
-- [[scene_of()]] - `calls` [EXTRACTED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[to_string()_2]] - `calls` [INFERRED]
-- [[tower()]] - `calls` [EXTRACTED]
-- [[truth()]] - `calls` [EXTRACTED]
-- [[twin_of()]] - `calls` [INFERRED]
+- [[AnyPerpendicular]] - `references` [EXTRACTED]
+- [[Arithmetic]] - `references` [EXTRACTED]
+- [[BaseName]] - `references` [EXTRACTED]
+- [[BrepModel]] - `references` [EXTRACTED]
+- [[ByteSource]] - `references` [EXTRACTED]
+- [[ComposeAndInverse]] - `references` [EXTRACTED]
+- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
+- [[CrossIsRightHanded]] - `references` [EXTRACTED]
+- [[DefaultIsIdentity]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
+- [[FileSource]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[IsFinite]] - `references` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
+- [[KindNamesAndExactness]] - `references` [EXTRACTED]
+- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
+- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
+- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
+- [[MemorySource]] - `references` [EXTRACTED]
+- [[NullContextNeverCancels]] - `references` [EXTRACTED]
+- [[SeverityNames]] - `references` [EXTRACTED]
+- [[Sha256]] - `references` [EXTRACTED]
+- [[StandardExamples]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[bytes_of()]] - `calls` [EXTRACTED]
+- [[core_test.cpp]] - `contains` [EXTRACTED]
+- [[random_vec()]] - `calls` [EXTRACTED]
+- [[uniform()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_71

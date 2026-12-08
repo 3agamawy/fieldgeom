@@ -19,10 +19,10 @@ Where its members come from:
 - [[facts]] - code - include/fieldgeom/prim/formula.h
 - [[finish()]] - code - include/fieldgeom/prim/formula.h
 - [[greatest()]] - code - include/fieldgeom/prim/formula.h
-- [[hi_2]] - code - include/fieldgeom/prim/formula.h
-- [[inside()_2]] - code - include/fieldgeom/prim/formula.h
+- [[hi_3]] - code - include/fieldgeom/prim/formula.h
+- [[inside()_1]] - code - include/fieldgeom/prim/formula.h
 - [[least()_2]] - code - include/fieldgeom/prim/formula.h
-- [[lo_2]] - code - include/fieldgeom/prim/formula.h
+- [[lo_3]] - code - include/fieldgeom/prim/formula.h
 - [[min_of()]] - code - include/fieldgeom/prim/formula.h
 - [[negated()]] - code - include/fieldgeom/prim/formula.h
 - [[outside()]] - code - include/fieldgeom/prim/formula.h

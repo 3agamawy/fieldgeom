@@ -19,13 +19,13 @@ Where its members come from:
 - [[degree]] - code - tests/spline_test.cpp
 - [[knots]] - code - tests/spline_test.cpp
 - [[length_of()]] - code - tests/spline_test.cpp
-- [[name_8]] - code - tests/spline_test.cpp
+- [[name_7]] - code - tests/spline_test.cpp
 - [[points_4]] - code - tests/spline_test.cpp
 - [[same_sense]] - code - tests/spline_test.cpp
-- [[size_t_5]] - code
-- [[t0]] - code - tests/spline_test.cpp
-- [[t1]] - code - tests/spline_test.cpp
-- [[uint32_t_9]] - code
+- [[size_t_6]] - code
+- [[t0_1]] - code - tests/spline_test.cpp
+- [[t1_1]] - code - tests/spline_test.cpp
+- [[uint32_t_8]] - code
 - [[vector_12]] - code
 - [[weights]] - code - tests/spline_test.cpp
 - [[written]] - code - tests/spline_test.cpp

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_26
 ---
 
 # formula_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp) · 150 lines
+File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp) · 152 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (150 lines)
+> [!abstract]- Full source (152 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "formula_evaluator.h"
@@ -163,7 +164,9 @@ Opening comment:
 >     if (exact_ == nullptr) exact_ = eval::make_reference_evaluator(scene_->exact(), threads_);
 >     said.resize(open.size());
 >     exact_->eval(ask, options, said);
->     for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = said[k];
+>     for (std::size_t k = 0; k < open.size(); ++k) {
+>       if (said[k].status == eval::Status::Certified) out[open[k]] = said[k];
+>     }
 >   }
 >   use_.asking += since(start);
 > }
@@ -192,8 +195,8 @@ Opening comment:
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
+- [[since()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_26

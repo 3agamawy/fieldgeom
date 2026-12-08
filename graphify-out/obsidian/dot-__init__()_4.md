@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L952"
+community: "Community 235"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_235
 ---
 
 # .__init__()
@@ -14,17 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:952](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:952)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:260](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:260)
 
 ```python
-    def __init__(self, length='mm', angle='rad'):
-        self.length, self.angle = length, angle
-        self.len = {'mm': 1.0, 'inch': 25.4, 'm': 1000.0}[length]
-        self.ang = {'rad': 1.0, 'deg': 0.017453292519943295}[angle]
+    def __init__(self, threads: int | None = None, gpu: bool = True):
+        why = c.create_string_buffer(_ROOM)
+        self._handle = _lib.fg_engine(threads or min(8, os.cpu_count() or 1), gpu, why, _ROOM)
+        if not self._handle:
+            raise Error(_said(why))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Units_1]] - `method` [EXTRACTED]
+- [[Engine_2]] - `method` [EXTRACTED]
+- [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_235

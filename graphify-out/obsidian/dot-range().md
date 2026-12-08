@@ -20,7 +20,7 @@ tags:
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override;
 ```
 
-Defined at [src/api/formula_evaluator.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:141):
+Defined at [src/api/formula_evaluator.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:143):
 
 ```cpp
 void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out) const {
@@ -35,6 +35,6 @@ void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range>
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[Range]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_217

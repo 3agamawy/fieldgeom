@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_38
 ---
 
 # vector
@@ -17,6 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[compare()_1]] - `references` [EXTRACTED]
+- [[Walk]] - `references` [EXTRACTED]
+- [[add_line()]] - `references` [EXTRACTED]
+- [[add_round()]] - `references` [EXTRACTED]
+- [[crossings()]] - `references` [EXTRACTED]
+- [[followed()]] - `references` [EXTRACTED]
+- [[meet()_1]] - `references` [EXTRACTED]
+- [[meet_flat()]] - `references` [EXTRACTED]
+- [[pipe_and_bend()]] - `references` [EXTRACTED]
+- [[plane_cylinder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_38

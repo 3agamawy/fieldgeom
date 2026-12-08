@@ -26,7 +26,7 @@ struct Case {
 <!-- context:end -->
 
 ## Connections
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
 - [[Shape_13]] - `references` [EXTRACTED]
 - [[at()_2]] - `references` [EXTRACTED]
 - [[cases()]] - `references` [EXTRACTED]
@@ -38,6 +38,6 @@ struct Case {
 - [[query_points()]] - `references` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
 - [[shape_12]] - `defines` [EXTRACTED]
-- [[size_4]] - `defines` [EXTRACTED]
+- [[size_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

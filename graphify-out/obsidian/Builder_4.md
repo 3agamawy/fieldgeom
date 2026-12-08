@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L22"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:22)
+in [[scene.cpp]] · [src/api/scene.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)
 
 ```cpp
 class Builder {
@@ -98,30 +98,30 @@ class Builder {
     return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
                         std::span<const graph::Scalar>(), name);
 ```
-*… 114 more lines: [src/api/scene.cpp:22-215](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:22)*
+*… 114 more lines: [src/api/scene.cpp:23-216](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `method` [EXTRACTED]
+- [[dot-Builder()_2]] - `method` [EXTRACTED]
 - [[dot-at()_1]] - `method` [EXTRACTED]
 - [[dot-component()]] - `method` [EXTRACTED]
 - [[dot-count()_3]] - `method` [EXTRACTED]
 - [[dot-order()]] - `method` [EXTRACTED]
-- [[dot-run()_5]] - `method` [EXTRACTED]
+- [[dot-run()_6]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `method` [EXTRACTED]
 - [[dot-unite()]] - `method` [EXTRACTED]
 - [[dot-usable()]] - `method` [EXTRACTED]
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_21]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed__1]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[uint64_t_34]] - `references` [EXTRACTED]
+- [[vector_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

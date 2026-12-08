@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Expected Geometry Data"
+community: "Community 81"
 location: "L1064"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Expected_Geometry_Data
+  - community/Community_81
 ---
 
 # What a reader holds after converting a written value: (v / k) * k.
@@ -25,4 +25,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[scaled()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Expected_Geometry_Data
+#graphify/rationale #graphify/EXTRACTED #community/Community_81

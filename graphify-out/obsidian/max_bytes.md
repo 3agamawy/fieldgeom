@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 150"
+community: "Community 88"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_88
 ---
 
 # max_bytes
@@ -24,4 +24,4 @@ in [[importer.h]] · [include/fieldgeom/io/importer.h:126](vscode://file/C:/User
 ## Connections
 - [[ImportOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L207"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:207](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:207)
+in [[table.cpp]] · [src/boundary/table.cpp:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:267)
 
 ```cpp
   bool in_piece(const Piece& piece, const Vec3& p) const {
@@ -34,6 +34,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:207](vscode://file/C:/Users/3agamawy
 - [[Piece_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[holds()]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[value_6]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

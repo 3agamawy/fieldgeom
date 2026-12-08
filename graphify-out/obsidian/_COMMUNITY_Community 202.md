@@ -18,16 +18,16 @@ Where its members come from:
 - [[BrickEnginecreate()]] - code - src/gpu/brick_engine_none.cpp
 - [[BrickEngineempty()]] - code - src/gpu/brick_engine_none.cpp
 - [[BrickEnginejoin()]] - code - src/gpu/brick_engine_none.cpp
-- [[Place_6]] - code
+- [[Place_7]] - code
 - [[Tables_5]] - code
 - [[brick_engine_none.cpp]] - code - src/gpu/brick_engine_none.cpp
 - [[devices()_1]] - code - src/gpu/brick_engine_none.cpp
 - [[pinned()_1]] - code - src/gpu/brick_engine_none.cpp
 - [[shared_ptr_17]] - code
-- [[size_t_15]] - code
-- [[span_15]] - code
+- [[size_t_17]] - code
+- [[span_12]] - code
 - [[string_32]] - code
-- [[unique_ptr_7]] - code
+- [[unique_ptr_9]] - code
 - [[unpin()_1]] - code - src/gpu/brick_engine_none.cpp
 - [[vector_37]] - code
 

@@ -40,7 +40,7 @@ std::vector<fg::Vec3> make_points(const fg::Box3& box, std::size_t count) {
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
 - [[main()_4]] - `calls` [EXTRACTED]
 - [[processor()]] - `calls` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[size_t_18]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

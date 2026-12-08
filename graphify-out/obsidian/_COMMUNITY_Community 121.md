@@ -26,12 +26,12 @@ Where its members come from:
 - [[points_3]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_6]] - code
+- [[string_3]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles]] - code - include/fieldgeom/mesh/surface.h
 - [[uint64_t_5]] - code
-- [[vector_10]] - code
+- [[vector_9]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -26,9 +26,9 @@ double uniform(std::mt19937_64& rng, double lo, double hi) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_25]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_9]] - `references` [EXTRACTED]
+- [[mt19937_64_8]] - `references` [EXTRACTED]
 - [[random_vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_71

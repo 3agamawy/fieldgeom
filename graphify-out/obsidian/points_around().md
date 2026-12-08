@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 17"
-location: "L77"
+community: "Community 196"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_196
 ---
 
 # points_around()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:77)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:82)
 
 ```cpp
 // Half of the points anywhere around the part, half close to its surface.
@@ -43,11 +43,11 @@ std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
 
 ## Connections
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_196

@@ -5,7 +5,7 @@ community: "Community 130"
 location: "L225"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_130
 ---
 
@@ -111,11 +111,10 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[number()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
-- [[string_10]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
+- [[string_6]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
 - [[vector_14]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_130

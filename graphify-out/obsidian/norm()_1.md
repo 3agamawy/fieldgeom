@@ -24,7 +24,7 @@ inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 - [[make_frame()]] - `calls` [INFERRED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]

@@ -30,7 +30,7 @@ struct Range {
 - [[dot-range()_1]] - `references` [EXTRACTED]
 - [[dot-range()_3]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_217

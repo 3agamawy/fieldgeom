@@ -30,7 +30,7 @@ FG_HD Slot greatest(const Slot& a, const Slot& b) { return negated(least(negated
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[negated()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[wedge()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

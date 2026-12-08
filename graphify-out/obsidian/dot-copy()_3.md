@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L103"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::copy` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:103)
+`fg::gpu::OnCard::copy` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:104)
 
 ```text
   template <class T>
@@ -36,7 +36,7 @@ tags:
 - [[dot-read()_4]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

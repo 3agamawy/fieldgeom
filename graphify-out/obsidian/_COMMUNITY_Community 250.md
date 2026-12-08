@@ -21,11 +21,11 @@ Where its members come from:
 - [[redone]] - code - tests/bricks_test.cpp
 - [[report()]] - code - tests/bricks_test.cpp
 - [[string_44]] - code
-- [[unknown_4]] - code - tests/bricks_test.cpp
+- [[unknown_3]] - code - tests/bricks_test.cpp
 - [[used_3]] - code - tests/bricks_test.cpp
 - [[worst_bound]] - code - tests/bricks_test.cpp
 - [[worst_error]] - code - tests/bricks_test.cpp
-- [[wrong_1]] - code - tests/bricks_test.cpp
+- [[wrong_2]] - code - tests/bricks_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

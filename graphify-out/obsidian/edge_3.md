@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 20"
-location: "L81"
+community: "Community 125"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_125
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:81)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:53)
 
 ```cpp
-  std::uint32_t edge = 0;
+  std::uint64_t edge;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Half]] - `defines` [EXTRACTED]
+- [[XCoEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_125

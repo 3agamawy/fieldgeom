@@ -29,9 +29,9 @@ std::size_t MemorySource::read_at(std::uint64_t offset, std::span<char> out) {
 
 ## Connections
 - [[MemorySource]] - `method` [EXTRACTED]
-- [[size_t_37]] - `references` [EXTRACTED]
+- [[size_t_40]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
-- [[uint64_t_42]] - `references` [EXTRACTED]
+- [[span_27]] - `references` [EXTRACTED]
+- [[uint64_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

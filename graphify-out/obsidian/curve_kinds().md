@@ -34,6 +34,6 @@ std::string curve_kinds(const Count* counts) {
 ## Connections
 - [[report.cpp]] - `contains` [EXTRACTED]
 - [[report_text()]] - `calls` [EXTRACTED]
-- [[string_67]] - `references` [EXTRACTED]
+- [[string_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

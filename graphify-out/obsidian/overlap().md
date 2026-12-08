@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L43"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:43)
+in [[table.cpp]] · [src/boundary/table.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:102)
 
 ```cpp
 bool overlap(const Box3& a, const Box3& b, Box3& out) {

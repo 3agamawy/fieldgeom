@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L728"
+location: "L738"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::empty` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:728](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:728)
+`fg::gpu::BrickEngine::empty` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:738](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:738)
 
 ```text
 std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int device) {
@@ -35,7 +35,7 @@ std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int device) {
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

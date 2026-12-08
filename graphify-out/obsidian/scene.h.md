@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 132 lines
+File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 157 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
@@ -41,7 +42,7 @@ Opening comment:
 // in the field with the status its face set gives it, and the diagnostics say why.
 ```
 
-> [!abstract]- Full source (132 lines)
+> [!abstract]- Full source (157 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -61,6 +62,7 @@ Opening comment:
 > #include <limits>
 > #include <memory>
 > #include <mutex>
+> #include <span>
 > #include <string>
 > #include <string_view>
 > #include <vector>
@@ -73,6 +75,10 @@ Opening comment:
 > #include "fieldgeom/graph/feature.h"
 > #include "fieldgeom/graph/graph.h"
 > #include "fieldgeom/io/importer.h"
+>
+> namespace fg::boundary {
+> class Memory;
+> }
 >
 > namespace fg::api {
 >
@@ -95,14 +101,23 @@ Opening comment:
 > // (fieldgeom/boundary/table.h).
 > class DesignFaces {
 >  public:
->   explicit DesignFaces(std::shared_ptr<const compile::Program> design) : design_(design) {}
+>   // `memory`: of another version of the same design. The faces do not depend on it, or on the
+>   // threads.
+>   explicit DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads = 1,
+>                        std::shared_ptr<boundary::Memory> memory = nullptr);
 >   const std::shared_ptr<const compile::Program>& get() const;
+>   // False: there are none, or one of them cannot be evaluated. Near that one nothing is certain.
+>   bool whole() const;
 >   // Not empty: they were needed, and could not be worked out.
 >   std::string failed() const;
 >   bool asked() const;  // somebody needed them
+>   unsigned threads() const { return threads_; }
+>   const std::shared_ptr<boundary::Memory>& memory() const { return memory_; }
 >
 >  private:
 >   std::shared_ptr<const compile::Program> design_;
+>   unsigned threads_;
+>   std::shared_ptr<boundary::Memory> memory_;
 >   mutable std::mutex mutex_;
 >   mutable bool tried_ = false;
 >   mutable std::shared_ptr<const compile::Program> made_;
@@ -124,14 +139,15 @@ Opening comment:
 >   // A shape file only. Null for an import.
 >   std::shared_ptr<const DesignFaces> faces;
 >   // The same part as one solid with exact distances, for a shape file. The first call works out its
->   // faces, which can take a second. Null: there are none, and no_faces() says why.
+>   // faces, which can take a second. Null: there are none, and no_faces() says why. A few places of
+>   // it can be left open (DesignFaces::whole), and there program knows more.
 >   std::shared_ptr<const compile::Program> exact() const {
 >     return faces != nullptr ? faces->get() : nullptr;
 >   }
 >   // What to ask about distances. The engine's jobs ask program first where that is quicker.
 >   std::shared_ptr<const compile::Program> field() const {
 >     const std::shared_ptr<const compile::Program> e = exact();
->     return e != nullptr ? e : program;
+>     return e != nullptr && faces->whole() ? e : program;
 >   }
 >   // scene.no_faces, once the faces were needed and could not be worked out.
 >   void no_faces(Diagnostics& out) const;
@@ -152,7 +168,17 @@ Opening comment:
 > // The field of a shape file (fieldgeom/graph/shape.h): the graph as the file holds it, with
 > // nothing imported. A file that cannot be read gives a scene without a program, and the scene's
 > // diagnostics say why. Null only when the job was cancelled.
-> std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job);
+> std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job,
+>                                          unsigned threads = 1);
+>
+> // The same design with other values for some of its parameters. Null, with `why`: it cannot be
+> // built. When its faces are needed, only those that changed are worked out again.
+> struct NewSize {
+>   std::string name;
+>   double value = 0.0;
+> };
+> std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize> sizes,
+>                                      std::string& why);
 >
 > // Where the scene's imported solids are found by the compiler.
 > compile::Resources resources(const Scene& scene);
@@ -180,10 +206,13 @@ Opening comment:
 
 ## Connections
 - [[DesignFaces]] - `contains` [EXTRACTED]
+- [[Memory_1]] - `contains` [EXTRACTED]
+- [[NewSize]] - `contains` [EXTRACTED]
 - [[PatchInfo]] - `contains` [EXTRACTED]
 - [[Scene]] - `contains` [EXTRACTED]
 - [[SceneOccurrence]] - `contains` [EXTRACTED]
 - [[SceneSolid]] - `contains` [EXTRACTED]
+- [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
@@ -203,16 +232,17 @@ Opening comment:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[memory_1]] - `imports` [EXTRACTED]
-- [[mutex_9]] - `imports` [EXTRACTED]
+- [[memory_5]] - `imports` [EXTRACTED]
+- [[mutex_12]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
+- [[span_29]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
-- [[string_view_33]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
+- [[string_view_34]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 159"
-location: "L326"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl::simple` · in [[engine.cpp]] · [src/api/engine.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:326)
+`fg::api::SurfaceJob::Impl::simple` · in [[engine.cpp]] · [src/api/engine.cpp:331](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:331)
 
 ```cpp
   // Pieces that run into each other, like the walls and corners of a rounded pocket, have seams
@@ -29,7 +29,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_7]] - `calls` [EXTRACTED]
+- [[dot-run()_9]] - `calls` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[SurfaceJobImpl]] - `method` [EXTRACTED]
 

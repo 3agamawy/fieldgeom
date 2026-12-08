@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 69"
-location: "L68"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::keep` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:68)
+`fg::gpu::BrickEngine::keep` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:67)
 
 ```cpp
   // Copies poses to the card, where they stay: while score() is given the same span it does not

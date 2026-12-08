@@ -37,9 +37,9 @@ struct Status {
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[remedy]] - `defines` [EXTRACTED]
 - [[state_8]] - `defines` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
-- [[what_1]] - `defines` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
+- [[what_3]] - `defines` [EXTRACTED]
 - [[where_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

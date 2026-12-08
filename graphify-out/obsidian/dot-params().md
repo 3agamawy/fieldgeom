@@ -25,6 +25,7 @@ tags:
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
+- [[changed()]] - `calls` [INFERRED]
 - [[check()_4]] - `calls` [INFERRED]
 - [[edited()]] - `calls` [INFERRED]
 - [[span_6]] - `references` [EXTRACTED]

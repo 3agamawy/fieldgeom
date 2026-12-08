@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 91"
+community: "Community 154"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_154
 ---
 
 # Box3
@@ -47,6 +47,7 @@ struct Box3 {
 - [[dot-emit()]] - `references` [EXTRACTED]
 - [[dot-everything()]] - `method` [EXTRACTED]
 - [[dot-is_finite()]] - `method` [EXTRACTED]
+- [[dot-meeting()]] - `references` [EXTRACTED]
 - [[dot-range()_4]] - `references` [EXTRACTED]
 - [[dot-range()]] - `references` [EXTRACTED]
 - [[dot-range()_1]] - `references` [EXTRACTED]
@@ -86,19 +87,19 @@ struct Box3 {
 - [[grown()_2]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
 - [[grown()_3]] - `references` [EXTRACTED]
-- [[hi_9]] - `defines` [EXTRACTED]
+- [[hi_2]] - `defines` [EXTRACTED]
 - [[holds()_1]] - `references` [EXTRACTED]
 - [[holds()]] - `references` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[lo_10]] - `defines` [EXTRACTED]
+- [[lo_2]] - `defines` [EXTRACTED]
 - [[make_points()_1]] - `references` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
 - [[overlap()]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
-- [[placed()_2]] - `references` [EXTRACTED]
+- [[placed()]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
 - [[points_around()_1]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
@@ -106,4 +107,4 @@ struct Box3 {
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_154

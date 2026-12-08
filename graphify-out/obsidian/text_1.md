@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 67"
-location: "L444"
+community: "Community 149"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_149
 ---
 
 # text
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:444](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:444)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:96)
 
 ```cpp
-  std::string text;
+  std::vector<std::string> names;  // every distinct keyword and enumeration value, upper case
+  std::string text;                // contents of strings and binaries
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box]] - `defines` [EXTRACTED]
+- [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_149

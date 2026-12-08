@@ -15,22 +15,22 @@ Where its members come from:
 
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_8]] - code - include/fieldgeom/compile/program.h
-- [[Max_2]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_9]] - code - include/fieldgeom/compile/program.h
+- [[Max_3]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_2]] - code - include/fieldgeom/compile/program.h
+- [[Min_3]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
 - [[Op_1]] - code - include/fieldgeom/compile/program.h
-- [[a_5]] - code - include/fieldgeom/compile/program.h
-- [[b_4]] - code - include/fieldgeom/compile/program.h
+- [[a_6]] - code - include/fieldgeom/compile/program.h
+- [[b_5]] - code - include/fieldgeom/compile/program.h
 - [[c_6]] - code - include/fieldgeom/compile/program.h
-- [[codes()_1]] - code - tests/compile_test.cpp
+- [[codes()_2]] - code - tests/compile_test.cpp
 - [[op_6]] - code - include/fieldgeom/compile/program.h
 - [[ops()]] - code - tests/compile_test.cpp
-- [[string_78]] - code
-- [[vector_84]] - code
+- [[string_85]] - code
+- [[vector_88]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 271]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
 - [[Instr]] - degree 9, connects to 4 communities
-- [[codes()_1]] - degree 5, connects to 3 communities
+- [[codes()_2]] - degree 5, connects to 3 communities
 - [[ops()]] - degree 5, connects to 3 communities
 - [[Op_1]] - degree 11, connects to 2 communities

@@ -28,8 +28,8 @@ std::shared_ptr<const fg::compile::Program> compiled(const Shape& s) {
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
 - [[Shape_7]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

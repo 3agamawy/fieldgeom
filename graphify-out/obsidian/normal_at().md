@@ -69,7 +69,7 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[edge_sign()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 253"
-location: "L463"
+community: "Community 239"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_239
 ---
 
 # slack
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:463](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:463)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:37)
 
 ```cpp
-  V main;  // off an edge of a shape: the way to the one of its faces that is farther off
-  V line;  // where two planes meet that give lo: the way there, or nothing
-  float slack;
+  std::vector<std::uint32_t> leaf;  // of each place
+  double slack = 0.0;               // what the gaps of the files add to every bound
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hint]] - `defines` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_239

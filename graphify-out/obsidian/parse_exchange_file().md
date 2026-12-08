@@ -34,7 +34,7 @@ ExchangeFile parse_exchange_file(std::string_view bytes, Diagnostics& diagnostic
 - [[JobContext]] - `references` [EXTRACTED]
 - [[ParseLimits]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [INFERRED]
+- [[read()_1]] - `calls` [INFERRED]
 - [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

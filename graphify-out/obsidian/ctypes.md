@@ -1,0 +1,22 @@
+---
+source_file: ""
+type: "concept"
+community: "Community 171"
+tags:
+  - graphify/concept
+  - graphify/EXTRACTED
+  - community/Community_171
+---
+
+# ctypes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`<ctypes>`, a header or library from outside this repository, included by the files in the connections below.
+<!-- context:end -->
+
+## Connections
+- [[__init__.py]] - `imports` [EXTRACTED]
+
+#graphify/concept #graphify/EXTRACTED #community/Community_171

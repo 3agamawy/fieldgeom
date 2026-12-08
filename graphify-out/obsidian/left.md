@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 159"
+community: "Community 157"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_157
 ---
 
 # left
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:52)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:52)
 
 ```cpp
-  double preparing = 0.0;    // seconds to bring the solids there, when this job had to
-  std::uint64_t points = 0;  // points it was asked about
-  std::uint64_t left = 0;    // those the reference answered, because the card could not
+  Vec3 left[2];  // at the start and the end of the stretch: the way into the face, or zero when
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Corner_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_157

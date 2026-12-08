@@ -42,14 +42,14 @@ struct Shape {
 - [[dot-turned()]] - `references` [EXTRACTED]
 - [[Group_1]] - `references` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
-- [[at_9]] - `defines` [EXTRACTED]
+- [[at_11]] - `defines` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 - [[k_4]] - `defines` [EXTRACTED]
 - [[kind_15]] - `defines` [EXTRACTED]
 - [[round_2]] - `defines` [EXTRACTED]
-- [[shape_of()_1]] - `references` [EXTRACTED]
+- [[shape_of()]] - `references` [EXTRACTED]
 - [[step_of()]] - `references` [EXTRACTED]
-- [[turn_4]] - `defines` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[turn_5]] - `defines` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

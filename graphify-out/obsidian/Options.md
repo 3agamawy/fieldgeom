@@ -35,7 +35,7 @@ struct Options {
 - [[is_selected()]] - `references` [EXTRACTED]
 - [[list_4]] - `defines` [EXTRACTED]
 - [[out_path]] - `defines` [EXTRACTED]
-- [[repetitions_1]] - `defines` [EXTRACTED]
+- [[repetitions]] - `defines` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
 - [[string_45]] - `references` [EXTRACTED]
 - [[to_json()_1]] - `references` [EXTRACTED]

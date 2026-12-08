@@ -30,11 +30,11 @@ struct Seen {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[distance_2]] - `defines` [EXTRACTED]
+- [[distance_1]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]
-- [[point_5]] - `defines` [EXTRACTED]
-- [[radius_1]] - `defines` [EXTRACTED]
+- [[point_4]] - `defines` [EXTRACTED]
+- [[radius_2]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

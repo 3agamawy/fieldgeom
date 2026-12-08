@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 6"
-location: "L121"
+community: "Community 260"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_260
 ---
 
 # hi
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:121)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:107)
 
 ```cpp
-  double hi = 1.0;
+  float lo, hi;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Zero]] - `defines` [EXTRACTED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_260

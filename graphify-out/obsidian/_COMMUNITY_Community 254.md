@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Community 254
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[face_18]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known_2]] - code - include/fieldgeom/api/scene.h
-- [[part_8]] - code - include/fieldgeom/api/scene.h
-- [[path_8]] - code - include/fieldgeom/api/scene.h
-- [[root_3]] - code - include/fieldgeom/api/scene.h
-- [[solid_9]] - code - include/fieldgeom/api/scene.h
-- [[vector_50]] - code
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - code
+- [[AMovedOrTurnedPartKeepsIt]] - code
+- [[EveryNumberCounts]] - code
+- [[Part_1]] - code - tests/shape_fingerprint_test.cpp
+- [[ShapeFingerprint]] - code
+- [[TEST()_10]] - code - tests/shape_fingerprint_test.cpp
+- [[TheFormulaHasTheSurfaceOfTheEngine]] - code
+- [[TheWayOfWritingDoesNotMatter]] - code
+- [[WhatHasNoFormulaSaysSo]] - code
+- [[everything()]] - code - tests/shape_fingerprint_test.cpp
+- [[graph_2]] - code - tests/shape_fingerprint_test.cpp
+- [[part_of()]] - code - tests/shape_fingerprint_test.cpp
+- [[parts()]] - code - tests/shape_fingerprint_test.cpp
+- [[placed()_1]] - code - tests/shape_fingerprint_test.cpp
+- [[root_4]] - code - tests/shape_fingerprint_test.cpp
+- [[vector_49]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 270]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 271]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 5 communities
-- [[vector_50]] - degree 2, connects to 1 community
+- [[TEST()_10]] - degree 15, connects to 4 communities
+- [[parts()]] - degree 8, connects to 3 communities
+- [[placed()_1]] - degree 5, connects to 3 communities
+- [[Part_1]] - degree 8, connects to 2 communities
+- [[part_of()]] - degree 5, connects to 2 communities

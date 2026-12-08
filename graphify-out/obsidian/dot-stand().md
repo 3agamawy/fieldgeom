@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L387"
+location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::stand` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:387](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:387)
+`fg::gpu::Engine::stand` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:391](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:391)
 
 ```text
   // The others keep the bricks. This one knows where they stand.
@@ -48,8 +48,8 @@ tags:
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[Place_5]] - `references` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[Place_6]] - `references` [EXTRACTED]
+- [[shared_ptr_5]] - `references` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]
 

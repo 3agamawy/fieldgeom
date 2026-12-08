@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 46
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,9 +19,9 @@ Where its members come from:
 - [[Drawn]] - code - tests/mesh_test.cpp
 - [[Mesh]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
-- [[Scene_17]] - code
+- [[Scene_21]] - code
 - [[Surface_16]] - code
-- [[TEST()_16]] - code - tests/mesh_test.cpp
+- [[TEST()_19]] - code - tests/mesh_test.cpp
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
@@ -32,19 +32,20 @@ Where its members come from:
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
 - [[draw()]] - code - tests/mesh_test.cpp
-- [[engine_6]] - code - tests/mesh_test.cpp
+- [[engine_8]] - code - tests/mesh_test.cpp
 - [[farthest_drawn_point()]] - code - tests/mesh_test.cpp
 - [[farthest_true_point()]] - code - tests/mesh_test.cpp
+- [[mesh_test.cpp]] - code - tests/mesh_test.cpp
 - [[open_sides()]] - code - tests/mesh_test.cpp
 - [[print()]] - code - tests/mesh_test.cpp
-- [[scene_18]] - code - tests/mesh_test.cpp
+- [[scene_22]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
-- [[shared_ptr_25]] - code
-- [[size_t_26]] - code
-- [[string_65]] - code
+- [[shared_ptr_27]] - code
+- [[size_t_29]] - code
+- [[string_72]] - code
 - [[surface_17]] - code - tests/mesh_test.cpp
 - [[triangle()]] - code - tests/mesh_test.cpp
-- [[unique_ptr_11]] - code
+- [[unique_ptr_15]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -55,15 +56,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 284]]
 - 3 edges to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[distance_to_true()]] - degree 4, connects to 3 communities
-- [[TEST()_16]] - degree 16, connects to 2 communities
-- [[Drawn]] - degree 12, connects to 2 communities
-- [[Triangle]] - degree 6, connects to 2 communities
-- [[distance_to_triangle()]] - degree 3, connects to 2 communities
+- [[mesh_test.cpp]] - degree 31, connects to 5 communities
+- [[distance_to_true()]] - degree 4, connects to 2 communities
+- [[TEST()_19]] - degree 16, connects to 1 community
+- [[Drawn]] - degree 12, connects to 1 community
+- [[Triangle]] - degree 6, connects to 1 community

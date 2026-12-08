@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L77"
+community: "Community 56"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_56
 ---
 
 # TEST()
@@ -14,74 +14,40 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:146)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
-- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
-- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
-- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
-- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
-- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
-- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
-- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
-- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
-- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
-- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
-- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
-- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
-- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
-- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
-- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
-- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
-- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
-- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
-- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
-- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
-- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
-- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
-- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
-- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
-- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
+- [`Boundary.EveryDesignAgreesWithItsFormula`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:146)
+- [`Boundary.APocketDrawnInPiecesBecomesOneShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:163): Pockets that are drawn as boxes, cylinders, rings and balls become one shape in the formula, in whatever direction they go, and its answers are those of the table. With one piece a little off they stay as they are drawn, and are right too.
+- [`Boundary.ManyDesignsAreScoredByTheirFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:300): Designs on the GPU by their formulas alone, many at once, with a solid beside them whose bricks were made before: the GPU gives the bits of the processor, and the true least clearance of every motion is where its score says.
+- [`Boundary.AChangedSizeGivesTheSameTableAsStartingOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:487): A design with one size changed, again and again: with what is remembered from the version before, and on several threads, the table is the one that a fresh start gives, to the last bit.
+- [`Boundary.EdgesWithoutAClosedFormAreFitted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:546): Edges that are no line, circle or ellipse: two holes of different size that cross, a hole beside a ball, and a wall that cuts a ring.
+- [`Boundary.ADesignGivesTheDistancesOfItsStepVersion`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:568): The pass mark of the item: no wrong answer against the STEP version of the same part, which Open CASCADE wrote, and a distance within 0.001 mm at 99% of the points or more.
+- [`Boundary.ATableOfARandomDesignIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:658): A design may be refused, but a table that is given must be right.
+- [`Boundary.AFaceThatCannotBeEvaluatedLeavesTheRest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:742): Number 332 of them has a face that cannot be evaluated. The table is kept, and near that face the engine says no less than the formula does. The picture has no hole there.
+- [`Boundary.ADesignWithoutATableSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:793)
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[ByteOrderMark]] - `references` [EXTRACTED]
-- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
-- [[ComplexInstances]] - `references` [EXTRACTED]
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
-- [[DamagedStructure]] - `references` [EXTRACTED]
-- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
-- [[EveryParameterKind]] - `references` [EXTRACTED]
-- [[LargeFile]] - `references` [EXTRACTED]
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
-- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
-- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
-- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
-- [[NestingIsLimited]] - `references` [EXTRACTED]
-- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
-- [[NotAStepFile]] - `references` [EXTRACTED]
-- [[Numbers_2]] - `references` [EXTRACTED]
-- [[Part21]] - `references` [EXTRACTED]
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
-- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
-- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
-- [[SignatureSections]] - `references` [EXTRACTED]
-- [[Strings]] - `references` [EXTRACTED]
-- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
-- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
-- [[TruncatedFiles]] - `references` [EXTRACTED]
-- [[UserDefinedKeyword]] - `references` [EXTRACTED]
-- [[all_messages()]] - `calls` [EXTRACTED]
-- [[codes()]] - `calls` [EXTRACTED]
-- [[dump()_1]] - `calls` [EXTRACTED]
-- [[first()]] - `calls` [EXTRACTED]
-- [[many_instances()]] - `calls` [EXTRACTED]
-- [[parse()]] - `calls` [EXTRACTED]
-- [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - `references` [EXTRACTED]
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - `references` [EXTRACTED]
+- [[ADesignWithoutATableSaysWhy]] - `references` [EXTRACTED]
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
+- [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
+- [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
+- [[Boundary_1]] - `references` [EXTRACTED]
+- [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
+- [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
+- [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[boundary_test.cpp]] - `contains` [EXTRACTED]
+- [[design()]] - `calls` [EXTRACTED]
+- [[points_around()]] - `calls` [EXTRACTED]
+- [[put()_1]] - `calls` [INFERRED]
+- [[random_design()]] - `calls` [EXTRACTED]
+- [[rest]] - `calls` [INFERRED]
+- [[to_string()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_56

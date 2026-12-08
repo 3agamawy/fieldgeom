@@ -23,10 +23,10 @@ std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); 
 
 ## Connections
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
-- [[dot-run()_2]] - `calls` [EXTRACTED]
+- [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
+- [[string_94]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

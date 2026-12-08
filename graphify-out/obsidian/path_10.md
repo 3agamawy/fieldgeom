@@ -1,8 +1,7 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: ""
 type: "code"
 community: "Community 92"
-location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:73)
-
-```cpp
-  std::vector<const Occurrence*> path;
-```
+`std::path` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Placed]] - `defines` [EXTRACTED]
+- [[read_file()_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

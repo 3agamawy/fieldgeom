@@ -75,10 +75,10 @@ std::string digest_of(const std::string& file, unsigned threads) {
 ## Connections
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Sha256]] - `references` [INFERRED]
-- [[TEST()_12]] - `calls` [EXTRACTED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[points_around()_1]] - `calls` [EXTRACTED]
 - [[put()_1]] - `calls` [EXTRACTED]
-- [[string_49]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_274

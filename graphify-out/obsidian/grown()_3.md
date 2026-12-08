@@ -22,7 +22,7 @@ Box3 grown(const Box3& b, double by) { return inflate(IVec3(b), by).box(); }
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_2]] - `calls` [EXTRACTED]
+- [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]

@@ -29,7 +29,7 @@ FG_HD double half_of(const Plan& plan, u32 level) {
 - [[Plan]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [EXTRACTED]
+- [[sides()_1]] - `calls` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

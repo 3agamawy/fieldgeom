@@ -38,6 +38,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:295](vscode://file/C:/User
 - [[Points]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

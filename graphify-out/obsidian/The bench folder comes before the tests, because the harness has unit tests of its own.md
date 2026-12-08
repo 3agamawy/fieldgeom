@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-76](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-78](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
   src/io/report.cpp
@@ -28,9 +28,11 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-76](vscode://file/C
   src/api/formula_evaluator.cpp
   src/api/gpu_evaluator.cpp
   src/api/scene.cpp
+  src/api/simulator.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
+set_target_properties(fieldgeom PROPERTIES POSITION_INDEPENDENT_CODE ON) # for python/
 target_compile_definitions(
   fieldgeom
   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}

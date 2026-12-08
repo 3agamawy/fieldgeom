@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L260"
+location: "L321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:260](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:260)
+in [[table.cpp]] · [src/boundary/table.cpp:321](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:321)
 
 ```cpp
   void curves() {
@@ -36,7 +36,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:260](vscode://file/C:/Users/3agamawy
         }
         if (!any) continue;
         found.clear();
-        meet(carriers_[a], carriers_[b], where, found);
+        meeting(carriers_[a], carriers_[b], where, found);
         for (Curve& k : found) keep(std::move(k), a, b, known);
       }
     }
@@ -46,10 +46,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:260](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-keep()_1]] - `calls` [EXTRACTED]
+- [[dot-meeting()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [INFERRED]
 - [[overlap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

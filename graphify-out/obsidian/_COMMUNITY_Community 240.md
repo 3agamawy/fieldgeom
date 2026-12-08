@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 17
 ---
 
 # Community 240
 
-**Members:** 10 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_4]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_1]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[Face_16]] - code
+- [[Model_9]] - code
+- [[edge_text()]] - code - src/brep/fingerprint_text.cpp
+- [[equation_text()]] - code - src/brep/fingerprint_text.cpp
+- [[fine()]] - code - src/brep/fingerprint_text.cpp
+- [[fingerprint_text.cpp]] - code - src/brep/fingerprint_text.cpp
+- [[mm()]] - code - src/brep/fingerprint_text.cpp
+- [[number()_4]] - code - src/brep/fingerprint_text.cpp
+- [[place()]] - code - src/brep/fingerprint_text.cpp
+- [[plain()_1]] - code - src/brep/fingerprint_text.cpp
+- [[read_edge()]] - code - src/brep/fingerprint_text.cpp
+- [[read_equation()]] - code - src/brep/fingerprint_text.cpp
+- [[read_face()]] - code - src/brep/fingerprint_text.cpp
+- [[read_spline()]] - code - src/brep/fingerprint_text.cpp
+- [[string_40]] - code
+- [[surface_text()]] - code - src/brep/fingerprint_text.cpp
+- [[way()]] - code - src/brep/fingerprint_text.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +40,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 141]]
+- 9 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 265]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 302]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[random_part()]] - degree 10, connects to 4 communities
-- [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_frame()_1]] - degree 6, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
-- [[SceneOptions]] - degree 7, connects to 1 community
+- [[fingerprint_text.cpp]] - degree 22, connects to 6 communities
+- [[read_spline()]] - degree 6, connects to 3 communities
+- [[edge_text()]] - degree 10, connects to 2 communities
+- [[equation_text()]] - degree 8, connects to 2 communities
+- [[read_equation()]] - degree 7, connects to 2 communities

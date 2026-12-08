@@ -37,7 +37,7 @@ tags:
 > | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
 > | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
 > | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
-> | client | bindings (P2) | Python `fieldgeom` | nanobind wrappers over the facade | api |
+> | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34) | api |
 > | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
 > | client | web (new, P4) | `web/`, TypeScript | browser UI | the service protocol only |
 >

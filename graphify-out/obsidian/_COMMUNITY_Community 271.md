@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 14
 ---
 
 # Community 271
 
-**Members:** 7 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Criterion 30 passes on both compilers with the same numbers 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure]] - concept - docs/reports/P2.md
-- [[Criterion 32 passes 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm]] - concept - docs/reports/P2.md
-- [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - concept - docs/reports/P2.md
-- [[P2 criterion 30, the curve kernel the nearest point of such a curve and its crossings with a plane are enclosed, at 100,000 seeded points against a slow dense search]] - concept - docs/specs/P2.md
-- [[P2 criterion 32, twins a cylinder with a cross hole and a cone cut by two planes give the same field as the same shapes made of primitives]] - concept - docs/specs/P2.md
-- [[P2 criterion 35, same everywhere the stored digests of the new models are equal on MSVC and clang-cl]] - concept - docs/specs/P2.md
-- [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - concept - docs/specs/P2.md
+- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
+- [[AMovedSphereAnswersInWorldCoordinates]] - code
+- [[AScaleAboveAnOffsetScalesItsDistance]] - code
+- [[Compile]] - code
+- [[Graphvalue()]] - code - src/graph/graph.cpp
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
+- [[RefusesAFrameThatIsNotRigid]] - code
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
+- [[Scalar]] - code - include/fieldgeom/graph/graph.h
+- [[SuppressedInputsOfABooleanAreLeftOut]] - code
+- [[TEST()_12]] - code - tests/compile_test.cpp
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +37,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 254]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - degree 7, connects to 4 communities
-- [[Criterion 30 passes on both compilers with the same numbers 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure]] - degree 2, connects to 1 community
-- [[Criterion 32 passes 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm]] - degree 2, connects to 1 community
-- [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - degree 2, connects to 1 community
+- [[Scalar]] - degree 13, connects to 9 communities
+- [[TEST()_12]] - degree 19, connects to 5 communities
+- [[Graphvalue()]] - degree 4, connects to 2 communities
+- [[dot-find_param()]] - degree 2, connects to 1 community

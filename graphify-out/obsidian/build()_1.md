@@ -32,9 +32,9 @@ std::shared_ptr<const Program> build(const Graph& g, NodeId root) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()]] - `calls` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[compile()]] - `calls` [INFERRED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

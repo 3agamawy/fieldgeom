@@ -22,10 +22,6 @@ Vec3 unit(const Vec3& v) { return v / norm(v); }
 <!-- context:end -->
 
 ## Connections
-- [[dot-faces()]] - `calls` [INFERRED]
-- [[dot-leaving()]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
-- [[dot-take_apart()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]

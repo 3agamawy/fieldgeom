@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:304](vscode://file/C:
 ## Connections
 - [[dot-_c()]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
-- [[Solid_2]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 - [[cut_cone_solid()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

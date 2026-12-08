@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 29"
-location: "L84"
+community: "Community 111"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_111
 ---
 
 # reach_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:84)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:118)
 
 ```cpp
 // How far the balls reach from the origin of the body, at most.
@@ -31,7 +31,7 @@ inline float reach_of(std::span<const Ball> body) {
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[larger()]] - `calls` [INFERRED]
-- [[span_19]] - `references` [EXTRACTED]
+- [[larger]] - `calls` [INFERRED]
+- [[span_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_111

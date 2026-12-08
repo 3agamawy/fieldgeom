@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 20"
-location: "L82"
+community: "Community 176"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_176
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:82)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:89)
 
 ```cpp
-  std::uint32_t side = 0;
+  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Half]] - `defines` [EXTRACTED]
+- [[Foot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_176

@@ -30,9 +30,9 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[name_18]] - `defines` [EXTRACTED]
+- [[name_19]] - `defines` [EXTRACTED]
 - [[shells_2]] - `defines` [EXTRACTED]
-- [[source_6]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 - [[string_33]] - `references` [EXTRACTED]
 - [[vector_39]] - `references` [EXTRACTED]
 

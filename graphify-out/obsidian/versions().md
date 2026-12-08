@@ -67,9 +67,10 @@ double versions(const Case& c, bool table, std::size_t count, fg::gpu::BrickEngi
     const fg::brep::Stand stand{made.solid.get(), {}};
     fg::gpu::BrickEngine* const engines[] = {engine.get()};
     std::vector<brick::Score> score(1);
-    if (!fg::gpu::score(engines, std::span(&stand, 1), body,
-                        std::span(poses).subspan(k * kRaster * kRaster, kRaster * kRaster),
-                        kTolerance, score, threads, report, why)) {
+    if (!fg::gpu::score(
+            engines, std::span(&stand, 1), body,
+            std::span<const brick::Pose>(poses).subspan(k * kRaster * kRaster, kRaster * kRaster),
+            kTolerance, score, threads, report, why)) {
       return 0.0;
     }
   }
@@ -94,9 +95,9 @@ double versions(const Case& c, bool table, std::size_t count, fg::gpu::BrickEngi
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `calls` [EXTRACTED]
-- [[since()_3]] - `calls` [EXTRACTED]
-- [[size_t_30]] - `references` [EXTRACTED]
-- [[span_24]] - `references` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[since()_4]] - `calls` [EXTRACTED]
+- [[size_t_33]] - `references` [EXTRACTED]
+- [[span_25]] - `references` [EXTRACTED]
+- [[string_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

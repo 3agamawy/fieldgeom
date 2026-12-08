@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 82"
+type: "code"
+community: "Community 96"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_96
 ---
 
 # string
@@ -17,83 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[api_test.cpp]] - `imports` [EXTRACTED]
-- [[assembly_test.cpp]] - `imports` [EXTRACTED]
-- [[benchmain.cpp]] - `imports` [EXTRACTED]
-- [[bench_harness_test.cpp]] - `imports` [EXTRACTED]
-- [[bezier_test.cpp]] - `imports` [EXTRACTED]
-- [[boundary_test.cpp]] - `imports` [EXTRACTED]
-- [[brepcheck.cpp]] - `imports` [EXTRACTED]
-- [[brepfingerprint.h]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
-- [[brep_support.h]] - `imports` [EXTRACTED]
-- [[brick_engine.cu]] - `imports` [EXTRACTED]
-- [[brick_engine.h]] - `imports` [EXTRACTED]
-- [[brick_score.h]] - `imports` [EXTRACTED]
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
-- [[bricks_test.cpp]] - `imports` [EXTRACTED]
-- [[cli.h]] - `imports` [EXTRACTED]
-- [[cli_test.cpp]] - `imports` [EXTRACTED]
-- [[compile.cpp]] - `imports` [EXTRACTED]
-- [[compileformula.h]] - `imports` [EXTRACTED]
-- [[compile_test.cpp]] - `imports` [EXTRACTED]
-- [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
-- [[curves.h]] - `imports` [EXTRACTED]
-- [[design_speed.cpp]] - `imports` [EXTRACTED]
-- [[determinism_test.cpp]] - `imports` [EXTRACTED]
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[engine.h]] - `imports` [EXTRACTED]
-- [[engine_race.cpp]] - `imports` [EXTRACTED]
-- [[eval_test.cpp]] - `imports` [EXTRACTED]
-- [[face_set_build.cpp]] - `imports` [EXTRACTED]
-- [[face_set_test.cpp]] - `imports` [EXTRACTED]
-- [[feature.h]] - `imports` [EXTRACTED]
-- [[featurecheck.h]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
-- [[features.h]] - `imports` [EXTRACTED]
-- [[fgfingerprint.h]] - `imports` [EXTRACTED]
-- [[fgmain.cpp]] - `imports` [EXTRACTED]
-- [[fgmodel.h]] - `imports` [EXTRACTED]
-- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_text.h]] - `imports` [EXTRACTED]
-- [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[graphfingerprint.h]] - `imports` [EXTRACTED]
-- [[graph_test.cpp]] - `imports` [EXTRACTED]
-- [[harness.h]] - `imports` [EXTRACTED]
-- [[history.h]] - `imports` [EXTRACTED]
-- [[importer.h]] - `imports` [EXTRACTED]
-- [[json.h]] - `imports` [EXTRACTED]
-- [[json_value.h]] - `imports` [EXTRACTED]
-- [[mesh_test.cpp]] - `imports` [EXTRACTED]
-- [[oracle_test.cpp]] - `imports` [EXTRACTED]
-- [[own_frame.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[part21_test.cpp]] - `imports` [EXTRACTED]
-- [[prim_support.h]] - `imports` [EXTRACTED]
-- [[prim_test.cpp]] - `imports` [EXTRACTED]
-- [[primitive.h]] - `imports` [EXTRACTED]
-- [[probe.h]] - `imports` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[report.h]] - `imports` [EXTRACTED]
-- [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[scene.h]] - `imports` [EXTRACTED]
-- [[sha256.h]] - `imports` [EXTRACTED]
-- [[shape.h]] - `imports` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[smoke_test.cpp]] - `imports` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
-- [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[surface.h]] - `imports` [EXTRACTED]
-- [[table.h]] - `imports` [EXTRACTED]
-- [[view.h]] - `imports` [EXTRACTED]
+- [[JsonError]] - `references` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_96

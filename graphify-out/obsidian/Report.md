@@ -32,7 +32,7 @@ struct Report {
 ## Connections
 - [[Coverage]] - `references` [EXTRACTED]
 - [[ReferenceCount]] - `references` [EXTRACTED]
-- [[Scene_19]] - `references` [EXTRACTED]
+- [[Scene_23]] - `references` [EXTRACTED]
 - [[Shape_21]] - `references` [EXTRACTED]
 - [[Status_8]] - `references` [EXTRACTED]
 - [[counted]] - `defines` [EXTRACTED]
@@ -40,8 +40,8 @@ struct Report {
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[references]] - `defines` [EXTRACTED]
 - [[states]] - `defines` [EXTRACTED]
-- [[string_68]] - `references` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[string_75]] - `references` [EXTRACTED]
+- [[vector_74]] - `references` [EXTRACTED]
 - [[write_json()_1]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `references` [EXTRACTED]
 

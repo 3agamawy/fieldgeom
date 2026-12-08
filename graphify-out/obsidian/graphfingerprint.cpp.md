@@ -470,7 +470,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_10]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder_3]] - `contains` [EXTRACTED]
 - [[Counter_1]] - `contains` [EXTRACTED]
 - [[Numbers]] - `contains` [EXTRACTED]
@@ -482,11 +482,11 @@ Opening comment:
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[collect()_1]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `contains` [EXTRACTED]
+- [[fingerprint()_1]] - `contains` [EXTRACTED]
 - [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[from_axis()]] - `contains` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
-- [[inside()_1]] - `contains` [EXTRACTED]
+- [[inside()_2]] - `contains` [EXTRACTED]
 - [[most()_1]] - `contains` [EXTRACTED]
 - [[number()_3]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
@@ -497,6 +497,6 @@ Opening comment:
 - [[steps()_1]] - `contains` [EXTRACTED]
 - [[turned()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

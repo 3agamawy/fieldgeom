@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 222"
-location: "L74"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:74)
+in [[table.cpp]] · [src/boundary/table.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:133)
 
 ```cpp
 struct Edge {
@@ -29,14 +29,14 @@ struct Edge {
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
 - [[Use]] - `references` [EXTRACTED]
-- [[array_4]] - `references` [EXTRACTED]
+- [[array_8]] - `references` [EXTRACTED]
 - [[c0]] - `defines` [EXTRACTED]
 - [[c1_1]] - `defines` [EXTRACTED]
 - [[curve_5]] - `defines` [EXTRACTED]
-- [[t0_4]] - `defines` [EXTRACTED]
-- [[t1_4]] - `defines` [EXTRACTED]
+- [[t0_3]] - `defines` [EXTRACTED]
+- [[t1_3]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[use_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

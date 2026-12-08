@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L544"
+location: "L545"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:544](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:544)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:545](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:545)
 
 ```cpp
 struct Loaded {
@@ -25,14 +25,14 @@ struct Loaded {
 <!-- context:end -->
 
 ## Connections
-- [[Engine_3]] - `references` [EXTRACTED]
-- [[Scene_12]] - `references` [EXTRACTED]
+- [[Engine_5]] - `references` [EXTRACTED]
+- [[Scene_11]] - `references` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[engine_4]] - `defines` [EXTRACTED]
+- [[engine_6]] - `defines` [EXTRACTED]
 - [[load()]] - `references` [EXTRACTED]
 - [[load_path()]] - `references` [EXTRACTED]
-- [[scene_13]] - `defines` [EXTRACTED]
-- [[shared_ptr_15]] - `references` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[scene_12]] - `defines` [EXTRACTED]
+- [[shared_ptr_12]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L536"
+location: "L629"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:536](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:536)
+in [[table.cpp]] · [src/boundary/table.cpp:629](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:629)
 
 ```cpp
   const Use& use_of(const Half& h) const { return edges_[h.edge].use[h.side]; }

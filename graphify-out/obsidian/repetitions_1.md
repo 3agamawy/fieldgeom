@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 238"
-location: "L76"
+community: "Community 251"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_251
 ---
 
 # repetitions
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:76)
+in [[harness.h]] · [bench/harness.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:64)
 
 ```cpp
-  std::string filter;    // run benchmarks whose name contains this; empty: all
-  std::string commit;    // recorded in the document
-  int repetitions = 3;
+  int repetitions = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Options]] - `defines` [EXTRACTED]
+- [[Result]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_251

@@ -52,7 +52,7 @@ def wedge_solid(name):
 - [[dot-plane()]] - `calls` [INFERRED]
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
-- [[Solid_2]] - `calls` [EXTRACTED]
+- [[Solid_3]] - `calls` [EXTRACTED]
 - [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - `rationale_for` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]

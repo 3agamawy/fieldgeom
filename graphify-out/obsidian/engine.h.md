@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 188 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 207 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
@@ -38,7 +39,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (188 lines)
+> [!abstract]- Full source (207 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -59,6 +60,7 @@ Opening comment:
 > #include <vector>
 >
 > #include "fieldgeom/api/scene.h"
+> #include "fieldgeom/api/simulate.h"
 > #include "fieldgeom/core/vec.h"
 > #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/importer.h"
@@ -68,10 +70,11 @@ Opening comment:
 > namespace fg::api {
 >
 > struct GpuKeeper;
+> class Simulator;
 >
 > struct ApiVersion {
 >   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
->   std::uint16_t minor = 4;
+>   std::uint16_t minor = 5;
 >   std::uint16_t patch = 0;
 > };
 >
@@ -177,6 +180,17 @@ Opening comment:
 >   explicit SurfaceJob(std::unique_ptr<Impl> impl);
 > };
 >
+> // Simulated motions around a part and its fixture.
+> class SimulateJob final : public Job {
+>  public:
+>   const SimulationResult& result() const;  // after wait(). Empty unless the job succeeded
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit SimulateJob(std::unique_ptr<Impl> impl);
+> };
+>
 > class ImporterRegistry {
 >  public:
 >   void add(std::unique_ptr<io::Importer> importer);
@@ -220,10 +234,16 @@ Opening comment:
 >   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
 >                                       const mesh::SurfaceOptions& options = {});
 >
+>   // Starts scoring simulated motions and returns at once. Jobs of one engine take turns, and what
+>   // stands around the part stays ready from one to the next. Processor and graphics card give the
+>   // same scores.
+>   std::unique_ptr<SimulateJob> simulate(Simulation simulation);
+>
 >  private:
 >   explicit Engine(const EngineConfig& config);
 >   EngineConfig config_;
 >   std::shared_ptr<GpuKeeper> keeper_;  // null: no graphics card
+>   std::shared_ptr<Simulator> simulator_;
 >   ImporterRegistry importers_;
 > };
 >
@@ -245,9 +265,13 @@ Opening comment:
 - [[JobState]] - `contains` [EXTRACTED]
 - [[LoadJob]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
+- [[SimulateJob]] - `contains` [EXTRACTED]
+- [[Simulator_1]] - `contains` [EXTRACTED]
 - [[SurfaceJob]] - `contains` [EXTRACTED]
+- [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -261,19 +285,21 @@ Opening comment:
 - [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[memory_1]] - `imports` [EXTRACTED]
+- [[memory_5]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
+- [[native.cpp]] - `imports` [EXTRACTED]
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
+- [[simulate.cpp]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_28]] - `imports` [EXTRACTED]
+- [[span_29]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

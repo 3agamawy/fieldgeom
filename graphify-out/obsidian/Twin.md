@@ -33,7 +33,7 @@ struct Twin {
 - [[ask_refused()]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
-- [[g]] - `defines` [EXTRACTED]
+- [[g_1]] - `defines` [EXTRACTED]
 - [[on_twin_surface()]] - `references` [EXTRACTED]
 - [[root_2]] - `defines` [EXTRACTED]
 - [[twin_of()]] - `references` [EXTRACTED]

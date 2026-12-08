@@ -18,7 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[Case_2]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `references` [EXTRACTED]
 - [[block_with_hole()_2]] - `references` [EXTRACTED]
 - [[one_of_everything()]] - `references` [EXTRACTED]
 

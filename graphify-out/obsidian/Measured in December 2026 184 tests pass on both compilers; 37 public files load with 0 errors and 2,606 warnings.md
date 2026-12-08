@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 133"
+community: "Community 47"
 location: "L103"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # Measured in December 2026: 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings
@@ -32,4 +32,4 @@ Open in VS Code: [README.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - `references` [EXTRACTED]
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_47

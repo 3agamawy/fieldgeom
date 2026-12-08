@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_26
 ---
 
 # gpu_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 215 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 201 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
@@ -29,7 +30,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (215 lines)
+> [!abstract]- Full source (201 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -47,6 +48,7 @@ Opening comment:
 > #include "fieldgeom/brep/bricks.h"
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/gpu/brick_engine.h"
+> #include "simulator.h"
 >
 > namespace fg::api {
 > namespace {
@@ -58,21 +60,6 @@ Opening comment:
 > // Bricks for all the solids together. A cell with its list takes about 600 bytes, so this is a
 > // third of a gigabyte. Past it the bricks are coarser, and more points go to the reference.
 > constexpr std::size_t kMostCells = 500'000;
->
-> // The leaf's own frame in the world. False: it is scaled.
-> bool frame_of(const compile::Placement& place, Frame3& out) {
->   out = {};
->   if (place.identity) return true;
->   if (std::fabs(place.stretch.mid() - 1.0) > 1e-9) return false;
->   const IAffine& a = place.to_local;
->   const auto row = [&a](int i) { return Vec3{a.m[i][0].mid(), a.m[i][1].mid(), a.m[i][2].mid()}; };
->   out.x = row(0);
->   out.y = row(1);
->   out.z = row(2);
->   const Vec3 c{a.c.x.mid(), a.c.y.mid(), a.c.z.mid()};
->   out.origin = -(c.x * out.x + c.y * out.y + c.z * out.z);
->   return true;
-> }
 >
 > }  // namespace
 >
@@ -256,7 +243,7 @@ Opening comment:
 - [[dot-get()_3]] - `contains` [EXTRACTED]
 - [[dot-made()]] - `contains` [EXTRACTED]
 - [[dot-range()_1]] - `contains` [EXTRACTED]
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_5]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatoruse()]] - `contains` [EXTRACTED]
@@ -268,11 +255,11 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[impl_]] - `contains` [EXTRACTED]
 - [[new]] - `imports` [EXTRACTED]
+- [[simulator.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_26

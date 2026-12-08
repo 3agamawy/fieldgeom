@@ -27,9 +27,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:337](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-grow()]] - `calls` [EXTRACTED]
 - [[dot-look()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [EXTRACTED]
+- [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

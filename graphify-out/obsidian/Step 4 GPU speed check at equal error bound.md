@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 242"
+community: "Community 5"
 location: "L23"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_242
+  - community/Community_5
 ---
 
 # Step 4: GPU speed check at equal error bound
@@ -35,4 +35,4 @@ Groups it belongs to:
 - [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - `cites` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_242
+#graphify/concept #graphify/INFERRED #community/Community_5

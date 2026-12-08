@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L520"
+location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::keep` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:520](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:520)
+`fg::gpu::Engine::keep` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:524](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:524)
 
 ```text
   bool keep(std::span<const Pose> poses, std::string& why) override {
@@ -42,6 +42,6 @@ tags:
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[fine_of()]] - `calls` [INFERRED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

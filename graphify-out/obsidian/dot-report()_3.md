@@ -1,12 +1,12 @@
 ---
 source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 59"
+community: "Community 279"
 location: "L697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_279
 ---
 
 # .report()
@@ -26,6 +26,6 @@ in [[part21_test.cpp]] · [tests/part21_test.cpp:697](vscode://file/C:/Users/3ag
 
 ## Connections
 - [[RecordingJob]] - `method` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_279

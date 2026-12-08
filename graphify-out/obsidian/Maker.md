@@ -107,7 +107,7 @@ class Maker {
 - [[dot-join()_1]] - `method` [EXTRACTED]
 - [[dot-leaf()_2]] - `method` [EXTRACTED]
 - [[dot-open_faces()]] - `method` [EXTRACTED]
-- [[Formula_8]] - `references` [EXTRACTED]
+- [[Formula_9]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounded_]] - `defines` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 248"
-location: "L43"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SceneOccurrence` · in [[scene.h]] · [include/fieldgeom/api/scene.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:43)
+`fg::api::SceneOccurrence` · in [[scene.h]] · [include/fieldgeom/api/scene.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:48)
 
 ```cpp
 // One use of a component inside another and the Transform node that stands for it.
@@ -29,10 +29,10 @@ struct SceneOccurrence {
 ## Connections
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
-- [[child_1]] - `defines` [EXTRACTED]
-- [[node_9]] - `defines` [EXTRACTED]
+- [[child_2]] - `defines` [EXTRACTED]
+- [[node_8]] - `defines` [EXTRACTED]
 - [[parent_1]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_248

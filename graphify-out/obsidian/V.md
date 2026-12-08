@@ -1,0 +1,50 @@
+---
+source_file: "include/fieldgeom/prim/formula.h"
+type: "code"
+community: "Community 163"
+location: "L114"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_163
+---
+
+# V
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::prim::formula::V` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:114)
+
+```cpp
+struct V {
+  float x, y, z;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[Foot_1]] - `references` [EXTRACTED]
+- [[Hint]] - `references` [EXTRACTED]
+- [[Near_1]] - `references` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[around_low_end()]] - `references` [EXTRACTED]
+- [[beside()]] - `references` [EXTRACTED]
+- [[distance()]] - `references` [EXTRACTED]
+- [[foot()_2]] - `references` [EXTRACTED]
+- [[length()_1]] - `references` [EXTRACTED]
+- [[longest()]] - `references` [EXTRACTED]
+- [[most_of()]] - `references` [EXTRACTED]
+- [[moved()]] - `references` [EXTRACTED]
+- [[off_at()]] - `references` [EXTRACTED]
+- [[out_of()]] - `references` [EXTRACTED]
+- [[outline()]] - `references` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[sum()]] - `references` [EXTRACTED]
+- [[times()_1]] - `references` [EXTRACTED]
+- [[wedge()]] - `references` [EXTRACTED]
+- [[x_9]] - `defines` [EXTRACTED]
+- [[y_7]] - `defines` [EXTRACTED]
+- [[z_9]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L240"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:240](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:240)
+in [[table.cpp]] · [src/boundary/table.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:301)
 
 ```cpp
   // ------------------------------------------------------------------------ 2. the curves
@@ -41,9 +41,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:240](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
+- [[dot-find()_7]] - `calls` [EXTRACTED]
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

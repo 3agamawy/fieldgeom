@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_9|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
 > **Simulated toolpaths**
 >
 > 1,000 toolpaths of 1,024 tool places each, a 6 mm ball-nosed tool in a holder (32 balls). At each

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/compile_test.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L55"
+community: "Community 46"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_46
 ---
 
 # TEST()
@@ -14,40 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
-- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
-- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
-- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
-- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
-- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
-- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
-- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
-- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
+- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194): Criterion 39, on the two shapes it names and on the smallest one.
+- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:224): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
+- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:232): Normals point out of the material: a short step along one is outside, against it inside.
+- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:245)
+- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:255): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
+- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:262)
 <!-- context:end -->
 
 ## Connections
-- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
-- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
-- [[Compile]] - `references` [EXTRACTED]
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[codes()_1]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[ops()]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_part()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
+- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
+- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [INFERRED]
+- [[Mesh]] - `references` [EXTRACTED]
+- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
+- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
+- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
+- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
+- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
+- [[farthest_true_point()]] - `calls` [EXTRACTED]
+- [[mesh_test.cpp]] - `contains` [EXTRACTED]
+- [[open_sides()]] - `calls` [EXTRACTED]
+- [[shape()_2]] - `calls` [EXTRACTED]
+- [[triangle()]] - `calls` [EXTRACTED]
+- [[volume()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_46

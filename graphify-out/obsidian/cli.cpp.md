@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 186"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_173
 ---
 
 # cli.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 358 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 362 lines
 
 Recent commits:
 
+- 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
 - 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
 - 2026-12-07 · `8a876e348` · fg fingerprint
@@ -27,9 +28,9 @@ Recent commits:
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
 - 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
+- and 1 earlier
 
-> [!abstract]- Full source (358 lines)
+> [!abstract]- Full source (362 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -48,6 +49,7 @@ Recent commits:
 > #include "fieldgeom/version.h"
 > #include "fingerprint.h"
 > #include "probe.h"
+> #include "simulate.h"
 > #include "view.h"
 >
 > namespace fg::cli {
@@ -71,8 +73,10 @@ Recent commits:
 >     "                                    or turned, and changes when the part does\n"
 >     "                 [--equation]       also the equation of its field\n"
 >     "                 [--check]          and whether both hold\n"
+>     "  fg simulate <setup.json> [--json] does a tool come too close to a part or its fixture?\n"
 >     "  fg version\n"
->     "All take a STEP file or a shape file (the engine's own JSON), but inspect takes only STEP.\n"
+>     "All but simulate take a STEP file or a shape file (the engine's own JSON), but inspect takes "
+>     "only STEP.\n"
 >     "probe, features and fingerprint also take --set <name>=<value>: a parameter of a shape file\n"
 >     "gets a new value before the field is built (the file is not written).\n";
 >
@@ -382,6 +386,7 @@ Recent commits:
 >   if (args[0] == "inspect") return inspect(args, out, err);
 >   if (args[0] == "view") return view(args, out, err);
 >   if (args[0] == "probe") return probe(args, out, err);
+>   if (args[0] == "simulate") return simulate(args, out, err);
 >   if (args[0] == "features") return features(args, out, err);
 >   if (args[0] == "fingerprint") return fingerprint(args, out, err);
 >   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
@@ -401,20 +406,21 @@ Recent commits:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[features.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
+- [[fgsimulate.h]] - `imports` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[html_text()]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
-- [[map_5]] - `imports` [EXTRACTED]
+- [[map_7]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
-- [[set_7]] - `imports` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
+- [[set_9]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[version.h]] - `imports` [EXTRACTED]
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Community_173

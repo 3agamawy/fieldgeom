@@ -31,12 +31,12 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `calls` [EXTRACTED]
+- [[dot-Builder()_1]] - `calls` [EXTRACTED]
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Surface_6]] - `references` [EXTRACTED]
+- [[Surface_5]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[surface.cpp]] - `contains` [EXTRACTED]

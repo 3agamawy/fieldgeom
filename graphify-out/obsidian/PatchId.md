@@ -31,6 +31,7 @@ struct PatchId {
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
 - [[Crossing_1]] - `references` [EXTRACTED]
+- [[MotionScore]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]
@@ -40,7 +41,7 @@ struct PatchId {
 - [[instance_1]] - `defines` [EXTRACTED]
 - [[node_4]] - `defines` [EXTRACTED]
 - [[put()_1]] - `references` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[uint64_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

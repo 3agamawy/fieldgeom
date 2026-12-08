@@ -2,7 +2,7 @@
 source_file: "tests/boundary_test.cpp"
 type: "code"
 community: "Community 247"
-location: "L42"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:42)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:47)
 
 ```cpp
 // The formula in float32, as the GPU runs it (prim/formula.h), held against the true distance.
@@ -57,14 +57,14 @@ struct Quick {
 ## Connections
 - [[dot-Quick()]] - `method` [EXTRACTED]
 - [[dot-ask()_1]] - `method` [EXTRACTED]
-- [[Formula_6]] - `references` [EXTRACTED]
+- [[Formula_7]] - `references` [EXTRACTED]
 - [[asked]] - `defines` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
 - [[exact_5]] - `defines` [EXTRACTED]
-- [[formula_7]] - `defines` [EXTRACTED]
+- [[formula_8]] - `defines` [EXTRACTED]
 - [[most]] - `defines` [EXTRACTED]
-- [[side_5]] - `defines` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
-- [[wrong]] - `defines` [EXTRACTED]
+- [[side_6]] - `defines` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
+- [[wrong_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_247

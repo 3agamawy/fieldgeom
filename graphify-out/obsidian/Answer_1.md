@@ -33,11 +33,11 @@ struct Answer {
 - [[gx_2]] - `defines` [EXTRACTED]
 - [[gy_2]] - `defines` [EXTRACTED]
 - [[gz_2]] - `defines` [EXTRACTED]
-- [[hi_7]] - `defines` [EXTRACTED]
-- [[lo_8]] - `defines` [EXTRACTED]
+- [[hi_8]] - `defines` [EXTRACTED]
+- [[lo_9]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[state_6]] - `defines` [EXTRACTED]
 - [[step_2]] - `defines` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_260

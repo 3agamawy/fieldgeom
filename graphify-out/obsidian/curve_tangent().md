@@ -31,7 +31,7 @@ def curve_tangent(c, t):
 <!-- context:end -->
 
 ## Connections
-- [[add()]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

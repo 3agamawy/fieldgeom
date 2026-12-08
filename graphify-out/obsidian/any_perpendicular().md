@@ -40,7 +40,7 @@ Vec3 any_perpendicular(Vec3 d) {
 - [[dot-frame()_1]] - `calls` [INFERRED]
 - [[Readercurve()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[norm()_1]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]

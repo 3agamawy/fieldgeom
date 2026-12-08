@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L731"
+location: "L824"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:731](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:731)
+in [[table.cpp]] · [src/boundary/table.cpp:824](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:824)
 
 ```cpp
   // ------------------------------------------------------------------------- 5. the solid
@@ -98,7 +98,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:731](vscode://file/C:/Users/3agamawy
       throw Refused{"the edges miss the faces by " + std::to_string(gaps)};
     out.solid = brep::FaceSet::build(*model, 0, gaps, said);
 ```
-*… 20 more lines: [src/boundary/table.cpp:730-829](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:730)*
+*… 22 more lines: [src/boundary/table.cpp:823-924](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:823)*
 <!-- context:end -->
 
 ## Connections

@@ -29,6 +29,7 @@ Open in VS Code: [docs/reports/DESIGNS.md:31](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
+- [[dot-no_faces()]] - `references` [INFERRED]
 - [[Parts designed here exact distances, on the GPU]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_58

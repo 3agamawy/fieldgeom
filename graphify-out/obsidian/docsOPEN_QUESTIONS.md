@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 386 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 380 lines
 
 Recent commits:
 
+- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
 - 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `bc95b2c7d` · docs: open questions on the toolpath format and on output without G-code
 - 2026-12-06 · `ab08e2f42` · docs: what the CAD and CAM layers will need from the engine (B5 to B9, C2)
-- 2026-12-06 · `bc613362d` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
-- and 14 earlier
+- and 15 earlier
 
 ### Full text
 
@@ -305,16 +305,10 @@ change first, by what the user puts first. Whether a fixture holds the part (vib
 cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
 user: judged by clearance alone, less fixture always looks better.
 
-**B15. Simulations that an AI can call. Agreed on 2026-12-07, together with "small changes, with a
-fixture". Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
-speed check only. It is not in the engine's interface, not in `fg`, and there is no Python module
-yet. Every `fg` command also starts from nothing: 100,000 points take 0.6 to 1.2 s as a command.
-Of that, 0.2 to 0.6 s is starting the GPU and preparing the part, and 0.4 to 0.7 s is text read
-and written, while the GPU answers 60 to 170 million points a second once a part is prepared
-(`reports/STEP5.md`). What it asks for: a job in the interface (poses in, scores out, with progress
-and cancel), a command for it, and an engine that stays loaded between calls and is asked without
-text in between. The measure of "small changes, with a fixture" (simulations a second over many
-versions of a design) needs the same way in.
+**B15. Simulations that an AI can call. Done on 2026-12-08 (`reports/SIMULATE.md`).** A job in the
+engine's interface, a Python module and `fg simulate`. The engine stays loaded, and so do the
+fixture and the motions on the GPU. Left for later: flat end mills, the way between two places of a
+motion, versions of the fixture in one call, and a run on several GPUs.
 
 **B16. An engine without a GPU. Proposed in the same review, not agreed. No date.** The bricks run
 on the processor with the same bits as on the GPU: 17 to 28 million points a second on three public

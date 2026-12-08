@@ -115,7 +115,7 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
 - [[norm()_4]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [INFERRED]
+- [[sides()_1]] - `calls` [INFERRED]
 - [[size()]] - `calls` [EXTRACTED]
 - [[size_of()_1]] - `calls` [EXTRACTED]
 - [[size_of_face()]] - `calls` [EXTRACTED]

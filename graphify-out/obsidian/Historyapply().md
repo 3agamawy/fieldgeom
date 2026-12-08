@@ -40,7 +40,7 @@ bool History::apply(std::span<const Command> commands, std::string_view label, D
 - [[apply()]] - `calls` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 - [[span_3]] - `references` [EXTRACTED]
-- [[string_view_5]] - `references` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 - [[type_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

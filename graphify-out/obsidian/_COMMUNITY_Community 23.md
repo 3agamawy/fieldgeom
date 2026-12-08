@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 44
 ---
 
 # Community 23
 
-**Members:** 48 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_3]] - code - tools/gen_step_fixtures.py
 - [[dot-_c()]] - code - tools/gen_step_fixtures.py
 - [[dot-_s()]] - code - tools/gen_step_fixtures.py
 - [[dot-all_shells()]] - code - tools/gen_step_fixtures.py
@@ -29,7 +29,6 @@ Where its members come from:
 - [[dot-parabola()]] - code - tools/gen_step_fixtures.py
 - [[dot-plane()]] - code - tools/gen_step_fixtures.py
 - [[dot-seg()]] - code - tools/gen_step_fixtures.py
-- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
 - [[dot-spline()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-torus()]] - code - tools/gen_step_fixtures.py
 - [[dot-v()]] - code - tools/gen_step_fixtures.py
@@ -40,8 +39,7 @@ Where its members come from:
 - [[A small piece of a ring, as a rounded edge has it the quarter of the tube that…]] - rationale - tools/gen_step_fixtures.py
 - [[A straight edge from v0 to v1.]] - rationale - tools/gen_step_fixtures.py
 - [[Geo]] - code - tools/gen_step_fixtures.py
-- [[Solid_2]] - code - tools/gen_step_fixtures.py
-- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
+- [[Solid_3]] - code - tools/gen_step_fixtures.py
 - [[The same cone with nothing at its apex the side face has the base circle as…]] - rationale - tools/gen_step_fixtures.py
 - [[What a cylinder lying on a slab leaves beside the line where the two touch.…]] - rationale - tools/gen_step_fixtures.py
 - [[box_solid()]] - code - tools/gen_step_fixtures.py
@@ -56,8 +54,6 @@ Where its members come from:
 - [[neg()]] - code - tools/gen_step_fixtures.py
 - [[point()_1]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
-- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_geo()]] - code - tools/gen_step_fixtures.py
 - [[torus_piece_solid()]] - code - tools/gen_step_fixtures.py
 - [[torus_solid()]] - code - tools/gen_step_fixtures.py
@@ -71,16 +67,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 67 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 20 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Expected Geometry Data]]
+- 57 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 20 edges to [[_COMMUNITY_Community 81]]
+- 18 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 192]]
 
 ## Top bridge nodes
-- [[Solid_2]] - degree 38, connects to 3 communities
-- [[box_solid()]] - degree 11, connects to 3 communities
-- [[dot-e()]] - degree 20, connects to 2 communities
-- [[cut_cone_solid()]] - degree 17, connects to 2 communities
-- [[torus_piece_solid()]] - degree 17, connects to 2 communities
+- [[Solid_3]] - degree 38, connects to 3 communities
+- [[cut_cone_solid()]] - degree 17, connects to 3 communities
+- [[torus_piece_solid()]] - degree 17, connects to 3 communities
+- [[cross_hole_solid()]] - degree 16, connects to 3 communities
+- [[neg()]] - degree 16, connects to 3 communities

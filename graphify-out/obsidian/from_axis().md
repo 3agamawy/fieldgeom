@@ -37,10 +37,10 @@ std::string from_axis(const Frame3& f) {
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[along()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
+- [[cross()_2]] - `calls` [INFERRED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

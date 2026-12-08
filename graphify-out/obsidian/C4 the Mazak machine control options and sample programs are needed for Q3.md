@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 97"
+community: "Community 144"
 location: "L180"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_144
 ---
 
 # C4: the Mazak machine: control options and sample programs are needed for Q3
@@ -19,7 +19,7 @@ tags:
 > has, and two or three programs that run on it today, will be needed when the post-processor is
 > planned. Nothing is needed now.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:334](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:334)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:328](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:328)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:334](vscode://file/C:/Users/3agamawy/fi
 - [[Q3 output, post-processors and G-code for our own controllers]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_97
+#graphify/concept #graphify/EXTRACTED #community/Community_144

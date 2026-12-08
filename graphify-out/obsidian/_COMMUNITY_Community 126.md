@@ -19,11 +19,11 @@ Where its members come from:
 - [[angle]] - code - tests/reader_test.cpp
 - [[curves_2]] - code - tests/reader_test.cpp
 - [[edges_3]] - code - tests/reader_test.cpp
-- [[faces_5]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
+- [[faces_4]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
-- [[name_7]] - code - tests/reader_test.cpp
+- [[name_6]] - code - tests/reader_test.cpp
 - [[p_2]] - code - tests/reader_test.cpp
 - [[solids_3]] - code - tests/reader_test.cpp
 - [[stated_1]] - code - tests/reader_test.cpp
@@ -38,9 +38,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 173]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 139]]
 - 1 edge to [[_COMMUNITY_Community 165]]

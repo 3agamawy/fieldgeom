@@ -2,7 +2,7 @@
 source_file: "tests/api_test.cpp"
 type: "code"
 community: "Diagnostic Severity"
-location: "L212"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:212](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:212)
+in [[api_test.cpp]] · [tests/api_test.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:215)
 
 ```cpp
 // ------------------------------------------------------------------- load and evaluate
@@ -31,10 +31,10 @@ std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
-- [[vector_79]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[vector_83]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

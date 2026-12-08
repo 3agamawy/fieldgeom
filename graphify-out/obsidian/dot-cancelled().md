@@ -24,6 +24,8 @@ tags:
 
 ## Connections
 - [[dot-import()_2]] - `calls` [INFERRED]
+- [[dot-prepare()]] - `calls` [INFERRED]
+- [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[dot-stopped()]] - `calls` [INFERRED]
 - [[JobContext]] - `method` [EXTRACTED]
 - [[shape_scene()]] - `calls` [INFERRED]

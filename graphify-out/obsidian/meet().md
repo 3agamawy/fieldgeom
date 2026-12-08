@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 147"
+community: "Community 116"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_116
 ---
 
 # meet()
@@ -75,8 +75,8 @@ Vec3 meet(const std::vector<Sheet>& sheets, const Vec3& m) {
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_1]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_116

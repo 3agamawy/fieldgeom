@@ -28,12 +28,12 @@ struct Motion {
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
-- [[body_2]] - `defines` [EXTRACTED]
+- [[body_3]] - `defines` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
-- [[poses_1]] - `defines` [EXTRACTED]
-- [[runs_2]] - `defines` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[poses_5]] - `defines` [EXTRACTED]
+- [[runs_4]] - `defines` [EXTRACTED]
+- [[size_t_30]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

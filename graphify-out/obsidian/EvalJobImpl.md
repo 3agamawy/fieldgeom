@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 109"
-location: "L254"
+location: "L259"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:254](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:254)
+`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:259](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:259)
 
 ```cpp
 // ----------------------------------------------------------------------------- evaluate
@@ -60,22 +60,22 @@ struct EvalJob::Impl final : Job::Core {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_6]] - `method` [EXTRACTED]
+- [[dot-run()_7]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper]] - `defines` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
 - [[points_2]] - `defines` [EXTRACTED]
 - [[samples_1]] - `defines` [EXTRACTED]
-- [[scene_3]] - `defines` [EXTRACTED]
+- [[scene_4]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
-- [[threads]] - `defines` [EXTRACTED]
+- [[threads_1]] - `defines` [EXTRACTED]
 - [[use_1]] - `defines` [EXTRACTED]
 - [[vector_6]] - `references` [EXTRACTED]
 

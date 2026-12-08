@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 122"
+community: "Community 264"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_264
 ---
 
 # FaceSetSample
@@ -40,15 +40,15 @@ struct FaceSetSample {
 - [[Interval]] - `references` [EXTRACTED]
 - [[SignBy]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[closest_1]] - `defines` [EXTRACTED]
-- [[face_7]] - `defines` [EXTRACTED]
+- [[closest_2]] - `defines` [EXTRACTED]
+- [[face_20]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[gradient_1]] - `defines` [EXTRACTED]
+- [[gradient_3]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
-- [[lower_ok]] - `defines` [EXTRACTED]
+- [[lower_ok_1]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
-- [[upper_ok]] - `defines` [EXTRACTED]
-- [[value_2]] - `defines` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[upper_ok_1]] - `defines` [EXTRACTED]
+- [[value_10]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_264

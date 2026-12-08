@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 40"
+type: "code"
+community: "Community 84"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_84
 ---
 
 # map
@@ -17,22 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[boundary_test.cpp]] - `imports` [EXTRACTED]
-- [[brick_engine.cu]] - `imports` [EXTRACTED]
-- [[cli.cpp]] - `imports` [EXTRACTED]
-- [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set_test.cpp]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[features.cpp]] - `imports` [EXTRACTED]
-- [[graph.cpp]] - `imports` [EXTRACTED]
-- [[mesh_test.cpp]] - `imports` [EXTRACTED]
-- [[own_frame.cpp]] - `imports` [EXTRACTED]
-- [[reader.cpp]] - `imports` [EXTRACTED]
-- [[reader_test.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[scene.cpp]] - `imports` [EXTRACTED]
-- [[surface.cpp]] - `imports` [EXTRACTED]
-- [[table.cpp]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_84

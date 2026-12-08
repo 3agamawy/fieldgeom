@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 28"
-location: "L80"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:80)
+`fg::gpu::OnCard::Array::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:81)
 
 ```text
     void take(std::size_t want, std::size_t need) {
@@ -30,6 +30,6 @@ tags:
 - [[dot-resize()_1]] - `calls` [EXTRACTED]
 - [[dot-take()_4]] - `calls` [INFERRED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

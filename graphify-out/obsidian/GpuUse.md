@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 159"
-location: "L46"
+community: "Community 180"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_180
 ---
 
 # GpuUse
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:46)
+`fg::api::GpuUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:48)
 
 ```cpp
 // What the graphics card did for a job.
@@ -42,15 +42,15 @@ struct GpuUse {
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
 - [[SurfaceJobgpu()]] - `references` [EXTRACTED]
 - [[asking]] - `defines` [EXTRACTED]
-- [[device]] - `defines` [EXTRACTED]
+- [[device_1]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
-- [[left]] - `defines` [EXTRACTED]
-- [[points_5]] - `defines` [EXTRACTED]
-- [[preparing]] - `defines` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
-- [[uint64_t_14]] - `references` [EXTRACTED]
+- [[left_1]] - `defines` [EXTRACTED]
+- [[points_6]] - `defines` [EXTRACTED]
+- [[preparing_1]] - `defines` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
+- [[uint64_t_15]] - `references` [EXTRACTED]
 - [[used]] - `defines` [EXTRACTED]
-- [[why_3]] - `defines` [EXTRACTED]
+- [[why_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_180

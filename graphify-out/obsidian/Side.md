@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L51"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:51)
+in [[table.cpp]] · [src/boundary/table.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:110)
 
 ```cpp
 // A piece of the design is inside where, for one of its groups, every surface has the point on
@@ -33,10 +33,10 @@ struct Side {
 - [[dot-side()]] - `references` [EXTRACTED]
 - [[Piece_1]] - `references` [EXTRACTED]
 - [[carrier_2]] - `defines` [EXTRACTED]
-- [[face_13]] - `defines` [EXTRACTED]
+- [[face_12]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
 - [[sign]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

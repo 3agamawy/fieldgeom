@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 141"
-location: "L264"
+community: "Community 154"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_154
 ---
 
 # distance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:264)
+in [[elements.h]] · [src/mesh/elements.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:38)
 
 ```cpp
-  double distance = 0.0;
+  double distance = 0.0;  // to the element, or less
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Brute_1]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_154

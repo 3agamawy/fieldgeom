@@ -2,7 +2,7 @@
 source_file: "tests/boundary_test.cpp"
 type: "code"
 community: "Community 22"
-location: "L100"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:100](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:100)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:105)
 
 ```cpp
 // The formula knows the side of every point and never gives too large a distance. Where it can
@@ -67,11 +67,11 @@ void agrees_with_its_formula(const std::string& name, const fg::compile::Program
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
 - [[points_around()]] - `calls` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
+- [[string_42]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

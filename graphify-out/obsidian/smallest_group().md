@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 155"
+community: "Community 154"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_154
 ---
 
 # smallest_group()
@@ -44,6 +44,6 @@ std::vector<Vec3> smallest_group(const OwnVectors& own, const KeyOf& key, const 
 - [[Vec3]] - `references` [EXTRACTED]
 - [[own_frame()]] - `calls` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_154

@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 285 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 288 lines
 
 Recent commits:
 
+- 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `bd8d11b17` · Docs: the fingerprint, its four marks and what was measured
 - 2026-12-07 · `10285bdf9` · docs: decisions of step 5, stage 2 (G15 to G20)
 - 2026-12-07 · `730775c07` · docs: a moved or turned part keeps its fingerprint (U30)
-- 2026-12-07 · `5b1539496` · docs: the fingerprint of a part is asked for (U30)
-- and 21 earlier
+- and 22 earlier
 
 ### Full text
 
@@ -316,6 +316,9 @@ commercial licence.
 | G31 | **An answer from the GPU states the allowance for a file's gaps that the bricks were proven with, and what the caller allows (`within_mm`) counts on top of it** (`api/gpu_evaluator.cpp`, review of step 5) | The allowance is the reference's: about two gaps. The engine added one, so its stated error was too small by a gap, and it counted that gap against the caller's allowance. Mark 41 puts the allowed error on top of the gaps, and the reference states those gaps too, so sending such a point to it gains nothing | Cheap |
 | G32 | **A design's table is checked against its formula and refused when anything is in doubt. On the processor the formula answers where it is certain, and the table answers the rest** (`src/boundary`, `api/engine.cpp`, U33) | Surfaces that touch are where such tables go wrong, and a marked bound is better than a wrong distance. The formula has no rounding to speak of and is quick, and the table is slow near fitted edges | Cheap |
 | G33 | **The GPU runs a design's formula in float32 with two certain ends for every distance, and shapes drawn in pieces are made one first** (`prim/formula.h`, `compile/formula.cpp`) | A design is ready in under 1 ms and thousands of versions fit on the GPU. Faces that are only seams of the drawing made 8 to 11% of the tool places unsure on parts with pockets. As one shape their distance is exact, and there is less to work out | Cheap |
+| G34 | **Python talks to the engine through a small C interface with ctypes and NumPy, not nanobind** (`python/`) | Nothing has to be installed or fetched, and one file works with every Python version. Arrays go across without a copy into text | Cheap: the Python classes stay the same if nanobind comes later |
+| G35 | **The engine keeps what a simulation prepared: the solids, joined on every GPU, and the motions. What is asked again is recognised and not made again** (`src/api/simulator.cpp`) | U26: an AI asks thousands of times with the same fixture. A GPU that fails drops everything, and the next call starts over | Cheap |
+| G36 | **The balls of a tool's shank lie inside it, and what they miss is taken off the clearance. The balls of the holder cover it and are up to 1.5 mm too large** (`api/simulate.h`) | With one allowance for both, the 1 mm of the holder was taken off where the exact nose was nearest. A holder that is taken a little too large is the safe side | Cheap: exact tool shapes belong to Phase 2 |
 <!-- context:end -->
 
 ## Connections

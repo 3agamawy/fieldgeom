@@ -102,7 +102,7 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:925](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[Star]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

@@ -39,7 +39,7 @@ double implicit(const SurfaceGeom& g, const Vec3& p) {
 
 ## Connections
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[expect_foot()]] - `calls` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]

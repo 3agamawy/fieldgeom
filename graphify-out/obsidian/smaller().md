@@ -24,7 +24,7 @@ FG_HD float smaller(float a, float b) { return a < b ? a : b; }
 ## Connections
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
-- [[ask()_1]] - `calls` [INFERRED]
+- [[ask()]] - `calls` [INFERRED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_3]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]

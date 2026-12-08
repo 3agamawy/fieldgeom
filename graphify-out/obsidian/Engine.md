@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L330"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:330](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:330)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:334](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:334)
 
 ```text
 class Engine final : public BrickEngine {
@@ -98,7 +98,7 @@ class Engine final : public BrickEngine {
   int card() const { return device_; }
   // For designs alone.
 ```
-*… 281 more lines: [src/gpu/brick_engine.cu:330-690](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:330)*
+*… 287 more lines: [src/gpu/brick_engine.cu:334-700](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:334)*
 <!-- context:end -->
 
 ## Connections
@@ -131,13 +131,13 @@ class Engine final : public BrickEngine {
 - [[Formula_2]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Placed_3]] - `references` [EXTRACTED]
+- [[Placed_4]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[View_2]] - `references` [EXTRACTED]
+- [[View_3]] - `references` [EXTRACTED]
 - [[again_]] - `defines` [EXTRACTED]
 - [[again_count_]] - `defines` [EXTRACTED]
 - [[alone_]] - `defines` [EXTRACTED]
@@ -166,12 +166,12 @@ class Engine final : public BrickEngine {
 - [[run_]] - `defines` [EXTRACTED]
 - [[said_]] - `defines` [EXTRACTED]
 - [[said_design_]] - `defines` [EXTRACTED]
-- [[shared_ptr_6]] - `references` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
+- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
 - [[step()]] - `references` [EXTRACTED]
 - [[steps_]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
 - [[vector_15]] - `references` [EXTRACTED]

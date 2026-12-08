@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L80"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:80)
+in [[table.cpp]] · [src/boundary/table.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:139)
 
 ```cpp
 struct Half {
@@ -30,9 +30,9 @@ struct Half {
 - [[dot-leaving()]] - `references` [EXTRACTED]
 - [[dot-to()]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
-- [[edge_3]] - `defines` [EXTRACTED]
-- [[side_4]] - `defines` [EXTRACTED]
+- [[edge_4]] - `defines` [EXTRACTED]
+- [[side_5]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

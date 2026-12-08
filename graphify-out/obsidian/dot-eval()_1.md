@@ -21,7 +21,7 @@ tags:
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:119):
+Defined at [src/api/gpu_evaluator.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:105):
 
 ```cpp
 void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,

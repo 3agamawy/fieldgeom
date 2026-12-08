@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 109"
-location: "L126"
+community: "Community 180"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_180
 ---
 
 # SurfaceJob
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:126)
+`fg::api::SurfaceJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:128)
 
 ```cpp
 // Drawing the surface of a scene as triangles, for display only.
@@ -42,4 +42,4 @@ class SurfaceJob final : public Job {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[view()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_180

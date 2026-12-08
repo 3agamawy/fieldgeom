@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 293"
 location: "L168"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # H1: a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes
@@ -36,4 +36,4 @@ Open in VS Code: [docs/DECISIONS.md:178](vscode://file/C:/Users/3agamawy/fieldge
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 - [[to_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

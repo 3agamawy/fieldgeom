@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 124"
-location: "L168"
+location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuEvaluator::use` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:168)
+`fg::api::GpuEvaluator::use` · in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:154)
 
 ```cpp
 GpuUse GpuEvaluator::use() const {

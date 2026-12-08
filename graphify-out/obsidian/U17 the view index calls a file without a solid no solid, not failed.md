@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 133"
+community: "Community 47"
 location: "L28"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # U17: the view index calls a file without a solid "no solid", not "failed"
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:28](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Views of the public files 6 loaded fully, 30 partly, 1 has no solid (tessellated geometry only)]] - `references` [INFERRED]
 - [[index_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

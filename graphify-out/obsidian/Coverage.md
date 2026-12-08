@@ -36,6 +36,6 @@ struct Coverage {
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[in_features]] - `defines` [EXTRACTED]
 - [[unrecognised]] - `defines` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

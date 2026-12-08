@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
-location: "L27"
+community: "Community 132"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_132
 ---
 
 # Formula
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:27)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:28)
 
 ```text
 using Formula = prim::formula::View;
@@ -28,4 +28,4 @@ using Formula = prim::formula::View;
 - [[ask_design()]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_132

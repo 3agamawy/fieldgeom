@@ -102,7 +102,6 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 <!-- context:end -->
 
 ## Connections
-- [[dot-curves()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Curve_8]] - `references` [EXTRACTED]
@@ -115,13 +114,13 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
-- [[place()]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 - [[unit()_4]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

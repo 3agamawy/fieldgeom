@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 133"
+community: "Community 47"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # Deferred until the user says go: P4, P5, P6 and the Python bindings
@@ -28,4 +28,4 @@ Open in VS Code: [docs/COST_PLAN.md:75](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_47

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/scene.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 77"
-location: "L27"
+community: "Community 9"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_9
 ---
 
 # .run()
@@ -14,54 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:27)
+in [[surface.cpp]] · [src/mesh/surface.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:253)
 
 ```cpp
-  // False: the job was cancelled.
-  bool run() {
-    if (!solids()) return false;
-    const io::Assembly& assembly = s_.import.assembly;
-    s_.components.assign(assembly.components.size(), NodeId{});
-    placed_.assign(assembly.components.size(), 0);
-    order();
-    if (!count()) return true;  // refused, and said so
-
-    for (const std::uint32_t c : order_) component(c);
-    std::vector<NodeId> tops;
-    for (const std::uint32_t r : assembly.roots) {
-      if (r < s_.components.size() && s_.components[r].v != 0) tops.push_back(s_.components[r]);
+  Surface run() {
+    Cell root;
+    root.size = units_;
+    root.near_count = static_cast<std::uint32_t>(elements_.size());
+    for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
+    cells_.push_back(root);
+    grow({0});
+    constexpr int kRounds = 10;
+    for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
+      job_.report("drawing the surface", static_cast<double>(round) / kRounds);
+      find_crossings();
+      place_corners();
+      make_triangles();
+      const std::vector<std::uint32_t> again = check_triangles();
+      if (again.empty() || round + 1 == kRounds) break;
+      std::vector<std::uint32_t> fresh;
+      for (const std::uint32_t c : again) split(c, fresh);
+      if (fresh.empty()) break;
+      grow(std::move(fresh));
     }
-    for (std::size_t p = 0; p < part_nodes_.size(); ++p) {
-      if (part_nodes_[p].v == 0 || part_used_[p]) continue;
-      const io::Part& part = s_.import.parts[p];
-      s_.diagnostics.add(Severity::Warning, "scene.part_not_placed", part.source, 0,
-                         "part \"" + part.name + "\" is used by no component of the assembly",
-                         "it is kept where its own coordinates put it");
-      tops.push_back(part_nodes_[p]);
+    if (job_.cancelled()) {
+      Surface none;
+      none.note = "cancelled";
+      return none;
     }
-    s_.root = unite(tops, s_.import.file.name);
-    if (s_.root.v == 0) {
-      s_.diagnostics.add(Severity::Warning, "scene.empty", SourceRef{}, 0,
-                         "the import holds no solid", "there is nothing to evaluate");
-      return true;
-    }
-    if (job_.cancelled()) return false;
-    job_.report("compiling the field", 0.9);
-    compile::Compiled compiled = compile::compile(s_.graph, s_.root, resources(s_));
-    for (Diagnostic& d : compiled.diagnostics) s_.diagnostics.add(std::move(d));
-    s_.program = std::move(compiled.program);
-    return true;
+    write();
+    return std::move(out_);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-component()]] - `calls` [EXTRACTED]
-- [[dot-count()_3]] - `calls` [EXTRACTED]
-- [[dot-order()]] - `calls` [EXTRACTED]
-- [[dot-solids()]] - `calls` [EXTRACTED]
-- [[dot-unite()]] - `calls` [EXTRACTED]
-- [[Builder_4]] - `method` [EXTRACTED]
-- [[resources()]] - `calls` [EXTRACTED]
+- [[dot-check_triangles()]] - `calls` [EXTRACTED]
+- [[dot-find_crossings()]] - `calls` [EXTRACTED]
+- [[dot-grow()]] - `calls` [EXTRACTED]
+- [[dot-make_triangles()]] - `calls` [EXTRACTED]
+- [[dot-place_corners()]] - `calls` [EXTRACTED]
+- [[dot-split()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
+- [[Surface_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_9

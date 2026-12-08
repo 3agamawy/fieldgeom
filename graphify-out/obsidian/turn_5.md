@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 29"
-location: "L44"
+community: "Community 25"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_25
 ---
 
 # turn
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:44)
+in [[formula.cpp]] · [src/compile/formula.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:25)
 
 ```cpp
-  double x, y, z;  // where the origin of the body is
-  float turn[4];   // how it is turned: a quaternion w x y z of any length but zero
+  double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pose]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_25

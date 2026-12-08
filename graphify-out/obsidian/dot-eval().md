@@ -96,7 +96,9 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
     if (exact_ == nullptr) exact_ = eval::make_reference_evaluator(scene_->exact(), threads_);
     said.resize(open.size());
     exact_->eval(ask, options, said);
-    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = said[k];
+    for (std::size_t k = 0; k < open.size(); ++k) {
+      if (said[k].status == eval::Status::Certified) out[open[k]] = said[k];
+    }
   }
   use_.asking += since(start);
 }
@@ -111,14 +113,13 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-load()_1]] - `calls` [INFERRED]
 - [[dot-made()]] - `calls` [INFERRED]
-- [[dot-source()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [INFERRED]
 - [[Sample_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[since()_2]] - `calls` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
+- [[since()_3]] - `calls` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_124

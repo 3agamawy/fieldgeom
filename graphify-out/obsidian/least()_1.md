@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L168"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:168)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:202](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:202)
 
 ```cpp
 // The same for a design. Score::face is then 32 * step + face of its formula.
@@ -70,6 +70,5 @@ struct DesignScorer {
 ## Connections
 - [[Slot_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[size_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

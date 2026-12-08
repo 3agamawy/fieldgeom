@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 111"
-location: "L55"
+community: "Community 104"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_104
 ---
 
 # Score
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:55)
+`fg::brep::Score` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:89)
 
 ```cpp
 // The clearance of a ball is the distance of its centre less its radius: negative when it cuts in.
@@ -40,6 +40,7 @@ struct Score {
 - [[dot-score()_1]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
+- [[MotionScore]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
 - [[ask()_2]] - `references` [EXTRACTED]
@@ -49,7 +50,7 @@ struct Score {
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[clearance]] - `defines` [EXTRACTED]
 - [[face_3]] - `defines` [EXTRACTED]
-- [[gouging_1]] - `defines` [EXTRACTED]
+- [[gouging]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
@@ -59,9 +60,9 @@ struct Score {
 - [[nearer()]] - `references` [EXTRACTED]
 - [[pose_1]] - `defines` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[solid_3]] - `defines` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
-- [[unsure_1]] - `defines` [EXTRACTED]
+- [[solid_4]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[unsure]] - `defines` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_104

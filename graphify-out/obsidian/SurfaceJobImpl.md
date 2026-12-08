@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 159"
-location: "L301"
+location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:301)
+`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:306)
 
 ```cpp
 // ------------------------------------------------------------------------------ surface
@@ -34,7 +34,7 @@ struct SurfaceJob::Impl final : Job::Core {
     if (scene->faces == nullptr || simple(*scene->program)) {
       draw(Way::Formula, *scene->program);
       const bool good = surface.suspect == 0 && surface.open == 0 && !surface.triangles.empty();
-      if (cancelled() || good || scene->exact() == nullptr) return end();
+      if (cancelled() || good || scene->field() == scene->program) return end();
     }
     draw(Way::Faces, *scene->field());
     return end();
@@ -66,21 +66,21 @@ struct SurfaceJob::Impl final : Job::Core {
 ## Connections
 - [[dot-draw()]] - `method` [EXTRACTED]
 - [[dot-end()]] - `method` [EXTRACTED]
-- [[dot-run()_7]] - `method` [EXTRACTED]
+- [[dot-run()_9]] - `method` [EXTRACTED]
 - [[dot-simple()]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
-- [[Surface_7]] - `references` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
+- [[Surface_8]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper_1]] - `defines` [EXTRACTED]
 - [[options_2]] - `defines` [EXTRACTED]
-- [[scene_9]] - `defines` [EXTRACTED]
+- [[scene_8]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
-- [[surface_8]] - `defines` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
-- [[use_3]] - `defines` [EXTRACTED]
+- [[surface_6]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
+- [[use_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

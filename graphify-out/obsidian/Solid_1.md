@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "src/api/simulator.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L39"
+community: "Community 137"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_137
 ---
 
 # Solid
@@ -14,37 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:39)
+`fg::api::Simulator::Solid` · in [[simulator.h]] · [src/api/simulator.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:31)
 
 ```cpp
-// One test model: the solid, its twin and points on its faces.
-struct Solid {
-  std::string file;
-  fg::io::ImportResult result;
-  const fg::brep::Model* model = nullptr;
-  std::shared_ptr<const FaceSet> set;
-  fg::Diagnostics diagnostics;
-  FaceCloud cloud;
-};
+  // A solid that is ready.
+  struct Solid {
+    std::shared_ptr<const brep::FaceSet> set;
+    std::shared_ptr<const brep::Bricks> bricks;            // on the processor,
+    std::vector<std::shared_ptr<gpu::BrickEngine>> cards;  // or on every card
+    double slack = 0.0;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostics]] - `references` [EXTRACTED]
-- [[FaceCloud]] - `references` [EXTRACTED]
-- [[FaceSet_14]] - `references` [EXTRACTED]
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
-- [[both()_1]] - `references` [EXTRACTED]
-- [[cloud_3]] - `defines` [EXTRACTED]
-- [[diagnostics_5]] - `defines` [EXTRACTED]
-- [[file_3]] - `defines` [EXTRACTED]
-- [[load()_2]] - `references` [EXTRACTED]
-- [[model_17]] - `defines` [EXTRACTED]
-- [[result_3]] - `defines` [EXTRACTED]
-- [[set_6]] - `defines` [EXTRACTED]
-- [[shared_ptr_23]] - `references` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[string_62]] - `references` [EXTRACTED]
+- [[BrickEngine]] - `references` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
+- [[FaceSet_3]] - `references` [EXTRACTED]
+- [[Simulator]] - `contains` [EXTRACTED]
+- [[bricks_1]] - `defines` [EXTRACTED]
+- [[cards]] - `defines` [EXTRACTED]
+- [[set_1]] - `defines` [EXTRACTED]
+- [[shared_ptr_6]] - `references` [EXTRACTED]
+- [[slack_1]] - `defines` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_137

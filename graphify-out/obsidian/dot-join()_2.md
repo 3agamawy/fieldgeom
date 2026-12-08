@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L598"
+location: "L691"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:598](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:598)
+in [[table.cpp]] · [src/boundary/table.cpp:691](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:691)
 
 ```cpp
   // The loops of one surface, with the face on their left.
@@ -72,14 +72,14 @@ in [[table.cpp]] · [src/boundary/table.cpp:598](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-faces()]] - `calls` [EXTRACTED]
 - [[dot-from()]] - `calls` [EXTRACTED]
+- [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
 - [[dot-leaving()]] - `calls` [EXTRACTED]
+- [[dot-place()]] - `calls` [INFERRED]
 - [[dot-to()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
-- [[normal()]] - `calls` [INFERRED]
-- [[place()]] - `calls` [INFERRED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

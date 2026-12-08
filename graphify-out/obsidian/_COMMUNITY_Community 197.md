@@ -24,9 +24,9 @@ Where its members come from:
 - [[Shape_14]] - code
 - [[labels_]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_14]] - code
-- [[string_31]] - code
-- [[string_view_16]] - code
+- [[size_t_16]] - code
+- [[string_30]] - code
+- [[string_view_12]] - code
 - [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)

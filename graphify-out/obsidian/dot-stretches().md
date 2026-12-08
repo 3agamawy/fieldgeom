@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L320"
+location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:320)
+in [[table.cpp]] · [src/boundary/table.cpp:399](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:399)
 
 ```cpp
   // --------------------------------------------------------------------- 3. the stretches
@@ -30,6 +30,12 @@ in [[table.cpp]] · [src/boundary/table.cpp:320](vscode://file/C:/Users/3agamawy
       if (k.kind != CurveKind::Line) box = grown(box, 0.5 * step * k.speed());
       splits.clear();
       places.clear();
+      std::unordered_map<std::string, std::vector<Split>>* known = nullptr;
+      if (memory_ != nullptr) {
+        const std::string key = key_of(k);
+        known = memory_->cuts.find(key);
+        if (known == nullptr) known = &memory_->cuts.now[key];
+      }
       for (std::uint32_t c = 0; c < carriers_.size(); ++c) {
         if (std::binary_search(k.on.begin(), k.on.end(), c)) continue;
         Box3 unused;
@@ -38,7 +44,15 @@ in [[table.cpp]] · [src/boundary/table.cpp:320](vscode://file/C:/Users/3agamawy
         });
         if (!near) continue;
         const std::size_t before = splits.size();
-        crossings(k, k.lo, k.hi, carriers_[c], splits);
+        if (known == nullptr) {
+          crossings(k, k.lo, k.hi, carriers_[c], splits);
+        } else {
+          std::string key;
+          add(key, carriers_[c]);
+          const auto [at, fresh] = known->try_emplace(std::move(key));
+          if (fresh) crossings(k, k.lo, k.hi, carriers_[c], at->second);
+          splits.insert(splits.end(), at->second.begin(), at->second.end());
+        }
         for (std::size_t i = before; i < splits.size(); ++i) {
           // Seen from a fitted curve, or along a shallow crossing, a corner is a little off. The
           // three surfaces themselves have it exactly, and every curve that ends there agrees.
@@ -86,9 +100,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:320](vscode://file/C:/Users/3agamawy
 - [[dot-speed()]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
+- [[add()]] - `calls` [EXTRACTED]
 - [[common_point()]] - `calls` [INFERRED]
-- [[crossings()]] - `calls` [INFERRED]
 - [[grown()]] - `calls` [EXTRACTED]
+- [[key_of()]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

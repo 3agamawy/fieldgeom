@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 122"
-location: "L31"
+community: "Community 147"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_147
 ---
 
 # tolerance
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:31)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:29)
 
 ```cpp
-  bool closed = false;           // every shell is closed, so inside and outside exist
-  bool inside_out = false;       // the faces point into the material: read the other way round
-  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
+  // How far the drawn surface may be from the true one, mm. 0: a four-thousandth of the diagonal
+  // of the shape's box, as for the curved edges that `fg view` draws.
+  double tolerance = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `defines` [EXTRACTED]
+- [[SurfaceOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_147

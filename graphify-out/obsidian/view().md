@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 115"
-location: "L137"
+community: "Community 290"
+location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_115
+  - community/Community_290
 ---
 
 # view()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:137)
+in [[cli.cpp]] · [apps/fg/cli.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:140)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -98,7 +98,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
     Slices slices = plan_slices(*scene, per_axis, 81);
     std::string why;
 ```
-*… 117 more lines: [apps/fg/cli.cpp:137-333](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:137)*
+*… 117 more lines: [apps/fg/cli.cpp:140-336](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:140)*
 <!-- context:end -->
 
 ## Connections
@@ -114,10 +114,10 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[evaluate_slices()]] - `calls` [INFERRED]
 - [[index_page()]] - `calls` [EXTRACTED]
 - [[plan_slices()]] - `calls` [INFERRED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
+- [[string_58]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_115
+#graphify/code #graphify/INFERRED #community/Community_290

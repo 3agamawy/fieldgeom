@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 89
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,7 +21,6 @@ Where its members come from:
 - [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
 - [[dot-grow()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-ok()]] - code - src/brep/bricks_build.cpp
-- [[dot-operator=()]] - code - src/brep/bricks_build.cpp
 - [[dot-put()]] - code - src/brep/bricks_build.cpp
 - [[dot-read()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-resize()]] - code - src/brep/bricks_build.cpp
@@ -35,18 +34,18 @@ Where its members come from:
 - [[done_]] - code - src/brep/bricks_build.cpp
 - [[function_5]] - code
 - [[job_]] - code - src/brep/bricks_build.cpp
-- [[mutex_5]] - code
-- [[mutex__5]] - code - src/brep/bricks_build.cpp
+- [[mutex_7]] - code
+- [[mutex__6]] - code - src/brep/bricks_build.cpp
 - [[pool_]] - code - src/brep/bricks_build.cpp
 - [[round_]] - code - src/brep/bricks_build.cpp
-- [[size_t_35]] - code
+- [[size_t_38]] - code
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_89]] - code
+- [[string_92]] - code
 - [[thread_1]] - code
-- [[uint64_t_38]] - code
+- [[uint64_t_40]] - code
 - [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_92]] - code
+- [[vector_96]] - code
 - [[why__2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -57,14 +56,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 268]]
+- 10 edges to [[_COMMUNITY_Community 157]]
 - 2 edges to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[vector_92]] - degree 10, connects to 3 communities
 - [[Bricksbytes()]] - degree 3, connects to 2 communities
 - [[OnThreads]] - degree 29, connects to 1 community
+- [[vector_96]] - degree 10, connects to 1 community
 - [[Array_1]] - degree 9, connects to 1 community
-- [[size_t_35]] - degree 6, connects to 1 community
+- [[size_t_38]] - degree 6, connects to 1 community

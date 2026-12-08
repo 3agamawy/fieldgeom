@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 89"
-location: "L711"
+community: "Community 44"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_44
 ---
 
 # mutex_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:711](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:711)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:75)
 
 ```cpp
-  std::mutex mutex_;
+  mutable std::mutex mutex_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnThreads]] - `defines` [EXTRACTED]
+- [[DesignFaces]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_44

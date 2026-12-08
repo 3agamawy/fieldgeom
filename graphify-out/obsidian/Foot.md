@@ -31,10 +31,10 @@ struct Foot {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[apex]] - `defines` [EXTRACTED]
-- [[distance_3]] - `defines` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[normal_3]] - `defines` [EXTRACTED]
-- [[point_6]] - `defines` [EXTRACTED]
-- [[side_3]] - `defines` [EXTRACTED]
+- [[point_5]] - `defines` [EXTRACTED]
+- [[side_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_176

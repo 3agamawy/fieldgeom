@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 92"
-location: "L46"
+community: "Community 135"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_135
 ---
 
 # component
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:46)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:71)
 
 ```cpp
-  std::uint32_t component = 0;  // index into Assembly::components
+  std::uint32_t component = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Occurrence]] - `defines` [EXTRACTED]
+- [[Placed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_135

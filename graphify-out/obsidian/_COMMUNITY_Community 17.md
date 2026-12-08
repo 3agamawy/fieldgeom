@@ -1,11 +1,11 @@
 ---
 type: community
-members: 59
+members: 57
 ---
 
 # Community 17
 
-**Members:** 59 nodes
+**Members:** 57 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -38,13 +38,13 @@ Where its members come from:
 - [[Two defects were found by the check on real files and fixed, each with a test of its own]] - concept - docs/reports/P2.md
 - [[box_distance()]] - code - src/brep/face_set.cpp
 - [[by_rays()]] - code - src/brep/face_set.cpp
-- [[count_6]] - code - src/brep/face_set.cpp
+- [[count_7]] - code - src/brep/face_set.cpp
 - [[edge_sign()]] - code - src/brep/face_set.cpp
 - [[edge_stack]] - code - src/brep/face_set.cpp
-- [[face_10]] - code - src/brep/face_set.cpp
+- [[face_9]] - code - src/brep/face_set.cpp
 - [[face_set.cpp]] - code - src/brep/face_set.cpp
 - [[finish_hit()]] - code - src/brep/face_set.cpp
-- [[first_3]] - code - src/brep/face_set.cpp
+- [[first_4]] - code - src/brep/face_set.cpp
 - [[foot_4]] - code - src/brep/face_set.cpp
 - [[for_edges()]] - code - src/brep/face_set_data.h
 - [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
@@ -56,21 +56,19 @@ Where its members come from:
 - [[near_4]] - code - src/brep/face_set.cpp
 - [[near_of()]] - code - src/brep/face_set.cpp
 - [[near_stamp]] - code - src/brep/face_set.cpp
-- [[points_around()]] - code - tests/boundary_test.cpp
 - [[ray]] - code - src/brep/face_set.cpp
 - [[ray_may_meet()]] - code - src/brep/face_set.cpp
 - [[rays_only]] - code - include/fieldgeom/brep/face_set.h
 - [[reach_3]] - code - src/brep/face_set.cpp
 - [[scratch_for()]] - code - src/brep/face_set.cpp
-- [[sign_of()_1]] - code - src/brep/face_set.cpp
+- [[sign_of()]] - code - src/brep/face_set.cpp
 - [[sign_stamp]] - code - src/brep/face_set.cpp
 - [[stack]] - code - src/brep/face_set.cpp
 - [[stamp]] - code - src/brep/face_set.cpp
 - [[try_edges()]] - code - src/brep/face_set.cpp
-- [[uint32_t_17]] - code
-- [[unique_ptr_5]] - code
+- [[uint32_t_21]] - code
+- [[unique_ptr_6]] - code
 - [[uses_2]] - code - src/brep/face_set.cpp
-- [[vector_27]] - code
 - [[vector_28]] - code
 - [[vertex_sign()]] - code - src/brep/face_set.cpp
 
@@ -82,33 +80,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 13 edges to [[_COMMUNITY_Community 154]]
-- 12 edges to [[_COMMUNITY_Community 108]]
-- 6 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 177]]
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 14 edges to [[_COMMUNITY_Community 154]]
+- 8 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 284]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 292]]
 - 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 264]]
 - 1 edge to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[FaceSet_1]] - degree 27, connects to 12 communities
-- [[FaceSeteval()]] - degree 21, connects to 6 communities
-- [[face_set.cpp]] - degree 24, connects to 5 communities
+- [[FaceSet_1]] - degree 27, connects to 13 communities
+- [[FaceSeteval()]] - degree 21, connects to 7 communities
 - [[by_rays()]] - degree 18, connects to 5 communities
-- [[points_around()]] - degree 7, connects to 5 communities
+- [[face_set.cpp]] - degree 24, connects to 4 communities
+- [[edge_sign()]] - degree 8, connects to 4 communities

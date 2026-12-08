@@ -101,7 +101,7 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[aim()]] - `calls` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]

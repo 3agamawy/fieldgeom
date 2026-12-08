@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 235"
-location: "L53"
+community: "Diagnostic Severity"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Diagnostic_Severity
 ---
 
 # .info()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:53)
+in [[api_test.cpp]] · [tests/api_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:56)
 
 ```cpp
   fg::io::ImporterInfo info() const override { return {"TEST", {"tst"}, "1"}; }
@@ -23,7 +23,7 @@ in [[api_test.cpp]] · [tests/api_test.cpp:53](vscode://file/C:/Users/3agamawy/f
 
 ## Connections
 - [[ImporterInfo]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
 - [[TestImporter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 263"
-location: "L135"
+community: "Community 196"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_196
 ---
 
 # Memory
@@ -14,25 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:135)
+`fg::boundary::Memory` · in [[table.h]] · [include/fieldgeom/boundary/table.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:35)
 
 ```cpp
-  struct Memory {
-    std::unordered_map<Vec3, std::uint32_t, Hash> index;
-    std::vector<eval::Sample> samples;
-  };
+// What the last call worked out and the next one can use again: where two surfaces meet, and where
+// a curve passes through a third. For the versions of one design. Calls that share one take turns.
+class Memory {
+ public:
+  Memory();
+  ~Memory();
+  struct Impl;
+  Impl& impl() { return *impl_; }
+
+ private:
+  std::unique_ptr<Impl> impl_;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Field]] - `contains` [EXTRACTED]
-- [[Hash]] - `references` [EXTRACTED]
-- [[Sample_12]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[index_1]] - `defines` [EXTRACTED]
-- [[samples_5]] - `defines` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
-- [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[dot-impl()]] - `method` [EXTRACTED]
+- [[Impl_1]] - `references` [EXTRACTED]
+- [[table.h]] - `contains` [EXTRACTED]
+- [[unique_ptr_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_196

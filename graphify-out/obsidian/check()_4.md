@@ -104,16 +104,15 @@ bool check(const std::string& file, std::size_t runs, fg::gpu::BrickEngine& form
 ## Connections
 - [[dot-designs()]] - `calls` [INFERRED]
 - [[dot-params()]] - `calls` [INFERRED]
-- [[dot-view()_1]] - `calls` [INFERRED]
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[fail()]] - `calls` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
-- [[main()_9]] - `calls` [EXTRACTED]
+- [[main()_8]] - `calls` [EXTRACTED]
 - [[passes()]] - `calls` [EXTRACTED]
-- [[since()_3]] - `calls` [EXTRACTED]
-- [[size_t_30]] - `references` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[since()_4]] - `calls` [EXTRACTED]
+- [[size_t_33]] - `references` [EXTRACTED]
+- [[string_81]] - `references` [EXTRACTED]
 - [[tool()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

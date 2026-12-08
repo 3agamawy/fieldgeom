@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 92"
-location: "L237"
+community: "Community 52"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_52
 ---
 
 # placed
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:237](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:237)
+in [[reader_impl.h]] · [src/step/reader_impl.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:108)
 
 ```cpp
-  std::uint64_t placed = 0;
+    bool placed = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box_1]] - `defines` [EXTRACTED]
+- [[Usage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_52

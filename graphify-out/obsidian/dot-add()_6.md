@@ -63,7 +63,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:366](vscode://file/C:/Users/3agam
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[Maker]] - `method` [EXTRACTED]
-- [[shape_of()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[shape_of()]] - `calls` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -34,14 +34,14 @@ Where its members come from:
 - [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[named()]] - code - include/fieldgeom/compile/program.h
 - [[params_4]] - code - include/fieldgeom/compile/program.h
-- [[place_10]] - code - include/fieldgeom/compile/program.h
+- [[place_11]] - code - include/fieldgeom/compile/program.h
 - [[resource]] - code - include/fieldgeom/compile/program.h
 - [[source_12]] - code - include/fieldgeom/compile/program.h
 - [[source_13]] - code - include/fieldgeom/compile/program.h
 - [[stretch_4]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_63]] - code
+- [[uint32_t_68]] - code
 - [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
-- [[value_11]] - code - include/fieldgeom/compile/program.h
+- [[value_12]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,19 +51,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 177]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
@@ -71,4 +70,4 @@ SORT file.name ASC
 - [[LeafSample]] - degree 14, connects to 6 communities
 - [[Placement]] - degree 9, connects to 4 communities
 - [[FaceFrom]] - degree 9, connects to 3 communities
-- [[uint32_t_63]] - degree 5, connects to 1 community
+- [[uint32_t_68]] - degree 5, connects to 1 community

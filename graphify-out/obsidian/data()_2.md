@@ -2,7 +2,7 @@
 source_file: "tests/api_test.cpp"
 type: "code"
 community: "Diagnostic Severity"
-location: "L33"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:33)
+in [[api_test.cpp]] · [tests/api_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:36)
 
 ```cpp
 std::string data(const std::string& name) {
@@ -24,8 +24,8 @@ std::string data(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[string_74]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

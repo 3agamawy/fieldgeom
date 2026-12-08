@@ -32,7 +32,7 @@ struct FootT {
 - [[dot-beats()]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dist_1]] - `defines` [EXTRACTED]
+- [[dist]] - `defines` [EXTRACTED]
 - [[ok_1]] - `defines` [EXTRACTED]
 - [[q_2]] - `defines` [EXTRACTED]
 - [[rho]] - `defines` [EXTRACTED]

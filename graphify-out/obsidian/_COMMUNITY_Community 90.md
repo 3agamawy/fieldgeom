@@ -28,10 +28,10 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_8]] - code - include/fieldgeom/feature/check.h
-- [[string_90]] - code
+- [[string_93]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_93]] - code
-- [[what_1]] - code - include/fieldgeom/feature/check.h
+- [[vector_97]] - code
+- [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -42,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]

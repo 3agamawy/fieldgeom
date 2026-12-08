@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 83"
-location: "L74"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::cancel` · in [[engine.h]] · [include/fieldgeom/api/engine.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:74)
+`fg::api::Job::cancel` · in [[engine.h]] · [include/fieldgeom/api/engine.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:76)
 
 ```cpp
   JobProgress progress() const;  // cheap, from any thread, at any time

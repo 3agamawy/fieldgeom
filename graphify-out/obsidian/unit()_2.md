@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 268"
-location: "L64"
+community: "Community 184"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_184
 ---
 
 # unit()
@@ -14,28 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:64)
+in [[prim_support.h]] · [tests/prim_support.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:56)
 
 ```cpp
-Vec3 unit(const Vec3& v) {
-  const double len = norm(v);
-  return len > 0.0 ? v / len : Vec3{};
+// 53 random bits: the same sequence on every compiler, unlike the standard distributions.
+inline double unit(std::mt19937_64& rng) {
+  return static_cast<double>(rng() >> 11) * (1.0 / 9007199254740992.0);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[dot-edge_entries()]] - `calls` [EXTRACTED]
-- [[dot-face()_3]] - `calls` [EXTRACTED]
-- [[dot-link()_1]] - `calls` [EXTRACTED]
-- [[dot-normal_of()]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[chain_of()]] - `calls` [EXTRACTED]
-- [[corners_of()]] - `calls` [EXTRACTED]
-- [[grows_at()]] - `calls` [EXTRACTED]
-- [[left_of()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[between()]] - `calls` [EXTRACTED]
+- [[mt19937_64_3]] - `references` [EXTRACTED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_184

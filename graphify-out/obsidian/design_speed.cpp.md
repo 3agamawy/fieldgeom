@@ -1,12 +1,12 @@
 ---
 source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 69"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_26
 ---
 
 # design_speed.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/design_speed.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp) · 577 lines
+File [bench/design_speed.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp) · 578 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 
@@ -39,7 +40,7 @@ Opening comment:
 //   fg_design_speed --gpu <seconds> [--runs n] <design.shape.json> ...
 ```
 
-> [!abstract]- Full source (577 lines)
+> [!abstract]- Full source (578 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -489,9 +490,10 @@ Opening comment:
 >     const fg::brep::Stand stand{made.solid.get(), {}};
 >     fg::gpu::BrickEngine* const engines[] = {engine.get()};
 >     std::vector<brick::Score> score(1);
->     if (!fg::gpu::score(engines, std::span(&stand, 1), body,
->                         std::span(poses).subspan(k * kRaster * kRaster, kRaster * kRaster),
->                         kTolerance, score, threads, report, why)) {
+>     if (!fg::gpu::score(
+>             engines, std::span(&stand, 1), body,
+>             std::span<const brick::Pose>(poses).subspan(k * kRaster * kRaster, kRaster * kRaster),
+>             kTolerance, score, threads, report, why)) {
 >       return 0.0;
 >     }
 >   }
@@ -623,7 +625,8 @@ Opening comment:
 
 ## Connections
 - [[Case_2]] - `contains` [EXTRACTED]
-- [[Clock_5]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
+- [[Formula_10]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
@@ -631,7 +634,6 @@ Opening comment:
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()_2]] - `contains` [EXTRACTED]
-- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -639,20 +641,20 @@ Opening comment:
 - [[fstream]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
-- [[load()_1]] - `contains` [EXTRACTED]
-- [[main()_9]] - `contains` [EXTRACTED]
+- [[load()_2]] - `contains` [EXTRACTED]
+- [[main()_8]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `contains` [EXTRACTED]
 - [[passes()]] - `contains` [EXTRACTED]
 - [[prepare()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[since()_3]] - `contains` [EXTRACTED]
+- [[since()_4]] - `contains` [EXTRACTED]
 - [[steady()]] - `contains` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[tool()_1]] - `contains` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 - [[versions()]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_26

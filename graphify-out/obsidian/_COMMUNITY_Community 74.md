@@ -25,12 +25,12 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_15]] - code
+- [[FaceSet_16]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_20]] - code
+- [[Model_22]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
-- [[TEST()_26]] - code - tests/face_set_test.cpp
+- [[TEST()_28]] - code - tests/face_set_test.cpp
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
@@ -39,7 +39,7 @@ Where its members come from:
 - [[half_width()_1]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
 - [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[uint64_t_29]] - code
+- [[uint64_t_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,21 +52,22 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 169]]
 - 6 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 179]]
-- 4 edges to [[_COMMUNITY_Community 75]]
 - 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 75]]
 - 3 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 262]]
 - 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[TEST()_26]] - degree 39, connects to 8 communities
+- [[TEST()_28]] - degree 39, connects to 9 communities
 - [[full_tier()]] - degree 9, connects to 7 communities
 - [[expect_honest()]] - degree 12, connects to 6 communities
 - [[magnitude()]] - degree 4, connects to 2 communities

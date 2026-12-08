@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L118"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:118)
+in [[table.cpp]] · [src/boundary/table.cpp:178](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:178)
 
 ```cpp
   void take_apart(const compile::Leaf& leaf) {
@@ -95,10 +95,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:118](vscode://file/C:/Users/3agamawy
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-side()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Leaf_2]] - `references` [EXTRACTED]
+- [[Leaf_3]] - `references` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
 - [[grown()]] - `calls` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
-- [[unit()_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

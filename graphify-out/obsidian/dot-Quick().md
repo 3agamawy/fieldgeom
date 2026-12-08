@@ -2,7 +2,7 @@
 source_file: "tests/boundary_test.cpp"
 type: "code"
 community: "Community 247"
-location: "L50"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:50)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:55)
 
 ```cpp
   explicit Quick(const fg::compile::Program& program) {

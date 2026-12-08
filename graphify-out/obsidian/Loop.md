@@ -33,7 +33,7 @@ struct Loop {
 - [[coedges_1]] - `defines` [EXTRACTED]
 - [[loop_points()]] - `references` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[vector_39]] - `references` [EXTRACTED]
 - [[vertex_2]] - `defines` [EXTRACTED]
 

@@ -17,14 +17,14 @@ Where its members come from:
 - [[FG_HD_2]] - code
 - [[Point]] - code - include/fieldgeom/prim/formula.h
 - [[exact_sum()]] - code - include/fieldgeom/prim/formula.h
-- [[hi_5]] - code - include/fieldgeom/prim/formula.h
+- [[hi_6]] - code - include/fieldgeom/prim/formula.h
 - [[into()]] - code - include/fieldgeom/prim/formula.h
-- [[lo_5]] - code - include/fieldgeom/prim/formula.h
+- [[lo_6]] - code - include/fieldgeom/prim/formula.h
 - [[moved()]] - code - include/fieldgeom/prim/formula.h
 - [[near_of()_1]] - code - include/fieldgeom/prim/formula.h
 - [[off_at()]] - code - include/fieldgeom/prim/formula.h
 - [[out_of()]] - code - include/fieldgeom/prim/formula.h
-- [[read()_1]] - code - include/fieldgeom/prim/formula.h
+- [[read()]] - code - include/fieldgeom/prim/formula.h
 - [[times()_1]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
@@ -42,7 +42,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[read()_1]] - degree 16, connects to 5 communities
+- [[read()]] - degree 16, connects to 5 communities
 - [[FG_HD_2]] - degree 35, connects to 4 communities
 - [[Point]] - degree 11, connects to 3 communities
 - [[near_of()_1]] - degree 11, connects to 3 communities

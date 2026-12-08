@@ -18,6 +18,6 @@ tags:
 
 ## Connections
 - [[Builder_1]] - `references` [EXTRACTED]
-- [[Memory]] - `references` [EXTRACTED]
+- [[Memory_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

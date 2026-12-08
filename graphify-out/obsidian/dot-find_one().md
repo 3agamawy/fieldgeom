@@ -44,7 +44,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:169](vscode://file/C:/Users/3agam
 - [[dot-size_of()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
 - [[Shape_1]] - `references` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[size_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 54"
-location: "L62"
+community: "Community 180"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_180
 ---
 
 # fraction
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:62)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:64)
 
 ```cpp
   std::string stage;      // the current step in a few words
@@ -25,4 +25,4 @@ in [[engine.h]] · [include/fieldgeom/api/engine.h:62](vscode://file/C:/Users/3a
 ## Connections
 - [[JobProgress]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_180

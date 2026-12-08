@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 252"
-location: "L59"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:59)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:60)
 
 ```cpp
 // What one command did. (Not "Run": a test body sees testing::Test::Run under that name.)
@@ -30,7 +30,7 @@ struct Ran {
 - [[code_3]] - `defines` [EXTRACTED]
 - [[err_3]] - `defines` [EXTRACTED]
 - [[out_6]] - `defines` [EXTRACTED]
-- [[run()_4]] - `references` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[run()_3]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

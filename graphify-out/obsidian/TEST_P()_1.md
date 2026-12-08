@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 92"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_92
 ---
 
 # TEST_P()
@@ -35,9 +35,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[IsWhatInspectPrints]] - `references` [EXTRACTED]
 - [[StoredReport]] - `references` [EXTRACTED]
-- [[read_file()_1]] - `calls` [EXTRACTED]
+- [[read_file()_5]] - `calls` [EXTRACTED]
 - [[read_model()]] - `calls` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[update_wanted()]] - `calls` [EXTRACTED]
+- [[update_wanted()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_92

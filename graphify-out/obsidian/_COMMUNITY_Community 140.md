@@ -17,19 +17,19 @@ Where its members come from:
 - [[FaceT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[big_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[c1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[count_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[count_5]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[first]] - code - include/fieldgeom/brep/brick_parts.h
+- [[first_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[hi_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_8]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_9]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lo_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_12]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_14]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[r]] - code - include/fieldgeom/brep/brick_parts.h
 - [[s1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[sense]] - code - include/fieldgeom/brep/brick_parts.h
+- [[sense_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[tip]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_7]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

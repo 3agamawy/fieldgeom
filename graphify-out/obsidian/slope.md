@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 154"
-location: "L64"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:64)
+in [[table.cpp]] · [src/boundary/table.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:123)
 
 ```cpp
   double slope = -2.0;

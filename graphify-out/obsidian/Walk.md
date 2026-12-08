@@ -27,12 +27,12 @@ struct Walk {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[closed_3]] - `defines` [EXTRACTED]
+- [[closed_4]] - `defines` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()]] - `references` [EXTRACTED]
-- [[points_10]] - `defines` [EXTRACTED]
-- [[vector_63]] - `references` [EXTRACTED]
-- [[ways]] - `defines` [EXTRACTED]
+- [[points_9]] - `defines` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
+- [[ways_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

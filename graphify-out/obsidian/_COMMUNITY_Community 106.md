@@ -43,7 +43,7 @@ Where its members come from:
 - [[radius]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
-- [[uint32_t_3]] - code
+- [[uint32_t_2]] - code
 - [[uses]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v1]] - code - include/fieldgeom/brep/brick_parts.h
@@ -58,17 +58,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 66]]
 - 2 edges to [[_COMMUNITY_Community 132]]
 - 2 edges to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[PartsT]] - degree 15, connects to 6 communities
+- [[PartsT]] - degree 15, connects to 7 communities
 - [[CurveT]] - degree 25, connects to 4 communities
 - [[UseT]] - degree 13, connects to 3 communities
-- [[uint32_t_3]] - degree 9, connects to 2 communities
+- [[uint32_t_2]] - degree 9, connects to 2 communities
 - [[Sink]] - degree 7, connects to 1 community

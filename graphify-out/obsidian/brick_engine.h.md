@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 102 lines
+File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 101 lines
 
 Recent commits:
 
+- 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -35,7 +36,7 @@ Opening comment:
 // use it, and without the toolkit it still builds: create() then returns null and says why.
 ```
 
-> [!abstract]- Full source (102 lines)
+> [!abstract]- Full source (101 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -98,9 +99,8 @@ Opening comment:
 >   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
 >                         BrickTimes& times, std::string& why) = 0;
 >   // As brep::score, for the poses that `take` hands out. Only the scores come back.
->   virtual bool score(std::span<const brep::brick::Ball> body,
->                      std::span<const brep::brick::Pose> poses, float tolerance,
->                      const TakePoses& take, std::span<brep::brick::Score> runs,
+>   virtual bool score(std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
+>                      float tolerance, const TakePoses& take, std::span<brep::brick::Score> runs,
 >                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
 >   // Copies poses to the card, where they stay: while score() is given the same span it does not
 >   // copy them again. Poses that were changed have to be kept again.
@@ -128,11 +128,11 @@ Opening comment:
 > // Scores all poses on all engines at once: one for each card, each with the bricks of the same
 > // solid or solids. A card that is done takes the next poses, so a faster one does more. The scores
 > // do not depend on how many there are. `solids` are the solids themselves, for what is left over.
-> // Every engine must hold the same designs, or none.
+> // Every engine must hold the same designs, or none. False with an empty `why`: `go` stopped it.
 > bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
->            std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
+>            std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
 >            float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,
->            ScoreReport& report, std::string& why);
+>            ScoreReport& report, std::string& why, const brep::brick::Go& go = {});
 >
 > // Memory the card reads and writes without a copy in between. Null when there is none.
 > void* pinned(std::size_t bytes);
@@ -145,6 +145,7 @@ Opening comment:
 ## Connections
 - [[BrickEngine]] - `contains` [EXTRACTED]
 - [[BrickTimes]] - `contains` [EXTRACTED]
+- [[Formula_10]] - `imports` [EXTRACTED]
 - [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]
 - [[TakePoses]] - `contains` [EXTRACTED]
@@ -161,13 +162,13 @@ Opening comment:
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
-- [[memory_1]] - `imports` [EXTRACTED]
-- [[primformula.h]] - `imports` [EXTRACTED]
+- [[memory_5]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
-- [[span_28]] - `imports` [EXTRACTED]
+- [[simulator.h]] - `imports` [EXTRACTED]
+- [[span_29]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_96]] - `imports` [EXTRACTED]
+- [[string_101]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_98]] - `imports` [EXTRACTED]
+- [[vector_103]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

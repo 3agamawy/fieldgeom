@@ -43,7 +43,6 @@ bool same(const Carrier& a, const Carrier& b, double& sign) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-side()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]

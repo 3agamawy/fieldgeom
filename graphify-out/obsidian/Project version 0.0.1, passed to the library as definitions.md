@@ -40,8 +40,8 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/api/formula_evaluator.cpp
   src/api/gpu_evaluator.cpp
   src/api/scene.cpp
+  src/api/simulator.cpp
   src/api/engine.cpp)
-add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 ```
 <!-- context:end -->
 

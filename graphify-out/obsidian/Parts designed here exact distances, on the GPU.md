@@ -58,13 +58,15 @@ tags:
 >
 > - **The check is by samples, not a proof.** A finished table must be closed, and it is held against
 >   the formula on both sides of its faces. A mistake smaller than the samples could pass.
-> - **Surfaces that touch are the hard part.** Where the numbers cannot tell, the design is refused.
+> - **Surfaces that touch are the hard part.** Where the numbers cannot tell, the design is refused,
+>   or since 2026-12-08 only the places near a face that cannot be evaluated (`SIMULATE.md`).
 > - **No table for a design with an offset** (`rc_chassis`, `one_of_everything`).
 > - **No table for a design that holds a STEP solid**, such as soft jaws cut from a part
 >   (`OPEN_QUESTIONS.md`, B14).
 > - **Edges that are no line, circle or ellipse are fitted** to within 0.000001 mm, and the processor
 >   is slow near them.
-> - **The whole table is made again after every change.** Item 2 is about that.
+> - **The table is made again after every change**, but quicker since 2026-12-08: 91 ms in place of 262
+>   for `milled_part` (`SIMULATE.md`).
 
 Open in VS Code: [docs/reports/DESIGNS.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/DESIGNS.md:1)
 <!-- context:end -->
@@ -72,7 +74,7 @@ Open in VS Code: [docs/reports/DESIGNS.md:1](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[DESIGNS_1]] - `contains` [EXTRACTED]
 - [[How a design is answered]] - `contains` [EXTRACTED]
-- [[Result_4]] - `contains` [EXTRACTED]
-- [[What it does not do_2]] - `contains` [EXTRACTED]
+- [[Result_6]] - `contains` [EXTRACTED]
+- [[What it does not do_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_58
