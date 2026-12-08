@@ -896,7 +896,10 @@ class Builder {
     Diagnostics said;
     const brep::ModelCheck check = brep::check(*model, -1.0, said);
     const double gaps = check.solids.at(0).measured_tolerance;
-    if (!check.solids.at(0).shells.at(0).closed) throw Refused{"the faces do not close"};
+    // What a file is allowed, a table of ours is not: no edge with four faces, no loop turned.
+    const brep::ShellCheck& made = check.solids.at(0).shells.at(0);
+    if (!made.closed || made.shared_edges != 0 || made.turned_loops != 0)
+      throw Refused{"the faces do not close"};
     if (!(gaps <= 2.0 * kCorner))
       throw Refused{"the edges miss the faces by " + std::to_string(gaps)};
     out.solid = brep::FaceSet::build(*model, 0, gaps, said);

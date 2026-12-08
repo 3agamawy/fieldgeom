@@ -124,6 +124,12 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
       diags.add(Severity::Error, "brep.boundary_edge", src, 0,
                 "edge " + ref(src) + " is used by one face only",
                 "the shell has a hole along this edge");
+    } else if (n > 2 && 2 * f == n) {
+      ++out.shared_edges;
+      diags.add(Severity::Warning, "brep.shared_edge", src, 0,
+                "edge " + ref(src) + " is used " + std::to_string(n) +
+                    " times, half of them each way: the solid touches itself along it",
+                "it is read as written. Along this edge it has no thickness, or no gap");
     } else if (n > 2) {
       ++out.nonmanifold_edges;
       diags.add(Severity::Error, "brep.nonmanifold_edge", src, 0,
@@ -165,11 +171,14 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
               "inside and outside are not defined for this solid");
     return out;
   }
-  // V - E + 2F - L = 2 (pieces - handles), for faces without handles of their own.
+  // V - E + 2F - L = 2 (pieces - handles), for faces without handles of their own. Where the
+  // surface touches itself, vertices and edges that are two in the surface count as one.
   const std::int64_t chi =
       static_cast<std::int64_t>(out.vertices) - out.edges + 2ll * out.faces - out.loops + chi_extra;
   const std::int64_t twice = 2ll * out.pieces - chi;
-  if (twice >= 0 && twice % 2 == 0) {
+  if (out.shared_edges != 0) {
+    out.genus = -1;
+  } else if (twice >= 0 && twice % 2 == 0) {
     out.genus = static_cast<std::int32_t>(twice / 2);
   } else {
     diags.add(Severity::Warning, "brep.euler", shell.source, 0,
@@ -228,6 +237,180 @@ bool planar_area(const Model& m, const Face& face, double& twice_area) {
   }
   if (!face.same_sense) twice_area = -twice_area;
   return any;
+}
+
+// A file may write one corner twice, as two vertices at the same place. Where a loop comes to the
+// one and goes on from the other, they are made one. The place may differ by rounding only.
+void join_vertices(Model& m, Diagnostics& diags) {
+  std::vector<std::uint32_t> one(m.vertices.size());
+  std::iota(one.begin(), one.end(), 0u);
+  const auto find = [&one](std::uint32_t v) {
+    while (one[v] != v) v = one[v] = one[one[v]];
+    return v;
+  };
+  bool any = false;
+  for (const Face& face : m.faces) {
+    for (const Loop& loop : face.loops) {
+      for (std::size_t k = 0; k < loop.coedges.size(); ++k) {
+        const CoEdge& ce = loop.coedges[k];
+        const CoEdge& next = loop.coedges[(k + 1) % loop.coedges.size()];
+        if (!valid(m, ce) || !valid(m, next)) continue;
+        std::uint32_t a = ce.reversed ? m.edges[ce.edge].v0 : m.edges[ce.edge].v1;
+        std::uint32_t b = next.reversed ? m.edges[next.edge].v1 : m.edges[next.edge].v0;
+        if (a >= one.size() || b >= one.size()) continue;
+        a = find(a);
+        b = find(b);
+        const Vec3 at = m.vertices[a].point;
+        if (a == b || !(norm(m.vertices[b].point - at) <= 1e-9 * (1.0 + norm(at)))) continue;
+        one[std::max(a, b)] = std::min(a, b);
+        any = true;
+        diags.add(Severity::Warning, "brep.coincident_vertices", face.source, 0,
+                  "a loop of face " + ref(face.source) + " comes to vertex " +
+                      ref(m.vertices[a].source) + " and goes on from vertex " +
+                      ref(m.vertices[b].source) + ", which is at the same place",
+                  "they are read as one vertex");
+      }
+    }
+  }
+  if (!any) return;
+  for (Edge& e : m.edges) {
+    if (e.v0 < one.size()) e.v0 = find(e.v0);
+    if (e.v1 < one.size()) e.v1 = find(e.v1);
+  }
+  for (Face& face : m.faces) {
+    for (Loop& loop : face.loops) {
+      if (loop.vertex < one.size()) loop.vertex = find(loop.vertex);
+    }
+  }
+}
+
+// Is an edge of the shell used twice, both times in the same direction?
+bool any_same_way(const Model& m, const Shell& shell, Scratch& s) {
+  for (const std::uint32_t fi : shell.faces) {
+    if (fi >= m.faces.size()) continue;
+    for (const Loop& loop : m.faces[fi].loops) {
+      for (const CoEdge& ce : loop.coedges) {
+        if (!valid(m, ce)) continue;
+        if (s.uses[ce.edge]++ == 0) s.touched_edges.push_back(ce.edge);
+        if (!ce.reversed) ++s.forward[ce.edge];
+      }
+    }
+  }
+  bool any = false;
+  for (const std::uint32_t e : s.touched_edges) {
+    any = any || (s.uses[e] == 2 && s.forward[e] != 1);
+    s.uses[e] = 0;
+    s.forward[e] = 0;
+  }
+  s.touched_edges.clear();
+  return any;
+}
+
+// Two loops that share an edge agree when they run along it in opposite directions. A loop on a
+// sphere or a torus bounds two pieces of it, and its direction alone says which of them is the
+// face, so nothing about the face itself shows that the direction is wrong. Such loops are turned
+// round when they run against every other loop they meet, and those lie on surfaces that leave them
+// no choice, among them a plane whose loops fit its normal. Where both sides of a disagreement
+// could turn, or neither, nothing is changed. Returns how many loops were turned.
+std::uint32_t turn_loops(Model& m, const Shell& shell, double area_noise, Scratch& s,
+                         Diagnostics& diags) {
+  if (!any_same_way(m, shell, s)) return 0;
+  struct Entry {
+    std::uint32_t face = 0;
+    std::uint32_t loop = 0;
+    bool free = false;
+  };
+  struct Use {
+    std::uint32_t edge = 0;
+    std::uint32_t loop = 0;
+    bool reversed = false;
+  };
+  struct Link {
+    std::uint32_t to = 0;
+    bool agree = false;
+  };
+  std::vector<Entry> loops;
+  std::vector<Use> uses;
+  for (const std::uint32_t fi : shell.faces) {
+    if (fi >= m.faces.size()) continue;
+    const Face& face = m.faces[fi];
+    const SurfaceKind kind =
+        face.surface < m.surfaces.size() ? m.surfaces[face.surface].kind : SurfaceKind::Unsupported;
+    const bool free = face.complete && (kind == SurfaceKind::Sphere || kind == SurfaceKind::Torus);
+    for (std::uint32_t l = 0; l < face.loops.size(); ++l) {
+      for (const CoEdge& ce : face.loops[l].coedges) {
+        if (!valid(m, ce)) continue;
+        uses.push_back({ce.edge, static_cast<std::uint32_t>(loops.size()), ce.reversed});
+      }
+      loops.push_back({fi, l, free});
+    }
+  }
+  std::stable_sort(uses.begin(), uses.end(),
+                   [](const Use& a, const Use& b) { return a.edge < b.edge; });
+  std::vector<std::vector<Link>> links(loops.size());
+  for (std::size_t i = 0; i < uses.size();) {
+    std::size_t end = i + 1;
+    while (end < uses.size() && uses[end].edge == uses[i].edge) ++end;
+    if (end - i == 2) {
+      const Use& a = uses[i];
+      const Use& b = uses[i + 1];
+      links[a.loop].push_back({b.loop, a.reversed != b.reversed});
+      links[b.loop].push_back({a.loop, a.reversed != b.reversed});
+    }
+    i = end;
+  }
+  std::uint32_t turned = 0;
+  std::vector<int> way(loops.size(), -1);  // 0 or 1 for the two directions within a group
+  for (std::uint32_t start = 0; start < loops.size(); ++start) {
+    if (way[start] >= 0) continue;
+    way[start] = 0;
+    std::vector<std::uint32_t> group{start};
+    bool sound = true;
+    bool some[2] = {false, false};
+    bool fixed[2] = {false, false};
+    for (std::size_t k = 0; k < group.size(); ++k) {
+      const std::uint32_t at = group[k];
+      some[way[at]] = true;
+      fixed[way[at]] = fixed[way[at]] || !loops[at].free;
+      for (const Link& link : links[at]) {
+        const int expected = link.agree ? way[at] : 1 - way[at];
+        if (way[link.to] < 0) {
+          way[link.to] = expected;
+          group.push_back(link.to);
+        }
+        sound = sound && way[link.to] == expected;
+      }
+    }
+    if (!sound || !some[0] || !some[1] || fixed[0] == fixed[1]) continue;
+    const int wrong = fixed[0] ? 1 : 0;
+    bool fits = false;
+    for (const std::uint32_t at : group) {
+      const Face& face = m.faces[loops[at].face];
+      double twice_area = 0.0;
+      if (way[at] == wrong || face.surface >= m.surfaces.size() ||
+          m.surfaces[face.surface].kind != SurfaceKind::Plane || !face.complete ||
+          !planar_area(m, face, twice_area)) {
+        continue;
+      }
+      fits = fits || twice_area > area_noise;
+      sound = sound && twice_area >= -area_noise;
+    }
+    if (!sound || !fits) continue;
+    for (const std::uint32_t at : group) {
+      if (way[at] != wrong) continue;
+      Face& face = m.faces[loops[at].face];
+      std::vector<CoEdge>& coedges = face.loops[loops[at].loop].coedges;
+      std::reverse(coedges.begin(), coedges.end());
+      for (CoEdge& ce : coedges) ce.reversed = !ce.reversed;
+      ++turned;
+      diags.add(Severity::Warning, "brep.loop_turned", face.source, 0,
+                "a loop of face " + ref(face.source) +
+                    " runs the wrong way round: every face next to it says so",
+                "it is read the other way round. The other way, the face would be the rest of its "
+                "sphere or torus");
+    }
+  }
+  return turned;
 }
 
 }  // namespace
@@ -342,6 +525,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
   const Vec3 size = out.has_extent ? out.extent_max - out.extent_min : Vec3{};
   const double area_noise = 1e-12 * (dot(size, size) + 1.0);
 
+  join_vertices(model, diags);
+
   Scratch scratch;
   scratch.uses.assign(model.edges.size(), 0);
   scratch.forward.assign(model.edges.size(), 0);
@@ -356,7 +541,9 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
     // Where the largest gap of this solid was measured, for the message.
     std::string worst;
     for (Shell& shell : solid.shells) {
+      const std::uint32_t turned = turn_loops(model, shell, area_noise, scratch, diags);
       sc.shells.push_back(check_shell(model, shell, scratch, diags));
+      sc.shells.back().turned_loops = turned;
       for (std::uint32_t fi : shell.faces) {
         if (fi >= model.faces.size()) continue;
         const Face& face = model.faces[fi];

@@ -1,8 +1,10 @@
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 //
 // Checks on imported B-rep data: is each shell a closed, consistently oriented surface, how many
-// handles does it have, and how far apart are the pieces the file says coincide. Nothing here
-// repairs anything. A defect is reported and the data stays as the file gave it.
+// handles does it have, and how far apart are the pieces the file says coincide. A defect is
+// reported and the data stays as the file gave it, with two exceptions, each with a warning: two
+// vertices at one place become one, and a loop on a sphere or a torus that runs against every loop
+// next to it is turned round.
 #pragma once
 
 #include <cstdint>
@@ -33,14 +35,18 @@ struct ShellCheck {
   std::uint32_t pieces = 0;             // groups of faces joined through shared edges
   std::uint32_t open_loops = 0;         // loops whose edges do not join end to start
   std::uint32_t boundary_edges = 0;     // used by one loop only: a hole in the shell
-  std::uint32_t nonmanifold_edges = 0;  // used more than twice
+  std::uint32_t nonmanifold_edges = 0;  // used more than twice, and not half each way
   std::uint32_t misoriented_edges = 0;  // used twice in the same direction
   std::uint32_t incomplete_faces = 0;   // faces whose boundary could not be read in full
   bool closed = false;                  // none of the defects above
+  // Used four times or more, half each way: the surface touches itself along the edge. Not a
+  // defect: inside and outside are as clear there as at any other edge.
+  std::uint32_t shared_edges = 0;
+  std::uint32_t turned_loops = 0;  // loops that were turned round (see check)
   // Number of handles (0 for a ball, 1 for a ring). -1: not defined, because the shell is not
-  // closed or its counts do not describe a closed surface. Each face is taken to be a patch
-  // without handles of its own, which holds whenever every closed surface carries a seam. The
-  // one exception that is recognized is a whole torus without edges.
+  // closed, touches itself, or has counts that describe no closed surface. Each face is taken to be
+  // a patch without handles of its own, which holds whenever every closed surface carries a seam.
+  // The one exception that is recognized is a whole torus without edges.
   std::int32_t genus = -1;
 };
 
@@ -68,8 +74,13 @@ struct ModelCheck {
 
 // Checks every solid, sets Shell::closed, and reports what it finds:
 //   brep.open_loop, brep.boundary_edge, brep.nonmanifold_edge, brep.misoriented_edge,
-//   brep.shell_not_closed (errors); brep.euler, brep.shell_in_pieces, brep.face_orientation,
-//   brep.gap (warnings).
+//   brep.shell_not_closed (errors); brep.coincident_vertices, brep.shared_edge, brep.loop_turned,
+//   brep.euler, brep.shell_in_pieces, brep.face_orientation, brep.gap (warnings).
+// Two vertices at the same place become one in `model` where a loop comes to the one and goes on
+// from the other (brep.coincident_vertices).
+// A loop on a sphere or a torus bounds two pieces of it, and only its direction says which of them
+// is the face. Such a loop is turned round in `model` when every loop that shares an edge with it
+// says the other direction and those lie on surfaces without that choice (brep.loop_turned).
 // `stated_tolerance` is what the file claims, in millimetres. Negative: it claims nothing.
 ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diagnostics);
 

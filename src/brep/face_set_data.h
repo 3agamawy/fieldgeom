@@ -58,9 +58,9 @@ struct PEdge {
   std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
   std::uint32_t v1 = kNoIndex;                   // and where it ends
   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
-  std::uint8_t uses = 0;
-  bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
-  Box3 box;           // contains the stretch and the two vertex points
+  std::uint8_t uses = 0;  // more than 2: the surface touches itself along the edge. 255: or more
+  bool seam = false;      // used twice by one face: it lies inside that face and bounds nothing
+  Box3 box;               // contains the stretch and the two vertex points
 };
 
 // A node of a hierarchy of boxes: over the faces of the solid, or over the edges of one face.
