@@ -51,6 +51,13 @@ struct Placement {
   double back = 0.0;      // the norm of E * inverse(I + E) is at most this
 };
 
+// The piece of a design that a face comes from: its node, the node's face and its placement.
+struct FaceFrom {
+  graph::NodeId source;
+  std::uint32_t face = 0;
+  std::uint32_t instance = 0;
+};
+
 struct Leaf {
   LeafKind kind = LeafKind::Sphere;
   Placement place;
@@ -59,7 +66,14 @@ struct Leaf {
   graph::NodeId source;        // the node this leaf came from, for identity
   std::uint32_t instance = 0;  // index into Program::instances
   Box3 bounds;                 // a world box that contains the leaf's surface
+  // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
+  std::shared_ptr<const std::vector<FaceFrom>> from;
 };
+// What face number `face` of the leaf is called in a result.
+inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
+  if (leaf.from != nullptr && face < leaf.from->size()) return (*leaf.from)[face];
+  return {leaf.source, face, leaf.instance};
+}
 
 // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
 // position of the leaf. Offset subtracts c, which is the node's distance in world millimetres

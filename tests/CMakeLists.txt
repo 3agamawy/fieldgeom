@@ -24,6 +24,7 @@ add_executable(
   bezier_test.cpp
   face_set_test.cpp
   curve_edges_test.cpp
+  boundary_test.cpp
   bricks_test.cpp
   solid_leaf_test.cpp
   assembly_test.cpp

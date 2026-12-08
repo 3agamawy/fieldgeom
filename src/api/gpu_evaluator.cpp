@@ -136,12 +136,13 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
       left.push_back(i);
       continue;
     }
-    const compile::Leaf& leaf = impl_->program->leaves[impl_->leaf[a.solid]];
+    const compile::FaceFrom face =
+        compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     eval::Sample& s = out[i];
     s.value = a.value;
     s.error_bound = bound;
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
-    s.patch = {leaf.source.v, a.face, leaf.instance};
+    s.patch = {face.source.v, face.face, face.instance};
     s.status = eval::Status::Certified;
   }
   impl_->use.points += n;

@@ -48,6 +48,8 @@ add_library(
   src/feature/check.cpp
   src/mesh/elements.cpp
   src/mesh/surface.cpp
+  src/boundary/curves.cpp
+  src/boundary/table.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp

@@ -1,0 +1,39 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// The faces, edges and corners of a part that is designed here (docs/DECISIONS.md, U33).
+//
+// A design is a min and max of simple pieces. That gives the side of every point and a lower bound
+// of its distance, but near an edge where two pieces cut each other the nearest point lies on that
+// edge, which no piece knows about. The table has those edges. It turns the design into one solid
+// that the exact reference, the bricks and the GPU take as they take a solid from a STEP file.
+//
+// The formula stays the design. The table is worked out from it, is only read, and is made again
+// after every change. Every decision (is there an edge here, on which side is the material) is made
+// by asking the formula. Nothing is healed: where the numbers cannot tell, there is no table, and
+// `why` says what stands in the way.
+#pragma once
+
+#include <memory>
+#include <string>
+
+#include "fieldgeom/brep/face_set.h"
+#include "fieldgeom/brep/model.h"
+#include "fieldgeom/compile/program.h"
+
+namespace fg::boundary {
+
+struct Table {
+  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
+  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
+  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  std::string why;                                  // why there is no table
+  double seconds = 0.0;                             // what it took
+};
+
+// Takes a design of planes, spheres, boxes, cylinders, capsules, cones and tori under any union,
+// intersection, difference and complement. An offset and an imported solid have no table yet, and
+// neither has a shape without an end. The finished table is held against the formula at points on
+// both sides of every face of every piece; one that disagrees is refused.
+Table build(const compile::Program& design);
+
+}  // namespace fg::boundary
