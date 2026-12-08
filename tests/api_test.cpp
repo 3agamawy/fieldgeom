@@ -428,8 +428,9 @@ TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {
       const fg::eval::Sample& b = quick->samples()[i];
       EXPECT_EQ(a.value, exact->samples()[i].value) << file;
       const double allowed = a.error_bound + b.error_bound;
+      // What was allowed is on top of the gaps of the file. These files have none to speak of.
       wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status &&
-                       (b.error_bound <= 1e-3 || b.value == a.value)
+                       (b.error_bound <= 1e-3 + 1e-9 || b.value == a.value)
                    ? 0
                    : 1;
       if (a.patch == b.patch) continue;

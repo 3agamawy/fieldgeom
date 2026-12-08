@@ -100,7 +100,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
     double seconds = 0.0;
     solids.push_back(gpu::BrickEngine::build(*tables, seconds, why));
     if (solids.back() == nullptr) return nullptr;
-    out->impl_->slack = std::max(out->impl_->slack, set->info().tolerance);
+    // The allowance the bricks were proven with, which is also the reference's: about twice the
+    // largest gap of the file. One gap alone would state too little.
+    out->impl_->slack = std::max(out->impl_->slack, tables->plan.slack);
   }
   out->impl_->card = gpu::BrickEngine::join(std::move(solids), places, why);
   if (out->impl_->card == nullptr) return nullptr;
@@ -127,8 +129,10 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   std::vector<std::size_t> left;
   for (std::size_t i = 0; i < n; ++i) {
     const brep::brick::Answer& a = answers[i];
+    // What the caller allows is on top of the gaps of the file, which the reference's own bound
+    // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
     const double bound = static_cast<double>(a.bound) + impl_->slack;
-    if (a.state != brep::brick::kCertified || bound > options.within_mm) {
+    if (a.state != brep::brick::kCertified || static_cast<double>(a.bound) > options.within_mm) {
       left.push_back(i);
       continue;
     }

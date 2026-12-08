@@ -24,7 +24,7 @@ const char* const kProbeUsage =
     "  fg probe <file> <x> <y> <z> [--set <name>=<value>]... [--gpu] [--json]\n"
     "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
     "coordinates are in millimetres; a points file holds three numbers per line\n"
-    "--gpu: answers within 0.001 mm from the GPU, where it can give them\n";
+    "--gpu: answers from the GPU where it is within 0.001 mm, on top of the gaps of the file\n";
 
 // What --gpu asks for (docs/reports/STEP5.md, stage 3).
 constexpr double kGpuWithin = 0.001;

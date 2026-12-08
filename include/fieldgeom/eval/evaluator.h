@@ -68,8 +68,9 @@ struct EvalOptions {
   Certify certify = Certify::Witness;
   double exact_tolerance_mm = 0.0;
   std::uint32_t exact_budget = 0;
-  // Above 0: a certified value may have a bound up to this. An engine with a graphics card then
-  // answers there (api::EngineConfig). 0: the answers are those of the reference.
+  // Above 0: a certified value may be off by up to this, on top of what the gaps of the file
+  // allow. An engine with a graphics card then answers there (api::EngineConfig), and the bound
+  // it states holds both. 0: the answers are those of the reference.
   double within_mm = 0.0;
 };
 

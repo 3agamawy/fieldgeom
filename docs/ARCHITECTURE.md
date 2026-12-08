@@ -692,6 +692,8 @@ struct EvalOptions {
   Certify certify = Certify::Witness;
   double exact_tolerance_mm = 0.0;      // for Certify::Exact
   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
+  double within_mm = 0.0;               // above 0: a certified value may be off by this, on top of the
+                                        // file's gaps, and a GPU may answer. 0: the reference, bit for bit
 };
 
 class Evaluator {
@@ -699,6 +701,7 @@ class Evaluator {
   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
                     std::span<Sample> out) const = 0;
   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
+  virtual std::size_t batch() const;    // how many points to ask for at once
   virtual ~Evaluator() = default;
 };
 
@@ -1147,6 +1150,13 @@ building a field. Each job class gives its own typed result (`result()`, `scene(
 only after it succeeded; `wait()` returns the final state and `failure()` the reason in words. A
 batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
 samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
+
+Since step 5 (interface 0.4.0) an engine made with `EngineConfig::gpu` answers on the GPU where the
+caller allows an error (`EvalOptions::within_mm` above 0) and the field is solids in their places.
+Everything else, and every point the GPU leaves open, goes to the reference. `EvalJob::gpu()` and
+`SurfaceJob::gpu()` return a `GpuUse`: whether the GPU was used, why not, and how many points it
+left to the reference. Simulations of a tool (`brep::score`, `gpu::score`) are not behind this
+facade yet (`OPEN_QUESTIONS.md`, B15).
 
 ### 12.3 Commands, revisions, undo and redo
 
