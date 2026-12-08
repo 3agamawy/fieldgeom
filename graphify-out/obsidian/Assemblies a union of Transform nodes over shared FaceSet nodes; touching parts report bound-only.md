@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 16"
+community: "Community 133"
 location: "L527"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_133
 ---
 
 # Assemblies: a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only
@@ -47,4 +47,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:527](vscode://file/C:/Users/3agamawy/fiel
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `semantically_similar_to` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_133

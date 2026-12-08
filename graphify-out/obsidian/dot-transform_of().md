@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L239"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:239](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:239)
+in [[compile.cpp]] · [src/compile/compile.cpp:240](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:240)
 
 ```cpp
   // The map from the coordinates a Transform node sits in to those of its input.
@@ -51,9 +51,9 @@ in [[compile.cpp]] · [src/compile/compile.cpp:239](vscode://file/C:/Users/3agam
 - [[dot-lower()]] - `calls` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_12]] - `references` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
-- [[number()_4]] - `calls` [EXTRACTED]
+- [[Node_10]] - `references` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
+- [[number()_5]] - `calls` [EXTRACTED]
 - [[orthonormality_error()]] - `calls` [INFERRED]
 - [[world_to_frame()]] - `calls` [INFERRED]
 

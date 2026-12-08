@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 153"
-location: "L672"
+community: "Community 141"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_141
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:672](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:672)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:104)
 
 ```cpp
-    Vec3 at;
+  std::function<Vec3(double)> at;                // the curve by its definition
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
+- [[TEST()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_141

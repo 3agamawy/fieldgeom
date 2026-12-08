@@ -77,9 +77,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:661](vscode://file/C:/Users/3agamawy
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[dot()_5]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[size_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

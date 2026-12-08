@@ -51,6 +51,6 @@ FG_HD bool look_closer(const prim::formula::View& design, const Ball* body, cons
 - [[full_score()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[turn_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

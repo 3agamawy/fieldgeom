@@ -486,7 +486,7 @@ Opening comment:
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
-- [[frame_of()_1]] - `contains` [EXTRACTED]
+- [[frame_of()]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[since()_1]] - `contains` [EXTRACTED]

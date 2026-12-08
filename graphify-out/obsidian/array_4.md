@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[Edge_3]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

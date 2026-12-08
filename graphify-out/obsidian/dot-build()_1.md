@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 56"
-location: "L102"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::build` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:102)
+`fg::brep::PatchFace::build` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:111)
 
 ```cpp
   // Prepares a face. `sense` is +1 when the face's normal is its surface's, and -1 otherwise.

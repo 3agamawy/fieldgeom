@@ -102,12 +102,11 @@ const char* keep_one_stretch(const Model& m, const Face& face, const Vec3& o, co
 <!-- context:end -->
 
 ## Connections
-- [[Face_16]] - `references` [EXTRACTED]
+- [[Face_14]] - `references` [EXTRACTED]
 - [[Model_9]] - `references` [EXTRACTED]
-- [[Profile]] - `references` [EXTRACTED]
+- [[Profile_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[from_revolution()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 278
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-corner()]] - code - src/boundary/table.cpp
 - [[dot-find()_7]] - code - src/boundary/table.cpp
 - [[dot-next()]] - code - src/boundary/table.cpp
 - [[Kept]] - code - src/boundary/table.cpp
@@ -28,8 +29,8 @@ Where its members come from:
 - [[mutex_10]] - code - src/boundary/table.cpp
 - [[now]] - code - src/boundary/table.cpp
 - [[slope_1]] - code - src/boundary/curves.h
-- [[string_54]] - code
-- [[t_2]] - code - src/boundary/curves.h
+- [[string_58]] - code
+- [[t_3]] - code - src/boundary/curves.h
 - [[unordered_map_4]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -40,16 +41,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 20]]
 - 3 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
 - [[add()_1]] - degree 10, connects to 5 communities
 - [[MemoryImpl]] - degree 11, connects to 2 communities
 - [[Split]] - degree 5, connects to 2 communities
+- [[dot-corner()]] - degree 5, connects to 2 communities
 - [[key_of()]] - degree 5, connects to 2 communities
-- [[dot-find()_7]] - degree 3, connects to 1 community

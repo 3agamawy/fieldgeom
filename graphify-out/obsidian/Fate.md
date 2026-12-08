@@ -29,10 +29,10 @@ struct Fate {
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[count_11]] - `defines` [EXTRACTED]
-- [[error_4]] - `defines` [EXTRACTED]
-- [[side_9]] - `defines` [EXTRACTED]
+- [[error_6]] - `defines` [EXTRACTED]
+- [[side_11]] - `defines` [EXTRACTED]
 - [[split_1]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[words_3]] - `defines` [EXTRACTED]
+- [[words_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_306

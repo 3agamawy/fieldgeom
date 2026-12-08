@@ -34,9 +34,9 @@ double box_distance(const Box3& b, const Vec3& p) {
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[FaceSetunevaluated()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[by_rays()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `calls` [EXTRACTED]
+- [[follow_ray()]] - `calls` [EXTRACTED]
 - [[try_edges()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

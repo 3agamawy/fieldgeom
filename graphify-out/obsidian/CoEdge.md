@@ -28,9 +28,9 @@ struct CoEdge {
 ## Connections
 - [[Loop]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[edge_8]] - `defines` [EXTRACTED]
+- [[edge_7]] - `defines` [EXTRACTED]
 - [[reversed_1]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 - [[valid()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 248"
-location: "L391"
+community: "Community 173"
+location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_173
 ---
 
 # path_text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:391](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:391)
+in [[scene.cpp]] · [src/api/scene.cpp:392](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:392)
 
 ```cpp
 std::string path_text(const Scene& scene, const PatchInfo& info) {
@@ -31,9 +31,9 @@ std::string path_text(const Scene& scene, const PatchInfo& info) {
 
 ## Connections
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[Scene_17]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[occurrence()]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_173

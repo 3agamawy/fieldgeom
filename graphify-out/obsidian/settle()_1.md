@@ -33,14 +33,14 @@ std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& 
 - [[Open]] - `references` [EXTRACTED]
 - [[Poses_2]] - `references` [EXTRACTED]
 - [[Stand]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
 - [[ask()_1]] - `calls` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[on_threads()]] - `calls` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
-- [[size_t_31]] - `references` [EXTRACTED]
-- [[span_21]] - `references` [EXTRACTED]
+- [[size_t_34]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

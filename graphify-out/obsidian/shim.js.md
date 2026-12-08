@@ -57,7 +57,7 @@ Recent commits:
 - [[interactivesw09-gpu-generations.html]] - `references` [EXTRACTED]
 - [[interactivesw10-two-chip-race.html]] - `references` [EXTRACTED]
 - [[interactivesw11-whole-stack.html]] - `references` [EXTRACTED]
-- [[post()]] - `indirect_call` [INFERRED]
+- [[post()_1]] - `indirect_call` [INFERRED]
 - [[ramp()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_5

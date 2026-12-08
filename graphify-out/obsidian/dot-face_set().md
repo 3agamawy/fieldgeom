@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L343"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:343)
+in [[compile.cpp]] · [src/compile/compile.cpp:344](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:344)
 
 ```cpp
   // An imported solid: the node names it by its content hash, and `resources_` supplies it.
@@ -51,12 +51,13 @@ in [[compile.cpp]] · [src/compile/compile.cpp:343](vscode://file/C:/Users/3agam
       return {};
     }
     if (g_.value(n.args[0]) != 0.0 &&
-        (info.bound_only != 0 || info.unbounded != 0 || !info.closed)) {
+        (info.bound_only != 0 || info.unbounded != 0 || !info.closed || info.crossing)) {
       error(n, "compile.face_set",
             describe(n) + ": it is stated to be exact, but " +
-                (info.closed ? std::to_string(info.bound_only + info.unbounded) + " of its " +
-                                   std::to_string(info.faces) + " faces are not evaluated"
-                             : std::string("its solid is not closed")),
+                (!info.closed    ? std::string("its solid is not closed")
+                 : info.crossing ? std::string("its surface passes through itself")
+                                 : std::to_string(info.bound_only + info.unbounded) + " of its " +
+                                       std::to_string(info.faces) + " faces are not evaluated"),
             "The shape cannot be built. State the solid as not exact.");
       return {};
     }
@@ -80,9 +81,9 @@ in [[compile.cpp]] · [src/compile/compile.cpp:343](vscode://file/C:/Users/3agam
 - [[Context_1]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_12]] - `references` [EXTRACTED]
+- [[Node_10]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
+- [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 

@@ -20,7 +20,7 @@ tags:
 > here is built before its phase. The breakdown of Phase 4 and the hooks each earlier phase must
 > leave are in `docs/PRODUCT_ROADMAP.md`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1431](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1431)
+Open in VS Code: [docs/ARCHITECTURE.md:1450](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1450)
 <!-- context:end -->
 
 ## Connections

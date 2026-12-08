@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L169"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:169)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:170](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:170)
 
 ```cpp
 // Builds the hierarchy over order[first .. first+count), halving at the longest side of each box.
@@ -58,10 +58,10 @@ std::uint32_t grow(std::vector<Node>& nodes, std::vector<std::uint32_t>& order, 
 
 ## Connections
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_20]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[grow()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

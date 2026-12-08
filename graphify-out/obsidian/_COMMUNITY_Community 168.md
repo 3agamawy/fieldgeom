@@ -24,7 +24,7 @@ Where its members come from:
 - [[reader_units.cpp]] - code - src/step/reader_units.cpp
 - [[si_exponent()]] - code - src/step/reader_units.cpp
 - [[string_21]] - code
-- [[string_view_12]] - code
+- [[string_view_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,30 +37,33 @@ SORT file.name ASC
 - 16 edges to [[_COMMUNITY_Community 7]]
 - 5 edges to [[_COMMUNITY_Community 8]]
 - 3 edges to [[_COMMUNITY_Community 152]]
-- 3 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 314]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 268]]
 - 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 216]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 21 communities
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 23 communities
 - [[Readerunit_factor()]] - degree 19, connects to 3 communities
 - [[reader_units.cpp]] - degree 8, connects to 3 communities
 - [[dot-text()_1]] - degree 6, connects to 3 communities

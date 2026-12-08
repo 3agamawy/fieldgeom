@@ -33,8 +33,8 @@ void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range>
 - [[dot-range()_2]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[Range_3]] - `references` [EXTRACTED]
+- [[Range_2]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
+- [[span_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_217

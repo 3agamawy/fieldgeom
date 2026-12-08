@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 258"
+community: "Community 167"
 location: "L41"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_167
 ---
 
 # Part 2d is done (2026-12-06): a face whose edges are B-spline curves, hyperbolas or parabolas is evaluated like any other; criteria 30 to 35 pass on both compilers; certified points on the 1,588 public files went from 81.8% to 90.3%
@@ -29,4 +29,4 @@ Open in VS Code: [docs/TASKS.md:41](vscode://file/C:/Users/3agamawy/fieldgeom/do
 - [[Part 2d edges on B-spline curves, hyperbolas and parabolas; 364 of 364 tests pass on both compilers; criteria 30 to 35 pass]] - `references` [EXTRACTED]
 - [[U22 part 2d started and its pass criteria 30 to 35 confirmed on 2026-12-06; hyperbola and parabola edges are read in it together with the B-spline edge curves]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_258
+#graphify/concept #graphify/EXTRACTED #community/Community_167

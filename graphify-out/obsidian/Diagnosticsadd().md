@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Community 84"
+community: "Community 268"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_268
 ---
 
 # Diagnostics::add()
@@ -36,8 +36,8 @@ void Diagnostics::add(Diagnostic d) {
 - [[Severity]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
-- [[string_view_31]] - `references` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[string_53]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_268

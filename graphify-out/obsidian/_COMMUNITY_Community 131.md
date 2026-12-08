@@ -1,11 +1,11 @@
 ---
 type: community
-members: 61
+members: 64
 ---
 
 # Community 131
 
-**Members:** 61 nodes
+**Members:** 64 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,12 +15,14 @@ Where its members come from:
 
 ## Members
 - [[dot-Array()_2]] - code - src/gpu/brick_engine.cu
+- [[dot-Engine()]] - code - src/gpu/brick_engine.cu
 - [[dot-OnCard()]] - code - src/gpu/brick_engine.cu
 - [[dot-check()]] - code - src/gpu/brick_engine.cu
 - [[dot-copy()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-copy()_3]] - code - src/gpu/brick_engine.cu
 - [[dot-data()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-designs()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-device()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-empty()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-evaluate()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-fail()_6]] - code - src/gpu/brick_engine.cu
@@ -39,7 +41,7 @@ Where its members come from:
 - [[dot-read()_4]] - code - src/gpu/brick_engine.cu
 - [[dot-ready()]] - code - src/gpu/brick_engine.cu
 - [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-room()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-score()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-solids()_1]] - code - src/gpu/brick_engine.cu
@@ -50,6 +52,7 @@ Where its members come from:
 - [[dot-why()]] - code - src/gpu/brick_engine.cu
 - [[dot-why()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-~Array()]] - code - src/gpu/brick_engine.cu
+- [[dot-~Engine()]] - code - src/gpu/brick_engine.cu
 - [[dot-~OnCard()]] - code - src/gpu/brick_engine.cu
 - [[Array]] - code - src/gpu/brick_engine.cu
 - [[BrickEnginebuild()_1]] - code - src/gpu/brick_engine.cu
@@ -68,13 +71,13 @@ Where its members come from:
 - [[run_]] - code - src/gpu/brick_engine.cu
 - [[shared_ptr_5]] - code
 - [[since()]] - code - src/gpu/brick_engine.cu
-- [[size_t_9]] - code
-- [[span_5]] - code
+- [[size_t_8]] - code
+- [[span_4]] - code
 - [[string_8]] - code
 - [[time_point]] - code
-- [[uint32_t_8]] - code
+- [[uint32_t_10]] - code
 - [[unique_ptr_3]] - code
-- [[vector_18]] - code
+- [[vector_17]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,15 +90,15 @@ SORT file.name ASC
 - 25 edges to [[_COMMUNITY_Community 132]]
 - 17 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 145]]
+- 3 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 310]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
 - [[dot-score()_1]] - degree 22, connects to 5 communities

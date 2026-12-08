@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L357"
+location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::unevaluated` · in [[face_set.cpp]] · [src/brep/face_set.cpp:357](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:357)
+`fg::brep::FaceSet::unevaluated` · in [[face_set.cpp]] · [src/brep/face_set.cpp:391](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:391)
 
 ```cpp
 double FaceSet::unevaluated(const Vec3& p) const {

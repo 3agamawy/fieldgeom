@@ -35,7 +35,7 @@ Profile ellipse(const Frame3& f, double a, double b) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Profile]] - `references` [EXTRACTED]
+- [[Profile_1]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
 - [[weighted()]] - `calls` [EXTRACTED]

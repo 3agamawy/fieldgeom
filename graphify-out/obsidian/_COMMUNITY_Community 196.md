@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 20
 ---
 
 # Community 196
 
-**Members:** 9 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_8]] - code
-- [[Table]] - code - include/fieldgeom/boundary/table.h
-- [[model_10]] - code - include/fieldgeom/boundary/table.h
-- [[program_5]] - code - include/fieldgeom/boundary/table.h
-- [[seconds]] - code - include/fieldgeom/boundary/table.h
-- [[shared_ptr_18]] - code
-- [[solid_7]] - code - include/fieldgeom/boundary/table.h
-- [[string_30]] - code
-- [[why_4]] - code - include/fieldgeom/boundary/table.h
+- [[ACornerWrittenTwiceIsOneCorner]] - code
+- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - code
+- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - code
+- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - code
+- [[ASlitInsideAFaceBoundsNothing]] - code
+- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - code
+- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - code
+- [[Loop_4]] - code
+- [[Model_10]] - code
+- [[TEST()_8]] - code - tests/shell_test.cpp
+- [[Touching]] - code - tests/shell_test.cpp
+- [[at_14]] - code - tests/shell_test.cpp
+- [[in_box()]] - code - tests/shell_test.cpp
+- [[in_disc()]] - code - tests/shell_test.cpp
+- [[name_18]] - code - tests/shell_test.cpp
+- [[profile_2]] - code - tests/shell_test.cpp
+- [[same()]] - code - tests/shell_test.cpp
+- [[touching()]] - code - tests/shell_test.cpp
+- [[turn()_1]] - code - tests/shell_test.cpp
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[Table]] - degree 18, connects to 8 communities
+- [[TEST()_8]] - degree 18, connects to 5 communities
+- [[Touching]] - degree 7, connects to 3 communities
+- [[touching()]] - degree 6, connects to 1 community
+- [[in_box()]] - degree 3, connects to 1 community
+- [[in_disc()]] - degree 3, connects to 1 community

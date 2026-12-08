@@ -16,11 +16,11 @@ Where its members come from:
 ## Members
 - [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
 - [[axis_2]] - code - include/fieldgeom/brep/bezier.h
-- [[box_12]] - code - include/fieldgeom/brep/bezier.h
+- [[box_11]] - code - include/fieldgeom/brep/bezier.h
 - [[centre]] - code - include/fieldgeom/brep/bezier.h
 - [[from_1]] - code - include/fieldgeom/brep/bezier.h
 - [[off_3]] - code - include/fieldgeom/brep/bezier.h
-- [[radius_4]] - code - include/fieldgeom/brep/bezier.h
+- [[radius_3]] - code - include/fieldgeom/brep/bezier.h
 - [[to_1]] - code - include/fieldgeom/brep/bezier.h
 - [[turn_3]] - code - include/fieldgeom/brep/bezier.h
 
@@ -32,11 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 268]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 325]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 

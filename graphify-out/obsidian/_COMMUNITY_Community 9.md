@@ -1,11 +1,11 @@
 ---
 type: community
-members: 53
+members: 37
 ---
 
 # Community 9
 
-**Members:** 53 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,42 +28,26 @@ Where its members come from:
 - [[dot-step()]] - code - src/mesh/surface.cpp
 - [[dot-write()_1]] - code - src/mesh/surface.cpp
 - [[Builder_1]] - code - src/mesh/surface.cpp
-- [[Crossing_1]] - code - src/mesh/surface.cpp
-- [[Triangle_1]] - code - src/mesh/surface.cpp
-- [[array_10]] - code
-- [[c_7]] - code - src/mesh/surface.cpp
+- [[Surface_22]] - code
 - [[cell_of_]] - code - src/mesh/surface.cpp
-- [[cells_5]] - code - src/mesh/surface.cpp
 - [[cells__1]] - code - src/mesh/surface.cpp
 - [[corner_of_]] - code - src/mesh/surface.cpp
 - [[corners__1]] - code - src/mesh/surface.cpp
-- [[crossing_4]] - code - src/mesh/surface.cpp
 - [[crossings_]] - code - src/mesh/surface.cpp
-- [[dot()_5]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[elements_]] - code - src/mesh/surface.cpp
 - [[field_]] - code - src/mesh/surface.cpp
-- [[function_6]] - code
 - [[int64_t_8]] - code
 - [[longest_]] - code - src/mesh/surface.cpp
 - [[meet()_1]] - code - src/mesh/surface.cpp
-- [[n_5]] - code - src/mesh/surface.cpp
 - [[near__2]] - code - src/mesh/surface.cpp
-- [[norm()_4]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[only_solids_]] - code - src/mesh/surface.cpp
 - [[options__1]] - code - src/mesh/surface.cpp
 - [[origin_]] - code - src/mesh/surface.cpp
 - [[out__1]] - code - src/mesh/surface.cpp
-- [[own_frame()]] - code - src/core/own_frame.cpp
-- [[p_8]] - code - src/mesh/surface.cpp
-- [[patch_7]] - code - src/mesh/surface.cpp
-- [[placed()_2]] - code - include/fieldgeom/brep/brick_scene.h
 - [[sheets_]] - code - src/mesh/surface.cpp
 - [[size_6]] - code - src/mesh/surface.cpp
-- [[suspect_1]] - code - src/mesh/surface.cpp
-- [[to_segment()]] - code - tests/bezier_test.cpp
-- [[to_stand_in()]] - code - tests/bezier_test.cpp
 - [[triangles_]] - code - src/mesh/surface.cpp
-- [[uint32_t_68]] - code
+- [[uint32_t_70]] - code
 - [[unit()_6]] - code - src/mesh/surface.cpp
 - [[unit_]] - code - src/mesh/surface.cpp
 - [[units_]] - code - src/mesh/surface.cpp
@@ -76,32 +60,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 86]]
-- 12 edges to [[_COMMUNITY_Community 154]]
-- 11 edges to [[_COMMUNITY_Community 263]]
-- 9 edges to [[_COMMUNITY_Community 141]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 147]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 173]]
-- 4 edges to [[_COMMUNITY_Community 121]]
-- 4 edges to [[_COMMUNITY_Community 187]]
+- 10 edges to [[_COMMUNITY_Community 263]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 298]]
+- 4 edges to [[_COMMUNITY_Community 325]]
+- 3 edges to [[_COMMUNITY_Community 147]]
 - 3 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 103]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[norm()_4]] - degree 34, connects to 10 communities
-- [[Builder_1]] - degree 46, connects to 8 communities
-- [[own_frame()]] - degree 13, connects to 6 communities
-- [[dot()_5]] - degree 32, connects to 5 communities
-- [[placed()_2]] - degree 10, connects to 4 communities
+- [[Builder_1]] - degree 46, connects to 9 communities
+- [[meet()_1]] - degree 6, connects to 5 communities
+- [[uint32_t_70]] - degree 12, connects to 4 communities
+- [[dot-place_corners()]] - degree 9, connects to 3 communities
+- [[unit()_6]] - degree 5, connects to 3 communities

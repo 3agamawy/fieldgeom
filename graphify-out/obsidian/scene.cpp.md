@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 401 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 402 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (401 lines)
+> [!abstract]- Full source (402 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -112,7 +113,8 @@ Recent commits:
 >         solid.solid = static_cast<std::uint32_t>(k);
 >         solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
 >         const brep::FaceSetInfo& info = solid.set->info();
->         const bool exact = info.bound_only == 0 && info.unbounded == 0 && info.closed;
+>         const bool exact =
+>             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
 >         const std::string& name = part.model.solids[k].name;
 >         solid.node = s_.graph.add_face_set(graph::ResourceId{info.id}, exact,
 >                                            name.empty() ? part.name : name);
@@ -443,7 +445,7 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
 - [[changed()]] - `contains` [EXTRACTED]
-- [[describe()_1]] - `contains` [EXTRACTED]
+- [[describe()_3]] - `contains` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[map_9]] - `imports` [EXTRACTED]
 - [[occurrence()]] - `contains` [EXTRACTED]

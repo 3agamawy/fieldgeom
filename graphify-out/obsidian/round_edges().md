@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L289"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:289](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:289)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:290)
 
 ```cpp
 // On a sphere and on a torus an edge is a circle or a curve in pieces.
@@ -31,7 +31,7 @@ bool round_edges(const FaceSet::Data& d, const PFace& f) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]

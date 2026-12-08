@@ -36,13 +36,16 @@ Box3 box_of(const Stretch& st) {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
+- [[edge_box()]] - `calls` [INFERRED]
 - [[end_of()]] - `calls` [EXTRACTED]
 - [[extent()]] - `calls` [EXTRACTED]
+- [[face_box()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
+- [[stretch_box()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

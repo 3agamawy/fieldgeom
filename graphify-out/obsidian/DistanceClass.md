@@ -40,7 +40,7 @@ struct DistanceClass {
 - [[Program]] - `references` [EXTRACTED]
 - [[complete_6]] - `defines` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
-- [[inside_1]] - `defines` [EXTRACTED]
+- [[inside_2]] - `defines` [EXTRACTED]
 - [[lipschitz]] - `defines` [EXTRACTED]
 - [[no_promise()]] - `references` [EXTRACTED]
 - [[outside]] - `defines` [EXTRACTED]

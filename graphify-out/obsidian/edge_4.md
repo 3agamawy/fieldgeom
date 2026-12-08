@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 122"
-location: "L76"
+community: "Community 125"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_125
 ---
 
 # edge
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:76)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:53)
 
 ```cpp
-  std::uint32_t edge = kNoIndex;
+  std::uint64_t edge;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TrimUse]] - `defines` [EXTRACTED]
+- [[XCoEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_125

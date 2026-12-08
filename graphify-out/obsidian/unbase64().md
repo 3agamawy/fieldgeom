@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 15"
+community: "Community 297"
 location: "L507"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_297
 ---
 
 # unbase64()
@@ -46,7 +46,7 @@ std::vector<unsigned char> unbase64(std::string_view text) {
 ## Connections
 - [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[string_view_22]] - `references` [EXTRACTED]
+- [[vector_68]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_297

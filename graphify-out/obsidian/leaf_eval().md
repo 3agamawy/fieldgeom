@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L446"
+location: "L448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:446)
+in [[compile.cpp]] · [src/compile/compile.cpp:448](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:448)
 
 ```cpp
 LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p) {
@@ -77,8 +77,7 @@ LeafSample leaf_eval(const Program& program, std::uint32_t index, const Vec3& p)
 - [[Program]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[direction()]] - `calls` [INFERRED]
-- [[is_primitive()_2]] - `calls` [EXTRACTED]
+- [[is_primitive()_1]] - `calls` [EXTRACTED]
 - [[shape_of()_2]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
 - [[to_world()_1]] - `calls` [EXTRACTED]

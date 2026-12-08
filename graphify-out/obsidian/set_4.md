@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 179"
-location: "L53"
+community: "Community 261"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_261
 ---
 
 # set
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:53)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:44)
 
 ```cpp
-  std::shared_ptr<const FaceSet> set;
+  std::uint32_t solid = 0;  // index into the part's Model::solids
+  graph::NodeId node;       // its FaceSet node
+  std::shared_ptr<const brep::FaceSet> set;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[SceneSolid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_261

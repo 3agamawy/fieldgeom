@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 30"
-location: "L46"
+community: "Community 234"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_234
 ---
 
 # sweep_of()
@@ -14,21 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:46)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:62)
 
 ```cpp
-Sweep sweep_of(double span) {
-  if (span >= 2.0 * kPi) {
-    return Sweep::Full;
+double sweep_of(const Profile& profile, const Side& s) {
+  if (s.from == s.to) {
+    return 2 * kPi;
   }
-  return span < kPi ? Sweep::Minor : (span > kPi ? Sweep::Major : Sweep::Half);
+  const fg::Frame3 f = arc_frame(profile, s);
+  const Vec3 d = profile.corners[s.to] - s.centre;
+  const double angle = std::atan2(dot(d, f.y), dot(d, f.x));
+  return angle > 0.0 ? angle : angle + 2 * kPi;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sweep_4]] - `references` [EXTRACTED]
-- [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[make_stretch()]] - `calls` [EXTRACTED]
+- [[Profile]] - `references` [EXTRACTED]
+- [[Side_2]] - `references` [EXTRACTED]
+- [[arc_frame()]] - `calls` [EXTRACTED]
+- [[draw_out()]] - `calls` [EXTRACTED]
+- [[in_plane()_1]] - `calls` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_234

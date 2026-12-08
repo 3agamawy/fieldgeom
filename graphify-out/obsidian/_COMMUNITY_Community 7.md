@@ -41,7 +41,7 @@ Where its members come from:
 - [[Context_4]] - code
 - [[Context_5]] - code
 - [[Context_6]] - code
-- [[Face_32]] - code
+- [[Face_33]] - code
 - [[Inst_1]] - code - src/step/reader_impl.h
 - [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
 - [[Placement_4]] - code
@@ -75,18 +75,18 @@ Where its members come from:
 - [[Readerunusable()]] - code - src/step/reader.cpp
 - [[Readervertex()]] - code - src/step/reader_topology.cpp
 - [[Solid_13]] - code
-- [[Surface_22]] - code
+- [[Surface_21]] - code
 - [[index_1]] - code - src/step/schema.h
 - [[int64_t_7]] - code
 - [[owner_3]] - code - src/step/schema.h
 - [[reader_geometry.cpp]] - code - src/step/reader_geometry.cpp
 - [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
-- [[size_t_40]] - code
-- [[string_81]] - code
-- [[string_view_27]] - code
+- [[size_t_42]] - code
+- [[string_86]] - code
 - [[string_view_28]] - code
-- [[uint32_t_59]] - code
-- [[uint32_t_60]] - code
+- [[string_view_29]] - code
+- [[uint32_t_63]] - code
+- [[uint32_t_64]] - code
 - [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -104,9 +104,10 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Community 52]]
 - 7 edges to [[_COMMUNITY_Community 10]]
 - 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 187]]
+- 3 edges to [[_COMMUNITY_Community 284]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 84]]
 - 2 edges to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 1]]
@@ -115,7 +116,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
 - [[Inst_1]] - degree 55, connects to 7 communities

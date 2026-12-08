@@ -18,6 +18,7 @@ File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/br
 
 Recent commits:
 
+- 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
@@ -93,9 +94,9 @@ Opening comment:
 >   std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
 >   std::uint32_t v1 = kNoIndex;                   // and where it ends
 >   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
->   std::uint8_t uses = 0;
->   bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
->   Box3 box;           // contains the stretch and the two vertex points
+>   std::uint8_t uses = 0;  // more than 2: the surface touches itself along the edge. 255: or more
+>   bool seam = false;      // used twice by one face: it lies inside that face and bounds nothing
+>   Box3 box;               // contains the stretch and the two vertex points
 > };
 >
 > // A node of a hierarchy of boxes: over the faces of the solid, or over the edges of one face.
@@ -241,6 +242,7 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
+- [[Model_15]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]
@@ -248,7 +250,6 @@ Opening comment:
 - [[TrimUse]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[both()]] - `contains` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_normal()]] - `contains` [EXTRACTED]
@@ -261,13 +262,13 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
-- [[nearest_on()_2]] - `contains` [EXTRACTED]
+- [[nearest_on()_1]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

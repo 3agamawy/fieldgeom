@@ -54,7 +54,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:184](vscode://file/C:/
 - [[Counter_1]] - `method` [EXTRACTED]
 - [[Numbers]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[dot()_5]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 - [[points_of()]] - `calls` [EXTRACTED]
 - [[steps()_1]] - `calls` [EXTRACTED]
 

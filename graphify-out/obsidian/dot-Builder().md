@@ -24,7 +24,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:146](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Builder]] - `method` [EXTRACTED]
-- [[Impl_2]] - `references` [EXTRACTED]
+- [[Impl_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[build()]] - `calls` [EXTRACTED]
 

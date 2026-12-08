@@ -35,7 +35,7 @@ FG_HD Axial<R> axial(const P<R>& o, const P<R>& z, const P<R>& p) {
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[feet_of()]] - `calls` [EXTRACTED]
 - [[foot()_1]] - `calls` [EXTRACTED]

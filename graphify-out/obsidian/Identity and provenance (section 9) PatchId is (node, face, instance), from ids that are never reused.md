@@ -14,25 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
-> 1. **Distance quality is tracked per side.** Each node declares, separately for outside and inside,
->    whether its value is the EXACT distance, a LOWER BOUND on it, or UNKNOWN (section 3.2).
-> 2. **A result is upgraded from "bound-only" to "certified" by a witness check**, and only then
->    (section 6.2).
-> 3. **The tape is made of whole leaves, not arithmetic.** One instruction evaluates one primitive,
->    one imported solid or one sweep, so identity, closest points and tight ranges stay attached
->    (section 5).
-> 4. **Culling is value-preserving.** Something is dropped from a region only when bounds prove it
->    can never be the winner there, so results with and without the cache are identical
->    (sections 4.7 and 7.2).
-> 5. **The CPU reference evaluates enclosures.** Every value is computed with outward-rounded
->    interval arithmetic, so the error bound it reports is rigorous (section 6.4).
-> 6. **Identity is a triple** (node, face, instance) built from ids that are never reused
->    (section 9).
-> 7. **Three things sit behind interfaces from the start**: the spatial structure, the sweep method
->    and the compute backend (sections 7, 8, 11).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
+> For a min node over a region, child `j` is dropped when its lower bound over the region is strictly
+> greater than the smallest upper bound among the children. For a max node, the mirror rule. A
+> dropped child can never win anywhere in the region, not even on a tie, so evaluating the pruned
+> program gives the same value, the same winner and the same patch id as evaluating the full one.
+> This is the rule in Keeter 2020 applied to leaves. Barbier 2025 arrives at the same rule from
+> values at the cell centre and confirms that the pruned tree is value-preserving.
 
-Open in VS Code: [docs/ARCHITECTURE.md:58](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:58)
+Open in VS Code: [docs/ARCHITECTURE.md:888](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:888)
 <!-- context:end -->
 
 ## Connections

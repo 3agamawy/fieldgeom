@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 188"
-location: "L149"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:149)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:163)
 
 ```cpp
     double band = 0.0;  // the widest of the sides below it

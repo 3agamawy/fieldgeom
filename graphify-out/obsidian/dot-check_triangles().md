@@ -70,7 +70,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:715](vscode://file/C:/Users/3agamawy
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[size_6]] - `calls` [EXTRACTED]
-- [[uint32_t_68]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

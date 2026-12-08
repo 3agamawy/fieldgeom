@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P1.md"
 type: "concept"
-community: "Community 144"
+community: "Community 133"
 location: "L43"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_133
 ---
 
 # Views of the public files: 6 loaded fully, 30 partly, 1 has no solid (tessellated geometry only)
@@ -28,4 +28,4 @@ Open in VS Code: [docs/reports/P1.md:43](vscode://file/C:/Users/3agamawy/fieldge
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `references` [EXTRACTED]
 - [[U17 the view index calls a file without a solid no solid, not failed]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_133

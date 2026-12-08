@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 268"
+community: "Community 157"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_157
 ---
 
 # corners_of()
@@ -78,7 +78,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 ## Connections
 - [[dot-face()_3]] - `calls` [EXTRACTED]
 - [[Corner_1]] - `references` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `calls` [EXTRACTED]
@@ -86,7 +86,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 - [[left_of()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
-- [[unit()_2]] - `calls` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_157

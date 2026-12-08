@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L329"
+location: "L512"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:329)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:512)
 
 ```cpp
 ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
@@ -33,6 +33,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
   const Vec3 size = out.has_extent ? out.extent_max - out.extent_min : Vec3{};
   const double area_noise = 1e-12 * (dot(size, size) + 1.0);
 
+  join_vertices(model, diags);
+
   Scratch scratch;
   scratch.uses.assign(model.edges.size(), 0);
   scratch.forward.assign(model.edges.size(), 0);
@@ -47,7 +49,9 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
     // Where the largest gap of this solid was measured, for the message.
     std::string worst;
     for (Shell& shell : solid.shells) {
+      const std::uint32_t turned = turn_loops(model, shell, area_noise, scratch, diags);
       sc.shells.push_back(check_shell(model, shell, scratch, diags));
+      sc.shells.back().turned_loops = turned;
       for (std::uint32_t fi : shell.faces) {
         if (fi >= model.faces.size()) continue;
         const Face& face = model.faces[fi];
@@ -93,12 +97,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
               Vec3 start, end;
               if (steps != 0 && e.v0 < model.vertices.size() && e.v1 < model.vertices.size() &&
                   point_on(model, e, e.t0, start) && point_on(model, e, e.t1, end)) {
-                gap(norm(start - model.vertices[e.v0].point), "the curve of edge", e.source,
-                    "its first vertex", model.vertices[e.v0].source);
-                gap(norm(end - model.vertices[e.v1].point), "the curve of edge", e.source,
-                    "its second vertex", model.vertices[e.v1].source);
 ```
-*… 37 more lines: [src/brep/check.cpp:329-445](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:329)*
+*… 41 more lines: [src/brep/check.cpp:512-632](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:512)*
 <!-- context:end -->
 
 ## Connections
@@ -112,15 +112,15 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[distance_to()]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
-- [[is_exact()]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
+- [[join_vertices()]] - `calls` [EXTRACTED]
 - [[number()]] - `calls` [EXTRACTED]
 - [[patches_of()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[ref()]] - `calls` [EXTRACTED]
 - [[steps_along()]] - `calls` [INFERRED]
+- [[turn_loops()]] - `calls` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

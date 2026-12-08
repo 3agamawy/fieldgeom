@@ -48,7 +48,7 @@ Vec3 normal(const Carrier& c, const Vec3& p) {
 - [[follow()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
 

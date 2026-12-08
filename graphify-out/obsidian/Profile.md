@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 190"
-location: "L171"
+community: "Community 234"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_234
 ---
 
 # Profile
@@ -14,27 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:171)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:47)
 
 ```cpp
-// The curve that a surface of revolution or of extrusion sweeps, as pieces.
 struct Profile {
-  int degree = 1;
-  std::vector<double> cuts;
-  std::vector<Control> points;  // degree + 1 for each piece
+  std::vector<Vec3> corners;
+  std::vector<Side> sides;
+  // The pieces of the plane it bounds. Each is a list of closed chains of sides.
+  std::vector<std::vector<std::vector<std::uint32_t>>> regions;
+  std::function<bool(double, double)> inside;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Control]] - `references` [EXTRACTED]
-- [[cuts]] - `defines` [EXTRACTED]
-- [[degree_1]] - `defines` [EXTRACTED]
-- [[ellipse()]] - `references` [EXTRACTED]
-- [[keep_one_stretch()]] - `references` [EXTRACTED]
-- [[patch.cpp]] - `contains` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
-- [[profile_of()]] - `references` [EXTRACTED]
+- [[Side_2]] - `references` [EXTRACTED]
+- [[Touching]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[arc_frame()]] - `references` [EXTRACTED]
+- [[corners_1]] - `defines` [EXTRACTED]
+- [[draw_out()]] - `references` [EXTRACTED]
+- [[drawn_out()]] - `references` [EXTRACTED]
+- [[function_6]] - `references` [EXTRACTED]
+- [[in_plane()_1]] - `references` [EXTRACTED]
+- [[inside_1]] - `defines` [EXTRACTED]
+- [[regions]] - `defines` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
+- [[sides]] - `defines` [EXTRACTED]
+- [[sweep_of()]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 - [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_234

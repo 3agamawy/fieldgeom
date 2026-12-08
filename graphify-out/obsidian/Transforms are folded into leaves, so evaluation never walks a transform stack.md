@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 16"
+community: "Community 293"
 location: "L617"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # Transforms are folded into leaves, so evaluation never walks a transform stack
@@ -34,10 +34,10 @@ tags:
 >   gives the changed leaves, and the union of their old and new bounds is the region the cache must
 >   rebuild.
 
-Open in VS Code: [docs/ARCHITECTURE.md:691](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:691)
+Open in VS Code: [docs/ARCHITECTURE.md:710](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:710)
 <!-- context:end -->
 
 ## Connections
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_293

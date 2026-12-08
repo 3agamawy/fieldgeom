@@ -41,11 +41,11 @@ Where its members come from:
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
 - [[solids_9]] - code - src/step/reader_impl.h
-- [[uint32_t_54]] - code
+- [[uint32_t_57]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid_1]] - code - src/step/reader_impl.h
-- [[vector_81]] - code
+- [[vector_82]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,4 +64,4 @@ SORT file.name ASC
 - [[Readerresolve_mapped()]] - degree 7, connects to 3 communities
 - [[RepInfo]] - degree 11, connects to 2 communities
 - [[Group]] - degree 10, connects to 2 communities
-- [[uint32_t_54]] - degree 7, connects to 2 communities
+- [[uint32_t_57]] - degree 7, connects to 2 communities

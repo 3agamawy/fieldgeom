@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 294
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Closest]] - code - include/fieldgeom/query/query.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[closest_point()]] - code - src/query/query.cpp
-- [[distance_2]] - code - include/fieldgeom/query/query.h
-- [[error_bound_1]] - code - include/fieldgeom/query/query.h
-- [[found_3]] - code - include/fieldgeom/query/query.h
-- [[patch_5]] - code - include/fieldgeom/query/query.h
-- [[point_8]] - code - include/fieldgeom/query/query.h
-- [[point_error]] - code - include/fieldgeom/query/query.h
-- [[status_7]] - code - include/fieldgeom/query/query.h
+- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sheet]] - code - src/mesh/surface.cpp
+- [[count_10]] - code - src/mesh/surface.cpp
+- [[face_25]] - code - include/fieldgeom/eval/evaluator.h
+- [[flat_2]] - code - src/mesh/surface.cpp
+- [[instance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[n_4]] - code - src/mesh/surface.cpp
+- [[node_11]] - code - include/fieldgeom/eval/evaluator.h
+- [[p_5]] - code - src/mesh/surface.cpp
+- [[patch_5]] - code - src/mesh/surface.cpp
+- [[uint32_t_51]] - code
+- [[uint64_t_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 298]]
 - 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 176]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Closest]] - degree 14, connects to 5 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
+- [[PatchId]] - degree 14, connects to 7 communities
+- [[Sheet]] - degree 11, connects to 3 communities
+- [[uint32_t_51]] - degree 2, connects to 1 community

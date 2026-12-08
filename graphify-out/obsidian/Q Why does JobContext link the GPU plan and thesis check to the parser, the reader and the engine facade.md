@@ -41,7 +41,7 @@ Open in VS Code: [graphify-out/memory/query_20261205_043443_09fe6305_why_does_jo
 <!-- context:end -->
 
 ## Connections
-- [[Answer_3]] - `contains` [EXTRACTED]
+- [[Answer_2]] - `contains` [EXTRACTED]
 - [[Outcome]] - `contains` [EXTRACTED]
 - [[Source Nodes]] - `contains` [EXTRACTED]
 - [[query_20261205_043443_09fe6305_why_does_jobcontext_link_the_gpu_plan_and_thesis_c]] - `contains` [EXTRACTED]

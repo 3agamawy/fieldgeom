@@ -26,6 +26,6 @@ std::string_view type_of(const Command& command) { return std::visit(TypeOf{}, c
 - [[Historyapply()]] - `calls` [EXTRACTED]
 - [[apply()]] - `calls` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

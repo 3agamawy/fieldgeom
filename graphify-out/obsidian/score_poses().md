@@ -62,6 +62,6 @@ __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void sc
 - [[is_open()]] - `calls` [INFERRED]
 - [[needs_look()]] - `calls` [INFERRED]
 - [[only()_1]] - `calls` [EXTRACTED]
-- [[post()_1]] - `calls` [EXTRACTED]
+- [[post()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

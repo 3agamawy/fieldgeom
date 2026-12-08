@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h) · 119 lines
+File [include/fieldgeom/brep/kernel.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h) · 121 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-05 · `70277d37d` · brep kernel: a ray may start on a surface when the caller asks
 - 2026-12-05 · `1e17a5f8c` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 
@@ -35,7 +36,7 @@ Opening comment:
 // same on every platform: only add, subtract, multiply, divide and square root are used.
 ```
 
-> [!abstract]- Full source (119 lines)
+> [!abstract]- Full source (121 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -154,6 +155,8 @@ Opening comment:
 > // left out of `t` and reported there instead.
 > bool ray_hits(const SurfaceGeom& s, const Vec3& p, const Vec3& d, std::vector<Interval>& t,
 >               bool* starts_on = nullptr);
+> // Can the ray p + t d, t > 0, meet the box grown by `pad`?
+> bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad);
 >
 > }  // namespace fg::brep
 > ```
@@ -162,6 +165,7 @@ Opening comment:
 ## Connections
 - [[Dir2]] - `contains` [EXTRACTED]
 - [[Foot]] - `contains` [EXTRACTED]
+- [[Model_15]] - `imports` [EXTRACTED]
 - [[Nearest]] - `contains` [EXTRACTED]
 - [[Root]] - `contains` [EXTRACTED]
 - [[Stretch]] - `contains` [EXTRACTED]
@@ -169,7 +173,6 @@ Opening comment:
 - [[Sweep]] - `contains` [EXTRACTED]
 - [[Tri]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -180,6 +183,6 @@ Opening comment:
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[span_30]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

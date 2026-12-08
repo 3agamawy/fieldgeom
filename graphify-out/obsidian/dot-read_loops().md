@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L616"
+location: "L617"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:616](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:616)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:617](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:617)
 
 ```cpp
   // Reads the loops of one face. Returns why they cannot bound an exact face, or nothing.
@@ -40,7 +40,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:616](vscode://file/C:/
         if (prepared.uses < 2) {
           prepared.face[prepared.uses] = index;
         }
-        ++prepared.uses;
+        prepared.uses = static_cast<std::uint8_t>(std::min(prepared.uses + 1, 255));
         if (edge_why[pe] != nullptr) {
           fails(std::string("an edge of it ") + edge_why[pe]);
         }
@@ -64,7 +64,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:616](vscode://file/C:/
 - [[Face_34]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[string_96]] - `references` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

@@ -54,7 +54,7 @@ struct Tree {
 - [[grid_level]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
-- [[nodes_2]] - `defines` [EXTRACTED]
+- [[nodes_1]] - `defines` [EXTRACTED]
 - [[open_3]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
 - [[sides()_1]] - `references` [EXTRACTED]

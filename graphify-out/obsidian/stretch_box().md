@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L150"
+community: "Community 108"
+location: "L151"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_91
+  - graphify/INFERRED
+  - community/Community_108
 ---
 
 # stretch_box()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:150)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:151)
 
 ```cpp
 // A box around the stretch an edge covers. An arc of less than half a turn stays within its
@@ -41,10 +41,12 @@ Box3 stretch_box(const Stretch& st) {
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_of()_2]] - `calls` [INFERRED]
+- [[box_of()]] - `calls` [INFERRED]
+- [[end_of()]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
+- [[start_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/INFERRED #community/Community_108

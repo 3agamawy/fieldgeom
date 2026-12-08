@@ -57,7 +57,7 @@ struct Stretch {
 - [[frame_1]] - `defines` [EXTRACTED]
 - [[grows_at()]] - `references` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_7]] - `defines` [EXTRACTED]
+- [[kind_6]] - `defines` [EXTRACTED]
 - [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[make_stretch()]] - `references` [EXTRACTED]
 - [[nearest_on()]] - `references` [EXTRACTED]

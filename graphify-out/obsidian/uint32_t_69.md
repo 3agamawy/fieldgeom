@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 91"
+community: "Community 86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_86
 ---
 
 # uint32_t
@@ -17,18 +17,16 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_4]] - `references` [EXTRACTED]
-- [[dot-edge()_1]] - `references` [EXTRACTED]
-- [[dot-first()]] - `references` [EXTRACTED]
-- [[dot-read_loops()]] - `references` [EXTRACTED]
-- [[dot-run()_4]] - `references` [EXTRACTED]
-- [[dot-surface()_3]] - `references` [EXTRACTED]
-- [[dot-u32()]] - `references` [EXTRACTED]
-- [[dot-vertex()_1]] - `references` [EXTRACTED]
-- [[Builder_2]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
-- [[face_box()]] - `references` [EXTRACTED]
-- [[grow()_2]] - `references` [EXTRACTED]
+- [[dot-operator()()_7]] - `references` [EXTRACTED]
+- [[Answer]] - `references` [EXTRACTED]
+- [[Cell]] - `references` [EXTRACTED]
+- [[View]] - `references` [EXTRACTED]
+- [[foot_of()]] - `references` [EXTRACTED]
+- [[loosened()]] - `references` [EXTRACTED]
+- [[nearby()]] - `references` [EXTRACTED]
+- [[size_of()_1]] - `references` [EXTRACTED]
+- [[size_of_face()]] - `references` [EXTRACTED]
+- [[stduint32_t cell_of()]] - `references` [EXTRACTED]
+- [[vote()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_86

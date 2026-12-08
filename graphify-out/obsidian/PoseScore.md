@@ -37,7 +37,7 @@ struct PoseScore {
 - [[look_closer()]] - `references` [EXTRACTED]
 - [[needs_look()]] - `references` [EXTRACTED]
 - [[open_1]] - `defines` [EXTRACTED]
-- [[post()_1]] - `references` [EXTRACTED]
+- [[post()]] - `references` [EXTRACTED]
 - [[score_solid()]] - `references` [EXTRACTED]
 - [[vague]] - `defines` [EXTRACTED]
 

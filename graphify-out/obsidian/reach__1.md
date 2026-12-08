@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 56"
-location: "L172"
+location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:172](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:172)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:187](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:187)
 
 ```cpp
   double reach_ = 0.0;

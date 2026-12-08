@@ -38,7 +38,7 @@ class MemorySource final : public ByteSource {
 - [[dot-size()_4]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[MemorySourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_28]] - `references` [EXTRACTED]
+- [[TEST()_29]] - `references` [EXTRACTED]
 - [[bytes__2]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 - [[string_100]] - `references` [EXTRACTED]

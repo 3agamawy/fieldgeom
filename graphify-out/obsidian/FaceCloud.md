@@ -30,11 +30,11 @@ struct FaceCloud {
 - [[Loaded]] - `references` [EXTRACTED]
 - [[Solid_2]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[cover_2]] - `defines` [EXTRACTED]
+- [[cover_3]] - `defines` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
 - [[points_18]] - `defines` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_93

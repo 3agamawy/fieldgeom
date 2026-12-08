@@ -66,8 +66,8 @@ Opening comment:
 - [[fcntl]] - `imports` [EXTRACTED]
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[io]] - `imports` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

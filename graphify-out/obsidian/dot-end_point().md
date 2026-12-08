@@ -33,5 +33,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:353](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[end_of()]] - `calls` [INFERRED]
+- [[start_of()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

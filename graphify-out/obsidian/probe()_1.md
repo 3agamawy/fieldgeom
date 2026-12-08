@@ -112,8 +112,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `calls` [INFERRED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
+- [[vector_16]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

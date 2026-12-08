@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 41"
+community: "Community 314"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_314
 ---
 
 # is_freeform()
@@ -37,10 +37,10 @@ bool is_freeform(const Model& m, const Surface& s) noexcept {
 
 ## Connections
 - [[dot-surface()_3]] - `calls` [INFERRED]
-- [[Model_17]] - `references` [EXTRACTED]
-- [[Surface_17]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
+- [[Surface_16]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[is_exact()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_314

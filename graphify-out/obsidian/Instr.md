@@ -32,9 +32,9 @@ struct Instr {
 - [[Program]] - `references` [EXTRACTED]
 - [[a_7]] - `defines` [EXTRACTED]
 - [[b_7]] - `defines` [EXTRACTED]
-- [[c_6]] - `defines` [EXTRACTED]
+- [[c_7]] - `defines` [EXTRACTED]
 - [[op_6]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_73]] - `references` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_73

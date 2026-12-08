@@ -37,7 +37,7 @@ struct Instance {
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[record_count]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[uint64_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
+- [[uint64_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

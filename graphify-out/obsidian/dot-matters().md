@@ -30,7 +30,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:262](vscode://file/C:/Users/3agamawy
 - [[dot-stretch()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()]] - `calls` [EXTRACTED]
 - [[holds()]] - `calls` [EXTRACTED]
 - [[uint32_t_33]] - `references` [EXTRACTED]
 

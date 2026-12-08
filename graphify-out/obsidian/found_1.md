@@ -28,9 +28,9 @@ struct Found {
 ## Connections
 - [[Curve_1]] - `references` [EXTRACTED]
 - [[Edge_1]] - `references` [EXTRACTED]
-- [[Model_22]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[curve_11]] - `defines` [EXTRACTED]
-- [[edge_10]] - `defines` [EXTRACTED]
+- [[edge_9]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[model_12]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]

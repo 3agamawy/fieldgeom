@@ -133,7 +133,7 @@ class Builder {
 - [[Curve_7]] - `references` [EXTRACTED]
 - [[Edge_3]] - `references` [EXTRACTED]
 - [[Face_1]] - `contains` [EXTRACTED]
-- [[Impl_2]] - `references` [EXTRACTED]
+- [[Impl_1]] - `references` [EXTRACTED]
 - [[Loop_1]] - `contains` [EXTRACTED]
 - [[Piece_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
@@ -150,6 +150,6 @@ class Builder {
 - [[truth_]] - `defines` [EXTRACTED]
 - [[tuple]] - `references` [EXTRACTED]
 - [[uint32_t_33]] - `references` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

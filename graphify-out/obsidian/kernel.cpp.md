@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/kernel.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp) · 675 lines
+File [src/brep/kernel.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp) · 696 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-05 · `70277d37d` · brep kernel: a ray may start on a surface when the caller asks
 - 2026-12-05 · `1e17a5f8c` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (675 lines)
+> [!abstract]- Full source (696 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/brep/kernel.h"
@@ -703,6 +704,27 @@ Opening comment:
 >   }
 > }
 >
+> bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad) {
+>   double t0 = 0.0;
+>   double t1 = kInf;
+>   const double lo[3] = {b.lo.x - pad - p.x, b.lo.y - pad - p.y, b.lo.z - pad - p.z};
+>   const double hi[3] = {b.hi.x + pad - p.x, b.hi.y + pad - p.y, b.hi.z + pad - p.z};
+>   const double w[3] = {d.x, d.y, d.z};
+>   for (int i = 0; i < 3; ++i) {
+>     if (std::fabs(w[i]) < 1e-12) {
+>       if (lo[i] > 0.0 || hi[i] < 0.0) {
+>         return false;
+>       }
+>       continue;
+>     }
+>     const double a = lo[i] / w[i];
+>     const double c = hi[i] / w[i];
+>     t0 = std::max(t0, std::min(a, c));
+>     t1 = std::min(t1, std::max(a, c));
+>   }
+>   return t0 <= t1 + pad;
+> }
+>
 > }  // namespace fg::brep
 > ```
 <!-- context:end -->
@@ -736,8 +758,9 @@ Opening comment:
 - [[prepare()]] - `contains` [EXTRACTED]
 - [[quadratic()]] - `contains` [EXTRACTED]
 - [[ray_hits()]] - `contains` [EXTRACTED]
+- [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
-- [[turned()]] - `contains` [EXTRACTED]
+- [[turned()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

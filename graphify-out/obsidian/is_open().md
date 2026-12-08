@@ -26,7 +26,7 @@ FG_HD bool is_open(const PoseScore& o) { return o.open < o.known.clearance; }
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[full_score()]] - `calls` [EXTRACTED]
-- [[post()_1]] - `calls` [INFERRED]
+- [[post()]] - `calls` [INFERRED]
 - [[score()]] - `calls` [INFERRED]
 - [[score_poses()]] - `calls` [INFERRED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 145"
-location: "L55"
+community: "Community 170"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_170
 ---
 
 # slack
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:55)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:128)
 
 ```cpp
-  brick::View shape{};  // all but the four arrays
-  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
+  float allow;       // how much a decision beside a boundary may add to an error, in mm
+  float slack;       // how far off the file's own gaps may make a distance, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[View]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_170

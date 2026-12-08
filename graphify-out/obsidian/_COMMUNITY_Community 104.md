@@ -18,7 +18,7 @@ Where its members come from:
 - [[Score]] - code - include/fieldgeom/brep/brick_score.h
 - [[at_least]] - code - include/fieldgeom/brep/brick_score.h
 - [[ball_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[body]] - code - bench/speed_check.cpp
+- [[body_1]] - code - bench/speed_check.cpp
 - [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[clearance]] - code - include/fieldgeom/brep/brick_score.h
 - [[face_3]] - code - include/fieldgeom/brep/brick_score.h
@@ -41,16 +41,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 111]]
-- 6 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 111]]
+- 5 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
 - [[Score]] - degree 29, connects to 7 communities

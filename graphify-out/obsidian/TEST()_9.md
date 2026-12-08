@@ -1,12 +1,12 @@
 ---
-source_file: "tests/graph_test.cpp"
+source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 219"
-location: "L53"
+community: "Community 215"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_215
 ---
 
 # TEST()
@@ -14,41 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph_test.cpp]] · [tests/graph_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
+in [[oracle_test.cpp]] · [tests/oracle_test.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Graph.IdsGoUpAndAreNeverReused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:53)
-- [`Graph.AnEditGivesANewGraphAndLeavesTheOldOneAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:68)
-- [`Graph.PrimitivesAndExactImportedSolidsAreExactOnBothSides`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:93)
-- [`Graph.ClassesFollowTheTable`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:109)
-- [`Graph.AnOffsetOfASideThatIsOnlyABoundIsRejected`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:152)
-- [`Graph.AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:175)
-- [`Graph.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:191)
-- [`Graph.ValidateNamesWhatCannotBeBuilt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:221)
-- [`Graph.ACycleIsFoundAndNotFollowedForever`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:255)
-- [`Graph.ASharedInputIsCheckedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:267)
+- [`OutsideCheck.TheStoredShapeFilesAreThePartsBuiltHere`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202): The stored shape files are the ones built above. To write them again run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`OutsideCheck.VolumesAgreeWithSolidCraftsWithinFourStandardErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:228)
 <!-- context:end -->
 
 ## Connections
-- [[ACycleIsFoundAndNotFollowedForever]] - `references` [EXTRACTED]
-- [[ASharedInputIsCheckedOnce]] - `references` [EXTRACTED]
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - `references` [EXTRACTED]
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - `references` [EXTRACTED]
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - `references` [EXTRACTED]
-- [[ClassesFollowTheTable]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[IdsGoUpAndAreNeverReused]] - `references` [EXTRACTED]
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut]] - `references` [EXTRACTED]
-- [[ValidateNamesWhatCannotBeBuilt]] - `references` [EXTRACTED]
-- [[box()]] - `calls` [EXTRACTED]
-- [[codes()]] - `calls` [EXTRACTED]
-- [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[has()]] - `calls` [EXTRACTED]
-- [[kinds()]] - `calls` [EXTRACTED]
-- [[sides()]] - `calls` [EXTRACTED]
-- [[sphere()]] - `calls` [EXTRACTED]
+- [[OutsideCheck]] - `references` [EXTRACTED]
+- [[TheStoredShapeFilesAreThePartsBuiltHere]] - `references` [EXTRACTED]
+- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - `references` [EXTRACTED]
+- [[file_of()]] - `calls` [EXTRACTED]
+- [[oracle_test.cpp]] - `contains` [EXTRACTED]
+- [[read_file()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_215

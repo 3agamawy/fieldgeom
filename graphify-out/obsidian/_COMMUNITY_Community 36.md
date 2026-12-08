@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 32
 ---
 
 # Community 36
 
-**Members:** 35 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -26,9 +26,6 @@ Where its members come from:
 - [[Mongoose was checked and excluded (GPL version 2 or commercial)]] - concept - docs/DECISIONS.md
 - [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - concept - docs/ARCHITECTURE.md
 - [[Q4.4 DXF, DWG and PDF import]] - concept - docs/PRODUCT_ROADMAP.md
-- [[R1 a fault is reported at the instance where it is found; what depends on it reports step.unusable]] - rationale - docs/DECISIONS.md
-- [[R2 a part is one group of representations that describe the same shape]] - rationale - docs/DECISIONS.md
-- [[Reader, report and view decisions as built in P1 (R1 to R9)]] - concept - docs/DECISIONS.md
 - [[Server-sent events, not WebSockets]] - rationale - docs/ARCHITECTURE.md
 - [[T11 web stack for P4 a C++ service with cpp-httplib and nlohmannjson, server-sent events, TypeScript with React, three.js and Vite]] - rationale - docs/DECISIONS.md
 - [[T12 a licence report of the whole dependency tree before any npm package is adopted]] - rationale - docs/DECISIONS.md
@@ -58,28 +55,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 133]]
-- 4 edges to [[_COMMUNITY_Community 144]]
 - 4 edges to [[_COMMUNITY_Community 242]]
+- 4 edges to [[_COMMUNITY_Community 293]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 293]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 133]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 218]]
 - 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 251]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
+- [[docsDECISIONS]] - degree 7, connects to 5 communities
 - [[Tooling decisions (T1 to T12)]] - degree 13, connects to 4 communities
-- [[Reader, report and view decisions as built in P1 (R1 to R9)]] - degree 10, connects to 4 communities
-- [[docsDECISIONS]] - degree 7, connects to 4 communities
-- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 2 communities
+- [[Proposed web stack and licences cpp-httplib, nlohmannjson, TypeScript, Vite, React, three.js; nothing copyleft]] - degree 12, connects to 3 communities
 - [[nanobind (BSD-3-Clause, planned for the Python bindings in P2)]] - degree 7, connects to 2 communities
+- [[A project-local .venv holding pypdf, ignored by git]] - degree 4, connects to 2 communities

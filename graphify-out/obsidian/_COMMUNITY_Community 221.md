@@ -23,11 +23,11 @@ Where its members come from:
 - [[Sample_10]] - code
 - [[boxes_]] - code - src/api/engine.cpp
 - [[design_]] - code - src/api/engine.cpp
-- [[faces__2]] - code - src/api/engine.cpp
+- [[faces__3]] - code - src/api/engine.cpp
 - [[formula__1]] - code - src/api/engine.cpp
 - [[mutex_3]] - code
 - [[mutex__4]] - code - src/api/engine.cpp
-- [[span_15]] - code
+- [[span_12]] - code
 - [[threads__4]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -41,9 +41,9 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 147]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 54]]

@@ -50,7 +50,7 @@ void add_line(const Vec3& p, const Vec3& direction, const Box3& where, std::vect
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Curve_12]] - `references` [EXTRACTED]
+- [[Curve_13]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]

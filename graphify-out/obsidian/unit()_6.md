@@ -28,7 +28,7 @@ Vec3 unit(const Vec3& v, const Vec3& otherwise) {
 - [[dot-find_crossings()]] - `calls` [EXTRACTED]
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

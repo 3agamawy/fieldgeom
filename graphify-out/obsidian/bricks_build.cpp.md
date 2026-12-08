@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 268"
+community: "Community 157"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_157
 ---
 
 # bricks_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 832 lines
+File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 834 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
@@ -59,7 +60,7 @@ Opening comment:
 // line for D. tests/bricks_test.cpp measures how much of that is used.
 ```
 
-> [!abstract]- Full source (832 lines)
+> [!abstract]- Full source (834 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -794,7 +795,9 @@ Opening comment:
 >
 > std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options) {
 >   const FaceSet::Data& d = set.data();
->   if (!d.info.closed || d.info.unbounded != 0 || d.exact.empty() || !d.info.bounds.is_finite()) {
+>   // Where the surface passes through itself the nearest face does not tell the side.
+>   if (!d.info.closed || d.info.crossing || d.info.unbounded != 0 || d.exact.empty() ||
+>       !d.info.bounds.is_finite()) {
 >     return nullptr;
 >   }
 >   auto out = std::make_shared<brick::Tables>();
@@ -915,7 +918,7 @@ Opening comment:
 - [[condition_variable_1]] - `imports` [EXTRACTED]
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
-- [[evaluate()_1]] - `contains` [EXTRACTED]
+- [[evaluate()_2]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -925,7 +928,7 @@ Opening comment:
 - [[plain()]] - `contains` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
 - [[thread_2]] - `imports` [EXTRACTED]
-- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unit()]] - `contains` [EXTRACTED]
 - [[unordered_map_6]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_157

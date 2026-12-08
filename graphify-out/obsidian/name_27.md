@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 44"
-location: "L131"
+community: "Community 34"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_34
 ---
 
 # name
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:131)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:113)
 
 ```cpp
   std::string name;
@@ -22,6 +22,6 @@ in [[scene.h]] · [include/fieldgeom/api/scene.h:131](vscode://file/C:/Users/3ag
 <!-- context:end -->
 
 ## Connections
-- [[NewSize]] - `defines` [EXTRACTED]
+- [[Case_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_34

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 34
 ---
 
 # Community 58
 
-**Members:** 28 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,21 +15,27 @@ Where its members come from:
 
 ## Members
 - [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
 - [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
 - [[ANumberReadsBackToTheSameBits]] - code
 - [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
+- [[DESIGNS]] - document - docs/reports/DESIGNS.md
 - [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
 - [[Graphvalue()]] - code - src/graph/graph.cpp
+- [[How a design is answered]] - document - docs/reports/DESIGNS.md
 - [[JsonReader]] - code
+- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
 - [[ReadsEveryKindOfValue]] - code
+- [[Result_6]] - document - docs/reports/DESIGNS.md
 - [[Sample_16]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
 - [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_24]] - code
-- [[TEST()_23]] - code - tests/shape_test.cpp
+- [[Shape_23]] - code
+- [[TEST()_24]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
+- [[What it does not do_3]] - document - docs/reports/DESIGNS.md
 - [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - code
 - [[bits()]] - code - tests/shape_test.cpp
@@ -39,8 +45,8 @@ Where its members come from:
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_76]] - code
-- [[uint64_t_27]] - code
+- [[string_80]] - code
+- [[uint64_t_28]] - code
 - [[vector_85]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -57,18 +63,19 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 254]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 271]]
-- 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Scalar]] - degree 13, connects to 9 communities
-- [[one_of_everything()]] - degree 6, connects to 3 communities
-- [[TEST()_23]] - degree 22, connects to 2 communities
+- [[TEST()_24]] - degree 22, connects to 2 communities
 - [[block_with_hole()_2]] - degree 6, connects to 2 communities
+- [[one_of_everything()]] - degree 6, connects to 2 communities
 - [[points()]] - degree 5, connects to 2 communities

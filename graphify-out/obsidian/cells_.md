@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L992"
+location: "L995"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:992](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:992)
+in [[table.cpp]] · [src/boundary/table.cpp:995](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:995)
 
 ```cpp
   std::map<std::tuple<std::int64_t, std::int64_t, std::int64_t>, std::vector<std::uint32_t>> cells_;

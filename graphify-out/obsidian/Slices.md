@@ -31,8 +31,8 @@ struct Slices {
 - [[list_1]] - `defines` [EXTRACTED]
 - [[note_2]] - `defines` [EXTRACTED]
 - [[plan_slices()]] - `references` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [EXTRACTED]
 

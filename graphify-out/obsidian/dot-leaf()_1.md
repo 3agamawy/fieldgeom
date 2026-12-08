@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 178"
 location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_178
 ---
 
 # .leaf()
@@ -64,9 +64,9 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:303](vscode://file/C:/
 - [[along()]] - `calls` [EXTRACTED]
 - [[from_axis()]] - `calls` [EXTRACTED]
 - [[most()_1]] - `calls` [EXTRACTED]
-- [[number()_3]] - `calls` [EXTRACTED]
+- [[number()_2]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_178

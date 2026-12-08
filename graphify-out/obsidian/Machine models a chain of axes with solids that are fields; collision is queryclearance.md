@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.4 Where customer CAD files are stored and who can see them
-> In Phase 1 the service runs on the user's own machine:
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+>
+> The solids are fields, so machine, fixture and holder collision is `query::clearance`, which needs
+> only outside lower bounds and is certified when it reports a positive clearance.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1398](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1398)
+Open in VS Code: [docs/ARCHITECTURE.md:1546](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1546)
 <!-- context:end -->
 
 ## Connections

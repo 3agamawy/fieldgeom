@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 12"
+community: "Community 122"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_122
 ---
 
 # PEdge
@@ -25,9 +25,9 @@ struct PEdge {
   std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
   std::uint32_t v1 = kNoIndex;                   // and where it ends
   std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
-  std::uint8_t uses = 0;
-  bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
-  Box3 box;           // contains the stretch and the two vertex points
+  std::uint8_t uses = 0;  // more than 2: the surface touches itself along the edge. 255: or more
+  bool seam = false;      // used twice by one face: it lies inside that face and bounds nothing
+  Box3 box;               // contains the stretch and the two vertex points
 };
 ```
 <!-- context:end -->
@@ -38,7 +38,7 @@ struct PEdge {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_3]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
@@ -47,17 +47,17 @@ struct PEdge {
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
 - [[middle_of()]] - `references` [EXTRACTED]
-- [[nearest_on()_2]] - `references` [EXTRACTED]
+- [[nearest_on()_1]] - `references` [EXTRACTED]
 - [[pieces]] - `defines` [EXTRACTED]
 - [[plain()]] - `references` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
 - [[seam]] - `defines` [EXTRACTED]
 - [[st]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
-- [[uint8_t]] - `references` [EXTRACTED]
-- [[uses_1]] - `defines` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[uses_2]] - `defines` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_122

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L74"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:74)
+`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:78)
 
 ```cpp
 class FaceSet {
@@ -25,9 +25,9 @@ class FaceSet {
   //   face_set.unbounded (error): a face has no box either
   //   face_set.open (error): the solid is not closed, so it has no inside
   //   face_set.inside_out (warning): the solid is read the other way round
-  //   face_set.crossing (error): the surface passes through itself, so it has no clear inside.
-  //     Only looked for in solids with freeform faces, at a fixed number of places: when nothing
-  //     is found, nothing is proven
+  //   face_set.crossing (warning): the surface passes through itself, and the solid is read as
+  //     one body. Only looked for in solids with freeform faces, at a fixed number of places: when
+  //     nothing is found, nothing is proven
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
                                               double tolerance, Diagnostics& diagnostics);
@@ -43,8 +43,9 @@ class FaceSet {
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
   Tri in_trim(std::uint32_t face, const Vec3& q) const;
-  // Is p inside the solid, by counting crossings along rays alone? This does not use any face
-  // normal. Maybe: no ray gave an answer. A ray that may meet a freeform face gives none.
+  // Is p inside the solid, by counting crossings along rays alone? Maybe: no ray gave an answer.
+  // This does not use any face normal, and a ray that may meet a freeform face gives no answer,
+  // except where the surface passes through itself: there each crossing counts with its direction.
   Tri inside_by_rays(const Vec3& p) const;
 
   struct Data;
@@ -52,6 +53,8 @@ class FaceSet {
 
  private:
   FaceSet();
+  void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
+                           FaceSetSample& out) const;
   std::unique_ptr<Data> data_;
 };
 ```
@@ -68,15 +71,17 @@ class FaceSet {
 - [[dot-in_trim()]] - `method` [EXTRACTED]
 - [[dot-info()]] - `method` [EXTRACTED]
 - [[dot-inside_by_rays()]] - `method` [EXTRACTED]
+- [[dot-on_crossing_surface()]] - `method` [EXTRACTED]
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `references` [INFERRED]
 - [[dot-unevaluated()]] - `method` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
 - [[FaceSetin_trim()]] - `method` [EXTRACTED]
 - [[FaceSetinfo()]] - `method` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
+- [[FaceSeton_crossing_surface()]] - `method` [EXTRACTED]
 - [[FaceSetunevaluated()]] - `method` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `references` [INFERRED]
 - [[check()_1]] - `references` [INFERRED]
@@ -84,6 +89,6 @@ class FaceSet {
 - [[make_runs()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
 - [[points_around()_1]] - `references` [INFERRED]
-- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[unique_ptr_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

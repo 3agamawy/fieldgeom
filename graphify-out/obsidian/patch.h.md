@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/patch.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h) · 177 lines
+File [include/fieldgeom/brep/patch.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h) · 192 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 
 Opening comment:
@@ -39,7 +40,7 @@ Opening comment:
 // an interval that contains the exact distance.
 ```
 
-> [!abstract]- Full source (177 lines)
+> [!abstract]- Full source (192 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -131,6 +132,15 @@ Opening comment:
 >   int side = 0;
 > };
 >
+> // A place where a ray passes through a freeform surface.
+> struct PatchCrossing {
+>   double t = 0.0;  // how far along the ray
+>   Vec3 at;
+>   int side = 0;      // +1: the ray goes to the side the surface's normal points to. -1: it comes
+>                      // from there
+>   Tri in = Tri::No;  // is the place inside the face
+> };
+>
 > // One edge of a face's boundary, run the way its loop runs it.
 > struct BoundaryRun {
 >   std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
@@ -158,6 +168,11 @@ Opening comment:
 >   PatchFoot nearest(const Vec3& p, double limit) const;
 >   // The nearest point of the surface where it is next to the face, inside the face or not.
 >   PatchFoot nearest_untrimmed(const Vec3& p) const;
+>   // Every place where the ray p + t way, t > 0, passes through the surface next to the face. False:
+>   // not certain, because the ray touches the surface, starts on it, or comes within `margin` of a
+>   // side of one of the leaves. `way` has length 1.
+>   bool crossings(const Vec3& p, const Vec3& way, double margin,
+>                  std::vector<PatchCrossing>& out) const;
 >   // Is the surface's point at (u, v) inside the face? Maybe: too close to the boundary to tell.
 >   Tri inside(double u, double v) const;
 >   // The surface's normal next to a point of the face or of its boundary, with everything it may
@@ -193,6 +208,7 @@ Opening comment:
 >     std::uint32_t first = 0;
 >     std::uint32_t count = 0;
 >   };
+>   friend class PatchRay;
 >   friend class PatchSolver;
 >   friend class PatchTracer;
 >
@@ -224,12 +240,13 @@ Opening comment:
 ## Connections
 - [[BoundaryRun]] - `contains` [EXTRACTED]
 - [[Control]] - `contains` [EXTRACTED]
+- [[Model_15]] - `imports` [EXTRACTED]
+- [[PatchCrossing]] - `contains` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
 - [[PatchFoot]] - `contains` [EXTRACTED]
 - [[PatchSurface]] - `contains` [EXTRACTED]
 - [[SurfacePoint]] - `contains` [EXTRACTED]
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -238,10 +255,11 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[patch.cpp]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
+- [[patch_ray.cpp]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
 - [[span_30]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 214"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_214
 ---
 
 # around_low_end()
@@ -31,7 +31,7 @@ FG_HOT float around_low_end(const Step& l, float o, V q) {
 - [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
-- [[beside()]] - `calls` [EXTRACTED]
+- [[beside()_1]] - `calls` [EXTRACTED]
 - [[beyond()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
 - [[foot()_2]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ FG_HOT float around_low_end(const Step& l, float o, V q) {
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_214

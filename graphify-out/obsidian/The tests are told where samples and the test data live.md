@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 87"
+community: "Community 43"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_87
+  - community/Community_43
 ---
 
 # The tests are told where samples/ and the test data live
@@ -23,6 +23,7 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-60
   report_test.cpp
   shape_fingerprint_test.cpp
   shape_test.cpp
+  shell_test.cpp
   feature_test.cpp
   fingerprint_test.cpp
   mesh_test.cpp
@@ -41,7 +42,6 @@ target_compile_definitions(
 fg_set_compiler_flags(fg_tests)
 if(TARGET fg_bench_harness)
   target_sources(fg_tests PRIVATE bench_harness_test.cpp)
-  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
 ```
 <!-- context:end -->
 
@@ -51,4 +51,4 @@ if(TARGET fg_bench_harness)
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_87
+#graphify/concept #graphify/INFERRED #community/Community_43

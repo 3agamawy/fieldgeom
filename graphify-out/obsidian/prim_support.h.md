@@ -238,7 +238,7 @@ Opening comment:
 - [[Cloud]] - `contains` [EXTRACTED]
 - [[Patch]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
 - [[ball()]] - `contains` [EXTRACTED]
 - [[between()]] - `contains` [EXTRACTED]
 - [[cases()]] - `contains` [EXTRACTED]
@@ -260,9 +260,9 @@ Opening comment:
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
-- [[turned()_2]] - `contains` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[turned()]] - `contains` [EXTRACTED]
+- [[unit()_2]] - `contains` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

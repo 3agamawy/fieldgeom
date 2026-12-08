@@ -70,8 +70,8 @@ tags:
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Formula_14]] - `references` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 - [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

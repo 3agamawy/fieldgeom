@@ -29,7 +29,7 @@ Where its members come from:
 - [[file_label()]] - code - tests/reader_test.cpp
 - [[import()]] - code - tests/reader_test.cpp
 - [[read_file()]] - code - tests/reader_test.cpp
-- [[size_t_8]] - code
+- [[size_t_7]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
 - [[string_5]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
@@ -44,7 +44,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 

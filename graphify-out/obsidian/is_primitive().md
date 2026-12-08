@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 107"
-location: "L44"
+community: "Community 216"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_216
 ---
 
 # is_primitive()
@@ -14,17 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:44)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:26)
 
 ```cpp
-inline bool is_primitive(Kind k) { return static_cast<int>(k) <= static_cast<int>(Kind::Torus); }
+bool is_primitive(compile::LeafKind k) { return static_cast<int>(k) < prim::kShapeCount; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_6]] - `references` [EXTRACTED]
-- [[collect()]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [EXTRACTED]
-- [[scene_support.h]] - `contains` [EXTRACTED]
+- [[LeafKind]] - `references` [EXTRACTED]
+- [[face_count()]] - `calls` [EXTRACTED]
+- [[featurecheck.cpp]] - `contains` [EXTRACTED]
+- [[sample_leaf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_216

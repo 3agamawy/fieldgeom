@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-46](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:14-47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:14)
 
 ```cmake
 add_executable(
@@ -45,6 +45,7 @@ add_executable(
   report_test.cpp
   shape_fingerprint_test.cpp
   shape_test.cpp
+  shell_test.cpp
   feature_test.cpp
   fingerprint_test.cpp
   mesh_test.cpp

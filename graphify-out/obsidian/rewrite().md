@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L483"
+location: "L884"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:483](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:483)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:884](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:884)
 
 ```cpp
 // Writes a surface again as a freeform one. Planes become B-spline surfaces whose parameters run
@@ -98,16 +98,16 @@ void rewrite(Model& m, Face& face, As as, std::mt19937_64& rng) {
   face.surface = static_cast<std::uint32_t>(m.surfaces.size());
   m.surfaces.push_back(s);
 ```
-*… 40 more lines: [tests/patch_test.cpp:481-600](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:481)*
+*… 40 more lines: [tests/patch_test.cpp:882-1001](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:882)*
 <!-- context:end -->
 
 ## Connections
 - [[As]] - `references` [EXTRACTED]
-- [[Face_12]] - `references` [EXTRACTED]
+- [[Face_10]] - `references` [EXTRACTED]
 - [[Model_6]] - `references` [EXTRACTED]
 - [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 

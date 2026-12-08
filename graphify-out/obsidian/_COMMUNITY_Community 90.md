@@ -30,7 +30,7 @@ Where its members come from:
 - [[state_8]] - code - include/fieldgeom/feature/check.h
 - [[string_95]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_105]] - code
+- [[vector_107]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 186]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]

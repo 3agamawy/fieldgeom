@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L742"
+location: "L766"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:742](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:742)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:766](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:766)
 
 ```cpp
   // The boxes of the edges, and the hierarchies over the faces and over each large face's edges.

@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L496"
+location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:496](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:496)
+in [[compile.cpp]] · [src/compile/compile.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:498)
 
 ```cpp
 LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& box) {
@@ -33,9 +33,13 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
       return out;
     }
     const brep::FaceSetSample s = program.face_sets[leaf.resource]->eval(own.mid());
-    if (s.lower_ok && s.upper_ok) {
-      out.value = (s.value + Interval(-reach, reach)) * place.stretch;
-      out.lower_ok = out.upper_ok = true;
+    if (s.lower_ok || s.upper_ok) {
+      // An answer may hold on one side only, where a surface passes through itself.
+      const Interval near = (s.value + Interval(-reach, reach)) * place.stretch;
+      constexpr double kInf = std::numeric_limits<double>::infinity();
+      out.value = Interval(s.lower_ok ? near.lo() : -kInf, s.upper_ok ? near.hi() : kInf);
+      out.lower_ok = s.lower_ok;
+      out.upper_ok = s.upper_ok;
     }
     return out;
   }
@@ -71,7 +75,7 @@ LeafRange leaf_range(const Program& program, std::uint32_t index, const IVec3& b
 - [[LeafRange]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `calls` [EXTRACTED]
+- [[is_primitive()_1]] - `calls` [EXTRACTED]
 - [[shape_of()_2]] - `calls` [EXTRACTED]
 - [[to_own()]] - `calls` [EXTRACTED]
 - [[uint32_t_46]] - `references` [EXTRACTED]

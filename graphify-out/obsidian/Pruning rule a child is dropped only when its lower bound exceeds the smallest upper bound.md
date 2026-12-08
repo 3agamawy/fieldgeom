@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 242"
+community: "Community 218"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_218
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -17,9 +17,11 @@ tags:
 **Why:** Results with culling are identical to results without, because nothing that could affect a result is removed
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
-> With `Certify::Exact` a failed check escalates to a branch-and-bound closest-point search over the
-> cache (Snyder 1992 is the template), which either returns a certified distance within the requested
-> tolerance or stops at its budget and returns the best bound.
+> Let `p` be the query point and let the winning leaf at `p` be `w`, with an EXACT class on the side
+> `p` is on. Let `q` be a closest point to `p` on the surface of `w`, which every leaf returns. Walk
+> from `w` up to the root. At each min node on the way, every other child must be positive at `q` by
+> more than a margin. At each max node, every other child must be negative at `q` by more than the
+> margin. The margin is the position error of `q` plus the error bounds of the sibling values.
 
 Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
 
@@ -41,4 +43,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_242
+#graphify/rationale #graphify/EXTRACTED #community/Community_218

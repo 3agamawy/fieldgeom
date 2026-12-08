@@ -97,7 +97,7 @@ class Line {
 - [[dot-Line()]] - `method` [EXTRACTED]
 - [[dot-done()]] - `method` [EXTRACTED]
 - [[dot-fail()_4]] - `method` [EXTRACTED]
-- [[dot-frame()_1]] - `method` [EXTRACTED]
+- [[dot-frame()_2]] - `method` [EXTRACTED]
 - [[dot-good()]] - `method` [EXTRACTED]
 - [[dot-index()]] - `method` [EXTRACTED]
 - [[dot-list()_2]] - `method` [EXTRACTED]
@@ -112,6 +112,6 @@ class Line {
 - [[read_face()]] - `references` [EXTRACTED]
 - [[read_spline()]] - `references` [EXTRACTED]
 - [[s_]] - `defines` [EXTRACTED]
-- [[string_view_30]] - `references` [EXTRACTED]
+- [[string_view_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_78

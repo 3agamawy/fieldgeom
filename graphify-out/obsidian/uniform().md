@@ -30,7 +30,7 @@ BSplineCurve uniform() {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[TEST()_28]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

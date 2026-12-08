@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `references` [EXTRACTED]
+- [[ViewStats]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_76

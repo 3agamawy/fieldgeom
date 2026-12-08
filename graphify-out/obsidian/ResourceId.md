@@ -34,6 +34,6 @@ struct ResourceId {
 - [[hash_1]] - `defines` [EXTRACTED]
 - [[hex_of()]] - `references` [EXTRACTED]
 - [[hex_to()]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[uint8_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

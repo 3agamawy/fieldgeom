@@ -24,9 +24,12 @@ bool valid(const Model& m, const CoEdge& ce) { return ce.edge < m.edges.size(); 
 ## Connections
 - [[CoEdge]] - `references` [EXTRACTED]
 - [[Model_3]] - `references` [EXTRACTED]
+- [[any_same_way()]] - `calls` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
+- [[join_vertices()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
+- [[turn_loops()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

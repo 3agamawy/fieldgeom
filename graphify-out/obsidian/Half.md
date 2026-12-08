@@ -30,8 +30,8 @@ struct Half {
 - [[dot-leaving()]] - `references` [EXTRACTED]
 - [[dot-to()]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
-- [[edge_7]] - `defines` [EXTRACTED]
-- [[side_5]] - `defines` [EXTRACTED]
+- [[edge_6]] - `defines` [EXTRACTED]
+- [[side_7]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_33]] - `references` [EXTRACTED]
 

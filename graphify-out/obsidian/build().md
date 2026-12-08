@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 292"
-location: "L999"
+location: "L1002"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:999](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:999)
+in [[table.cpp]] · [src/boundary/table.cpp:1002](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:1002)
 
 ```cpp
 Table build(const compile::Program& design, unsigned threads, Memory* memory) {
@@ -42,7 +42,7 @@ Table build(const compile::Program& design, unsigned threads, Memory* memory) {
 ## Connections
 - [[dot-Builder()]] - `calls` [EXTRACTED]
 - [[dot-impl()]] - `calls` [INFERRED]
-- [[Memory_4]] - `references` [EXTRACTED]
+- [[Memory_3]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]

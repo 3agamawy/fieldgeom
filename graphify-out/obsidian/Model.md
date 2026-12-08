@@ -47,12 +47,12 @@ struct Model {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[curves_3]] - `defines` [EXTRACTED]
 - [[edges_4]] - `defines` [EXTRACTED]
-- [[faces_6]] - `defines` [EXTRACTED]
-- [[solids_5]] - `defines` [EXTRACTED]
+- [[faces_7]] - `defines` [EXTRACTED]
+- [[solids_6]] - `defines` [EXTRACTED]
 - [[spline_surfaces]] - `defines` [EXTRACTED]
-- [[splines_1]] - `defines` [EXTRACTED]
+- [[splines]] - `defines` [EXTRACTED]
 - [[surfaces_1]] - `defines` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

@@ -49,6 +49,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:230](vscode://file/C:/Users/3agamawy
 - [[Program]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[extract()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
+- [[norm()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

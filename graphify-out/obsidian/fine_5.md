@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 170"
-location: "L129"
+community: "Community 48"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_48
 ---
 
 # fine
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:129)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:59)
 
 ```cpp
-  float allow;       // how much a decision beside a boundary may add to an error, in mm
-  float slack;       // how far off the file's own gaps may make a distance, in mm
-  const Fine* fine;  // for a second look in float64. Null: there is none
+  std::shared_ptr<const brick::Fine> fine;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_48

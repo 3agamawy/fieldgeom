@@ -24,8 +24,8 @@ std::string shape(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_22]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

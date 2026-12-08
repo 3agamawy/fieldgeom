@@ -40,7 +40,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 291]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 145]]
 
 ## Top bridge nodes
 - [[fetch_refs.py]] - degree 12, connects to 3 communities

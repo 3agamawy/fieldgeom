@@ -75,8 +75,8 @@ Vec3 meet(const std::vector<Sheet>& sheets, const Vec3& m) {
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_5]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

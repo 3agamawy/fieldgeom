@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 258"
+community: "Community 167"
 location: "L33"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_167
 ---
 
 # U22: part 2d started and its pass criteria 30 to 35 confirmed on 2026-12-06; hyperbola and parabola edges are read in it together with the B-spline edge curves
@@ -27,4 +27,4 @@ Open in VS Code: [docs/DECISIONS.md:33](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - `references` [EXTRACTED]
 - [[U20 B-spline edge curves are their own step right after step 2, behind its own gate and before step 3]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_258
+#graphify/rationale #graphify/EXTRACTED #community/Community_167

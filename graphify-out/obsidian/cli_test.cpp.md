@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_225
 ---
 
 # cli_test.cpp
@@ -956,7 +956,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[Fingerprint_2]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
@@ -984,16 +984,16 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_1]] - `contains` [EXTRACTED]
+- [[read_file()_2]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
-- [[shape()]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
+- [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_225

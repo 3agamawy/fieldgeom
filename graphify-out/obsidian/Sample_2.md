@@ -34,10 +34,10 @@ tags:
 - [[dot-to_its_side()]] - `references` [EXTRACTED]
 - [[dot-walk()_2]] - `references` [EXTRACTED]
 - [[PatchTracer]] - `contains` [EXTRACTED]
-- [[at_7]] - `defines` [EXTRACTED]
+- [[at_8]] - `defines` [EXTRACTED]
 - [[e_1]] - `defines` [EXTRACTED]
 - [[f_1]] - `defines` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g]] - `defines` [EXTRACTED]
 - [[off_1]] - `defines` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 

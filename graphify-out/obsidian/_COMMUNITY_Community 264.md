@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Community 264
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,8 +17,8 @@ Where its members come from:
 - [[FaceSetinfo()]] - code - src/brep/face_set.cpp
 - [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
 - [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features_2]] - code - include/fieldgeom/brep/face_set.h
-- [[None_2]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_3]] - code - include/fieldgeom/brep/face_set.h
+- [[None_1]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
 - [[Surface_12]] - code - include/fieldgeom/brep/face_set.h
@@ -29,9 +29,9 @@ Where its members come from:
 - [[closed_2]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_2]] - code - include/fieldgeom/brep/face_set.h
 - [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_5]] - code - include/fieldgeom/brep/face_set.h
-- [[face_22]] - code - include/fieldgeom/brep/face_set.h
-- [[faces_10]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_4]] - code - include/fieldgeom/brep/face_set.h
+- [[face_23]] - code - include/fieldgeom/brep/face_set.h
+- [[faces_11]] - code - include/fieldgeom/brep/face_set.h
 - [[freeform]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
@@ -40,10 +40,9 @@ Where its members come from:
 - [[lower_ok_1]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
 - [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_45]] - code
+- [[uint32_t_44]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok_1]] - code - include/fieldgeom/brep/face_set.h
-- [[value_10]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,17 +52,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 17]]
 - 3 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 176]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[FaceSetSample]] - degree 16, connects to 5 communities
+- [[FaceSetSample]] - degree 17, connects to 6 communities
 - [[FaceSetInfo]] - degree 17, connects to 4 communities
 - [[SignBy]] - degree 7, connects to 1 community
 - [[FaceSetinfo()]] - degree 3, connects to 1 community

@@ -466,9 +466,10 @@ Opening comment:
 - [[one_low_point()]] - `contains` [EXTRACTED]
 - [[patch.cpp]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
+- [[patch_ray.cpp]] - `imports` [EXTRACTED]
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
 - [[place()]] - `contains` [EXTRACTED]
 - [[times()_1]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

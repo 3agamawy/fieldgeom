@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 154"
+community: "Community 20"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_20
 ---
 
 # slope
@@ -24,4 +24,4 @@ in [[table.cpp]] · [src/boundary/table.cpp:123](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Corner]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_20

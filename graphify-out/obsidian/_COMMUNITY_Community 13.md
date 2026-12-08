@@ -24,8 +24,8 @@ Where its members come from:
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
 - [[Sample_5]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
-- [[Shape_8]] - code
-- [[Status_4]] - code
+- [[Shape_7]] - code
+- [[Status_5]] - code
 - [[TEST()_1]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
 - [[TheHoleSurvivesAnEditAndUndoGivesTheFirstVersionBack]] - code
@@ -41,7 +41,7 @@ Where its members come from:
 - [[stored()]] - code - tests/feature_test.cpp
 - [[string_6]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_16]] - code
+- [[vector_15]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,12 +52,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 297]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 

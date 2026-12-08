@@ -20,12 +20,12 @@ Where its members come from:
 - [[bezier_1]] - code - src/boundary/curves.h
 - [[closed_3]] - code - src/boundary/curves.h
 - [[f_2]] - code - src/boundary/curves.h
-- [[hi_12]] - code - src/boundary/curves.h
-- [[kind_20]] - code - src/boundary/curves.h
-- [[lo_13]] - code - src/boundary/curves.h
+- [[hi_11]] - code - src/boundary/curves.h
+- [[kind_18]] - code - src/boundary/curves.h
+- [[lo_12]] - code - src/boundary/curves.h
 - [[on_1]] - code - src/boundary/curves.h
-- [[uint32_t_47]] - code
-- [[vector_65]] - code
+- [[uint32_t_48]] - code
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,12 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 19, connects to 6 communities
+- [[Curve]] - degree 19, connects to 5 communities

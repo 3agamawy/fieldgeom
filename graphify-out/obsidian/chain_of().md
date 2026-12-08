@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 268"
+community: "Community 157"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_157
 ---
 
 # chain_of()
@@ -87,14 +87,14 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
 
 ## Connections
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[bend()]] - `calls` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `calls` [INFERRED]
-- [[unit()_2]] - `calls` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_157

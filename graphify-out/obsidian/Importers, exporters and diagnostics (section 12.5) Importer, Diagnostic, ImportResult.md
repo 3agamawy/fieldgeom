@@ -14,17 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
-> - A project is saved as a small text file (the model, in canonical JSON) plus its resources, each
->   in a file named by its hash. The text file can be read, compared and versioned. The original CAD
->   file is kept as a resource, so a part can be re-imported by a newer reader.
-> - Toolpaths record the revision they were generated from. A toolpath whose inputs have changed
->   since is known to be stale without recomputing anything.
-> - The later blocks are sketched in `docs/PRODUCT_ROADMAP.md`. Nothing of them is built before its
->   phase.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
+> ```cpp
+> namespace fg::api {
 >
+> struct ApiVersion { std::uint16_t major, minor, patch; };   // a major change may break clients
+>
+> class Engine {                       // owns the backend, the job system and the plugin registry
+>  public:
+>   static std::unique_ptr<Engine> create(const EngineConfig&);   // threads, backend, memory limit, seed
+>   ApiVersion version() const;
+>   BackendInfo backend() const;
+>   std::unique_ptr<Project> new_project();
+>   std::unique_ptr<Project> open_project(ByteSource&);
+>   ImporterRegistry& importers();
+>   ExporterRegistry& exporters();
+> };
+>
+> class Project {                      // one document: a history of immutable revisions
+>  public:
+>   RevisionId head() const;
+>   const project::State& state(RevisionId) const;     // a snapshot that never changes
+>   CommandResult apply(const Command&);                // the only way to change a project
+>   bool undo();
+>   bool redo();
+>   std::span<const HistoryEntry> history() const;
+>   std::unique_ptr<Job> start(const JobRequest&);      // import, build cache, slice, mesh, report ...
+>   void save(ByteSink&, RevisionId) const;             // deterministic bytes
+> };
+>
+> }  // namespace fg::api
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1257](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1257)
+Open in VS Code: [docs/ARCHITECTURE.md:1138](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1138)
 
 Groups it belongs to:
 

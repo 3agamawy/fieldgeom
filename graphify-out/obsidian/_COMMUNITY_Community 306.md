@@ -16,10 +16,10 @@ Where its members come from:
 ## Members
 - [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
 - [[count_11]] - code - include/fieldgeom/brep/brick_tree.h
-- [[error_4]] - code - include/fieldgeom/brep/brick_tree.h
-- [[side_9]] - code - include/fieldgeom/brep/brick_tree.h
+- [[error_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[side_11]] - code - include/fieldgeom/brep/brick_tree.h
 - [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 

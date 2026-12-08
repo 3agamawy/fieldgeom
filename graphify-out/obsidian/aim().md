@@ -37,7 +37,6 @@ IVec3 aim(const Interval& x, const Interval& y, const Interval& z) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]
-- [[direction()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 

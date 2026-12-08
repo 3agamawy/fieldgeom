@@ -52,9 +52,9 @@ struct Edge {
 - [[source_11]] - `defines` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[steps_along()]] - `references` [EXTRACTED]
-- [[t0_4]] - `defines` [EXTRACTED]
-- [[t1_4]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[t0_5]] - `defines` [EXTRACTED]
+- [[t1_5]] - `defines` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 - [[v0_5]] - `defines` [EXTRACTED]
 - [[v1_5]] - `defines` [EXTRACTED]
 

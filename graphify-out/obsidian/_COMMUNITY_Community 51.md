@@ -24,7 +24,7 @@ Where its members come from:
 - [[at_point]] - code - src/eval/reference.cpp
 - [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[closest_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance_4]] - code - include/fieldgeom/eval/evaluator.h
+- [[distance_5]] - code - include/fieldgeom/eval/evaluator.h
 - [[evaluate()_3]] - code - src/eval/reference.cpp
 - [[evaluate_with()]] - code - src/eval/reference.cpp
 - [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
@@ -45,11 +45,11 @@ Where its members come from:
 - [[run()_5]] - code - src/eval/reference.cpp
 - [[sample_14]] - code - include/fieldgeom/eval/evaluator.h
 - [[samples_6]] - code - src/eval/reference.cpp
-- [[span_25]] - code
+- [[span_24]] - code
 - [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_53]] - code
+- [[uint32_t_56]] - code
 - [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_80]] - code
+- [[vector_81]] - code
 - [[winner]] - code - src/eval/reference.cpp
 - [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
 - [[witness()]] - code - src/eval/reference.cpp
@@ -62,19 +62,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 60]]
+- 9 edges to [[_COMMUNITY_Community 108]]
 - 8 edges to [[_COMMUNITY_Community 114]]
 - 5 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 326]]
+- 1 edge to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 307]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 99]]

@@ -29,15 +29,15 @@ struct Damage {
 <!-- context:end -->
 
 ## Connections
-- [[code_1]] - `defines` [EXTRACTED]
-- [[data]] - `defines` [EXTRACTED]
+- [[code]] - `defines` [EXTRACTED]
+- [[data_1]] - `defines` [EXTRACTED]
 - [[id_7]] - `defines` [EXTRACTED]
 - [[line_2]] - `defines` [EXTRACTED]
-- [[name_14]] - `defines` [EXTRACTED]
+- [[name_16]] - `defines` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[remain]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_13]] - `references` [EXTRACTED]
 - [[vector_87]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_161

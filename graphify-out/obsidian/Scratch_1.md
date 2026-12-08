@@ -29,6 +29,7 @@ struct Scratch {
   std::vector<std::uint32_t> edge_stack;
   std::vector<std::uint32_t> met;  // the faces a ray may meet
   std::vector<Interval> ray;
+  std::vector<PatchCrossing> through;
 };
 ```
 <!-- context:end -->
@@ -36,24 +37,28 @@ struct Scratch {
 ## Connections
 - [[Hit]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Nearest_4]] - `references` [EXTRACTED]
+- [[Nearest_5]] - `references` [EXTRACTED]
+- [[PatchCrossing]] - `references` [EXTRACTED]
+- [[boundary_at()]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[edge_stack]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `references` [EXTRACTED]
+- [[follow_ray()]] - `references` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[hits]] - `defines` [EXTRACTED]
 - [[met]] - `defines` [EXTRACTED]
 - [[near_4]] - `defines` [EXTRACTED]
 - [[near_stamp]] - `defines` [EXTRACTED]
-- [[ray_1]] - `defines` [EXTRACTED]
+- [[ray]] - `defines` [EXTRACTED]
 - [[scratch_for()]] - `references` [EXTRACTED]
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
+- [[through]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[uses_2]] - `defines` [EXTRACTED]
-- [[vector_34]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uses_3]] - `defines` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

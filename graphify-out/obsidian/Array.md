@@ -70,12 +70,12 @@ tags:
 - [[dot-operator=()_3]] - `method` [EXTRACTED]
 - [[dot-put()_4]] - `references` [EXTRACTED]
 - [[dot-resize()_1]] - `method` [EXTRACTED]
-- [[dot-room()_1]] - `method` [EXTRACTED]
+- [[dot-room()_2]] - `method` [EXTRACTED]
 - [[dot-take()_3]] - `method` [EXTRACTED]
 - [[dot-~Array()]] - `method` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[run_]] - `defines` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

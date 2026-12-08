@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L98"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:98)
+in [[scene.cpp]] · [src/api/scene.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:99)
 
 ```cpp
   NodeId unite(const std::vector<NodeId>& inputs, const std::string& name) {
@@ -32,7 +32,7 @@ in [[scene.cpp]] · [src/api/scene.cpp:98](vscode://file/C:/Users/3agamawy/field
 - [[dot-solids()]] - `calls` [EXTRACTED]
 - [[Builder_4]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
-- [[vector_99]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
+- [[vector_100]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

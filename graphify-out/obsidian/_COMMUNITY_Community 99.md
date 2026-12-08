@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 34
 ---
 
 # Community 99
 
-**Members:** 23 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Box_19]] - code - include/fieldgeom/compile/program.h
+- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
+- [[Cone_3]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder_3]] - code - include/fieldgeom/compile/program.h
 - [[FaceFrom]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_19]] - code - include/fieldgeom/compile/program.h
 - [[Leaf]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
 - [[LeafSample]] - code - include/fieldgeom/compile/program.h
+- [[Plane_6]] - code - include/fieldgeom/compile/program.h
+- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
+- [[Sphere_3]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_4]] - code - include/fieldgeom/compile/program.h
+- [[Torus_3]] - code - include/fieldgeom/compile/program.h
 - [[bounds_2]] - code - include/fieldgeom/compile/program.h
 - [[closest_4]] - code - include/fieldgeom/compile/program.h
 - [[face_37]] - code - include/fieldgeom/compile/program.h
 - [[face_38]] - code - include/fieldgeom/compile/program.h
-- [[from_3]] - code - include/fieldgeom/compile/program.h
+- [[from_4]] - code - include/fieldgeom/compile/program.h
 - [[gradient_4]] - code - include/fieldgeom/compile/program.h
 - [[has_closest_2]] - code - include/fieldgeom/compile/program.h
 - [[instance_2]] - code - include/fieldgeom/compile/program.h
 - [[instance_3]] - code - include/fieldgeom/compile/program.h
-- [[kind_29]] - code - include/fieldgeom/compile/program.h
+- [[kind_28]] - code - include/fieldgeom/compile/program.h
 - [[lower_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[named()]] - code - include/fieldgeom/compile/program.h
 - [[params_4]] - code - include/fieldgeom/compile/program.h
@@ -34,7 +45,7 @@ Where its members come from:
 - [[resource]] - code - include/fieldgeom/compile/program.h
 - [[source_12]] - code - include/fieldgeom/compile/program.h
 - [[source_13]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_73]] - code
+- [[uint32_t_74]] - code
 - [[upper_ok_3]] - code - include/fieldgeom/compile/program.h
 - [[value_12]] - code - include/fieldgeom/compile/program.h
 
@@ -46,23 +57,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 216]]
 - 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 20, connects to 7 communities
+- [[Leaf]] - degree 20, connects to 6 communities
 - [[LeafSample]] - degree 14, connects to 6 communities
+- [[LeafKind]] - degree 17, connects to 3 communities
 - [[FaceFrom]] - degree 9, connects to 3 communities
-- [[uint32_t_73]] - degree 5, connects to 1 community
-- [[named()]] - degree 4, connects to 1 community
+- [[uint32_t_74]] - degree 5, connects to 1 community

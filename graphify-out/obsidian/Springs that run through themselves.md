@@ -2,7 +2,7 @@
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
 community: "Community 286"
-location: "L58"
+location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -21,12 +21,12 @@ tags:
 > distance between their end coils, so that the turns overlap. Such a surface has no clear inside.
 > The sides next to the overlap were wrong, and they were called certain. Open CASCADE's test made the
 > same mistake. Solids with freeform faces are now searched for this when they are loaded. It finds ten
-> files, all coil springs, and gives them no side. In some of them the turns overlap by only about
+> files, all coil springs. They got no side at first, and are one body now. In some of them the turns overlap by only about
 > 0.003 mm. The search takes 0.07 s in the middle and 1.7 s at most. When it finds nothing, nothing is
 > proven. Solids without freeform faces are not searched yet (`OPEN_QUESTIONS.md`, A7).
 >
 
-Open in VS Code: [docs/reports/FREEFORM.md:58](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FREEFORM.md:58)
+Open in VS Code: [docs/reports/FREEFORM.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FREEFORM.md:97)
 <!-- context:end -->
 
 ## Connections

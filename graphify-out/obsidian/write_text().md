@@ -60,7 +60,7 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 ## Connections
 - [[Closest]] - `references` [EXTRACTED]
 - [[Sample_6]] - `references` [EXTRACTED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
 - [[optional]] - `references` [EXTRACTED]

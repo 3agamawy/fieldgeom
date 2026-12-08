@@ -30,8 +30,8 @@ struct ParseOutcome {
 - [[error_2]] - `defines` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[help]] - `defines` [EXTRACTED]
-- [[options_2]] - `defines` [EXTRACTED]
+- [[options_3]] - `defines` [EXTRACTED]
 - [[parse_arguments()]] - `references` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_251

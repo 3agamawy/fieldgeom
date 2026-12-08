@@ -74,11 +74,11 @@ FG_HOT float from_afar(const Edge* edges, std::uint32_t i, const Point& p, bool&
 - [[Point_5]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [INFERRED]
 - [[close_look()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[length()_1]] - `calls` [INFERRED]
 - [[max_of()]] - `calls` [INFERRED]
 - [[scaled_sum()]] - `calls` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

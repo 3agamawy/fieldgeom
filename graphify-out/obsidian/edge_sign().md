@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L189"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:189)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:190](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:190)
 
 ```cpp
 // The side of the solid p is on when its nearest surface point lies inside this edge: the sum of
@@ -37,14 +37,13 @@ int edge_sign(const FaceSet::Data& d, const PEdge& e, const IVec3& x, const Vec3
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[sign_of()]] - `calls` [EXTRACTED]
+- [[sign_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

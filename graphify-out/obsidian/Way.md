@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 54"
+community: "Community 180"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_180
 ---
 
 # Way
@@ -30,9 +30,9 @@ enum class Way {
 - [[dot-Chosen()]] - `references` [EXTRACTED]
 - [[dot-draw()]] - `references` [EXTRACTED]
 - [[dot-get()_3]] - `references` [EXTRACTED]
-- [[Exact_7]] - `case_of` [EXTRACTED]
-- [[Faces_13]] - `case_of` [EXTRACTED]
-- [[Formula_11]] - `case_of` [EXTRACTED]
+- [[Exact_2]] - `case_of` [EXTRACTED]
+- [[Faces_6]] - `case_of` [EXTRACTED]
+- [[Formula_6]] - `case_of` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_180

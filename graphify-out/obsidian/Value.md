@@ -63,9 +63,9 @@ struct Value {
 - [[ValueKind]] - `references` [EXTRACTED]
 - [[append_value()]] - `references` [EXTRACTED]
 - [[aux]] - `defines` [EXTRACTED]
-- [[kind_11]] - `defines` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

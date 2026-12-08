@@ -28,9 +28,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_3]] - `calls` [EXTRACTED]
+- [[dot-leaf()_4]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

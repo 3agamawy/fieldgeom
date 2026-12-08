@@ -233,11 +233,11 @@ Recent commits:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
-- [[fingerprint()]] - `contains` [EXTRACTED]
+- [[fingerprint()_1]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[shape()_1]] - `contains` [EXTRACTED]
+- [[shape()]] - `contains` [EXTRACTED]
 - [[short_number()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

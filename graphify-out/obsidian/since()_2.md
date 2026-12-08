@@ -24,7 +24,7 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[time_point_2]] - `references` [EXTRACTED]

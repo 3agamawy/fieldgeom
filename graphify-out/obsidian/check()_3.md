@@ -67,13 +67,13 @@ std::string check(Shape s, const Params& k) {
 <!-- context:end -->
 
 ## Connections
-- [[Params_1]] - `references` [EXTRACTED]
-- [[Shape_17]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
 - [[TEST()_7]] - `calls` [INFERRED]
 - [[first_error()]] - `calls` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[size_error()]] - `calls` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

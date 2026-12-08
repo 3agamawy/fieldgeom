@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 54"
-location: "L20"
+community: "Community 50"
+location: "L5"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_54
+  - graphify/INFERRED
+  - community/Community_50
 ---
 
 # to_string()
@@ -14,21 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:20)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
-  switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+const char* to_string(SurfaceKind k) noexcept {
+  switch (k) {
+    case SurfaceKind::Plane:
+      return "plane";
+    case SurfaceKind::Cylinder:
+      return "cylinder";
+    case SurfaceKind::Cone:
+      return "cone";
+    case SurfaceKind::Sphere:
+      return "sphere";
+    case SurfaceKind::Torus:
+      return "torus";
+    case SurfaceKind::BSpline:
+      return "b_spline";
+    case SurfaceKind::Revolution:
+      return "revolution";
+    case SurfaceKind::Extrusion:
+      return "extrusion";
+    case SurfaceKind::Unsupported:
+      return "unsupported";
   }
   return "unknown";
 }
@@ -36,11 +44,16 @@ const char* to_string(JobState s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
-- [[probe()_1]] - `calls` [INFERRED]
-- [[view_slices_json()]] - `calls` [INFERRED]
+- [[CurveKind]] - `references` [EXTRACTED]
+- [[SurfaceKind]] - `references` [EXTRACTED]
+- [[TEST()_31]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_30]] - `calls` [INFERRED]
+- [[agrees_with_its_formula()]] - `calls` [INFERRED]
+- [[brepmodel.cpp]] - `contains` [EXTRACTED]
+- [[compare()]] - `calls` [INFERRED]
+- [[report_text()]] - `calls` [INFERRED]
+- [[write_census()]] - `calls` [INFERRED]
+- [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/INFERRED #community/Community_50

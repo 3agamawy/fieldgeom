@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/brep/patch_ray.cpp"
 type: "code"
-community: "Community 302"
-location: "L980"
+community: "Community 158"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_302
+  - community/Community_158
 ---
 
 # Look
@@ -14,22 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Look` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:980](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:980)
+in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:84)
 
 ```cpp
-// How closely to look for the end that is missing.
-enum Look {
-  kQuick,  // only behind the nearest place of one shape
-  kEdges,  // and by all faces and edges, for designs that have them, and none that is a kSpace
-  kAll     // and for the others by the rim
-};
+  enum class Look { Nothing, Found, Unsure, Cut };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[kAll]] - `case_of` [EXTRACTED]
-- [[kEdges]] - `case_of` [EXTRACTED]
-- [[kQuick]] - `case_of` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
+- [[Control]] - `references` [EXTRACTED]
+- [[Cut_1]] - `case_of` [EXTRACTED]
+- [[Found_4]] - `case_of` [EXTRACTED]
+- [[Nothing]] - `case_of` [EXTRACTED]
+- [[PatchCrossing]] - `references` [EXTRACTED]
+- [[PatchRay]] - `method` [EXTRACTED]
+- [[Unsure_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_302
+#graphify/code #graphify/EXTRACTED #community/Community_158

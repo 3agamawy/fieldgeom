@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 324"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_324
 ---
 
 # Near
@@ -32,7 +32,7 @@ struct Near {
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[dist_2]] - `defines` [EXTRACTED]
 - [[loosened()]] - `references` [EXTRACTED]
-- [[w_3]] - `defines` [EXTRACTED]
+- [[w_2]] - `defines` [EXTRACTED]
 - [[y_14]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_324

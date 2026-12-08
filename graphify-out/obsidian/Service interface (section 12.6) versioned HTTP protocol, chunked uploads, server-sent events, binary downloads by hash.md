@@ -14,17 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
-> As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`; step 3 made it 0.3.0 with
-> `Engine::surface` and its `SurfaceJob`, the drawn surface): there is no `Project` yet.
-> `Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
-> `Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
-> building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)
-> only after it succeeded; `wait()` returns the final state and `failure()` the reason in words. A
-> batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
-> samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
+> - **A C++ service, not a Python one.** The engine and its facade are C++. A small C++ server keeps
+>   the application to one executable that also serves the UI's files, with no Python runtime to
+>   install at a customer. cpp-httplib is a single header with blocking sockets and a thread pool,
+>   which is enough for one user on one machine. Its README documents streamed request bodies and
+>   chunked responses and links a server-sent-events example. P4 begins by confirming it on the
+>   three things the protocol needs (streamed uploads, ranged downloads, the event stream). If it
+>   falls short, or when many users share one server, the transport is replaced behind the same
+>   protocol. The alternative, a Python service on the nanobind bindings, is faster to write and
+>   heavier to ship. Changing later costs a rewrite of a thin layer, not of the protocol.
+> - **Server-sent events, not WebSockets.** Progress flows one way, from server to browser. Commands
+>   and cancellation are ordinary requests. One fewer protocol to secure and to proxy.
+> - **three.js** is the most widely used rendering library for CAD-like viewers and stays out of the
+>   way. **React** is proposed because the Phase 4 product has a great deal of interface state
+>   (feature tree, operation list, tool library, property panels) and the largest pool of people
+>   who know it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1186)
+Open in VS Code: [docs/ARCHITECTURE.md:1374](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1374)
 <!-- context:end -->
 
 ## Connections

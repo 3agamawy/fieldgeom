@@ -37,10 +37,10 @@ struct Placement {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[back]] - `defines` [EXTRACTED]
-- [[g_4]] - `defines` [EXTRACTED]
+- [[g_3]] - `defines` [EXTRACTED]
 - [[identity]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[stretch_4]] - `defines` [EXTRACTED]
-- [[to_local_1]] - `defines` [EXTRACTED]
+- [[to_local]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_256

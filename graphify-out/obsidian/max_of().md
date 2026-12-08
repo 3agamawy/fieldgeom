@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 214"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_214
 ---
 
 # max_of()
@@ -32,10 +32,10 @@ FG_HOT float max_of(float a, float b) { return a < b ? b : a; }
 - [[from_afar()]] - `calls` [INFERRED]
 - [[greatest()]] - `calls` [EXTRACTED]
 - [[in_space()]] - `calls` [EXTRACTED]
-- [[least()_1]] - `calls` [EXTRACTED]
+- [[least()_2]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_214

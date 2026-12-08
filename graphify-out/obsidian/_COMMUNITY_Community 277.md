@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[Cell]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[count_10]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[error_3]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[count_9]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[error_5]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[first_8]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[side_8]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[side_10]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[x_16]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_12]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_15]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_11]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_14]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

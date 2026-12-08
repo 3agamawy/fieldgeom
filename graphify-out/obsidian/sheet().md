@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L90"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:90)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:91)
 
 ```cpp
 // A wavy sheet of about 20 x 20 mm.
@@ -46,10 +46,10 @@ BSplineSurface sheet(std::mt19937_64& rng, std::uint32_t du, std::uint32_t dv, s
 - [[BSplineSurface]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
+- [[size_t_17]] - `references` [EXTRACTED]
 - [[some_knots()]] - `calls` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

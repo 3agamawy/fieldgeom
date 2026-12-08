@@ -54,7 +54,7 @@ int main(int argc, char** argv) {
 <!-- context:end -->
 
 ## Connections
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

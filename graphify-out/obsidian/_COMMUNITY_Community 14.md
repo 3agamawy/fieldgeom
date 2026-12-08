@@ -30,19 +30,19 @@ Where its members come from:
 - [[id_4]] - code - include/fieldgeom/graph/graph.h
 - [[id_5]] - code - include/fieldgeom/graph/graph.h
 - [[inputs]] - code - include/fieldgeom/graph/graph.h
-- [[kind_9]] - code - include/fieldgeom/graph/graph.h
-- [[name_10]] - code - include/fieldgeom/graph/graph.h
-- [[name_11]] - code - include/fieldgeom/graph/graph.h
+- [[kind_8]] - code - include/fieldgeom/graph/graph.h
+- [[name_12]] - code - include/fieldgeom/graph/graph.h
+- [[name_13]] - code - include/fieldgeom/graph/graph.h
 - [[resources]] - code - include/fieldgeom/graph/graph.h
-- [[span_6]] - code
-- [[string_10]] - code
+- [[span_5]] - code
+- [[string_11]] - code
 - [[suppressed]] - code - include/fieldgeom/graph/graph.h
 - [[to_json()]] - code - src/graph/shape.cpp
-- [[uint64_t_8]] - code
-- [[uint8_t_1]] - code
-- [[v_5]] - code - include/fieldgeom/graph/graph.h
+- [[uint64_t_7]] - code
+- [[uint8_t_2]] - code
+- [[v_4]] - code - include/fieldgeom/graph/graph.h
 - [[value_2]] - code - include/fieldgeom/graph/graph.h
-- [[vector_21]] - code
+- [[vector_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,18 +53,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 87]]
 - 6 edges to [[_COMMUNITY_Community 33]]
 - 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 186]]
 - 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 293]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
 - [[to_json()]] - degree 13, connects to 7 communities

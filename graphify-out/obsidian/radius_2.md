@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 154"
-location: "L42"
+community: "Community 159"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_159
 ---
 
 # radius
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:42)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:24)
 
 ```cpp
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
-  double radius = 0.0;    // the smallest radius of curvature there. Infinite for a flat piece
+  // By rows of four, as the GPU reads them. The first two are enough for most.
+  float at[3];  // the middle of a line, the centre of a circle, from the design's centre
+  float radius;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_159

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 187"
+community: "Community 150"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_150
 ---
 
 # .place()
@@ -57,19 +57,16 @@ bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
 <!-- context:end -->
 
 ## Connections
-- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-join()_2]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Scene_14]] - `references` [EXTRACTED]
+- [[Scene_10]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
 - [[compose()]] - `calls` [INFERRED]
-- [[frame_of()_1]] - `calls` [EXTRACTED]
+- [[frame_of()]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
 - [[string_14]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_150

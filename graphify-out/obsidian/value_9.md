@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 255"
-location: "L122"
+community: "Community 44"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_44
 ---
 
 # value
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:122)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:132)
 
 ```cpp
-  Interval value;
+  double value = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafRange]] - `defines` [EXTRACTED]
+- [[NewSize]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_44

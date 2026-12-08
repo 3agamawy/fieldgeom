@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 204"
+community: "Community 117"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_117
 ---
 
 # Scratch
@@ -41,6 +41,7 @@ struct Scratch {
 
 ## Connections
 - [[dot-find()_5]] - `method` [EXTRACTED]
+- [[any_same_way()]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[first_face]] - `defines` [EXTRACTED]
@@ -48,10 +49,11 @@ struct Scratch {
 - [[parent]] - `defines` [EXTRACTED]
 - [[touched_edges]] - `defines` [EXTRACTED]
 - [[touched_vertices]] - `defines` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
-- [[uint8_t_5]] - `references` [EXTRACTED]
-- [[uses_3]] - `defines` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[turn_loops()]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint8_t]] - `references` [EXTRACTED]
+- [[uses_1]] - `defines` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_204
+#graphify/code #graphify/EXTRACTED #community/Community_117

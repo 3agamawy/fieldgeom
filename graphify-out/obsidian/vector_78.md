@@ -17,12 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Group_2]] - `references` [EXTRACTED]
-- [[Motion]] - `references` [EXTRACTED]
-- [[Standing]] - `references` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
-- [[groups()]] - `references` [EXTRACTED]
-- [[points_of()_1]] - `references` [EXTRACTED]
-- [[tool()]] - `references` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

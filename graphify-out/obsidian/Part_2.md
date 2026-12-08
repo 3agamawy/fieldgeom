@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "src/brep/patch_ray.cpp"
 type: "code"
-community: "Community 254"
-location: "L36"
+community: "Community 158"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_158
 ---
 
 # Part
@@ -14,24 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:36)
+`fg::brep::PatchRay::Part` · in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:80)
 
 ```cpp
-struct Part {
-  Graph graph;
-  NodeId root;
-};
+  // A part of a leaf that was made larger by its collar, in shares of it.
+  struct Part {
+    double s0, s1, t0, t1;
+    int depth;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[everything()]] - `references` [EXTRACTED]
-- [[graph_2]] - `defines` [EXTRACTED]
-- [[part_of()]] - `references` [EXTRACTED]
-- [[parts()]] - `references` [EXTRACTED]
-- [[root_4]] - `defines` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[PatchRay]] - `contains` [EXTRACTED]
+- [[depth_1]] - `defines` [EXTRACTED]
+- [[s0]] - `defines` [EXTRACTED]
+- [[s1_1]] - `defines` [EXTRACTED]
+- [[t0_2]] - `defines` [EXTRACTED]
+- [[t1_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_158

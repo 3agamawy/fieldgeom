@@ -30,12 +30,12 @@ struct KindRule {
 - [[RoleRule]] - `references` [EXTRACTED]
 - [[catalogue()]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[kind_18]] - `defines` [EXTRACTED]
+- [[kind_16]] - `defines` [EXTRACTED]
 - [[kind_rule()]] - `references` [EXTRACTED]
 - [[meaning]] - `defines` [EXTRACTED]
 - [[needs_source]] - `defines` [EXTRACTED]
 - [[roles]] - `defines` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
+- [[string_view_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

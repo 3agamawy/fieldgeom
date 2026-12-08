@@ -376,7 +376,7 @@ Recent commits:
 - [[peak_memory_bytes()]] - `contains` [EXTRACTED]
 - [[psapi]] - `imports` [EXTRACTED]
 - [[resource_1]] - `imports` [EXTRACTED]
-- [[run()_4]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[run_benchmarks()]] - `contains` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]

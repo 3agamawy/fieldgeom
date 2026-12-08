@@ -17,6 +17,7 @@ File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 315 lin
 
 Recent commits:
 
+- 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-07 · `a0760bb4c` · Speed test: compare another GPU with the GTX 1080
 - 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-04 · `0b0d62616` · docs: research/references lists the reference papers with links
 - 2026-12-04 · `975a5106d` · docs: README shows interactives 7 and 8 under the GPU comparison
 - 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
-- 2026-12-04 · `2e07f66cf` · docs: README brought up to date after step 1
-- and 1 earlier
+- and 2 earlier
 
 ### Full text
 
@@ -193,13 +193,13 @@ Measured, with details in [[reportsP2|`docs/reports/P2.md`]]:
   file's own gaps, which are measured and added.
 - **Sign:** 0 disagreements with an independent ray count on 1,588 public STEP files (NIST,
   STEPcode, SolidCraft and the BenchCAD edit set, none of them in this repository). Certified
-  points per folder: benchcad 95.2%, nist 100.0%, solidcraft 100.0%, stepcode-data 99.8%. Nearly all
-  of the rest belongs to files whose solids are not closed or run through themselves.
+  points per folder: benchcad 99.9%, nist 100.0%, solidcraft 100.0%, stepcode-data 99.8%. Most
+  of the rest belongs to one invalid file and to two with a kind of edge that is not read yet.
 - **Against Open CASCADE:** on the 745 before/after pairs of the BenchCAD edit set, 26,956,671
   points were classified by both. They disagreed at 19. Each was checked by hand against the
   part's own geometry, and each was an error of Open CASCADE's. Open CASCADE was used in a test
   script only. It is not part of fieldgeom.
-- **Build:** 443 of 443 tests pass on MSVC and clang-cl, and both compilers give the same bits.
+- **Build:** 453 of 453 tests pass on MSVC and clang-cl, and both compilers give the same bits.
 
 [Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
 and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)
@@ -237,7 +237,7 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_10\|formula]], [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
 
 Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 

@@ -104,7 +104,7 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_12]] - `references` [EXTRACTED]
+- [[Curve_13]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
@@ -114,13 +114,13 @@ void meet(const Carrier& first, const Carrier& second, const Box3& where, std::v
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[to_local]] - `calls` [INFERRED]
 - [[unit()_4]] - `calls` [EXTRACTED]
-- [[value()]] - `calls` [EXTRACTED]
+- [[value()_1]] - `calls` [EXTRACTED]
 - [[vector_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

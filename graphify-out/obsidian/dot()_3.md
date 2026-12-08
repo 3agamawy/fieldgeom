@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 28"
 location: "L46"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - graphify/INFERRED
+  - community/Community_28
 ---
 
 # dot()
@@ -14,23 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:46](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:46)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:46)
 
-```python
-def dot(a, b):
-    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+```cpp
+FG_HOT float dot(V a, V b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[curve_param()]] - `calls` [EXTRACTED]
-- [[cut_cone_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[inverse()_1]] - `calls` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
+- [[dot-circle()]] - `calls` [INFERRED]
+- [[dot-corner()_1]] - `calls` [INFERRED]
+- [[dot-far_from()]] - `calls` [INFERRED]
+- [[dot-line()_1]] - `calls` [INFERRED]
+- [[dot-meet_plane()]] - `calls` [INFERRED]
+- [[dot-meet_turned()]] - `calls` [INFERRED]
+- [[dot-normal()]] - `calls` [INFERRED]
+- [[dot-plate()]] - `calls` [INFERRED]
+- [[dot-settle()_2]] - `calls` [INFERRED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
+- [[dot-turned()_1]] - `calls` [INFERRED]
+- [[FG_HOT]] - `references` [EXTRACTED]
+- [[PatchFacebuild()]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
+- [[Trace]] - `calls` [INFERRED]
+- [[V]] - `references` [EXTRACTED]
+- [[formula_edges.h]] - `contains` [EXTRACTED]
+- [[from_afar()]] - `calls` [EXTRACTED]
+- [[half_space()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[low_point()]] - `calls` [INFERRED]
+- [[nearest_face()]] - `calls` [INFERRED]
+- [[to_boundary()]] - `calls` [INFERRED]
+- [[to_edge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/INFERRED #community/Community_28

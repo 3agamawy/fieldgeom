@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
-- [[Impl_3]] - code
+- [[Impl_2]] - code
 - [[Memory]] - code - include/fieldgeom/boundary/table.h
-- [[Memory_4]] - code
+- [[Memory_3]] - code
 - [[build()]] - code - src/boundary/table.cpp
-- [[unique_ptr_12]] - code
+- [[unique_ptr_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 196]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes

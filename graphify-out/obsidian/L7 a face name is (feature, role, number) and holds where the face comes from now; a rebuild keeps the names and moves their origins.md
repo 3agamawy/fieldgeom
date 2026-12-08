@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 178"
+community: "Community 31"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_31
 ---
 
 # L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins
@@ -43,4 +43,4 @@ Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldge
 - [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - `references` [EXTRACTED]
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_178
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

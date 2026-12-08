@@ -39,25 +39,25 @@ struct alignas(16) Edge {
 <!-- context:end -->
 
 ## Connections
-- [[at_9]] - `defines` [EXTRACTED]
+- [[at_11]] - `defines` [EXTRACTED]
 - [[axis_1]] - `defines` [EXTRACTED]
 - [[cos]] - `defines` [EXTRACTED]
 - [[edge_at()]] - `references` [EXTRACTED]
 - [[edge_off()]] - `references` [EXTRACTED]
-- [[face_8]] - `defines` [EXTRACTED]
+- [[face_7]] - `defines` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[from_afar()]] - `references` [EXTRACTED]
 - [[from_edge()]] - `references` [EXTRACTED]
 - [[into]] - `defines` [EXTRACTED]
-- [[kind_12]] - `defines` [EXTRACTED]
+- [[kind_11]] - `defines` [EXTRACTED]
 - [[other_1]] - `defines` [EXTRACTED]
 - [[pad]] - `defines` [EXTRACTED]
-- [[radius_3]] - `defines` [EXTRACTED]
+- [[radius_2]] - `defines` [EXTRACTED]
 - [[rest_1]] - `defines` [EXTRACTED]
 - [[sin]] - `defines` [EXTRACTED]
 - [[step_1]] - `defines` [EXTRACTED]
 - [[to_edge()]] - `references` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 - [[x_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

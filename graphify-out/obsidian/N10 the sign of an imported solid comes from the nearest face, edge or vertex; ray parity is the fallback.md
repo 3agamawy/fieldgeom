@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 2"
 location: "L103"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_16
+  - community/Community_2
 ---
 
 # N10: the sign of an imported solid comes from the nearest face, edge or vertex; ray parity is the fallback
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:103](vscode://file/C:/Users/3agamawy/fieldge
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `semantically_similar_to` [INFERRED]
 - [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_16
+#graphify/rationale #graphify/INFERRED #community/Community_2

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 45
 ---
 
 # Community 145
 
-**Members:** 25 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,51 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-bytes()]] - code - include/fieldgeom/brep/bricks.h
-- [[dot-data()]] - code - src/brep/bricks_build.cpp
-- [[dot-view()]] - code - include/fieldgeom/brep/bricks.h
-- [[Answer_2]] - code
-- [[Bricks]] - code - include/fieldgeom/brep/bricks.h
-- [[Bricksview()]] - code - src/brep/bricks_build.cpp
-- [[Cell_3]] - code
-- [[FaceSet_4]] - code
-- [[Fine_4]] - code
-- [[Placed_5]] - code
-- [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
-- [[View_3]] - code
-- [[cells_2]] - code - include/fieldgeom/brep/bricks.h
-- [[evaluate()_1]] - code - src/brep/bricks_build.cpp
-- [[fine_3]] - code - include/fieldgeom/brep/bricks.h
-- [[grid_1]] - code - include/fieldgeom/brep/bricks.h
-- [[nodes_3]] - code - include/fieldgeom/brep/bricks.h
-- [[set_3]] - code - include/fieldgeom/brep/bricks.h
-- [[shape_9]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_8]] - code
-- [[slack_2]] - code - include/fieldgeom/brep/bricks.h
-- [[span_7]] - code
-- [[tables_3]] - code - include/fieldgeom/brep/bricks.h
-- [[vector_23]] - code
-- [[words_1]] - code - include/fieldgeom/brep/bricks.h
+- [[A 2011 paper on GPU minimum distance and clearance queries (no open copy found)]] - paper - docs/refs/MISSING.md
+- [[A design made in Q1 cannot be exported as STEP]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Added by Claude (first pass)]] - concept - docs/refs/READING_LIST.md
+- [[An offset of a field that is only a lower bound gives the wrong shape, so validate rejects it]] - rationale - docs/ARCHITECTURE.md
+- [[Bálint, Valasek, Gergó 2019 Operations on Signed Distance Functions]] - paper - docs/refs/READING_LIST.md
+- [[C2 no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath]] - concept - docs/OPEN_QUESTIONS.md
+- [[Composition rules for distance classes union, intersection, difference, offset, sweep]] - concept - docs/ARCHITECTURE.md
+- [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - concept - docs/OPEN_QUESTIONS.md
+- [[D3 the review of libfive and nTop is still owed before M7]] - concept - docs/OPEN_QUESTIONS.md
+- [[Dekkers et al. 2004 CSG with soft blending using Lipschitz-based implicit surfaces (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Download rules open sources only, no paywall bypass, no shadow libraries]] - rationale - docs/PROJECT_BRIEF.md
+- [[Farjana, Han 2018 Persistent Identification of Topological Entities in CAD (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[Four reference documents are still missing on 2026-12-04; none blocks a Phase 1 or Phase 2 decision]] - concept - docs/refs/MISSING.md
+- [[Hart 1996 Sphere Tracing]] - paper - docs/refs/READING_LIST.md
+- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - paper - docs/refs/READING_LIST.md
+- [[Kabaldin, Shatagin 2020 AI and cyberphysical machining systems]] - paper - docs/refs/READING_LIST.md
+- [[Keeter 2018 Implicit kernels for solid modeling (libfive talk slides)]] - paper - docs/refs/READING_LIST.md
+- [[Kobbelt et al. 2001 Feature Sensitive Surface Extraction from Volume Data]] - paper - docs/refs/READING_LIST.md
+- [[Kurfess et al. Converting Multi-Axis Machine Tools into Subtractive 3D Printers (slide deck, not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[M7 CAD modeling layer]] - concept - docs/PROJECT_BRIEF.md
+- [[Never copy text or figures from a paper into code or docs]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
+- [[Not obtained yet four documents]] - concept - research/references/README.md
+- [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - concept - docs/PROJECT_BRIEF.md
+- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
+- [[Q1.1 Feature tree]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.3 Features extrude, revolve, hole, pattern, shell, blends]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.4 Assemblies parts placed by transforms, then by mates]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1.5 Imported parts as a base feature]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q1 CAD application]] - concept - docs/PROJECT_BRIEF.md
+- [[Q4.1 Views and sections]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4.2 Dimensions and annotations]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4.3 Drawing output (DXF and PDF)]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Q4 drawings and 2D import]] - concept - docs/PROJECT_BRIEF.md
+- [[Reading-list rules own words only, the sign convention of each paper, read status, phase it matters for]] - rationale - docs/refs/READING_LIST.md
+- [[Reference documents and reading rules (brief section 11)]] - concept - docs/PROJECT_BRIEF.md
+- [[Resolved since the first pass Hasegawa, Kabaldin, Barbier, Hart, Saye]] - concept - docs/refs/MISSING.md
+- [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - paper - docs/refs/READING_LIST.md
+- [[The PDF files stay on the project's computer and git ignores them]] - rationale - research/references/README.md
+- [[Three of the four are free to read and refuse only automated clients; Dekkers is paywalled]] - concept - docs/refs/MISSING.md
+- [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
+- [[Van Hook 1986 Real-time shaded NC milling display (not retrieved)]] - paper - docs/refs/READING_LIST.md
+- [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - concept - docs/refs/READING_LIST.md
+- [[referencesREADME]] - document - research/references/README.md
+- [[refsMISSING]] - paper - docs/refs/MISSING.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,24 +68,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 162]]
-- 3 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 158]]
-- 2 edges to [[_COMMUNITY_Community 250]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 268]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 35 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 293]]
+- 9 edges to [[_COMMUNITY_Community 47]]
+- 8 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 218]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 204]]
+- 2 edges to [[_COMMUNITY_Community 193]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[Bricks]] - degree 41, connects to 12 communities
-- [[evaluate()_1]] - degree 8, connects to 2 communities
-- [[Bricksview()]] - degree 4, connects to 1 community
-- [[Tables_1]] - degree 2, connects to 1 community
-- [[dot-data()]] - degree 2, connects to 1 community
+- [[M7 CAD modeling layer]] - degree 19, connects to 6 communities
+- [[Reference documents and reading rules (brief section 11)]] - degree 20, connects to 3 communities
+- [[Hart 1996 Sphere Tracing]] - degree 8, connects to 3 communities
+- [[referencesREADME]] - degree 7, connects to 3 communities
+- [[Ju et al. 2002 Dual Contouring of Hermite Data]] - degree 7, connects to 3 communities

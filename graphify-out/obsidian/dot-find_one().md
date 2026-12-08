@@ -43,8 +43,8 @@ in [[formula.cpp]] · [src/compile/formula.cpp:162](vscode://file/C:/Users/3agam
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[dot-size_of()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_18]] - `references` [EXTRACTED]
-- [[size_t_29]] - `references` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[Shape_14]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

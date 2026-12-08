@@ -48,6 +48,6 @@ __global__ __launch_bounds__(128, 4) void look_at_designs(Solids solids, const B
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[post()_1]] - `calls` [EXTRACTED]
+- [[post()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

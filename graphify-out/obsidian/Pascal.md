@@ -35,6 +35,6 @@ struct Pascal {
 ## Connections
 - [[dot-Pascal()]] - `method` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[c_4]] - `defines` [EXTRACTED]
+- [[c_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

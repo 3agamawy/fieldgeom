@@ -60,7 +60,7 @@ Where its members come from:
 - [[supers_1]] - code - src/step/schema.cpp
 - [[table_error()]] - code - src/step/schema.cpp
 - [[uint16_t]] - code
-- [[uint64_t]] - code
+- [[uint64_t_1]] - code
 - [[unordered_map_1]] - code
 - [[vector_1]] - code
 - [[vector_2]] - code

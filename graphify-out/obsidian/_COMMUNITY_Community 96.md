@@ -25,10 +25,10 @@ Where its members come from:
 - [[max_depth]] - code - include/fieldgeom/core/json_value.h
 - [[message_1]] - code - include/fieldgeom/core/json_value.h
 - [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_47]] - code
+- [[size_t_48]] - code
 - [[string_98]] - code
 - [[string_view_33]] - code
-- [[uint32_t_71]] - code
+- [[uint32_t_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +40,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 110]]
 - 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes

@@ -80,7 +80,8 @@ class Builder {
         solid.solid = static_cast<std::uint32_t>(k);
         solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
         const brep::FaceSetInfo& info = solid.set->info();
-        const bool exact = info.bound_only == 0 && info.unbounded == 0 && info.closed;
+        const bool exact =
+            info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
         const std::string& name = part.model.solids[k].name;
         solid.node = s_.graph.add_face_set(graph::ResourceId{info.id}, exact,
                                            name.empty() ? part.name : name);
@@ -96,9 +97,8 @@ class Builder {
     if (inputs.empty()) return {};
     if (inputs.size() == 1) return inputs[0];
     return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
-                        std::span<const graph::Scalar>(), name);
 ```
-*… 114 more lines: [src/api/scene.cpp:23-216](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
+*… 115 more lines: [src/api/scene.cpp:23-217](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
 <!-- context:end -->
 
 ## Connections
@@ -114,14 +114,14 @@ class Builder {
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - `rationale_for` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_17]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed__1]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
-- [[uint64_t_34]] - `references` [EXTRACTED]
-- [[vector_99]] - `references` [EXTRACTED]
+- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
+- [[vector_100]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

@@ -20,8 +20,8 @@ Where its members come from:
 - [[near_5]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp
 - [[x_15]] - code - src/mesh/surface.cpp
-- [[y_11]] - code - src/mesh/surface.cpp
-- [[z_13]] - code - src/mesh/surface.cpp
+- [[y_10]] - code - src/mesh/surface.cpp
+- [[z_12]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 

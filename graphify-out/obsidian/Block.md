@@ -33,8 +33,8 @@ struct Block {
 - [[block_2]] - `defines` [EXTRACTED]
 - [[block_with_hole()_1]] - `references` [EXTRACTED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[g_3]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[hole]] - `defines` [EXTRACTED]
-- [[part_9]] - `defines` [EXTRACTED]
+- [[part_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

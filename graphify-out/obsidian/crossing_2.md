@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L31"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:31)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:33)
 
 ```cpp
-  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
-  bool closed = false;           // every shell is closed, so inside and outside exist
-  bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
+  // The surface was found to pass through itself, as that of a coil spring whose turns overlap. The
+  // solid is then read as one body: inside is where the surface goes around a point at least once.
+  bool crossing = false;
 ```
 <!-- context:end -->
 

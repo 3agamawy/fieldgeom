@@ -33,19 +33,19 @@ struct Hit {
 <!-- context:end -->
 
 ## Connections
-- [[Foot_4]] - `references` [EXTRACTED]
+- [[Foot_3]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[count_6]] - `defines` [EXTRACTED]
-- [[face_10]] - `defines` [EXTRACTED]
+- [[count_5]] - `defines` [EXTRACTED]
+- [[face_9]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `references` [EXTRACTED]
 - [[first_3]] - `defines` [EXTRACTED]
-- [[foot_5]] - `defines` [EXTRACTED]
+- [[foot_4]] - `defines` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
-- [[in_1]] - `defines` [EXTRACTED]
+- [[in_2]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
 - [[reach_3]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

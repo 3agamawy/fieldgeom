@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 19
 ---
 
 # Community 197
 
-**Members:** 23 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-peek()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
+- [[L15 a new module, feature (fgfeature), above eval and beside query in the layering]] - rationale - docs/DECISIONS.md
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - concept - docs/ARCHITECTURE.md
+- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - concept - docs/ARCHITECTURE.md
+- [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - concept - docs/ARCHITECTURE.md
+- [[Module cache (fgcache) spatial index interface and implementations]] - concept - docs/ARCHITECTURE.md
+- [[Module compile (fgcompile) lowering a graph to a program (tape)]] - concept - docs/ARCHITECTURE.md
+- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - concept - docs/ARCHITECTURE.md
+- [[Module eval (fgeval) evaluator interface, CPU reference backend, certificates]] - concept - docs/ARCHITECTURE.md
+- [[Module feature (fgfeature, new in step 2c) the state of every feature and the coverage of the surfaces, worked out from the field; the feature records themselves are in graph]] - concept - docs/ARCHITECTURE.md
+- [[Module gpu (fggpu, P3) CUDA backend]] - concept - docs/ARCHITECTURE.md
+- [[Module graph (fggraph) nodes, parameters, editing, validation, distance classes, serialization, diff; from step 2c the feature records, the commands and their history]] - concept - docs/ARCHITECTURE.md
+- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - concept - docs/ARCHITECTURE.md
+- [[Module mesh (fgmesh, first version in P4) feature-preserving extraction]] - concept - docs/ARCHITECTURE.md
+- [[Module prim (fgprim) one kernel per primitive]] - concept - docs/ARCHITECTURE.md
+- [[Module project (fgproject) project model, commands, revisions, stored resources]] - concept - docs/ARCHITECTURE.md
+- [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - concept - docs/ARCHITECTURE.md
+- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - concept - docs/ARCHITECTURE.md
+- [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - concept - docs/ARCHITECTURE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,14 +42,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 74 edges to [[_COMMUNITY_Community 176]]
-- 29 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 293]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 242]]
+- 2 edges to [[_COMMUNITY_Community 204]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[dot-resync()]] - degree 14, connects to 3 communities
-- [[dot-push()]] - degree 7, connects to 3 communities
-- [[dot-parse_param()]] - degree 24, connects to 2 communities
-- [[dot-bump()]] - degree 22, connects to 2 communities
-- [[dot-cur()]] - degree 21, connects to 2 communities
+- [[Layers and modules (kernel, import, product, client) and their dependency order]] - degree 26, connects to 5 communities
+- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - degree 10, connects to 3 communities
+- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - degree 9, connects to 3 communities
+- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - degree 7, connects to 3 communities
+- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - degree 10, connects to 2 communities

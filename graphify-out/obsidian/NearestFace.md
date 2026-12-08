@@ -31,6 +31,6 @@ struct NearestFace {
 - [[face_36]] - `defines` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
 - [[other_3]] - `defines` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_93

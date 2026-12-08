@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 69"
-location: "L287"
+community: "Community 67"
+location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_67
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:287)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:694](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:694)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_67

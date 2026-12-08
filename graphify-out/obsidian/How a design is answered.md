@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/DESIGNS.md"
 type: "document"
-community: "Community 289"
+community: "Community 58"
 location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_289
+  - community/Community_58
 ---
 
 # How a design is answered
@@ -32,4 +32,4 @@ Open in VS Code: [docs/reports/DESIGNS.md:31](vscode://file/C:/Users/3agamawy/fi
 - [[dot-no_faces()]] - `references` [INFERRED]
 - [[Parts designed here exact distances, on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_289
+#graphify/document #graphify/EXTRACTED #community/Community_58

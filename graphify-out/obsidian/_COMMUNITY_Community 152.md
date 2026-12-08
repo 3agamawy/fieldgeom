@@ -29,15 +29,15 @@ Where its members come from:
 - [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
 - [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
 - [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Transform_2]] - code
+- [[Transform_1]] - code
 - [[int32_t_1]] - code
 - [[inverse()]] - code - include/fieldgeom/core/vec.h
 - [[pair_key()]] - code - src/step/reader_assembly.cpp
 - [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_16]] - code
-- [[uint32_t_16]] - code
-- [[uint64_t_13]] - code
-- [[vector_26]] - code
+- [[string_15]] - code
+- [[uint32_t_18]] - code
+- [[uint64_t_11]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,17 +49,17 @@ SORT file.name ASC
 ## Connections to other communities
 - 47 edges to [[_COMMUNITY_Community 7]]
 - 19 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 187]]
+- 3 edges to [[_COMMUNITY_Community 187]]
 - 3 edges to [[_COMMUNITY_Community 52]]
 - 3 edges to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 - 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
 - [[reader_assembly.cpp]] - degree 25, connects to 10 communities

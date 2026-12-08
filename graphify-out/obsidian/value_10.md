@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 264"
-location: "L54"
+community: "Community 57"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_57
 ---
 
 # value
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:54)
+in [[history.h]] · [include/fieldgeom/graph/history.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:27)
 
 ```cpp
-  // With d the true signed distance to the solid: d >= value.lo() when lower_ok, and
-  // d <= value.hi() when upper_ok. Both are set unless a face that is not evaluated may be the
-  // nearest one, or the solid is not closed.
-  Interval value;
+  double value = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetSample]] - `defines` [EXTRACTED]
+- [[SetParam]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_57

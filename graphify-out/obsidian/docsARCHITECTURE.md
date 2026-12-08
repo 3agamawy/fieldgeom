@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,581 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,600 lines
 
 Recent commits:
 
+- 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-06 · `b1a776440` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9f` · docs: step 2c as built, and its part of the report
 - 2026-12-05 · `b718c762d` · docs: step 2b as built, and its part of the report
-- 2026-12-05 · `04ba23d09` · docs: step 2a as built, and its report
-- and 6 earlier
+- and 7 earlier
 
 ### Full text
 
@@ -648,12 +648,31 @@ guess: the place then counts for the lower bound and not for the upper one.
 hyperbolas and parabolas as profiles, loops that do not close, and a profile that passes over the
 same points twice when nothing says which time is meant.
 
-**A surface that passes through itself** has no clear inside, and the rule of section 4.4 then calls
-wrong sides certain. Solids with freeform faces are therefore searched when they are prepared, from
-up to 144 places: a walk moves away from the surface without ever crossing it, so in a sound solid it
-stays on one side. When it meets both, the solid gets no side and the diagnostic
-`face_set.crossing`. Finding nothing proves nothing, and solids without freeform faces are not
-searched yet (`OPEN_QUESTIONS.md`, A7).
+**A surface that passes through itself**, as that of a coil spring whose turns overlap, makes the rule
+of section 4.4 call wrong sides certain. Solids with freeform faces are therefore searched when they
+are prepared, from up to 144 places: a walk moves away from the surface without ever crossing it, so
+in a sound solid it stays on one side. When it meets both, the solid gets the warning
+`face_set.crossing` and is read as one body:
+
+- A ray from the point counts each passage out of the material as 1 and into it as -1. The sum says
+  how many times the surface goes around the point. At least once is inside, 0 is outside. Less than
+  0 is a pocket that is wrapped the wrong way round, and it gets no side.
+- The nearest piece of the surface may lie inside the material. It is the boundary where the point
+  is outside and in front of it, or inside once and behind it. Where that cannot be read off the
+  surface, a place just beyond it is asked: when it is on the other side, the boundary is there.
+- Elsewhere the answer holds on one side only: inside an overlap a point is at least as deep as it
+  says, and the status is bound-only.
+- Such a solid gets no bricks. The processor answers for it.
+
+Finding nothing proves nothing, and solids without freeform faces are not searched yet
+(`OPEN_QUESTIONS.md`, A7).
+
+**A ray through a freeform face** (`src/brep/patch_ray.cpp`) is followed with a proof. Seen along the
+ray, a piece of the surface is a map from two parameters to a plane. Pieces are cut until that map,
+straightened at its middle, provably brings any two places closer together. Then the ray goes through
+the piece once or not at all. A ray that touches the surface, or passes within a margin of a patch's
+side, is given up and the next direction is tried. Only solids whose surface passes through itself
+use this so far.
 
 **On the GPU** a freeform face is a set of boxes that says "ask the processor here". The answers are
 the same, and they come at the processor's speed. The search itself does not run on the GPU yet.

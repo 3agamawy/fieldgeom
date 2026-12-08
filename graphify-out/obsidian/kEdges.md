@@ -23,6 +23,6 @@ in [[primformula.h]] · [include/fieldgeom/prim/formula.h:982](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[Look]] - `case_of` [EXTRACTED]
+- [[Look_1]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_302

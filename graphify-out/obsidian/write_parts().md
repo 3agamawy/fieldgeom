@@ -112,7 +112,7 @@ def write_parts(out):
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()_3]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [EXTRACTED]
 - [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]

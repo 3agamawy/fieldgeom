@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 268"
+community: "Community 157"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_157
 ---
 
 # left_of()
@@ -36,6 +36,6 @@ Vec3 left_of(const PFace& f, bool along, const Vec3& x, const Vec3& grows) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_157

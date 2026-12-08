@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 60"
+community: "Community 108"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_60
+  - community/Community_108
 ---
 
 # .lo()
@@ -31,11 +31,11 @@ tags:
 - [[dot-solve()]] - `calls` [INFERRED]
 - [[dot-walk()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]
+- [[FaceSeton_crossing_surface()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
 - [[above()]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
-- [[by_rays()]] - `calls` [INFERRED]
 - [[certainly_less()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]
@@ -44,14 +44,15 @@ tags:
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
+- [[follow_ray()]] - `calls` [INFERRED]
 - [[foot()]] - `calls` [INFERRED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[make_stretch()_1]] - `calls` [INFERRED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -67,11 +68,11 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[side_by_nearest()]] - `calls` [INFERRED]
-- [[sign_of()_1]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
+- [[sign_of()_1]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_60
+#graphify/code #graphify/INFERRED #community/Community_108

@@ -40,12 +40,12 @@ struct Board {
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[low]] - `defines` [EXTRACTED]
-- [[nearest_7]] - `defines` [EXTRACTED]
+- [[nearest_8]] - `defines` [EXTRACTED]
 - [[open_7]] - `defines` [EXTRACTED]
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]
-- [[post()_1]] - `references` [EXTRACTED]
+- [[post()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[unsure_2]] - `defines` [EXTRACTED]
+- [[unsure_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

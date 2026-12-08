@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 24"
+community: "Community 187"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_187
 ---
 
 # .build()
@@ -86,9 +86,9 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:50](vscode://file/C:/U
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[frame_of()_2]] - `calls` [EXTRACTED]
+- [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[inside()_2]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[turned()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_187

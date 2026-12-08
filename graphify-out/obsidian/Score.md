@@ -60,10 +60,10 @@ struct Score {
 - [[merge()]] - `references` [EXTRACTED]
 - [[nearer()]] - `references` [EXTRACTED]
 - [[pose_1]] - `defines` [EXTRACTED]
-- [[post()_1]] - `references` [EXTRACTED]
+- [[post()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[solid_4]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
 - [[unsure]] - `defines` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 44"
-location: "L325"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::failed` · in [[scene.cpp]] · [src/api/scene.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:325)
+`fg::api::DesignFaces::failed` · in [[scene.cpp]] · [src/api/scene.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:326)
 
 ```cpp
 std::string DesignFaces::failed() const {
@@ -27,6 +27,6 @@ std::string DesignFaces::failed() const {
 ## Connections
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

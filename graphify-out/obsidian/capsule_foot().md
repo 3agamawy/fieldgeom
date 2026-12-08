@@ -37,7 +37,7 @@ Foot capsule_foot(const Params& k, const IVec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[Foot_2]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_1]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[foot()_3]] - `calls` [EXTRACTED]

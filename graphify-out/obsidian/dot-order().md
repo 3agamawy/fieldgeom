@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L114"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:114)
+in [[scene.cpp]] · [src/api/scene.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:115)
 
 ```cpp
   // The components under the roots, every one after the components it uses. Done with a stack

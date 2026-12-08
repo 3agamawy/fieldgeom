@@ -1,0 +1,28 @@
+---
+source_file: "tests/patch_test.cpp"
+type: "code"
+community: "Community 319"
+location: "L622"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_319
+---
+
+# inner
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[patch_test.cpp]] · [tests/patch_test.cpp:622](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:622)
+
+```cpp
+  double cover = 0.0;       // every place of the boundary has one of the points within this
+  std::vector<Vec3> inner;  // places of the surface that lie inside the body
+```
+<!-- context:end -->
+
+## Connections
+- [[Body]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_319

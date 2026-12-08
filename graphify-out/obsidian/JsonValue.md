@@ -74,8 +74,8 @@ struct JsonValue {
 - [[simulate()_1]] - `references` [INFERRED]
 - [[string_98]] - `references` [EXTRACTED]
 - [[text_4]] - `defines` [EXTRACTED]
-- [[uint32_t_71]] - `references` [EXTRACTED]
+- [[uint32_t_72]] - `references` [EXTRACTED]
 - [[uint64_t_42]] - `references` [EXTRACTED]
-- [[vector_109]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

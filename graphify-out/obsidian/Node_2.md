@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 188"
-location: "L139"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::Node` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:139)
+`fg::brep::PatchFace::Node` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:153)
 
 ```cpp
   struct Node {
@@ -29,9 +29,9 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[box_10]] - `defines` [EXTRACTED]
+- [[box_9]] - `defines` [EXTRACTED]
 - [[child_2]] - `defines` [EXTRACTED]
-- [[count_8]] - `defines` [EXTRACTED]
+- [[count_7]] - `defines` [EXTRACTED]
 - [[first_6]] - `defines` [EXTRACTED]
 - [[uint32_t_31]] - `references` [EXTRACTED]
 

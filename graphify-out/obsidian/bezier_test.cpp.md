@@ -1028,7 +1028,7 @@ Opening comment:
 - [[query_point()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[random_direction()]] - `contains` [EXTRACTED]
-- [[random_frame()_1]] - `contains` [EXTRACTED]
+- [[random_frame()]] - `contains` [EXTRACTED]
 - [[random_spline()]] - `contains` [EXTRACTED]
 - [[random_turn()]] - `contains` [EXTRACTED]
 - [[sample()]] - `contains` [EXTRACTED]
@@ -1038,6 +1038,6 @@ Opening comment:
 - [[to_segment()]] - `contains` [EXTRACTED]
 - [[to_stand_in()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

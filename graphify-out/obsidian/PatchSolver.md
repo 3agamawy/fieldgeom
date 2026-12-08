@@ -98,7 +98,7 @@ class PatchSolver {
   double along(const Control* c, const Vec3& n) const {
     const double at = dot(p_, n);
 ```
-*… 186 more lines: [src/brep/patch.cpp:624-889](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:624)*
+*… 189 more lines: [src/brep/patch.cpp:624-892](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:624)*
 <!-- context:end -->
 
 ## Connections
@@ -108,10 +108,10 @@ class PatchSolver {
 - [[dot-answer()]] - `method` [EXTRACTED]
 - [[dot-away()]] - `method` [EXTRACTED]
 - [[dot-gap()]] - `method` [EXTRACTED]
-- [[dot-leaf()_3]] - `method` [EXTRACTED]
+- [[dot-leaf()_4]] - `method` [EXTRACTED]
 - [[dot-middle()_1]] - `method` [EXTRACTED]
-- [[dot-room()]] - `method` [EXTRACTED]
-- [[dot-run()_11]] - `method` [EXTRACTED]
+- [[dot-room()_1]] - `method` [EXTRACTED]
+- [[dot-run()_12]] - `method` [EXTRACTED]
 - [[dot-settle()_1]] - `method` [EXTRACTED]
 - [[Found]] - `method` [EXTRACTED]
 - [[Part_1]] - `contains` [EXTRACTED]
@@ -125,8 +125,8 @@ class PatchSolver {
 - [[kMostParts]] - `defines` [EXTRACTED]
 - [[p__2]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
+- [[size__1]] - `defines` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

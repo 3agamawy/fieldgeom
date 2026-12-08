@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L855"
+location: "L858"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::answer` · in [[patch.cpp]] · [src/brep/patch.cpp:855](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:855)
+`fg::brep::PatchSolver::answer` · in [[patch.cpp]] · [src/brep/patch.cpp:858](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:858)
 
 ```cpp
   PatchFoot answer() const {
@@ -46,7 +46,7 @@ tags:
 
 ## Connections
 - [[dot-found()]] - `calls` [INFERRED]
-- [[dot-run()_11]] - `calls` [EXTRACTED]
+- [[dot-run()_12]] - `calls` [EXTRACTED]
 - [[PatchFoot]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 

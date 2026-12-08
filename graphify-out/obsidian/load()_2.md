@@ -38,7 +38,7 @@ fg::gpu::BrickEngine* load(const Case& c, bool table, fg::gpu::BrickEngine& form
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `calls` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
-- [[unique_ptr_16]] - `references` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
+- [[unique_ptr_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

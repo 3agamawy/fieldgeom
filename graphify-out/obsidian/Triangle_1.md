@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
+community: "Community 298"
 location: "L791"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_298
 ---
 
 # Triangle
@@ -27,10 +27,10 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:791](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Builder_1]] - `contains` [EXTRACTED]
-- [[array_10]] - `references` [EXTRACTED]
-- [[c_7]] - `defines` [EXTRACTED]
-- [[crossing_4]] - `defines` [EXTRACTED]
+- [[array_9]] - `references` [EXTRACTED]
+- [[c_4]] - `defines` [EXTRACTED]
+- [[crossing_3]] - `defines` [EXTRACTED]
 - [[suspect_1]] - `defines` [EXTRACTED]
-- [[uint32_t_68]] - `references` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_298

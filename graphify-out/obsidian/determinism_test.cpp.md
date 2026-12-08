@@ -261,7 +261,7 @@ Opening comment:
 ## Connections
 - [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - `references` [INFERRED]
 - [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
-- [[TEST()_16]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -282,6 +282,6 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
 - [[update_wanted()]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

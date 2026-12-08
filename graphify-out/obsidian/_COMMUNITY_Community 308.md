@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 308
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-create()_2]] - code - src/api/gpu_evaluator.h
-- [[dot-get()_1]] - code - src/api/gpu_evaluator.h
-- [[dot-get()_3]] - code - src/api/gpu_evaluator.h
-- [[Scene_20]] - code
-- [[shared_ptr_25]] - code
-- [[string_60]] - code
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
+- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
+- [[StoredReport]] - code - tests/report_test.cpp
+- [[TestWithParamstdstring]] - code
+- [[The inspection tool fg inspect file --json]] - concept - docs/specs/P1.md
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +30,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 3 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 142]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 304]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 239]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[dot-get()_3]] - degree 10, connects to 6 communities
-- [[dot-get()_1]] - degree 9, connects to 5 communities
-- [[dot-create()_2]] - degree 7, connects to 4 communities
-- [[shared_ptr_25]] - degree 5, connects to 2 communities
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - degree 6, connects to 3 communities
+- [[The inspection tool fg inspect file --json]] - degree 5, connects to 3 communities
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 3 communities
+- [[StoredReport]] - degree 5, connects to 2 communities
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - degree 5, connects to 2 communities

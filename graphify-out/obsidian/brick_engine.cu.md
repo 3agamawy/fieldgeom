@@ -941,13 +941,13 @@ Opening comment:
 - [[only()_1]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
 - [[pinned()_1]] - `contains` [EXTRACTED]
-- [[post()_1]] - `contains` [EXTRACTED]
+- [[post()]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
 - [[step()]] - `contains` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()_1]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

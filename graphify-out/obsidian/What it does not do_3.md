@@ -1,12 +1,12 @@
 ---
-source_file: "docs/reports/SIMULATE.md"
+source_file: "docs/reports/DESIGNS.md"
 type: "document"
-community: "Community 300"
-location: "L68"
+community: "Community 58"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_58
 ---
 
 # What it does not do
@@ -14,22 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[SIMULATE|docs/reports/SIMULATE.md]] › Small changes with a fixture, and simulations an AI can call
+> [!quote] [[DESIGNS|docs/reports/DESIGNS.md]] › Parts designed here: exact distances, on the GPU
 > **What it does not do**
 >
-> - **Only the given places are looked at**, not the way between them. Keep them closer together than
->   the clearance that matters.
-> - **A tool is made of balls.** The ball nose is exact and the shank is good to 0.1 mm, which is taken
->   off the clearance. The holder is taken up to 1.5 mm too large, so it can be reported as too close
->   when it is not, never the other way round. Flat end mills are not possible yet.
-> - **The stock is not simulated.** The tool is held against the finished part and the fixture.
-> - **The fixture has no versions in one call.** A changed fixture is prepared again.
-> - Not tried on several GPUs at once on a real machine.
+> - **The check is by samples, not a proof.** A finished table must be closed, and it is held against
+>   the formula on both sides of its faces. A mistake smaller than the samples could pass.
+> - **Surfaces that touch are the hard part.** Where the numbers cannot tell, the design is refused,
+>   or since 2026-12-08 only the places near a face that cannot be evaluated (`SIMULATE.md`).
+> - **No table for a design with an offset** (`rc_chassis`, `one_of_everything`).
+> - **No table for a design that holds a STEP solid**, such as soft jaws cut from a part
+>   (`OPEN_QUESTIONS.md`, B14).
+> - **Edges that are no line, circle or ellipse are fitted** to within 0.000001 mm, and the processor
+>   is slow near them.
+> - **The table is made again after every change**, but quicker since 2026-12-08: 91 ms in place of 262
+>   for `milled_part` (`SIMULATE.md`).
 
-Open in VS Code: [docs/reports/SIMULATE.md:68](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/SIMULATE.md:68)
+Open in VS Code: [docs/reports/DESIGNS.md:40](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/DESIGNS.md:40)
 <!-- context:end -->
 
 ## Connections
-- [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
+- [[Parts designed here exact distances, on the GPU]] - `contains` [EXTRACTED]
+- [[one_of_everything()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_300
+#graphify/document #graphify/EXTRACTED #community/Community_58

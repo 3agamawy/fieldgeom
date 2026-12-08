@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp) · 539 lines
+File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp) · 545 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
 - 2026-12-05 · `f6b0b014f` · compile: the graph becomes leaves and a tape
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (539 lines)
+> [!abstract]- Full source (545 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/compile/program.h"
@@ -35,6 +36,7 @@ Opening comment:
 > #include <algorithm>
 > #include <cmath>
 > #include <cstdio>
+> #include <limits>
 > #include <string>
 >
 > #include "fieldgeom/brep/face_set.h"
@@ -404,12 +406,13 @@ Opening comment:
 >       return {};
 >     }
 >     if (g_.value(n.args[0]) != 0.0 &&
->         (info.bound_only != 0 || info.unbounded != 0 || !info.closed)) {
+>         (info.bound_only != 0 || info.unbounded != 0 || !info.closed || info.crossing)) {
 >       error(n, "compile.face_set",
 >             describe(n) + ": it is stated to be exact, but " +
->                 (info.closed ? std::to_string(info.bound_only + info.unbounded) + " of its " +
->                                    std::to_string(info.faces) + " faces are not evaluated"
->                              : std::string("its solid is not closed")),
+>                 (!info.closed    ? std::string("its solid is not closed")
+>                  : info.crossing ? std::string("its surface passes through itself")
+>                                  : std::to_string(info.bound_only + info.unbounded) + " of its " +
+>                                        std::to_string(info.faces) + " faces are not evaluated"),
 >             "The shape cannot be built. State the solid as not exact.");
 >       return {};
 >     }
@@ -540,9 +543,13 @@ Opening comment:
 >       return out;
 >     }
 >     const brep::FaceSetSample s = program.face_sets[leaf.resource]->eval(own.mid());
->     if (s.lower_ok && s.upper_ok) {
->       out.value = (s.value + Interval(-reach, reach)) * place.stretch;
->       out.lower_ok = out.upper_ok = true;
+>     if (s.lower_ok || s.upper_ok) {
+>       // An answer may hold on one side only, where a surface passes through itself.
+>       const Interval near = (s.value + Interval(-reach, reach)) * place.stretch;
+>       constexpr double kInf = std::numeric_limits<double>::infinity();
+>       out.value = Interval(s.lower_ok ? near.lo() : -kInf, s.upper_ok ? near.hi() : kInf);
+>       out.lower_ok = s.lower_ok;
+>       out.upper_ok = s.upper_ok;
 >     }
 >     return out;
 >   }
@@ -580,14 +587,15 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compile()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
-- [[describe()_2]] - `contains` [EXTRACTED]
+- [[describe()_1]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
-- [[number()_4]] - `contains` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
+- [[number()_5]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_2]] - `contains` [EXTRACTED]

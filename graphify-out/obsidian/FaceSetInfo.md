@@ -24,10 +24,12 @@ struct FaceSetInfo {
   std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
   std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
   bool closed = false;           // every shell is closed, so inside and outside exist
-  bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
-  bool inside_out = false;       // the faces point into the material: read the other way round
-  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
-  Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+  // The surface was found to pass through itself, as that of a coil spring whose turns overlap. The
+  // solid is then read as one body: inside is where the surface goes around a point at least once.
+  bool crossing = false;
+  bool inside_out = false;  // the faces point into the material: read the other way round
+  double tolerance = 0.0;   // the largest gap measured in the solid, in mm
+  Box3 bounds;              // contains the whole surface. Infinite when a face has no box
   // The content hash of everything the answers depend on: the geometry of the solid, the
   // numbers of its faces and the tolerance. Not the names or where a file kept its entities.
   // A FaceSet node of a graph names its solid by this.
@@ -45,14 +47,14 @@ struct FaceSetInfo {
 - [[bounds_1]] - `defines` [EXTRACTED]
 - [[closed_2]] - `defines` [EXTRACTED]
 - [[crossing_2]] - `defines` [EXTRACTED]
-- [[exact_5]] - `defines` [EXTRACTED]
+- [[exact_4]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[faces_10]] - `defines` [EXTRACTED]
+- [[faces_11]] - `defines` [EXTRACTED]
 - [[freeform]] - `defines` [EXTRACTED]
 - [[id_12]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
 - [[tolerance_4]] - `defines` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_264

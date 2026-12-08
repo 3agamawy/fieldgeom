@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/patch.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp) · 924 lines
+File [src/brep/patch.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp) · 927 lines
 
 Recent commits:
 
+- 2026-12-08 · `f60007bb9` · Freeform faces: no side from a normal that is only rounding
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 
 Opening comment:
@@ -54,7 +55,7 @@ Opening comment:
 // about ten times what counting the operations gives.
 ```
 
-> [!abstract]- Full source (924 lines)
+> [!abstract]- Full source (927 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -871,7 +872,10 @@ Opening comment:
 >     Found here{0.0, in == Tri::Yes ? r + err_ : kInf, at.at, {}, u, v, 0};
 >     const Vec3 n = cross(at.u, at.v);
 >     const double len = norm(n);
->     if (len > 1e-12 * (dot(at.u, at.u) + dot(at.v, at.v)) && len > 0.0) {
+>     // Where the surface shrinks to a point, as on the axis of a dome, one of the two derivatives is
+>     // nothing but rounding, and so is the normal.
+>     const double noise = 4.0 * std::max(du, dv) * err_;
+>     if (len > 10.0 * noise * (norm(at.u) + norm(at.v))) {
 >       here.normal = n / len;
 >       const double up = dot(way, here.normal);
 >       here.side = r > 4.0 * err_ && std::fabs(up) > 0.9 * r ? (up > 0.0 ? 1 : -1) : 0;
@@ -989,7 +993,7 @@ Opening comment:
 - [[PatchFacenearest_untrimmed()]] - `contains` [EXTRACTED]
 - [[PatchFacenormal_near()]] - `contains` [EXTRACTED]
 - [[PatchSolver]] - `contains` [EXTRACTED]
-- [[Profile]] - `contains` [EXTRACTED]
+- [[Profile_1]] - `contains` [EXTRACTED]
 - [[Range_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[boundary_corners()]] - `contains` [EXTRACTED]

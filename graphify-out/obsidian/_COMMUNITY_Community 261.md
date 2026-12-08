@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_11]] - code
+- [[FaceSet_10]] - code
 - [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
 - [[SceneSolid]] - code - include/fieldgeom/api/scene.h
 - [[child_4]] - code - include/fieldgeom/api/scene.h
-- [[node_10]] - code - include/fieldgeom/api/scene.h
-- [[node_11]] - code - include/fieldgeom/api/scene.h
+- [[node_8]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
 - [[parent_1]] - code - include/fieldgeom/api/scene.h
 - [[part_12]] - code - include/fieldgeom/api/scene.h
-- [[set_5]] - code - include/fieldgeom/api/scene.h
-- [[solid_10]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_44]] - code
+- [[set_4]] - code - include/fieldgeom/api/scene.h
+- [[solid_8]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,4 +43,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[SceneSolid]] - degree 10, connects to 4 communities
 - [[SceneOccurrence]] - degree 7, connects to 3 communities
-- [[uint32_t_44]] - degree 3, connects to 1 community
+- [[uint32_t_43]] - degree 3, connects to 1 community

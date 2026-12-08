@@ -20,7 +20,7 @@ Where its members come from:
 - [[Place_2]] - code - apps/fg/simulate.cpp
 - [[Wrong]] - code - apps/fg/simulate.cpp
 - [[add_motion()]] - code - apps/fg/simulate.cpp
-- [[at_26]] - code - apps/fg/simulate.cpp
+- [[at_28]] - code - apps/fg/simulate.cpp
 - [[axis_5]] - code - apps/fg/simulate.cpp
 - [[count_16]] - code - include/fieldgeom/core/json_value.h
 - [[flag_1]] - code - include/fieldgeom/core/json_value.h
@@ -39,10 +39,10 @@ Where its members come from:
 - [[string_99]] - code
 - [[text_4]] - code - include/fieldgeom/core/json_value.h
 - [[text_of()_4]] - code - apps/fg/simulate.cpp
-- [[uint32_t_72]] - code
+- [[uint32_t_73]] - code
 - [[uint64_t_42]] - code
-- [[vector_108]] - code
-- [[vector_109]] - code
+- [[vector_110]] - code
+- [[vector_111]] - code
 - [[why_7]] - code - apps/fg/simulate.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -53,18 +53,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 26]]
+- 11 edges to [[_COMMUNITY_Community 40]]
 - 10 edges to [[_COMMUNITY_Community 18]]
 - 5 edges to [[_COMMUNITY_Community 96]]
 - 5 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 297]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 
 ## Top bridge nodes
 - [[JsonValue]] - degree 41, connects to 7 communities

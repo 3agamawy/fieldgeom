@@ -46,7 +46,7 @@ struct EvalOptions {
 - [[exact_tolerance_mm]] - `defines` [EXTRACTED]
 - [[gradient_3]] - `defines` [EXTRACTED]
 - [[probe()]] - `references` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 - [[within_mm]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

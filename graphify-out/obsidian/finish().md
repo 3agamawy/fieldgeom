@@ -73,7 +73,7 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[View_1]] - `references` [EXTRACTED]
 - [[at_least()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [EXTRACTED]
+- [[evaluate()_1]] - `calls` [EXTRACTED]
 - [[inside()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
@@ -82,7 +82,7 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_2]] - `calls` [EXTRACTED]
 

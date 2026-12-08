@@ -39,6 +39,6 @@ tags:
 - [[dot-ok()_1]] - `calls` [INFERRED]
 - [[dot-take()_3]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

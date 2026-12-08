@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 157"
-location: "L296"
+community: "Community 22"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_22
 ---
 
 # normal
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:296](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:296)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:19)
 
 ```cpp
-    Vec3 normal;
+  Vec3 normal;  // outward unit normal of the face there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Point_1]] - `defines` [EXTRACTED]
+- [[Foot_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_22

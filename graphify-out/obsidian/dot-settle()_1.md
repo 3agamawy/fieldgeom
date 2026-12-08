@@ -58,7 +58,10 @@ tags:
     Found here{0.0, in == Tri::Yes ? r + err_ : kInf, at.at, {}, u, v, 0};
     const Vec3 n = cross(at.u, at.v);
     const double len = norm(n);
-    if (len > 1e-12 * (dot(at.u, at.u) + dot(at.v, at.v)) && len > 0.0) {
+    // Where the surface shrinks to a point, as on the axis of a dome, one of the two derivatives is
+    // nothing but rounding, and so is the normal.
+    const double noise = 4.0 * std::max(du, dv) * err_;
+    if (len > 10.0 * noise * (norm(at.u) + norm(at.v))) {
       here.normal = n / len;
       const double up = dot(way, here.normal);
       here.side = r > 4.0 * err_ && std::fabs(up) > 0.9 * r ? (up > 0.0 ? 1 : -1) : 0;
@@ -99,11 +102,10 @@ tags:
 - [[dot-along()_2]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-gap()]] - `calls` [EXTRACTED]
-- [[dot-leaf()_3]] - `calls` [EXTRACTED]
+- [[dot-leaf()_4]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
 - [[Part_1]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSolver]] - `method` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

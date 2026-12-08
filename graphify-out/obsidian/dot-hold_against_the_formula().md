@@ -2,7 +2,7 @@
 source_file: "src/boundary/table.cpp"
 type: "code"
 community: "Community 20"
-location: "L928"
+location: "L931"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:928](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:928)
+in [[table.cpp]] · [src/boundary/table.cpp:931](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:931)
 
 ```cpp
   // A part of the shape that the table missed has faces of some piece, so every face of every
@@ -83,13 +83,12 @@ in [[table.cpp]] · [src/boundary/table.cpp:928](vscode://file/C:/Users/3agamawy
 - [[dot-join()_2]] - `calls` [EXTRACTED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-on_face()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [INFERRED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[FaceSet_9]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[value_6]] - `calls` [INFERRED]
+- [[value_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

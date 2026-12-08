@@ -32,7 +32,7 @@ struct Solids {
 - [[dot-solids()_1]] - `references` [EXTRACTED]
 - [[Formula_14]] - `references` [EXTRACTED]
 - [[Placed_10]] - `references` [EXTRACTED]
-- [[View_10]] - `references` [EXTRACTED]
+- [[View_9]] - `references` [EXTRACTED]
 - [[alone]] - `defines` [EXTRACTED]
 - [[ask()_3]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]

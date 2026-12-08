@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 158"
+community: "Community 162"
 location: "L732"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_162
 ---
 
 # brick_tables()
@@ -19,7 +19,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:732](vscode://file/C:/User
 ```cpp
 std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options) {
   const FaceSet::Data& d = set.data();
-  if (!d.info.closed || d.info.unbounded != 0 || d.exact.empty() || !d.info.bounds.is_finite()) {
+  // Where the surface passes through itself the nearest face does not tell the side.
+  if (!d.info.closed || d.info.crossing || d.info.unbounded != 0 || d.exact.empty() ||
+      !d.info.bounds.is_finite()) {
     return nullptr;
   }
   auto out = std::make_shared<brick::Tables>();
@@ -56,13 +58,13 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
 - [[dot-Filler()]] - `calls` [EXTRACTED]
 - [[dot-data()_1]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [INFERRED]
-- [[Tables_4]] - `references` [EXTRACTED]
+- [[FaceSet_6]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[Tables_3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [INFERRED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
+- [[run()]] - `calls` [INFERRED]
+- [[shared_ptr_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_162

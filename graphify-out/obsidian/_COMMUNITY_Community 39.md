@@ -15,16 +15,16 @@ Where its members come from:
 
 ## Members
 - [[Batch]] - code - include/fieldgeom/brep/brick_tree.h
-- [[cell_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cell_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[exact_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_26]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_28]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[keep]] - code - include/fieldgeom/brep/brick_tree.h
-- [[left_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[left_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_face]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_limit]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_lower]] - code - include/fieldgeom/brep/brick_tree.h
@@ -38,7 +38,7 @@ Where its members come from:
 - [[part_13]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
-- [[parts_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[parts_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[rim_1]] - code - include/fieldgeom/brep/brick_tree.h

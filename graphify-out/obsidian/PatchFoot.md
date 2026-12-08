@@ -37,17 +37,17 @@ struct PatchFoot {
 
 ## Connections
 - [[dot-answer()]] - `references` [EXTRACTED]
-- [[dot-run()_11]] - `references` [EXTRACTED]
+- [[dot-run()_12]] - `references` [EXTRACTED]
 - [[PatchFacenearest()]] - `references` [EXTRACTED]
 - [[PatchFacenearest_untrimmed()]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_18]] - `defines` [EXTRACTED]
-- [[hi_11]] - `defines` [EXTRACTED]
-- [[lo_12]] - `defines` [EXTRACTED]
-- [[normal_5]] - `defines` [EXTRACTED]
+- [[at_20]] - `defines` [EXTRACTED]
+- [[hi_10]] - `defines` [EXTRACTED]
+- [[lo_11]] - `defines` [EXTRACTED]
+- [[normal_4]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_7]] - `defines` [EXTRACTED]
-- [[u_4]] - `defines` [EXTRACTED]
-- [[v_8]] - `defines` [EXTRACTED]
+- [[side_9]] - `defines` [EXTRACTED]
+- [[u_3]] - `defines` [EXTRACTED]
+- [[v_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_262

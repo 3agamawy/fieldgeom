@@ -872,7 +872,7 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 - [[with_spline_surface()]] - `contains` [EXTRACTED]
 - [[within_ulp()]] - `contains` [EXTRACTED]
 

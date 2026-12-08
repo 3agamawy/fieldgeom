@@ -21,12 +21,12 @@ Where its members come from:
 - [[height]] - code - include/fieldgeom/query/query.h
 - [[nx]] - code - include/fieldgeom/query/query.h
 - [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_2]] - code - include/fieldgeom/query/query.h
+- [[plane_1]] - code - include/fieldgeom/query/query.h
 - [[probe()]] - code - src/query/query.cpp
 - [[slice()]] - code - src/query/query.cpp
 - [[slice_points()]] - code - src/query/query.cpp
 - [[span_2]] - code
-- [[uint32_t_4]] - code
+- [[uint32_t_7]] - code
 - [[vector_11]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 187]]

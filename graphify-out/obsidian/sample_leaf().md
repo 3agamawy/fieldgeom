@@ -102,7 +102,7 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[finite()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
-- [[is_primitive()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[is_primitive()]] - `calls` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

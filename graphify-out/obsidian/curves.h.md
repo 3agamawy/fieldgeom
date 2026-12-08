@@ -117,7 +117,7 @@ Opening comment:
 ## Connections
 - [[Carrier]] - `contains` [EXTRACTED]
 - [[Curve]] - `contains` [EXTRACTED]
-- [[Model_13]] - `imports` [EXTRACTED]
+- [[Model_15]] - `imports` [EXTRACTED]
 - [[Refused]] - `contains` [EXTRACTED]
 - [[Split]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -126,6 +126,6 @@ Opening comment:
 - [[string_103]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Community 279
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Patch]] - code - tests/prim_support.h
-- [[ball()]] - code - tests/prim_support.h
-- [[function_4]] - code
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[patches()]] - code - tests/prim_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[turned()_2]] - code - tests/prim_support.h
+- [[dot-apply()]] - code - include/fieldgeom/graph/history.h
+- [[dot-at()_4]] - code - include/fieldgeom/graph/history.h
+- [[dot-head()]] - code - include/fieldgeom/graph/history.h
+- [[dot-label()_1]] - code - include/fieldgeom/graph/history.h
+- [[dot-redo()]] - code - include/fieldgeom/graph/history.h
+- [[dot-size()_2]] - code - include/fieldgeom/graph/history.h
+- [[History]] - code - include/fieldgeom/graph/history.h
+- [[Shape_17]] - code
+- [[labels_]] - code - include/fieldgeom/graph/history.h
+- [[revisions_]] - code - include/fieldgeom/graph/history.h
+- [[size_t_32]] - code
+- [[string_59]] - code
+- [[string_view_20]] - code
+- [[vector_64]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +37,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 184]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 240]]
+- 4 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[Patch]] - degree 11, connects to 4 communities
-- [[patches()]] - degree 9, connects to 3 communities
-- [[rect()]] - degree 5, connects to 3 communities
-- [[ball()]] - degree 3, connects to 1 community
-- [[turned()_2]] - degree 3, connects to 1 community
+- [[History]] - degree 18, connects to 4 communities
+- [[dot-head()]] - degree 3, connects to 1 community

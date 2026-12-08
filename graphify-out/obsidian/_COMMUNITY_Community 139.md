@@ -19,12 +19,12 @@ Where its members come from:
 - [[array_3]] - code
 - [[frame_2]] - code - tests/reader_test.cpp
 - [[id_3]] - code - tests/reader_test.cpp
-- [[kind_8]] - code - tests/reader_test.cpp
+- [[kind_7]] - code - tests/reader_test.cpp
 - [[o_2]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
-- [[part_5]] - code - tests/reader_test.cpp
+- [[part_6]] - code - tests/reader_test.cpp
 - [[path_4]] - code - tests/reader_test.cpp
-- [[x_6]] - code - tests/reader_test.cpp
+- [[x_7]] - code - tests/reader_test.cpp
 - [[y_5]] - code - tests/reader_test.cpp
 - [[z_6]] - code - tests/reader_test.cpp
 

@@ -74,12 +74,11 @@ in [[table.cpp]] · [src/boundary/table.cpp:691](vscode://file/C:/Users/3agamawy
 - [[dot-from()]] - `calls` [EXTRACTED]
 - [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
 - [[dot-leaving()]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [INFERRED]
 - [[dot-to()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[uint32_t_33]] - `references` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

@@ -30,14 +30,14 @@ struct Cell {
 ## Connections
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[count_10]] - `defines` [EXTRACTED]
-- [[error_3]] - `defines` [EXTRACTED]
+- [[count_9]] - `defines` [EXTRACTED]
+- [[error_5]] - `defines` [EXTRACTED]
 - [[evaluate()_4]] - `references` [EXTRACTED]
 - [[first_8]] - `defines` [EXTRACTED]
-- [[side_8]] - `defines` [EXTRACTED]
-- [[uint32_t_67]] - `references` [EXTRACTED]
+- [[side_10]] - `defines` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 - [[x_16]] - `defines` [EXTRACTED]
-- [[y_12]] - `defines` [EXTRACTED]
-- [[z_15]] - `defines` [EXTRACTED]
+- [[y_11]] - `defines` [EXTRACTED]
+- [[z_14]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_277

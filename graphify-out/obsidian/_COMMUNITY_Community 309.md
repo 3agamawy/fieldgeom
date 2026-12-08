@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 309
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Crossing]] - code - include/fieldgeom/brep/bezier.h
-- [[at_22]] - code - include/fieldgeom/brep/bezier.h
-- [[certain]] - code - include/fieldgeom/brep/bezier.h
-- [[piece_3]] - code - include/fieldgeom/brep/bezier.h
-- [[uint32_t_49]] - code
+- [[Fingerprint]] - code - include/fieldgeom/brep/fingerprint.h
+- [[code_5]] - code - include/fieldgeom/brep/fingerprint.h
+- [[complete_4]] - code - include/fieldgeom/brep/fingerprint.h
+- [[equation]] - code - include/fieldgeom/brep/fingerprint.h
+- [[frame_7]] - code - include/fieldgeom/brep/fingerprint.h
+- [[missing_1]] - code - include/fieldgeom/brep/fingerprint.h
+- [[string_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 270]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Crossing]] - degree 6, connects to 2 communities
-- [[uint32_t_49]] - degree 2, connects to 1 community
+- [[Fingerprint]] - degree 10, connects to 4 communities

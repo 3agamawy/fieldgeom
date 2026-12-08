@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L97"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:97)
+in [[compile.cpp]] · [src/compile/compile.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:98)
 
 ```cpp
 // Fills in how distances and points carry over. False when the map is too far from a rotation

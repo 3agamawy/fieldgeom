@@ -27,13 +27,13 @@ Where its members come from:
 - [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
 - [[DistanceSignAndFaceAgreeWithTheReferences]] - code
 - [[EveryTestModelIsPreparedInFull]] - code
-- [[FaceSet_16]] - code
+- [[FaceSet_18]] - code
 - [[InTrimAgreesWithTheSlowTest]] - code
-- [[Model_23]] - code
+- [[Model_25]] - code
 - [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
 - [[SpecialPositionsKeepEveryPromise]] - code
 - [[Star]] - code - tests/face_set_test.cpp
-- [[TEST()_29]] - code - tests/face_set_test.cpp
+- [[TEST()_30]] - code - tests/face_set_test.cpp
 - [[TheContentIdNamesTheSolidAndNothingElse]] - code
 - [[TheFoldOfTheWedgeFallsBackToRays]] - code
 - [[TheHierarchyChangesNothing]] - code
@@ -45,7 +45,7 @@ Where its members come from:
 - [[kSides]] - code - tests/face_set_test.cpp
 - [[magnitude()]] - code - tests/face_set_test.cpp
 - [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[uint64_t_31]] - code
+- [[uint64_t_32]] - code
 - [[vector_97]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -56,21 +56,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 169]]
 - 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 169]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 154]]
 - 4 edges to [[_COMMUNITY_Community 179]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 289]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[TEST()_29]] - degree 40, connects to 10 communities
+- [[TEST()_30]] - degree 40, connects to 10 communities
 - [[expect_honest()]] - degree 11, connects to 5 communities
 - [[Star]] - degree 10, connects to 2 communities
 - [[magnitude()]] - degree 4, connects to 2 communities

@@ -22,6 +22,6 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:29](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Kind]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_295

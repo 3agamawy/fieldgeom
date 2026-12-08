@@ -18,7 +18,7 @@ Where its members come from:
 - [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
 - [[ask()_2]] - code - tools/race.py
 - [[collections]] - concept
-- [[main()_5]] - code - tools/samples_census.py
+- [[main()_6]] - code - tools/samples_census.py
 - [[middle()]] - code - tools/race.py
 - [[samples_census.py]] - code - tools/samples_census.py
 - [[subprocess]] - concept

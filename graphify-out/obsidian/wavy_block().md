@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L263"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:263)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:264)
 
 ```cpp
 // A block, 20 x 20 mm, from z = -6 up to a wavy B-spline surface. The control points are placed so
@@ -98,15 +98,15 @@ Model wavy_block(std::mt19937_64& rng, std::uint32_t degree, double wave, bool t
     c.kind = fg::brep::CurveKind::BSpline;
     c.spline = static_cast<std::uint32_t>(m.splines.size());
 ```
-*… 38 more lines: [tests/patch_test.cpp:261-378](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:261)*
+*… 38 more lines: [tests/patch_test.cpp:262-379](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:262)*
 <!-- context:end -->
 
 ## Connections
 - [[Model_6]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

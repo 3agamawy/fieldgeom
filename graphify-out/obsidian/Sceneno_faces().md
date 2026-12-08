@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 44"
-location: "L333"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Scene::no_faces` · in [[scene.cpp]] · [src/api/scene.cpp:333](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:333)
+`fg::api::Scene::no_faces` · in [[scene.cpp]] · [src/api/scene.cpp:334](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:334)
 
 ```cpp
 void Scene::no_faces(Diagnostics& out) const {

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 145"
-location: "L806"
+community: "Community 163"
+location: "L1032"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_163
 ---
 
 # evaluate()
@@ -14,24 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:806](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:806)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:1032](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:1032)
 
 ```cpp
-void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,
-              unsigned threads) {
-  const brick::Placed alone = brick::placed(bricks.view());
-  evaluate(std::span(&alone, 1), points, out, threads);
+template <Look kLook = kAll>
+FG_HOT Answer evaluate(const View& v, const Point& p) {
+  return finish<kLook>(v, p, run(v, p));
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer_2]] - `references` [EXTRACTED]
-- [[Bricks]] - `references` [EXTRACTED]
-- [[Placed_5]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
-- [[span_7]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[View_1]] - `references` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_163

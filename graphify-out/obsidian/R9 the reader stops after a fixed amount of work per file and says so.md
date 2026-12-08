@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 144"
 location: "L135"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_43
+  - community/Community_144
 ---
 
 # R9: the reader stops after a fixed amount of work per file and says so
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:135](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_43
+#graphify/rationale #graphify/INFERRED #community/Community_144

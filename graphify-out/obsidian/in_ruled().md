@@ -59,11 +59,11 @@ Tri in_ruled(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]

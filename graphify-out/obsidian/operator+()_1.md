@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/vec.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 154"
-location: "L17"
+community: "Community 11"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_11
 ---
 
 # operator+()
@@ -14,15 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:17](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:17)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:27)
 
 ```cpp
-constexpr Vec3 operator+(Vec3 a, Vec3 b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
+template <class R>
+FG_HD P<R> operator+(const P<R>& a, const P<R>& b) {
+  return {a.x + b.x, a.y + b.y, a.z + b.z};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
-- [[vec.h]] - `contains` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_11

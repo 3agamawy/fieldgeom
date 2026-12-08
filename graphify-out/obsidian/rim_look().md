@@ -71,7 +71,7 @@ FG_HOT void rim_look(const View& v, const Point& p, float e, Answer& a, V& to) {
 - [[moved()_1]] - `calls` [EXTRACTED]
 - [[near_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_2]] - `calls` [EXTRACTED]
 

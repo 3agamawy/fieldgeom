@@ -14,35 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.1 Interface
-> ```cpp
-> namespace fg::cache {
->
-> enum class CellClass : std::uint8_t { Inside, Outside, Boundary };
->
-> struct CellView {
->   Box3 box;
->   CellClass cls;
->   eval::Range range;              // of the full field over the cell
->   compile::ProgramRef pruned;     // the leaves, and inside face sets the faces, that matter here
->   std::uint32_t first_cut_move;   // Phase 2: smallest move index that may have removed material here
-> };
->
-> class SpatialIndex {
->  public:
->   virtual void build(const compile::Program&, const Box3& domain, const BuildPolicy&,
->                      JobContext&) = 0;                                   // reports progress, can be cancelled
->   virtual void insert(std::span<const std::uint32_t> new_leaves) = 0;    // incremental stock update
->   virtual CellView locate(const Vec3& p) const = 0;
->   virtual void visit(const Box3& region, CellVisitor&) const = 0;
->   virtual CacheStats stats() const = 0;                                  // cells, bytes, depth
->   virtual ~SpatialIndex() = default;
-> };
->
-> }  // namespace fg::cache
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
+> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
+>   a face set whose faces are all planar, so it uses the same leaf.
+> - **Never fail silently** is enforced by construction. An importer has no way to skip an entity
+>   without either producing data for it or adding a `Diagnostic`. The census counts every entity
+>   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
+>   investigation.
+> - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
+>   browser), drawings and others in Phase 4. A post-processor is not an exporter. It has its own
+>   interface (section 14).
 
-Open in VS Code: [docs/ARCHITECTURE.md:841](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:841)
+Open in VS Code: [docs/ARCHITECTURE.md:1313](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1313)
 <!-- context:end -->
 
 ## Connections

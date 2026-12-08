@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L571"
+location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:571)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:572](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:572)
 
 ```cpp
 struct Builder {
@@ -84,7 +84,7 @@ struct Builder {
         if (prepared.uses < 2) {
           prepared.face[prepared.uses] = index;
         }
-        ++prepared.uses;
+        prepared.uses = static_cast<std::uint8_t>(std::min(prepared.uses + 1, 255));
         if (edge_why[pe] != nullptr) {
           fails(std::string("an edge of it ") + edge_why[pe]);
         }
@@ -98,7 +98,7 @@ struct Builder {
     }
     return why;
 ```
-*… 288 more lines: [src/brep/face_set_build.cpp:571-938](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:571)*
+*… 320 more lines: [src/brep/face_set_build.cpp:572-971](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:572)*
 <!-- context:end -->
 
 ## Connections
@@ -107,17 +107,18 @@ struct Builder {
 - [[dot-edge()_4]] - `method` [EXTRACTED]
 - [[dot-freeform()]] - `method` [EXTRACTED]
 - [[dot-hierarchies()]] - `method` [EXTRACTED]
+- [[dot-inner_uses()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
 - [[dot-run()_4]] - `method` [EXTRACTED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

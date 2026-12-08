@@ -35,6 +35,5 @@ tags:
 - [[Control]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

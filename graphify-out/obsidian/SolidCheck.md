@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
 community: "Community 61"
-location: "L47"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:47)
+`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:53)
 
 ```cpp
 struct SolidCheck {
@@ -43,7 +43,7 @@ struct SolidCheck {
 - [[faces_by_kind_1]] - `defines` [EXTRACTED]
 - [[measured_tolerance_2]] - `defines` [EXTRACTED]
 - [[shells_3]] - `defines` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[uint32_t_62]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
 - [[vector_90]] - `references` [EXTRACTED]
 

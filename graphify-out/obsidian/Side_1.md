@@ -33,7 +33,7 @@ struct Side {
 - [[dot-side()]] - `references` [EXTRACTED]
 - [[Piece_1]] - `references` [EXTRACTED]
 - [[carrier_2]] - `defines` [EXTRACTED]
-- [[face_17]] - `defines` [EXTRACTED]
+- [[face_15]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
 - [[sign]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]

@@ -111,6 +111,6 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[local()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[turned()]] - `calls` [EXTRACTED]
+- [[turned()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

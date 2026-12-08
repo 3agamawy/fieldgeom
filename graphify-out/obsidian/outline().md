@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 214"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_214
 ---
 
 # outline()
@@ -30,7 +30,7 @@ FG_HOT float outline(const float* k, V q) {
 - [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
-- [[beside()]] - `calls` [EXTRACTED]
+- [[beside()_1]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
 - [[foot()_2]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
@@ -38,4 +38,4 @@ FG_HOT float outline(const float* k, V q) {
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_214

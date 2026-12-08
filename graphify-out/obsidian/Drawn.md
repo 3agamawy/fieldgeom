@@ -35,8 +35,8 @@ struct Drawn {
 - [[farthest_true_point()]] - `references` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[scene_22]] - `defines` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
+- [[shared_ptr_26]] - `references` [EXTRACTED]
 - [[surface_19]] - `defines` [EXTRACTED]
-- [[unique_ptr_15]] - `references` [EXTRACTED]
+- [[unique_ptr_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

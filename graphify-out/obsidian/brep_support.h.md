@@ -580,6 +580,7 @@ Opening comment:
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
+- [[shell_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
@@ -588,7 +589,7 @@ Opening comment:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 - [[with_unevaluated_splines()]] - `contains` [EXTRACTED]
 

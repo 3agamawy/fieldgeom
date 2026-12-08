@@ -27,7 +27,7 @@ Where its members come from:
 - [[misoriented]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
 - [[open_loops]] - code - tests/reader_test.cpp
-- [[v_4]] - code - tests/reader_test.cpp
+- [[v_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

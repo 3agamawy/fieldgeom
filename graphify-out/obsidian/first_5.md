@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 188"
-location: "L150"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:150](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:150)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:164)
 
 ```cpp
     std::uint32_t first = 0;

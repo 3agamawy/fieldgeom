@@ -32,7 +32,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:607](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
+- [[dot()_3]] - `calls` [INFERRED]
 - [[dr]] - `defines` [EXTRACTED]
 - [[dz_1]] - `defines` [EXTRACTED]
 - [[r_2]] - `defines` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L235"
+location: "L418"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:235](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:235)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:418](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:418)
 
 ```cpp
 Vec3 point_at(const Curve& c, double t) noexcept {

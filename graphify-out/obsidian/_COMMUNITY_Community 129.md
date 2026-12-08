@@ -27,13 +27,13 @@ Where its members come from:
 - [[cell_count]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_7]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[grid]] - code - include/fieldgeom/brep/brick_tree.h
 - [[grid_level]] - code - include/fieldgeom/brep/brick_tree.h
 - [[lay_out()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[nodes_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[nodes_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[open_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[places]] - code - include/fieldgeom/brep/brick_tree.h
@@ -44,7 +44,7 @@ Where its members come from:
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[word_count]] - code - include/fieldgeom/brep/brick_tree.h
 - [[words]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[y_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[z_4]] - code - include/fieldgeom/brep/brick_tree.h
 
@@ -57,7 +57,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 282]]
@@ -65,7 +65,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
 - [[build_all()]] - degree 8, connects to 5 communities

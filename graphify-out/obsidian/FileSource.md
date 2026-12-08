@@ -47,7 +47,7 @@ class FileSource final : public ByteSource {
 - [[dot-size()_3]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[FileSourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_28]] - `references` [EXTRACTED]
+- [[TEST()_29]] - `references` [EXTRACTED]
 - [[file_]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
 - [[string_100]] - `references` [EXTRACTED]

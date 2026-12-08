@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L661"
+location: "L684"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:661](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:661)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:684](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:684)
 
 ```cpp
   // Prepares a freeform face. Returns why it cannot be evaluated, or nothing. The box is set as
-  // soon as the surface is known.
-  std::string freeform(const Face& face, PFace& f) {
+  // soon as the surface is known. `inner` is what inner_uses says, use by use.
+  std::string freeform(const Face& face, const std::vector<char>& inner, PFace& f) {
     PatchSurface surface;
     if (const char* why = patches_of(m, face, surface)) {
       return std::string("its surface ") + why;
@@ -32,9 +32,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:661](vscode://file/C:/
     }
     f.boxed = f.box.is_finite();
     std::vector<BoundaryRun> runs;
+    std::size_t use = 0;
     for (const Loop& loop : face.loops) {
       for (const CoEdge& ce : loop.coedges) {
-        if (d.edges[edge_of[ce.edge]].seam) {
+        if (inner[use++] != 0) {
           continue;
         }
         const Edge& e = m.edges[ce.edge];
@@ -68,5 +69,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:661](vscode://file/C:/
 - [[point_on()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]
 - [[string_96]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

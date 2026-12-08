@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 412 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 418 lines
 
 Recent commits:
 
+- 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `0f976e243` · Docs: what a fixture that may change asks of the engine (B14)
 - 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
-- and 17 earlier
+- and 18 earlier
 
 ### Full text
 
@@ -147,8 +147,11 @@ meaning, and the engine still answers "certified".
   side. Before the check, the sides next to the overlap were wrong and called certain.
 - The set has 26 spring files. 12 torsion springs and 3 coil springs get every answer. These 10
   coil springs run through themselves. One coil spring is invalid for Open CASCADE too (A10).
-- Your choice: should every solid be searched this way? It costs a little loading time. And should a
-  solid like these springs count as one body, the union of what overlaps? That is more work.
+- **Answered the same day: such a solid counts as one body**, the union of what overlaps
+  (`DECISIONS.md`, G46). All ten now get an answer. 198,550 points judged against a fine mesh, 0
+  wrong. At 1 of 200,000 points the side is open: it lies on the surface within its error bound.
+- Still your choice: should every solid be searched this way, and not only those with freeform
+  faces? It costs a little loading time.
 
 **A8. What is not evaluated yet, besides B-splines.** Measured on 2026-12-06 on the 1,588 public
 files: what the reader reported, and the status of the field at 200 seeded points a file, in a box
@@ -174,7 +177,9 @@ files: what the reader reported, and the status of the field at 200 seeded point
   (64), B-spline edge curves and nothing else 14.0% (104). All files together: 81.8% certified,
   18.0% unknown, 0.2% bound-only.
 
-**A10. Solids that our reader refuses as not closed: your decision, found 2026-12-08.** In the
+**A10. Solids that our reader refuses as not closed. Found, answered and built on 2026-12-08: 61 of
+the 62 are read now** (`DECISIONS.md`, G44 and G45). 1,208,085 points judged against a fine mesh, 0
+wrong. The one that Open CASCADE calls invalid too stays refused. The record as found: In the
 BenchCAD edit set 62 files (4.2%) have a solid that breaks the rule for a closed solid as we read
 it: every edge joins two faces, and the two run along it in opposite directions. So no point gets a
 side. All were written by Open CASCADE.
@@ -194,7 +199,8 @@ Checked again the same day, after you asked whether the fault is the files' or o
 | One face runs round its outline the other way from all its neighbours. In 20 of 23 files it is a face on a torus: bent rods, turned parts, rounded edges | 22 | Not settled. Open CASCADE calls them valid. Whether it corrects them while reading could not be found out: its switches for that did not answer from Python. Torus faces as such are not the cause: 92 of them in 61 other files keep the rule | Take the direction from the neighbours, with a warning. A repair if the file is at fault, and the brief rules out healing |
 | The same, and loops not in order (a coil spring) | 1 | The file. Open CASCADE calls it invalid too | Keep refusing it |
 
-- Until you decide, they load, say what is wrong with them, and give no side.
+- The loops "not in order" were corners written twice: two vertices at the same place, 0 mm apart.
+- One of the 62, a rivet, led to a fault of ours under the top of a dome (`DECISIONS.md`, G48).
 - Besides these, one closed part (2 files, the same solid) has no answer: an edge on a hyperbola
   with a half-axis of 0.00003 mm that reaches out 86 mm, which the edge code refuses.
 

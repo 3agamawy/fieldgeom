@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L653"
+location: "L676"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:653](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:653)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:676](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:676)
 
 ```cpp
   void bound_only(const Face& face, const std::string& why) {

@@ -34,6 +34,6 @@ tags:
 - [[dot-give_back()]] - `calls` [EXTRACTED]
 - [[dot-take()_4]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

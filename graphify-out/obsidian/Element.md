@@ -42,8 +42,8 @@ struct Element {
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[flipped]] - `defines` [EXTRACTED]
 - [[place_4]] - `defines` [EXTRACTED]
-- [[side_3]] - `defines` [EXTRACTED]
-- [[uint32_t]] - `references` [EXTRACTED]
+- [[side_4]] - `defines` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 - [[v_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

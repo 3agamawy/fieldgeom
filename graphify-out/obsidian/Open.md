@@ -38,7 +38,7 @@ struct Open {
 - [[pose_2]] - `defines` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
-- [[unsure_1]] - `defines` [EXTRACTED]
+- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[unsure_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

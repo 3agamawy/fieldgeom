@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Array_12]] - code - include/fieldgeom/core/json_value.h
+- [[Array_10]] - code - include/fieldgeom/core/json_value.h
 - [[Bool]] - code - include/fieldgeom/core/json_value.h
 - [[Null]] - code - include/fieldgeom/core/json_value.h
 - [[Number]] - code - include/fieldgeom/core/json_value.h

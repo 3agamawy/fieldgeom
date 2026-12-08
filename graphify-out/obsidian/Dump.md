@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L945"
+location: "L979"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:945](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:945)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:979](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:979)
 
 ```cpp
 // The bytes the content id is the hash of: every number and flag an answer depends on, in the
@@ -98,7 +98,7 @@ class Dump {
   bool known(bool there) {
     flag(there);
 ```
-*… 114 more lines: [src/brep/face_set_build.cpp:940-1133](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:940)*
+*… 114 more lines: [src/brep/face_set_build.cpp:974-1167](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:974)*
 <!-- context:end -->
 
 ## Connections
@@ -110,7 +110,7 @@ class Dump {
 - [[dot-first()]] - `method` [EXTRACTED]
 - [[dot-flag()_2]] - `method` [EXTRACTED]
 - [[dot-flush()]] - `method` [EXTRACTED]
-- [[dot-frame()_2]] - `method` [EXTRACTED]
+- [[dot-frame()_1]] - `method` [EXTRACTED]
 - [[dot-known()]] - `method` [EXTRACTED]
 - [[dot-solid()_1]] - `method` [EXTRACTED]
 - [[dot-surface()_3]] - `method` [EXTRACTED]
@@ -118,17 +118,17 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
-- [[bytes__1]] - `defines` [EXTRACTED]
+- [[bytes_]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 - [[uint8_t_3]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 107"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_40
 ---
 
 # scene_support.h
@@ -381,14 +381,14 @@ Opening comment:
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[changes_sign_near()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[collect()]] - `contains` [EXTRACTED]
+- [[collect()_1]] - `contains` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[has_kind()]] - `contains` [EXTRACTED]
-- [[is_primitive()]] - `contains` [EXTRACTED]
+- [[is_primitive()_2]] - `contains` [EXTRACTED]
 - [[kernel_sizes()]] - `contains` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[nearest()]] - `contains` [EXTRACTED]
@@ -397,12 +397,12 @@ Opening comment:
 - [[plain_value()]] - `contains` [EXTRACTED]
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[random_frame()]] - `contains` [EXTRACTED]
+- [[random_frame()_2]] - `contains` [EXTRACTED]
 - [[random_part()]] - `contains` [EXTRACTED]
 - [[random_scene()]] - `contains` [EXTRACTED]
 - [[random_tree()]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_40

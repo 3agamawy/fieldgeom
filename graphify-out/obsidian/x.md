@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 11"
-location: "L24"
+community: "Community 108"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_108
 ---
 
 # x
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:24)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:104)
 
 ```cpp
-  R x, y, z;
+  Interval x;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[P]] - `defines` [EXTRACTED]
+- [[Root]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_108

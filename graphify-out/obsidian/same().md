@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 38"
-location: "L550"
+community: "Community 196"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_196
 ---
 
 # same()
@@ -14,39 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:550](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:550)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:450)
 
 ```cpp
-bool same(const Carrier& a, const Carrier& b, double& sign) {
-  sign = 1.0;
-  if (a.kind != b.kind || std::fabs(a.r - b.r) > kSame || std::fabs(a.big - b.big) > kSame) {
-    // A cone may be written from another height, with another radius there.
-    if (a.kind != b.kind || a.kind != SurfaceKind::Cone) return false;
+bool same(const Model& a, const Model& b) {
+  for (std::size_t f = 0; f < a.faces.size(); ++f) {
+    for (std::size_t l = 0; l < a.faces[f].loops.size(); ++l) {
+      const std::vector<CoEdge>& x = a.faces[f].loops[l].coedges;
+      const std::vector<CoEdge>& y = b.faces[f].loops[l].coedges;
+      for (std::size_t i = 0; i < x.size(); ++i) {
+        if (x[i].edge != y[i].edge || x[i].reversed != y[i].reversed) {
+          return false;
+        }
+      }
+    }
   }
-  const Vec3 l = to_local(a.f, b.f.origin);
-  switch (a.kind) {
-    case SurfaceKind::Plane:
-      sign = dot(a.f.z, b.f.z) < 0.0 ? -1.0 : 1.0;
-      return parallel(a.f.z, b.f.z) && std::fabs(l.z) < kSame;
-    case SurfaceKind::Cylinder:
-      return parallel(a.f.z, b.f.z) && ring(l) < kSame;
-    case SurfaceKind::Cone:
-      return parallel(a.f.z, b.f.z) && dot(a.f.z, b.f.z) > 0.0 && ring(l) < kSame &&
-             std::fabs(a.k - b.k) < kSame && std::fabs(a.r + a.k * l.z - b.r) < kSame;
-    case SurfaceKind::Sphere:
-      return norm(l) < kSame;
-    default:
-      return norm(l) < kSame && parallel(a.f.z, b.f.z);
-  }
+  return true;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Carrier]] - `references` [EXTRACTED]
-- [[curves.cpp]] - `contains` [EXTRACTED]
-- [[parallel()]] - `calls` [EXTRACTED]
-- [[ring()]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
+- [[Model_10]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_196

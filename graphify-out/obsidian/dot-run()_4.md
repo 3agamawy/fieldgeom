@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L771"
+location: "L795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:771](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:771)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:795](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:795)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -71,13 +71,14 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:771](vscode://file/C:/
       if (!loops_why[index].empty()) {
         why = loops_why[index];
       } else {
-        for (const TrimUse& use : uses[index]) {
-          if (!d.edges[use.edge].seam) {
-            f.trim.push_back(use);
+        const std::vector<char> inner = inner_uses(uses[index]);
+        for (std::size_t i = 0; i < inner.size(); ++i) {
+          if (inner[i] == 0) {
+            f.trim.push_back(uses[index][i]);
           }
         }
         if (!geom) {
-          why = freeform(face, f);
+          why = freeform(face, inner, f);
         } else if (f.g.kind == SurfaceKind::Sphere) {
           if (!f.trim.empty() && !prepare_sphere(d, f)) {
             why = "no point of its sphere could be placed inside or outside its boundary";
@@ -96,9 +97,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:771](vscode://file/C:/
         f.known.clear();
       }
       // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
-      if (Box3 box; f.free == nullptr && face_box(m, d, edge_of, face, geom, f.g, box)) {
 ```
-*… 87 more lines: [src/brep/face_set_build.cpp:771-937](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:771)*
+*… 97 more lines: [src/brep/face_set_build.cpp:795-971](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:795)*
 <!-- context:end -->
 
 ## Connections
@@ -108,16 +108,17 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:771](vscode://file/C:/
 - [[dot-freeform()]] - `calls` [EXTRACTED]
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
 - [[dot-in_trim()]] - `calls` [INFERRED]
-- [[dot-prepare()]] - `calls` [INFERRED]
+- [[dot-inner_uses()]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()_3]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
+- [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

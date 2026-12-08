@@ -19,11 +19,11 @@ tags:
 >
 > | Mark | Measured | Passed |
 > |---|---|---|
-> | No wrong answer against a slow brute-force check | 0 wrong in every check below, after one fix: see "Springs that run through themselves" | yes |
+> | No wrong answer against a slow brute-force check | 0 wrong in every check below, after two fixes: see "Springs that run through themselves" and "The top of a dome" | yes |
 > | Stated error at most 0.001 mm | at most 0.00035 mm on the 89 sound BenchCAD files with freeform faces, 20,000 points each | yes |
-> | Points where inside or outside cannot be told: from 10.5% to under 1% on the BenchCAD edit set | 5.0% (1,480,498 of 29,800,000) | **no** |
+> | Points where inside or outside cannot be told: from 10.5% to under 1% on the BenchCAD edit set | 5.0% at first. 0.20% (6,023 of 2,986,000) after the work under "Later the same day" | yes |
 >
-> **Why the third mark is not met.** I set it on a wrong reading: I had put all the open points down
+> **Why the third mark was not met at first.** I set it on a wrong reading: I had put all the open points down
 > to freeform faces. (The 10.5% was also counted against the points compared. Against all points it
 > is 9.5%.) By cause:
 >
@@ -36,7 +36,7 @@ tags:
 > | No freeform face, a few points each, not looked into | 35 | 499 | 499 |
 >
 > On the files this work is about, 6 of 1,780,000 points are left, each on the surface within its
-> error bound. The rest needs decisions, not more freeform work: `OPEN_QUESTIONS.md`, A7 and A10.
+> error bound. The rest needed decisions, not more freeform work: `OPEN_QUESTIONS.md`, A7 and A10.
 >
 
 Open in VS Code: [docs/reports/FREEFORM.md:7](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FREEFORM.md:7)

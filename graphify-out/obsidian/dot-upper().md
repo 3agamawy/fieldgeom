@@ -75,8 +75,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:76](vscode://file/C:/Users/3agamawy/
 - [[dot-ask()]] - `calls` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[span_18]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[norm()_3]] - `calls` [INFERRED]
+- [[span_15]] - `references` [EXTRACTED]
+- [[vector_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

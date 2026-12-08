@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 145"
+community: "Community 48"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_48
 ---
 
 # Bricks
@@ -44,38 +44,38 @@ struct Bricks {
 - [[BrickEnginecreate()]] - `references` [EXTRACTED]
 - [[Bricksbytes()]] - `method` [EXTRACTED]
 - [[Bricksview()]] - `method` [EXTRACTED]
-- [[Cell_3]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
-- [[Fine_4]] - `references` [EXTRACTED]
+- [[Cell_6]] - `references` [EXTRACTED]
+- [[FaceSet_16]] - `references` [EXTRACTED]
+- [[Fine_6]] - `references` [EXTRACTED]
 - [[Solid_1]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `references` [EXTRACTED]
 - [[Tables_1]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[bricks_of()]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_2]] - `defines` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[cells_5]] - `defines` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
 - [[dump()]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `references` [EXTRACTED]
-- [[fine_3]] - `defines` [EXTRACTED]
-- [[grid_1]] - `defines` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
+- [[fine_5]] - `defines` [EXTRACTED]
+- [[grid_2]] - `defines` [EXTRACTED]
 - [[make_runs()]] - `references` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
 - [[nodes_3]] - `defines` [EXTRACTED]
 - [[passes()]] - `references` [EXTRACTED]
 - [[points_of()_1]] - `references` [EXTRACTED]
 - [[report()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [INFERRED]
+- [[run()]] - `references` [INFERRED]
 - [[score()]] - `references` [EXTRACTED]
-- [[set_3]] - `defines` [EXTRACTED]
-- [[shape_9]] - `defines` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
-- [[slack_2]] - `defines` [EXTRACTED]
-- [[tables_3]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
-- [[words_1]] - `defines` [EXTRACTED]
+- [[set_8]] - `defines` [EXTRACTED]
+- [[shape_21]] - `defines` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[slack_6]] - `defines` [EXTRACTED]
+- [[tables_5]] - `defines` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_48

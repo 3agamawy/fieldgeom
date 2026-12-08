@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 158"
-location: "L105"
+community: "Community 162"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_162
 ---
 
 # .data()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::data` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:105)
+`fg::brep::FaceSet::data` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:110)
 
 ```cpp
   const Data& data() const { return *data_; }  // for the other files of src/brep
@@ -22,8 +22,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[brick_tables()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_162

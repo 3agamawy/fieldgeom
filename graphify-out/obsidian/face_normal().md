@@ -36,6 +36,7 @@ inline bool face_normal(const PFace& f, const IVec3& x, IVec3& normal) {
 - [[PatchFace]] - `references` [INFERRED]
 - [[edge_sign()]] - `calls` [INFERRED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
+- [[follow_ray()]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_17

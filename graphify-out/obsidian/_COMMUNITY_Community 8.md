@@ -46,7 +46,7 @@ Where its members come from:
 - [[Context_2]] - code - src/step/reader_impl.h
 - [[Failed_1]] - code - src/step/reader_impl.h
 - [[Ok_2]] - code - src/step/reader_impl.h
-- [[Part_15]] - code
+- [[Part_16]] - code
 - [[Placement_1]] - code - src/step/reader_impl.h
 - [[Reader]] - code - src/step/reader_impl.h
 - [[Readercurve()]] - code - src/step/reader_geometry.cpp
@@ -74,7 +74,7 @@ Where its members come from:
 - [[solids_read_]] - code - src/step/reader_impl.h
 - [[stamp_]] - code - src/step/reader_impl.h
 - [[stated_2]] - code - src/step/reader_impl.h
-- [[uint64_t_36]] - code
+- [[uint64_t_37]] - code
 - [[units_4]] - code - src/step/reader_impl.h
 - [[unordered_map_5]] - code
 - [[unordered_set]] - code
@@ -99,14 +99,14 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 168]]
 - 3 edges to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes

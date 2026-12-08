@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L34"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:34)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:36)
 
 ```cpp
-  bool inside_out = false;       // the faces point into the material: read the other way round
-  double tolerance = 0.0;        // the largest gap measured in the solid, in mm
-  Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
+  bool inside_out = false;  // the faces point into the material: read the other way round
+  double tolerance = 0.0;   // the largest gap measured in the solid, in mm
+  Box3 bounds;              // contains the whole surface. Infinite when a face has no box
 ```
 <!-- context:end -->
 

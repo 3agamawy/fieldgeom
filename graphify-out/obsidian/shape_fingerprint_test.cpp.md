@@ -365,8 +365,8 @@ Opening comment:
 
 ## Connections
 - [[Formula_1]] - `contains` [EXTRACTED]
-- [[Part_2]] - `contains` [EXTRACTED]
-- [[TEST()_15]] - `contains` [EXTRACTED]
+- [[Part_3]] - `contains` [EXTRACTED]
+- [[TEST()_14]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()]] - `contains` [EXTRACTED]
 - [[any_place()_1]] - `contains` [EXTRACTED]
@@ -387,6 +387,6 @@ Opening comment:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

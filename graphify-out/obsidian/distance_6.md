@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
 community: "Community 60"
-location: "L68"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:68)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:87)
 
 ```cpp
-  Interval distance;       // contains the distance from p to the stretch
+  Interval distance;  // contains the distance from p to the whole, untrimmed surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Nearest]] - `defines` [EXTRACTED]
+- [[Foot]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 56"
-location: "L107"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::box` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:107)
+`fg::brep::PatchFace::box` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:116)
 
 ```cpp
   // A box around the face.

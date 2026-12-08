@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Truth]] - code - tests/assembly_test.cpp
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()_1]] - code - tests/assembly_test.cpp
-- [[margin_1]] - code - tests/assembly_test.cpp
-- [[mt19937_64_7]] - code
-- [[nearest_5]] - code - tests/assembly_test.cpp
-- [[part_10]] - code - tests/assembly_test.cpp
-- [[path_7]] - code - tests/assembly_test.cpp
-- [[program_6]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_20]] - code
-- [[size_t_24]] - code
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[value_7]] - code - tests/assembly_test.cpp
-- [[vector_50]] - code
+- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
+- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - concept - docs/reports/P1.md
+- [[features_2]] - code - include/fieldgeom/api/scene.h
+- [[html_text()]] - code - apps/fg/cli.cpp
+- [[index_page()]] - code - apps/fg/cli.cpp
+- [[inspect()]] - code - apps/fg/cli.cpp
+- [[run()_2]] - code - apps/fg/cli.cpp
+- [[string_43]] - code
+- [[string_view_15]] - code
+- [[vector_48]] - code
+- [[version()]] - code - src/version.cpp
+- [[version.cpp]] - code - src/version.cpp
+- [[version_string()]] - code - src/version.cpp
+- [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,18 +40,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 186]]
+- 3 edges to [[_COMMUNITY_Community 251]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 308]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 218]]
 
 ## Top bridge nodes
-- [[RefPart]] - degree 13, connects to 4 communities
-- [[assembly_points()]] - degree 8, connects to 4 communities
-- [[reference()]] - degree 6, connects to 4 communities
-- [[truth()]] - degree 6, connects to 3 communities
-- [[box_of()_1]] - degree 5, connects to 2 communities
+- [[view()]] - degree 17, connects to 8 communities
+- [[inspect()]] - degree 11, connects to 4 communities
+- [[index_page()]] - degree 7, connects to 3 communities
+- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - degree 5, connects to 3 communities
+- [[run()_2]] - degree 8, connects to 2 communities

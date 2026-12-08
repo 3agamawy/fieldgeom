@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 225"
+community: "Community 251"
 location: "L39"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_251
 ---
 
 # T5: benchmarks use an in-house harness with JSON output
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:53](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_225
+#graphify/rationale #graphify/INFERRED #community/Community_251

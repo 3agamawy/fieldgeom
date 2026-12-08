@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 194"
-location: "L72"
+community: "Community 178"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_178
 ---
 
 # solids
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:72)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:48)
 
 ```cpp
-  std::string why;           // and why
-  int devices = 0;           // graphics cards that shared the work
-  std::size_t solids = 0;    // in `around`, and the part if it is held by its faces
+  std::size_t solids = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SimulationResult]] - `defines` [EXTRACTED]
+- [[Builder_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_178

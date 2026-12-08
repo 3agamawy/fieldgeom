@@ -37,6 +37,6 @@ struct Zero {
 - [[hi_15]] - `defines` [EXTRACTED]
 - [[isolate()]] - `references` [EXTRACTED]
 - [[lo_16]] - `defines` [EXTRACTED]
-- [[simple]] - `defines` [EXTRACTED]
+- [[simple_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

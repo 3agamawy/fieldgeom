@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 262"
-location: "L891"
+location: "L894"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::nearest` · in [[patch.cpp]] · [src/brep/patch.cpp:891](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:891)
+`fg::brep::PatchFace::nearest` · in [[patch.cpp]] · [src/brep/patch.cpp:894](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:894)
 
 ```cpp
 PatchFoot PatchFace::nearest(const Vec3& p, double limit) const {

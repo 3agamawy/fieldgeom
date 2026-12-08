@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 56"
-location: "L170"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:170](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:170)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:185](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:185)
 
 ```cpp
   std::vector<std::uint32_t> side_order_;

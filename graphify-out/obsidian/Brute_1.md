@@ -28,6 +28,6 @@ struct Brute {
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
 - [[distance_1]] - `defines` [EXTRACTED]
-- [[t_1]] - `defines` [EXTRACTED]
+- [[t_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_240

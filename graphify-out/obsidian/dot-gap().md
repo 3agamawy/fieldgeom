@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L851"
+location: "L854"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::gap` · in [[patch.cpp]] · [src/brep/patch.cpp:851](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:851)
+`fg::brep::PatchSolver::gap` · in [[patch.cpp]] · [src/brep/patch.cpp:854](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:854)
 
 ```cpp
   // What may stay open. It grows once a point has used up its share of cuts.

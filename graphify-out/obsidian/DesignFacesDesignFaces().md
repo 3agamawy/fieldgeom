@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 150"
-location: "L303"
+community: "Community 323"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_323
 ---
 
 # DesignFaces::DesignFaces()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::DesignFaces` · in [[scene.cpp]] · [src/api/scene.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:303)
+`fg::api::DesignFaces::DesignFaces` · in [[scene.cpp]] · [src/api/scene.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:304)
 
 ```cpp
 DesignFaces::DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads,
@@ -24,9 +24,9 @@ DesignFaces::DesignFaces(std::shared_ptr<const compile::Program> design, unsigne
 <!-- context:end -->
 
 ## Connections
-- [[Memory_3]] - `references` [EXTRACTED]
+- [[Memory_4]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_11]] - `references` [EXTRACTED]
+- [[shared_ptr_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_323

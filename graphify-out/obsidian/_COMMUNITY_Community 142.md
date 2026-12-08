@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 27
 ---
 
 # Community 142
 
-**Members:** 22 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,11 +18,13 @@ Where its members come from:
 - [[DesignBricks]] - code - src/api/gpu_evaluator.h
 - [[FormulaCard]] - code - src/api/gpu_evaluator.h
 - [[GpuKeeper]] - code - src/api/gpu_evaluator.h
-- [[Scene_7]] - code
+- [[Kept_1]] - code - src/api/gpu_evaluator.h
+- [[Scene_8]] - code
 - [[array_5]] - code
 - [[bricks_]] - code - src/api/gpu_evaluator.h
 - [[card_]] - code - src/api/gpu_evaluator.h
 - [[engine_4]] - code - src/api/gpu_evaluator.h
+- [[evaluator_2]] - code - src/api/gpu_evaluator.h
 - [[loaded_2]] - code - src/api/gpu_evaluator.h
 - [[mutex_1]] - code
 - [[mutex_8]] - code - src/api/gpu_evaluator.h
@@ -32,9 +34,12 @@ Where its members come from:
 - [[program__1]] - code - src/api/gpu_evaluator.h
 - [[scene_]] - code - src/api/gpu_evaluator.h
 - [[shared_ptr_7]] - code
+- [[string_12]] - code
 - [[threads__1]] - code - src/api/gpu_evaluator.h
+- [[tried]] - code - src/api/gpu_evaluator.h
 - [[tried_]] - code - src/api/gpu_evaluator.h
-- [[uint64_t_9]] - code
+- [[uint64_t_8]] - code
+- [[why_1]] - code - src/api/gpu_evaluator.h
 - [[why_]] - code - src/api/gpu_evaluator.h
 
 ## Live Query (requires Dataview plugin)
@@ -45,17 +50,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 304]]
+- 5 edges to [[_COMMUNITY_Community 124]]
 - 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 308]]
 - 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[DesignBricks]] - degree 17, connects to 6 communities
-- [[GpuKeeper]] - degree 13, connects to 4 communities
+- [[DesignBricks]] - degree 17, connects to 4 communities
 - [[FormulaCard]] - degree 12, connects to 4 communities
-- [[shared_ptr_7]] - degree 5, connects to 1 community
+- [[GpuKeeper]] - degree 13, connects to 3 communities
+- [[Kept_1]] - degree 7, connects to 1 community

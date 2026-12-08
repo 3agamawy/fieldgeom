@@ -24,7 +24,7 @@ tags:
 > index whose swept volume may reach material in the cell. The exact first-cut index at a point is a
 > query over the unpruned leaves near that point.
 
-Open in VS Code: [docs/ARCHITECTURE.md:900](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:900)
+Open in VS Code: [docs/ARCHITECTURE.md:919](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:919)
 
 Groups it belongs to:
 

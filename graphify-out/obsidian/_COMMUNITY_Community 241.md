@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 241
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_1]] - code - include/fieldgeom/brep/model.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
-- [[array_9]] - code
-- [[box_14]] - code - include/fieldgeom/brep/model.h
-- [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_9]] - code - include/fieldgeom/brep/model.h
-- [[frame_4]] - code - include/fieldgeom/brep/model.h
-- [[frame_5]] - code - include/fieldgeom/brep/model.h
-- [[kind_15]] - code - include/fieldgeom/brep/model.h
-- [[kind_16]] - code - include/fieldgeom/brep/model.h
-- [[params_2]] - code - include/fieldgeom/brep/model.h
-- [[params_3]] - code - include/fieldgeom/brep/model.h
-- [[source_9]] - code - include/fieldgeom/brep/model.h
-- [[source_10]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
-- [[spline_1]] - code - include/fieldgeom/brep/model.h
+- [[Engine_5]] - code
+- [[Loaded_1]] - code - tests/cli_test.cpp
+- [[Scene_17]] - code
+- [[data()_1]] - code - tests/cli_test.cpp
+- [[engine_6]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
+- [[load_path()]] - code - tests/cli_test.cpp
+- [[path_6]] - code
+- [[read_file()_2]] - code - tests/cli_test.cpp
+- [[scene_18]] - code - tests/cli_test.cpp
+- [[shape()_1]] - code - tests/cli_test.cpp
+- [[shared_ptr_17]] - code
+- [[string_45]] - code
+- [[unique_ptr_9]] - code
+- [[without_a_box()]] - code - tests/cli_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,17 +40,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 265]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 9 edges to [[_COMMUNITY_Community 225]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 297]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[Curve_1]] - degree 17, connects to 9 communities
-- [[Surface]] - degree 16, connects to 5 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[load()]] - degree 6, connects to 2 communities
+- [[load_path()]] - degree 6, connects to 2 communities
+- [[without_a_box()]] - degree 6, connects to 2 communities
+- [[data()_1]] - degree 5, connects to 2 communities

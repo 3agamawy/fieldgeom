@@ -24,7 +24,7 @@ Where its members come from:
 - [[most_cells]] - code - include/fieldgeom/brep/brick_tree.h
 - [[most_error_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[same_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[slack_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[slack_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tolerance_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[worth_1]] - code - include/fieldgeom/brep/brick_tree.h
 

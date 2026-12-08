@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/boundary/table.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp) · 1,019 lines
+File [src/boundary/table.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp) · 1,022 lines
 
 Recent commits:
 
+- 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 
@@ -37,7 +38,7 @@ Opening comment:
 //      every piece.
 ```
 
-> [!abstract]- Full source (1,019 lines)
+> [!abstract]- Full source (1,022 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -937,7 +938,10 @@ Opening comment:
 >     Diagnostics said;
 >     const brep::ModelCheck check = brep::check(*model, -1.0, said);
 >     const double gaps = check.solids.at(0).measured_tolerance;
->     if (!check.solids.at(0).shells.at(0).closed) throw Refused{"the faces do not close"};
+>     // What a file is allowed, a table of ours is not: no edge with four faces, no loop turned.
+>     const brep::ShellCheck& made = check.solids.at(0).shells.at(0);
+>     if (!made.closed || made.shared_edges != 0 || made.turned_loops != 0)
+>       throw Refused{"the faces do not close"};
 >     if (!(gaps <= 2.0 * kCorner))
 >       throw Refused{"the edges miss the faces by " + std::to_string(gaps)};
 >     out.solid = brep::FaceSet::build(*model, 0, gaps, said);
@@ -1075,12 +1079,12 @@ Opening comment:
 - [[add()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[build()]] - `contains` [EXTRACTED]
-- [[check_2]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
-- [[grown()_1]] - `contains` [EXTRACTED]
+- [[grown()]] - `contains` [EXTRACTED]
 - [[holds()]] - `contains` [EXTRACTED]
 - [[key_of()]] - `contains` [EXTRACTED]
 - [[map_9]] - `imports` [EXTRACTED]

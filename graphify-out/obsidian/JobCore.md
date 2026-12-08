@@ -96,7 +96,7 @@ struct Job::Core : JobContext {
 - [[dot-start()]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]
-- [[atomic_1]] - `references` [EXTRACTED]
+- [[atomic]] - `references` [EXTRACTED]
 - [[cancel]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[failure]] - `defines` [EXTRACTED]

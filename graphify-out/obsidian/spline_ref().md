@@ -56,7 +56,7 @@ Ref spline_ref(std::mt19937_64& rng, int degree, bool rational) {
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[curve()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_1]] - `references` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
 - [[random_spline()]] - `calls` [EXTRACTED]
 - [[sample()]] - `calls` [EXTRACTED]
 - [[spline_at()]] - `calls` [EXTRACTED]

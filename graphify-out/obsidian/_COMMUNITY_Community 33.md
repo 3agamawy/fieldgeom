@@ -25,12 +25,12 @@ Where its members come from:
 - [[Graphvalidate()]] - code - src/graph/graph.cpp
 - [[Graphwith_node()]] - code - src/graph/graph.cpp
 - [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_22]] - code
+- [[Kind_20]] - code
 - [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_13]] - code
+- [[Node_12]] - code
 - [[args_1]] - code - src/graph/graph.cpp
 - [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_3]] - code - src/graph/graph.cpp
+- [[describe()_2]] - code - src/graph/graph.cpp
 - [[error()]] - code - src/graph/graph.cpp
 - [[graph.cpp]] - code - src/graph/graph.cpp
 - [[info()]] - code - src/graph/graph.cpp
@@ -39,12 +39,12 @@ Where its members come from:
 - [[kind_name()]] - code - src/graph/graph.cpp
 - [[max_inputs]] - code - src/graph/graph.cpp
 - [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_24]] - code - src/graph/graph.cpp
-- [[span_23]] - code
-- [[string_61]] - code
-- [[string_view_21]] - code
+- [[name_26]] - code - src/graph/graph.cpp
+- [[span_21]] - code
+- [[string_64]] - code
+- [[string_view_23]] - code
 - [[supported]] - code - src/graph/graph.cpp
-- [[vector_71]] - code
+- [[vector_70]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,16 +54,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 79]]
+- 19 edges to [[_COMMUNITY_Community 35]]
+- 9 edges to [[_COMMUNITY_Community 79]]
 - 6 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 304]]
 - 3 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Community 58]]
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[graph.cpp]] - degree 27, connects to 8 communities

@@ -28,7 +28,7 @@ bool one_step_wide(const Interval& r, double rounded) {
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

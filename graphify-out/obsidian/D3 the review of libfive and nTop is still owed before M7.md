@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 47"
+community: "Community 145"
 location: "L211"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_145
 ---
 
 # D3: the review of libfive and nTop is still owed before M7
@@ -24,7 +24,7 @@ tags:
 > **D3. Review of libfive and nTop.** Still owed before any external claim of a differentiator on the
 > CAD side, at the latest before M7, as the brief says.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:410](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:410)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:416](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:416)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:410](vscode://file/C:/Users/3agamawy/fi
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 - [[libfive and nTop no certified distance bound and no persistent identity found (weak evidence)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_145

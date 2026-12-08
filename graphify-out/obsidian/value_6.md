@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 20"
-location: "L132"
+community: "Community 255"
+location: "L122"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_20
+  - graphify/EXTRACTED
+  - community/Community_255
 ---
 
 # value
@@ -14,20 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:132)
+in [[program.h]] · [include/fieldgeom/compile/program.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:122)
 
 ```cpp
-  double value = 0.0;
+  Interval value;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-faces()]] - `calls` [INFERRED]
-- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-in_piece()]] - `calls` [INFERRED]
-- [[dot-keep()_1]] - `calls` [INFERRED]
-- [[dot-on_face()]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
-- [[NewSize]] - `defines` [EXTRACTED]
+- [[LeafRange]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_255

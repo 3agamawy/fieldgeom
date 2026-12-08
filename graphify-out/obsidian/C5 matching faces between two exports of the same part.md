@@ -14,17 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › A. Affecting Phase 1 results now
-> - **Cause, traced:** the plane z = 0 meets each fitted curve exactly at two joints between its
->   pieces. Both pieces reported each crossing, one as certain and one not, and counted over the
->   whole edge that could not be settled. My first suspicion (a seam vertex) was wrong. The same
->   flaw gave bounds up to 5.3 mm on test models whose arcs are written as B-spline curves.
-> - **Why it matters:** an axis-aligned slice through a hole is the most natural one to look at, and
->   the goal is submicron.
-> - **Plan (the user's word, 2026-12-06):** first run the outside check (A5) and the BenchCAD score,
->   see what else turns up, and then decide the fixes together.
+> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
+> **C7. Reading GD&T from STEP files.** AP242 files can hold tolerances and datums, and the reader does
+> not take them today. When should it? Due when Q1 is planned at the latest. The rest of this question
+> was answered on 2026-12-07 (`DECISIONS.md`, U27 to U29).
+>
+> **C5. Matching faces between two exports of the same part.** When a customer revises a part and
+> exports again, entity ids change. Whether faces can be matched by names in the file depends on the
+> exporting system (question A2). I will report what your files contain after P6.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:184](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:184)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:389](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:389)
 <!-- context:end -->
 
 ## Connections

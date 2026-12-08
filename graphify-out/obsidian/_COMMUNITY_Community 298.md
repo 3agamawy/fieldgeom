@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 298
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Field_1]] - code - src/gpu/brick_engine.cu
-- [[kAloneSolid]] - code - src/gpu/brick_engine.cu
-- [[kDesigns]] - code - src/gpu/brick_engine.cu
-- [[kSolids]] - code - src/gpu/brick_engine.cu
-- [[kSolidsAndDesigns]] - code - src/gpu/brick_engine.cu
+- [[Crossing_1]] - code - src/mesh/surface.cpp
+- [[Triangle_1]] - code - src/mesh/surface.cpp
+- [[array_9]] - code
+- [[c_4]] - code - src/mesh/surface.cpp
+- [[cells_4]] - code - src/mesh/surface.cpp
+- [[crossing_3]] - code - src/mesh/surface.cpp
+- [[n_5]] - code - src/mesh/surface.cpp
+- [[p_6]] - code - src/mesh/surface.cpp
+- [[patch_6]] - code - src/mesh/surface.cpp
+- [[suspect_1]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,7 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Field_1]] - degree 5, connects to 1 community
+- [[Crossing_1]] - degree 10, connects to 4 communities
+- [[Triangle_1]] - degree 6, connects to 1 community

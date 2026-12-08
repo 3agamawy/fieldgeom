@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L161"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:161](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:161)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:162)
 
 ```cpp
 // The distance from p to the surface by brute force: the nearest of a grid of points, walked
@@ -62,8 +62,7 @@ double brute(const PatchSurface& s, const std::vector<Vec3>& grid, int n, const 
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

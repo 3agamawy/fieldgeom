@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Impl_3]] - `references` [EXTRACTED]
+- [[Impl_2]] - `references` [EXTRACTED]
 - [[Memory]] - `method` [EXTRACTED]
 - [[build()]] - `calls` [INFERRED]
 

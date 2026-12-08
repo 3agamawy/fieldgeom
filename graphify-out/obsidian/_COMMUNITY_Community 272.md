@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Engine_7]] - code
-- [[Scene_19]] - code
+- [[Scene_20]] - code
 - [[Surface_13]] - code
 - [[base64()]] - code - apps/fg/view_slices.cpp
 - [[evaluate_slices()]] - code - apps/fg/view_slices.cpp
@@ -23,9 +23,9 @@ Where its members come from:
 - [[put_f32()]] - code - apps/fg/view_slices.cpp
 - [[put_f32_up()]] - code - apps/fg/view_slices.cpp
 - [[put_f64()]] - code - apps/fg/view_slices.cpp
-- [[shared_ptr_24]] - code
-- [[string_53]] - code
-- [[vector_64]] - code
+- [[shared_ptr_20]] - code
+- [[string_56]] - code
+- [[vector_62]] - code
 - [[vector()_1]] - code - apps/fg/view_slices.cpp
 - [[view_slices_json()]] - code - apps/fg/view_slices.cpp
 
@@ -37,17 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 284]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 212]]
 - 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 212]]
-- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 274]]
 
 ## Top bridge nodes
 - [[view_slices_json()]] - degree 17, connects to 8 communities

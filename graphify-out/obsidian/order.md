@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 12"
-location: "L109"
+community: "Community 122"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_122
 ---
 
 # order
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:109)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:162)
 
 ```cpp
+  std::vector<std::uint32_t> boxes;     // the faces that are not, with a box
+  std::vector<Node> nodes;              // the hierarchy over `exact`. nodes[0] is the root
   std::vector<std::uint32_t> order;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_122

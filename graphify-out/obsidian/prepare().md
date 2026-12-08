@@ -47,7 +47,8 @@ bool prepare(const Surface& s, SurfaceGeom& out) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_14]] - `references` [EXTRACTED]
+- [[dot-run()_4]] - `calls` [INFERRED]
+- [[Surface_15]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TEST()_18]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]

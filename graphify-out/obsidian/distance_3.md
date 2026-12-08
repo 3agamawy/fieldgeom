@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 30"
-location: "L82"
+community: "Community 318"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_318
 ---
 
 # distance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:82)
+in [[elements.h]] · [src/mesh/elements.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:38)
 
 ```cpp
-  double distance = 0.0;
+  double distance = 0.0;  // to the element, or less
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Brute]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_318

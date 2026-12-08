@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L25"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:25)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:26)
 
 ```cpp
 // The stretch of its curve that an edge covers, from the vertex where the parameter is lowest.
@@ -80,10 +80,10 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
 - [[dot-edge()_4]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Edge_13]] - `references` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Edge_12]] - `references` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[is_exact()]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

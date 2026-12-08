@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 56"
-location: "L110"
+community: "Community 258"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_258
 ---
 
 # .leaves()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::leaves` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:110)
+`fg::brep::PatchFace::leaves` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:119)
 
 ```cpp
   std::size_t leaves() const { return leaves_.size(); }
@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[dot-size()_1]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
-- [[size_t_37]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_258

@@ -35,16 +35,16 @@ Where its members come from:
 - [[faces_16]] - code - include/fieldgeom/graph/feature.h
 - [[how]] - code - include/fieldgeom/graph/feature.h
 - [[id_17]] - code - include/fieldgeom/graph/feature.h
-- [[kind_28]] - code - include/fieldgeom/graph/feature.h
+- [[kind_27]] - code - include/fieldgeom/graph/feature.h
 - [[list_3]] - code - include/fieldgeom/graph/feature.h
 - [[missing_3]] - code - include/fieldgeom/graph/feature.h
-- [[name_33]] - code - include/fieldgeom/graph/feature.h
+- [[name_34]] - code - include/fieldgeom/graph/feature.h
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_37]] - code
+- [[uint64_t_38]] - code
 - [[v_11]] - code - include/fieldgeom/graph/feature.h
-- [[vector_101]] - code
+- [[vector_102]] - code
 - [[waiting_1]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -57,7 +57,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 45]]
 - 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Community 186]]
+- 6 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 58]]

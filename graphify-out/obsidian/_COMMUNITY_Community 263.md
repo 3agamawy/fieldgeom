@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 19
 ---
 
 # Community 263
 
-**Members:** 23 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,22 +21,18 @@ Where its members come from:
 - [[dot-size_of()_1]] - code - src/mesh/surface.cpp
 - [[dot-upper()]] - code - src/mesh/surface.cpp
 - [[dot-within()]] - code - src/mesh/surface.cpp
-- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
-- [[Exact_4]] - code - include/fieldgeom/eval/evaluator.h
 - [[Field]] - code - src/mesh/surface.cpp
 - [[Hash]] - code - src/mesh/surface.cpp
 - [[Memory_2]] - code - src/mesh/surface.cpp
-- [[None_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_13]] - code
-- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_12]] - code
 - [[certified_]] - code - src/mesh/surface.cpp
 - [[index]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
 - [[samples_4]] - code - src/mesh/surface.cpp
 - [[size_t_30]] - code
-- [[span_18]] - code
+- [[span_15]] - code
 - [[unordered_map_3]] - code
-- [[vector_61]] - code
+- [[vector_60]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,17 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 154]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 326]]
+- 1 edge to [[_COMMUNITY_Community 325]]
 
 ## Top bridge nodes
 - [[Field]] - degree 13, connects to 4 communities
 - [[Memory_2]] - degree 9, connects to 2 communities
-- [[Certify]] - degree 6, connects to 2 communities
+- [[dot-ask()]] - degree 8, connects to 2 communities
 - [[dot-upper()]] - degree 6, connects to 2 communities
 - [[dot-Field()]] - degree 3, connects to 2 communities

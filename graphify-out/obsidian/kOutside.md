@@ -24,6 +24,6 @@ enum Side : std::uint32_t { kOpen = 0, kOutside = 1, kInside = 2, kAllRedo = 3 }
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `case_of` [EXTRACTED]
+- [[Side_3]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_226

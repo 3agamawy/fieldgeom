@@ -2,7 +2,7 @@
 source_file: "tests/patch_test.cpp"
 type: "code"
 community: "Community 175"
-location: "L38"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:38)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:39)
 
 ```cpp
 double draw(std::mt19937_64& rng, double lo, double hi) {
@@ -26,7 +26,8 @@ double draw(std::mt19937_64& rng, double lo, double hi) {
 ## Connections
 - [[TEST()_6]] - `calls` [EXTRACTED]
 - [[TEST_P()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_4]] - `references` [EXTRACTED]
+- [[expect_body()]] - `calls` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[rewrite()]] - `calls` [EXTRACTED]
 - [[sheet()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 39"
-location: "L183"
+community: "Community 234"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_234
 ---
 
 # left
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:183)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:44)
 
 ```cpp
-  u32* left;
+  bool left = true;  // an arc turns left, around the solid, or right, around a hollow
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Side_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_234

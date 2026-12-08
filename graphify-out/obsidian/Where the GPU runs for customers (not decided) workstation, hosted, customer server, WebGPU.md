@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 133"
+community: "Community 242"
 location: "L1300"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_242
 ---
 
 # Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU
@@ -14,14 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.4 Where customer CAD files are stored and who can see them
-> For the other ways of running it, the answer depends on the option chosen in section 13.5, and the
-> table there states it for each. The design constraint is the same in all of them: storage sits
-> behind one interface (a local folder now, an object store later), every request carries who is
-> asking and for which customer, and those two facts are checked in one place.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
+> ```cpp
+> class Importer {
+>  public:
+>   virtual ImporterInfo info() const = 0;                       // name, file extensions, version
+>   virtual Probe probe(ByteSource&) const = 0;                  // cheap: is it mine, which schema, how big
+>   virtual ImportResult import(ByteSource&, const ImportOptions&, JobContext&) const = 0;
+>   virtual ~Importer() = default;
+> };
 >
+> struct Diagnostic {
+>   Severity severity;                 // info, warning, error
+>   std::string code;                  // stable, e.g. "step.unsupported_surface"
+>   brep::SourceRef where;             // entity id and type in the file
+>   std::string message;               // plain language
+>   std::string effect;                // what it does to results, e.g. "face treated as bound-only"
+> };
+>
+> struct ImportResult {
+>   std::vector<brep::Model> parts;
+>   AssemblyTree assembly;             // occurrences and transforms
+>   Units units;                       // as found in the file, converted to mm
+>   double stated_tolerance, measured_tolerance;
+>   std::vector<Diagnostic> diagnostics;
+>   EntityCensus census;               // how many of each entity type the file contains
+> };
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1410](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1410)
+Open in VS Code: [docs/ARCHITECTURE.md:1300](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1300)
 <!-- context:end -->
 
 ## Connections
@@ -34,4 +55,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1410](vscode://file/C:/Users/3agamawy/fie
 - [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - `references` [EXTRACTED]
 - [[Where the GPU runs for customers is not decided]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_242

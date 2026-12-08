@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1080"
+location: "L1114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1080](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1080)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1114](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1114)
 
 ```cpp
   void edge(std::uint32_t index) {
@@ -47,6 +47,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1080](vscode://file/C:
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

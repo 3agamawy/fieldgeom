@@ -15,17 +15,17 @@ Where its members come from:
 
 ## Members
 - [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()_1]] - code - tests/face_set_test.cpp
-- [[box_7]] - code - tests/face_set_test.cpp
+- [[at()]] - code - tests/face_set_test.cpp
+- [[box_6]] - code - tests/face_set_test.cpp
 - [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_3]] - code - tests/face_set_test.cpp
-- [[file_2]] - code - tests/face_set_test.cpp
+- [[diagnostics_2]] - code - tests/face_set_test.cpp
+- [[file_1]] - code - tests/face_set_test.cpp
 - [[model_7]] - code - tests/face_set_test.cpp
 - [[program_4]] - code - tests/face_set_test.cpp
 - [[result_3]] - code - tests/face_set_test.cpp
-- [[set_4]] - code - tests/face_set_test.cpp
-- [[shared_ptr_16]] - code
-- [[string_23]] - code
+- [[set_3]] - code - tests/face_set_test.cpp
+- [[shared_ptr_14]] - code
+- [[string_25]] - code
 - [[tolerance_2]] - code - tests/face_set_test.cpp
 - [[twin_1]] - code - tests/face_set_test.cpp
 
@@ -39,15 +39,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
 - [[Loaded]] - degree 24, connects to 9 communities
-- [[at()_1]] - degree 5, connects to 3 communities
+- [[at()]] - degree 5, connects to 3 communities

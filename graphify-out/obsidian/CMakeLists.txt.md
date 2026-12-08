@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 225"
+community: "Community 144"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_144
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 97 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 98 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
-- 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
-- and 20 earlier
+- and 21 earlier
 
-> [!abstract]- Full source (97 lines)
+> [!abstract]- Full source (98 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -68,6 +68,7 @@ Recent commits:
 >   src/brep/tessellate.cpp
 >   src/brep/kernel.cpp
 >   src/brep/patch.cpp
+>   src/brep/patch_ray.cpp
 >   src/brep/patch_trim.cpp
 >   src/brep/bezier.cpp
 >   src/brep/trim.cpp
@@ -140,4 +141,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_225
+#graphify/document #graphify/EXTRACTED #community/Community_144

@@ -26,6 +26,6 @@ bool parallel(const Vec3& a, const Vec3& b) { return norm(cross(a, b)) < kSame; 
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[meet()]] - `calls` [EXTRACTED]
 - [[outline()_1]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
+- [[same()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

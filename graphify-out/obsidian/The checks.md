@@ -2,7 +2,7 @@
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
 community: "Community 286"
-location: "L30"
+location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -44,7 +44,7 @@ tags:
 > times the gap measured in that file (`DECISIONS.md`, E11).
 >
 
-Open in VS Code: [docs/reports/FREEFORM.md:30](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FREEFORM.md:30)
+Open in VS Code: [docs/reports/FREEFORM.md:69](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FREEFORM.md:69)
 <!-- context:end -->
 
 ## Connections

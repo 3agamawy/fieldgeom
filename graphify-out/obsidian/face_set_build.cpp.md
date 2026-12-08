@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,317 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,350 lines
 
 Recent commits:
 
+- 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
+- 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
@@ -35,7 +37,7 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (1,317 lines)
+> [!abstract]- Full source (1,350 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -45,6 +47,7 @@ Opening comment:
 > #include <bit>
 > #include <cmath>
 > #include <cstdio>
+> #include <map>
 > #include <string>
 > #include <string_view>
 > #include <thread>
@@ -674,7 +677,7 @@ Opening comment:
 >         if (prepared.uses < 2) {
 >           prepared.face[prepared.uses] = index;
 >         }
->         ++prepared.uses;
+>         prepared.uses = static_cast<std::uint8_t>(std::min(prepared.uses + 1, 255));
 >         if (edge_why[pe] != nullptr) {
 >           fails(std::string("an edge of it ") + edge_why[pe]);
 >         }
@@ -689,6 +692,28 @@ Opening comment:
 >     return why;
 >   }
 >
+>   // Which uses of its edges lie inside a face and bound nothing: those of a seam, and where the
+>   // surface touches itself along an edge, the uses by this face that go there and back.
+>   std::vector<char> inner_uses(const std::vector<TrimUse>& uses) const {
+>     std::vector<char> out(uses.size(), 0);
+>     std::map<std::uint32_t, std::vector<std::size_t>> open;  // not yet met by one the other way
+>     for (std::size_t i = 0; i < uses.size(); ++i) {
+>       const PEdge& e = d.edges[uses[i].edge];
+>       out[i] = e.seam ? 1 : 0;
+>       if (e.uses <= 2) {
+>         continue;
+>       }
+>       std::vector<std::size_t>& same = open[uses[i].edge];
+>       if (!same.empty() && uses[same.back()].along != uses[i].along) {
+>         out[i] = out[same.back()] = 1;
+>         same.pop_back();
+>       } else {
+>         same.push_back(i);
+>       }
+>     }
+>     return out;
+>   }
+>
 >   void bound_only(const Face& face, const std::string& why) {
 >     diags.add(Severity::Warning, "face_set.bound_only", face.source, 0,
 >               "face " + ref(face.source) + " cannot be evaluated: " + why,
@@ -696,8 +721,8 @@ Opening comment:
 >   }
 >
 >   // Prepares a freeform face. Returns why it cannot be evaluated, or nothing. The box is set as
->   // soon as the surface is known.
->   std::string freeform(const Face& face, PFace& f) {
+>   // soon as the surface is known. `inner` is what inner_uses says, use by use.
+>   std::string freeform(const Face& face, const std::vector<char>& inner, PFace& f) {
 >     PatchSurface surface;
 >     if (const char* why = patches_of(m, face, surface)) {
 >       return std::string("its surface ") + why;
@@ -710,9 +735,10 @@ Opening comment:
 >     }
 >     f.boxed = f.box.is_finite();
 >     std::vector<BoundaryRun> runs;
+>     std::size_t use = 0;
 >     for (const Loop& loop : face.loops) {
 >       for (const CoEdge& ce : loop.coedges) {
->         if (d.edges[edge_of[ce.edge]].seam) {
+>         if (inner[use++] != 0) {
 >           continue;
 >         }
 >         const Edge& e = m.edges[ce.edge];
@@ -861,13 +887,14 @@ Opening comment:
 >       if (!loops_why[index].empty()) {
 >         why = loops_why[index];
 >       } else {
->         for (const TrimUse& use : uses[index]) {
->           if (!d.edges[use.edge].seam) {
->             f.trim.push_back(use);
+>         const std::vector<char> inner = inner_uses(uses[index]);
+>         for (std::size_t i = 0; i < inner.size(); ++i) {
+>           if (inner[i] == 0) {
+>             f.trim.push_back(uses[index][i]);
 >           }
 >         }
 >         if (!geom) {
->           why = freeform(face, f);
+>           why = freeform(face, inner, f);
 >         } else if (f.g.kind == SurfaceKind::Sphere) {
 >           if (!f.trim.empty() && !prepare_sphere(d, f)) {
 >             why = "no point of its sphere could be placed inside or outside its boundary";
@@ -959,6 +986,15 @@ Opening comment:
 >     std::vector<double> angle(m.vertices.size(), 0.0);
 >     for (const PFace& f : d.faces) {
 >       corners(f, m.faces[f.model_face], sum, angle);
+>     }
+>     // Where the surface touches itself a face may pass a vertex twice, and then the corners of its
+>     // loops are not the corners of the face.
+>     for (const PEdge& e : d.edges) {
+>       for (const std::uint32_t v : {e.v0, e.v1}) {
+>         if (e.uses > 2 && v != kNoIndex) {
+>           vertex_bad[v] = 1;
+>         }
+>       }
 >     }
 >     for (std::size_t v = 0; v < d.vertices.size(); ++v) {
 >       const double len = norm(sum[v]);
@@ -1338,16 +1374,15 @@ Opening comment:
 >     }
 >     Vec3 where;
 >     if (d.info.freeform != 0 && CrossingSearch(*set).found(where)) {
->       d.info.closed = false;
 >       d.info.crossing = true;
 >       char place[96];
 >       std::snprintf(place, sizeof place, "(%.6g, %.6g, %.6g)", where.x, where.y, where.z);
 >       const Solid& source = model.solids[solid];
 >       diagnostics.add(
->           Severity::Error, "face_set.crossing", source.source, 0,
+>           Severity::Warning, "face_set.crossing", source.source, 0,
 >           "the surface of solid " + ref(source.source) + " passes through itself, next to " + place,
->           "it has no clear inside: distances to its faces are given without a sign "
->           "and are not certified");
+>           "it is read as one body: what is inside any part of it is inside. Where parts overlap, "
+>           "a point is at least as deep as its distance says");
 >     }
 >   }
 >   return set;
@@ -1379,6 +1414,7 @@ Opening comment:
 - [[grow()_2]] - `contains` [EXTRACTED]
 - [[grown()_3]] - `contains` [EXTRACTED]
 - [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[map_9]] - `imports` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]

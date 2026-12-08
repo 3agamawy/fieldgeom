@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 56"
-location: "L97"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:97)
+`fg::brep::PatchFace` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:106)
 
 ```cpp
 class PatchFace {
@@ -38,6 +38,11 @@ class PatchFace {
   PatchFoot nearest(const Vec3& p, double limit) const;
   // The nearest point of the surface where it is next to the face, inside the face or not.
   PatchFoot nearest_untrimmed(const Vec3& p) const;
+  // Every place where the ray p + t way, t > 0, passes through the surface next to the face. False:
+  // not certain, because the ray touches the surface, starts on it, or comes within `margin` of a
+  // side of one of the leaves. `way` has length 1.
+  bool crossings(const Vec3& p, const Vec3& way, double margin,
+                 std::vector<PatchCrossing>& out) const;
   // Is the surface's point at (u, v) inside the face? Maybe: too close to the boundary to tell.
   Tri inside(double u, double v) const;
   // The surface's normal next to a point of the face or of its boundary, with everything it may
@@ -73,6 +78,7 @@ class PatchFace {
     std::uint32_t first = 0;
     std::uint32_t count = 0;
   };
+  friend class PatchRay;
   friend class PatchSolver;
   friend class PatchTracer;
 
@@ -91,26 +97,25 @@ class PatchFace {
   std::vector<Side> sides_;
   std::vector<Node2> side_nodes_;
   std::vector<std::uint32_t> side_order_;
-  Box3 box_;
-  double reach_ = 0.0;
-  std::uint8_t ends_ = 0;  // where the surface ends, and does not close on itself or run together
-                           // in a point: at the first and last u and v, as bits 0 to 3
-};
 ```
+*… 5 more lines: [include/fieldgeom/brep/patch.h:106-190](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:106)*
 <!-- context:end -->
 
 ## Connections
+- [[dot-PatchRay()]] - `references` [EXTRACTED]
 - [[dot-PatchSolver()]] - `references` [EXTRACTED]
 - [[dot-PatchTracer()]] - `references` [EXTRACTED]
 - [[dot-box()_3]] - `method` [EXTRACTED]
 - [[dot-boxes()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-crossings()]] - `method` [EXTRACTED]
 - [[dot-cut_into_leaves()]] - `method` [EXTRACTED]
 - [[dot-finish()_1]] - `method` [EXTRACTED]
 - [[dot-follow()_1]] - `references` [INFERRED]
 - [[dot-grow()]] - `method` [EXTRACTED]
 - [[dot-grow_sides()]] - `method` [EXTRACTED]
 - [[dot-inside()]] - `method` [EXTRACTED]
+- [[dot-leaf()_4]] - `references` [INFERRED]
 - [[dot-leaf()_3]] - `references` [INFERRED]
 - [[dot-leaves()]] - `method` [EXTRACTED]
 - [[dot-meets()]] - `method` [EXTRACTED]
@@ -131,6 +136,7 @@ class PatchFace {
 - [[PFace]] - `references` [EXTRACTED]
 - [[PatchFaceboxes()]] - `method` [EXTRACTED]
 - [[PatchFacebuild()]] - `method` [EXTRACTED]
+- [[PatchFacecrossings()]] - `method` [EXTRACTED]
 - [[PatchFacecut_into_leaves()]] - `method` [EXTRACTED]
 - [[PatchFacefinish()]] - `method` [EXTRACTED]
 - [[PatchFacegrow()]] - `method` [EXTRACTED]
@@ -141,6 +147,7 @@ class PatchFace {
 - [[PatchFacenearest()]] - `method` [EXTRACTED]
 - [[PatchFacenearest_untrimmed()]] - `method` [EXTRACTED]
 - [[PatchFacenormal_near()]] - `method` [EXTRACTED]
+- [[PatchRay]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[PatchTracer]] - `references` [EXTRACTED]
@@ -148,6 +155,7 @@ class PatchFace {
 - [[check()]] - `references` [INFERRED]
 - [[ends_]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [INFERRED]
+- [[follow_ray()]] - `references` [INFERRED]
 - [[hit_face()]] - `references` [INFERRED]
 - [[nodes_]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
@@ -158,7 +166,7 @@ class PatchFace {
 - [[side_order_]] - `defines` [EXTRACTED]
 - [[sides_]] - `defines` [EXTRACTED]
 - [[uint32_t_31]] - `references` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[uint8_t_6]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

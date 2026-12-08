@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 155"
-location: "L92"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BoundaryRun` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:92)
+`fg::brep::BoundaryRun` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:101)
 
 ```cpp
 // One edge of a face's boundary, run the way its loop runs it.
@@ -27,10 +27,10 @@ struct BoundaryRun {
 
 ## Connections
 - [[dot-follow()_1]] - `references` [EXTRACTED]
-- [[dot-run()_12]] - `references` [EXTRACTED]
+- [[dot-run()_13]] - `references` [EXTRACTED]
 - [[dot-walk()_2]] - `references` [EXTRACTED]
 - [[PatchFacebuild()]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
+- [[at_7]] - `defines` [EXTRACTED]
 - [[function_1]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[steps]] - `defines` [EXTRACTED]

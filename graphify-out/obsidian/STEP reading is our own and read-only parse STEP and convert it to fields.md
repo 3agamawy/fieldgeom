@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 293"
+community: "Community 3"
 location: "L19"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_293
+  - community/Community_3
 ---
 
 # STEP reading is our own and read-only: parse STEP and convert it to fields
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:19](vscode://file/C:/Users/3agamawy/fiel
 - [[STEP, DWG, PDF and STL import were out of scope]] - `conceptually_related_to` [INFERRED]
 - [[fieldgeom column STEP read-only and STL, faces become field leaves, an analytic field graph, batch f(p) with distance, face id and bound, Booleans are min and max, a GPU brick cache with a ce_f3cefd06]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_293
+#graphify/rationale #graphify/INFERRED #community/Community_3

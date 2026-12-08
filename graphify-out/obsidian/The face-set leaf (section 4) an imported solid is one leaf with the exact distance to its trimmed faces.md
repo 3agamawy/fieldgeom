@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 293"
 location: "L236"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces
@@ -78,7 +78,7 @@ tags:
 >
 > The foot points of the five analytic surfaces have closed forms:
 >
-> *… 347 more lines in the source.*
+> *… 366 more lines in the source.*
 
 Open in VS Code: [docs/ARCHITECTURE.md:237](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:237)
 
@@ -108,4 +108,4 @@ Groups it belongs to:
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

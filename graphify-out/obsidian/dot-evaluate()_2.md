@@ -68,8 +68,8 @@ tags:
 - [[Engine]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 - [[string_8]] - `references` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

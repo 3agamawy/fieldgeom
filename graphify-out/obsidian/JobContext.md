@@ -59,7 +59,7 @@ class JobContext {
 - [[RecordingJob]] - `inherits` [EXTRACTED]
 - [[Share]] - `inherits` [EXTRACTED]
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
-- [[TEST()_28]] - `references` [EXTRACTED]
+- [[TEST()_29]] - `references` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
 - [[job.h]] - `contains` [EXTRACTED]

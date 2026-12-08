@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 277"
-location: "L86"
+community: "Community 258"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_258
 ---
 
 # error
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:86)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:54)
 
 ```cpp
-  float error;  // no feature's distance is off by more than this
+  // Every point of the surface is within this of the exact one.
+  double error = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_258

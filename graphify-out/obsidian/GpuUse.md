@@ -45,12 +45,12 @@ struct GpuUse {
 - [[device]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
-- [[left]] - `defines` [EXTRACTED]
-- [[points_8]] - `defines` [EXTRACTED]
+- [[left_1]] - `defines` [EXTRACTED]
+- [[points_7]] - `defines` [EXTRACTED]
 - [[preparing]] - `defines` [EXTRACTED]
-- [[string_88]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
 - [[used]] - `defines` [EXTRACTED]
-- [[why_2]] - `defines` [EXTRACTED]
+- [[why_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_180

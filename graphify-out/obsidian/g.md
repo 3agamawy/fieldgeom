@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 12"
-location: "L91"
+community: "Community 155"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_155
 ---
 
 # g
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:91)
+in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:120](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:120)
 
 ```cpp
-  bool exact = false;  // evaluated. Otherwise only the box counts
-  bool boxed = false;  // `box` contains the whole face
-  SurfaceGeom g;
+    double e = 0.0, f = 0.0, g = 0.0;  // how long steps in u and v are on the surface here
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[Sample_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_155

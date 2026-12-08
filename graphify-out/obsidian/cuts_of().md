@@ -33,7 +33,7 @@ std::vector<double> cuts_of(const std::vector<double>& knots, std::size_t count,
 - [[from_spline()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

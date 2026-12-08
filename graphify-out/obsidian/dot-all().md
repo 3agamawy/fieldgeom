@@ -23,6 +23,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:630](vscode://file/C:/User
 
 ## Connections
 - [[Array_1]] - `method` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

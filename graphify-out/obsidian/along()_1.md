@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 86"
-location: "L392"
+community: "Community 234"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_234
 ---
 
 # along()
@@ -14,22 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:392](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:392)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:55)
 
 ```cpp
-// The unit vector along g. Zero when g is.
-FG_HD V3 along(V3 g) {
-  const float length = norm(g);
-  return length > 0.0F ? (1.0F / length) * g : V3{0.0F, 0.0F, 0.0F};
-}
+Vec3 along(Vec3 v) { return v / norm(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[V3]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_4]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[arc_frame()]] - `calls` [EXTRACTED]
+- [[draw_out()]] - `calls` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_234

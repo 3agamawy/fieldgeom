@@ -592,7 +592,7 @@ Opening comment:
 - [[full_score()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[is_open()]] - `contains` [EXTRACTED]
-- [[least()_2]] - `contains` [EXTRACTED]
+- [[least()_1]] - `contains` [EXTRACTED]
 - [[look_closer()]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
@@ -606,6 +606,6 @@ Opening comment:
 - [[span_30]] - `imports` [EXTRACTED]
 - [[string_103]] - `imports` [EXTRACTED]
 - [[turn_of()]] - `contains` [EXTRACTED]
-- [[vector_110]] - `imports` [EXTRACTED]
+- [[vector_112]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

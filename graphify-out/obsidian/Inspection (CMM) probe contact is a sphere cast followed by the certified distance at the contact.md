@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 5"
+community: "Community 193"
 location: "L1421"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_193
 ---
 
 # Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact
@@ -14,12 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.5 Where the GPU runs for customers (not decided)
-> | Option | What the customer needs | Where their CAD files are | Cost, in outline | Main drawback |
-> |---|---|---|---|---|
-> | D. In the browser itself, using the browser's GPU interface (WebGPU) | a recent browser | they never leave the machine | no running cost and no installer | a second GPU backend to build and verify. That interface offers single precision only and no control of rounding, so certified bounds need wider margins. Memory limits are tighter |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> **Drawing generation.** A view is a projection of the model: visible edges are where the patch id
+> changes or where the surface turns away from the viewer, both of which the field and the mesh with
+> identity give. A section is the field restricted to a plane, which is a 2D field of the same kind
+> as a sketch profile. A dimension is attached to faces and edges by `PatchId`, so it follows the
+> model through edits. Output formats (DXF, PDF) are exporters. Nothing in the kernel is specific to
+> drawings.
+>
+> **Inspection (CMM).** Probe contact is a sphere cast followed by the certified distance at the
+> contact. A deviation report is the certified distance from measured points to the design, grouped
+> by face through `PatchId`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1421](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1421)
+Open in VS Code: [docs/ARCHITECTURE.md:1556](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1556)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1421](vscode://file/C:/Users/3agamawy/fie
 - [[Q5 CMM inspection]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_5
+#graphify/concept #graphify/INFERRED #community/Community_193

@@ -78,7 +78,7 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[boxes_]] - `defines` [EXTRACTED]
 - [[design_]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[faces__2]] - `defines` [EXTRACTED]
+- [[faces__3]] - `defines` [EXTRACTED]
 - [[formula__1]] - `defines` [EXTRACTED]
 - [[mutex_3]] - `references` [EXTRACTED]
 - [[mutex__4]] - `defines` [EXTRACTED]

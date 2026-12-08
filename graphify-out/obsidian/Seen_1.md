@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 243"
+community: "Diagnostic Severity"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Diagnostic_Severity
 ---
 
 # Seen
@@ -30,10 +30,10 @@ struct Seen {
 - [[dot-TestImporter()]] - `references` [EXTRACTED]
 - [[TestImporter]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[atomic]] - `references` [EXTRACTED]
-- [[cancelled_2]] - `defines` [EXTRACTED]
+- [[atomic_1]] - `references` [EXTRACTED]
+- [[cancelled_3]] - `defines` [EXTRACTED]
 - [[finished]] - `defines` [EXTRACTED]
 - [[promise]] - `references` [EXTRACTED]
 - [[started]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

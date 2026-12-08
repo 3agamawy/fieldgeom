@@ -84,7 +84,7 @@ FG_HD FootT<R> foot(const FaceT<R>& f, const P<R>& p) {
 - [[away()]] - `calls` [EXTRACTED]
 - [[axial()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dot()]] - `calls` [EXTRACTED]
+- [[dot()_1]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[length()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 29"
+community: "Community 20"
 location: "L580"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_29
+  - community/Community_20
 ---
 
 # .merge()
@@ -67,4 +67,4 @@ in [[table.cpp]] · [src/boundary/table.cpp:580](vscode://file/C:/Users/3agamawy
 - [[score()_1]] - `calls` [INFERRED]
 - [[settle()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_29
+#graphify/code #graphify/INFERRED #community/Community_20

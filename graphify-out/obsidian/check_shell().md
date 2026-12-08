@@ -95,10 +95,10 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
       diags.add(Severity::Error, "brep.boundary_edge", src, 0,
                 "edge " + ref(src) + " is used by one face only",
                 "the shell has a hole along this edge");
-    } else if (n > 2) {
-      ++out.nonmanifold_edges;
+    } else if (n > 2 && 2 * f == n) {
+      ++out.shared_edges;
 ```
-*… 61 more lines: [src/brep/check.cpp:49-189](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:49)*
+*… 70 more lines: [src/brep/check.cpp:49-198](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:49)*
 <!-- context:end -->
 
 ## Connections

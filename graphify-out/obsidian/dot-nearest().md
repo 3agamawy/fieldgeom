@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 56"
-location: "L115"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::nearest` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:115](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:115)
+`fg::brep::PatchFace::nearest` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:124)
 
 ```cpp
   // `limit`: a distance to the face that is known already, say from its edges.

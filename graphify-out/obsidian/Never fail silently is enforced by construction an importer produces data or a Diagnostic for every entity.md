@@ -20,7 +20,7 @@ tags:
 >   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
 >   investigation.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1289](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1289)
+Open in VS Code: [docs/ARCHITECTURE.md:1308](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1308)
 <!-- context:end -->
 
 ## Connections

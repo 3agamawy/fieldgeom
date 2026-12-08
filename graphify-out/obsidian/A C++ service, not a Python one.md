@@ -16,25 +16,17 @@ tags:
 
 **Why:** One executable that also serves the UI, with no Python runtime to install at a customer
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
-> 8. **An imported solid is one leaf, a "face set".** Its value is the exact distance to the nearest
->    point of its faces, found directly on the trimmed analytic surfaces. It is not converted to a
->    Boolean expression and not tessellated (section 4).
-> 9. **The sign comes from the nearest face, edge or vertex**, using the topology that STEP states
->    explicitly. A second, independent method checks it in the tests and takes over at the few
->    features where the first cannot decide (section 4.4).
-> 10. **The tolerance of the file is measured on import and is part of every error bound**
->     (section 4.5).
-> 11. **A face the engine cannot evaluate exactly yet is kept as a "bound-only" face. Nothing is
->     dropped.** Results that could depend on such a face say so (section 4.6).
-> 12. **One engine facade with three faces (C++, Python, HTTP service).** Every change to a project
->     is a command, and undo is a walk back through immutable revisions (section 12).
-> 13. **Web stack:** a small C++ service in front of the engine, and a browser UI in TypeScript with
->     React and three.js. All proposed dependencies are permissively licensed (section 13).
-> 14. **Where the GPU runs for customers stays open.** Four options are laid out and the engine does
->     not depend on the choice (section 13.5).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
+> *As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
+> typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
+> `graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
+> `feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
+> history entry and are all applied or none. `History` holds whole shapes, so a revision does not
+> yet share what it did not change with the one before, and an edit after an undo drops what was
+> undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
+> comes with the service (P4).
 
-Open in VS Code: [docs/ARCHITECTURE.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:75)
+Open in VS Code: [docs/ARCHITECTURE.md:1241](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1241)
 <!-- context:end -->
 
 ## Connections

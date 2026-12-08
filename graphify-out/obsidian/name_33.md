@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 80"
-location: "L95"
+community: "Community 69"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_69
 ---
 
 # name
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:95)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:287)
 
 ```cpp
   std::string name;
@@ -22,6 +22,6 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:95](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[Case_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_69

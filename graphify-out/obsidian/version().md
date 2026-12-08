@@ -1,12 +1,12 @@
 ---
 source_file: "src/version.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 238"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_238
 ---
 
 # version()
@@ -24,4 +24,4 @@ Version version() noexcept { return Version{FG_VERSION_MAJOR, FG_VERSION_MINOR, 
 ## Connections
 - [[version.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_238

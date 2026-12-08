@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 56"
+community: "Community 258"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_258
 ---
 
 # PatchSurface
@@ -48,19 +48,19 @@ struct PatchSurface {
 - [[brute()]] - `references` [EXTRACTED]
 - [[du]] - `defines` [EXTRACTED]
 - [[dv]] - `defines` [EXTRACTED]
-- [[error_5]] - `defines` [EXTRACTED]
+- [[error_3]] - `defines` [EXTRACTED]
 - [[from_extrusion()]] - `references` [EXTRACTED]
 - [[from_revolution()]] - `references` [EXTRACTED]
 - [[from_spline()]] - `references` [EXTRACTED]
 - [[ku]] - `defines` [EXTRACTED]
 - [[kv]] - `defines` [EXTRACTED]
-- [[open_6]] - `defines` [EXTRACTED]
+- [[open_5]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[patches_of()]] - `references` [EXTRACTED]
 - [[point_at()_2]] - `references` [EXTRACTED]
-- [[points_15]] - `defines` [EXTRACTED]
+- [[points_9]] - `defines` [EXTRACTED]
 - [[rational]] - `defines` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
-- [[vector_84]] - `references` [EXTRACTED]
+- [[uint8_t_6]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_258

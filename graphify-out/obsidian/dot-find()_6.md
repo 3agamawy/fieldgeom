@@ -62,6 +62,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:94](vscode://file/C:/Users/3agama
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[vector_57]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 188"
-location: "L145"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::Node2` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:145](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:145)
+`fg::brep::PatchFace::Node2` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:159)
 
 ```cpp
   struct Node2 {
@@ -32,10 +32,10 @@ tags:
 - [[PatchFace]] - `contains` [EXTRACTED]
 - [[band]] - `defines` [EXTRACTED]
 - [[child_1]] - `defines` [EXTRACTED]
-- [[count_7]] - `defines` [EXTRACTED]
+- [[count_6]] - `defines` [EXTRACTED]
 - [[first_5]] - `defines` [EXTRACTED]
-- [[hi_7]] - `defines` [EXTRACTED]
-- [[lo_7]] - `defines` [EXTRACTED]
+- [[hi_4]] - `defines` [EXTRACTED]
+- [[lo_4]] - `defines` [EXTRACTED]
 - [[uint32_t_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

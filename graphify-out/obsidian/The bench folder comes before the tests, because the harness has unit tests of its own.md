@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 225"
+community: "Community 144"
 location: "L56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_144
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -17,6 +17,7 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-80](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/boundary/curves.cpp
   src/boundary/table.cpp
   src/io/source.cpp
   src/io/importer.cpp
@@ -41,7 +42,6 @@ target_compile_definitions(
   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 fg_set_compiler_flags(fieldgeom)
-include(cmake/FgCuda.cmake)
 ```
 <!-- context:end -->
 
@@ -49,4 +49,4 @@ include(cmake/FgCuda.cmake)
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_144

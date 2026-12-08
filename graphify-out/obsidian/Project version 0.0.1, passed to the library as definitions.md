@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 225"
+community: "Community 238"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_238
 ---
 
 # Project version 0.0.1, passed to the library as definitions
@@ -17,6 +17,7 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:44)
 
 ```cmake
+  src/brep/fingerprint_text.cpp
   src/brep/face_set.cpp
   src/brep/bricks_build.cpp
   src/brep/bricks_score.cpp
@@ -41,7 +42,6 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/step/reader_topology.cpp
   src/step/reader_assembly.cpp
   src/api/formula_evaluator.cpp
-  src/api/gpu_evaluator.cpp
 ```
 <!-- context:end -->
 
@@ -50,4 +50,4 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
 - [[version.cpp]] - `references` [INFERRED]
 - [[version.h]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_225
+#graphify/concept #graphify/INFERRED #community/Community_238

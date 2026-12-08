@@ -22,7 +22,7 @@ tags:
 > model through edits. Output formats (DXF, PDF) are exporters. Nothing in the kernel is specific to
 > drawings.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1531](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1531)
+Open in VS Code: [docs/ARCHITECTURE.md:1550](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1550)
 <!-- context:end -->
 
 ## Connections

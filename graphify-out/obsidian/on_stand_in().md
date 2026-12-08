@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 12"
 location: "L859"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_12
 ---
 
 # on_stand_in()
@@ -34,7 +34,7 @@ Vec3 on_stand_in(const fg::brep::ShortArc& arc, double s) {
 - [[TEST()_2]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
-- [[dot()_5]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_12
