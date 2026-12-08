@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
+> | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 
 Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:99)
 <!-- context:end -->

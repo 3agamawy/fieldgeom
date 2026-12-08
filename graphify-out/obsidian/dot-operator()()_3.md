@@ -25,7 +25,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:38](vscode://file/C:/Users/3agamawy/fi
 
 ## Connections
 - [[NameHash]] - `method` [EXTRACTED]
-- [[size_t]] - `references` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[size_t_18]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

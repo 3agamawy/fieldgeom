@@ -47,7 +47,7 @@ tags:
 > }  // namespace fg::query
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1004](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1004)
+Open in VS Code: [docs/ARCHITECTURE.md:1005](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1005)
 <!-- context:end -->
 
 ## Connections

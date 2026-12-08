@@ -18,10 +18,10 @@ File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/
 
 Recent commits:
 
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
+- 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -267,12 +267,12 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

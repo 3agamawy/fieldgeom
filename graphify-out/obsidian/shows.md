@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 225"
-location: "L68"
+community: "Community 20"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_20
 ---
 
 # shows
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:68)
+in [[table.cpp]] · [src/boundary/table.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:55)
 
 ```cpp
-  std::vector<std::uint8_t> has;    // per sector: a sample fell there
-  std::vector<std::uint8_t> shows;  // per sector: one of them shows
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
+  bool shows = true;       // false: the cut between the parts of a capsule, which is no face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[Side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_20

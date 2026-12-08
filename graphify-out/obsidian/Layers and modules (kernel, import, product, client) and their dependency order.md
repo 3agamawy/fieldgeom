@@ -25,6 +25,7 @@ tags:
 > | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
 > | kernel | sweep (Phase 2) | `fg::sweep` | tool profile, motion, sweep methods | core, prim |
 > | kernel | compile | `fg::compile` | lowering a graph to a program (tape), pruned sub-programs | graph, prim, brep, sweep |
+> | kernel | boundary (new, 2026-12-07) | `fg::boundary` | the faces, edges and corners of a part designed here, worked out from its program as a read-only `brep` solid with exact distances (`DECISIONS.md`, U33 and G32) | compile |
 > | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
 > | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 > | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |

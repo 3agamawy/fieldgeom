@@ -16,33 +16,33 @@ Where its members come from:
 ## Members
 - [[dot-Chosen()]] - code - src/api/engine.cpp
 - [[dot-gpu()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-report()_3]] - code - src/api/engine.cpp
+- [[dot-report()_1]] - code - src/api/engine.cpp
 - [[dot-surface()_1]] - code - include/fieldgeom/api/engine.h
 - [[Chosen]] - code - src/api/engine.cpp
 - [[GpuKeeper_2]] - code
 - [[GpuUse]] - code - include/fieldgeom/api/engine.h
-- [[Surface_8]] - code
+- [[Surface_7]] - code
 - [[SurfaceJob]] - code - include/fieldgeom/api/engine.h
 - [[SurfaceJobImpl]] - code - src/api/engine.cpp
 - [[SurfaceJobgpu()]] - code - src/api/engine.cpp
 - [[SurfaceJobsurface()]] - code - src/api/engine.cpp
 - [[asking]] - code - include/fieldgeom/api/engine.h
 - [[before]] - code - src/api/engine.cpp
-- [[card]] - code - src/api/engine.cpp
+- [[card_1]] - code - src/api/engine.cpp
 - [[device]] - code - include/fieldgeom/api/engine.h
 - [[evaluator_1]] - code - src/api/engine.cpp
 - [[keeper_1]] - code - src/api/engine.cpp
 - [[left]] - code - include/fieldgeom/api/engine.h
-- [[options_2]] - code - src/api/engine.cpp
+- [[options_3]] - code - src/api/engine.cpp
 - [[points_4]] - code - include/fieldgeom/api/engine.h
 - [[preparing]] - code - include/fieldgeom/api/engine.h
-- [[scene_9]] - code - src/api/engine.cpp
-- [[surface_9]] - code - src/api/engine.cpp
-- [[threads_2]] - code - src/api/engine.cpp
+- [[scene_5]] - code - src/api/engine.cpp
+- [[surface_8]] - code - src/api/engine.cpp
+- [[threads_1]] - code - src/api/engine.cpp
 - [[uint64_t_15]] - code
-- [[use_2]] - code - src/api/engine.cpp
+- [[use_4]] - code - src/api/engine.cpp
 - [[used]] - code - include/fieldgeom/api/engine.h
-- [[why_1]] - code - include/fieldgeom/api/engine.h
+- [[why_2]] - code - include/fieldgeom/api/engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,20 +52,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 124]]
+- 9 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 235]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[GpuUse]] - degree 19, connects to 6 communities
+- [[GpuUse]] - degree 19, connects to 5 communities
+- [[SurfaceJobImpl]] - degree 15, connects to 4 communities
 - [[SurfaceJob]] - degree 8, connects to 4 communities
-- [[SurfaceJobImpl]] - degree 15, connects to 3 communities
 - [[Chosen]] - degree 10, connects to 3 communities
 - [[dot-Chosen()]] - degree 7, connects to 3 communities

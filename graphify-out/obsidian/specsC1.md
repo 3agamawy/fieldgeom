@@ -17,7 +17,7 @@ File [docs/specs/C1.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/C1.
 
 Recent commits:
 
-- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-03 · `22a93d703` · Add the P1 and P2 specs and keep the M1 spec as C1
 
 ### Full text
 

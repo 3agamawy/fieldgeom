@@ -36,9 +36,9 @@ std::vector<char> seams_of(const Model& m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_180

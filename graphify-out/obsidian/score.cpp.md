@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/score.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # score.cpp
@@ -18,8 +18,8 @@ File [src/gpu/score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/score
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 
 Opening comment:
 
@@ -116,4 +116,4 @@ Opening comment:
 - [[score()_1]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

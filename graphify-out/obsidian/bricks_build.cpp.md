@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 179"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_40
 ---
 
 # bricks_build.cpp
@@ -18,10 +18,10 @@ File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/b
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
-- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
+- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
+- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
 
@@ -889,7 +889,7 @@ Opening comment:
 ## Connections
 - [[Bricksbytes()]] - `contains` [EXTRACTED]
 - [[Bricksview()]] - `contains` [EXTRACTED]
-- [[Corner]] - `contains` [EXTRACTED]
+- [[Corner_1]] - `contains` [EXTRACTED]
 - [[Filler]] - `contains` [EXTRACTED]
 - [[Link]] - `contains` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
@@ -913,9 +913,9 @@ Opening comment:
 - [[left_of()]] - `contains` [EXTRACTED]
 - [[mutex_6]] - `imports` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
-- [[unit()_1]] - `contains` [EXTRACTED]
+- [[unit()]] - `contains` [EXTRACTED]
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_40

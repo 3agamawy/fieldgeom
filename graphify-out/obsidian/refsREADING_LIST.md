@@ -17,9 +17,9 @@ File [docs/refs/READING_LIST.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/
 
 Recent commits:
 
-- 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
-- 2026-12-03 · `a8045849` · Record the second reading pass
-- 2026-12-03 · `c125a6c1` · Add reading list and list of missing references
+- 2026-12-04 · `ade89c4d7` · docs: two references retrieved in a third try; four still missing
+- 2026-12-03 · `a80458497` · Record the second reading pass
+- 2026-12-03 · `c125a6c1b` · Add reading list and list of missing references
 
 ### Full text
 

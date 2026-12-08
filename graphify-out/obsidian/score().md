@@ -38,7 +38,7 @@ void score(const Bricks& bricks, std::span<const Ball> body, std::span<const Pos
 - [[on_threads()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[span_20]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

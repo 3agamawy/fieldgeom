@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 24"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_24
 ---
 
 # reach
@@ -24,4 +24,4 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:152](vscode://file/C:/
 ## Connections
 - [[Counter_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_24

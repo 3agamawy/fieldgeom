@@ -65,12 +65,12 @@ IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]
-- [[crossings()]] - `calls` [EXTRACTED]
+- [[crossings()_1]] - `calls` [EXTRACTED]
 - [[divide()]] - `calls` [EXTRACTED]
 - [[hull_of()]] - `calls` [EXTRACTED]
 - [[middle_of()]] - `calls` [INFERRED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]
 - [[restricted()]] - `calls` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

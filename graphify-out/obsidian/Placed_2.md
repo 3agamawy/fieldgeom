@@ -33,9 +33,9 @@ struct Placed {
 - [[answer_at()]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `references` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
+- [[hi_6]] - `defines` [EXTRACTED]
 - [[into()]] - `references` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
+- [[lo_6]] - `defines` [EXTRACTED]
 - [[lookup()]] - `references` [EXTRACTED]
 - [[more]] - `defines` [EXTRACTED]
 - [[move]] - `defines` [EXTRACTED]
@@ -43,7 +43,7 @@ struct Placed {
 - [[still]] - `defines` [EXTRACTED]
 - [[turn_2]] - `defines` [EXTRACTED]
 - [[turn_out()]] - `references` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 - [[view_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

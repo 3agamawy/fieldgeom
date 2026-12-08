@@ -31,7 +31,7 @@ tags:
 > | H10 | **`fg view` shows a shape file as slices only, and the page's model tables stay empty** | Agreed in `specs/P2.md` (2b): a shaded picture needs meshing (P4). The tree of the shape comes with the feature layer (2c) | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:174](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:174)
+Open in VS Code: [docs/DECISIONS.md:175](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:175)
 <!-- context:end -->
 
 ## Connections

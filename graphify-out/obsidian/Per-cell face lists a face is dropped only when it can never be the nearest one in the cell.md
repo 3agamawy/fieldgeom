@@ -34,7 +34,7 @@ tags:
 >   carries its weighted normal. A cell's list therefore has what section 4.4 needs even when a
 >   neighbouring face was dropped.
 
-Open in VS Code: [docs/ARCHITECTURE.md:529](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:529)
+Open in VS Code: [docs/ARCHITECTURE.md:530](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:530)
 
 Groups it belongs to:
 

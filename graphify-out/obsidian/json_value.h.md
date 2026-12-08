@@ -18,7 +18,7 @@ File [include/fieldgeom/core/json_value.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -95,9 +95,9 @@ Opening comment:
 - [[json_value.cpp]] - `imports` [EXTRACTED]
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

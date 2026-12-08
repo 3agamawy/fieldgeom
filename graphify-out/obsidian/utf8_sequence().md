@@ -51,6 +51,6 @@ std::size_t utf8_sequence(const char* p, const char* end) {
 ## Connections
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[size_t]] - `references` [EXTRACTED]
+- [[size_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

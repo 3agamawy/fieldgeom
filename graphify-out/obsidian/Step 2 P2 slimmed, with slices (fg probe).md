@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 96"
+community: "Community 133"
 location: "L21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_133
 ---
 
 # Step 2: P2 slimmed, with slices (fg probe)
@@ -34,4 +34,4 @@ Groups it belongs to:
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_96
+#graphify/concept #graphify/EXTRACTED #community/Community_133

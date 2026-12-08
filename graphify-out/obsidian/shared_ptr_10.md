@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[simulate()]] - `references` [EXTRACTED]
+- [[brick_tables()]] - `references` [EXTRACTED]
+- [[build_bricks()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

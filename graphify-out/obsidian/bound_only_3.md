@@ -22,6 +22,6 @@ in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:401](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Refused]] - `defines` [EXTRACTED]
+- [[Refused_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

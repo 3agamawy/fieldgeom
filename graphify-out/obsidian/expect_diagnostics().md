@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 102"
 location: "L387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_102
 ---
 
 # expect_diagnostics()
@@ -55,4 +55,4 @@ void expect_diagnostics(const fg::io::ImportResult& r, const XFile& x) {
 - [[XFile]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_102

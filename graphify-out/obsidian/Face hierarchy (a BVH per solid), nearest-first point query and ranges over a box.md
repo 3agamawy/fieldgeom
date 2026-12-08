@@ -18,7 +18,7 @@ tags:
 > For a query at `p`, let `u` be the distance to the nearest exact-kind face and `l` the smallest
 > distance from `p` to the bounding volume of any bound-only face.
 
-Open in VS Code: [docs/ARCHITECTURE.md:480](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:480)
+Open in VS Code: [docs/ARCHITECTURE.md:481](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:481)
 <!-- context:end -->
 
 ## Connections

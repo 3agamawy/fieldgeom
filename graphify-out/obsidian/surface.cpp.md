@@ -18,8 +18,8 @@ File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/s
 
 Recent commits:
 
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 Opening comment:
 
@@ -863,8 +863,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
-- [[Builder]] - `contains` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
+- [[Builder_1]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
 - [[Field]] - `contains` [EXTRACTED]
@@ -876,11 +876,11 @@ Opening comment:
 - [[extract()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
-- [[meet()]] - `contains` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[meet()_1]] - `contains` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[tuple]] - `imports` [EXTRACTED]
-- [[unit()_5]] - `contains` [EXTRACTED]
+- [[tuple_1]] - `imports` [EXTRACTED]
+- [[unit()_6]] - `contains` [EXTRACTED]
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]

@@ -36,6 +36,6 @@ std::vector<NodeId> Graph::active_inputs(const Node& node) const {
 - [[Node_8]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

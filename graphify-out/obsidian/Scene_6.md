@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 148"
+community: "Community 166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_166
 ---
 
 # Scene
@@ -17,8 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[evaluate_slices()]] - `references` [EXTRACTED]
-- [[plan_slices()]] - `references` [EXTRACTED]
-- [[view_slices_json()]] - `references` [EXTRACTED]
+- [[Model_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_166

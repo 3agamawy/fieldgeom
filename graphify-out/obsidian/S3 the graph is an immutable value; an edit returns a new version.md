@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | S2 | **Modules and dependency order as in `ARCHITECTURE.md` section 2** | Keeps the model (graph) free of evaluation code and keeps the cache, sweep method and backend replaceable, as the brief requires | Expensive once M2 exists |
 
-Open in VS Code: [docs/DECISIONS.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:95)
+Open in VS Code: [docs/DECISIONS.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:96)
 <!-- context:end -->
 
 ## Connections

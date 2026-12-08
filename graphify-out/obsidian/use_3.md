@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 222"
-location: "L51"
+community: "Community 129"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_129
 ---
 
 # use
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:51)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:96)
 
 ```cpp
-  mutable GpuUse use;
+  Array<u32> use;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl_]] - `defines` [EXTRACTED]
+- [[Level]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_129

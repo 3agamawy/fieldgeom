@@ -18,8 +18,8 @@ File [src/io/report.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report
 
 Recent commits:
 
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (600 lines)
 > ```cpp

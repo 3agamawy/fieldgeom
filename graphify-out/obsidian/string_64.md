@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Diagnostic Severity"
+community: "Diagnostics Counts"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostic_Severity
+  - community/Diagnostics_Counts
 ---
 
 # string
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[data()_2]] - `references` [EXTRACTED]
-- [[report_of()]] - `references` [EXTRACTED]
+- [[Solid_1]] - `references` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
+- [[load()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

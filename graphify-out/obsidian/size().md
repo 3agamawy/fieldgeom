@@ -29,7 +29,7 @@ FG_HD float size(float x) { return x < 0.0F ? -x : x; }
 - [[lookup()]] - `calls` [INFERRED]
 - [[score_solid()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
-- [[sides()_1]] - `calls` [INFERRED]
+- [[sides()]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

@@ -18,8 +18,8 @@ File [tests/bezier_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bez
 
 Recent commits:
 
-- 2026-12-07 · `7026b5db` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-07 · `7026b5db9` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
 
 Opening comment:
 
@@ -1034,10 +1034,10 @@ Opening comment:
 - [[sample()]] - `contains` [EXTRACTED]
 - [[spline_at()]] - `contains` [EXTRACTED]
 - [[spline_ref()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[to_segment()]] - `contains` [EXTRACTED]
 - [[to_stand_in()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

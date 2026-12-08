@@ -41,13 +41,13 @@ bool conic_polyline(const Curve& c, const Edge& e, double tol, std::vector<Vec3>
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `references` [EXTRACTED]
+- [[Curve_1]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut()]] - `calls` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[point_at()_3]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[vector_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

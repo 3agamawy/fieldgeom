@@ -1,0 +1,43 @@
+---
+source_file: "src/boundary/curves.cpp"
+type: "code"
+community: "Community 249"
+location: "L36"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_249
+---
+
+# Outline
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[curves.cpp]] · [src/boundary/curves.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:36)
+
+```cpp
+// ------------------------------------------------------------------ outlines around one axis
+// The surface in the half plane through the axis, as (distance from the axis, height): a straight
+// line or a circle.
+struct Outline {
+  bool round = false;
+  double p = 0.0, z = 0.0;    // a point of the line, or the centre
+  double dp = 0.0, dz = 0.0;  // line: its direction, length 1
+  double r = 0.0;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[dp]] - `defines` [EXTRACTED]
+- [[dz]] - `defines` [EXTRACTED]
+- [[meet_flat()]] - `references` [EXTRACTED]
+- [[outline()]] - `references` [EXTRACTED]
+- [[p_7]] - `defines` [EXTRACTED]
+- [[r_2]] - `defines` [EXTRACTED]
+- [[round]] - `defines` [EXTRACTED]
+- [[z_12]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_249

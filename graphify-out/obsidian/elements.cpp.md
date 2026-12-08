@@ -18,7 +18,7 @@ File [src/mesh/elements.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/
 
 Recent commits:
 
-- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
+- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 > [!abstract]- Full source (247 lines)
 > ```cpp
@@ -281,7 +281,7 @@ Recent commits:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

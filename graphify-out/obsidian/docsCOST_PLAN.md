@@ -1,11 +1,11 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "document"
-community: "Community 96"
+community: "Community 133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_133
 ---
 
 # docs/COST_PLAN.md
@@ -17,9 +17,9 @@ File [docs/COST_PLAN.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLA
 
 Recent commits:
 
-- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-03 · `c5e9514e` · docs: cost plan with early edge view and hard gate after step 1
+- 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-03 · `c5e9514e5` · docs: cost plan with early edge view and hard gate after step 1
 
 ### Full text
 
@@ -156,4 +156,4 @@ What to watch for:
 - [[The cost plan decides the order of work where it conflicts with the brief]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_96
+#graphify/document #graphify/EXTRACTED #community/Community_133

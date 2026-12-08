@@ -18,8 +18,8 @@ File [src/graph/shape.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/s
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -816,7 +816,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[Reader_1]] - `contains` [EXTRACTED]
 - [[from_json()]] - `contains` [EXTRACTED]
 - [[hex_of()]] - `contains` [EXTRACTED]
@@ -829,6 +829,6 @@ Opening comment:
 - [[to_json()]] - `contains` [EXTRACTED]
 - [[type_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

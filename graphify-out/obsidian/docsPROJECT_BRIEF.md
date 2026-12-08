@@ -17,8 +17,8 @@ File [docs/PROJECT_BRIEF.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PROJ
 
 Recent commits:
 
-- 2026-12-03 · `ce9bb12c` · Adopt project brief v2 (STEP first) and archive the earlier versions
-- 2026-12-03 · `a54bf796` · Add project brief, CLAUDE.md and task list
+- 2026-12-03 · `ce9bb12c7` · Adopt project brief v2 (STEP first) and archive the earlier versions
+- 2026-12-03 · `a54bf796f` · Add project brief, CLAUDE.md and task list
 
 ### Full text
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
+community: "Community 12"
 location: "L661"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_12
 ---
 
 # .make_triangles()
@@ -74,12 +74,12 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:661](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_3]] - `calls` [EXTRACTED]
+- [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[Builder_1]] - `method` [EXTRACTED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[size_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_12

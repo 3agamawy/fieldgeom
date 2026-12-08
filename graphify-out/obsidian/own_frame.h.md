@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/own_frame.h"
 type: "code"
-community: "Community 137"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_87
 ---
 
 # own_frame.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/core/own_frame.h](vscode://file/C:/Users/3agamawy/fieldg
 
 Recent commits:
 
-- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
+- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 
 Opening comment:
 
@@ -94,9 +94,9 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[own_frame.cpp]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_87

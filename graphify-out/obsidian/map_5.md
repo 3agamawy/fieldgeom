@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -31,6 +32,7 @@ tags:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
+- [[table.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L42"
+community: "Community 179"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_179
 ---
 
 # worst_bound
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:42)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:43)
 
 ```cpp
   double used = 0.0;         // the largest part of a stated bound that was needed
@@ -26,4 +26,4 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:42](vscode://file/C:/Users/3aga
 ## Connections
 - [[Tally_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_179

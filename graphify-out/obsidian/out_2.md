@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L61"
+community: "Community 187"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_187
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:61)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:293)
 
 ```cpp
-  std::string out, err;
+  std::string out;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `defines` [EXTRACTED]
+- [[Writer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_187

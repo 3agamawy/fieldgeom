@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 256
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Detail]] - code - include/fieldgeom/eval/evaluator.h
-- [[closest_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance_4]] - code - include/fieldgeom/eval/evaluator.h
-- [[field_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[has_closest_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[sample_10]] - code - include/fieldgeom/eval/evaluator.h
+- [[Face_16]] - code
+- [[Model_11]] - code
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[is_exact()]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 180]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[Detail]] - degree 11, connects to 5 communities
+- [[brepmodel.cpp]] - degree 4, connects to 3 communities
+- [[is_exact()]] - degree 6, connects to 1 community

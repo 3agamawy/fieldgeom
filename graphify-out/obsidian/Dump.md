@@ -105,7 +105,7 @@ class Dump {
 - [[dot-Dump()]] - `method` [EXTRACTED]
 - [[dot-edge()_1]] - `method` [EXTRACTED]
 - [[dot-f64()]] - `method` [EXTRACTED]
-- [[dot-finish()_1]] - `method` [EXTRACTED]
+- [[dot-finish()_2]] - `method` [EXTRACTED]
 - [[dot-first()]] - `method` [EXTRACTED]
 - [[dot-flag()_2]] - `method` [EXTRACTED]
 - [[dot-flush()]] - `method` [EXTRACTED]
@@ -127,7 +127,7 @@ class Dump {
 - [[next_vertex_]] - `defines` [EXTRACTED]
 - [[uint32_t_57]] - `references` [EXTRACTED]
 - [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

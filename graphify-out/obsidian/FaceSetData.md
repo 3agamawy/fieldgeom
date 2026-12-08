@@ -54,9 +54,9 @@ struct FaceSet::Data {
 - [[of_model]] - `defines` [EXTRACTED]
 - [[order_1]] - `defines` [EXTRACTED]
 - [[reach_4]] - `defines` [EXTRACTED]
-- [[slack_2]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[slack_3]] - `defines` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 - [[vertices_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # bricks_test.cpp
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 703 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 701 lines
 
 Recent commits:
 
-- 2026-12-07 · `ff1c3f2c` · Tests: a limit on leftover points, and a solid inside another
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
-- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
+- 2026-12-07 · `ff1c3f2cb` · Tests: a limit on leftover points, and a solid inside another
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
+- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
+- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
 
@@ -32,7 +33,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (703 lines)
+> [!abstract]- Full source (701 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -73,6 +74,7 @@ Opening comment:
 >   std::size_t redone = 0;
 >   std::size_t unknown = 0;
 >   std::size_t wrong = 0;
+>   std::size_t in_gaps = 0;   // off by more than the bound, and by no more than the file's gaps
 >   double used = 0.0;         // the largest part of a stated bound that was needed
 >   double worst_error = 0.0;  // the largest difference from the reference, in mm
 >   double worst_bound = 0.0;  // the largest bound stated, in mm
@@ -122,6 +124,12 @@ Opening comment:
 >         std::fabs(std::fabs(static_cast<double>(a.value)) -
 >                   (one_sided ? std::max(0.0, s.value.hi() - b.slack) : std::fabs(s.value.mid())));
 >     const double error = one_sided ? size_off : off;
+>     // Where the edges of a file miss each other, a spot as small as the gap is inside a face by
+>     // one rule and outside it by another. The two may then differ by what the gaps allow.
+>     if (b.slack > 1e-9 && error > a.bound + own && error <= a.bound + own + b.slack) {
+>       ++t.in_gaps;
+>       continue;
+>     }
 >     t.worst_error = std::max(t.worst_error, error);
 >     t.worst_bound = std::max(t.worst_bound, static_cast<double>(a.bound));
 >     t.used = std::max(t.used, error / a.bound);
@@ -167,25 +175,15 @@ Opening comment:
 >             << " mm, largest bound " << t.worst_bound << " mm, used " << t.used << "\n";
 > }
 >
-> const char* const kModels[] = {"box.stp",
->                                "cylinder_seam.stp",
->                                "cylinder_seamless.stp",
->                                "sphere_seam.stp",
->                                "sphere_vertex_loop.stp",
->                                "torus.stp",
->                                "cone_frustum.stp",
->                                "cone_apex.stp",
->                                "cone_bare_apex.stp",
->                                "cylinder_cut.stp",
->                                "cylinder_rounded.stp",
->                                "bracket.stp",
->                                "box_void.stp",
->                                "sphere_cap.stp",
->                                "wedge.stp",
->                                "bracket_bspline.stp",
->                                "cylinder_cross_hole.stp",
->                                "torus_piece.stp",
->                                "sphere_bands.stp"};
+> const char* const kModels[] = {"box.stp", "cylinder_seam.stp", "cylinder_seamless.stp",
+>                                "sphere_seam.stp", "sphere_vertex_loop.stp", "torus.stp",
+>                                "cone_frustum.stp", "cone_apex.stp", "cone_bare_apex.stp",
+>                                "cylinder_cut.stp", "cylinder_rounded.stp", "bracket.stp",
+>                                "box_void.stp", "sphere_cap.stp", "wedge.stp", "bracket_bspline.stp",
+>                                "cylinder_cross_hole.stp", "torus_piece.stp", "sphere_bands.stp",
+>                                // A corner 0.01 mm off its three edges: the one file here with
+>                                // gaps. Every bound holds them on top.
+>                                "box_displaced_vertex.stp"};
 >
 > std::shared_ptr<const Bricks> bricks_of(const char* file, fg::brep::BrickOptions options = {}) {
 >   const fg::io::ImportResult r = import_step(file);
@@ -207,6 +205,7 @@ Opening comment:
 >     const Tally t = compare(file, *bricks, points_of(*bricks, rng, full_tier() ? 200000 : 10000));
 >     report(file, *bricks, t);
 >     EXPECT_EQ(t.wrong, 0U) << file;
+>     EXPECT_LE(t.in_gaps, t.points / 1000) << file;
 >     EXPECT_LE(t.worst_bound, 1e-3) << file;
 >   }
 > }
@@ -744,7 +743,7 @@ Opening comment:
 - [[Group_1]] - `contains` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_16]] - `contains` [EXTRACTED]
+- [[TEST()_18]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -754,7 +753,7 @@ Opening comment:
 - [[bricks_of()]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()_1]] - `contains` [EXTRACTED]
+- [[compare()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[frame()]] - `contains` [EXTRACTED]
@@ -768,9 +767,9 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[report()]] - `contains` [EXTRACTED]
 - [[stand()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

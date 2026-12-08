@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 180"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_180
 ---
 
 # brep/fingerprint.cpp
@@ -18,8 +18,8 @@ File [src/brep/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/br
 
 Recent commits:
 
-- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
-- 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
+- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
+- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
 
@@ -408,14 +408,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[Counter]] - `contains` [EXTRACTED]
 - [[Numbers_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[code_of()]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `contains` [EXTRACTED]
+- [[fingerprint()_1]] - `contains` [EXTRACTED]
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[has_data()]] - `contains` [EXTRACTED]
 - [[in_frame()]] - `contains` [EXTRACTED]
@@ -424,6 +424,6 @@ Opening comment:
 - [[seams_of()]] - `contains` [EXTRACTED]
 - [[seen_from()]] - `contains` [EXTRACTED]
 - [[upper_half()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_180

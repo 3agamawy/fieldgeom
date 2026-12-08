@@ -17,10 +17,10 @@ File [docs/ENVIRONMENT.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRO
 
 Recent commits:
 
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
-- 2026-12-03 · `0a26ec7f` · Record that Node and npm are not installed
-- 2026-12-03 · `453721db` · Record M0 outcome and update the task list
-- 2026-12-03 · `91286d8d` · Add environment survey
+- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
+- 2026-12-03 · `0a26ec7ff` · Record that Node and npm are not installed
+- 2026-12-03 · `453721db7` · Record M0 outcome and update the task list
+- 2026-12-03 · `91286d8de` · Add environment survey
 
 ### Full text
 

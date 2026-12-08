@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 26"
+community: "Community 16"
 location: "L90"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_16
 ---
 
 # Numerics decisions (N1 to N14)
@@ -30,7 +30,7 @@ tags:
 > | S9 | **Imported data is stored beside the project by content hash, not inside the graph** | The model file stays small and comparable as text, and revisions share data | Moderate |
 >
 
-Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:90)
+Open in VS Code: [docs/DECISIONS.md:91](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:91)
 <!-- context:end -->
 
 ## Connections
@@ -50,4 +50,4 @@ Open in VS Code: [docs/DECISIONS.md:90](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[N9 an imported solid is one leaf whose value is the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Community_16

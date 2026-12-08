@@ -19,12 +19,12 @@ Where its members come from:
 - [[array_3]] - code
 - [[frame_1]] - code - tests/reader_test.cpp
 - [[id_4]] - code - tests/reader_test.cpp
-- [[kind_6]] - code - tests/reader_test.cpp
+- [[kind_7]] - code - tests/reader_test.cpp
 - [[o_2]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
 - [[part_3]] - code - tests/reader_test.cpp
 - [[path_4]] - code - tests/reader_test.cpp
-- [[x_5]] - code - tests/reader_test.cpp
+- [[x_4]] - code - tests/reader_test.cpp
 - [[y_3]] - code - tests/reader_test.cpp
 - [[z_4]] - code - tests/reader_test.cpp
 
@@ -36,12 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 138]]
+- 4 edges to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
-- [[XGeo]] - degree 13, connects to 4 communities
+- [[XGeo]] - degree 13, connects to 3 communities
 - [[XOcc]] - degree 6, connects to 2 communities

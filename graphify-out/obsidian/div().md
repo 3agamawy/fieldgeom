@@ -27,7 +27,7 @@ def div(a, s):
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [EXTRACTED]
 - [[spline_point()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[unit()_3]] - `calls` [EXTRACTED]

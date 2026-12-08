@@ -49,7 +49,7 @@ Vec3 travel_at(const PieceCurve& c, bool at_end) {
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [INFERRED]
 - [[divide()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

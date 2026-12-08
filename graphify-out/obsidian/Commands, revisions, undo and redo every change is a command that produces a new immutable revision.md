@@ -48,7 +48,7 @@ tags:
 > }  // namespace fg::api
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1087](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1087)
+Open in VS Code: [docs/ARCHITECTURE.md:1086](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1086)
 
 Groups it belongs to:
 

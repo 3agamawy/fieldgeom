@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 137"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_137
 ---
 
 # core_test.cpp
@@ -18,12 +18,12 @@ File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_
 
 Recent commits:
 
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
-- 2026-12-05 · `ebc8d379` · core: SHA-256, the content hash that names stored blobs
-- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-05 · `0ab36f31` · core: cross product of interval vectors
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-05 · `ebc8d3799` · core: SHA-256, the content hash that names stored blobs
+- 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-05 · `0ab36f315` · core: cross product of interval vectors
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -425,7 +425,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_23]] - `contains` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -440,9 +440,9 @@ Opening comment:
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[uniform()_1]] - `contains` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[uniform()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_137

@@ -37,14 +37,14 @@ Where its members come from:
 - [[max_per_code_]] - code - include/fieldgeom/core/diagnostic.h
 - [[message_1]] - code - include/fieldgeom/core/diagnostic.h
 - [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[size_t_30]] - code
-- [[string_75]] - code
+- [[size_t_31]] - code
+- [[string_81]] - code
 - [[total_2]] - code - include/fieldgeom/core/diagnostic.h
 - [[total_3]] - code - include/fieldgeom/core/diagnostic.h
 - [[totals_]] - code - include/fieldgeom/core/diagnostic.h
 - [[uint32_t_54]] - code
-- [[uint64_t_36]] - code
-- [[vector_82]] - code
+- [[uint64_t_38]] - code
+- [[vector_87]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,16 +58,16 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Community 145]]
 - 4 edges to [[_COMMUNITY_Community 50]]
 - 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 0]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 190]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 0]]
 - 2 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 91]]
 - 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 114]]
@@ -78,16 +78,16 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 235]]
 
@@ -96,4 +96,4 @@ SORT file.name ASC
 - [[Diagnostic]] - degree 25, connects to 8 communities
 - [[dot-has_errors()]] - degree 8, connects to 6 communities
 - [[dot-total()]] - degree 7, connects to 3 communities
-- [[uint64_t_36]] - degree 6, connects to 1 community
+- [[uint64_t_38]] - degree 6, connects to 1 community

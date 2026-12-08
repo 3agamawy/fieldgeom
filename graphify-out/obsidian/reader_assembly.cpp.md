@@ -18,8 +18,8 @@ File [src/step/reader_assembly.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/sr
 
 Recent commits:
 
-- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 Opening comment:
 

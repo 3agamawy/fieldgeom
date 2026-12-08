@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L325"
+location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:325)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:323](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:323)
 
 ```cpp
   // Of the points, at most this share may be left to the reference. Without a limit a kernel

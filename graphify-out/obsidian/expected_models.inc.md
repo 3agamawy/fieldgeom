@@ -18,16 +18,16 @@ File [tests/data/step/expected_models.inc](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-05 · `dbad6b5d` · test fixtures: a wedge with a fold edge and a sphere cap
-- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
-- 2026-12-03 · `2bbdd733` · P1 (in progress): test-file generator and generated STEP test files
+- 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-05 · `dbad6b5d5` · test fixtures: a wedge with a fold edge and a sphere cap
+- 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `120dcd902` · P1: reader test against the generated STEP files
+- 2026-12-03 · `2bbdd733d` · P1 (in progress): test-file generator and generated STEP test files
 
 Opening comment:
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 170"
+community: "Community 242"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_242
 ---
 
 # count
@@ -26,4 +26,4 @@ in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:84](vscode://fil
 ## Connections
 - [[Cell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_242

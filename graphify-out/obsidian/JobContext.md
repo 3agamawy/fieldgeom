@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "Community 68"
+community: "Community 150"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_150
 ---
 
 # JobContext
@@ -32,8 +32,8 @@ class JobContext {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()]] - `references` [EXTRACTED]
 - [[dot-Builder()_1]] - `references` [EXTRACTED]
+- [[dot-Builder()]] - `references` [EXTRACTED]
 - [[dot-Field()]] - `references` [EXTRACTED]
 - [[dot-Parser()_1]] - `references` [EXTRACTED]
 - [[dot-Share()]] - `references` [EXTRACTED]
@@ -43,8 +43,8 @@ class JobContext {
 - [[dot-read()_3]] - `references` [EXTRACTED]
 - [[dot-report()]] - `method` [EXTRACTED]
 - [[dot-~JobContext()]] - `method` [EXTRACTED]
-- [[Builder_3]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
+- [[Builder_4]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[Field]] - `references` [EXTRACTED]
 - [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - `implements` [INFERRED]
 - [[JobCore]] - `inherits` [EXTRACTED]
@@ -56,7 +56,7 @@ class JobContext {
 - [[RecordingJob]] - `inherits` [EXTRACTED]
 - [[Share]] - `inherits` [EXTRACTED]
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
-- [[TEST()_23]] - `references` [EXTRACTED]
+- [[TEST()_26]] - `references` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
 - [[job.h]] - `contains` [EXTRACTED]
@@ -65,4 +65,4 @@ class JobContext {
 - [[read()]] - `references` [EXTRACTED]
 - [[shape_scene()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_150

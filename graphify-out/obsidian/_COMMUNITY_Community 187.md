@@ -24,12 +24,12 @@ Where its members come from:
 - [[graphfingerprint.cpp]] - code - src/graph/fingerprint.cpp
 - [[most()_1]] - code - src/graph/fingerprint.cpp
 - [[no_cone]] - code - src/graph/fingerprint.cpp
-- [[number()_2]] - code - src/graph/fingerprint.cpp
-- [[out_3]] - code - src/graph/fingerprint.cpp
+- [[number()_3]] - code - src/graph/fingerprint.cpp
+- [[out_2]] - code - src/graph/fingerprint.cpp
 - [[place_text()]] - code - src/graph/fingerprint.cpp
 - [[plus()]] - code - src/graph/fingerprint.cpp
 - [[squared()]] - code - src/graph/fingerprint.cpp
-- [[string_34]] - code
+- [[string_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,20 +40,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 247]]
-- 3 edges to [[_COMMUNITY_Community 207]]
-- 3 edges to [[_COMMUNITY_Community 137]]
+- 5 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 261]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 155]]
+- 2 edges to [[_COMMUNITY_Community 251]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 257]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
-- [[graphfingerprint.cpp]] - degree 28, connects to 8 communities
+- [[graphfingerprint.cpp]] - degree 28, connects to 10 communities
 - [[from_axis()]] - degree 8, connects to 3 communities
 - [[place_text()]] - degree 6, connects to 3 communities
 - [[dot-write()]] - degree 10, connects to 2 communities

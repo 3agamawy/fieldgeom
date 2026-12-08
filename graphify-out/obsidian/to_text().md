@@ -34,6 +34,6 @@ std::string to_text(const ExchangeFile& file, const Value& value) {
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

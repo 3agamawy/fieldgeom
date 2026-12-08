@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L317"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:317)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:315)
 
 ```cpp
   struct One {
@@ -28,7 +28,7 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:317](vscode://file/C:/Users/3ag
 ## Connections
 - [[Group_1]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_9]] - `defines` [EXTRACTED]
+- [[at_10]] - `defines` [EXTRACTED]
 - [[file_3]] - `defines` [EXTRACTED]
 - [[frame()]] - `references` [EXTRACTED]
 - [[turn_4]] - `defines` [EXTRACTED]

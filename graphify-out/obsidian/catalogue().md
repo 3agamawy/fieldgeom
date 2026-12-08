@@ -24,6 +24,6 @@ std::span<const KindRule> catalogue() { return kCatalogue; }
 ## Connections
 - [[KindRule]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

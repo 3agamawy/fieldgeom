@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 68"
-location: "L257"
+community: "Community 77"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_77
 ---
 
 # describe()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:257)
+in [[scene.cpp]] · [src/api/scene.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:268)
 
 ```cpp
 PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {
@@ -58,7 +58,7 @@ PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
+- [[Scene_15]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_77

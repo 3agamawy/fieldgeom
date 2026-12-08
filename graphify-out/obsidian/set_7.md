@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 40"
+community: "Community 82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_82
 ---
 
 # set
@@ -24,4 +24,4 @@ tags:
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/Community_82

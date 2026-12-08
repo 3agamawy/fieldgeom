@@ -75,7 +75,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:343](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-centre()]] - `calls` [EXTRACTED]
 - [[dot-grow()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
+- [[Builder_1]] - `method` [EXTRACTED]
 - [[dot()_1]] - `calls` [INFERRED]
 - [[uint32_t_56]] - `references` [EXTRACTED]
 

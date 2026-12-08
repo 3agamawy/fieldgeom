@@ -31,11 +31,11 @@ inline PoseScore full_score(const Placed* solids, std::uint32_t count, const Bal
 - [[Placed_6]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[is_open()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

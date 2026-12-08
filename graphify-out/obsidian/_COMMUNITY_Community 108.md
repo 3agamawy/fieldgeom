@@ -1,11 +1,11 @@
 ---
 type: community
-members: 54
+members: 55
 ---
 
 # Community 108
 
-**Members:** 54 nodes
+**Members:** 55 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,7 +20,6 @@ Where its members come from:
 - [[Nearest_3]] - code
 - [[Stretch]] - code - include/fieldgeom/brep/kernel.h
 - [[a]] - code - include/fieldgeom/brep/kernel.h
-- [[add_ellipse()]] - code - src/brep/bezier.cpp
 - [[aim()]] - code - src/brep/kernel.cpp
 - [[aim_radial()]] - code - src/brep/kernel.cpp
 - [[b]] - code - include/fieldgeom/brep/kernel.h
@@ -50,6 +49,7 @@ Where its members come from:
 - [[nearest_on_line()]] - code - src/brep/kernel.cpp
 - [[normal_at()]] - code - src/brep/kernel.cpp
 - [[offer_ends()]] - code - src/brep/kernel.cpp
+- [[on_stretch()]] - code - src/brep/kernel.cpp
 - [[operator-()]] - code - include/fieldgeom/core/interval.h
 - [[p0]] - code - src/brep/kernel.cpp
 - [[p1]] - code - src/brep/kernel.cpp
@@ -62,6 +62,7 @@ Where its members come from:
 - [[sqr()]] - code - include/fieldgeom/core/interval.h
 - [[sqrt()]] - code - include/fieldgeom/core/interval.h
 - [[start_of()]] - code - src/brep/kernel.cpp
+- [[stretch_box()]] - code - src/brep/face_set_build.cpp
 - [[sweep_2]] - code - include/fieldgeom/brep/kernel.h
 - [[t0]] - code - include/fieldgeom/brep/kernel.h
 - [[t1]] - code - include/fieldgeom/brep/kernel.h
@@ -77,28 +78,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 12]]
-- 34 edges to [[_COMMUNITY_Community 22]]
-- 15 edges to [[_COMMUNITY_Community 6]]
-- 15 edges to [[_COMMUNITY_Community 40]]
+- 49 edges to [[_COMMUNITY_Community 68]]
+- 35 edges to [[_COMMUNITY_Community 22]]
+- 12 edges to [[_COMMUNITY_Community 12]]
 - 12 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 239]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 154]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 211]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_B-spline Forms]]
-- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 260]]
-- 1 edge to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 251]]
 
 ## Top bridge nodes
 - [[Stretch]] - degree 37, connects to 12 communities
-- [[normal_at()]] - degree 15, connects to 7 communities
 - [[sqr()]] - degree 40, connects to 6 communities
 - [[sqrt()]] - degree 33, connects to 6 communities
-- [[box_of()]] - degree 15, connects to 4 communities
+- [[normal_at()]] - degree 15, connects to 6 communities
+- [[kernel.cpp]] - degree 31, connects to 4 communities

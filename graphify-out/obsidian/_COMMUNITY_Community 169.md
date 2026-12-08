@@ -14,28 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-append_utf8()]] - code - src/core/json_value.cpp
-- [[dot-array()]] - code - src/core/json_value.cpp
-- [[dot-document()]] - code - src/core/json_value.cpp
-- [[dot-fail()_2]] - code - src/core/json_value.cpp
-- [[dot-hex4()]] - code - src/core/json_value.cpp
-- [[dot-more()]] - code - src/core/json_value.cpp
-- [[dot-number()_3]] - code - src/core/json_value.cpp
-- [[dot-object()]] - code - src/core/json_value.cpp
-- [[dot-peek()_1]] - code - src/core/json_value.cpp
-- [[dot-skip_space()_1]] - code - src/core/json_value.cpp
-- [[dot-string()]] - code - src/core/json_value.cpp
-- [[dot-utf8()]] - code - src/core/json_value.cpp
-- [[dot-value()_1]] - code - src/core/json_value.cpp
-- [[dot-word()_1]] - code - src/core/json_value.cpp
-- [[Parser]] - code - src/core/json_value.cpp
-- [[at_]] - code - src/core/json_value.cpp
-- [[line__1]] - code - src/core/json_value.cpp
-- [[line_start__1]] - code - src/core/json_value.cpp
-- [[size_t_14]] - code
-- [[string_28]] - code
-- [[text__1]] - code - src/core/json_value.cpp
-- [[uint32_t_20]] - code
+- [[dot-bound()]] - code - src/step/reader_impl.h
+- [[dot-curve()]] - code - src/step/reader_impl.h
+- [[dot-edge()]] - code - src/step/reader_impl.h
+- [[dot-face()]] - code - src/step/reader_impl.h
+- [[dot-flag()_1]] - code - src/step/reader_impl.h
+- [[dot-follow_item()]] - code - src/step/reader_impl.h
+- [[dot-missing_face()]] - code - src/step/reader_impl.h
+- [[dot-set_range()]] - code - src/step/reader_impl.h
+- [[dot-shell()]] - code - src/step/reader_impl.h
+- [[dot-stopped()]] - code - src/step/reader_impl.h
+- [[dot-surface()_2]] - code - src/step/reader_impl.h
+- [[dot-vertex()]] - code - src/step/reader_impl.h
+- [[Face_7]] - code
+- [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
+- [[Readerbound()]] - code - src/step/reader_topology.cpp
+- [[Readeredge()]] - code - src/step/reader_topology.cpp
+- [[Readerface()]] - code - src/step/reader_topology.cpp
+- [[Readershell()]] - code - src/step/reader_topology.cpp
+- [[Readersolid()]] - code - src/step/reader_topology.cpp
+- [[Solid_5]] - code
+- [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
+- [[uint32_t_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,13 +45,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 41 edges to [[_COMMUNITY_Community 7]]
+- 18 edges to [[_COMMUNITY_Community 8]]
+- 15 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[Parser]] - degree 25, connects to 2 communities
-- [[dot-word()_1]] - degree 6, connects to 2 communities
-- [[dot-value()_1]] - degree 12, connects to 1 community
-- [[dot-object()]] - degree 9, connects to 1 community
-- [[dot-array()]] - degree 8, connects to 1 community
+- [[reader_topology.cpp]] - degree 15, connects to 5 communities
+- [[dot-stopped()]] - degree 10, connects to 5 communities
+- [[Readerface()]] - degree 19, connects to 4 communities
+- [[Readeredge()]] - degree 18, connects to 3 communities
+- [[Readershell()]] - degree 18, connects to 3 communities

@@ -23,6 +23,6 @@ Diagnostics::Diagnostics(std::size_t max_per_code) : max_per_code_(max_per_code)
 
 ## Connections
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

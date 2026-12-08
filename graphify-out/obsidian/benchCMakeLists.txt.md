@@ -1,11 +1,11 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "document"
-community: "Community 214"
+community: "Community 153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_153
 ---
 
 # bench/CMakeLists.txt
@@ -17,9 +17,9 @@ File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMak
 
 Recent commits:
 
-- 2026-12-07 · `986ce8b6` · bench: fg_speed_check, the graphics card against all cores at the same error
-- 2026-12-05 · `29f2f83e` · bench: time per answer for the bracket and the assembly
-- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-07 · `986ce8b68` · bench: fg_speed_check, the graphics card against all cores at the same error
+- 2026-12-05 · `29f2f83ea` · bench: time per answer for the bracket and the assembly
+- 2026-12-03 · `f643d8ee6` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 Opening comment:
 
@@ -67,4 +67,4 @@ Opening comment:
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[The harness records the compiler and the build type with every run]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_214
+#graphify/document #graphify/EXTRACTED #community/Community_153

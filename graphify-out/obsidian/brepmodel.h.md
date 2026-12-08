@@ -18,10 +18,10 @@ File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/
 
 Recent commits:
 
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
-- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -239,10 +239,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[BSplineCurve]] - `contains` [EXTRACTED]
 - [[CoEdge]] - `contains` [EXTRACTED]
-- [[Curve]] - `contains` [EXTRACTED]
+- [[Curve_1]] - `contains` [EXTRACTED]
 - [[CurveKind]] - `contains` [EXTRACTED]
 - [[Edge]] - `contains` [EXTRACTED]
 - [[Face]] - `contains` [EXTRACTED]
@@ -267,9 +267,9 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/fingerprint.h"
 type: "code"
-community: "Community 40"
+community: "Community 186"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_186
 ---
 
 # graph/fingerprint.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/graph/fingerprint.h](vscode://file/C:/Users/3agamawy/fie
 
 Recent commits:
 
-- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
+- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 
 Opening comment:
 
@@ -85,7 +85,6 @@ Opening comment:
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_186

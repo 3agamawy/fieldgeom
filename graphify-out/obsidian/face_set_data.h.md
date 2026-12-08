@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # face_set_data.h
@@ -18,9 +18,9 @@ File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/br
 
 Recent commits:
 
-- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -228,7 +228,7 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
-- [[Model_11]] - `imports` [EXTRACTED]
+- [[Model_21]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]
@@ -252,6 +252,6 @@ Opening comment:
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

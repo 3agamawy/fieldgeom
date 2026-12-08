@@ -18,8 +18,8 @@ File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/com
 
 Recent commits:
 
-- 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
-- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
+- 2026-12-05 · `f6b0b014f` · compile: the graph becomes leaves and a tape
 
 Opening comment:
 
@@ -587,12 +587,12 @@ Opening comment:
 - [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
-- [[number()_4]] - `contains` [EXTRACTED]
+- [[number()_5]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
 - [[to_world()_1]] - `contains` [EXTRACTED]
 

@@ -1,0 +1,59 @@
+---
+type: community
+members: 26
+---
+
+# Community 15
+
+**Members:** 26 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
+- [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
+- [[Cli]] - code
+- [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
+- [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
+- [[FeaturesSaysWhatAnEditDidToAFeature]] - code
+- [[FingerprintPrintsTheCodeAndTheEquation]] - code
+- [[InspectSaysWhatIsInAFile]] - code
+- [[NamesFromAFileCannotBreakThePage]] - code
+- [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
+- [[ProbeNamesTheOccurrenceAndWritesJson]] - code
+- [[ProbeReadsManyPointsFromAFile]] - code
+- [[ProbeRefusesWhatItCannotAnswer]] - code
+- [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
+- [[SaysHowItIsUsed]] - code
+- [[TEST()_4]] - code - tests/cli_test.cpp
+- [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
+- [[ThePageHoldsTheFingerprintOfEverySolid]] - code
+- [[ThePageHoldsTheReportAndTheEdges]] - code
+- [[ThePlanesCutAcrossEachAxisAndReachBeyondTheModel]] - code
+- [[ViewCallsAFileWithoutASolidNoSolidAndNotFailed]] - code
+- [[ViewCutsAShapeFile]] - code
+- [[ViewDrawsTheSurfaceOfAShapeFile]] - code
+- [[ViewTakesTheNumberOfSlices]] - code
+- [[ViewWritesOnePagePerModelAndAnIndex]] - code
+- [[WrongUsageIsAnErrorWithAReason]] - code
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_15
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 190]]
+- 5 edges to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 170]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+
+## Top bridge nodes
+- [[TEST()_4]] - degree 41, connects to 5 communities

@@ -18,11 +18,11 @@ File [src/brep/tessellate.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/bre
 
 Recent commits:
 
-- 2026-12-06 · `8802062b` · brep: find a vertex on a closed B-spline curve from every low point, not the first
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-06 · `8802062b1` · brep: find a vertex on a closed B-spline curve from every low point, not the first
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
 
 > [!abstract]- Full source (440 lines)
 > ```cpp

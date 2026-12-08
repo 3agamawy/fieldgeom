@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 170"
+community: "Community 242"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_242
 ---
 
 # Cell
@@ -31,13 +31,13 @@ struct Cell {
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[count_8]] - `defines` [EXTRACTED]
-- [[error_1]] - `defines` [EXTRACTED]
+- [[error_3]] - `defines` [EXTRACTED]
 - [[evaluate()_2]] - `references` [EXTRACTED]
-- [[first_3]] - `defines` [EXTRACTED]
-- [[side_2]] - `defines` [EXTRACTED]
+- [[first_4]] - `defines` [EXTRACTED]
+- [[side_5]] - `defines` [EXTRACTED]
 - [[uint32_t_55]] - `references` [EXTRACTED]
-- [[x_9]] - `defines` [EXTRACTED]
-- [[y_6]] - `defines` [EXTRACTED]
-- [[z_8]] - `defines` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
+- [[y_8]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_242

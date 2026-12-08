@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 16"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_16
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -16,22 +16,15 @@ tags:
 
 **Why:** Results with culling are identical to results without, because nothing that could affect a result is removed
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.4 Floating point
-> - The reference backend computes in IEEE float64, compiled without fast-math and without fused
->   multiply-add contraction. A unit test detects either.
-> - `Interval` rounds outward by stepping each computed bound to the next representable number
->   (`std::nextafter`). Basic operations and square root are correctly rounded by IEEE 754, so one
->   step encloses the exact result. No rounding mode is changed, so there is no hidden global state
->   and the code is safe under threads and optimization.
-> - **The reference backend evaluates point values as degenerate intervals.** The half-width of the
->   result is the rounding error, reported in `error_bound`. It costs a small constant factor, which
->   is acceptable for a reference whose job is to be right.
-> - Kernels are written once as templates over the scalar type and instantiated for `double` (the
->   later fast path) and `Interval` (reference values and ranges).
-> - Kernels use only correctly rounded operations. Angles on a surface are compared through sines and
->   cosines obtained from coordinates, not through inverse trigonometric functions.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
+> For a min node over a region, child `j` is dropped when its lower bound over the region is strictly
+> greater than the smallest upper bound among the children. For a max node, the mirror rule. A
+> dropped child can never win anywhere in the region, not even on a tie, so evaluating the pruned
+> program gives the same value, the same winner and the same patch id as evaluating the full one.
+> This is the rule in Keeter 2020 applied to leaves. Barbier 2025 arrives at the same rule from
+> values at the cell centre and confirms that the pruned tree is value-preserving.
 
-Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
+Open in VS Code: [docs/ARCHITECTURE.md:834](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:834)
 
 Groups it belongs to:
 
@@ -51,4 +44,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 171"
+community: "Community 25"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_25
 ---
 
 # seam
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:60](vscode://file/C:/Users/3
 ## Connections
 - [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_25

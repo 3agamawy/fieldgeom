@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 190"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_190
 ---
 
 # json_number()
@@ -32,6 +32,6 @@ std::string json_number(double v) {
 - [[JsonWriter]] - `references` [INFERRED]
 - [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_190

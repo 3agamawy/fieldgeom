@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 149"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_110
 ---
 
 # reader.cpp
@@ -18,12 +18,12 @@ File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/re
 
 Recent commits:
 
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `02b021ff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
-- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `02b021fff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
+- 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 > [!abstract]- Full source (648 lines)
 > ```cpp
@@ -718,4 +718,4 @@ Recent commits:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_110

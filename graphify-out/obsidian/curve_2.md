@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 165"
-location: "L48"
+community: "Community 106"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_165
+  - community/Community_106
 ---
 
 # curve
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:48)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:103)
 
 ```cpp
-  std::uint64_t id, curve, v0, v1;
+  P<R> n;               // Line, Point: the stored normal. Circle: NR NZ
+  std::uint32_t curve;  // in PartsT::curves
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XEdge]] - `defines` [EXTRACTED]
+- [[UseT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_165
+#graphify/code #graphify/EXTRACTED #community/Community_106

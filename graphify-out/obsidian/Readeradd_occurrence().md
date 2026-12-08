@@ -36,7 +36,7 @@ void Reader::add_occurrence(std::uint32_t parent, std::uint32_t child, const Tra
 - [[Reader]] - `method` [EXTRACTED]
 - [[Transform_2]] - `references` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[string_20]] - `references` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

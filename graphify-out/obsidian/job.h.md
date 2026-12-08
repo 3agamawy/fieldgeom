@@ -18,7 +18,7 @@ File [include/fieldgeom/core/job.h](vscode://file/C:/Users/3agamawy/fieldgeom/in
 
 Recent commits:
 
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 

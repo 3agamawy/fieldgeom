@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 86"
-location: "L199"
+community: "Community 38"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_38
 ---
 
 # size_of()
@@ -14,27 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:199](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:199)
+in [[curves.cpp]] · [src/boundary/curves.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:25)
 
 ```cpp
-FG_HD int size_of(std::uint32_t head) {
-  switch (head & 15U) {
-    case kLine:
-      return 11;
-    case kCircle:
-      return (((head >> 4) & kArcMask) != 0U) ? 23 : 11;
-    default:
-      return 6;  // Point, Redo, Dark
-  }
-}
+Vec3 size_of(const Box3& b) { return b.hi - b.lo; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
-- [[vote()]] - `calls` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[followed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_38

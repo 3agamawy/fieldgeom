@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 56
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Plan]] - code - include/fieldgeom/brep/brick_tree.h
-- [[deepest_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[entries_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[eps]] - code - include/fieldgeom/brep/brick_tree.h
-- [[far_error_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[half_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[mid_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[most_cells]] - code - include/fieldgeom/brep/brick_tree.h
-- [[most_error_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[same_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[slack_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[tolerance_4]] - code - include/fieldgeom/brep/brick_tree.h
-- [[worth_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - code
+- [[ADesignWithoutATableSaysWhy]] - code
+- [[ATableOfARandomDesignIsRight]] - code
+- [[Boundary_1]] - code
+- [[EdgesWithoutAClosedFormAreFitted]] - code
+- [[EveryDesignAgreesWithItsFormula]] - code
+- [[TEST()_19]] - code - tests/boundary_test.cpp
+- [[design()]] - code - tests/boundary_test.cpp
+- [[half_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[shared_ptr_21]] - code
+- [[string_71]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[Plan]] - degree 23, connects to 5 communities
+- [[TEST()_19]] - degree 12, connects to 4 communities
+- [[design()]] - degree 5, connects to 2 communities
+- [[string_71]] - degree 2, connects to 1 community
+- [[half_2]] - degree 2, connects to 1 community

@@ -34,9 +34,9 @@ struct Zero {
 - [[Isolator]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[bound_3]] - `defines` [EXTRACTED]
-- [[hi_6]] - `defines` [EXTRACTED]
+- [[hi_7]] - `defines` [EXTRACTED]
 - [[isolate()]] - `references` [EXTRACTED]
-- [[lo_6]] - `defines` [EXTRACTED]
-- [[simple_1]] - `defines` [EXTRACTED]
+- [[lo_7]] - `defines` [EXTRACTED]
+- [[simple]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

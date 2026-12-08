@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 40"
+community: "Community 68"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_68
 ---
 
 # interval.h
@@ -18,8 +18,8 @@ File [include/fieldgeom/core/interval.h](vscode://file/C:/Users/3agamawy/fieldge
 
 Recent commits:
 
-- 2026-12-05 · `ab9c5065` · core: interval operations that are exact by nature add no width
-- 2026-12-05 · `e33642bb` · core: Interval with outward rounding (P2 criterion 1)
+- 2026-12-05 · `ab9c50657` · core: interval operations that are exact by nature add no width
+- 2026-12-05 · `e33642bbf` · core: Interval with outward rounding (P2 criterion 1)
 
 Opening comment:
 
@@ -246,7 +246,7 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
-- [[hull()]] - `contains` [EXTRACTED]
+- [[hull()_1]] - `contains` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
 - [[is()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
@@ -264,4 +264,4 @@ Opening comment:
 - [[sqrt()]] - `contains` [EXTRACTED]
 - [[up()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_68

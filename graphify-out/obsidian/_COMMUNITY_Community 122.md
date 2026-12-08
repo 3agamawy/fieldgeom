@@ -21,22 +21,22 @@ Where its members come from:
 - [[None_1]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_4]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_3]] - code - include/fieldgeom/brep/face_set.h
 - [[bound_only_1]] - code - include/fieldgeom/brep/face_set.h
 - [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
 - [[closed]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[exact_1]] - code - include/fieldgeom/brep/face_set.h
+- [[exact_2]] - code - include/fieldgeom/brep/face_set.h
 - [[face_5]] - code - include/fieldgeom/brep/face_set.h
 - [[faces_3]] - code - include/fieldgeom/brep/face_set.h
-- [[gradient_1]] - code - include/fieldgeom/brep/face_set.h
+- [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
 - [[id]] - code - include/fieldgeom/brep/face_set.h
 - [[inside_out]] - code - include/fieldgeom/brep/face_set.h
 - [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_2]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_8]] - code
+- [[tolerance_1]] - code - include/fieldgeom/brep/face_set.h
+- [[uint32_t_7]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[value_2]] - code - include/fieldgeom/brep/face_set.h
@@ -49,16 +49,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
+- [[FaceSetSample]] - degree 15, connects to 5 communities
 - [[FaceSetInfo]] - degree 15, connects to 4 communities
-- [[FaceSetSample]] - degree 15, connects to 4 communities
 - [[SignBy]] - degree 6, connects to 1 community
 - [[FaceSetinfo()]] - degree 3, connects to 1 community

@@ -22,7 +22,7 @@ std::string wrap(std::string_view data) { return std::string(kHead) + std::strin
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[string_14]] - `references` [EXTRACTED]
 - [[string_view_7]] - `references` [EXTRACTED]

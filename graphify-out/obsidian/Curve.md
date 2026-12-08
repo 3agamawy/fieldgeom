@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 60"
-location: "L91"
+community: "Community 171"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_171
 ---
 
 # Curve
@@ -14,41 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Curve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:91)
+`fg::boundary::Curve` · in [[curves.h]] · [src/boundary/curves.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:47)
 
 ```cpp
 struct Curve {
-  CurveKind kind = CurveKind::Unsupported;
-  Frame3 frame;
-  // Circle: {r}. Ellipse: {a, b}. Hyperbola: {a, b}. Parabola: {f}.
-  std::array<double, 2> params{};
-  // BSpline: index into Model::splines, or kNoIndex when its data could not be read.
-  std::uint32_t spline = kNoIndex;
-  SourceRef source;
+  brep::CurveKind kind = brep::CurveKind::Line;  // line, circle, ellipse, or B-spline when fitted
+  Frame3 f;
+  double a = 0.0;
+  double b = 0.0;
+  double lo = 0.0;  // the stretch of the parameter that matters
+  double hi = kTurn;
+  bool closed = true;
+  // Fitted: cubic Bezier pieces, four points each and the last shared with the next. Piece i runs
+  // over the parameters i to i + 1.
+  std::vector<Vec3> bezier;
+  std::vector<std::uint32_t> on;  // the surfaces that hold the curve
+
+  Vec3 at(double t) const;
+  Vec3 along(double t) const;  // the derivative
+  double speed() const;        // the length of the derivative is at most this
+  double radius() const;       // the smallest radius of curvature, roughly
 };
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-along()]] - `method` [EXTRACTED]
+- [[dot-at()]] - `method` [EXTRACTED]
+- [[dot-radius()]] - `method` [EXTRACTED]
+- [[dot-speed()]] - `method` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[Found]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
-- [[SourceRef]] - `references` [EXTRACTED]
-- [[array_7]] - `references` [EXTRACTED]
-- [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[conic_polyline()]] - `references` [EXTRACTED]
-- [[frame_7]] - `defines` [EXTRACTED]
-- [[has_data()]] - `references` [EXTRACTED]
-- [[kind_20]] - `defines` [EXTRACTED]
-- [[one_edge()]] - `references` [EXTRACTED]
-- [[parameter_of()]] - `references` [EXTRACTED]
-- [[params_2]] - `defines` [EXTRACTED]
-- [[point_at()_2]] - `references` [EXTRACTED]
-- [[read_spline()]] - `references` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
-- [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_29]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[bezier_1]] - `defines` [EXTRACTED]
+- [[closed_2]] - `defines` [EXTRACTED]
+- [[curves.h]] - `contains` [EXTRACTED]
+- [[f_1]] - `defines` [EXTRACTED]
+- [[hi_3]] - `defines` [EXTRACTED]
+- [[kind_11]] - `defines` [EXTRACTED]
+- [[lo_3]] - `defines` [EXTRACTED]
+- [[on]] - `defines` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[vector_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_171

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 132"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_132
 ---
 
 # Size
@@ -27,9 +27,9 @@ struct Size {
 
 ## Connections
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[name_24]] - `defines` [EXTRACTED]
+- [[name_8]] - `defines` [EXTRACTED]
 - [[sizes_of()]] - `references` [EXTRACTED]
-- [[string_view_20]] - `references` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 - [[zero_ok]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_132

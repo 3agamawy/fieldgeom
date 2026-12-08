@@ -26,14 +26,14 @@ struct Stand {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_7]] - `references` [EXTRACTED]
+- [[FaceSet_10]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
 - [[ask()_1]] - `references` [EXTRACTED]
-- [[at_8]] - `defines` [EXTRACTED]
+- [[at_9]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
-- [[set_1]] - `defines` [EXTRACTED]
+- [[set_2]] - `defines` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

@@ -18,7 +18,7 @@ File [tests/part21_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/par
 
 Recent commits:
 
-- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
+- 2026-12-03 · `a617feb57` · P1.2: exchange-file parser
 
 Opening comment:
 
@@ -815,7 +815,7 @@ Opening comment:
 - [[P1.2 exchange-file parser, tests first]] - `references` [INFERRED]
 - [[Parsed]] - `contains` [EXTRACTED]
 - [[RecordingJob]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_21]] - `contains` [EXTRACTED]
 - [[all_messages()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -831,9 +831,9 @@ Opening comment:
 - [[many_instances()]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[wrap()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

@@ -1,11 +1,11 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 5"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_47
 ---
 
 # README.md
@@ -17,15 +17,15 @@ File [README.md](vscode://file/C:/Users/3agamawy/fieldgeom/README.md) · 314 lin
 
 Recent commits:
 
-- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
-- 2026-12-06 · `3693c6f3` · README: the shape file's node kinds as accepted today
-- 2026-12-06 · `c59db88b` · README: step 2 done, with its interactive and measured results
-- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-04 · `0b0d6261` · docs: research/references lists the reference papers with links
-- 2026-12-04 · `975a5106` · docs: README shows interactives 7 and 8 under the GPU comparison
-- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
-- 2026-12-04 · `2e07f66c` · docs: README brought up to date after step 1
-- 2026-12-03 · `c203fbe5` · docs: add README with project description and phase plan
+- 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
+- 2026-12-06 · `3693c6f36` · README: the shape file's node kinds as accepted today
+- 2026-12-06 · `c59db88bf` · README: step 2 done, with its interactive and measured results
+- 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-04 · `0b0d62616` · docs: research/references lists the reference papers with links
+- 2026-12-04 · `975a5106d` · docs: README shows interactives 7 and 8 under the GPU comparison
+- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
+- 2026-12-04 · `2e07f66cf` · docs: README brought up to date after step 1
+- 2026-12-03 · `c203fbe58` · docs: add README with project description and phase plan
 
 ### Full text
 
@@ -358,4 +358,4 @@ errors, and 1 when it could not be read at all.
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
 - [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_5
+#graphify/document #graphify/EXTRACTED #community/Community_47

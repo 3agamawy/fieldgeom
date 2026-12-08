@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 48"
-location: "L349"
+community: "Community 66"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_66
 ---
 
 # places
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:349)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:111)
 
 ```cpp
-  std::vector<fg::gpu::Place> places;
+  Array<Place> places;  // of the cells
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Standing]] - `defines` [EXTRACTED]
+- [[Tree]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_66

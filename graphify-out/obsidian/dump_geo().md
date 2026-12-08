@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 238"
+community: "Expected Geometry Data"
 location: "L1343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Expected_Geometry_Data
 ---
 
 # dump_geo()
@@ -30,4 +30,4 @@ def dump_geo(g):
 - [[hx()]] - `calls` [EXTRACTED]
 - [[vec3()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

@@ -18,7 +18,7 @@ Where its members come from:
 - [[Anchors]] - code - include/fieldgeom/brep/brick_parts.h
 - [[CellSum]] - code - include/fieldgeom/brep/brick_tree.h
 - [[VoteSum]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[count_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[far]] - code - include/fieldgeom/brep/brick_parts.h
 - [[in]] - code - include/fieldgeom/brep/brick_tree.h
@@ -30,7 +30,7 @@ Where its members come from:
 - [[out_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tau]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[x_1]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 11]]
 - 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
 - [[Anchors]] - degree 12, connects to 2 communities

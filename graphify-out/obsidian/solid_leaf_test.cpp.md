@@ -18,9 +18,9 @@ File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests
 
 Recent commits:
 
-- 2026-12-06 · `54f04118` · eval: a witness completes a value only on a known side
-- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
+- 2026-12-06 · `54f041186` · eval: a witness completes a value only on a known side
+- 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
 
 Opening comment:
 
@@ -556,14 +556,14 @@ Opening comment:
 ## Connections
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_1]] - `contains` [EXTRACTED]
-- [[TEST()_14]] - `contains` [EXTRACTED]
+- [[TEST()_16]] - `contains` [EXTRACTED]
 - [[Tally_1]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[both()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()]] - `contains` [EXTRACTED]
+- [[compare()_1]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -572,11 +572,11 @@ Opening comment:
 - [[load()_1]] - `contains` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[only()_1]] - `contains` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_2]] - `contains` [EXTRACTED]
 - [[placed()_2]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

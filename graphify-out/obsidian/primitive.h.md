@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # primitive.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/prim/primitive.h](vscode://file/C:/Users/3agamawy/fieldg
 
 Recent commits:
 
-- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `1a50aae7a` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -96,7 +96,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[Params_1]] - `contains` [EXTRACTED]
 - [[Sample]] - `contains` [EXTRACTED]
 - [[Shape_1]] - `contains` [EXTRACTED]
@@ -108,9 +108,9 @@ Opening comment:
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

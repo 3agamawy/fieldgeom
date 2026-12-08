@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 73"
-location: "L69"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:69)
+in [[program.h]] · [include/fieldgeom/compile/program.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:83)
 
 ```cpp
   Op op = Op::Leaf;

@@ -21,6 +21,6 @@ tags:
 - [[Ref]] - `references` [EXTRACTED]
 - [[kinds()_1]] - `references` [EXTRACTED]
 - [[parts()]] - `references` [EXTRACTED]
-- [[sides()]] - `references` [EXTRACTED]
+- [[sides()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

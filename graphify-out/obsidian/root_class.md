@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 114"
-location: "L87"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:87)
+in [[program.h]] · [include/fieldgeom/compile/program.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:101)
 
 ```cpp
   DistanceClass root_class;

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 83"
-location: "L155"
+location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:155)
+in [[engine.cpp]] · [src/api/engine.cpp:189](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:189)
 
 ```cpp
 Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
@@ -25,6 +25,6 @@ Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
 - [[dot-wait()]] - `calls` [INFERRED]
 - [[cancel]] - `calls` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

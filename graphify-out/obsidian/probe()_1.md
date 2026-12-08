@@ -75,7 +75,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   if (scene == nullptr) return 1;
   // What the field cannot answer, said once, before the answers.
   for (const Diagnostic& d : scene->diagnostics.items()) {
-    if (d.severity != Severity::Info) {
+    if (d.severity != Severity::Info || d.code == "scene.no_faces") {
       err += std::string("fg probe: ") + to_string(d.severity) + " " + d.code + ": " + d.message +
              (d.effect.empty() ? "" : " (" + d.effect + ")") + "\n";
     }
@@ -102,6 +102,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 <!-- context:end -->
 
 ## Connections
+- [[dot-field()_1]] - `calls` [INFERRED]
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[dot-items()]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
@@ -110,9 +111,9 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
 - [[run()_3]] - `calls` [INFERRED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[to_string()]] - `calls` [INFERRED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
+- [[vector_11]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 

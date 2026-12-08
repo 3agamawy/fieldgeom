@@ -42,11 +42,11 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [EXTRACTED]
 - [[probe()_1]] - `calls` [INFERRED]
-- [[string_45]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 

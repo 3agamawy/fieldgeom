@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.h"
 type: "code"
-community: "Community 175"
+community: "Community 153"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_153
 ---
 
 # Registry
@@ -34,8 +34,8 @@ class Registry {
 - [[Benchmark]] - `references` [EXTRACTED]
 - [[benchmarks_]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
+- [[run()]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_153

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 138"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_138
 ---
 
 # reader_test.cpp
@@ -18,11 +18,11 @@ File [tests/reader_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/rea
 
 Recent commits:
 
-- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
+- 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `120dcd902` · P1: reader test against the generated STEP files
 
 Opening comment:
 
@@ -733,10 +733,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
 - [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - `rationale_for` [INFERRED]
 - [[GeneratedFile]] - `contains` [EXTRACTED]
-- [[Model_17]] - `imports` [EXTRACTED]
+- [[Model_23]] - `imports` [EXTRACTED]
 - [[P1 criterion 3 geometry within one unit in the last place]] - `implements` [INFERRED]
 - [[P1 criterion 4 units (the mm, inch and metre models agree)]] - `implements` [INFERRED]
 - [[P1 criterion 5 topology checks (closed, oriented, genus; damaged models report their defect)]] - `implements` [INFERRED]
@@ -789,10 +789,10 @@ Opening comment:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[spline_surface()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[with_spline_surface()]] - `contains` [EXTRACTED]
 - [[within_ulp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_138

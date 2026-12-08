@@ -29,6 +29,14 @@ struct Scene {
   std::vector<SceneOccurrence> occurrences;
   // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
   std::shared_ptr<const compile::Program> program;
+  // A shape file only: the same part as one solid with exact distances
+  // (fieldgeom/boundary/table.h). Null when its faces could not be worked out: scene.no_faces in
+  // the diagnostics says why.
+  std::shared_ptr<const compile::Program> exact;
+  // What to ask about distances. The engine's jobs ask program first where that is quicker.
+  const std::shared_ptr<const compile::Program>& field() const {
+    return exact != nullptr ? exact : program;
+  }
   // What building the field found, after the import's own diagnostics: face_set.* for what a
   // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
   // scene.part_not_placed, scene.bad_occurrence.
@@ -38,6 +46,7 @@ struct Scene {
 <!-- context:end -->
 
 ## Connections
+- [[dot-field()_1]] - `method` [EXTRACTED]
 - [[As built in step 2 an import becomes one field, apiScene]] - `implements` [INFERRED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `rationale_for` [INFERRED]
@@ -49,16 +58,17 @@ struct Scene {
 - [[SceneOccurrence]] - `references` [EXTRACTED]
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
-- [[diagnostics_5]] - `defines` [EXTRACTED]
+- [[diagnostics_4]] - `defines` [EXTRACTED]
+- [[exact_6]] - `defines` [EXTRACTED]
 - [[features_6]] - `defines` [EXTRACTED]
 - [[graph_4]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
 - [[occurrences_1]] - `defines` [EXTRACTED]
-- [[program_4]] - `defines` [EXTRACTED]
-- [[root_5]] - `defines` [EXTRACTED]
+- [[program_5]] - `defines` [EXTRACTED]
+- [[root_6]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[shared_ptr_18]] - `references` [EXTRACTED]
 - [[solids_5]] - `defines` [EXTRACTED]
-- [[vector_59]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

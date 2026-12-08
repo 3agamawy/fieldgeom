@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 137"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_173
 ---
 
 # shape.h
@@ -18,8 +18,8 @@ File [include/fieldgeom/graph/shape.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
 
@@ -140,6 +140,7 @@ Opening comment:
 
 ## Connections
 - [[Shape]] - `contains` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
@@ -155,7 +156,7 @@ Opening comment:
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_173

@@ -18,7 +18,7 @@ File [src/version.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/version.cpp
 
 Recent commits:
 
-- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-03 · `f643d8ee6` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 > [!abstract]- Full source (9 lines)
 > ```cpp

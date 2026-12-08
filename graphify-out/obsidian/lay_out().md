@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 129"
+community: "Community 66"
 location: "L853"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_66
 ---
 
 # lay_out()
@@ -48,4 +48,4 @@ void lay_out(Exec& run, int deepest, Tree<Exec>& tree) {
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_tree()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_66

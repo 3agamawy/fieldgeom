@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 264"
+community: "Community 17"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_17
 ---
 
 # rays_only
@@ -26,4 +26,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:64](vscode://file/C:/Use
 ## Connections
 - [[FaceSetQuery]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_17

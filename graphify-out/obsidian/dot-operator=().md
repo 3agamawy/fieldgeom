@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 219"
 location: "L633"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_219
 ---
 
 # .operator=()
@@ -23,6 +23,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:633](vscode://file/C:/User
 
 ## Connections
 - [[OnThreads]] - `method` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_219

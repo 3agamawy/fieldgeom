@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 99 lines
+File [include/fieldgeom/api/scene.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h) · 107 lines
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
+- 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
 Opening comment:
 
@@ -39,7 +40,7 @@ Opening comment:
 // in the field with the status its face set gives it, and the diagnostics say why.
 ```
 
-> [!abstract]- Full source (99 lines)
+> [!abstract]- Full source (107 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -100,6 +101,14 @@ Opening comment:
 >   std::vector<SceneOccurrence> occurrences;
 >   // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
 >   std::shared_ptr<const compile::Program> program;
+>   // A shape file only: the same part as one solid with exact distances
+>   // (fieldgeom/boundary/table.h). Null when its faces could not be worked out: scene.no_faces in
+>   // the diagnostics says why.
+>   std::shared_ptr<const compile::Program> exact;
+>   // What to ask about distances. The engine's jobs ask program first where that is quicker.
+>   const std::shared_ptr<const compile::Program>& field() const {
+>     return exact != nullptr ? exact : program;
+>   }
 >   // What building the field found, after the import's own diagnostics: face_set.* for what a
 >   // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
 >   // scene.part_not_placed, scene.bad_occurrence.
@@ -170,9 +179,9 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

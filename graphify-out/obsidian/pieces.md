@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 171"
-location: "L55"
+community: "Community 141"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_141
 ---
 
 # pieces
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:55)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:108)
 
 ```cpp
-  // An edge on a B-spline curve, a hyperbola or a parabola: its pieces in Data::curves. Then
-  // `st` says nothing.
-  std::uint32_t pieces = kNoIndex;
+  PieceCurve pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PEdge]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_141

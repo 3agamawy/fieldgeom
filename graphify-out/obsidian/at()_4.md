@@ -27,9 +27,9 @@ std::string at(const Loaded& l, Vec3 p) {
 
 ## Connections
 - [[Loaded]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

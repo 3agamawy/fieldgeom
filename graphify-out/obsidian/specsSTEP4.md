@@ -18,7 +18,7 @@ File [docs/specs/STEP4.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/
 
 Recent commits:
 
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
+- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
 
 ### Full text
 

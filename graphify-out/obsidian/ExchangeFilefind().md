@@ -29,7 +29,7 @@ std::int64_t ExchangeFile::find(std::uint64_t id) const {
 
 ## Connections
 - [[ExchangeFile]] - `method` [EXTRACTED]
-- [[int64_t]] - `references` [EXTRACTED]
+- [[int64_t_1]] - `references` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_3]] - `references` [EXTRACTED]
 

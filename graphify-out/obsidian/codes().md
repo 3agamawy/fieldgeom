@@ -28,9 +28,9 @@ std::vector<std::string> codes(const fg::Diagnostics& d) {
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[string_14]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

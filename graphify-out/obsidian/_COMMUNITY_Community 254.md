@@ -18,7 +18,7 @@ Where its members come from:
 - [[ApiVersion]] - code - include/fieldgeom/api/engine.h
 - [[major]] - code - include/fieldgeom/api/engine.h
 - [[minor]] - code - include/fieldgeom/api/engine.h
-- [[patch_5]] - code - include/fieldgeom/api/engine.h
+- [[patch_6]] - code - include/fieldgeom/api/engine.h
 - [[uint16_t_1]] - code
 
 ## Live Query (requires Dataview plugin)

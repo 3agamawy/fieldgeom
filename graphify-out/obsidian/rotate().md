@@ -23,6 +23,7 @@ constexpr Vec3 rotate(const Frame3& f, Vec3 v) { return v.x * f.x + v.y * f.y + 
 <!-- context:end -->
 
 ## Connections
+- [[dot-take_apart()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[collect()_1]] - `calls` [INFERRED]

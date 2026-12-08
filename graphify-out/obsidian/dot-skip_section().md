@@ -31,7 +31,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:206](vscode://file/C:/Users/3agamawy/f
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 - [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

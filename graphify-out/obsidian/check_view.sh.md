@@ -18,8 +18,8 @@ File [tools/check_view.sh](vscode://file/C:/Users/3agamawy/fieldgeom/tools/check
 
 Recent commits:
 
-- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
-- 2026-12-03 · `b3f32cb1` · tools: headless check of view pages, census over a set of model files
+- 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
+- 2026-12-03 · `b3f32cb1a` · tools: headless check of view pages, census over a set of model files
 
 Opening comment:
 

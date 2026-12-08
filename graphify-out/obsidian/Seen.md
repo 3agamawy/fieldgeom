@@ -32,8 +32,8 @@ struct Seen {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[distance_3]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
-- [[normal_2]] - `defines` [EXTRACTED]
-- [[point_4]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
+- [[point_3]] - `defines` [EXTRACTED]
 - [[radius_2]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 

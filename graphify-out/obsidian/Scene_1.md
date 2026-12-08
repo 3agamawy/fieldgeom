@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 188"
+community: "Community 35"
 location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_35
 ---
 
 # Scene
@@ -29,7 +29,7 @@ struct Scene {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[graph_3]] - `defines` [EXTRACTED]
 - [[random_scene()]] - `references` [EXTRACTED]
-- [[root_3]] - `defines` [EXTRACTED]
+- [[root_4]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_35

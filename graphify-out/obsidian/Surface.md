@@ -38,13 +38,13 @@ struct Surface {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
-- [[array_7]] - `references` [EXTRACTED]
-- [[box_15]] - `defines` [EXTRACTED]
+- [[array_8]] - `references` [EXTRACTED]
+- [[box_16]] - `defines` [EXTRACTED]
 - [[boxed_1]] - `defines` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[frame_8]] - `defines` [EXTRACTED]
-- [[kind_21]] - `defines` [EXTRACTED]
+- [[frame_9]] - `defines` [EXTRACTED]
+- [[kind_23]] - `defines` [EXTRACTED]
 - [[params_3]] - `defines` [EXTRACTED]
-- [[source_10]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

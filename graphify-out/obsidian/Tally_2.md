@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 48"
+community: "Community 179"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_179
 ---
 
 # Tally
@@ -22,6 +22,7 @@ struct Tally {
   std::size_t redone = 0;
   std::size_t unknown = 0;
   std::size_t wrong = 0;
+  std::size_t in_gaps = 0;   // off by more than the bound, and by no more than the file's gaps
   double used = 0.0;         // the largest part of a stated bound that was needed
   double worst_error = 0.0;  // the largest difference from the reference, in mm
   double worst_bound = 0.0;  // the largest bound stated, in mm
@@ -31,15 +32,16 @@ struct Tally {
 
 ## Connections
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[compare()_1]] - `references` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
+- [[compare()]] - `references` [EXTRACTED]
+- [[in_gaps]] - `defines` [EXTRACTED]
+- [[points_6]] - `defines` [EXTRACTED]
 - [[redone]] - `defines` [EXTRACTED]
 - [[report()]] - `references` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
-- [[unknown_5]] - `defines` [EXTRACTED]
-- [[used_2]] - `defines` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
+- [[unknown_3]] - `defines` [EXTRACTED]
+- [[used_1]] - `defines` [EXTRACTED]
 - [[worst_bound]] - `defines` [EXTRACTED]
 - [[worst_error]] - `defines` [EXTRACTED]
-- [[wrong_1]] - `defines` [EXTRACTED]
+- [[wrong]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_179

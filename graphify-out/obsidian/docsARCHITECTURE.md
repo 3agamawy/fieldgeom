@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 16"
+community: "Community 97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_97
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,21 +13,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,545 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,546 lines
 
 Recent commits:
 
-- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
-- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
-- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
-- 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
-- 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
-- 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
-- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-04 · `ade89c4d` · docs: two references retrieved in a third try; four still missing
-- 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
-- and 3 earlier
+- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
+- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
+- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
+- 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
+- 2026-12-06 · `b1a776440` · docs: part 2d as built, its report and decisions E1 to E15
+- 2026-12-05 · `536867b9f` · docs: step 2c as built, and its part of the report
+- 2026-12-05 · `b718c762d` · docs: step 2b as built, and its part of the report
+- 2026-12-05 · `04ba23d09` · docs: step 2a as built, and its report
+- 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-04 · `ade89c4d7` · docs: two references retrieved in a third try; four still missing
+- and 4 earlier
 
 ### Full text
 
@@ -123,6 +123,7 @@ New in this version:
 | kernel | brep (new) | `fg::brep` | neutral B-rep data, topology validation, the face-set kernel: closest point on trimmed faces, in-trim test, sign, face hierarchy | core, prim |
 | kernel | sweep (Phase 2) | `fg::sweep` | tool profile, motion, sweep methods | core, prim |
 | kernel | compile | `fg::compile` | lowering a graph to a program (tape), pruned sub-programs | graph, prim, brep, sweep |
+| kernel | boundary (new, 2026-12-07) | `fg::boundary` | the faces, edges and corners of a part designed here, worked out from its program as a read-only `brep` solid with exact distances (`DECISIONS.md`, U33 and G32) | compile |
 | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
 | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 | kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
@@ -1600,4 +1601,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_16
+#graphify/document #graphify/EXTRACTED #community/Community_97

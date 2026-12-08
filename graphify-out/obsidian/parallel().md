@@ -1,0 +1,31 @@
+---
+source_file: "src/boundary/curves.cpp"
+type: "code"
+community: "Community 38"
+location: "L31"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_38
+---
+
+# parallel()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[curves.cpp]] · [src/boundary/curves.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:31)
+
+```cpp
+bool parallel(const Vec3& a, const Vec3& b) { return norm(cross(a, b)) < kSame; }
+```
+<!-- context:end -->
+
+## Connections
+- [[Vec3]] - `references` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[outline()]] - `calls` [EXTRACTED]
+- [[same()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_38

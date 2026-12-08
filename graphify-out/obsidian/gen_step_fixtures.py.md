@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Expected Geometry Data"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Expected_Geometry_Data
 ---
 
 # gen_step_fixtures.py
@@ -18,16 +18,16 @@ File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tool
 
 Recent commits:
 
-- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `83f8c787` · step reader: a B-spline surface keeps the box of its control points
-- 2026-12-05 · `dbad6b5d` · test fixtures: a wedge with a fold edge and a sphere cap
-- 2026-12-03 · `936aa5bd` · P1: exact boxes along arcs, saved views are not placements, census kinds
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
-- 2026-12-03 · `120dcd90` · P1: reader test against the generated STEP files
-- 2026-12-03 · `2bbdd733` · P1 (in progress): test-file generator and generated STEP test files
+- 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
+- 2026-12-05 · `dbad6b5d5` · test fixtures: a wedge with a fold edge and a sphere cap
+- 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-03 · `120dcd902` · P1: reader test against the generated STEP files
+- 2026-12-03 · `2bbdd733d` · P1 (in progress): test-file generator and generated STEP test files
 
 Opening comment:
 
@@ -1949,7 +1949,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()_4]] - `contains` [EXTRACTED]
+- [[dot()_2]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]
@@ -1961,11 +1961,11 @@ converting that file to millimetres.
 - [[hx()]] - `contains` [EXTRACTED]
 - [[inverse()_1]] - `contains` [EXTRACTED]
 - [[main()_6]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `contains` [EXTRACTED]
+- [[make_frame()]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
 - [[neg()]] - `contains` [EXTRACTED]
-- [[norm()_4]] - `contains` [EXTRACTED]
+- [[norm()_3]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[point_line_distance()]] - `contains` [EXTRACTED]
 - [[real()]] - `contains` [EXTRACTED]
@@ -1994,4 +1994,4 @@ converting that file to millimetres.
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

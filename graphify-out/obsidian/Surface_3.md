@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 121"
+community: "Community 122"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_122
 ---
 
 # Surface
@@ -13,12 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:42)
+
+```cpp
+  None,      // not found: the value spans both signs
+  Surface,   // the point is on the surface within the bound, so no sign is needed
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_3]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
-- [[extract()]] - `references` [EXTRACTED]
+- [[SignBy]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_122

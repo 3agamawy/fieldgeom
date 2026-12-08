@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 197"
+community: "Community 31"
 location: "L35"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_31
 ---
 
 # Part 2c is done: a shape file says what its geometry is (features, named faces, datums), every feature has a state worked out from the field, edits are commands with undo; criteria 25 to 29 pass
@@ -28,4 +28,4 @@ Open in VS Code: [docs/TASKS.md:35](vscode://file/C:/Users/3agamawy/fieldgeom/do
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - `references` [EXTRACTED]
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_197
+#graphify/concept #graphify/EXTRACTED #community/Community_31

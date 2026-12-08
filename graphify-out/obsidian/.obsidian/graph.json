@@ -1,13 +1,6 @@
 {
   "colorGroups": [
     {
-      "query": "tag:#community/B-rep_Topology_Types",
-      "color": {
-        "a": 1,
-        "rgb": 15583560
-      }
-    },
-    {
       "query": "tag:#community/Diagnostics_Test_Helpers",
       "color": {
         "a": 1,

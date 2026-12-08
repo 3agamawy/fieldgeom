@@ -18,11 +18,11 @@ File [docs/reports/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports
 
 Recent commits:
 
-- 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
-- 2026-12-06 · `b1a77644` · docs: part 2d as built, its report and decisions E1 to E15
-- 2026-12-05 · `536867b9` · docs: step 2c as built, and its part of the report
-- 2026-12-05 · `b718c762` · docs: step 2b as built, and its part of the report
-- 2026-12-05 · `04ba23d0` · docs: step 2a as built, and its report
+- 2026-12-06 · `bc613362d` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
+- 2026-12-06 · `b1a776440` · docs: part 2d as built, its report and decisions E1 to E15
+- 2026-12-05 · `536867b9f` · docs: step 2c as built, and its part of the report
+- 2026-12-05 · `b718c762d` · docs: step 2b as built, and its part of the report
+- 2026-12-05 · `04ba23d09` · docs: step 2a as built, and its report
 
 ### Full text
 

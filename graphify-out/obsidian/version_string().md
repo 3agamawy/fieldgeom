@@ -23,7 +23,7 @@ const char* version_string() noexcept { return FG_VERSION_STRING; }
 
 ## Connections
 - [[run()_3]] - `calls` [INFERRED]
-- [[run()_2]] - `calls` [INFERRED]
+- [[run()]] - `calls` [INFERRED]
 - [[version.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_214

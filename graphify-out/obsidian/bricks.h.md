@@ -18,10 +18,10 @@ File [include/fieldgeom/brep/bricks.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
-- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
+- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
+- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
 
@@ -134,9 +134,9 @@ Opening comment:
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[motion_options()]] - `contains` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

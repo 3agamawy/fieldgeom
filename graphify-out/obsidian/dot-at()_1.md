@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 136"
-location: "L115"
+community: "Community 77"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_77
 ---
 
 # .at()
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:115)
+in [[scene.cpp]] · [src/api/scene.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:104)
 
 ```cpp
-  double at(Vec3 p) {
-    p_ = p;
-    i_ = 0;
-    const double v = sum();
-    EXPECT_EQ(i_, text_.size()) << text_.substr(i_, 40);
-    return v;
+  const io::Component* at(std::uint32_t c) const {
+    const std::vector<io::Component>& all = s_.import.assembly.components;
+    return c < all.size() ? &all[c] : nullptr;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
+- [[dot-component()]] - `calls` [EXTRACTED]
+- [[dot-count()_3]] - `calls` [EXTRACTED]
+- [[Builder_4]] - `method` [EXTRACTED]
+- [[Component]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -18,7 +18,7 @@ File [apps/fg/cli.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.h) ·
 
 Recent commits:
 
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -66,7 +66,7 @@ Opening comment:
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

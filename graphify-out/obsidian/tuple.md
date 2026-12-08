@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 40"
+type: "code"
+community: "Community 20"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_20
 ---
 
 # tuple
@@ -13,11 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<tuple>`, a header or library from outside this repository, included by the files in the connections below.
+`std::tuple` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[surface.cpp]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_20

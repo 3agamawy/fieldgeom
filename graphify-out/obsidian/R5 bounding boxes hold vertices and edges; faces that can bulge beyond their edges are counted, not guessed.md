@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | R4 | **B-spline curves of edges are read as data, for drawing and measuring only.** The edge stays "not exact yet" with a warning until P5 | The edge view and the bounding box need them now. Nothing in the field model depends on them yet | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:144](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:144)
+Open in VS Code: [docs/DECISIONS.md:145](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:145)
 <!-- context:end -->
 
 ## Connections

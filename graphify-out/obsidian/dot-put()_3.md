@@ -30,7 +30,7 @@ tags:
 
 ## Connections
 - [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-keep()]] - `calls` [INFERRED]
+- [[dot-keep()_1]] - `calls` [INFERRED]
 - [[dot-load()_1]] - `calls` [INFERRED]
 - [[dot-none_again()]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
@@ -38,6 +38,6 @@ tags:
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[Array]] - `references` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

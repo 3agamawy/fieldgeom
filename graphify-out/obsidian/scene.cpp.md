@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_82
 ---
 
 # scene.cpp
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 308 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 319 lines
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `83c345c0` · api: a scene, an import as one field with its assembly (P2 step 9)
+- 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (308 lines)
+> [!abstract]- Full source (319 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -31,6 +32,7 @@ Recent commits:
 > #include <span>
 > #include <utility>
 >
+> #include "fieldgeom/boundary/table.h"
 > #include "fieldgeom/graph/shape.h"
 >
 > namespace fg::api {
@@ -268,6 +270,16 @@ Recent commits:
 >   compile::Compiled compiled = compile::compile(scene->graph, scene->root);
 >   for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
 >   scene->program = std::move(compiled.program);
+>   if (scene->program == nullptr) return scene;
+>   if (job.cancelled()) return nullptr;
+>   job.report("working out the faces", 0.6);
+>   boundary::Table table = boundary::build(*scene->program);
+>   scene->exact = std::move(table.program);
+>   if (scene->exact == nullptr) {
+>     scene->diagnostics.add(Severity::Info, "scene.no_faces", {}, 0,
+>                            "the faces of the design were not worked out: " + table.why,
+>                            "near edges a distance can be too small, and is then marked as a bound");
+>   }
 >   return scene;
 > }
 >
@@ -336,7 +348,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `contains` [EXTRACTED]
+- [[Builder_4]] - `contains` [EXTRACTED]
 - [[add_capped()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[build_scene()]] - `contains` [EXTRACTED]
@@ -348,7 +360,8 @@ Recent commits:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[shape_scene()]] - `contains` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
+- [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_82

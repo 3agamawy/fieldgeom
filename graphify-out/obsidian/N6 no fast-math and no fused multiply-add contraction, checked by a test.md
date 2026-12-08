@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 26"
+community: "Community 16"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_16
 ---
 
 # N6: no fast-math and no fused multiply-add contraction, checked by a test
@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | N5 | **Kernels use only correctly rounded operations (add, subtract, multiply, divide, square root)** | Makes results reproducible across compilers and makes interval enclosures simple to prove. Trigonometry is confined to building transforms | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:112](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:112)
+Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:113)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:112](vscode://file/C:/Users/3agamawy/fieldge
 - [[N5 kernels use only correctly rounded operations]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_26
+#graphify/rationale #graphify/EXTRACTED #community/Community_16

@@ -17,7 +17,7 @@ File [docs/interactives/w05-plate-3d.html](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (137 lines)
 > ```html

@@ -61,7 +61,7 @@ tags:
 > }  // namespace fg::graph
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:149](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:149)
+Open in VS Code: [docs/ARCHITECTURE.md:150](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:150)
 <!-- context:end -->
 
 ## Connections

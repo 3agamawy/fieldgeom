@@ -18,8 +18,8 @@ File [bench/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp) 
 
 Recent commits:
 
-- 2026-12-05 · `29f2f83e` · bench: time per answer for the bracket and the assembly
-- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-05 · `29f2f83ea` · bench: time per answer for the bracket and the assembly
+- 2026-12-03 · `f643d8ee6` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 > [!abstract]- Full source (84 lines)
 > ```cpp
@@ -117,14 +117,14 @@ Recent commits:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]
-- [[main()_3]] - `contains` [EXTRACTED]
+- [[main()]] - `contains` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[probe_model()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

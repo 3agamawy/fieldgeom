@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 214"
+community: "Community 153"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_153
 ---
 
 # CMakeLists.txt
@@ -13,23 +13,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 84 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 86 lines
 
 Recent commits:
 
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
-- 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
-- 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
-- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
-- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
-- and 14 earlier
+- 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
+- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
+- 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
+- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
+- and 15 earlier
 
-> [!abstract]- Full source (84 lines)
+> [!abstract]- Full source (86 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -81,6 +81,8 @@ Recent commits:
 >   src/feature/check.cpp
 >   src/mesh/elements.cpp
 >   src/mesh/surface.cpp
+>   src/boundary/curves.cpp
+>   src/boundary/table.cpp
 >   src/io/source.cpp
 >   src/io/importer.cpp
 >   src/io/report.cpp
@@ -127,4 +129,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_214
+#graphify/document #graphify/EXTRACTED #community/Community_153

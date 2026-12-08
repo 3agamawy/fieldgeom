@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 207"
+community: "Community 12"
 location: "L140"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_207
+  - community/Community_12
 ---
 
 # dot()
@@ -40,15 +40,15 @@ FG_HD float dot(V3 a, V3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]
-- [[crossings()]] - `calls` [INFERRED]
+- [[crossings()_1]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 - [[finish_radial()]] - `calls` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
 - [[in_frame()]] - `calls` [INFERRED]
-- [[meet()]] - `calls` [INFERRED]
+- [[meet()_1]] - `calls` [INFERRED]
 - [[multiply()]] - `calls` [INFERRED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [INFERRED]
 - [[on_arc()]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [INFERRED]
@@ -66,4 +66,4 @@ FG_HD float dot(V3 a, V3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_207
+#graphify/code #graphify/INFERRED #community/Community_12

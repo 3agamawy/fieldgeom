@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 238
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-file()]] - code - tools/gen_step_fixtures.py
-- [[cstr()]] - code - tools/gen_step_fixtures.py
-- [[dump_geo()]] - code - tools/gen_step_fixtures.py
-- [[dump_part()]] - code - tools/gen_step_fixtures.py
-- [[frame12()]] - code - tools/gen_step_fixtures.py
-- [[hx()]] - code - tools/gen_step_fixtures.py
-- [[vec3()]] - code - tools/gen_step_fixtures.py
+- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
+- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-operator=()_5]] - code - include/fieldgeom/io/source.h
+- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_2]] - code - include/fieldgeom/io/source.h
+- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
+- [[FileSource]] - code - include/fieldgeom/io/source.h
+- [[file_]] - code - include/fieldgeom/io/source.h
+- [[uint64_t_23]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +32,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Damage Records]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[dump_part()]] - degree 6, connects to 1 community
-- [[hx()]] - degree 5, connects to 1 community
-- [[dump_geo()]] - degree 4, connects to 1 community
-- [[dot-file()]] - degree 4, connects to 1 community
-- [[vec3()]] - degree 4, connects to 1 community
+- [[FileSource]] - degree 13, connects to 4 communities
+- [[dot-size()_3]] - degree 3, connects to 1 community

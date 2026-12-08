@@ -18,7 +18,7 @@ File [src/step/part21.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/pa
 
 Recent commits:
 
-- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
+- 2026-12-03 · `a617feb57` · P1.2: exchange-file parser
 
 > [!abstract]- Full source (1,313 lines)
 > ```cpp

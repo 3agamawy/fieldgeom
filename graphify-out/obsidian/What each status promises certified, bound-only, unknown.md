@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 26"
+community: "Community 133"
 location: "L669"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_133
 ---
 
 # What each status promises: certified, bound-only, unknown
@@ -14,7 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture
+> **6. Evaluation API**
+>
 > **6.1 Results**
 >
 > ```cpp
@@ -71,8 +73,12 @@ tags:
 > The API is batch-first (arrays in, arrays out) because that is the only shape that maps to a GPU,
 > to NumPy and to a network request without copies or chatter.
 >
+> **6.2 The witness check**
+>
+>
+> *… 65 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:670](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:670)
+Open in VS Code: [docs/ARCHITECTURE.md:669](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:669)
 
 Groups it belongs to:
 
@@ -84,4 +90,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `references` [EXTRACTED]
 - [[Pei 2026 Witnessed Boolean Contracts (preprint)]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Community_133

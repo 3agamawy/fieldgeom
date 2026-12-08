@@ -18,9 +18,9 @@ File [src/brep/check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/che
 
 Recent commits:
 
-- 2026-12-06 · `570d8c8f` · brep: brep.gap says between which two entities the widest gap is
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-06 · `570d8c8fa` · brep: brep.gap says between which two entities the widest gap is
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 > [!abstract]- Full source (438 lines)
 > ```cpp
@@ -482,7 +482,7 @@ Recent commits:
 - [[planar_area()]] - `contains` [EXTRACTED]
 - [[point_at()_2]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 

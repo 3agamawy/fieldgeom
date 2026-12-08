@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # ivec.h
@@ -18,8 +18,8 @@ File [include/fieldgeom/core/ivec.h](vscode://file/C:/Users/3agamawy/fieldgeom/i
 
 Recent commits:
 
-- 2026-12-05 · `0ab36f31` · core: cross product of interval vectors
-- 2026-12-05 · `f3657fad` · core: boxes, interval vectors and interval affine maps
+- 2026-12-05 · `0ab36f315` · core: cross product of interval vectors
+- 2026-12-05 · `f3657fada` · core: boxes, interval vectors and interval affine maps
 
 Opening comment:
 
@@ -209,18 +209,19 @@ Opening comment:
 - [[clamp()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_1]] - `contains` [EXTRACTED]
+- [[cross()_2]] - `contains` [EXTRACTED]
+- [[curves.h]] - `imports` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
-- [[hull()_1]] - `contains` [EXTRACTED]
+- [[hull()]] - `contains` [EXTRACTED]
 - [[inflate()]] - `contains` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
 - [[operator+()_2]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
@@ -232,4 +233,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[world_to_frame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

@@ -27,7 +27,7 @@ tags:
 > around the axis an odd number of times. The check against real files found this case (fixture
 > `cone_bare_apex.stp`).
 
-Open in VS Code: [docs/ARCHITECTURE.md:371](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:371)
+Open in VS Code: [docs/ARCHITECTURE.md:372](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:372)
 
 Groups it belongs to:
 

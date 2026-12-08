@@ -80,7 +80,7 @@ tags:
 >
 > *… 312 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:236](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:236)
+Open in VS Code: [docs/ARCHITECTURE.md:237](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:237)
 
 Groups it belongs to:
 

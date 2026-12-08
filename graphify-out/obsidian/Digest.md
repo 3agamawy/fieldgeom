@@ -22,7 +22,7 @@ using Digest = std::array<std::uint8_t, 32>;
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_1]] - `references` [EXTRACTED]
+- [[dot-finish()_2]] - `references` [EXTRACTED]
 - [[FaceSetInfo]] - `references` [EXTRACTED]
 - [[Sha256finish()]] - `references` [EXTRACTED]
 - [[sha256()]] - `references` [EXTRACTED]

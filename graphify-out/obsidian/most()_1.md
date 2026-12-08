@@ -35,7 +35,7 @@ std::string most(const std::vector<std::string>& of, bool exact) {
 - [[dot-decide()]] - `calls` [INFERRED]
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

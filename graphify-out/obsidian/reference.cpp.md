@@ -18,8 +18,9 @@ File [src/eval/reference.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval
 
 Recent commits:
 
-- 2026-12-06 · `54f04118` · eval: a witness completes a value only on a known side
-- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
+- 2026-12-06 · `54f041186` · eval: a witness completes a value only on a known side
+- 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
 
@@ -293,8 +294,8 @@ Opening comment:
 >   if (options.gradient) {
 >     s.gradient = root.flipped ? -win.gradient : win.gradient;
 >   }
->   const compile::Leaf& leaf = program.leaves[root.winner];
->   s.patch = {leaf.source.v, win.face, leaf.instance};
+>   const compile::FaceFrom face = compile::named(program.leaves[root.winner], win.face);
+>   s.patch = {face.source.v, face.face, face.instance};
 >   return out;
 > }
 >
@@ -385,7 +386,7 @@ Opening comment:
 - [[offset_of()]] - `contains` [EXTRACTED]
 - [[run()_4]] - `contains` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[witness()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

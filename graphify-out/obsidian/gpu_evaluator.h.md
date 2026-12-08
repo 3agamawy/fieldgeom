@@ -18,7 +18,7 @@ File [src/api/gpu_evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/api
 
 Recent commits:
 
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 
 Opening comment:
 
@@ -94,6 +94,6 @@ Opening comment:
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[mutex_6]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

@@ -18,7 +18,7 @@ File [tests/compile_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/co
 
 Recent commits:
 
-- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
+- 2026-12-05 · `f6b0b014f` · compile: the graph becomes leaves and a tape
 
 Opening comment:
 
@@ -310,7 +310,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

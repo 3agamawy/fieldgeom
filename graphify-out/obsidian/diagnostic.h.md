@@ -18,8 +18,8 @@ File [include/fieldgeom/core/diagnostic.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `a617feb57` · P1.2: exchange-file parser
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -140,8 +140,8 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

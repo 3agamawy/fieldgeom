@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 48"
-location: "L127"
+community: "Community 179"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_179
 ---
 
 # report()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:127)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:134)
 
 ```cpp
 void report(const std::string& name, const Bricks& b, const Tally& t) {
@@ -28,9 +28,9 @@ void report(const std::string& name, const Bricks& b, const Tally& t) {
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[Tally_2]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_179

@@ -18,9 +18,9 @@ File [include/fieldgeom/eval/evaluator.h](vscode://file/C:/Users/3agamawy/fieldg
 
 Recent commits:
 
-- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
 
@@ -162,6 +162,7 @@ Opening comment:
 - [[Status_1]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
@@ -179,7 +180,7 @@ Opening comment:
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[to_string()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]

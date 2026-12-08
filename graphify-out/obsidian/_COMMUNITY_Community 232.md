@@ -19,7 +19,7 @@ Where its members come from:
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Tube]] - code - src/brep/trim.cpp
+- [[Tube_1]] - code - src/brep/trim.cpp
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/feature/check.h"
 type: "code"
-community: "Community 73"
-location: "L104"
+community: "Community 45"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_45
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:104)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:80)
 
 ```cpp
-  Vec3 gradient;  // unit vector in world axes
-  std::uint32_t face = 0;
+    graph::FaceOrigin face;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafSample]] - `defines` [EXTRACTED]
+- [[Face_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_45

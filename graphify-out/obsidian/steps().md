@@ -22,7 +22,7 @@ std::int64_t steps(double v) { return std::llround(v / kStep); }
 <!-- context:end -->
 
 ## Connections
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[int64_t_3]] - `references` [EXTRACTED]
 - [[own_frame()]] - `calls` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 

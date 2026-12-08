@@ -18,8 +18,8 @@ File [tests/prim_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_
 
 Recent commits:
 
-- 2026-12-05 · `4d5efea3` · tests: the primitive test helpers move into a shared header
-- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `4d5efea39` · tests: the primitive test helpers move into a shared header
+- 2026-12-05 · `1a50aae7a` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -439,7 +439,7 @@ Opening comment:
 
 ## Connections
 - [[Hand]] - `contains` [EXTRACTED]
-- [[TEST()_21]] - `contains` [EXTRACTED]
+- [[TEST()_24]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -449,7 +449,7 @@ Opening comment:
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

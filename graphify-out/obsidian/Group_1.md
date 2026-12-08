@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L315"
+location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:315)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:313](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:313)
 
 ```cpp
 // A group of solids in their places, some of them touching, crossing or inside another.
@@ -41,6 +41,6 @@ struct Group {
 - [[name_29]] - `defines` [EXTRACTED]
 - [[solids_6]] - `defines` [EXTRACTED]
 - [[stand()]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

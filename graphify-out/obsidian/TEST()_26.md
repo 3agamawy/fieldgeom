@@ -1,12 +1,12 @@
 ---
-source_file: "tests/fingerprint_test.cpp"
+source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 78"
-location: "L75"
+community: "Community 71"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_71
 ---
 
 # TEST()
@@ -14,44 +14,62 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
+in [[core_test.cpp]] · [tests/core_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
-- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
-- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
-- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
-- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
-- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
-- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
-- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
-- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:372): Mark 4.
-- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:389): A damaged text is refused or gives some other solid. It never does anything worse.
+- [`Vec3.Arithmetic`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:36)
+- [`Vec3.CrossIsRightHanded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:49)
+- [`IVec3.CrossEnclosesTheCrossOfEveryPairOfPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:55)
+- [`Vec3.IsFinite`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:83)
+- [`Frame3.DefaultIsIdentity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:89)
+- [`Frame3.MakeFrameIsOrthonormalAndKeepsTheAxis`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:97)
+- [`Frame3.MakeFrameKeepsAnExactlyPerpendicularReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:120)
+- [`Frame3.MakeFrameRejectsBadInput`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:130)
+- [`Frame3.ComposeAndInverse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:145)
+- [`Frame3.AnyPerpendicular`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:172)
+- [`Diagnostics.KeepsOrderCountsAndCaps`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:191)
+- [`Diagnostics.SeverityNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:225)
+- [`JobContext.NullContextNeverCancels`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:231)
+- [`ByteSource.MemorySource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:237)
+- [`ByteSource.FileSource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:253)
+- [`ByteSource.BaseName`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:289)
+- [`BrepModel.KindNamesAndExactness`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:296)
+- [`Sha256.StandardExamples`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:351)
+- [`Sha256.EveryLengthAroundABlockAndEveryWayOfFeedingIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_test.cpp:363)
 <!-- context:end -->
 
 ## Connections
-- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
-- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
-- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
-- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
-- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
-- [[Fingerprint]] - `references` [EXTRACTED]
-- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
-- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
-- [[any_place()_2]] - `calls` [EXTRACTED]
-- [[code_of()_1]] - `calls` [EXTRACTED]
-- [[cut()]] - `calls` [INFERRED]
-- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[in_frame()]] - `calls` [INFERRED]
-- [[mirrored()]] - `calls` [EXTRACTED]
-- [[model_of()]] - `calls` [EXTRACTED]
-- [[read_equation()]] - `calls` [INFERRED]
-- [[stretched()]] - `calls` [EXTRACTED]
+- [[AnyPerpendicular]] - `references` [EXTRACTED]
+- [[Arithmetic]] - `references` [EXTRACTED]
+- [[BaseName]] - `references` [EXTRACTED]
+- [[BrepModel]] - `references` [EXTRACTED]
+- [[ByteSource]] - `references` [EXTRACTED]
+- [[ComposeAndInverse]] - `references` [EXTRACTED]
+- [[CrossEnclosesTheCrossOfEveryPairOfPoints]] - `references` [EXTRACTED]
+- [[CrossIsRightHanded]] - `references` [EXTRACTED]
+- [[DefaultIsIdentity]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[EveryLengthAroundABlockAndEveryWayOfFeedingIt]] - `references` [EXTRACTED]
+- [[FileSource]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[IsFinite]] - `references` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[KeepsOrderCountsAndCaps]] - `references` [EXTRACTED]
+- [[KindNamesAndExactness]] - `references` [EXTRACTED]
+- [[MakeFrameIsOrthonormalAndKeepsTheAxis]] - `references` [EXTRACTED]
+- [[MakeFrameKeepsAnExactlyPerpendicularReference]] - `references` [EXTRACTED]
+- [[MakeFrameRejectsBadInput]] - `references` [EXTRACTED]
+- [[MemorySource]] - `references` [EXTRACTED]
+- [[NullContextNeverCancels]] - `references` [EXTRACTED]
+- [[SeverityNames]] - `references` [EXTRACTED]
+- [[Sha256]] - `references` [EXTRACTED]
+- [[StandardExamples]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[bytes_of()]] - `calls` [EXTRACTED]
+- [[core_test.cpp]] - `contains` [EXTRACTED]
+- [[random_vec()]] - `calls` [EXTRACTED]
+- [[uniform()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_71

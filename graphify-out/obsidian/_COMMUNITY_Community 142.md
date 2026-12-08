@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 142
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,10 +18,8 @@ Where its members come from:
 - [[dot-bump()]] - code - src/step/part21.cpp
 - [[dot-cur()]] - code - src/step/part21.cpp
 - [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail()]] - code - src/step/part21.cpp
 - [[dot-fail_eof()]] - code - src/step/part21.cpp
 - [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-looking_at()]] - code - src/step/part21.cpp
 - [[dot-parse_data_section()]] - code - src/step/part21.cpp
 - [[dot-parse_header()]] - code - src/step/part21.cpp
 - [[dot-parse_instance()]] - code - src/step/part21.cpp
@@ -32,15 +30,11 @@ Where its members come from:
 - [[dot-resync()]] - code - src/step/part21.cpp
 - [[dot-rollback()]] - code - src/step/part21.cpp
 - [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-settle()]] - code - src/step/part21.cpp
 - [[dot-shown()]] - code - src/step/part21.cpp
 - [[dot-skip_comment()]] - code - src/step/part21.cpp
 - [[dot-skip_section()]] - code - src/step/part21.cpp
 - [[dot-skip_signature()]] - code - src/step/part21.cpp
 - [[dot-skip_space()]] - code - src/step/part21.cpp
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[string_13]] - code
-- [[string_view_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 76 edges to [[_COMMUNITY_Community 111]]
-- 35 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 62 edges to [[_COMMUNITY_Community 111]]
+- 34 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[parse_exchange_file()]] - degree 8, connects to 5 communities
+- [[dot-run()]] - degree 20, connects to 3 communities
 - [[dot-resync()]] - degree 14, connects to 3 communities
-- [[string_13]] - degree 12, connects to 3 communities
-- [[dot-bump()]] - degree 22, connects to 2 communities
-- [[dot-cur()]] - degree 21, connects to 2 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[dot-shown()]] - degree 10, connects to 3 communities
+- [[dot-fail_expected()]] - degree 8, connects to 3 communities

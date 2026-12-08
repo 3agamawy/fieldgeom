@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 123"
-location: "L84"
+community: "Community 136"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_136
 ---
 
 # .at()
@@ -14,15 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::History::at` · in [[history.h]] · [include/fieldgeom/graph/history.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:84)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:115)
 
 ```cpp
-  std::size_t at() const { return at_; }                  // 0: the first shape
+  double at(Vec3 p) {
+    p_ = p;
+    i_ = 0;
+    const double v = sum();
+    EXPECT_EQ(i_, text_.size()) << text_.substr(i_, 40);
+    return v;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[History]] - `method` [EXTRACTED]
-- [[size_t_4]] - `references` [EXTRACTED]
+- [[Formula]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_136

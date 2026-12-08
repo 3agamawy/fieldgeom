@@ -18,7 +18,7 @@ File [include/fieldgeom/step/part21.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
-- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
+- 2026-12-03 · `a617feb57` · P1.2: exchange-file parser
 
 Opening comment:
 
@@ -209,10 +209,10 @@ Opening comment:
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 29"
-location: "L249"
+community: "Community 27"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_27
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:249](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:249)
+in [[compile.cpp]] · [src/compile/compile.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:134)
 
 ```cpp
-  Frame3 at;
+  std::uint32_t at = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stand]] - `defines` [EXTRACTED]
+- [[Slot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_27

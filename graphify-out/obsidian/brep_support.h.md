@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 74"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_40
 ---
 
 # brep_support.h
@@ -18,10 +18,10 @@ File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep
 
 Recent commits:
 
-- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -530,12 +530,13 @@ Opening comment:
 - [[FaceCloud]] - `contains` [EXTRACTED]
 - [[FacePoint]] - `contains` [EXTRACTED]
 - [[LoopPoints]] - `contains` [EXTRACTED]
-- [[Model_17]] - `imports` [EXTRACTED]
+- [[Model_23]] - `imports` [EXTRACTED]
 - [[NearestFace]] - `contains` [EXTRACTED]
 - [[Twin]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[box_between()]] - `contains` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[chart()]] - `contains` [EXTRACTED]
@@ -568,12 +569,12 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[surface_point()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_40

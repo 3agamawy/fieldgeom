@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 40"
+community: "Fixture Part Writers"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Fixture_Part_Writers
 ---
 
 # feature.cpp
@@ -18,7 +18,7 @@ File [src/graph/feature.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 
 Opening comment:
 
@@ -491,4 +491,4 @@ Opening comment:
 - [[utility]] - `imports` [EXTRACTED]
 - [[validate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -59,7 +59,7 @@ Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, con
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [EXTRACTED]

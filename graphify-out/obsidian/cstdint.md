@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 137"
+community: "Community 87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_87
 ---
 
 # cstdint
@@ -30,6 +30,7 @@ tags:
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
+- [[curves.h]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
 - [[distance_class.h]] - `imports` [EXTRACTED]
@@ -70,4 +71,4 @@ tags:
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_137
+#graphify/concept #graphify/EXTRACTED #community/Community_87

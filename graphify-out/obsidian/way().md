@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 78"
+community: "Community 175"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_175
 ---
 
 # way()
@@ -26,7 +26,7 @@ std::string way(Vec3 d) { return "(" + fine(d.x) + ", " + fine(d.y) + ", " + fin
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[string_73]] - `references` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_175

@@ -17,9 +17,9 @@ File [docs/reports/P1.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports
 
 Recent commits:
 
-- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `5cf86227` · docs: P1 report, step 1 done, stopped at GATE S1
+- 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-04 · `a3f262147` · docs: the user's first two STEP files read at GATE S1; they are private
+- 2026-12-03 · `5cf86227c` · docs: P1 report, step 1 done, stopped at GATE S1
 
 ### Full text
 

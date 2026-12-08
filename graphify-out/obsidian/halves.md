@@ -1,0 +1,27 @@
+---
+source_file: "src/boundary/table.cpp"
+type: "code"
+community: "Community 20"
+location: "L528"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_20
+---
+
+# halves
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[table.cpp]] · [src/boundary/table.cpp:528](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:528)
+
+```cpp
+    std::vector<Half> halves;
+```
+<!-- context:end -->
+
+## Connections
+- [[Loop_1]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_20

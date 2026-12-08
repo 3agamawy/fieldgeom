@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 215"
-location: "L77"
+community: "Community 212"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_212
 ---
 
 # list
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:77)
+in [[view.h]] · [apps/fg/view.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:46)
 
 ```cpp
-  bool list = false;
+  std::string note;  // when there are none: why
+  std::vector<Slice> list;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Options]] - `defines` [EXTRACTED]
+- [[Slices]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_212

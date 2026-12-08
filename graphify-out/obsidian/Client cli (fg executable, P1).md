@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
+> | client | bindings (P2) | Python `fieldgeom` | nanobind wrappers over the facade | api |
 
 Open in VS Code: [docs/ARCHITECTURE.md:105](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:105)
 <!-- context:end -->

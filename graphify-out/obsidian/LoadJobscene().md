@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
-location: "L196"
+community: "Community 88"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_88
 ---
 
 # LoadJob::scene()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::LoadJob::scene` · in [[engine.cpp]] · [src/api/engine.cpp:196](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:196)
+`fg::api::LoadJob::scene` · in [[engine.cpp]] · [src/api/engine.cpp:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:230)
 
 ```cpp
 std::shared_ptr<const Scene> LoadJob::scene() const {
@@ -25,8 +25,8 @@ std::shared_ptr<const Scene> LoadJob::scene() const {
 
 ## Connections
 - [[LoadJob]] - `method` [EXTRACTED]
-- [[Scene_2]] - `references` [EXTRACTED]
+- [[Scene_16]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
+- [[shared_ptr_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_88

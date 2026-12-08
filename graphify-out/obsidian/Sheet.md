@@ -29,12 +29,12 @@ struct Sheet {
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[count_3]] - `defines` [EXTRACTED]
-- [[flat]] - `defines` [EXTRACTED]
-- [[meet()]] - `references` [EXTRACTED]
+- [[count_2]] - `defines` [EXTRACTED]
+- [[flat_1]] - `defines` [EXTRACTED]
+- [[meet()_1]] - `references` [EXTRACTED]
 - [[n_1]] - `defines` [EXTRACTED]
 - [[p_1]] - `defines` [EXTRACTED]
 - [[patch_1]] - `defines` [EXTRACTED]

@@ -18,7 +18,7 @@ File [src/graph/history.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 
 Opening comment:
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # vec.cpp
@@ -18,7 +18,7 @@ File [src/core/vec.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.c
 
 Recent commits:
 
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 > [!abstract]- Full source (50 lines)
 > ```cpp
@@ -80,8 +80,8 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any_perpendicular()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[make_frame()]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[orthonormality_error()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

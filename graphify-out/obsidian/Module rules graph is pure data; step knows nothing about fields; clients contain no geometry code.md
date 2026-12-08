@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > Rules:
 
-Open in VS Code: [docs/ARCHITECTURE.md:108](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:108)
+Open in VS Code: [docs/ARCHITECTURE.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:109)
 <!-- context:end -->
 
 ## Connections

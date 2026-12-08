@@ -103,7 +103,7 @@ class Formula {
 
 ## Connections
 - [[dot-Formula()]] - `method` [EXTRACTED]
-- [[dot-at()_1]] - `method` [EXTRACTED]
+- [[dot-at()_2]] - `method` [EXTRACTED]
 - [[dot-atom()]] - `method` [EXTRACTED]
 - [[dot-now()]] - `method` [EXTRACTED]
 - [[dot-power()]] - `method` [EXTRACTED]
@@ -115,7 +115,7 @@ class Formula {
 - [[i_]] - `defines` [EXTRACTED]
 - [[p__1]] - `defines` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
+- [[size_t_4]] - `references` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
 - [[text_]] - `defines` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 99"
-location: "L54"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Leaf` · in [[program.h]] · [include/fieldgeom/compile/program.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:54)
+`fg::compile::Leaf` · in [[program.h]] · [include/fieldgeom/compile/program.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:61)
 
 ```cpp
 struct Leaf {
@@ -25,25 +25,32 @@ struct Leaf {
   graph::NodeId source;        // the node this leaf came from, for identity
   std::uint32_t instance = 0;  // index into Program::instances
   Box3 bounds;                 // a world box that contains the leaf's surface
+  // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
+  std::shared_ptr<const std::vector<FaceFrom>> from;
 };
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
+- [[FaceFrom]] - `references` [EXTRACTED]
 - [[LeafKind]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Params_1]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounds_2]] - `defines` [EXTRACTED]
-- [[instance_2]] - `defines` [EXTRACTED]
-- [[kind_24]] - `defines` [EXTRACTED]
+- [[from_1]] - `defines` [EXTRACTED]
+- [[instance_3]] - `defines` [EXTRACTED]
+- [[kind_26]] - `defines` [EXTRACTED]
+- [[named()]] - `references` [EXTRACTED]
 - [[params_4]] - `defines` [EXTRACTED]
 - [[place_10]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[resource]] - `defines` [EXTRACTED]
-- [[source_12]] - `defines` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[source_13]] - `defines` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

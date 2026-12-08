@@ -32,7 +32,7 @@ def sub(a, b):
 - [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[fitted_closed_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]

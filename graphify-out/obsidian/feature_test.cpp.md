@@ -1,12 +1,12 @@
 ---
 source_file: "tests/feature_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_173
 ---
 
 # feature_test.cpp
@@ -18,7 +18,7 @@ File [tests/feature_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fe
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 
 Opening comment:
 
@@ -862,8 +862,8 @@ Opening comment:
 - [[sstream]] - `imports` [EXTRACTED]
 - [[status_of()]] - `contains` [EXTRACTED]
 - [[stored()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[text_of()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_173

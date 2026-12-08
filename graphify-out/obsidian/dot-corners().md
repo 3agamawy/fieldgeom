@@ -65,15 +65,15 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/
 ## Connections
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_2]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[Face_26]] - `references` [EXTRACTED]
+- [[Builder_2]] - `method` [EXTRACTED]
+- [[Face_24]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[dot()_1]] - `calls` [INFERRED]
-- [[norm()_1]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

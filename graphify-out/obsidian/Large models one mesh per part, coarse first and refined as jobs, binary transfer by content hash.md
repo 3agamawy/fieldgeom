@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 96"
+community: "Community 16"
 location: "L1271"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_16
 ---
 
 # Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash
@@ -14,16 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.6 Service interface
-> | Need | Mechanism |
-> |---|---|
-> | Job progress, "the project changed" | one event stream per client (server-sent events) |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.3 Large models
+> - One mesh per part, drawn once per occurrence with its transform. A thousand identical bolts cost
+>   one mesh.
+> - Meshes are extracted to a tolerance, coarse first and refined in the background as jobs, so a
+>   large assembly is on screen early.
+> - Binary transfer, optional compression, downloads by content hash so the browser's own cache
+>   works across sessions.
+> - Uploads are streamed to disk in chunks. The HTTP library's default limit on the size of a
+>   request is raised deliberately, for uploads.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1271](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1271)
+Open in VS Code: [docs/ARCHITECTURE.md:1350](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1350)
 <!-- context:end -->
 
 ## Connections
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_96
+#graphify/concept #graphify/EXTRACTED #community/Community_16

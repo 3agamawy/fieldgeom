@@ -17,7 +17,7 @@ File [docs/interactives/w11-whole-stack.html](vscode://file/C:/Users/3agamawy/fi
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (90 lines)
 > ```html

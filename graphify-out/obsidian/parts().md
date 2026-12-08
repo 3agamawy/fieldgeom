@@ -28,12 +28,12 @@ std::vector<std::pair<std::string, Part>> parts() {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[everything()]] - `calls` [EXTRACTED]
 - [[pair_3]] - `references` [EXTRACTED]
 - [[part_of()]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[string_11]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

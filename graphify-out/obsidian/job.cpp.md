@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/job.cpp"
 type: "code"
-community: "Community 68"
+community: "Community 150"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_150
 ---
 
 # job.cpp
@@ -18,7 +18,7 @@ File [src/core/job.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/job.c
 
 Recent commits:
 
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 > [!abstract]- Full source (18 lines)
 > ```cpp
@@ -49,4 +49,4 @@ Recent commits:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[null_job_context()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_150

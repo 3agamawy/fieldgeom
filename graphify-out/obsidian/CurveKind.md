@@ -33,6 +33,7 @@ enum class CurveKind : std::uint8_t {
 ## Connections
 - [[BSpline]] - `case_of` [EXTRACTED]
 - [[Circle]] - `case_of` [EXTRACTED]
+- [[Curve_1]] - `references` [EXTRACTED]
 - [[Curve]] - `references` [EXTRACTED]
 - [[Ellipse]] - `case_of` [EXTRACTED]
 - [[Hyperbola]] - `case_of` [EXTRACTED]
@@ -41,11 +42,12 @@ enum class CurveKind : std::uint8_t {
 - [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Unsupported_3]] - `case_of` [EXTRACTED]
+- [[add_round()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_frame()]] - `references` [EXTRACTED]
 - [[is_conic()]] - `references` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
-- [[make_stretch()]] - `references` [EXTRACTED]
+- [[make_stretch()_1]] - `references` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
 - [[to_string()_3]] - `references` [EXTRACTED]
 

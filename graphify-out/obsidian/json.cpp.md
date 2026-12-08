@@ -18,8 +18,8 @@ File [src/core/json.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json
 
 Recent commits:
 
-- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (221 lines)
 > ```cpp
@@ -266,7 +266,7 @@ Recent commits:
 - [[JsonWritertake()]] - `contains` [EXTRACTED]
 - [[JsonWritertext()]] - `contains` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
-- [[append_string()]] - `contains` [EXTRACTED]
+- [[append_string()_1]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 29"
+community: "Community 252"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_252
 ---
 
 # asked
@@ -25,4 +25,4 @@ in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:69](vscode://file
 ## Connections
 - [[ScoreReport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_252

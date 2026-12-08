@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 110
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[dot-get()]] - code - include/fieldgeom/core/json_value.h
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValue]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[count_2]] - code - include/fieldgeom/core/json_value.h
-- [[flag_1]] - code - include/fieldgeom/core/json_value.h
-- [[is_count]] - code - include/fieldgeom/core/json_value.h
-- [[items]] - code - include/fieldgeom/core/json_value.h
-- [[line_1]] - code - include/fieldgeom/core/json_value.h
-- [[line_2]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[members]] - code - include/fieldgeom/core/json_value.h
-- [[message]] - code - include/fieldgeom/core/json_value.h
-- [[number]] - code - include/fieldgeom/core/json_value.h
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_3]] - code
+- [[dot-account()]] - code - src/step/reader_impl.h
+- [[dot-for_each_ref()]] - code - src/step/reader_impl.h
+- [[dot-info()_3]] - code - src/step/reader.cpp
+- [[dot-read_header()]] - code - src/step/reader_impl.h
+- [[dot-records_of()]] - code - include/fieldgeom/step/part21.h
+- [[dot-run()_1]] - code - src/step/reader_impl.h
+- [[dot-target()_1]] - code - include/fieldgeom/step/part21.h
+- [[dot-type_text()]] - code - src/step/reader_impl.h
+- [[ReaderReader()]] - code - src/step/reader.cpp
+- [[Readerdiag()]] - code - src/step/reader.cpp
+- [[Readerenum_text()]] - code - src/step/reader.cpp
+- [[Readeris_view()]] - code - src/step/reader.cpp
+- [[Readerlabel()]] - code - src/step/reader.cpp
+- [[Readerrole()]] - code - src/step/reader.cpp
+- [[Readersrc()]] - code - src/step/reader.cpp
+- [[Readertarget()]] - code - src/step/reader.cpp
+- [[Readertext()]] - code - src/step/reader.cpp
+- [[Readertype_text()]] - code - src/step/reader.cpp
+- [[attrs()]] - code - src/step/reader.cpp
+- [[int64_t]] - code
+- [[read()]] - code - src/step/reader.cpp
+- [[reader.cpp]] - code - src/step/reader.cpp
 - [[string]] - code
-- [[string_view_2]] - code
-- [[text]] - code - include/fieldgeom/core/json_value.h
-- [[uint32_t_3]] - code
-- [[uint64_t_2]] - code
-- [[vector_6]] - code
+- [[string_view_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,16 +47,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 169]]
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 252]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 20 edges to [[_COMMUNITY_Community 149]]
+- 19 edges to [[_COMMUNITY_Community 7]]
+- 16 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 150]]
+- 6 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 33, connects to 5 communities
-- [[parse_json()]] - degree 8, connects to 3 communities
-- [[JsonError]] - degree 9, connects to 2 communities
-- [[JsonLimits]] - degree 8, connects to 2 communities
-- [[string_view_2]] - degree 5, connects to 1 community
+- [[reader.cpp]] - degree 38, connects to 11 communities
+- [[dot-for_each_ref()]] - degree 9, connects to 4 communities
+- [[Readerdiag()]] - degree 8, connects to 4 communities
+- [[Readerrole()]] - degree 8, connects to 4 communities
+- [[ReaderReader()]] - degree 7, connects to 4 communities

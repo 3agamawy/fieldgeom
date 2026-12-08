@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
+community: "Community 246"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_246
 ---
 
 # Cell
@@ -28,16 +28,16 @@ struct Cell {
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `references` [EXTRACTED]
-- [[child_3]] - `defines` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[child]] - `defines` [EXTRACTED]
 - [[live]] - `defines` [EXTRACTED]
 - [[near_5]] - `defines` [EXTRACTED]
 - [[near_count]] - `defines` [EXTRACTED]
 - [[size_5]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_56]] - `references` [EXTRACTED]
-- [[x_16]] - `defines` [EXTRACTED]
-- [[y_13]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[x_12]] - `defines` [EXTRACTED]
+- [[y_9]] - `defines` [EXTRACTED]
+- [[z_11]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_246

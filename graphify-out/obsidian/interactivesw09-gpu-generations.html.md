@@ -17,7 +17,7 @@ File [docs/interactives/w09-gpu-generations.html](vscode://file/C:/Users/3agamaw
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (83 lines)
 > ```html

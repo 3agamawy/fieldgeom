@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 97"
+community: "Community 188"
 location: "L1404"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_188
 ---
 
 # As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet
@@ -21,7 +21,7 @@ tags:
 > its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
 > imported data (a file that names an imported solid loads without a field and says so).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1421](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1421)
+Open in VS Code: [docs/ARCHITECTURE.md:1422](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1422)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1421](vscode://file/C:/Users/3agamawy/fie
 - [[Serialization one canonical JSON document that always produces the same bytes]] - `references` [EXTRACTED]
 - [[Shape]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_97
+#graphify/concept #graphify/EXTRACTED #community/Community_188

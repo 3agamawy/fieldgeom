@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 236
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-accuracy()]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[dot-no_accuracy_reason()]] - code - bench/harness.h
-- [[Context]] - code - bench/harness.h
-- [[Metric]] - code - bench/harness.h
-- [[name_22]] - code - bench/harness.h
-- [[string_46]] - code
-- [[unit]] - code - bench/harness.h
-- [[value_7]] - code - bench/harness.h
-- [[vector_46]] - code
+- [[Answer]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[bound_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[face_14]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gx]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gy]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[gz]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[solid_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[state_4]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[value_6]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 175]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 215]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[string_46]] - degree 7, connects to 4 communities
-- [[Context]] - degree 12, connects to 3 communities
-- [[Metric]] - degree 8, connects to 2 communities
-- [[vector_46]] - degree 5, connects to 2 communities
-- [[dot-metrics()]] - degree 4, connects to 1 community
+- [[Answer]] - degree 18, connects to 6 communities

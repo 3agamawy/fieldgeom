@@ -55,13 +55,13 @@ class Elements {
 - [[dot-same_skin()]] - `method` [EXTRACTED]
 - [[dot-see()]] - `method` [EXTRACTED]
 - [[dot-size()_4]] - `method` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[Element]] - `references` [EXTRACTED]
 - [[Place_2]] - `contains` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[list_]] - `defines` [EXTRACTED]
 - [[places_]] - `defines` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

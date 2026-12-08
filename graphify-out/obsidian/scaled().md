@@ -28,7 +28,7 @@ def scaled(v, k):
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[lengths()]] - `calls` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Expected_Geometry_Data

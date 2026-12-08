@@ -43,7 +43,7 @@ struct Ball {
 - [[settle()_1]] - `references` [EXTRACTED]
 - [[tool()]] - `references` [EXTRACTED]
 - [[x_13]] - `defines` [EXTRACTED]
-- [[y_9]] - `defines` [EXTRACTED]
-- [[z_11]] - `defines` [EXTRACTED]
+- [[y_11]] - `defines` [EXTRACTED]
+- [[z_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

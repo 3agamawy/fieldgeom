@@ -18,11 +18,11 @@ File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests
 
 Recent commits:
 
-- 2026-12-06 · `321c07f8` · tests: real files report why faces are not evaluated and a second widest bound
-- 2026-12-05 · `2a15449e` · tests: real files in two tiers, and one failure for each file where the signs disagree
-- 2026-12-05 · `002511fa` · tests: real files, the sign against rays and the statuses measured
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
-- 2026-12-03 · `10418231` · P1: exchange-file test on the real sample files
+- 2026-12-06 · `321c07f86` · tests: real files report why faces are not evaluated and a second widest bound
+- 2026-12-05 · `2a15449e4` · tests: real files in two tiers, and one failure for each file where the signs disagree
+- 2026-12-05 · `002511fa1` · tests: real files, the sign against rays and the statuses measured
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-03 · `104182317` · P1: exchange-file test on the real sample files
 
 Opening comment:
 
@@ -433,7 +433,7 @@ Opening comment:
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [INFERRED]
 - [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [INFERRED]
-- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[TEST()_5]] - `contains` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
 - [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -459,11 +459,11 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[top_folder()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

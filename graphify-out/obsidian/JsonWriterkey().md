@@ -30,7 +30,7 @@ JsonWriter& JsonWriter::key(std::string_view name) {
 ## Connections
 - [[dot-separate()]] - `calls` [EXTRACTED]
 - [[JsonWriter]] - `method` [EXTRACTED]
-- [[append_string()]] - `calls` [EXTRACTED]
+- [[append_string()_1]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

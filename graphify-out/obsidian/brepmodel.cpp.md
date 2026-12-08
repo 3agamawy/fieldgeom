@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 180"
+community: "Community 256"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_256
 ---
 
 # brep/model.cpp
@@ -18,8 +18,8 @@ File [src/brep/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/mod
 
 Recent commits:
 
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 > [!abstract]- Full source (68 lines)
 > ```cpp
@@ -100,4 +100,4 @@ Recent commits:
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[to_string()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Community_256

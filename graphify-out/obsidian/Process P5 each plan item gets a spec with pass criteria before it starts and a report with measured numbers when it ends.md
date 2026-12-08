@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 38"
+community: "Community 43"
 location: "L117"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_43
 ---
 
 # Process P5: each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
-> | # | Decision | Why | Cost to change |
-> |---|---|---|---|
-> | N10 | **The sign of an imported solid comes from the nearest face, edge or vertex (Bærentzen and Aanæs 2005). Ray crossing parity is the fallback where that rule cannot decide, and the independent check in tests** | Local, exact for a valid shell, and uses the topology STEP states. Winding numbers are global, approximate and slow, and are kept as the replacement fallback if real files need them  …
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
+> | # | Decision | Why |
+> |---|---|---|
+> | P4 | **Sample CAD files from anywhere but our own generator stay in `samples/`, which git ignores, and their terms are checked before use** | Brief section 7. Customer files may be confidential |
 
-Open in VS Code: [docs/DECISIONS.md:117](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:117)
+Open in VS Code: [docs/DECISIONS.md:131](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:131)
 
 Groups it belongs to:
 
@@ -31,4 +31,4 @@ Groups it belongs to:
 - [[Tests before implementation; every claim comes from a test or benchmark that was run]] - `references` [INFERRED]
 - [[What an item's report contains]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_38
+#graphify/rationale #graphify/INFERRED #community/Community_43

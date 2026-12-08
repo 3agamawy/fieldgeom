@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 54"
-location: "L210"
+community: "Community 77"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_77
 ---
 
 # .run()
@@ -14,44 +14,54 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:210](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:210)
+in [[scene.cpp]] · [src/api/scene.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:27)
 
 ```cpp
-  JobState run() {
-    if (scene == nullptr) {
-      failure = "there is no scene to evaluate";
-      return JobState::Failed;
+  // False: the job was cancelled.
+  bool run() {
+    if (!solids()) return false;
+    const io::Assembly& assembly = s_.import.assembly;
+    s_.components.assign(assembly.components.size(), NodeId{});
+    placed_.assign(assembly.components.size(), 0);
+    order();
+    if (!count()) return true;  // refused, and said so
+
+    for (const std::uint32_t c : order_) component(c);
+    std::vector<NodeId> tops;
+    for (const std::uint32_t r : assembly.roots) {
+      if (r < s_.components.size() && s_.components[r].v != 0) tops.push_back(s_.components[r]);
     }
-    if (scene->program == nullptr) {
-      failure = "the scene has no field to evaluate";
-      return JobState::Failed;
+    for (std::size_t p = 0; p < part_nodes_.size(); ++p) {
+      if (part_nodes_[p].v == 0 || part_used_[p]) continue;
+      const io::Part& part = s_.import.parts[p];
+      s_.diagnostics.add(Severity::Warning, "scene.part_not_placed", part.source, 0,
+                         "part \"" + part.name + "\" is used by no component of the assembly",
+                         "it is kept where its own coordinates put it");
+      tops.push_back(part_nodes_[p]);
     }
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene->program, threads,
-                        use);
-    const eval::Evaluator* evaluator = chosen.evaluator.get();
-    // In pieces, so that the job can be cancelled and can say how far it is.
-    const std::size_t piece =
-        chosen.card != nullptr ? std::size_t{1} << 21 : std::size_t{1024} * threads;
-    std::vector<eval::Sample> out(points.size());
-    for (std::size_t at = 0; at < points.size(); at += piece) {
-      if (cancelled()) return JobState::Cancelled;
-      const std::size_t n = std::min(piece, points.size() - at);
-      evaluator->eval(std::span<const Vec3>(points).subspan(at, n), options,
-                      std::span<eval::Sample>(out).subspan(at, n));
-      report("evaluating", static_cast<double>(at + n) / static_cast<double>(points.size()));
+    s_.root = unite(tops, s_.import.file.name);
+    if (s_.root.v == 0) {
+      s_.diagnostics.add(Severity::Warning, "scene.empty", SourceRef{}, 0,
+                         "the import holds no solid", "there is nothing to evaluate");
+      return true;
     }
-    chosen.report(use);
-    samples = std::move(out);
-    return JobState::Succeeded;
+    if (job_.cancelled()) return false;
+    job_.report("compiling the field", 0.9);
+    compile::Compiled compiled = compile::compile(s_.graph, s_.root, resources(s_));
+    for (Diagnostic& d : compiled.diagnostics) s_.diagnostics.add(std::move(d));
+    s_.program = std::move(compiled.program);
+    return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
-- [[dot-eval()_2]] - `calls` [INFERRED]
-- [[dot-report()_5]] - `calls` [EXTRACTED]
-- [[EvalJobImpl]] - `method` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
+- [[dot-component()]] - `calls` [EXTRACTED]
+- [[dot-count()_3]] - `calls` [EXTRACTED]
+- [[dot-order()]] - `calls` [EXTRACTED]
+- [[dot-solids()]] - `calls` [EXTRACTED]
+- [[dot-unite()]] - `calls` [EXTRACTED]
+- [[Builder_4]] - `method` [EXTRACTED]
+- [[resources()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_77

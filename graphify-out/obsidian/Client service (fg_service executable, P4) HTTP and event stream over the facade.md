@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
+> | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
 
 Open in VS Code: [docs/ARCHITECTURE.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:103)
 <!-- context:end -->

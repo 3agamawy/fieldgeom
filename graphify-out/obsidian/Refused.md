@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 34"
-location: "L400"
+community: "Community 87"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_87
 ---
 
 # Refused
@@ -14,29 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:400](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:400)
+`fg::boundary::Refused` · in [[curves.h]] · [src/boundary/curves.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:24)
 
 ```cpp
-// ----------------------------------------------------------------------------- criterion 34
+// Thrown where the numbers cannot tell. Caught in build(), which then gives no table.
 struct Refused {
-  std::uint32_t bound_only = 0;
-  std::uint32_t unbounded = 0;
-  int certified = 0;
-  int wrong = 0;
-  std::string said;  // every face-set diagnostic, one after the other
+  std::string why;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ask_refused()]] - `references` [EXTRACTED]
-- [[bound_only_3]] - `defines` [EXTRACTED]
-- [[certified_1]] - `defines` [EXTRACTED]
-- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[said]] - `defines` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
-- [[unbounded_1]] - `defines` [EXTRACTED]
-- [[wrong]] - `defines` [EXTRACTED]
+- [[curves.h]] - `contains` [EXTRACTED]
+- [[string_83]] - `references` [EXTRACTED]
+- [[why_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_87

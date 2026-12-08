@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # bezier.h
@@ -18,10 +18,10 @@ File [include/fieldgeom/brep/bezier.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
-- 2026-12-07 · `7026b5db` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
-- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-07 · `7026b5db9` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
+- 2026-12-06 · `1f6297236` · brep: count crossings with curve edges piece by piece
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
 
 Opening comment:
 
@@ -153,7 +153,7 @@ Opening comment:
 - [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - `rationale_for` [INFERRED]
 - [[Crossing]] - `contains` [EXTRACTED]
 - [[E1 an edge on a B-spline curve, hyperbola or parabola is held as Bezier pieces whose control points are small boxes round the exact ones; nothing is fitted]] - `rationale_for` [INFERRED]
-- [[Model_11]] - `imports` [EXTRACTED]
+- [[Model_21]] - `imports` [EXTRACTED]
 - [[Piece]] - `contains` [EXTRACTED]
 - [[PieceCurve]] - `contains` [EXTRACTED]
 - [[PieceTangent]] - `contains` [EXTRACTED]
@@ -166,6 +166,6 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

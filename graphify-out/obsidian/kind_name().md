@@ -29,7 +29,7 @@ std::string_view kind_name(Kind k) { return info(k).name; }
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
 - [[known_kinds()]] - `calls` [INFERRED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 - [[to_json()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

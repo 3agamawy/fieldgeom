@@ -1,11 +1,11 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Community 82
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,51 +14,52 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - rationale - docs/DECISIONS.md
+- [[Clock]] - code - bench/speed_check.cpp
+- [[Fingerprint_3]] - code
 - [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
-- [[Smoke]] - code
-- [[TEST()_27]] - code - tests/smoke_test.cpp
+- [[P1 criterion 9 fg inspect --json equals the stored report]] - concept - docs/specs/P1.md
+- [[P1 tests by module]] - concept - docs/specs/TEST_PLAN.md
 - [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - rationale - apps/CMakeLists.txt
-- [[Version]] - code - include/fieldgeom/version.h
-- [[VersionMatchesBuild]] - code
+- [[The executable fg, from main.cpp, linked to the command library]] - concept - apps/CMakeLists.txt
 - [[api_test.cpp]] - code - tests/api_test.cpp
+- [[appsCMakeLists.txt]] - document - apps/CMakeLists.txt
 - [[benchmain.cpp]] - code - bench/main.cpp
 - [[bench_harness_test.cpp]] - code - tests/bench_harness_test.cpp
-- [[charconv]] - concept
 - [[chrono]] - concept
 - [[cli.cpp]] - code - apps/fg/cli.cpp
 - [[cli.h]] - code - apps/fg/cli.h
 - [[cli_test.cpp]] - code - tests/cli_test.cpp
-- [[determinism_test.cpp]] - code - tests/determinism_test.cpp
 - [[engine.h]] - code - include/fieldgeom/api/engine.h
 - [[evaluator.h]] - code - include/fieldgeom/eval/evaluator.h
-- [[fgmodel.cpp]] - code - apps/fg/model.cpp
+- [[fcntl]] - concept
+- [[features.h]] - code - apps/fg/features.h
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
+- [[fgfingerprint.h]] - code - apps/fg/fingerprint.h
+- [[fgmain.cpp]] - code - apps/fg/main.cpp
 - [[fgmodel.h]] - code - apps/fg/model.h
-- [[filesystem]] - concept
-- [[fstream]] - concept
 - [[future]] - concept
 - [[gpu_evaluator.h]] - code - src/api/gpu_evaluator.h
-- [[harness.cpp]] - code - bench/harness.cpp
-- [[harness.h]] - code - bench/harness.h
-- [[json_value.cpp]] - code - src/core/json_value.cpp
-- [[major_version]] - code - include/fieldgeom/version.h
+- [[io]] - concept
+- [[main()_7]] - code - apps/fg/main.cpp
 - [[memory_1]] - concept
-- [[minor_version]] - code - include/fieldgeom/version.h
+- [[mutex_6]] - concept
 - [[optional_1]] - concept
-- [[patch_version]] - code - include/fieldgeom/version.h
 - [[probe.cpp]] - code - apps/fg/probe.cpp
 - [[probe.h]] - code - apps/fg/probe.h
-- [[psapi]] - concept
+- [[program.h]] - code - include/fieldgeom/compile/program.h
 - [[query.h]] - code - include/fieldgeom/query/query.h
-- [[resource_1]] - concept
+- [[report.h]] - code - include/fieldgeom/io/report.h
+- [[scene.cpp]] - code - src/api/scene.cpp
 - [[scene.h]] - code - include/fieldgeom/api/scene.h
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[set_7]] - concept
+- [[speed_check.cpp]] - code - bench/speed_check.cpp
 - [[stdexcept]] - concept
-- [[system_error]] - concept
-- [[version.h]] - code - include/fieldgeom/version.h
+- [[string_91]] - concept
+- [[surface.h]] - code - include/fieldgeom/mesh/surface.h
+- [[table.h]] - code - include/fieldgeom/boundary/table.h
+- [[view.cpp]] - code - apps/fg/view.cpp
 - [[view.h]] - code - apps/fg/view.h
-- [[windows]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,66 +69,71 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 90 edges to [[_COMMUNITY_Community 137]]
-- 64 edges to [[_COMMUNITY_Community 40]]
-- 25 edges to [[_COMMUNITY_Community 87]]
-- 15 edges to [[_COMMUNITY_B-rep Topology Types]]
-- 12 edges to [[_COMMUNITY_Community 130]]
-- 8 edges to [[_COMMUNITY_Community 173]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 175]]
-- 5 edges to [[_COMMUNITY_Community 249]]
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 5 edges to [[_COMMUNITY_Community 214]]
+- 77 edges to [[_COMMUNITY_Community 40]]
+- 61 edges to [[_COMMUNITY_Community 137]]
+- 47 edges to [[_COMMUNITY_Community 87]]
+- 40 edges to [[_COMMUNITY_Community 173]]
+- 14 edges to [[_COMMUNITY_Community 153]]
+- 12 edges to [[_COMMUNITY_Community 186]]
+- 10 edges to [[_COMMUNITY_Community 130]]
+- 9 edges to [[_COMMUNITY_Community 88]]
+- 9 edges to [[_COMMUNITY_Community 162]]
+- 8 edges to [[_COMMUNITY_Community 190]]
+- 6 edges to [[_COMMUNITY_Community 76]]
+- 6 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 6 edges to [[_COMMUNITY_Community 222]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 138]]
 - 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 88]]
 - 4 edges to [[_COMMUNITY_Community 235]]
-- 4 edges to [[_COMMUNITY_Diagnostic Severity]]
-- 3 edges to [[_COMMUNITY_Community 236]]
+- 4 edges to [[_COMMUNITY_Community 3]]
 - 3 edges to [[_COMMUNITY_Community 212]]
-- 3 edges to [[_COMMUNITY_Community 215]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 214]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 73]]
 - 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 124]]
 - 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 256]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 217]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 216]]
+- 2 edges to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 166]]
-- 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 255]]
 - 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 213]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 174]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 167]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Expected Geometry Data]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[evaluator.h]] - degree 32, connects to 13 communities
+- [[program.h]] - degree 43, connects to 13 communities
+- [[string_91]] - degree 74, connects to 12 communities
 - [[engine.h]] - degree 42, connects to 12 communities
-- [[harness.cpp]] - degree 30, connects to 8 communities
-- [[harness.h]] - degree 17, connects to 7 communities
-- [[charconv]] - degree 12, connects to 7 communities
+- [[evaluator.h]] - degree 33, connects to 11 communities
+- [[probe.cpp]] - degree 26, connects to 9 communities

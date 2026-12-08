@@ -27,6 +27,6 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:76](vscode://file/C:/Use
 - [[dot-length()]] - `calls` [EXTRACTED]
 - [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[int64_t_4]] - `references` [EXTRACTED]
+- [[int64_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

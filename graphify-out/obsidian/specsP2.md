@@ -17,11 +17,11 @@ File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.
 
 Recent commits:
 
-- 2026-12-06 · `7f336c1b` · docs: step 3 report, decisions and status
-- 2026-12-05 · `acdc5849` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
-- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
+- 2026-12-05 · `acdc58497` · docs: part 2d, what it builds and its pass criteria 30 to 35 (U22)
+- 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-03 · `1d5665071` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `22a93d703` · Add the P1 and P2 specs and keep the M1 spec as C1
 
 ### Full text
 

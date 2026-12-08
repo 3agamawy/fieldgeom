@@ -18,8 +18,8 @@ File [docs/reports/STEP4.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/repo
 
 Recent commits:
 
-- 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
+- 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
+- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
 
 ### Full text
 

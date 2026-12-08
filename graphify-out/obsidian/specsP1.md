@@ -17,9 +17,9 @@ File [docs/specs/P1.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P1.
 
 Recent commits:
 
-- 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
-- 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-03 · `9f2e69ce4` · P1.0: verify format sources, add checked entity table
+- 2026-12-03 · `1d5665071` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `22a93d703` · Add the P1 and P2 specs and keep the M1 spec as C1
 
 ### Full text
 

@@ -18,7 +18,7 @@ File [tools/samples_census.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/s
 
 Recent commits:
 
-- 2026-12-03 · `b3f32cb1` · tools: headless check of view pages, census over a set of model files
+- 2026-12-03 · `b3f32cb1a` · tools: headless check of view pages, census over a set of model files
 
 Opening comment:
 
@@ -117,7 +117,7 @@ The files are data: nothing in them is run, and their paths are passed as argume
 - [[Json]] - `imports` [EXTRACTED]
 - [[What the reader makes of a set of model files, added up for the P1 report and…]] - `rationale_for` [EXTRACTED]
 - [[collections]] - `imports` [EXTRACTED]
-- [[main()_7]] - `contains` [EXTRACTED]
+- [[main()_5]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[subprocess]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]

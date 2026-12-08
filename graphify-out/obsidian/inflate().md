@@ -32,7 +32,7 @@ inline IVec3 inflate(const IVec3& a, double r) {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[TEST()_2]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
-- [[grown()]] - `calls` [INFERRED]
+- [[grown()_2]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[to_world()_1]] - `calls` [INFERRED]

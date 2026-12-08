@@ -115,6 +115,6 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[main()_6]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[place()_2]] - `contains` [EXTRACTED]
+- [[place()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

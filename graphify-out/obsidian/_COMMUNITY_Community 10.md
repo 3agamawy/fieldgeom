@@ -34,8 +34,8 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
+- [[Readerget()]] - code - src/step/reader.cpp
 - [[Readeris()]] - code - src/step/reader.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -62,16 +62,16 @@ Where its members come from:
 - [[role_2]] - code - src/step/schema.h
 - [[role_3]] - code - src/step/schema.cpp
 - [[schema.cpp]] - code - src/step/schema.cpp
-- [[string_view]] - code
 - [[string_view_1]] - code
+- [[string_view_2]] - code
 - [[supers]] - code - src/step/schema.h
 - [[supers_1]] - code - src/step/schema.cpp
 - [[table_error()]] - code - src/step/schema.cpp
 - [[uint16_t]] - code
 - [[uint64_t]] - code
 - [[unordered_map_1]] - code
+- [[vector]] - code
 - [[vector_1]] - code
-- [[vector_2]] - code
 - [[words()]] - code - src/step/schema.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -82,19 +82,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 149]]
-- 12 edges to [[_COMMUNITY_Community 7]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 110]]
+- 7 edges to [[_COMMUNITY_Community 137]]
 - 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 5 communities
-- [[Attr]] - degree 13, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
+- [[Readerget()]] - degree 9, connects to 4 communities
 - [[Schema]] - degree 19, connects to 3 communities
-- [[Readerunusable()]] - degree 9, connects to 3 communities
+- [[Attr]] - degree 13, connects to 3 communities
 - [[Readeris()]] - degree 7, connects to 3 communities

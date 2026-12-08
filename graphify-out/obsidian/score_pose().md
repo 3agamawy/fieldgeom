@@ -68,6 +68,6 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count, const Ball
 - [[full_score()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

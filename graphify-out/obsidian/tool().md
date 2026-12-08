@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L268"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:268)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:266](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:266)
 
 ```cpp
 // A tool with a holder: a ball-nosed tip, a shank and a thick part above it.
@@ -35,6 +35,6 @@ std::vector<brick::Ball> tool(float size) {
 - [[Ball]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[motion_of()]] - `calls` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

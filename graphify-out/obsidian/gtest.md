@@ -21,6 +21,7 @@ tags:
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[bench_harness_test.cpp]] - `imports` [EXTRACTED]
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
+- [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]

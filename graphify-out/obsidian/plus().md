@@ -30,7 +30,7 @@ std::string plus(double v) {
 - [[dot-write()]] - `calls` [EXTRACTED]
 - [[along()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

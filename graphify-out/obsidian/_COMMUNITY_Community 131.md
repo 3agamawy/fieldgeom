@@ -16,16 +16,13 @@ Where its members come from:
 ## Members
 - [[dot-Engine()]] - code - src/gpu/brick_engine.cu
 - [[dot-card()]] - code - src/gpu/brick_engine.cu
-- [[dot-copy()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-device()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-keep()]] - code - src/gpu/brick_engine.cu
+- [[dot-keep()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-load()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-make()]] - code - src/gpu/brick_engine.cu
 - [[dot-ready()]] - code - src/gpu/brick_engine.cu
 - [[dot-stand()]] - code - src/gpu/brick_engine.cu
-- [[dot-use()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-why()]] - code - src/gpu/brick_engine.cu
-- [[dot-why()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-~Engine()]] - code - src/gpu/brick_engine.cu
 - [[BrickEnginebuild()_1]] - code - src/gpu/brick_engine.cu
 - [[BrickEnginecreate()]] - code - src/gpu/brick_engine.cu
@@ -40,10 +37,12 @@ Where its members come from:
 - [[answers_]] - code - src/gpu/brick_engine.cu
 - [[best_]] - code - src/gpu/brick_engine.cu
 - [[body_]] - code - src/gpu/brick_engine.cu
+- [[card_there()]] - code - src/gpu/brick_engine.cu
 - [[counts_]] - code - src/gpu/brick_engine.cu
 - [[curves_]] - code - src/gpu/brick_engine.cu
+- [[devices()]] - code - src/gpu/brick_engine.cu
 - [[face_at_]] - code - src/gpu/brick_engine.cu
-- [[faces_]] - code - src/gpu/brick_engine.cu
+- [[faces__1]] - code - src/gpu/brick_engine.cu
 - [[fine_]] - code - src/gpu/brick_engine.cu
 - [[kBatch]] - code - src/gpu/brick_engine.cu
 - [[kOpenRoom]] - code - src/gpu/brick_engine.cu
@@ -57,12 +56,13 @@ Where its members come from:
 - [[run_]] - code - src/gpu/brick_engine.cu
 - [[said_]] - code - src/gpu/brick_engine.cu
 - [[shared_ptr_6]] - code
-- [[span_4]] - code
-- [[string_9]] - code
+- [[since()]] - code - src/gpu/brick_engine.cu
+- [[span_6]] - code
+- [[time_point]] - code
 - [[tree_]] - code - src/gpu/brick_engine.cu
 - [[unique_ptr_3]] - code
 - [[uses_]] - code - src/gpu/brick_engine.cu
-- [[vector_15]] - code
+- [[vector_12]] - code
 - [[view_]] - code - src/gpu/brick_engine.cu
 
 ## Live Query (requires Dataview plugin)
@@ -73,22 +73,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 28]]
-- 11 edges to [[_COMMUNITY_Community 104]]
+- 34 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 87]]
 - 5 edges to [[_COMMUNITY_Community 202]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 129]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 179]]
 - 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 63, connects to 10 communities
-- [[dot-make()]] - degree 9, connects to 3 communities
-- [[BrickEnginecreate()]] - degree 8, connects to 3 communities
-- [[string_9]] - degree 13, connects to 2 communities
+- [[Engine]] - degree 63, connects to 11 communities
+- [[BrickEnginecreate()]] - degree 8, connects to 4 communities
+- [[BrickEnginejoin()_1]] - degree 10, connects to 3 communities
+- [[BrickEnginebuild()_1]] - degree 8, connects to 3 communities
 - [[dot-ready()]] - degree 11, connects to 2 communities

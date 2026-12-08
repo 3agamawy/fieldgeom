@@ -18,7 +18,7 @@ File [tests/prim_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim
 
 Recent commits:
 
-- 2026-12-05 · `4d5efea3` · tests: the primitive test helpers move into a shared header
+- 2026-12-05 · `4d5efea39` · tests: the primitive test helpers move into a shared header
 
 Opening comment:
 
@@ -241,7 +241,7 @@ Opening comment:
 - [[at()_3]] - `contains` [EXTRACTED]
 - [[ball()]] - `contains` [EXTRACTED]
 - [[between()]] - `contains` [EXTRACTED]
-- [[cases()_1]] - `contains` [EXTRACTED]
+- [[cases()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -249,7 +249,7 @@ Opening comment:
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[label()_1]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[nearest()_1]] - `contains` [EXTRACTED]
+- [[nearest()]] - `contains` [EXTRACTED]
 - [[patches()]] - `contains` [EXTRACTED]
 - [[prim_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -259,10 +259,10 @@ Opening comment:
 - [[rect()]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[turned()_2]] - `contains` [EXTRACTED]
 - [[unit()_2]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

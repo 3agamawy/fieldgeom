@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 197"
+community: "Community 31"
 location: "L189"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_31
 ---
 
 # L7: a face name is (feature, role, number) and holds where the face comes from now; a rebuild keeps the names and moves their origins
@@ -36,11 +36,11 @@ tags:
 > | L15 | **A new module, `feature`** (`fg::feature`), above `eval` and beside `query` in the layering | Working out a state needs the compiled field. The records themselves stay in `graph`, which knows nothing about evaluation | Cheap |
 >
 
-Open in VS Code: [docs/DECISIONS.md:189](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:189)
+Open in VS Code: [docs/DECISIONS.md:190](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:190)
 <!-- context:end -->
 
 ## Connections
 - [[Face names are stored as data; a name that cannot be found never falls back to the nearest face]] - `references` [EXTRACTED]
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_197
+#graphify/rationale #graphify/EXTRACTED #community/Community_31

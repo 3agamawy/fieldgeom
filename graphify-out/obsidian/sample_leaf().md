@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 20"
+community: "Community 216"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_216
 ---
 
 # sample_leaf()
@@ -103,6 +103,6 @@ LeafTally sample_leaf(const compile::Program& program, std::uint32_t index,
 - [[finite()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]
 - [[is_primitive()]] - `calls` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_216

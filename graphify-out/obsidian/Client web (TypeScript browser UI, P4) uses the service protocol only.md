@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | client | web (new, P4) | `web/`, TypeScript | browser UI | the service protocol only |
+> | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
 
 Open in VS Code: [docs/ARCHITECTURE.md:106](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:106)
 <!-- context:end -->

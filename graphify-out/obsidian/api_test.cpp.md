@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 516 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 598 lines
 
 Recent commits:
 
-- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `814fc2ae` · api, query: load and evaluation jobs, probe and closest point
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
+- 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
+- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 Opening comment:
 
@@ -32,7 +34,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (516 lines)
+> [!abstract]- Full source (598 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -54,6 +56,7 @@ Opening comment:
 >
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/api/scene.h"
+> #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/core/job.h"
 > #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/report.h"
@@ -355,13 +358,19 @@ Opening comment:
 >   ASSERT_NE(again->scene()->program, nullptr);
 >   EXPECT_EQ(again->scene()->graph, scene->graph);
 >
->   // It is evaluated as a job like any other scene.
+>   // It is evaluated as a job like any other scene. The formula answers where it is sure of the
+>   // distance, and the faces of the part answer everywhere else.
+>   ASSERT_NE(scene->exact, nullptr);
 >   const std::vector<fg::Vec3> points = some_points(500, 7);
 >   const auto eval = engine->evaluate(scene, points);
 >   ASSERT_EQ(eval->wait(), JobState::Succeeded) << eval->failure();
 >   ASSERT_EQ(eval->samples().size(), points.size());
 >   for (std::size_t k = 0; k < points.size(); ++k) {
->     ASSERT_EQ(eval->samples()[k], fg::query::probe(*scene->program, points[k])) << k;
+>     fg::eval::Sample want = fg::query::probe(*scene->program, points[k]);
+>     if (want.status != fg::eval::Status::Certified)
+>       want = fg::query::probe(*scene->exact, points[k]);
+>     ASSERT_EQ(eval->samples()[k], want) << k;
+>     ASSERT_EQ(want.status, fg::eval::Status::Certified) << k;
 >   }
 > }
 >
@@ -428,12 +437,19 @@ Opening comment:
 >   std::size_t other_face = 0;
 >   std::size_t not_there = 0;
 >   std::size_t points_in_all = 0;
->   for (const char* file : {"bracket.stp", "cylinder_cut.stp", "assembly_nauo.stp",
->                            "assembly_mapped.stp", "assembly_swapped.stp"}) {
+>   // The last file has a corner 0.01 mm off its edges. The others have no gaps to speak of.
+>   for (const char* file :
+>        {"bracket.stp", "cylinder_cut.stp", "assembly_nauo.stp", "assembly_mapped.stp",
+>         "assembly_swapped.stp", "box_displaced_vertex.stp"}) {
 >     const auto load = plain->load_file(data(file));
 >     ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded) << file;
 >     const auto scene = load->scene();
 >     ASSERT_NE(scene->program, nullptr) << file;
+>     // What the reference allows for the gaps of the file: twice the largest gap measured.
+>     double gaps = 0.0;
+>     for (const auto& set : scene->program->face_sets) {
+>       gaps = std::max(gaps, 2.0 * set->info().tolerance);
+>     }
 >     const fg::Box3 box = scene->program->bounds;
 >     std::mt19937_64 rng(0x5eed'a9d0);
 >     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
@@ -464,9 +480,19 @@ Opening comment:
 >       const fg::eval::Sample& b = quick->samples()[i];
 >       EXPECT_EQ(a.value, exact->samples()[i].value) << file;
 >       const double allowed = a.error_bound + b.error_bound;
->       // What was allowed is on top of the gaps of the file. These files have none to speak of.
->       wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status &&
->                        (b.error_bound <= 1e-3 + 1e-9 || b.value == a.value)
+>       // What was allowed is on top of the gaps of the file.
+>       const bool within = b.error_bound <= 1e-3 + gaps + 1e-9 || b.value == a.value;
+>       // Every distance that the reference allows, the gaps of the file included, the GPU allows
+>       // too, up to the reference's own rounding. A bound that left out part of the gaps would
+>       // hold too little (G31 in docs/DECISIONS.md). As near to the surface as the gaps the
+>       // reference names no side, and only how far the distance can reach is compared.
+>       const double size = std::fabs(a.value);
+>       const double said = std::fabs(b.value);
+>       const bool holds =
+>           a.status != fg::eval::Status::Certified ||
+>           (said + b.error_bound >= size + a.error_bound - 1e-9 &&
+>            (size <= a.error_bound || said - b.error_bound <= size - a.error_bound + 1e-9));
+>       wrong += std::fabs(a.value - b.value) <= allowed && b.status <= a.status && within && holds
 >                    ? 0
 >                    : 1;
 >       if (a.patch == b.patch) continue;
@@ -488,6 +514,64 @@ Opening comment:
 >   EXPECT_LT(other_face, points_in_all / 100);
 >   std::cout << "[ measured ] the card and the reference agree at " << points_in_all
 >             << " points; they name another face at " << other_face << "\n";
+> }
+>
+> // A part that was designed here runs on the GPU as a solid from a file does, and gives the
+> // distances of the STEP version of the same part. A pocket with a rounded floor has no such
+> // version: there the processor is asked.
+> TEST(Engine, ADesignedPartRunsOnTheGraphicsCard) {
+>   fg::api::EngineConfig with;
+>   with.threads = 4;
+>   with.gpu = true;
+>   const auto card = fg::api::Engine::create(with);
+>   const std::string shapes = std::string(FG_TEST_DATA_DIR) + "/shape/";
+>   for (const auto& [name, other] :
+>        {std::pair{"milled_part", data("milled_part.stp")},
+>         std::pair{"rounded_pocket", shapes + "rounded_pocket.shape.json"}}) {
+>     const auto design = card->load_file(shapes + name + ".shape.json");
+>     const auto step = card->load_file(other);
+>     ASSERT_EQ(design->wait(), fg::api::JobState::Succeeded);
+>     ASSERT_EQ(step->wait(), fg::api::JobState::Succeeded);
+>     const auto scene = design->scene();
+>     ASSERT_NE(scene->exact, nullptr);
+>     const fg::Box3 box = scene->exact->bounds;
+>     std::mt19937_64 rng(0x5eed'de51);
+>     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+>     std::vector<fg::Vec3> points(50000);
+>     for (fg::Vec3& p : points) {
+>       const fg::Vec3 size = box.hi - box.lo;
+>       p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+>     }
+>     const auto right = card->evaluate(step->scene(), points);
+>     fg::eval::EvalOptions options;
+>     options.within_mm = 1e-3;
+>     const auto quick = card->evaluate(scene, points, options);
+>     ASSERT_EQ(right->wait(), fg::api::JobState::Succeeded);
+>     ASSERT_EQ(quick->wait(), fg::api::JobState::Succeeded);
+>     if (!quick->gpu().used) GTEST_SKIP() << quick->gpu().why;
+>     EXPECT_LT(quick->gpu().left, points.size() / 10);
+>     std::size_t wrong = 0;
+>     std::size_t good = 0;
+>     std::size_t unnamed = 0;
+>     for (std::size_t i = 0; i < points.size(); ++i) {
+>       const fg::eval::Sample& a = right->samples()[i];
+>       const fg::eval::Sample& b = quick->samples()[i];
+>       const double off = std::fabs(a.value - b.value);
+>       wrong +=
+>           b.status != fg::eval::Status::Certified || off > a.error_bound + b.error_bound ? 1 : 0;
+>       good +=
+>           b.status == fg::eval::Status::Certified && off <= 1e-3 && b.error_bound <= 1.1e-3 ? 1 : 0;
+>       // The face is named by the piece of the design that makes it.
+>       const fg::graph::Node* const node = scene->graph.find({b.patch.node});
+>       unnamed += node == nullptr || node->kind > fg::graph::Kind::Torus ? 1 : 0;
+>     }
+>     EXPECT_EQ(wrong, 0U);
+>     EXPECT_EQ(unnamed, 0U);
+>     EXPECT_GE(good, points.size() / 100 * 99);
+>     std::cout << "[ measured ] " << name << " on the GPU: " << good << " of " << points.size()
+>               << " points within 0.001 mm, " << wrong << " wrong, " << quick->gpu().left
+>               << " left to the reference, prepared in " << quick->gpu().preparing << " s\n";
+>   }
 > }
 >
 > TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {
@@ -556,7 +640,7 @@ Opening comment:
 ## Connections
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_19]] - `contains` [EXTRACTED]
+- [[TEST()_22]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -565,6 +649,7 @@ Opening comment:
 - [[data()_2]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[future]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
@@ -578,10 +663,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

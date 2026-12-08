@@ -115,7 +115,7 @@ bool run(const std::string& file, const Settings& settings) {
 - [[simulate()]] - `calls` [EXTRACTED]
 - [[since()_1]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 - [[why_unsure()]] - `calls` [EXTRACTED]
 

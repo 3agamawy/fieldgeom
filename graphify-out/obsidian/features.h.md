@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.h"
 type: "code"
-community: "Community 137"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_82
 ---
 
 # features.h
@@ -18,7 +18,7 @@ File [apps/fg/features.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/feat
 
 Recent commits:
 
-- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 
 Opening comment:
 
@@ -51,7 +51,7 @@ Opening comment:
 ## Connections
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_82

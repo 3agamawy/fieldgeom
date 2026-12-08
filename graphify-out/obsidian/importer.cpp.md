@@ -18,7 +18,7 @@ File [src/io/importer.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/impo
 
 Recent commits:
 
-- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 > [!abstract]- Full source (68 lines)
 > ```cpp

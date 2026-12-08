@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 6"
+community: "Community 211"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_211
 ---
 
 # Box3
@@ -47,6 +47,7 @@ struct Box3 {
 - [[dot-emit()]] - `references` [EXTRACTED]
 - [[dot-everything()]] - `method` [EXTRACTED]
 - [[dot-is_finite()]] - `method` [EXTRACTED]
+- [[dot-range()_3]] - `references` [EXTRACTED]
 - [[dot-range()]] - `references` [EXTRACTED]
 - [[dot-range()_2]] - `references` [EXTRACTED]
 - [[dot-world_box()]] - `references` [EXTRACTED]
@@ -58,6 +59,7 @@ struct Box3 {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Piece]] - `references` [EXTRACTED]
+- [[Piece_1]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[Place]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
@@ -67,6 +69,8 @@ struct Box3 {
 - [[Surface]] - `references` [EXTRACTED]
 - [[Undo]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[add_line()]] - `references` [EXTRACTED]
+- [[add_round()]] - `references` [EXTRACTED]
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[box_lower()]] - `references` [EXTRACTED]
@@ -76,17 +80,28 @@ struct Box3 {
 - [[expect_honest()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[finite()]] - `references` [EXTRACTED]
+- [[follow()]] - `references` [EXTRACTED]
+- [[followed()]] - `references` [EXTRACTED]
+- [[grown()_1]] - `references` [EXTRACTED]
 - [[grown()]] - `references` [EXTRACTED]
+- [[grown()_2]] - `references` [EXTRACTED]
 - [[hi_5]] - `defines` [EXTRACTED]
-- [[hull()_1]] - `references` [EXTRACTED]
+- [[holds()_1]] - `references` [EXTRACTED]
+- [[holds()]] - `references` [EXTRACTED]
+- [[hull()]] - `references` [EXTRACTED]
 - [[intersection()]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[lo_5]] - `defines` [EXTRACTED]
 - [[make_points()]] - `references` [EXTRACTED]
+- [[meet()]] - `references` [EXTRACTED]
+- [[overlap()]] - `references` [EXTRACTED]
+- [[pipe_and_bend()]] - `references` [EXTRACTED]
 - [[placed()_1]] - `references` [EXTRACTED]
-- [[points_around()]] - `references` [EXTRACTED]
+- [[plane_cylinder()]] - `references` [EXTRACTED]
+- [[points_around()_1]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
+- [[size_of()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_211

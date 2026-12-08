@@ -35,8 +35,8 @@ struct Truth {
 - [[margin_1]] - `defines` [EXTRACTED]
 - [[nearest_8]] - `defines` [EXTRACTED]
 - [[second]] - `defines` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
-- [[value_11]] - `defines` [EXTRACTED]
+- [[value_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

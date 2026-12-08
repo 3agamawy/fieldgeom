@@ -36,8 +36,8 @@ struct Hit {
 - [[Foot_2]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[count_7]] - `defines` [EXTRACTED]
-- [[face_7]] - `defines` [EXTRACTED]
+- [[count_5]] - `defines` [EXTRACTED]
+- [[face_8]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `references` [EXTRACTED]
 - [[first_2]] - `defines` [EXTRACTED]
@@ -46,6 +46,6 @@ struct Hit {
 - [[in_1]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
 - [[reach_2]] - `defines` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

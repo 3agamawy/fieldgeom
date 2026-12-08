@@ -23,7 +23,7 @@ tags:
 > torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
 > the whole solid has no answer (`DECISIONS.md`, E7).
 
-Open in VS Code: [docs/ARCHITECTURE.md:505](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:505)
+Open in VS Code: [docs/ARCHITECTURE.md:506](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:506)
 <!-- context:end -->
 
 ## Connections

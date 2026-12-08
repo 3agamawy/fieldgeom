@@ -17,16 +17,16 @@ File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/
 
 Recent commits:
 
-- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
-- 2026-12-07 · `0663b9c5` · fg view: the fingerprint of every solid, with its equation
-- 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
-- 2026-12-06 · `12142ec6` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
-- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
-- 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `165530e1` · fg view: the file's header line reads "File exported by"
-- 2026-12-03 · `903588cb` · fg view: keep words whole in the report panel
+- 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
+- 2026-12-07 · `0663b9c53` · fg view: the fingerprint of every solid, with its equation
+- 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
+- 2026-12-06 · `12142ec6b` · fg view: a Field button, a Cross-section button with a fixed cut, one scrolling column
+- 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
+- 2026-12-05 · `7a096ca06` · fg view: a slice shows a distance only where the engine certified one
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `165530e1a` · fg view: the file's header line reads "File exported by"
+- 2026-12-03 · `903588cb8` · fg view: keep words whole in the report panel
 - and 1 earlier
 
 > [!abstract]- Full source (1,611 lines)

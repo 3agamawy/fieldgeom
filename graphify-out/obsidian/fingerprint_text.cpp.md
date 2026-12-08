@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 78"
+community: "Community 175"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_175
 ---
 
 # fingerprint_text.cpp
@@ -18,7 +18,7 @@ File [src/brep/fingerprint_text.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/s
 
 Recent commits:
 
-- 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
+- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
 
@@ -452,8 +452,8 @@ Opening comment:
 - [[fine()]] - `contains` [EXTRACTED]
 - [[fingerprint_text.h]] - `imports` [EXTRACTED]
 - [[mm()]] - `contains` [EXTRACTED]
-- [[number()_5]] - `contains` [EXTRACTED]
-- [[place()_1]] - `contains` [EXTRACTED]
+- [[number()_2]] - `contains` [EXTRACTED]
+- [[place()]] - `contains` [EXTRACTED]
 - [[plain()_1]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `contains` [EXTRACTED]
 - [[read_equation()]] - `contains` [EXTRACTED]
@@ -462,7 +462,7 @@ Opening comment:
 - [[surface_text()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[way()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_175

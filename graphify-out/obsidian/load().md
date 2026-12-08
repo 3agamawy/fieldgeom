@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
-location: "L558"
+community: "Community 190"
+location: "L559"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_190
 ---
 
 # load()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:558](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:558)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:559](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:559)
 
 ```cpp
 Loaded load(const std::string& file, unsigned threads = 3) {
@@ -29,6 +29,6 @@ Loaded load(const std::string& file, unsigned threads = 3) {
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_1]] - `calls` [EXTRACTED]
 - [[load_path()]] - `calls` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_190

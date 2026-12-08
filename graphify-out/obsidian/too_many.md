@@ -22,6 +22,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:47](vscode://file/C:/U
 <!-- context:end -->
 
 ## Connections
-- [[Builder_2]] - `defines` [EXTRACTED]
+- [[Builder_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_261

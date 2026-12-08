@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 9"
-location: "L812"
+community: "Community 20"
+location: "L870"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_20
 ---
 
 # corners_
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:812](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:812)
+in [[table.cpp]] · [src/boundary/table.cpp:870](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:870)
 
 ```cpp
-  std::unordered_map<std::uint32_t, std::uint32_t> corner_of_;  // by cell
-  std::vector<std::uint32_t> cell_of_;                          // by corner
-  std::vector<Vec3> corners_;
+  std::vector<Corner> corners_;
 ```
 <!-- context:end -->
 
 ## Connections
 - [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_20

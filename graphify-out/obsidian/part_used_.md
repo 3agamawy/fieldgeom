@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L210"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:210](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:210)
+in [[scene.cpp]] · [src/api/scene.cpp:211](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:211)
 
 ```cpp
   std::vector<NodeId> part_nodes_;  // per part. v == 0: it has no solid
@@ -23,6 +23,6 @@ in [[scene.cpp]] · [src/api/scene.cpp:210](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `defines` [EXTRACTED]
+- [[Builder_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

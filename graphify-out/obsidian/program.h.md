@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 40"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_82
 ---
 
 # program.h
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 126 lines
+File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 140 lines
 
 Recent commits:
 
-- 2026-12-05 · `f6b0b014` · compile: the graph becomes leaves and a tape
+- 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
+- 2026-12-05 · `f6b0b014f` · compile: the graph becomes leaves and a tape
 
 Opening comment:
 
@@ -31,7 +32,7 @@ Opening comment:
 // immutable: an edit of the graph compiles a new one.
 ```
 
-> [!abstract]- Full source (126 lines)
+> [!abstract]- Full source (140 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -86,6 +87,13 @@ Opening comment:
 >   double back = 0.0;      // the norm of E * inverse(I + E) is at most this
 > };
 >
+> // The piece of a design that a face comes from: its node, the node's face and its placement.
+> struct FaceFrom {
+>   graph::NodeId source;
+>   std::uint32_t face = 0;
+>   std::uint32_t instance = 0;
+> };
+>
 > struct Leaf {
 >   LeafKind kind = LeafKind::Sphere;
 >   Placement place;
@@ -94,7 +102,14 @@ Opening comment:
 >   graph::NodeId source;        // the node this leaf came from, for identity
 >   std::uint32_t instance = 0;  // index into Program::instances
 >   Box3 bounds;                 // a world box that contains the leaf's surface
+>   // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
+>   std::shared_ptr<const std::vector<FaceFrom>> from;
 > };
+> // What face number `face` of the leaf is called in a result.
+> inline FaceFrom named(const Leaf& leaf, std::uint32_t face) {
+>   if (leaf.from != nullptr && face < leaf.from->size()) return (*leaf.from)[face];
+>   return {leaf.source, face, leaf.instance};
+> }
 >
 > // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the
 > // position of the leaf. Offset subtracts c, which is the node's distance in world millimetres
@@ -164,6 +179,7 @@ Opening comment:
 
 ## Connections
 - [[Compiled]] - `contains` [EXTRACTED]
+- [[FaceFrom]] - `contains` [EXTRACTED]
 - [[FaceSet]] - `contains` [EXTRACTED]
 - [[InstanceInfo]] - `contains` [EXTRACTED]
 - [[Instr]] - `contains` [EXTRACTED]
@@ -194,6 +210,7 @@ Opening comment:
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory_1]] - `imports` [EXTRACTED]
+- [[named()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
@@ -201,7 +218,8 @@ Opening comment:
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
+- [[table.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_82

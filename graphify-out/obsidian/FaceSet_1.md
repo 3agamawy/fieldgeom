@@ -60,6 +60,8 @@ class FaceSet {
 - [[dot-data()_1]] - `method` [EXTRACTED]
 - [[dot-eval()_1]] - `method` [EXTRACTED]
 - [[dot-face_set()]] - `references` [INFERRED]
+- [[dot-finish()_1]] - `references` [INFERRED]
+- [[dot-hold_against_the_formula()]] - `references` [INFERRED]
 - [[dot-in_trim()]] - `method` [EXTRACTED]
 - [[dot-info()]] - `method` [EXTRACTED]
 - [[dot-inside_by_rays()]] - `method` [EXTRACTED]
@@ -73,9 +75,11 @@ class FaceSet {
 - [[FaceSetinfo()]] - `method` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
 - [[FaceSetunevaluated()]] - `method` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `references` [INFERRED]
 - [[check()_1]] - `references` [INFERRED]
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `references` [INFERRED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[points_around()]] - `references` [INFERRED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

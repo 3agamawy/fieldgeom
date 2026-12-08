@@ -18,7 +18,7 @@ File [tests/oracle_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ora
 
 Recent commits:
 
-- 2026-12-05 · `985b8e19` · tests: the outside check, volumes of thirteen SolidCraft reference parts
+- 2026-12-05 · `985b8e19a` · tests: the outside check, volumes of thirteen SolidCraft reference parts
 
 Opening comment:
 
@@ -350,11 +350,11 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[read_file()_2]] - `contains` [EXTRACTED]
+- [[read_file()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_24]] - `imports` [EXTRACTED]
+- [[span_26]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

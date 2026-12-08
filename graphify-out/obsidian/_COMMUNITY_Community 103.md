@@ -29,12 +29,12 @@ Where its members come from:
 - [[place_3]] - code - src/mesh/elements.h
 - [[places_]] - code - src/mesh/elements.h
 - [[rounded]] - code - src/mesh/elements.h
-- [[side_1]] - code - src/mesh/elements.h
-- [[size_t_2]] - code
+- [[side_2]] - code - src/mesh/elements.h
+- [[size_t_1]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
-- [[uint32_t]] - code
+- [[uint32_t_1]] - code
 - [[v]] - code - src/mesh/elements.h
-- [[vector_4]] - code
+- [[vector_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,8 +44,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 258]]
 - 1 edge to [[_COMMUNITY_Community 9]]

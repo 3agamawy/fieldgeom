@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 250"
+community: "Community 74"
 location: "L910"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_74
 ---
 
 # hole
@@ -26,4 +26,4 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:910](vscode://file/C:/Users
 ## Connections
 - [[Star]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_250
+#graphify/code #graphify/EXTRACTED #community/Community_74

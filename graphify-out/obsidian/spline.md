@@ -23,6 +23,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:97](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `defines` [EXTRACTED]
+- [[Curve_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

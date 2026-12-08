@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.2 Distance classes
 > Composition rules ("weaker" picks the weaker of two kinds; E, L, U abbreviate the kinds):
 
-Open in VS Code: [docs/ARCHITECTURE.md:194](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:194)
+Open in VS Code: [docs/ARCHITECTURE.md:195](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:195)
 <!-- context:end -->
 
 ## Connections

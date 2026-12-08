@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "B-rep Topology Types"
+community: "Community 190"
 location: "L548"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/B-rep_Topology_Types
+  - community/Community_190
 ---
 
 # load_path()
@@ -17,10 +17,11 @@ tags:
 in [[cli_test.cpp]] · [tests/cli_test.cpp:548](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:548)
 
 ```cpp
-Loaded load_path(const std::string& path, unsigned threads = 3) {
+Loaded load_path(const std::string& path, unsigned threads = 3, bool gpu = false) {
   Loaded out;
   fg::api::EngineConfig config;
   config.threads = threads;
+  config.gpu = gpu;
   out.engine = fg::api::Engine::create(config);
   const auto job = out.engine->load_file(path);
   EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
@@ -35,7 +36,7 @@ Loaded load_path(const std::string& path, unsigned threads = 3) {
 - [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
-- [[scene_8]] - `calls` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
+- [[scene_10]] - `calls` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/B-rep_Topology_Types
+#graphify/code #graphify/EXTRACTED #community/Community_190

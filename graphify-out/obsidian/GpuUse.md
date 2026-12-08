@@ -32,7 +32,7 @@ struct GpuUse {
 
 ## Connections
 - [[dot-Chosen()]] - `references` [EXTRACTED]
-- [[dot-report()_3]] - `references` [EXTRACTED]
+- [[dot-report()_1]] - `references` [EXTRACTED]
 - [[dot-use()]] - `references` [EXTRACTED]
 - [[Chosen]] - `references` [EXTRACTED]
 - [[EvalJobImpl]] - `references` [EXTRACTED]
@@ -46,9 +46,9 @@ struct GpuUse {
 - [[left]] - `defines` [EXTRACTED]
 - [[points_4]] - `defines` [EXTRACTED]
 - [[preparing]] - `defines` [EXTRACTED]
-- [[string_61]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 - [[uint64_t_15]] - `references` [EXTRACTED]
 - [[used]] - `defines` [EXTRACTED]
-- [[why_1]] - `defines` [EXTRACTED]
+- [[why_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

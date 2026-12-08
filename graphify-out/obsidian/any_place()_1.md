@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "apps/fg/fingerprint.cpp"
 type: "code"
-community: "Community 40"
-location: "L96"
+community: "Community 186"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_186
 ---
 
 # any_place()
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:96](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:96)
+in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:35)
 
 ```cpp
 Frame3 any_place(std::mt19937_64& rng) {
+  const auto any = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-52 - 1.0; };
   Frame3 f;
   double skew = 0.0;
-  while (!make_frame({1000.0 * any(rng), 1000.0 * any(rng), 1000.0 * any(rng)},
-                     {any(rng), any(rng), any(rng)}, {any(rng), any(rng), any(rng)}, f, skew)) {
+  while (!make_frame({1000.0 * any(), 1000.0 * any(), 1000.0 * any()}, {any(), any(), any()},
+                     {any(), any(), any()}, f, skew)) {
   }
   return f;
 }
@@ -30,9 +31,10 @@ Frame3 any_place(std::mt19937_64& rng) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
-- [[make_frame()]] - `calls` [INFERRED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[check()_1]] - `calls` [EXTRACTED]
+- [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [INFERRED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
+- [[shape()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_186

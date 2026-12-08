@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 131"
-location: "L562"
+community: "Community 109"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_109
 ---
 
 # faces_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:562](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:562)
+in [[engine.cpp]] · [src/api/engine.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:84)
 
-```text
-  OnCard::Array<brep::brick::FaceT<double>> faces_;
+```cpp
+  std::shared_ptr<eval::Evaluator> faces_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Engine]] - `defines` [EXTRACTED]
+- [[DesignEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_109

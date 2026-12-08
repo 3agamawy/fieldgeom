@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 114"
-location: "L82"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Program` · in [[program.h]] · [include/fieldgeom/compile/program.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:82)
+`fg::compile::Program` · in [[program.h]] · [include/fieldgeom/compile/program.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:96)
 
 ```cpp
 struct Program {
@@ -29,14 +29,16 @@ struct Program {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `references` [EXTRACTED]
+- [[dot-Builder()_2]] - `references` [EXTRACTED]
+- [[dot-Builder()]] - `references` [EXTRACTED]
 - [[dot-Checker()]] - `references` [EXTRACTED]
-- [[dot-Chosen()]] - `references` [EXTRACTED]
 - [[dot-Lowering()]] - `references` [EXTRACTED]
 - [[dot-Reference()]] - `references` [EXTRACTED]
 - [[dot-create()_1]] - `references` [EXTRACTED]
+- [[dot-field()_1]] - `references` [EXTRACTED]
 - [[dot-get()_1]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 - [[Case_1]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
 - [[Compiled]] - `references` [EXTRACTED]
@@ -54,12 +56,16 @@ struct Program {
 - [[RefPart]] - `references` [EXTRACTED]
 - [[Reference]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `references` [EXTRACTED]
 - [[bounds]] - `defines` [EXTRACTED]
+- [[build()_1]] - `references` [EXTRACTED]
 - [[build()]] - `references` [EXTRACTED]
-- [[check()_3]] - `references` [EXTRACTED]
+- [[check()_2]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
 - [[compiled()]] - `references` [EXTRACTED]
 - [[coverage()]] - `references` [EXTRACTED]
+- [[design()]] - `references` [EXTRACTED]
 - [[distance_to_true()]] - `references` [EXTRACTED]
 - [[evaluate()_1]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
@@ -82,7 +88,7 @@ struct Program {
 - [[shared_ptr_1]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

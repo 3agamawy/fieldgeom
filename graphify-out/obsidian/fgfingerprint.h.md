@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/fingerprint.h"
 type: "code"
-community: "Community 137"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_82
 ---
 
 # fg/fingerprint.h
@@ -18,7 +18,7 @@ File [apps/fg/fingerprint.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/f
 
 Recent commits:
 
-- 2026-12-07 · `8a876e34` · fg fingerprint
+- 2026-12-07 · `8a876e348` · fg fingerprint
 
 Opening comment:
 
@@ -46,7 +46,7 @@ Opening comment:
 ## Connections
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_82

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 223"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_87
 ---
 
 # brick_scene.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/brep/brick_scene.h](vscode://file/C:/Users/3agamawy/fiel
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 
 Opening comment:
 
@@ -223,4 +223,4 @@ Opening comment:
 - [[turn_out()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_87

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/model.cpp"
 type: "code"
-community: "Community 82"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_173
 ---
 
 # fg/model.cpp
@@ -18,7 +18,7 @@ File [apps/fg/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model
 
 Recent commits:
 
-- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 
 > [!abstract]- Full source (104 lines)
 > ```cpp
@@ -143,6 +143,6 @@ Recent commits:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_view_33]] - `imports` [EXTRACTED]
-- [[text_of()_2]] - `contains` [EXTRACTED]
+- [[text_of()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_173

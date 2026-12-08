@@ -83,8 +83,8 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
   if (options.gradient) {
     s.gradient = root.flipped ? -win.gradient : win.gradient;
   }
-  const compile::Leaf& leaf = program.leaves[root.winner];
-  s.patch = {leaf.source.v, win.face, leaf.instance};
+  const compile::FaceFrom face = compile::named(program.leaves[root.winner], win.face);
+  s.patch = {face.source.v, face.face, face.instance};
   return out;
 }
 ```

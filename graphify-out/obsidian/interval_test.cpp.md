@@ -18,8 +18,8 @@ File [tests/interval_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/i
 
 Recent commits:
 
-- 2026-12-05 · `ab9c5065` · core: interval operations that are exact by nature add no width
-- 2026-12-05 · `e33642bb` · core: Interval with outward rounding (P2 criterion 1)
+- 2026-12-05 · `ab9c50657` · core: interval operations that are exact by nature add no width
+- 2026-12-05 · `e33642bbf` · core: Interval with outward rounding (P2 criterion 1)
 
 Opening comment:
 
@@ -295,7 +295,7 @@ Opening comment:
 
 ## Connections
 - [[Exact]] - `contains` [EXTRACTED]
-- [[TEST()_20]] - `contains` [EXTRACTED]
+- [[TEST()_23]] - `contains` [EXTRACTED]
 - [[cfenv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -313,6 +313,6 @@ Opening comment:
 - [[random_interval()]] - `contains` [EXTRACTED]
 - [[random_value()]] - `contains` [EXTRACTED]
 - [[sign()]] - `contains` [EXTRACTED]
-- [[unit()_4]] - `contains` [EXTRACTED]
+- [[unit()_5]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/B-spline_Forms

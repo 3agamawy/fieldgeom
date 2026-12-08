@@ -24,6 +24,8 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/feature/check.cpp
   src/mesh/elements.cpp
   src/mesh/surface.cpp
+  src/boundary/curves.cpp
+  src/boundary/table.cpp
   src/io/source.cpp
   src/io/importer.cpp
   src/io/report.cpp
@@ -40,8 +42,6 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
 target_compile_definitions(
-  fieldgeom
-  PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
 ```
 <!-- context:end -->
 

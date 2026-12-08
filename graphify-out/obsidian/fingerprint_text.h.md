@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.h"
 type: "code"
-community: "Community 137"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_87
 ---
 
 # fingerprint_text.h
@@ -18,7 +18,7 @@ File [src/brep/fingerprint_text.h](vscode://file/C:/Users/3agamawy/fieldgeom/src
 
 Recent commits:
 
-- 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
+- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
 
@@ -51,6 +51,6 @@ Opening comment:
 - [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_87

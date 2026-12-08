@@ -22,9 +22,9 @@ Where its members come from:
 - [[FeatureLayer]] - code
 - [[Features_2]] - code
 - [[RecordsThatAreNotInOrderAreRefusedWithTheirReason]] - code
-- [[Sample_3]] - code
+- [[Sample_6]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytesAndTheStoredFileIsTheOneBuiltInCode]] - code
-- [[Shape_5]] - code
+- [[Shape_4]] - code
 - [[Status_4]] - code
 - [[TEST()_1]] - code - tests/feature_test.cpp
 - [[TheCatalogueHasEveryStandardKindOnce]] - code
@@ -41,7 +41,7 @@ Where its members come from:
 - [[stored()]] - code - tests/feature_test.cpp
 - [[string_7]] - code
 - [[text_of()]] - code - tests/feature_test.cpp
-- [[vector_13]] - code
+- [[vector_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,13 +51,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 123]]
+- 10 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_B-rep Topology Types]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 222]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 

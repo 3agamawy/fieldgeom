@@ -31,13 +31,13 @@ Where its members come from:
 - [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
 - [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
 - [[IncludesASplineEdgeThatLeavesTheBox]] - code
-- [[Model_16]] - code
+- [[Model_18]] - code
 - [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
 - [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
 - [[Polyline]] - code
 - [[Spline_1]] - code
 - [[SplineReader]] - code
-- [[TEST()_22]] - code - tests/spline_test.cpp
+- [[TEST()_25]] - code - tests/spline_test.cpp
 - [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
 - [[by_definition()]] - code - tests/spline_test.cpp
 - [[cubic()]] - code - tests/spline_test.cpp
@@ -49,9 +49,9 @@ Where its members come from:
 - [[low()]] - code - tests/spline_test.cpp
 - [[one_edge()]] - code - tests/spline_test.cpp
 - [[one_spline_edge()]] - code - tests/spline_test.cpp
-- [[points_13]] - code - include/fieldgeom/brep/model.h
+- [[points_14]] - code - include/fieldgeom/brep/model.h
 - [[quarter()]] - code - tests/spline_test.cpp
-- [[uniform()]] - code - tests/spline_test.cpp
+- [[uniform()_1]] - code - tests/spline_test.cpp
 - [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
@@ -65,7 +65,7 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_Community 137]]
 - 8 edges to [[_COMMUNITY_Community 72]]
 - 7 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 211]]
 - 4 edges to [[_COMMUNITY_Community 6]]
 - 3 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Community 127]]
@@ -77,7 +77,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[BSplineCurve]] - degree 34, connects to 9 communities
-- [[TEST()_22]] - degree 41, connects to 4 communities
+- [[TEST()_25]] - degree 41, connects to 4 communities
 - [[by_definition()]] - degree 7, connects to 3 communities
 - [[distance_to_polyline()]] - degree 5, connects to 3 communities
 - [[one_edge()]] - degree 5, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_173
 ---
 
 # shape_fingerprint_test.cpp
@@ -18,7 +18,7 @@ File [tests/shape_fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeo
 
 Recent commits:
 
-- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
+- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 
 Opening comment:
 
@@ -366,10 +366,10 @@ Opening comment:
 ## Connections
 - [[Formula]] - `contains` [EXTRACTED]
 - [[Part_1]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()]] - `contains` [EXTRACTED]
-- [[any_place()_1]] - `contains` [EXTRACTED]
+- [[any_place()]] - `contains` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -386,7 +386,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_173

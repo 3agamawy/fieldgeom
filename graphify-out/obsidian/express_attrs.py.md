@@ -18,7 +18,7 @@ File [tools/express_attrs.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/ex
 
 Recent commits:
 
-- 2026-12-03 · `9f2e69ce` · P1.0: verify format sources, add checked entity table
+- 2026-12-03 · `9f2e69ce4` · P1.0: verify format sources, add checked entity table
 
 Opening comment:
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 219"
 location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_219
 ---
 
 # Point
@@ -35,10 +35,10 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:285](vscode://file/C:/User
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_1]] - `defines` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[name_16]] - `defines` [EXTRACTED]
-- [[normal]] - `defines` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_85]] - `references` [EXTRACTED]
-- [[x_7]] - `defines` [EXTRACTED]
+- [[name_22]] - `defines` [EXTRACTED]
+- [[normal_2]] - `defines` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
+- [[x_9]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_219

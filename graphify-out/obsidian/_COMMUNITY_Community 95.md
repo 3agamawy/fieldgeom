@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 26
 ---
 
 # Community 95
 
-**Members:** 29 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,7 +32,6 @@ Where its members come from:
 - [[dot-write()_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[FG_HD_5]] - code
 - [[Writer_2]] - code
-- [[brick_tree.h]] - code - include/fieldgeom/brep/brick_tree.h
 - [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[chunks()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[corner_of()]] - code - include/fieldgeom/brep/brick_tree.h
@@ -40,8 +39,6 @@ Where its members come from:
 - [[half_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[low()_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[owners()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[scan()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[sides()_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[u32]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
@@ -52,30 +49,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 21 edges to [[_COMMUNITY_Community 66]]
 - 18 edges to [[_COMMUNITY_Community 39]]
-- 17 edges to [[_COMMUNITY_Community 11]]
-- 15 edges to [[_COMMUNITY_Community 129]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 160]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 16 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 251]]
 
 ## Top bridge nodes
-- [[brick_tree.h]] - degree 34, connects to 14 communities
 - [[grow()_3]] - degree 33, connects to 6 communities
-- [[u32]] - degree 30, connects to 6 communities
-- [[sides()_1]] - degree 9, connects to 4 communities
+- [[u32]] - degree 30, connects to 4 communities
 - [[dot-decide()]] - degree 10, connects to 3 communities
+- [[dot-feet()]] - degree 9, connects to 3 communities
+- [[dot-is_open()]] - degree 10, connects to 2 communities

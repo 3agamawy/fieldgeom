@@ -28,7 +28,7 @@ struct Owner {
 <!-- context:end -->
 
 ## Connections
-- [[Face_1]] - `references` [EXTRACTED]
+- [[Face_2]] - `references` [EXTRACTED]
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[Named]] - `references` [EXTRACTED]
 - [[feature_3]] - `defines` [EXTRACTED]
@@ -36,7 +36,7 @@ struct Owner {
 - [[number_4]] - `defines` [EXTRACTED]
 - [[owner_of()]] - `references` [EXTRACTED]
 - [[role_7]] - `defines` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

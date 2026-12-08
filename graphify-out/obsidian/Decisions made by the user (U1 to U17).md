@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "concept"
-community: "Community 43"
+community: "Community 16"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_16
 ---
 
 # Decisions made by the user (U1 to U17)
@@ -53,6 +53,7 @@ tags:
 > | U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. |
 > | U31 | **The four marks for the fingerprint, agreed on 2026-12-07.** 1. The same part, moved or turned, gives the same one. 2. A change of 0.001 mm or more gives another one, and so does a mirrored part. 3. The equation gives the engine's distances within 0.001 mm. 4. A part with faces that are not evaluated is marked as incomplete. Report: `reports/FINGERPRINT.md` |
 > | U32 | **A part that is designed here gives its field as one formula, straight from the design and without a STEP file, 2026-12-07.** The viewer shows it. STEP files, where the formula has to be worked out from the faces, come after |
+> | U33 | **The engine may work out the faces, edges and corners of a part that is designed here, 2026-12-07.** Chosen over a second GPU engine that works on the formula alone. The formula stays the design. The table is made from it, made again after every change, only read, and never healed: where it cannot be made, the engine says so and gives the marked bounds it gives today. So it is no B-rep mo …
 >
 
 Open in VS Code: [docs/DECISIONS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:6)
@@ -78,4 +79,4 @@ Open in VS Code: [docs/DECISIONS.md:6](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[U9 the platform is a web application]] - `references` [EXTRACTED]
 - [[docsDECISIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_16

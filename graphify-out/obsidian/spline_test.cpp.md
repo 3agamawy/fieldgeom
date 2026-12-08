@@ -18,9 +18,9 @@ File [tests/spline_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spl
 
 Recent commits:
 
-- 2026-12-06 · `8802062b` · brep: find a vertex on a closed B-spline curve from every low point, not the first
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-03 · `2e072c14` · P1: B-spline edge curves read as data, edges as polylines, extents
+- 2026-12-06 · `8802062b1` · brep: find a vertex on a closed B-spline curve from every low point, not the first
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
 
 Opening comment:
 
@@ -1019,7 +1019,7 @@ Opening comment:
 - [[Form]] - `contains` [EXTRACTED]
 - [[Found]] - `contains` [EXTRACTED]
 - [[Ring]] - `contains` [EXTRACTED]
-- [[TEST()_22]] - `contains` [EXTRACTED]
+- [[TEST()_25]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[all_diagnostics()]] - `contains` [EXTRACTED]
 - [[basis()]] - `contains` [EXTRACTED]
@@ -1047,13 +1047,13 @@ Opening comment:
 - [[one_edge()]] - `contains` [EXTRACTED]
 - [[one_spline_edge()]] - `contains` [EXTRACTED]
 - [[quarter()]] - `contains` [EXTRACTED]
-- [[read_file()_4]] - `contains` [EXTRACTED]
+- [[read_file()_5]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[replace_all()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[uniform()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[uniform()_1]] - `contains` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

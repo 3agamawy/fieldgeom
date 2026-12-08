@@ -18,8 +18,8 @@ File [src/core/diagnostic.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/cor
 
 Recent commits:
 
-- 2026-12-03 · `a617feb5` · P1.2: exchange-file parser
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `a617feb57` · P1.2: exchange-file parser
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 > [!abstract]- Full source (67 lines)
 > ```cpp

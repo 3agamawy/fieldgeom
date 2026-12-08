@@ -18,9 +18,9 @@ File [tests/curve_edges_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/test
 
 Recent commits:
 
-- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
-- 2026-12-06 · `961259f5` · brep: a small torus face with such edges finds its starting points
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `1f6297236` · brep: count crossings with curve edges piece by piece
+- 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 
 Opening comment:
 
@@ -708,14 +708,14 @@ Opening comment:
 - [[Case_1]] - `contains` [EXTRACTED]
 - [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - `references` [INFERRED]
 - [[Criterion 32 passes 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm]] - `references` [INFERRED]
-- [[Refused]] - `contains` [EXTRACTED]
-- [[TEST()_13]] - `contains` [EXTRACTED]
+- [[Refused_1]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[as_splines()]] - `contains` [EXTRACTED]
 - [[ask_refused()]] - `contains` [EXTRACTED]
 - [[at()_2]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
-- [[cases()]] - `contains` [EXTRACTED]
+- [[cases()_1]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -731,7 +731,7 @@ Opening comment:
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

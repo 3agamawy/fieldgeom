@@ -18,7 +18,7 @@ File [include/fieldgeom/prim/kernels.h](vscode://file/C:/Users/3agamawy/fieldgeo
 
 Recent commits:
 
-- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `1a50aae7a` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 

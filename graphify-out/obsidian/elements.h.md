@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # elements.h
@@ -18,7 +18,7 @@ File [src/mesh/elements.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/el
 
 Recent commits:
 
-- 2026-12-06 · `fb17f2e1` · mesh: the surface of a field as triangles, checked against the field
+- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 Opening comment:
 
@@ -122,6 +122,6 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

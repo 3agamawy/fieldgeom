@@ -18,13 +18,13 @@ Where its members come from:
 - [[Ignored_2]] - code - include/fieldgeom/io/importer.h
 - [[Read]] - code - include/fieldgeom/io/importer.h
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_3]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_5]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[function_3]] - code
+- [[function_4]] - code
 - [[importer.cpp]] - code - src/io/importer.cpp
 - [[measure()]] - code - src/io/report.cpp
 - [[to_string()_2]] - code - src/io/importer.cpp
-- [[uint64_t_20]] - code
+- [[uint64_t_22]] - code
 - [[visit()]] - code - src/io/importer.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -35,12 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 

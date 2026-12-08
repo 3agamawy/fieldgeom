@@ -18,8 +18,8 @@ File [tools/gentle.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gentle.p
 
 Recent commits:
 
-- 2026-12-07 · `826e5e19` · tools: gentle.ps1 takes 8 processors and leaves whole cores free
-- 2026-12-07 · `1540b687` · tools: gentle.ps1 runs a command with few processors and a memory cap
+- 2026-12-07 · `826e5e19a` · tools: gentle.ps1 takes 8 processors and leaves whole cores free
+- 2026-12-07 · `1540b687a` · tools: gentle.ps1 runs a command with few processors and a memory cap
 
 > [!abstract]- Full source (81 lines)
 > ```powershell

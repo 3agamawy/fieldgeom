@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 262
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[cover]] - code - tests/scene_support.h
-- [[grown]] - code - tests/scene_support.h
-- [[nearest()]] - code - tests/scene_support.h
-- [[points_6]] - code - tests/scene_support.h
+- [[Context_2]] - code - src/step/reader_impl.h
+- [[Units_5]] - code
+- [[stated_2]] - code - src/step/reader_impl.h
+- [[units_4]] - code - src/step/reader_impl.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,10 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[SurfaceCloud]] - degree 8, connects to 3 communities
-- [[nearest()]] - degree 3, connects to 2 communities
+- [[Context_2]] - degree 4, connects to 1 community

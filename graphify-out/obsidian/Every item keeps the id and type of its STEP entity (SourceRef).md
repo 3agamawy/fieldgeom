@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 97"
+community: "Community 133"
 location: "L279"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_97
+  - community/Community_133
 ---
 
 # Every item keeps the id and type of its STEP entity (SourceRef)
@@ -20,7 +20,7 @@ tags:
 > Every item keeps the id and type of the STEP entity it came from, so a diagnostic or a picked face
 > can always be traced to a line of the file.
 
-Open in VS Code: [docs/ARCHITECTURE.md:279](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:279)
+Open in VS Code: [docs/ARCHITECTURE.md:280](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:280)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:279](vscode://file/C:/Users/3agamawy/fiel
 - [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `implements` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_97
+#graphify/rationale #graphify/INFERRED #community/Community_133

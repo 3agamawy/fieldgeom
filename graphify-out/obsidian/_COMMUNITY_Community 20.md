@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 70
 ---
 
 # Community 20
 
-**Members:** 14 nodes
+**Members:** 70 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,76 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[L5 not checked is a state of its own and is never reported as ok]] - rationale - docs/DECISIONS.md
-- [[Leaf_2]] - code
-- [[coverage()]] - code - src/feature/check.cpp
-- [[face_count()]] - code - src/feature/check.cpp
-- [[face_exists()]] - code - src/feature/check.cpp
-- [[featurecheck.cpp]] - code - src/feature/check.cpp
-- [[finite()]] - code - src/feature/check.cpp
-- [[has_axis()]] - code - src/feature/check.cpp
-- [[is_primitive()]] - code - src/feature/check.cpp
-- [[nodes_under()]] - code - src/feature/check.cpp
-- [[sample_leaf()]] - code - src/feature/check.cpp
-- [[set]] - code
-- [[uint32_t_27]] - code
-- [[uint64_t_19]] - code
+- [[dot-corner()]] - code - src/boundary/table.cpp
+- [[dot-curves()]] - code - src/boundary/table.cpp
+- [[dot-faces()]] - code - src/boundary/table.cpp
+- [[dot-finish()_1]] - code - src/boundary/table.cpp
+- [[dot-from()]] - code - src/boundary/table.cpp
+- [[dot-hold_against_the_formula()]] - code - src/boundary/table.cpp
+- [[dot-in_piece()]] - code - src/boundary/table.cpp
+- [[dot-inside()]] - code - src/boundary/table.cpp
+- [[dot-join()_1]] - code - src/boundary/table.cpp
+- [[dot-keep()]] - code - src/boundary/table.cpp
+- [[dot-leaving()]] - code - src/boundary/table.cpp
+- [[dot-matters()]] - code - src/boundary/table.cpp
+- [[dot-merge()]] - code - src/boundary/table.cpp
+- [[dot-on_face()]] - code - src/boundary/table.cpp
+- [[dot-origin()]] - code - src/boundary/table.cpp
+- [[dot-run()_3]] - code - src/boundary/table.cpp
+- [[dot-split()_1]] - code - src/boundary/table.cpp
+- [[dot-to()]] - code - src/boundary/table.cpp
+- [[dot-use_of()]] - code - src/boundary/table.cpp
+- [[dot-users()]] - code - src/boundary/table.cpp
+- [[Builder]] - code - src/boundary/table.cpp
+- [[Corner]] - code - src/boundary/table.cpp
+- [[Curve_4]] - code
+- [[Edge_1]] - code - src/boundary/table.cpp
+- [[Face_1]] - code - src/boundary/table.cpp
+- [[FaceSet_8]] - code
+- [[Half]] - code - src/boundary/table.cpp
+- [[Loop_1]] - code - src/boundary/table.cpp
+- [[Piece_1]] - code - src/boundary/table.cpp
+- [[Side]] - code - src/boundary/table.cpp
+- [[Use]] - code - src/boundary/table.cpp
+- [[any]] - code - src/boundary/table.cpp
+- [[box_6]] - code - src/boundary/table.cpp
+- [[c0]] - code - src/boundary/table.cpp
+- [[c1_1]] - code - src/boundary/table.cpp
+- [[carrier_1]] - code - src/boundary/table.cpp
+- [[carrier_2]] - code - src/boundary/table.cpp
+- [[carrier_3]] - code - src/boundary/table.cpp
+- [[carriers_]] - code - src/boundary/table.cpp
+- [[cells_]] - code - src/boundary/table.cpp
+- [[corners_]] - code - src/boundary/table.cpp
+- [[curve_5]] - code - src/boundary/table.cpp
+- [[edge_3]] - code - src/boundary/table.cpp
+- [[edges_]] - code - src/boundary/table.cpp
+- [[face_12]] - code - src/boundary/table.cpp
+- [[forward]] - code - src/boundary/table.cpp
+- [[grown()]] - code - src/boundary/table.cpp
+- [[halves]] - code - src/boundary/table.cpp
+- [[holds()]] - code - src/boundary/table.cpp
+- [[int64_t_4]] - code
+- [[loops_1]] - code - src/boundary/table.cpp
+- [[map]] - code
+- [[out_3]] - code - src/boundary/table.cpp
+- [[out_4]] - code - src/boundary/table.cpp
+- [[overlap()]] - code - src/boundary/table.cpp
+- [[p_4]] - code - src/boundary/table.cpp
+- [[pieces_]] - code - src/boundary/table.cpp
+- [[probe_1]] - code - src/boundary/table.cpp
+- [[probe_2]] - code - src/boundary/table.cpp
+- [[shows]] - code - src/boundary/table.cpp
+- [[side_4]] - code - src/boundary/table.cpp
+- [[sign]] - code - src/boundary/table.cpp
+- [[slope_1]] - code - src/boundary/table.cpp
+- [[t0_4]] - code - src/boundary/table.cpp
+- [[t1_4]] - code - src/boundary/table.cpp
+- [[truth_]] - code - src/boundary/table.cpp
+- [[tuple]] - code
+- [[uint32_t_28]] - code
+- [[use_5]] - code - src/boundary/table.cpp
+- [[vector_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,28 +93,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 228]]
-- 9 edges to [[_COMMUNITY_Community 216]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 234]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 253]]
-- 1 edge to [[_COMMUNITY_Community 188]]
+- 22 edges to [[_COMMUNITY_Community 38]]
+- 14 edges to [[_COMMUNITY_Community 211]]
+- 13 edges to [[_COMMUNITY_Community 171]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[featurecheck.cpp]] - degree 33, connects to 9 communities
-- [[sample_leaf()]] - degree 14, connects to 6 communities
-- [[face_count()]] - degree 11, connects to 3 communities
-- [[nodes_under()]] - degree 7, connects to 3 communities
-- [[coverage()]] - degree 6, connects to 2 communities
+- [[Builder]] - degree 45, connects to 4 communities
+- [[grown()]] - degree 7, connects to 4 communities
+- [[dot-hold_against_the_formula()]] - degree 14, connects to 3 communities
+- [[dot-run()_3]] - degree 9, connects to 3 communities
+- [[dot-leaving()]] - degree 8, connects to 3 communities

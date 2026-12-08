@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.cpp"
 type: "code"
-community: "Community 137"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_82
 ---
 
 # view.cpp
@@ -18,9 +18,9 @@ File [apps/fg/view.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.c
 
 Recent commits:
 
-- 2026-12-07 · `0663b9c5` · fg view: the fingerprint of every solid, with its equation
-- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-07 · `0663b9c53` · fg view: the fingerprint of every solid, with its equation
+- 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (182 lines)
 > ```cpp
@@ -210,17 +210,17 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[html_text()_1]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[matrix()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_model_json()]] - `contains` [EXTRACTED]
 - [[view_page()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_82

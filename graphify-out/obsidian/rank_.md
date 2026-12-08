@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L212"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:212](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:212)
+in [[scene.cpp]] · [src/api/scene.cpp:213](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:213)
 
 ```cpp
   std::vector<std::uint32_t> rank_;  // per component: its place in order_
@@ -22,6 +22,6 @@ in [[scene.cpp]] · [src/api/scene.cpp:212](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `defines` [EXTRACTED]
+- [[Builder_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

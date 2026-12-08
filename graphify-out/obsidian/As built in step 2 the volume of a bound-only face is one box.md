@@ -22,7 +22,7 @@ tags:
 > so. The other diagnostics of this kind are `face_set.bound_only`, `face_set.open` (a shell that is
 > not closed: never certified) and `face_set.inside_out`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:498](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:498)
+Open in VS Code: [docs/ARCHITECTURE.md:499](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:499)
 <!-- context:end -->
 
 ## Connections

@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
 > The foot points of the five analytic surfaces have closed forms:
 
-Open in VS Code: [docs/ARCHITECTURE.md:295](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:295)
+Open in VS Code: [docs/ARCHITECTURE.md:296](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:296)
 <!-- context:end -->
 
 ## Connections

@@ -18,7 +18,7 @@ File [src/graph/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/g
 
 Recent commits:
 
-- 2026-12-07 · `70e0d896` · The fingerprint of a design: one formula straight from the graph, and a code
+- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 
 Opening comment:
 
@@ -470,8 +470,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_9]] - `imports` [EXTRACTED]
-- [[Builder_2]] - `contains` [EXTRACTED]
+- [[Array_10]] - `imports` [EXTRACTED]
+- [[Builder_3]] - `contains` [EXTRACTED]
 - [[Counter_1]] - `contains` [EXTRACTED]
 - [[Numbers]] - `contains` [EXTRACTED]
 - [[Op]] - `contains` [EXTRACTED]
@@ -482,13 +482,13 @@ Opening comment:
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[collect()]] - `contains` [EXTRACTED]
-- [[fingerprint()_2]] - `contains` [EXTRACTED]
+- [[fingerprint()]] - `contains` [EXTRACTED]
 - [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[from_axis()]] - `contains` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[inside()]] - `contains` [EXTRACTED]
 - [[most()_1]] - `contains` [EXTRACTED]
-- [[number()_2]] - `contains` [EXTRACTED]
+- [[number()_3]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[place_text()]] - `contains` [EXTRACTED]
 - [[plus()]] - `contains` [EXTRACTED]
@@ -497,6 +497,6 @@ Opening comment:
 - [[steps()_1]] - `contains` [EXTRACTED]
 - [[turned()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

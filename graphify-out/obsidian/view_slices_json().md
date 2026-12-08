@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 148"
-location: "L148"
+location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:148](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:148)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:150)
 
 ```cpp
 std::string view_slices_json(const api::Scene& scene, const Slices& slices,
@@ -98,22 +98,23 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
     j.null();
   } else {
 ```
-*… 85 more lines: [apps/fg/view_slices.cpp:148-312](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:148)*
+*… 85 more lines: [apps/fg/view_slices.cpp:150-314](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:150)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Scene_6]] - `references` [EXTRACTED]
+- [[Scene_4]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[Surface_7]] - `references` [EXTRACTED]
+- [[Surface_6]] - `references` [EXTRACTED]
 - [[base64()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
 - [[string_16]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [INFERRED]
 - [[vector()_1]] - `calls` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]

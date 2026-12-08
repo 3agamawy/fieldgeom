@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 246
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BuildInfo]] - code - bench/harness.h
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[library_version]] - code - bench/harness.h
+- [[Cell_1]] - code - src/mesh/surface.cpp
+- [[child]] - code - src/mesh/surface.cpp
+- [[live]] - code - src/mesh/surface.cpp
+- [[near_5]] - code - src/mesh/surface.cpp
+- [[near_count]] - code - src/mesh/surface.cpp
+- [[x_12]] - code - src/mesh/surface.cpp
+- [[y_9]] - code - src/mesh/surface.cpp
+- [[z_11]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 236]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 
 ## Top bridge nodes
-- [[BuildInfo]] - degree 6, connects to 3 communities
+- [[Cell_1]] - degree 11, connects to 2 communities
+- [[near_5]] - degree 2, connects to 1 community

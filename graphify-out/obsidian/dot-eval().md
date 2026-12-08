@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 132"
+community: "Community 109"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_109
 ---
 
 # .eval()
@@ -46,12 +46,13 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
       left.push_back(i);
       continue;
     }
-    const compile::Leaf& leaf = impl_->program->leaves[impl_->leaf[a.solid]];
+    const compile::FaceFrom face =
+        compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     eval::Sample& s = out[i];
     s.value = a.value;
     s.error_bound = bound;
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
-    s.patch = {leaf.source.v, a.face, leaf.instance};
+    s.patch = {face.source.v, face.face, face.instance};
     s.status = eval::Status::Certified;
   }
   impl_->use.points += n;
@@ -71,9 +72,9 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 ## Connections
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_6]] - `references` [EXTRACTED]
+- [[Sample_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_109

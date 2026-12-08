@@ -92,7 +92,7 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
 - [[dot-run()_2]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Data]] - `references` [EXTRACTED]
-- [[Face_26]] - `references` [EXTRACTED]
+- [[Face_24]] - `references` [EXTRACTED]
 - [[Model_22]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[box_of()]] - `calls` [INFERRED]
@@ -100,6 +100,6 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_57]] - `references` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

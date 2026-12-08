@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 190
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[GeneratedFile]] - code - tests/reader_test.cpp
-- [[ImportResult]] - code - include/fieldgeom/io/importer.h
-- [[ReadsAsWritten]] - code
-- [[TEST_P()]] - code - tests/reader_test.cpp
-- [[accounting_1]] - code - include/fieldgeom/io/importer.h
-- [[assembly_1]] - code - include/fieldgeom/io/importer.h
-- [[cancelled_2]] - code - include/fieldgeom/io/importer.h
-- [[census]] - code - include/fieldgeom/io/importer.h
-- [[diagnostics_2]] - code - include/fieldgeom/io/importer.h
-- [[expect_accounting()]] - code - tests/reader_test.cpp
-- [[expect_assembly()]] - code - tests/reader_test.cpp
-- [[expect_diagnostics()]] - code - tests/reader_test.cpp
-- [[file_1]] - code - include/fieldgeom/io/importer.h
-- [[parts_3]] - code - include/fieldgeom/io/importer.h
-- [[testingTestWithParamstdsize_t]] - code
+- [[Engine_3]] - code
+- [[Loaded_1]] - code - tests/cli_test.cpp
+- [[Scene_9]] - code
+- [[data()_1]] - code - tests/cli_test.cpp
+- [[engine_4]] - code - tests/cli_test.cpp
+- [[fresh_folder()]] - code - tests/cli_test.cpp
+- [[json_number()]] - code - tests/cli_test.cpp
+- [[load()]] - code - tests/cli_test.cpp
+- [[load_path()]] - code - tests/cli_test.cpp
+- [[path_7]] - code
+- [[read_file()_3]] - code - tests/cli_test.cpp
+- [[scene_10]] - code - tests/cli_test.cpp
+- [[shape()_1]] - code - tests/cli_test.cpp
+- [[shared_ptr_13]] - code
+- [[string_39]] - code
+- [[unique_ptr_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,38 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 137]]
-- 4 edges to [[_COMMUNITY_Community 128]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 150]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 218]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 8 edges to [[_COMMUNITY_Community 82]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[ImportResult]] - degree 53, connects to 25 communities
-- [[TEST_P()]] - degree 9, connects to 4 communities
-- [[expect_diagnostics()]] - degree 6, connects to 4 communities
-- [[expect_accounting()]] - degree 4, connects to 2 communities
-- [[expect_assembly()]] - degree 4, connects to 2 communities
+- [[json_number()]] - degree 4, connects to 3 communities
+- [[load()]] - degree 6, connects to 2 communities
+- [[load_path()]] - degree 6, connects to 2 communities
+- [[data()_1]] - degree 4, connects to 2 communities
+- [[fresh_folder()]] - degree 4, connects to 2 communities

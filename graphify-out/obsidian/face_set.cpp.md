@@ -18,12 +18,12 @@ File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/
 
 Recent commits:
 
-- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
-- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
-- 2026-12-05 · `50a34c56` · compile: an imported solid is a leaf of a program
-- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
+- 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-05 · `f36c6c372` · brep: a ray is given up beside a face's edge as well as on it
+- 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
+- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -578,9 +578,9 @@ Opening comment:
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()_1]] - `contains` [EXTRACTED]
+- [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

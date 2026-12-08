@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 54"
-location: "L97"
+community: "Community 91"
+location: "L904"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_91
 ---
 
 # .finish()
@@ -14,23 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core::finish` · in [[engine.cpp]] · [src/api/engine.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:97)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:904](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:904)
 
 ```cpp
-  void finish(JobState state) {
-    const std::lock_guard<std::mutex> lock(mutex);
-    progress.state = state;
-    progress.stage = state == JobState::Succeeded ? "done" : to_string(state);
-    if (state == JobState::Succeeded) progress.fraction = 1.0;
+  Digest finish() {
+    flush();
+    return hash_.finish();
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-fail()_5]] - `calls` [EXTRACTED]
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[JobCore]] - `method` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[to_string()_4]] - `calls` [EXTRACTED]
+- [[dot-flush()]] - `calls` [EXTRACTED]
+- [[Digest]] - `references` [EXTRACTED]
+- [[Dump]] - `method` [EXTRACTED]
+- [[FaceSetbuild()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_91

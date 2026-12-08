@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 314 lines
+File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 316 lines
 
 Recent commits:
 
-- 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
-- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
-- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
+- 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
+- 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
+- 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 
 Opening comment:
 
@@ -30,7 +31,7 @@ Opening comment:
 // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 ```
 
-> [!abstract]- Full source (314 lines)
+> [!abstract]- Full source (316 lines)
 > ```cpp
 > // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 > #include <algorithm>
@@ -157,10 +158,12 @@ Opening comment:
 >     all.insert(all.end(), points.begin(), points.end());
 >   }
 >   if (all.empty()) return true;
->   // One solid is quick with every bit. The time for several is the sum of theirs, so there the
->   // GPU may answer, if the engine has one. Every point shows its own bound.
+>   // One solid is quick with every bit. The time for several is the sum of theirs, and a design
+>   // can have fitted edges, which are slow. So there the GPU may answer, if the engine has one.
+>   // Every point shows its own bound.
 >   eval::EvalOptions options;
->   const bool several = scene->program != nullptr && scene->program->leaves.size() > 1;
+>   const bool several =
+>       scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->exact != nullptr);
 >   options.within_mm = several ? 0.001 : 0.0;
 >   const auto job = engine.evaluate(scene, std::move(all), options);
 >   const api::JobState state = job->wait();
@@ -350,14 +353,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_11]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[Model_21]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluate_slices()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
-- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_5]] - `imports` [EXTRACTED]
@@ -367,7 +370,7 @@ Opening comment:
 - [[put_f32()]] - `contains` [EXTRACTED]
 - [[put_f32_up()]] - `contains` [EXTRACTED]
 - [[put_f64()]] - `contains` [EXTRACTED]
-- [[tuple]] - `imports` [EXTRACTED]
+- [[tuple_1]] - `imports` [EXTRACTED]
 - [[vector()_1]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]

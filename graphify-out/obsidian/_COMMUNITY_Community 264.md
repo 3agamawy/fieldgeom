@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 264
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSetQuery]] - code - include/fieldgeom/brep/face_set.h
-- [[hierarchy]] - code - include/fieldgeom/brep/face_set.h
-- [[rays_only]] - code - include/fieldgeom/brep/face_set.h
+- [[bytes_of()]] - code - tests/core_test.cpp
+- [[span_19]] - code
+- [[string_53]] - code
+- [[uint8_t_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[FaceSetQuery]] - degree 4, connects to 2 communities
+- [[bytes_of()]] - degree 5, connects to 2 communities

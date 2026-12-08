@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 261"
-location: "L44"
+community: "Community 91"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_91
 ---
 
 # Builder
@@ -14,86 +14,109 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:44)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:567](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:567)
 
 ```cpp
 struct Builder {
-  const Graph& g;
-  std::size_t pieces = 0;
-  bool too_many = false;
-  std::size_t solids = 0;
+  const Model& m;
+  FaceSet::Data& d;
+  Diagnostics& diags;
+  std::vector<std::uint32_t> edge_of;  // Model::edges index -> d.edges index
+  // By d.edges index: why the edge cannot be evaluated, as words that finish the sentence "an
+  // edge of it ...". nullptr: it can.
+  std::vector<const char*> edge_why;
+  std::vector<char> vertex_bad;  // by vertex: a face around it gives no normal
 
-  Term build(NodeId id, const Frame3& at, double scale, int depth) {
-    Term t;
-    const Node* n = g.find(id);
-    if (n == nullptr || ++pieces > kMaxFingerprintPieces || depth > kMaxDepth) too_many = true;
-    if (too_many) return t;
-    t.kind = n->kind;
-    t.at = at;
-    std::array<double, 4> v{};
-    for (std::size_t i = 0; i < std::min(n->args.size(), v.size()); ++i) v[i] = g.value(n->args[i]);
-    const std::vector<NodeId> inputs = g.active_inputs(*n);
-    const auto all = [&](Op op) {
-      t.op = op;
-      for (const NodeId i : inputs) t.in.push_back(build(i, at, scale, depth + 1));
-    };
-    switch (n->kind) {
-      case Kind::Transform:
-        t = build(inputs[0], inside(at, scale, frame_of(g, *n)), scale, depth + 1);
-        break;
-      case Kind::Scale:
-        t = build(inputs[0], at, scale * v[0], depth + 1);
-        break;
-      case Kind::Union:
-        all(Op::Min);
-        break;
-      case Kind::Intersection:
-        all(Op::Max);
-        break;
-      case Kind::Difference:
-        all(Op::Max);
-        for (std::size_t i = 1; i < t.in.size(); ++i) {
-          Term out;
-          out.op = Op::Negate;
-          out.in.push_back(std::move(t.in[i]));
-          t.in[i] = std::move(out);
-        }
-        break;
-      case Kind::Complement:
-        all(Op::Negate);
-        break;
-      case Kind::Offset:
-        all(Op::Grow);
-        t.by = scale * v[0];
-        break;
-      case Kind::Plane: {
-        const Vec3 normal = turned(at, {v[0], v[1], v[2]});
-        t.at.z = normal / norm(normal);
-        t.at.origin = at.origin + (scale * v[3] / norm(normal)) * t.at.z;
-        break;
-      }
-      case Kind::FaceSet:
-        ++solids;
-        if (!n->resources.empty()) t.solid = n->resources[0];
-        t.size[0] = scale;
-        break;
-      default:
-        for (std::size_t i = 0; i < t.size.size(); ++i) t.size[i] = 0.5 * scale * v[i];
+  // The prepared edge for a model edge, made on first use.
+  std::uint32_t edge(std::uint32_t model_edge) {
+    if (edge_of[model_edge] != kNoIndex) {
+      return edge_of[model_edge];
     }
-    if (!n->name.empty()) t.name = n->name;
-    return t;
+    const Edge& e = m.edges[model_edge];
+    PEdge pe;
+    const char* why = nullptr;
+    if (e.curve >= m.curves.size()) {
+      why = "has no curve";
+    } else if (e.v0 >= m.vertices.size() || e.v1 >= m.vertices.size()) {
+      why = "lacks a vertex";
+    } else if (is_exact(m.curves[e.curve].kind)) {
+      if (!make_stretch(m, e, pe.st)) {
+        why = "has no length on its curve, or the curve's numbers describe none";
+      }
+    } else {
+      PieceCurve curve;
+      why = pieces_of(m, e, curve);
+      if (why == nullptr) {
+        pe.pieces = static_cast<std::uint32_t>(d.curves.size());
+        d.curves.push_back(std::move(curve));
+      }
+    }
+    if (why == nullptr) {
+      pe.v0 = e.same_sense ? e.v0 : e.v1;
+      pe.v1 = e.same_sense ? e.v1 : e.v0;
+    }
+    d.edges.push_back(pe);
+    edge_why.push_back(why);
+    edge_of[model_edge] = static_cast<std::uint32_t>(d.edges.size() - 1);
+    return edge_of[model_edge];
   }
-};
+
+  // Reads the loops of one face. Returns why they cannot bound an exact face, or nothing.
+  std::string read_loops(const Face& face, std::uint32_t index, std::vector<TrimUse>& uses) {
+    std::string why = face.complete ? "" : "part of its boundary could not be read";
+    const auto fails = [&why](const std::string& reason) {
+      if (why.empty()) {
+        why = reason;
+      }
+    };
+    for (const Loop& loop : face.loops) {
+      const std::size_t n = loop.coedges.size();
+      for (std::size_t i = 0; i < n; ++i) {
+        const CoEdge& ce = loop.coedges[i];
+        const CoEdge& next = loop.coedges[(i + 1) % n];
+        if (ce.edge >= m.edges.size() || next.edge >= m.edges.size()) {
+          fails("its boundary names an edge that the model does not have");
+          return why;
+        }
+        const Edge& e = m.edges[ce.edge];
+        const std::uint32_t pe = edge(ce.edge);
+        PEdge& prepared = d.edges[pe];
+        if (prepared.uses < 2) {
+          prepared.face[prepared.uses] = index;
+        }
+        ++prepared.uses;
+        if (edge_why[pe] != nullptr) {
+          fails(std::string("an edge of it ") + edge_why[pe]);
+        }
+        uses.push_back({pe, e.same_sense != ce.reversed});
+        // The loop must be a closed chain: this edge ends where the next one starts.
+        const Edge& en = m.edges[next.edge];
+        if ((ce.reversed ? e.v0 : e.v1) != (next.reversed ? en.v1 : en.v0)) {
+          fails("its boundary is not closed");
+        }
+      }
+    }
+    return why;
 ```
+*… 244 more lines: [src/brep/face_set_build.cpp:567-890](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:567)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_2]] - `method` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
-- [[solids_4]] - `defines` [EXTRACTED]
-- [[too_many]] - `defines` [EXTRACTED]
+- [[dot-bound_only()]] - `method` [EXTRACTED]
+- [[dot-corners()]] - `method` [EXTRACTED]
+- [[dot-edge()_4]] - `method` [EXTRACTED]
+- [[dot-hierarchies()]] - `method` [EXTRACTED]
+- [[dot-read_loops()]] - `method` [EXTRACTED]
+- [[dot-run()_2]] - `method` [EXTRACTED]
+- [[Data]] - `references` [EXTRACTED]
+- [[Diagnostics]] - `references` [EXTRACTED]
+- [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
+- [[Model_22]] - `references` [EXTRACTED]
+- [[edge_of]] - `defines` [EXTRACTED]
+- [[edge_why]] - `defines` [EXTRACTED]
+- [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
+- [[vertex_bad]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_91

@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 83"
-location: "L244"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::gpu` · in [[engine.cpp]] · [src/api/engine.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:244)
+`fg::api::EvalJob::gpu` · in [[engine.cpp]] · [src/api/engine.cpp:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:280)
 
 ```cpp
 const GpuUse& EvalJob::gpu() const { return static_cast<const Impl&>(*core_).use; }

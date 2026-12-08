@@ -39,6 +39,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:167](vscode://file/C:/Users/3agamawy/f
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[dot-skip_comment()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
-- [[string_view_6]] - `references` [EXTRACTED]
+- [[string_view]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

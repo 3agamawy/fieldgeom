@@ -19,12 +19,12 @@ Where its members come from:
 - [[FineVote]] - code - include/fieldgeom/brep/brick_fine.h
 - [[error_2]] - code - include/fieldgeom/brep/brick_fine.h
 - [[face_at]] - code - include/fieldgeom/brep/brick_fine.h
-- [[fine_4]] - code - include/fieldgeom/brep/brick_fine.h
+- [[fine_6]] - code - include/fieldgeom/brep/brick_fine.h
 - [[mid]] - code - include/fieldgeom/brep/brick_fine.h
 - [[names_1]] - code - include/fieldgeom/brep/brick_fine.h
 - [[p_3]] - code - include/fieldgeom/brep/brick_fine.h
 - [[parts_2]] - code - include/fieldgeom/brep/brick_fine.h
-- [[uint32_t_25]] - code
+- [[uint32_t_26]] - code
 
 ## Live Query (requires Dataview plugin)
 

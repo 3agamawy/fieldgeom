@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 228"
+community: "Community 216"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_216
 ---
 
 # note()
@@ -33,10 +33,10 @@ void note(Status& s, State state, std::string what, std::string where, std::stri
 ## Connections
 - [[dot-face()_1]] - `calls` [EXTRACTED]
 - [[dot-of()_1]] - `calls` [EXTRACTED]
-- [[State_4]] - `references` [EXTRACTED]
+- [[State_3]] - `references` [EXTRACTED]
 - [[Status_7]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[rank()]] - `calls` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/Community_216

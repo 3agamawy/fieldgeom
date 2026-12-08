@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 95"
+community: "Community 66"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_66
 ---
 
 # brick_tree.h
@@ -18,9 +18,9 @@ File [include/fieldgeom/brep/brick_tree.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
-- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
+- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
 
 Opening comment:
 
@@ -1124,9 +1124,9 @@ Opening comment:
 - [[low()_2]] - `contains` [EXTRACTED]
 - [[owners()]] - `contains` [EXTRACTED]
 - [[scan()]] - `contains` [EXTRACTED]
-- [[sides()_1]] - `contains` [EXTRACTED]
+- [[sides()]] - `contains` [EXTRACTED]
 - [[u32]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_66

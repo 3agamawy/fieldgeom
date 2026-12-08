@@ -23,7 +23,7 @@ inline Sample at(const Case& c, Vec3 p) { return fg::prim::eval(c.shape, c.k, IV
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[Sample_12]] - `references` [EXTRACTED]
+- [[Sample_13]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 

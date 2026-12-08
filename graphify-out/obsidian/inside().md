@@ -27,7 +27,7 @@ Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
 ## Connections
 - [[dot-build()_2]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[fingerprint()_2]] - `calls` [EXTRACTED]
+- [[fingerprint()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[turned()_1]] - `calls` [EXTRACTED]
 

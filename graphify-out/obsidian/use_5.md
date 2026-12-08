@@ -1,0 +1,27 @@
+---
+source_file: "src/boundary/table.cpp"
+type: "code"
+community: "Community 20"
+location: "L78"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_20
+---
+
+# use
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[table.cpp]] · [src/boundary/table.cpp:78](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:78)
+
+```cpp
+  std::array<Use, 2> use;
+```
+<!-- context:end -->
+
+## Connections
+- [[Edge_1]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_20

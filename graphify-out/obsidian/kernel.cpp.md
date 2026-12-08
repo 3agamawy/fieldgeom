@@ -18,8 +18,8 @@ File [src/brep/kernel.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/ke
 
 Recent commits:
 
-- 2026-12-05 · `70277d37` · brep kernel: a ray may start on a surface when the caller asks
-- 2026-12-05 · `1e17a5f8` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
+- 2026-12-05 · `70277d37d` · brep kernel: a ray may start on a surface when the caller asks
+- 2026-12-05 · `1e17a5f8c` · brep: the geometry kernel of imported solids (P2 face set, steps 1 and 2)
 
 Opening comment:
 

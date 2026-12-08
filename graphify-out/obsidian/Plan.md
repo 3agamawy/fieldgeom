@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 56"
+community: "Community 66"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_66
 ---
 
 # Plan
@@ -47,16 +47,16 @@ struct Plan {
 - [[eps]] - `defines` [EXTRACTED]
 - [[far_error_1]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
-- [[half_1]] - `defines` [EXTRACTED]
+- [[half_2]] - `defines` [EXTRACTED]
 - [[half_of()]] - `references` [EXTRACTED]
 - [[mid_1]] - `defines` [EXTRACTED]
 - [[most_cells]] - `defines` [EXTRACTED]
 - [[most_error_1]] - `defines` [EXTRACTED]
 - [[same_2]] - `defines` [EXTRACTED]
-- [[sides()_1]] - `references` [EXTRACTED]
+- [[sides()]] - `references` [EXTRACTED]
 - [[slack_5]] - `defines` [EXTRACTED]
 - [[tolerance_4]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[worth_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_66

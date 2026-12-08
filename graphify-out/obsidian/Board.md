@@ -36,7 +36,7 @@ struct Board {
 - [[Score]] - `references` [EXTRACTED]
 - [[best]] - `defines` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[gouging_1]] - `defines` [EXTRACTED]
+- [[gouging]] - `defines` [EXTRACTED]
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[low]] - `defines` [EXTRACTED]
 - [[nearest_2]] - `defines` [EXTRACTED]
@@ -44,6 +44,6 @@ struct Board {
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[unsure_1]] - `defines` [EXTRACTED]
+- [[unsure]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

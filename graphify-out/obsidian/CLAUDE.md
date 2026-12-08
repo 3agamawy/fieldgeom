@@ -1,11 +1,11 @@
 ---
 source_file: "CLAUDE.md"
 type: "document"
-community: "Community 16"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_47
 ---
 
 # CLAUDE.md
@@ -17,13 +17,13 @@ File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 116 lin
 
 Recent commits:
 
-- 2026-12-07 · `1540b687` · tools: gentle.ps1 runs a command with few processors and a memory cap
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
-- 2026-12-04 · `a3f26214` · docs: the user's first two STEP files read at GATE S1; they are private
-- 2026-12-03 · `1d566507` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `ce9bb12c` · Adopt project brief v2 (STEP first) and archive the earlier versions
-- 2026-12-03 · `453721db` · Record M0 outcome and update the task list
-- 2026-12-03 · `a54bf796` · Add project brief, CLAUDE.md and task list
+- 2026-12-07 · `1540b687a` · tools: gentle.ps1 runs a command with few processors and a memory cap
+- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
+- 2026-12-04 · `a3f262147` · docs: the user's first two STEP files read at GATE S1; they are private
+- 2026-12-03 · `1d5665071` · Update tasks, decisions and open questions for GATE 0
+- 2026-12-03 · `ce9bb12c7` · Adopt project brief v2 (STEP first) and archive the earlier versions
+- 2026-12-03 · `453721db7` · Record M0 outcome and update the task list
+- 2026-12-03 · `a54bf796f` · Add project brief, CLAUDE.md and task list
 
 ### Full text
 
@@ -162,4 +162,4 @@ Details, other platforms and the toolchain inventory: `docs/ENVIRONMENT.md`.
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_16
+#graphify/document #graphify/EXTRACTED #community/Community_47

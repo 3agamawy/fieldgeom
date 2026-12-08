@@ -18,10 +18,10 @@ File [docs/reports/STEP5.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/repo
 
 Recent commits:
 
-- 2026-12-07 · `6f082e73` · Docs: review of step 5, all three stages
-- 2026-12-07 · `8a668d4e` · Docs: step 5, stage 3
-- 2026-12-07 · `995d6a2d` · docs: step 5 stage 2 measured
-- 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
+- 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
+- 2026-12-07 · `8a668d4ec` · Docs: step 5, stage 3
+- 2026-12-07 · `995d6a2df` · docs: step 5 stage 2 measured
+- 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
 
 ### Full text
 

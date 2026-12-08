@@ -18,7 +18,7 @@ File [tools/fetch_refs.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/fetch
 
 Recent commits:
 
-- 2026-12-03 · `5b00f698` · Add reference download and text-extraction helpers
+- 2026-12-03 · `5b00f698b` · Add reference download and text-extraction helpers
 
 Opening comment:
 
@@ -139,7 +139,7 @@ Rules it follows:
 - [[Download the reference papers listed in docsrefssources.tsv into docsrefs.…]] - `rationale_for` [EXTRACTED]
 - [[argparse]] - `imports` [EXTRACTED]
 - [[fetch()]] - `contains` [EXTRACTED]
-- [[main()_5]] - `contains` [EXTRACTED]
+- [[main()_4]] - `contains` [EXTRACTED]
 - [[pathlib]] - `imports` [EXTRACTED]
 - [[read_manifest()]] - `contains` [EXTRACTED]
 - [[referencesREADME]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/feature/check.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 45"
-location: "L79"
+community: "Community 20"
+location: "L530"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_20
 ---
 
 # Face
@@ -14,21 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::feature::Coverage::Face` · in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:79)
+in [[table.cpp]] · [src/boundary/table.cpp:530](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:530)
 
 ```cpp
   struct Face {
-    graph::FaceOrigin face;
-    graph::Owner owner;  // feature id 0 in `unrecognised`
+    std::uint32_t carrier = 0;
+    bool out = true;
+    std::vector<Loop> loops;
+    Vec3 probe;
   };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Coverage]] - `contains` [EXTRACTED]
-- [[FaceOrigin]] - `references` [EXTRACTED]
-- [[Owner]] - `references` [EXTRACTED]
-- [[face_17]] - `defines` [EXTRACTED]
-- [[owner_3]] - `defines` [EXTRACTED]
+- [[dot-origin()]] - `references` [EXTRACTED]
+- [[Builder]] - `contains` [EXTRACTED]
+- [[Loop_1]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[carrier_1]] - `defines` [EXTRACTED]
+- [[loops_1]] - `defines` [EXTRACTED]
+- [[out_3]] - `defines` [EXTRACTED]
+- [[probe_1]] - `defines` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_20

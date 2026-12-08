@@ -1,12 +1,12 @@
 ---
 source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 82"
+community: "Community 153"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_153
 ---
 
 # harness.cpp
@@ -18,7 +18,7 @@ File [bench/harness.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness
 
 Recent commits:
 
-- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-03 · `f643d8ee6` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 > [!abstract]- Full source (328 lines)
 > ```cpp
@@ -363,7 +363,7 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[append_key()]] - `contains` [EXTRACTED]
 - [[append_number()]] - `contains` [EXTRACTED]
-- [[append_string()_1]] - `contains` [EXTRACTED]
+- [[append_string()]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -376,7 +376,7 @@ Recent commits:
 - [[peak_memory_bytes()]] - `contains` [EXTRACTED]
 - [[psapi]] - `imports` [EXTRACTED]
 - [[resource_1]] - `imports` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()]] - `contains` [EXTRACTED]
 - [[run_benchmarks()]] - `contains` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
@@ -385,4 +385,4 @@ Recent commits:
 - [[version.h]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_153

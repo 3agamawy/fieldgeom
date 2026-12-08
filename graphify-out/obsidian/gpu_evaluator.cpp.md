@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 187 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 188 lines
 
 Recent commits:
 
-- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `2f4425a7` · Engine: the GPU answers where an error is allowed, and draws the surface
+- 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
+- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
+- 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 
 Opening comment:
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (187 lines)
+> [!abstract]- Full source (188 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -167,12 +168,13 @@ Opening comment:
 >       left.push_back(i);
 >       continue;
 >     }
->     const compile::Leaf& leaf = impl_->program->leaves[impl_->leaf[a.solid]];
+>     const compile::FaceFrom face =
+>         compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
 >     eval::Sample& s = out[i];
 >     s.value = a.value;
 >     s.error_bound = bound;
 >     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
->     s.patch = {leaf.source.v, a.face, leaf.instance};
+>     s.patch = {face.source.v, face.face, face.instance};
 >     s.status = eval::Status::Certified;
 >   }
 >   impl_->use.points += n;
@@ -225,7 +227,7 @@ Opening comment:
 - [[dot-get()_1]] - `contains` [EXTRACTED]
 - [[dot-range()]] - `contains` [EXTRACTED]
 - [[dot-use()]] - `contains` [EXTRACTED]
-- [[Clock_2]] - `contains` [EXTRACTED]
+- [[Clock_1]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -240,6 +242,6 @@ Opening comment:
 - [[impl_]] - `contains` [EXTRACTED]
 - [[new]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

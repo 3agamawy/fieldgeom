@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 34"
+community: "Community 247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_247
 ---
 
 # string
@@ -17,11 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `references` [EXTRACTED]
-- [[Refused]] - `references` [EXTRACTED]
-- [[ask_refused()]] - `references` [EXTRACTED]
-- [[at()_2]] - `references` [EXTRACTED]
-- [[has()]] - `references` [EXTRACTED]
-- [[make_case()]] - `references` [EXTRACTED]
+- [[Fingerprint]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_247

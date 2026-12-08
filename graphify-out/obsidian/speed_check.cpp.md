@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_82
 ---
 
 # speed_check.cpp
@@ -18,10 +18,10 @@ File [bench/speed_check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/spe
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `c74b6f08` · gpu: scores of simulated motions, worked out on one or several cards
-- 2026-12-07 · `77440ce1` · bench: fg_speed_check times the build on both, and compares the bits
-- 2026-12-07 · `986ce8b6` · bench: fg_speed_check, the graphics card against all cores at the same error
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
+- 2026-12-07 · `77440ce1b` · bench: fg_speed_check times the build on both, and compares the bits
+- 2026-12-07 · `986ce8b68` · bench: fg_speed_check, the graphics card against all cores at the same error
 
 Opening comment:
 
@@ -687,7 +687,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[Runs]] - `contains` [EXTRACTED]
 - [[Settings]] - `contains` [EXTRACTED]
 - [[VoteWhy]] - `contains` [EXTRACTED]
@@ -710,10 +710,10 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
 - [[since()_1]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[thread_3]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[why_unsure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_82

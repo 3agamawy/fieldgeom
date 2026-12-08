@@ -18,7 +18,7 @@ File [src/prim/primitive.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim
 
 Recent commits:
 
-- 2026-12-05 · `1a50aae7` · prim: the seven primitives (P2 criterion 2)
+- 2026-12-05 · `1a50aae7a` · prim: the seven primitives (P2 criterion 2)
 
 Opening comment:
 
@@ -442,7 +442,7 @@ Opening comment:
 - [[bounds()]] - `contains` [EXTRACTED]
 - [[box_foot()]] - `contains` [EXTRACTED]
 - [[capsule_foot()]] - `contains` [EXTRACTED]
-- [[check()_2]] - `contains` [EXTRACTED]
+- [[check()_3]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cone_foot()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -455,7 +455,7 @@ Opening comment:
 - [[initializer_list_3]] - `imports` [EXTRACTED]
 - [[kernels.h]] - `imports` [EXTRACTED]
 - [[name()_1]] - `contains` [EXTRACTED]
-- [[number()_3]] - `contains` [EXTRACTED]
+- [[number()_4]] - `contains` [EXTRACTED]
 - [[offer_cap()]] - `contains` [EXTRACTED]
 - [[param_count()]] - `contains` [EXTRACTED]
 - [[plane_foot()]] - `contains` [EXTRACTED]

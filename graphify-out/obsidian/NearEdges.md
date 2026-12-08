@@ -26,12 +26,12 @@ struct NearEdges {
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_6]] - `references` [EXTRACTED]
+- [[Nearest_5]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[near_4]] - `defines` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 - [[ways]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

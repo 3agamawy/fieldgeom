@@ -20,9 +20,9 @@ Where its members come from:
 - [[html_text()]] - code - apps/fg/cli.cpp
 - [[index_page()]] - code - apps/fg/cli.cpp
 - [[run()_3]] - code - apps/fg/cli.cpp
-- [[string_45]] - code
-- [[string_view_18]] - code
-- [[vector_45]] - code
+- [[string_50]] - code
+- [[string_view_22]] - code
+- [[vector_51]] - code
 - [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -33,9 +33,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 133]]
+- 9 edges to [[_COMMUNITY_Community 133]]
 - 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 96]]
 - 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 159]]
@@ -48,8 +47,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[view()]] - degree 17, connects to 9 communities
+- [[view()]] - degree 17, connects to 8 communities
 - [[run()_3]] - degree 8, connects to 5 communities
 - [[index_page()]] - degree 7, connects to 3 communities
-- [[string_45]] - degree 6, connects to 2 communities
-- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - degree 3, connects to 2 communities
+- [[string_50]] - degree 6, connects to 2 communities
+- [[html_text()]] - degree 4, connects to 1 community

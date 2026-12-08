@@ -18,11 +18,11 @@ File [src/brep/bezier.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/be
 
 Recent commits:
 
-- 2026-12-07 · `7026b5db` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
-- 2026-12-06 · `1f629723` · brep: count crossings with curve edges piece by piece
-- 2026-12-06 · `725fee9c` · brep: an edge whose curve is missing or of another kind says both
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-06 · `72672e9d` · brep: curve kernel for B-spline, hyperbola and parabola edges
+- 2026-12-07 · `7026b5db9` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
+- 2026-12-06 · `1f6297236` · brep: count crossings with curve edges piece by piece
+- 2026-12-06 · `725fee9c4` · brep: an edge whose curve is missing or of another kind says both
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
 
 Opening comment:
 
@@ -1061,7 +1061,7 @@ Opening comment:
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[box_lower()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[crossings()]] - `contains` [EXTRACTED]
+- [[crossings()_1]] - `contains` [EXTRACTED]
 - [[divide()]] - `contains` [EXTRACTED]
 - [[end_of()_1]] - `contains` [EXTRACTED]
 - [[hull_of()]] - `contains` [EXTRACTED]
@@ -1075,12 +1075,12 @@ Opening comment:
 - [[refuse()]] - `contains` [EXTRACTED]
 - [[restricted()]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `contains` [EXTRACTED]
-- [[sign_of()]] - `contains` [EXTRACTED]
+- [[sign_of()_1]] - `contains` [EXTRACTED]
 - [[split()]] - `contains` [EXTRACTED]
 - [[start_of()_1]] - `contains` [EXTRACTED]
 - [[stationary()]] - `contains` [EXTRACTED]
 - [[travel_at()]] - `contains` [EXTRACTED]
-- [[value()]] - `contains` [EXTRACTED]
+- [[value()_1]] - `contains` [EXTRACTED]
 - [[way_at()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

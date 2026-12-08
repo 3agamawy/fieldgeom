@@ -17,8 +17,8 @@ File [docs/PRODUCT_ROADMAP.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/PR
 
 Recent commits:
 
-- 2026-12-05 · `3d4ec6f4` · docs: step 2 starts, with fields without STEP and the feature layer
-- 2026-12-03 · `f2f02f1e` · Add the product roadmap proposal for Phase 4
+- 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer
+- 2026-12-03 · `f2f02f1e9` · Add the product roadmap proposal for Phase 4
 
 ### Full text
 

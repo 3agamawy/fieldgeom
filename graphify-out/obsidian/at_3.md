@@ -1,8 +1,8 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
 community: "Community 184"
-location: "L104"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:104)
+in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
 
 ```cpp
-  std::function<Vec3(double)> at;                // the curve by its definition
+  std::function<Vec3(double, double)> at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[Patch]] - `defines` [EXTRACTED]
+- [[query_points()]] - `calls` [EXTRACTED]
+- [[sample_surface()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

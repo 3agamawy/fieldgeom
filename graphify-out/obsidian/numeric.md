@@ -19,5 +19,6 @@ tags:
 ## Connections
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[reader_assembly.cpp]] - `imports` [EXTRACTED]
+- [[table.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_117

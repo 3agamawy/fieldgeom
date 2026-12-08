@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/fingerprint.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 186"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_186
 ---
 
 # fg/fingerprint.cpp
@@ -18,8 +18,8 @@ File [apps/fg/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg
 
 Recent commits:
 
-- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
-- 2026-12-07 · `8a876e34` · fg fingerprint
+- 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
+- 2026-12-07 · `8a876e348` · fg fingerprint
 
 > [!abstract]- Full source (195 lines)
 > ```cpp
@@ -223,7 +223,7 @@ Recent commits:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any_place()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
@@ -233,11 +233,11 @@ Recent commits:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
-- [[fingerprint()_1]] - `contains` [EXTRACTED]
+- [[fingerprint()_2]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[shape()_1]] - `contains` [EXTRACTED]
+- [[shape()]] - `contains` [EXTRACTED]
 - [[short_number()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_186

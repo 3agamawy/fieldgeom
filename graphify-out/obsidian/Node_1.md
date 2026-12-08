@@ -32,10 +32,10 @@ struct Node {
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[box_9]] - `defines` [EXTRACTED]
-- [[child]] - `defines` [EXTRACTED]
-- [[count_10]] - `defines` [EXTRACTED]
+- [[child_1]] - `defines` [EXTRACTED]
+- [[count_9]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[first_5]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -32,7 +32,7 @@ struct Model {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Curve]] - `references` [EXTRACTED]
+- [[Curve_1]] - `references` [EXTRACTED]
 - [[Edge]] - `references` [EXTRACTED]
 - [[Face]] - `references` [EXTRACTED]
 - [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - `implements` [EXTRACTED]
@@ -49,7 +49,7 @@ struct Model {
 - [[solids_8]] - `defines` [EXTRACTED]
 - [[splines]] - `defines` [EXTRACTED]
 - [[surfaces_1]] - `defines` [EXTRACTED]
-- [[vector_40]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 - [[vertices_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

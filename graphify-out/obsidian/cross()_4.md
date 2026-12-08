@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 86"
-location: "L141"
+community: "Community 87"
+location: "L24"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_86
+  - graphify/EXTRACTED
+  - community/Community_87
 ---
 
 # cross()
@@ -14,40 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:141)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:24)
 
 ```cpp
-FG_HD V3 cross(V3 a, V3 b) {
+constexpr Vec3 cross(Vec3 a, Vec3 b) {
   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()]] - `calls` [INFERRED]
-- [[dot-edge()_3]] - `calls` [INFERRED]
-- [[dot-link()_1]] - `calls` [INFERRED]
-- [[dot-make_triangles()]] - `calls` [INFERRED]
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
-- [[V3]] - `references` [EXTRACTED]
-- [[ask()_1]] - `calls` [INFERRED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[from_axis()]] - `calls` [INFERRED]
-- [[grows_at()]] - `calls` [INFERRED]
-- [[in_ruled()]] - `calls` [INFERRED]
-- [[in_sphere()]] - `calls` [INFERRED]
-- [[left_of()]] - `calls` [INFERRED]
-- [[make_runs()]] - `calls` [INFERRED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[on_arc()]] - `calls` [INFERRED]
-- [[on_stand_in()]] - `calls` [INFERRED]
-- [[own_frame()]] - `calls` [INFERRED]
-- [[random_frame()]] - `calls` [INFERRED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[side_by_nearest()]] - `calls` [INFERRED]
-- [[to_stand_in()]] - `calls` [INFERRED]
-- [[torus_along_ring()]] - `calls` [INFERRED]
-- [[torus_to_ring()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[any_perpendicular()]] - `calls` [INFERRED]
+- [[make_frame()_1]] - `calls` [INFERRED]
+- [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_87

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 144"
-location: "L49"
+community: "Diagnostic Severity"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Diagnostic_Severity
 ---
 
 # TestImporter
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:49)
+in [[api_test.cpp]] · [tests/api_test.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:50)
 
 ```cpp
 // Reads "sources" that begin with TESTFORMAT. Works until it is cancelled (or, so that a broken
@@ -60,6 +60,6 @@ class TestImporter final : public fg::io::Importer {
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[ioImporter]] - `inherits` [EXTRACTED]
 - [[seen_]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

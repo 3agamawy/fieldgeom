@@ -30,7 +30,7 @@ double volume(const Surface& s) {
 
 ## Connections
 - [[Surface_15]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[triangle()]] - `calls` [EXTRACTED]
 

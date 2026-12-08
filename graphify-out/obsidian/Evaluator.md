@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 147"
+community: "Community 217"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_217
 ---
 
 # Evaluator
@@ -30,13 +30,14 @@ class Evaluator {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `references` [EXTRACTED]
+- [[dot-Builder()]] - `references` [EXTRACTED]
 - [[dot-Field()]] - `references` [EXTRACTED]
 - [[dot-batch()_1]] - `method` [EXTRACTED]
 - [[dot-eval()_2]] - `method` [EXTRACTED]
 - [[dot-range()_1]] - `method` [EXTRACTED]
 - [[dot-~Evaluator()]] - `method` [EXTRACTED]
 - [[Chosen]] - `references` [EXTRACTED]
+- [[DesignEvaluator]] - `inherits` [EXTRACTED]
 - [[Field]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `inherits` [EXTRACTED]
 - [[Reference]] - `inherits` [EXTRACTED]
@@ -45,4 +46,4 @@ class Evaluator {
 - [[impl_]] - `references` [EXTRACTED]
 - [[make_reference_evaluator()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_217

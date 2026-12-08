@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 253
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
-- [[imported_samples]] - code - include/fieldgeom/feature/check.h
-- [[samples_5]] - code - include/fieldgeom/feature/check.h
-- [[sectors_1]] - code - include/fieldgeom/feature/check.h
-- [[seed]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_36]] - code
-- [[uint64_t_22]] - code
+- [[Near]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[dist_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[w_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_10]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[CheckOptions]] - degree 11, connects to 4 communities
-- [[uint32_t_36]] - degree 2, connects to 1 community
+- [[Near]] - degree 6, connects to 1 community

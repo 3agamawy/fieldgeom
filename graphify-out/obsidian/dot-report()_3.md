@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 159"
-location: "L72"
+community: "Community 145"
+location: "L697"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_145
 ---
 
 # .report()
@@ -14,24 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:72)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:697](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:697)
 
 ```cpp
-  // What was used since.
-  void report(GpuUse& use) const {
-    if (card == nullptr) return;
-    use = card->use();
-    use.preparing = before.points == 0 ? use.preparing : 0.0;
-    use.points -= before.points;
-    use.left -= before.left;
-    use.asking -= before.asking;
+  void report(std::string_view stage, double fraction) override {
+    stages.emplace_back(stage);
+    fractions.push_back(fraction);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Chosen]] - `method` [EXTRACTED]
-- [[GpuUse]] - `references` [EXTRACTED]
-- [[use_2]] - `calls` [EXTRACTED]
+- [[RecordingJob]] - `method` [EXTRACTED]
+- [[string_view_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_145

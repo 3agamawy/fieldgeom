@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Brute_1]] - code - tests/bezier_test.cpp
-- [[Ref]] - code - tests/bezier_test.cpp
-- [[at_3]] - code - tests/bezier_test.cpp
-- [[brute_nearest()]] - code - tests/bezier_test.cpp
-- [[distance_2]] - code - tests/bezier_test.cpp
-- [[first_4]] - code - tests/bezier_test.cpp
-- [[function_1]] - code
-- [[pieces_1]] - code - tests/bezier_test.cpp
-- [[pts]] - code - tests/bezier_test.cpp
-- [[size_t_15]] - code
-- [[spans]] - code - tests/bezier_test.cpp
-- [[string_32]] - code
-- [[t]] - code - tests/bezier_test.cpp
-- [[to_ref]] - code - tests/bezier_test.cpp
-- [[ts]] - code - tests/bezier_test.cpp
-- [[vector_34]] - code
-- [[what]] - code - tests/bezier_test.cpp
+- [[Cloud]] - code - tests/prim_support.h
+- [[Patch]] - code - tests/prim_support.h
+- [[at_3]] - code - tests/prim_support.h
+- [[ball()]] - code - tests/prim_support.h
+- [[cases()]] - code - tests/prim_support.h
+- [[cover]] - code - tests/prim_support.h
+- [[function_3]] - code
+- [[lu]] - code - tests/prim_support.h
+- [[lv]] - code - tests/prim_support.h
+- [[nearest()]] - code - tests/prim_support.h
+- [[patches()]] - code - tests/prim_support.h
+- [[points_7]] - code - tests/prim_support.h
+- [[rect()]] - code - tests/prim_support.h
+- [[sample_surface()]] - code - tests/prim_support.h
+- [[surface_cloud()]] - code - tests/scene_support.h
+- [[turned()_2]] - code - tests/prim_support.h
+- [[vector_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +40,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 207]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 211]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[Ref]] - degree 24, connects to 4 communities
-- [[brute_nearest()]] - degree 6, connects to 3 communities
-- [[Brute_1]] - degree 4, connects to 1 community
-- [[function_1]] - degree 2, connects to 1 community
-- [[at_3]] - degree 2, connects to 1 community
+- [[surface_cloud()]] - degree 14, connects to 7 communities
+- [[Patch]] - degree 10, connects to 2 communities
+- [[patches()]] - degree 9, connects to 2 communities
+- [[Cloud]] - degree 7, connects to 2 communities
+- [[sample_surface()]] - degree 6, connects to 2 communities

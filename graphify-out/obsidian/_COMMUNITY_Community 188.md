@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 13
 ---
 
 # Community 188
 
-**Members:** 24 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - concept - docs/specs/P2.md
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
 - [[Features_3]] - code
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
-- [[Kind_10]] - code
-- [[NodeId]] - code - include/fieldgeom/graph/graph.h
-- [[Scene_1]] - code - tests/scene_support.h
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
+- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
+- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
+- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
 - [[Shape]] - code - include/fieldgeom/graph/shape.h
-- [[box()]] - code - tests/oracle_test.cpp
-- [[box_between()]] - code - tests/brep_support.h
-- [[combine()]] - code - tests/oracle_test.cpp
-- [[cone()]] - code - tests/oracle_test.cpp
-- [[cylinder()]] - code - tests/oracle_test.cpp
-- [[cylinder_at()]] - code - tests/brep_support.h
+- [[U19 step 2 also gets fields without STEP and a feature layer]] - rationale - docs/DECISIONS.md
 - [[features_4]] - code - include/fieldgeom/graph/shape.h
 - [[graph_2]] - code - include/fieldgeom/graph/shape.h
-- [[graph_3]] - code - tests/scene_support.h
-- [[half_space()]] - code - tests/brep_support.h
-- [[moved()]] - code - tests/brep_support.h
-- [[part_twin()]] - code - tests/assembly_test.cpp
 - [[root_2]] - code - include/fieldgeom/graph/shape.h
-- [[root_3]] - code - tests/scene_support.h
-- [[string_35]] - code
-- [[twin_of()]] - code - tests/brep_support.h
-- [[v_4]] - code - include/fieldgeom/graph/graph.h
-- [[vector_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,40 +36,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 14]]
-- 10 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 173]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 240]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 178]]
-- 2 edges to [[_COMMUNITY_Community 163]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 242]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[NodeId]] - degree 65, connects to 23 communities
-- [[cylinder_at()]] - degree 8, connects to 5 communities
-- [[twin_of()]] - degree 14, connects to 4 communities
-- [[moved()]] - degree 8, connects to 4 communities
-- [[Shape]] - degree 9, connects to 3 communities
+- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 3 communities
+- [[Shape]] - degree 9, connects to 2 communities
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - degree 4, connects to 2 communities
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community
+- [[U19 step 2 also gets fields without STEP and a feature layer]] - degree 2, connects to 1 community

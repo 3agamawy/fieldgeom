@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 32
 ---
 
 # Community 86
 
-**Members:** 39 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,13 +16,10 @@ Where its members come from:
 ## Members
 - [[dot-operator()()_7]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[FG_HD_4]] - code
-- [[Near]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[NoVote]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[V3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[along()_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[brick_kernel.h]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[cross()_4]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[dist_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[evaluate()_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[finish_radial()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[foot_of()]] - code - include/fieldgeom/brep/brick_kernel.h
@@ -34,25 +31,21 @@ Where its members come from:
 - [[past()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[radial()_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[root()_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[score_solid()]] - code - include/fieldgeom/brep/brick_score.h
 - [[settle_side()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[side_of()_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[size()]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[size_of()]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[size_of()_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[size_of_face()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[smaller()]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[stduint32_t cell_at()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stduint32_t cell_of()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stduint32_t word()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[uint32_t_55]] - code
 - [[unit_of()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[v3()]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[vote()]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[w_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_15]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_11]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_12]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[z_13]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[x_16]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_13]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[z_16]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,19 +55,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 207]]
-- 16 edges to [[_COMMUNITY_Community 223]]
-- 11 edges to [[_COMMUNITY_Community 170]]
-- 10 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 95]]
+- 13 edges to [[_COMMUNITY_Community 223]]
+- 11 edges to [[_COMMUNITY_Community 12]]
+- 10 edges to [[_COMMUNITY_Community 251]]
+- 9 edges to [[_COMMUNITY_Community 170]]
+- 4 edges to [[_COMMUNITY_Community 236]]
 - 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 242]]
+- 3 edges to [[_COMMUNITY_Community 253]]
 - 3 edges to [[_COMMUNITY_Community 243]]
 - 3 edges to [[_COMMUNITY_Community 183]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 208]]
 - 1 edge to [[_COMMUNITY_Community 203]]
 - 1 edge to [[_COMMUNITY_Community 210]]
@@ -82,19 +77,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 231]]
 - 1 edge to [[_COMMUNITY_Community 227]]
 - 1 edge to [[_COMMUNITY_Community 209]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[brick_kernel.h]] - degree 51, connects to 16 communities
-- [[cross()_4]] - degree 25, connects to 12 communities
+- [[brick_kernel.h]] - degree 51, connects to 19 communities
 - [[evaluate()_2]] - degree 19, connects to 5 communities
-- [[score_solid()]] - degree 16, connects to 4 communities
-- [[V3]] - degree 18, connects to 3 communities
+- [[V3]] - degree 18, connects to 5 communities
+- [[FG_HD_4]] - degree 28, connects to 3 communities
+- [[vote()]] - degree 13, connects to 3 communities

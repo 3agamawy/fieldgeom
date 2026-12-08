@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 24"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_24
 ---
 
 # .gather()
@@ -35,6 +35,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:174](vscode://file/C:/
 - [[Counter_1]] - `method` [EXTRACTED]
 - [[Numbers]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_24

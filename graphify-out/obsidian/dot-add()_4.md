@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 219"
 location: "L295"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_219
 ---
 
 # .add()
@@ -37,7 +37,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:295](vscode://file/C:/User
 ## Connections
 - [[Points]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[norm()_1]] - `calls` [INFERRED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_219

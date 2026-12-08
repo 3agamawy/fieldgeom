@@ -27,7 +27,7 @@ def compose(a, b):
 - [[The transform first b, then a.]] - `rationale_for` [EXTRACTED]
 - [[expand()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[place()_2]] - `calls` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
 - [[rotate()_1]] - `calls` [EXTRACTED]
 - [[to_world()_2]] - `calls` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 64"
-location: "L1406"
+community: "Community 54"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_54
 ---
 
 # .finish()
@@ -14,25 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1406](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1406)
+`fg::api::Job::Core::finish` · in [[engine.cpp]] · [src/api/engine.cpp:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:131)
 
-```python
-    def finish(self):
-        with open(os.path.join(self.directory, 'expected_models.inc'), 'w', newline='\n',
-                  encoding='ascii') as f:
-            f.write('// Written by tools/gen_step_fixtures.py. Do not edit: change the generator '
-                    'and run it again.\n// One entry per test file: what a correct reader holds '
-                    'after reading it. Numbers are\n// hexadecimal so that nothing is lost in '
-                    'writing them. Each entry is the argument of a\n// macro, so that the reader '
-                    'of this file can make one statement of each: as a single\n// initializer '
-                    'the table is more than MSVC compiles.\n')
-            for block in self.blocks:
-                f.write('FG_EXPECTED_FILE(\n%s\n)\n' % block.rstrip(','))
+```cpp
+  void finish(JobState state) {
+    const std::lock_guard<std::mutex> lock(mutex);
+    progress.state = state;
+    progress.stage = state == JobState::Succeeded ? "done" : to_string(state);
+    if (state == JobState::Succeeded) progress.fraction = 1.0;
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Out]] - `method` [EXTRACTED]
-- [[main()_6]] - `calls` [INFERRED]
+- [[dot-fail()_5]] - `calls` [EXTRACTED]
+- [[dot-start()]] - `calls` [EXTRACTED]
+- [[JobCore]] - `method` [EXTRACTED]
+- [[JobState]] - `references` [EXTRACTED]
+- [[to_string()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_54

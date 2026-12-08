@@ -18,7 +18,7 @@ File [apps/fg/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.h
 
 Recent commits:
 
-- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 
 Opening comment:
 
@@ -69,7 +69,7 @@ Opening comment:
 - [[memory_1]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

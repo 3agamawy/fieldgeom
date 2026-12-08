@@ -17,8 +17,8 @@ File [docs/interactives/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/doc
 
 Recent commits:
 
-- 2026-12-06 · `c23ddbba` · docs: interactives for step 2, the test results and the witness check
-- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
+- 2026-12-06 · `c23ddbba7` · docs: interactives for step 2, the test results and the witness check
+- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
 
 ### Full text
 

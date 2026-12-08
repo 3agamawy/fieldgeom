@@ -19,7 +19,7 @@ tags:
 >   is `certified`, with an error bound made of rounding, the in-trim term `delta` and the tolerance
 >   term. No witness check is needed when the face set is the whole model.
 
-Open in VS Code: [docs/ARCHITECTURE.md:541](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:541)
+Open in VS Code: [docs/ARCHITECTURE.md:542](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:542)
 <!-- context:end -->
 
 ## Connections

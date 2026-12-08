@@ -18,7 +18,7 @@ File [include/fieldgeom/brep/brick_fine.h](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 
 Opening comment:
 

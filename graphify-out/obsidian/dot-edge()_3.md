@@ -62,10 +62,10 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:353](vscode://file/C:/User
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[chain_of()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

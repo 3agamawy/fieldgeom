@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 226"
-location: "L78"
+community: "Community 20"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_226
+  - community/Community_20
 ---
 
 # Side
@@ -14,20 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Side` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:78)
+in [[table.cpp]] · [src/boundary/table.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:51)
 
 ```cpp
-// What a brick says about the sign. Open: the surface may pass through it.
-// AllRedo: the brick has no list, `first` is the reason and `count` the level of the octree.
-enum Side : std::uint32_t { kOpen = 0, kOutside = 1, kInside = 2, kAllRedo = 3 };
+// A piece of the design is inside where, for one of its groups, every surface has the point on
+// its inner side: sign * value < 0.
+struct Side {
+  std::uint32_t carrier = 0;
+  double sign = 1.0;
+  std::uint32_t face = 0;  // the face of the piece that lies on the surface
+  bool shows = true;       // false: the cut between the parts of a capsule, which is no face
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[kAllRedo]] - `case_of` [EXTRACTED]
-- [[kInside]] - `case_of` [EXTRACTED]
-- [[kOpen]] - `case_of` [EXTRACTED]
-- [[kOutside]] - `case_of` [EXTRACTED]
+- [[dot-on_face()]] - `references` [EXTRACTED]
+- [[dot-side()]] - `references` [EXTRACTED]
+- [[Piece_1]] - `references` [EXTRACTED]
+- [[carrier_2]] - `defines` [EXTRACTED]
+- [[face_12]] - `defines` [EXTRACTED]
+- [[shows]] - `defines` [EXTRACTED]
+- [[sign]] - `defines` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_226
+#graphify/code #graphify/EXTRACTED #community/Community_20

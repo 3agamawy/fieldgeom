@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 16"
 location: "L100"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_43
+  - community/Community_16
 ---
 
 # N7: culling is value-preserving: a primitive is dropped only when ranges prove it cannot win
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N6 | **No fast-math, no fused multiply-add contraction, checked by a test** | Both silently break N3 to N5 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:113)
+Open in VS Code: [docs/DECISIONS.md:114](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:114)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldge
 - [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - `semantically_similar_to` [INFERRED]
 - [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_43
+#graphify/rationale #graphify/INFERRED #community/Community_16

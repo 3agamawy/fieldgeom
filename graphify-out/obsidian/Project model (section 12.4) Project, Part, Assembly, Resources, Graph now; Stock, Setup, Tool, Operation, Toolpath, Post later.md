@@ -66,7 +66,7 @@ tags:
 > facade yet (`OPEN_QUESTIONS.md`, B15).
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1111)
+Open in VS Code: [docs/ARCHITECTURE.md:1112](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1112)
 
 Groups it belongs to:
 

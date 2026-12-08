@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L147"
+community: "Community 175"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_175
 ---
 
 # place()
@@ -14,23 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:147)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:49)
 
 ```cpp
-NodeId place(Graph& g, NodeId n, const Frame3& f, double scale) {
-  const NodeId moved = g.add(Kind::Transform, {n},
-                             {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z, f.y.x, f.y.y,
-                              f.y.z, f.z.x, f.z.y, f.z.z});
-  return scale == 1.0 ? moved : g.add(Kind::Scale, {moved}, {scale});
-}
+std::string place(Vec3 p) { return "(" + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.z) + ")"; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[edge_text()]] - `calls` [EXTRACTED]
+- [[equation_text()]] - `calls` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
+- [[surface_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_175

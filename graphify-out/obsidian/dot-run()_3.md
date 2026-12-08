@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 9"
-location: "L253"
+community: "Community 20"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_20
 ---
 
 # .run()
@@ -14,49 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:253)
+in [[table.cpp]] · [src/boundary/table.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:89)
 
 ```cpp
-  Surface run() {
-    Cell root;
-    root.size = units_;
-    root.near_count = static_cast<std::uint32_t>(elements_.size());
-    for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
-    cells_.push_back(root);
-    grow({0});
-    constexpr int kRounds = 10;
-    for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
-      job_.report("drawing the surface", static_cast<double>(round) / kRounds);
-      find_crossings();
-      place_corners();
-      make_triangles();
-      const std::vector<std::uint32_t> again = check_triangles();
-      if (again.empty() || round + 1 == kRounds) break;
-      std::vector<std::uint32_t> fresh;
-      for (const std::uint32_t c : again) split(c, fresh);
-      if (fresh.empty()) break;
-      grow(std::move(fresh));
+  void run(Table& out) {
+    if (design_.tape.empty()) throw Refused{"the design is empty"};
+    for (std::uint32_t i = 0; i < design_.leaves.size(); ++i) take_apart(design_.leaves[i]);
+    for (const compile::Instr& i : design_.tape) {
+      if (i.op == Op::Offset) throw Refused{"the design has an offset"};
+      if (i.op != Op::Leaf && i.op != Op::Min && i.op != Op::Max && i.op != Op::Neg) {
+        throw Refused{"the design has an operation that is not known here"};
+      }
     }
-    if (job_.cancelled()) {
-      Surface none;
-      none.note = "cancelled";
-      return none;
-    }
-    write();
-    return std::move(out_);
+    if (!design_.bounds.is_finite()) throw Refused{"the shape has no end"};
+    users();
+    curves();
+    stretches();
+    merge();
+    faces();
+    finish(out);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check_triangles()]] - `calls` [EXTRACTED]
-- [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-grow()]] - `calls` [EXTRACTED]
-- [[dot-make_triangles()]] - `calls` [EXTRACTED]
-- [[dot-place_corners()]] - `calls` [EXTRACTED]
-- [[dot-split()]] - `calls` [EXTRACTED]
-- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[dot-curves()]] - `calls` [EXTRACTED]
+- [[dot-faces()]] - `calls` [EXTRACTED]
+- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-merge()]] - `calls` [EXTRACTED]
+- [[dot-stretches()]] - `calls` [EXTRACTED]
+- [[dot-take_apart()]] - `calls` [EXTRACTED]
+- [[dot-users()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Surface_3]] - `references` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_20

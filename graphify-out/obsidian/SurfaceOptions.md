@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 121"
+community: "Community 217"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_217
 ---
 
 # SurfaceOptions
@@ -28,14 +28,14 @@ struct SurfaceOptions {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `references` [EXTRACTED]
-- [[Builder]] - `references` [EXTRACTED]
+- [[dot-Builder()]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
 - [[Enginesurface()]] - `references` [EXTRACTED]
 - [[SurfaceJobImpl]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
 - [[max_cells]] - `defines` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
-- [[tolerance_1]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[tolerance_2]] - `defines` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_217

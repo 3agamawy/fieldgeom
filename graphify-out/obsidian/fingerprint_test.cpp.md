@@ -18,7 +18,7 @@ File [tests/fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/test
 
 Recent commits:
 
-- 2026-12-07 · `eefd9f54` · The fingerprint of a part: its field equation and a code
+- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
 
@@ -463,7 +463,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_26]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()_1]] - `contains` [EXTRACTED]
 - [[any_place()_2]] - `contains` [EXTRACTED]
@@ -481,7 +481,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[set_7]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

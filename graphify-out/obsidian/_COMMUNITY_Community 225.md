@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 225
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_2]] - code - src/feature/check.cpp
-- [[covered_1]] - code - src/feature/check.cpp
-- [[has]] - code - src/feature/check.cpp
-- [[samples_4]] - code - src/feature/check.cpp
-- [[shown_1]] - code - src/feature/check.cpp
-- [[shows]] - code - src/feature/check.cpp
-- [[uint8_t_5]] - code
-- [[unknown_4]] - code - src/feature/check.cpp
+- [[dot-interpret_header()]] - code - src/step/part21.cpp
+- [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-string_param()]] - code - src/step/part21.cpp
+- [[Record]] - code - include/fieldgeom/step/part21.h
+- [[append_real()]] - code - src/step/part21.cpp
+- [[count_7]] - code - include/fieldgeom/step/part21.h
+- [[first_3]] - code - include/fieldgeom/step/part21.h
+- [[size_t_18]] - code
+- [[string_48]] - code
+- [[type_1]] - code - include/fieldgeom/step/part21.h
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 216]]
+- 8 edges to [[_COMMUNITY_Community 111]]
+- 7 edges to [[_COMMUNITY_Community 149]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[Tally]] - degree 12, connects to 2 communities
+- [[Record]] - degree 12, connects to 4 communities
+- [[string_48]] - degree 12, connects to 4 communities
+- [[dot-interpret_header()]] - degree 5, connects to 3 communities
+- [[size_t_18]] - degree 5, connects to 3 communities
+- [[dot-list_param()]] - degree 7, connects to 2 communities

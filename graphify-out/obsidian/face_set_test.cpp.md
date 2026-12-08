@@ -18,14 +18,14 @@ File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/f
 
 Recent commits:
 
-- 2026-12-06 · `29ab9b77` · face set: a hierarchy over the edges of a large face, and over the faces for rays
-- 2026-12-06 · `9137e921` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `f36c6c37` · brep: a ray is given up beside a face's edge as well as on it
-- 2026-12-05 · `4b9f5805` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `dd8be2a6` · brep: a face set carries the content id of its solid
-- 2026-12-05 · `e9e2cf01` · brep: a face on a B-spline surface is bounded by the surface's box
-- 2026-12-05 · `72ee32b5` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
+- 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `f36c6c372` · brep: a ray is given up beside a face's edge as well as on it
+- 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
+- 2026-12-05 · `dd8be2a65` · brep: a face set carries the content id of its solid
+- 2026-12-05 · `e9e2cf010` · brep: a face on a B-spline surface is bounded by the surface's box
+- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
 
 Opening comment:
 
@@ -1248,7 +1248,7 @@ Opening comment:
 ## Connections
 - [[Loaded]] - `contains` [EXTRACTED]
 - [[Star]] - `contains` [EXTRACTED]
-- [[TEST()_24]] - `contains` [EXTRACTED]
+- [[TEST()_27]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_4]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -1270,7 +1270,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[refit_edges()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -33,11 +33,11 @@ enum class LeafKind : std::uint8_t {
 <!-- context:end -->
 
 ## Connections
-- [[Box_7]] - `case_of` [EXTRACTED]
+- [[Box_8]] - `case_of` [EXTRACTED]
 - [[Capsule_2]] - `case_of` [EXTRACTED]
 - [[Cone_2]] - `case_of` [EXTRACTED]
 - [[Cylinder_2]] - `case_of` [EXTRACTED]
-- [[FaceSet_6]] - `case_of` [EXTRACTED]
+- [[FaceSet_9]] - `case_of` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Plane_3]] - `case_of` [EXTRACTED]
 - [[Revolve_1]] - `case_of` [EXTRACTED]

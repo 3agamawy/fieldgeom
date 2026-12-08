@@ -1,11 +1,11 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "document"
-community: "Community 38"
+community: "Community 133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_133
 ---
 
 # docs/DECISIONS.md
@@ -13,21 +13,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 282 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 284 lines
 
 Recent commits:
 
-- 2026-12-07 · `5f9bd6a3` · GPU answers state the full allowance for a file's gaps
-- 2026-12-07 · `8a668d4e` · Docs: step 5, stage 3
-- 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
-- 2026-12-07 · `bd8d11b1` · Docs: the fingerprint, its four marks and what was measured
-- 2026-12-07 · `10285bdf` · docs: decisions of step 5, stage 2 (G15 to G20)
-- 2026-12-07 · `730775c0` · docs: a moved or turned part keeps its fingerprint (U30)
-- 2026-12-07 · `5b153949` · docs: the fingerprint of a part is asked for (U30)
-- 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
-- 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
-- and 18 earlier
+- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
+- 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
+- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
+- 2026-12-07 · `8a668d4ec` · Docs: step 5, stage 3
+- 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
+- 2026-12-07 · `bd8d11b17` · Docs: the fingerprint, its four marks and what was measured
+- 2026-12-07 · `10285bdf9` · docs: decisions of step 5, stage 2 (G15 to G20)
+- 2026-12-07 · `730775c07` · docs: a moved or turned part keeps its fingerprint (U30)
+- 2026-12-07 · `5b1539496` · docs: the fingerprint of a part is asked for (U30)
+- 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
+- and 20 earlier
 
 ### Full text
 
@@ -74,6 +74,7 @@ From brief version 2, section 10, unless another source is named.
 | U30 | **Every part gives its implicit field equation, and that is called the fingerprint of the part, 2026-12-07.** Asked for as work after what is running now. A part that is moved or turned keeps its fingerprint. Any change to the part itself changes it. |
 | U31 | **The four marks for the fingerprint, agreed on 2026-12-07.** 1. The same part, moved or turned, gives the same one. 2. A change of 0.001 mm or more gives another one, and so does a mirrored part. 3. The equation gives the engine's distances within 0.001 mm. 4. A part with faces that are not evaluated is marked as incomplete. Report: `reports/FINGERPRINT.md` |
 | U32 | **A part that is designed here gives its field as one formula, straight from the design and without a STEP file, 2026-12-07.** The viewer shows it. STEP files, where the formula has to be worked out from the faces, come after |
+| U33 | **The engine may work out the faces, edges and corners of a part that is designed here, 2026-12-07.** Chosen over a second GPU engine that works on the formula alone. The formula stays the design. The table is made from it, made again after every change, only read, and never healed: where it cannot be made, the engine says so and gives the marked bounds it gives today. So it is no B-rep modeling tool, which the brief rules out |
 
 ##### Tooling
 
@@ -313,6 +314,7 @@ commercial licence.
 | G29 | **What float32 cannot tell is asked again in float64, in a second run over those points** (`brep/brick_fine.h`) | In the same run it made every simulation a fifth slower (measured) | Cheap |
 | G30 | **The viewer's bricks stop at 500,000 cells, and a part that does not fit on the GPU goes to the processor, which is said** | The development computer has little memory to spare, and 2,000,000 cells were no faster (measured) | Cheap |
 | G31 | **An answer from the GPU states the allowance for a file's gaps that the bricks were proven with, and what the caller allows (`within_mm`) counts on top of it** (`api/gpu_evaluator.cpp`, review of step 5) | The allowance is the reference's: about two gaps. The engine added one, so its stated error was too small by a gap, and it counted that gap against the caller's allowance. Mark 41 puts the allowed error on top of the gaps, and the reference states those gaps too, so sending such a point to it gains nothing | Cheap |
+| G32 | **A design's table is checked against its formula and refused when anything is in doubt. On the processor the formula answers where it is certain, and the table answers the rest** (`src/boundary`, `api/engine.cpp`, U33) | Surfaces that touch are where such tables go wrong, and a marked bound is better than a wrong distance. The formula has no rounding to speak of and is quick, and the table is slow near fitted edges | Cheap |
 <!-- context:end -->
 
 ## Connections
@@ -324,4 +326,4 @@ commercial licence.
 - [[Third-party components in use and planned, with their licences]] - `references` [EXTRACTED]
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_38
+#graphify/document #graphify/EXTRACTED #community/Community_133

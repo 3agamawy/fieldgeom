@@ -17,7 +17,7 @@ File [docs/interactives/w04-bvh.html](vscode://file/C:/Users/3agamawy/fieldgeom/
 
 Recent commits:
 
-- 2026-12-04 · `b0815fe8` · docs: interactive explainers in the README
+- 2026-12-04 · `b0815fe86` · docs: interactive explainers in the README
 
 > [!abstract]- Full source (56 lines)
 > ```html

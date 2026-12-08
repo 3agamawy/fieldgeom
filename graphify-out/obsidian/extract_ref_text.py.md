@@ -18,7 +18,7 @@ File [tools/extract_ref_text.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools
 
 Recent commits:
 
-- 2026-12-03 · `5b00f698` · Add reference download and text-extraction helpers
+- 2026-12-03 · `5b00f698b` · Add reference download and text-extraction helpers
 
 Opening comment:
 
@@ -93,7 +93,7 @@ Usage (from the repository root, with the project .venv):
 - [[A project-local .venv holding pypdf, ignored by git]] - `references` [INFERRED]
 - [[Extract plain text from the local reference PDFs into .cacherefs-text…]] - `rationale_for` [EXTRACTED]
 - [[argparse]] - `imports` [EXTRACTED]
-- [[main()_4]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
 - [[pathlib]] - `imports` [EXTRACTED]
 - [[pypdf]] - `imports_from` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]

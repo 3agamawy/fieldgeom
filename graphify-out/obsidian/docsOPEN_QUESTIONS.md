@@ -17,17 +17,17 @@ File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPE
 
 Recent commits:
 
-- 2026-12-07 · `6f082e73` · Docs: review of step 5, all three stages
-- 2026-12-07 · `0f976e24` · Docs: what a fixture that may change asks of the engine (B14)
-- 2026-12-07 · `9b2e8887` · Docs: the formula of a design, and what is set aside for later
-- 2026-12-07 · `5a634ac3` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
-- 2026-12-07 · `297306b2` · docs: step 4, the GPU speed check, measured
-- 2026-12-06 · `bc95b2c7` · docs: open questions on the toolpath format and on output without G-code
-- 2026-12-06 · `ab08e2f4` · docs: what the CAD and CAM layers will need from the engine (B5 to B9, C2)
-- 2026-12-06 · `bc613362` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
-- 2026-12-06 · `f9fff6af` · docs: record the loose bounds on the mid-plane of the cross-hole model (A9)
-- 2026-12-05 · `32f17693` · docs: hyperbola and parabola edges join part 2d; meshes, sheets and wireframe wait
-- and 12 earlier
+- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
+- 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
+- 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
+- 2026-12-07 · `0f976e243` · Docs: what a fixture that may change asks of the engine (B14)
+- 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
+- 2026-12-07 · `5a634ac3d` · docs: step 5 stage 1 measured, and what the GPU work is for (U25 to U29)
+- 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
+- 2026-12-06 · `bc95b2c7d` · docs: open questions on the toolpath format and on output without G-code
+- 2026-12-06 · `ab08e2f42` · docs: what the CAD and CAM layers will need from the engine (B5 to B9, C2)
+- 2026-12-06 · `bc613362d` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
+- and 14 earlier
 
 ### Full text
 
@@ -254,14 +254,15 @@ to keep what G-code loses. The plan already keeps arcs as arcs and the tool axis
 them, and which surface of the field each stretch belongs to, with G-code written from that. See
 C6 for what it makes possible.
 
-**B11. Exact distances for parts designed here. Due before toolpaths on them.** A design is a min and
+**B11. Exact distances for parts designed here. Done on 2026-12-07 (`reports/DESIGNS.md`), except
+for designs with an offset and designs that hold a STEP solid.** How it was before: a design is a min and
 max of simple pieces, and that gives a lower bound where pieces cut each other. On a milled test part
 the distance was exact at 17,065 of 20,000 points and up to 5.8 mm too small at the rest, never too
 large, and the engine says which is which. A clearance that is too small is safe but wrong, and a
 toolpath needs the true one. You set it aside for later on 2026-12-07.
 
-**B12. Parts designed here on the GPU. Due before an AI optimises designs (U26).** The GPU engine
-takes the faces of a STEP solid. A shape file runs on the processor only (U25 left it out).
+**B12. Parts designed here on the GPU. Done on 2026-12-07 (`reports/DESIGNS.md`), with the same two
+exceptions.** They still run on the processor.
 
 **B13. One identity for a part. Due before the CAD layer (M7). Raised by you on 2026-12-07 as
 something to work out for design.** The fingerprint of a design comes from its features, that of a
@@ -269,9 +270,8 @@ STEP file from its faces. So one part has two codes when it is designed here and
 and two designs of the same shape have two codes. A design tool will need to say "this is the same
 part" across both. Directions, none tried:
 
-- Work out the faces, edges and corners that a design gives, and make the code from those. B11 may
-  need the same faces, so the two should be planned together. The line to a B-rep kernel, which the
-  brief rules out, has to be drawn first.
+- Make the code from the faces, edges and corners that a design gives. The engine works those out
+  since 2026-12-07 (U33, which also draws the line to a B-rep kernel).
 - Keep two codes with two meanings: one for how a part is made, one for its shape.
 - Compare two parts through their fields within a tolerance, without a code.
 
@@ -290,7 +290,7 @@ nothing is redone later:
   (B12), so that a designed fixture and a STEP part run together.
 - A fixture that the engine makes will often be cut from the part's own shape, like soft jaws: a
   block with the part taken out. So a design that holds a STEP solid should be possible on the GPU.
-  To be checked when B12 is planned: it may change its cost.
+  Not possible yet: such a design gets no table (`reports/DESIGNS.md`). It is extra work.
 - A rebuild after a small change adds the new cells and leaves the old ones alone. Then several
   versions of a fixture or a part can be on the GPU at once and share what they have in common,
   which a search over many versions needs. The stock that is cut away in Phase 2 changes in the same
@@ -305,8 +305,8 @@ change first, by what the user puts first. Whether a fixture holds the part (vib
 cannot be judged without cutting physics (U29). Until then the limits on clamping come from the
 user: judged by clearance alone, less fixture always looks better.
 
-**B15. Simulations that an AI can call. Proposed in the review of step 5 on 2026-12-07, not agreed.
-Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
+**B15. Simulations that an AI can call. Agreed on 2026-12-07, together with "small changes, with a
+fixture". Due before an AI is to run them (U26).** Scoring a tool's motion runs from the tests and from the
 speed check only. It is not in the engine's interface, not in `fg`, and there is no Python module
 yet. Every `fg` command also starts from nothing: 100,000 points take 0.6 to 1.2 s as a command.
 Of that, 0.2 to 0.6 s is starting the GPU and preparing the part, and 0.4 to 0.7 s is text read

@@ -43,11 +43,11 @@ struct FaceSetSample {
 - [[closest_1]] - `defines` [EXTRACTED]
 - [[face_5]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[gradient_1]] - `defines` [EXTRACTED]
+- [[gradient_2]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
 - [[value_2]] - `defines` [EXTRACTED]
 

@@ -19,7 +19,7 @@ Where its members come from:
 - [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
 - [[ARationalBSplineSurfaceWithPositiveWeightsKeepsItsBox]] - code
 - [[Reader_2]] - code
-- [[Surface_6]] - code
+- [[Surface_5]] - code
 - [[TEST()]] - code - tests/reader_test.cpp
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
@@ -37,16 +37,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 4 edges to [[_COMMUNITY_Community 190]]
-- 2 edges to [[_COMMUNITY_Community 138]]
+- 7 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
 - [[TEST()]] - degree 15, connects to 4 communities
-- [[import()]] - degree 6, connects to 2 communities
+- [[import()]] - degree 6, connects to 3 communities
 - [[string_6]] - degree 6, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
 - [[read_file()]] - degree 5, connects to 1 community

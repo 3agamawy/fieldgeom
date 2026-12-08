@@ -17,8 +17,8 @@ File [docs/specs/TEST_PLAN.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/sp
 
 Recent commits:
 
-- 2026-12-03 · `22a93d70` · Add the P1 and P2 specs and keep the M1 spec as C1
-- 2026-12-03 · `2f62ad77` · Add M0 and M1 specifications and the test plan
+- 2026-12-03 · `22a93d703` · Add the P1 and P2 specs and keep the M1 spec as C1
+- 2026-12-03 · `2f62ad778` · Add M0 and M1 specifications and the test plan
 
 ### Full text
 

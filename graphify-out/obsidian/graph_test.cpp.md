@@ -18,7 +18,7 @@ File [tests/graph_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/grap
 
 Recent commits:
 
-- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `563f9c527` · graph: the field graph with distance classes and validation
 
 Opening comment:
 
@@ -309,7 +309,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_28]] - `contains` [EXTRACTED]
+- [[TEST()_29]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()_2]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -319,9 +319,9 @@ Opening comment:
 - [[has()_1]] - `contains` [EXTRACTED]
 - [[kinds()_1]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[sides()]] - `contains` [EXTRACTED]
+- [[sides()_1]] - `contains` [EXTRACTED]
 - [[sphere()]] - `contains` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

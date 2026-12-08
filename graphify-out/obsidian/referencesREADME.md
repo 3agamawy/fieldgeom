@@ -17,7 +17,7 @@ File [research/references/README.md](vscode://file/C:/Users/3agamawy/fieldgeom/r
 
 Recent commits:
 
-- 2026-12-04 · `0b0d6261` · docs: research/references lists the reference papers with links
+- 2026-12-04 · `0b0d62616` · docs: research/references lists the reference papers with links
 
 ### Full text
 

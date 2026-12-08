@@ -18,16 +18,16 @@ File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp
 
 Recent commits:
 
-- 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
-- 2026-12-07 · `a98fbe21` · fg fingerprint and fg view: the formula of a shape file
-- 2026-12-07 · `8a876e34` · fg fingerprint
-- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
-- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `bd4f6beb` · fg probe: the signed distance to a model at a point, or at a file of points
-- 2026-12-04 · `f0e0731b` · fg view: a file without a solid is called "no solid", not "failed"
-- 2026-12-03 · `1f4a21ed` · P1: inspection report, engine facade, fg inspect and fg view
+- 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
+- 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
+- 2026-12-07 · `8a876e348` · fg fingerprint
+- 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
+- 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
+- 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
+- 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
+- 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
 
 > [!abstract]- Full source (358 lines)
 > ```cpp

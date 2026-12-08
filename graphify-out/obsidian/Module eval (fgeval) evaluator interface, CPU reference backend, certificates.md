@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
+> | kernel | boundary (new, 2026-12-07) | `fg::boundary` | the faces, edges and corners of a part designed here, worked out from its program as a read-only `brep` solid with exact distances (`DECISIONS.md`, U33 and G32) | compile |
 
 Open in VS Code: [docs/ARCHITECTURE.md:93](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:93)
 <!-- context:end -->

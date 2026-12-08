@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Community 36"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_47
 ---
 
 # build.ps1
@@ -18,10 +18,10 @@ File [tools/build.ps1](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1
 
 Recent commits:
 
-- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
-- 2026-12-05 · `c54d192e` · tools: build.ps1 can run only the tests that match a pattern
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
-- 2026-12-03 · `f643d8ee` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- 2026-12-05 · `c54d192e8` · tools: build.ps1 can run only the tests that match a pattern
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `f643d8ee6` · Build M0: CMake skeleton, test runner and empty benchmark harness
 
 > [!abstract]- Full source (126 lines)
 > ```powershell
@@ -164,4 +164,4 @@ Recent commits:
 - [[P1 criterion 11 a clean build on MSVC and clang-cl]] - `implements` [INFERRED]
 - [[T8 toolsbuild.ps1 is the entry point on Windows]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_47

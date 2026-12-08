@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/M0.md"
 type: "concept"
-community: "Community 36"
+community: "Community 47"
 location: "L5"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_47
 ---
 
 # M0 scope: CMake project, static library, GoogleTest through CTest, the fg_bench harness, formatting, tools/build.ps1
@@ -38,4 +38,4 @@ Open in VS Code: [docs/specs/M0.md:5](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[build.ps1]] - `references` [EXTRACTED]
 - [[specsM0]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_47

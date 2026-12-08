@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L77"
+community: "Community 48"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_48
 ---
 
 # TEST()
@@ -14,74 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:163)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
-- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
-- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
-- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
-- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
-- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
-- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
-- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
-- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
-- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
-- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
-- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
-- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
-- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
-- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
-- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
-- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
-- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
-- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
-- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
-- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
-- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
-- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
-- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
-- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
-- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
+- [`Bricks.EveryAnswerIsWithinItsBoundOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:163)
+- [`Bricks.TheSecondLookIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:178): Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h). Only those points, held against the reference.
+- [`Bricks.TheGraphicsCardGivesTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:209): The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a computer without one, and in a build without the CUDA toolkit.
+- [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:238): The card also builds the bricks, with the same steps and the same bits.
+- [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:402): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
+- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:467): A tool against several solids, a part and its fixture: the least clearance to any of them.
+- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:529): The scores against the reference asked about every ball of every pose.
+- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:610): The card gives the scores of the processor, bit for bit, also when two engines share the work.
+- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:651): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
+- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:688)
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[ByteOrderMark]] - `references` [EXTRACTED]
-- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
-- [[ComplexInstances]] - `references` [EXTRACTED]
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
-- [[DamagedStructure]] - `references` [EXTRACTED]
-- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
-- [[EveryParameterKind]] - `references` [EXTRACTED]
-- [[LargeFile]] - `references` [EXTRACTED]
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
-- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
-- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
-- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
-- [[NestingIsLimited]] - `references` [EXTRACTED]
-- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
-- [[NotAStepFile]] - `references` [EXTRACTED]
-- [[Numbers_2]] - `references` [EXTRACTED]
-- [[Part21]] - `references` [EXTRACTED]
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
-- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
-- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
-- [[SignatureSections]] - `references` [EXTRACTED]
-- [[Strings]] - `references` [EXTRACTED]
-- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
-- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
-- [[TruncatedFiles]] - `references` [EXTRACTED]
-- [[UserDefinedKeyword]] - `references` [EXTRACTED]
-- [[all_messages()]] - `calls` [EXTRACTED]
-- [[codes()]] - `calls` [EXTRACTED]
-- [[dump()]] - `calls` [EXTRACTED]
-- [[first()]] - `calls` [EXTRACTED]
-- [[many_instances()]] - `calls` [EXTRACTED]
-- [[parse()]] - `calls` [EXTRACTED]
-- [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[dot-merge()]] - `calls` [INFERRED]
+- [[Bricks]] - `references` [EXTRACTED]
+- [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
+- [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
+- [[OpenPosesAreSettledByTheReference]] - `references` [EXTRACTED]
+- [[PosesThatMeanNothingAreRefused]] - `references` [EXTRACTED]
+- [[ScoresAreThoseOfTheReference]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreAnsweredAsOne]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreScoredAsOne]] - `references` [EXTRACTED]
+- [[TheGraphicsCardBuildsTheSameBricks]] - `references` [EXTRACTED]
+- [[TheGraphicsCardGivesTheSameBits]] - `references` [EXTRACTED]
+- [[TheSecondLookIsRight]] - `references` [EXTRACTED]
+- [[add_pose()]] - `calls` [INFERRED]
+- [[brick_tables()]] - `calls` [INFERRED]
+- [[bricks_of()]] - `calls` [EXTRACTED]
+- [[bricks_test.cpp]] - `contains` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
+- [[full_score()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[groups()]] - `calls` [EXTRACTED]
+- [[may_look_again()]] - `calls` [INFERRED]
+- [[motion_of()]] - `calls` [EXTRACTED]
+- [[placed_9]] - `calls` [EXTRACTED]
+- [[points_of()_1]] - `calls` [EXTRACTED]
+- [[report()]] - `calls` [EXTRACTED]
+- [[settle()_2]] - `calls` [INFERRED]
+- [[stand()]] - `calls` [EXTRACTED]
+- [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_48

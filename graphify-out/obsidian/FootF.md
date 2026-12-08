@@ -35,7 +35,7 @@ struct FootF {
 - [[n_2]] - `defines` [EXTRACTED]
 - [[off_1]] - `defines` [EXTRACTED]
 - [[s_1]] - `defines` [EXTRACTED]
-- [[sense_1]] - `defines` [EXTRACTED]
+- [[sense_2]] - `defines` [EXTRACTED]
 - [[stretch_2]] - `defines` [EXTRACTED]
 - [[valid]] - `defines` [EXTRACTED]
 - [[vote()]] - `references` [EXTRACTED]

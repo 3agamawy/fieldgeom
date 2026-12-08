@@ -25,7 +25,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1050](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 

@@ -18,7 +18,7 @@ File [src/step/reader_units.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/s
 
 Recent commits:
 
-- 2026-12-03 · `db82070d` · P1 (in progress): STEP reader, B-rep checks and importer interface
+- 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 Opening comment:
 

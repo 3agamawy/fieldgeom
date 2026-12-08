@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 260"
-location: "L33"
+community: "Community 20"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_20
 ---
 
 # Half
@@ -14,15 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:33)
+in [[table.cpp]] · [src/boundary/table.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:80)
 
 ```cpp
-// How much of a closed curve a stretch covers.
-enum class Sweep : std::uint8_t { Minor, Half, Major, Full };  // less than half, half, more, all
+struct Half {
+  std::uint32_t edge = 0;
+  std::uint32_t side = 0;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sweep]] - `case_of` [EXTRACTED]
+- [[dot-from()]] - `references` [EXTRACTED]
+- [[dot-join()_1]] - `references` [EXTRACTED]
+- [[dot-leaving()]] - `references` [EXTRACTED]
+- [[dot-to()]] - `references` [EXTRACTED]
+- [[Loop_1]] - `references` [EXTRACTED]
+- [[edge_3]] - `defines` [EXTRACTED]
+- [[side_4]] - `defines` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_20

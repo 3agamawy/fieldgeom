@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 110"
+community: "Community 18"
 location: "L171"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_110
+  - community/Community_18
 ---
 
 # H4: the JSON reader is our own, limited to 64 MiB and 64 levels of nesting
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | H3 | **The reader refuses everything it does not know**: an unknown member, kind, version or unit, a missing or wrongly typed member, a name used twice, an id that points at nothing. Each has its own diagnostic code (`shape.*`), all faults that can be named are reported together, and nothing of a refused file is used | Never fail silently. A file from a later version must not be read as somethin …
 
-Open in VS Code: [docs/DECISIONS.md:180](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:180)
+Open in VS Code: [docs/DECISIONS.md:181](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:181)
 <!-- context:end -->
 
 ## Connections
 - [[parse_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_110
+#graphify/rationale #graphify/INFERRED #community/Community_18

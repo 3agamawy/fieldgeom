@@ -41,7 +41,7 @@ struct Form {
 - [[t0_1]] - `defines` [EXTRACTED]
 - [[t1_1]] - `defines` [EXTRACTED]
 - [[uint32_t_9]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[vector_8]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
 - [[written]] - `defines` [EXTRACTED]
 

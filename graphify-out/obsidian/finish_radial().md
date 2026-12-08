@@ -35,7 +35,7 @@ FG_HD Radial finish_radial(V3 a, V3 flat, float radius, float c, bool direct) {
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[dot()_1]] - `calls` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

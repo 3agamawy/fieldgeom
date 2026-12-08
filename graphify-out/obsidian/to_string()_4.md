@@ -5,7 +5,7 @@ community: "Community 54"
 location: "L18"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_54
 ---
 
@@ -36,10 +36,14 @@ const char* to_string(JobState s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
+- [[agrees_with_its_formula()]] - `calls` [INFERRED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/INFERRED #community/Community_54

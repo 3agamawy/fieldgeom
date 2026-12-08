@@ -33,6 +33,7 @@ enum class SurfaceKind : std::uint8_t {
 
 ## Connections
 - [[BSpline_1]] - `case_of` [EXTRACTED]
+- [[Carrier]] - `references` [EXTRACTED]
 - [[Cone_3]] - `case_of` [EXTRACTED]
 - [[Cylinder_3]] - `case_of` [EXTRACTED]
 - [[Extrusion]] - `case_of` [EXTRACTED]

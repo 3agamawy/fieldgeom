@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
+> | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
 
 Open in VS Code: [docs/ARCHITECTURE.md:102](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:102)
 <!-- context:end -->

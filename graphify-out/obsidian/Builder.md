@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 9"
-location: "L228"
+community: "Community 20"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_20
 ---
 
 # Builder
@@ -14,139 +14,138 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:228](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:228)
+in [[table.cpp]] · [src/boundary/table.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:85)
 
 ```cpp
 class Builder {
  public:
-  Builder(const compile::Program& program, const eval::Evaluator& evaluator,
-          const SurfaceOptions& options, JobContext& job)
-      : elements_(program), field_(evaluator, job), options_(options), job_(job) {
-    const Vec3 size = program.bounds.hi - program.bounds.lo;
-    longest_ = std::max({size.x, size.y, size.z});
-    out_.tolerance = options.tolerance > 0.0 ? options.tolerance : norm(size) / 4000.0;
-    field_.within(out_.tolerance / 4);
-    only_solids_ = std::none_of(program.tape.begin(), program.tape.end(), [](const auto& i) {
-      return i.op != compile::Op::Leaf && i.op != compile::Op::Min;
-    });
-    for (std::uint32_t e = 0; e < elements_.size(); ++e) {
-      only_solids_ = only_solids_ && elements_.blob(e);
-    }
-    // The smallest cell is about two tolerances wide. The grid stands a little off centre, so
-    // that its planes do not fall into the planes of a symmetric part.
-    const double side = 1.1 * longest_;
-    while (side / units_ > 2.0 * out_.tolerance && units_ < 4096) units_ *= 2;
-    unit_ = side / units_;
-    out_.smallest_cell = unit_;
-    const Vec3 centre = 0.5 * (program.bounds.lo + program.bounds.hi);
-    origin_ = centre - Vec3{0.5 * side, 0.5 * side, 0.5 * side} + unit_ * Vec3{0.382, 0.414, 0.446};
-  }
+  explicit Builder(const compile::Program& design) : design_(design) {}
 
-  Surface run() {
-    Cell root;
-    root.size = units_;
-    root.near_count = static_cast<std::uint32_t>(elements_.size());
-    for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
-    cells_.push_back(root);
-    grow({0});
-    constexpr int kRounds = 10;
-    for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
-      job_.report("drawing the surface", static_cast<double>(round) / kRounds);
-      find_crossings();
-      place_corners();
-      make_triangles();
-      const std::vector<std::uint32_t> again = check_triangles();
-      if (again.empty() || round + 1 == kRounds) break;
-      std::vector<std::uint32_t> fresh;
-      for (const std::uint32_t c : again) split(c, fresh);
-      if (fresh.empty()) break;
-      grow(std::move(fresh));
+  void run(Table& out) {
+    if (design_.tape.empty()) throw Refused{"the design is empty"};
+    for (std::uint32_t i = 0; i < design_.leaves.size(); ++i) take_apart(design_.leaves[i]);
+    for (const compile::Instr& i : design_.tape) {
+      if (i.op == Op::Offset) throw Refused{"the design has an offset"};
+      if (i.op != Op::Leaf && i.op != Op::Min && i.op != Op::Max && i.op != Op::Neg) {
+        throw Refused{"the design has an operation that is not known here"};
+      }
     }
-    if (job_.cancelled()) {
-      Surface none;
-      none.note = "cancelled";
-      return none;
-    }
-    write();
-    return std::move(out_);
+    if (!design_.bounds.is_finite()) throw Refused{"the shape has no end"};
+    users();
+    curves();
+    stretches();
+    merge();
+    faces();
+    finish(out);
   }
 
  private:
-  Vec3 place(double x, double y, double z) const { return origin_ + unit_ * Vec3{x, y, z}; }
-
-  void split(std::uint32_t c, std::vector<std::uint32_t>& fresh) {
-    if (cells_[c].size < 2) return;
-    if (cells_.size() + 8 > options_.max_cells) {
-      out_.limited = true;
-      return;
+  // ---------------------------------------------------------------------- 1. the surfaces
+  Side side(Carrier c, double sign, std::uint32_t face, bool shows = true) {
+    double turned = 1.0;
+    for (std::uint32_t i = 0; i < carriers_.size(); ++i) {
+      if (same(carriers_[i], c, turned)) return {i, sign * turned, face, shows};
     }
-    const std::uint32_t first = static_cast<std::uint32_t>(cells_.size());
-    const Cell parent = cells_[c];
-    cells_[c].child = first;
-    cells_[c].live = false;
-    for (std::uint32_t k = 0; k < 8; ++k) {
-      Cell child = parent;
-      child.size = parent.size / 2;
-      child.x += (k & 1) != 0 ? child.size : 0;
-      child.y += (k & 2) != 0 ? child.size : 0;
-      child.z += (k & 4) != 0 ? child.size : 0;
-      child.live = false;
-      cells_.push_back(child);
-      fresh.push_back(first + k);
-    }
+    carriers_.push_back(c);
+    return {static_cast<std::uint32_t>(carriers_.size() - 1), sign, face, shows};
   }
 
-  // Refines the given cells until none of them can hide anything: at most one smooth piece of
+  void take_apart(const compile::Leaf& leaf) {
+    const IAffine& m = leaf.place.to_local;
+    const auto row = [&](int i) { return Vec3{m.m[i][0].mid(), m.m[i][1].mid(), m.m[i][2].mid()}; };
+    const double s = 1.0 / norm(row(0));  // one mm of the piece is this long in the world
+    const Frame3 f{-(s * s) * (m.c.x.mid() * row(0) + m.c.y.mid() * row(1) + m.c.z.mid() * row(2)),
+                   s * row(0), s * row(1), s * row(2)};
+    const prim::Params& v = leaf.params;
+    const auto flat = [&](const Vec3& direction, double at, std::uint32_t face, bool shows = true) {
+      Carrier c;
+      c.f = frame_about(f.origin + (s * at) * direction, direction);
+      return side(c, 1.0, face, shows);
+    };
+    const auto round = [&](SurfaceKind kind, double up, double r, double big = 0.0) {
+      Carrier c;
+      c.kind = kind;
+      c.f = f;
+      c.f.origin = f.origin + (s * up) * f.z;
+      c.r = s * r;
+      c.big = s * big;
+      return c;
+    };
+    Piece piece;
+    piece.box = grown(leaf.bounds, 1e-6);
+    switch (leaf.kind) {
+      case LeafKind::Plane: {
+        const double len = std::sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]);
+        piece.any = {{flat(unit(rotate(f, Vec3{v[0], v[1], v[2]})), v[3] / len, 0)}};
+        break;
+      }
+      case LeafKind::Box:
+        piece.any = {{flat(-f.x, v[0], 0), flat(f.x, v[0], 1), flat(-f.y, v[1], 2),
+                      flat(f.y, v[1], 3), flat(-f.z, v[2], 4), flat(f.z, v[2], 5)}};
+        break;
+      case LeafKind::Cylinder:
+        piece.any = {{side(round(SurfaceKind::Cylinder, 0.0, v[0]), 1.0, 0), flat(-f.z, v[1], 1),
+                      flat(f.z, v[1], 2)}};
+        break;
+      case LeafKind::Capsule:
+        piece.any = {{side(round(SurfaceKind::Cylinder, 0.0, v[0]), 1.0, 0),
+                      flat(-f.z, v[1], 1, false), flat(f.z, v[1], 2, false)},
+                     {side(round(SurfaceKind::Sphere, -v[1], v[0]), 1.0, 1)},
+                     {side(round(SurfaceKind::Sphere, v[1], v[0]), 1.0, 2)}};
+        break;
+      case LeafKind::Cone: {
+        // From the smaller end, with z towards the larger one.
+        const bool up = v[1] > v[0];
+        Carrier c = round(SurfaceKind::Cone, up ? -v[2] : v[2], std::min(v[0], v[1]));
 ```
-*… 320 more lines: [src/mesh/surface.cpp:228-627](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:228)*
+*… 320 more lines: [src/boundary/table.cpp:85-484](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:85)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-Builder()_1]] - `method` [EXTRACTED]
-- [[dot-centre()]] - `method` [EXTRACTED]
-- [[dot-check_triangles()]] - `method` [EXTRACTED]
-- [[dot-find_crossings()]] - `method` [EXTRACTED]
-- [[dot-grow()]] - `method` [EXTRACTED]
-- [[dot-locate()_1]] - `method` [EXTRACTED]
-- [[dot-look()]] - `method` [EXTRACTED]
-- [[dot-make_triangles()]] - `method` [EXTRACTED]
-- [[dot-place()]] - `method` [EXTRACTED]
-- [[dot-place_corners()]] - `method` [EXTRACTED]
+- [[dot-Builder()_2]] - `method` [EXTRACTED]
+- [[dot-corner()]] - `method` [EXTRACTED]
+- [[dot-curves()]] - `method` [EXTRACTED]
+- [[dot-faces()]] - `method` [EXTRACTED]
+- [[dot-finish()_1]] - `method` [EXTRACTED]
+- [[dot-from()]] - `method` [EXTRACTED]
+- [[dot-hold_against_the_formula()]] - `method` [EXTRACTED]
+- [[dot-in_piece()]] - `method` [EXTRACTED]
+- [[dot-inside()]] - `method` [EXTRACTED]
+- [[dot-join()_1]] - `method` [EXTRACTED]
+- [[dot-keep()]] - `method` [EXTRACTED]
+- [[dot-leaving()]] - `method` [EXTRACTED]
+- [[dot-matters()]] - `method` [EXTRACTED]
+- [[dot-merge()]] - `method` [EXTRACTED]
+- [[dot-on_face()]] - `method` [EXTRACTED]
+- [[dot-origin()]] - `method` [EXTRACTED]
 - [[dot-run()_3]] - `method` [EXTRACTED]
-- [[dot-size_of()]] - `method` [EXTRACTED]
-- [[dot-split()]] - `method` [EXTRACTED]
-- [[dot-step()]] - `method` [EXTRACTED]
-- [[dot-write()_1]] - `method` [EXTRACTED]
-- [[Cell_1]] - `references` [EXTRACTED]
-- [[Crossing_1]] - `references` [EXTRACTED]
-- [[Elements]] - `references` [EXTRACTED]
-- [[Field]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[Sheet]] - `references` [EXTRACTED]
-- [[Surface_3]] - `references` [EXTRACTED]
-- [[SurfaceOptions]] - `references` [EXTRACTED]
-- [[Triangle_1]] - `contains` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[cell_of_]] - `defines` [EXTRACTED]
+- [[dot-side()]] - `method` [EXTRACTED]
+- [[dot-split()_1]] - `method` [EXTRACTED]
+- [[dot-stretch()]] - `method` [EXTRACTED]
+- [[dot-stretches()]] - `method` [EXTRACTED]
+- [[dot-take_apart()]] - `method` [EXTRACTED]
+- [[dot-to()]] - `method` [EXTRACTED]
+- [[dot-use_of()]] - `method` [EXTRACTED]
+- [[dot-users()]] - `method` [EXTRACTED]
+- [[Carrier]] - `references` [EXTRACTED]
+- [[Corner]] - `references` [EXTRACTED]
+- [[Curve_4]] - `references` [EXTRACTED]
+- [[Edge_1]] - `references` [EXTRACTED]
+- [[Face_1]] - `contains` [EXTRACTED]
+- [[Loop_1]] - `contains` [EXTRACTED]
+- [[Piece_1]] - `references` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[carriers_]] - `defines` [EXTRACTED]
 - [[cells_]] - `defines` [EXTRACTED]
-- [[corner_of_]] - `defines` [EXTRACTED]
 - [[corners_]] - `defines` [EXTRACTED]
-- [[crossings_]] - `defines` [EXTRACTED]
-- [[elements_]] - `defines` [EXTRACTED]
-- [[field_]] - `defines` [EXTRACTED]
-- [[longest_]] - `defines` [EXTRACTED]
-- [[near_]] - `defines` [EXTRACTED]
-- [[only_solids_]] - `defines` [EXTRACTED]
-- [[options__1]] - `defines` [EXTRACTED]
-- [[origin_]] - `defines` [EXTRACTED]
-- [[out__1]] - `defines` [EXTRACTED]
-- [[sheets_]] - `defines` [EXTRACTED]
-- [[surface.cpp]] - `contains` [EXTRACTED]
-- [[triangles_]] - `defines` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
-- [[unit_]] - `defines` [EXTRACTED]
-- [[units_]] - `defines` [EXTRACTED]
-- [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[edges_]] - `defines` [EXTRACTED]
+- [[int64_t_4]] - `references` [EXTRACTED]
+- [[map]] - `references` [EXTRACTED]
+- [[pieces_]] - `defines` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
+- [[truth_]] - `defines` [EXTRACTED]
+- [[tuple]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_20

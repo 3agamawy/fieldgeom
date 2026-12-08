@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
 > The boundary term needs the closest point on each edge curve:
 
-Open in VS Code: [docs/ARCHITECTURE.md:313](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:313)
+Open in VS Code: [docs/ARCHITECTURE.md:314](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:314)
 <!-- context:end -->
 
 ## Connections

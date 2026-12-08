@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # vec.h
@@ -18,7 +18,7 @@ File [include/fieldgeom/core/vec.h](vscode://file/C:/Users/3agamawy/fieldgeom/in
 
 Recent commits:
 
-- 2026-12-03 · `d081c52d` · P1.1: core types, B-rep data model, byte sources
+- 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
 
@@ -127,8 +127,9 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_2]] - `contains` [EXTRACTED]
-- [[dot()_3]] - `contains` [EXTRACTED]
+- [[cross()_4]] - `contains` [EXTRACTED]
+- [[curves.h]] - `imports` [EXTRACTED]
+- [[dot()_4]] - `contains` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -139,7 +140,7 @@ Opening comment:
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[norm()_3]] - `contains` [EXTRACTED]
+- [[norm()_4]] - `contains` [EXTRACTED]
 - [[operator+()_1]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
@@ -156,4 +157,4 @@ Opening comment:
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

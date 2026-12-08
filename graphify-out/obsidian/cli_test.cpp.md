@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 840 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 844 lines
 
 Recent commits:
 
-- 2026-12-07 · `a17c305d` · fg view and fg probe use the GPU
-- 2026-12-07 · `0663b9c5` · fg view: the fingerprint of every solid, with its equation
-- 2026-12-07 · `8a876e34` · fg fingerprint
-- 2026-12-06 · `abbea34a` · fg view: where only the side of a sample is known, the slice shows the side
-- 2026-12-06 · `098ece88` · fg view: shaded surface for shape files, legends with scales, layout
-- 2026-12-06 · `4be2b1e8` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `7a096ca0` · fg view: a slice shows a distance only where the engine certified one
-- 2026-12-05 · `6e7df464` · fg: the features command, --set, and the feature in probe's answer
-- 2026-12-05 · `bfdd3560` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c240` · fg view: slices through the field, drawn in the 3D view
-- and 4 earlier
+- 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
+- 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
+- 2026-12-07 · `0663b9c53` · fg view: the fingerprint of every solid, with its equation
+- 2026-12-07 · `8a876e348` · fg fingerprint
+- 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
+- 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
+- 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
+- 2026-12-05 · `7a096ca06` · fg view: a slice shows a distance only where the engine certified one
+- 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
+- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
+- and 5 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (840 lines)
+> [!abstract]- Full source (844 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -585,10 +585,11 @@ Opening comment:
 >   std::unique_ptr<fg::api::Engine> engine;
 >   std::shared_ptr<const fg::api::Scene> scene;
 > };
-> Loaded load_path(const std::string& path, unsigned threads = 3) {
+> Loaded load_path(const std::string& path, unsigned threads = 3, bool gpu = false) {
 >   Loaded out;
 >   fg::api::EngineConfig config;
 >   config.threads = threads;
+>   config.gpu = gpu;
 >   out.engine = fg::api::Engine::create(config);
 >   const auto job = out.engine->load_file(path);
 >   EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
@@ -673,7 +674,10 @@ Opening comment:
 >       ASSERT_EQ(patch.size(), points.size() * 4);
 >       ASSERT_EQ(status.size(), points.size());
 >       for (std::size_t k = 0; k < points.size(); ++k) {
->         const fg::eval::Sample probe = fg::query::probe(*m.scene->program, points[k]);
+>         fg::eval::Sample probe = fg::query::probe(*m.scene->program, points[k]);
+>         if (probe.status != fg::eval::Status::Certified) {
+>           probe = fg::query::probe(*m.scene->field(), points[k]);  // a design: its faces answer
+>         }
 >         ASSERT_EQ(s.samples[k], probe) << "slice " << s.axis << " at " << s.at << ", point " << k;
 >         const double stored = number_at<double>(value, k);
 >         ASSERT_EQ(std::memcmp(&stored, &probe.value, sizeof stored), 0);
@@ -745,7 +749,7 @@ Opening comment:
 >   const std::string file = shape("block_with_hole.shape.json");
 >   Ran r = run({"view", file, "--out", dir.string(), "--slices", "1"});
 >   EXPECT_EQ(r.code, 0) << r.err;
->   const Loaded m = load_path(file);
+>   const Loaded m = load_path(file, 3, true);  // as the command does
 >   const auto job = m.engine->surface(m.scene);
 >   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
 >   const fg::mesh::Surface& s = job->surface();
@@ -882,6 +886,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
@@ -889,7 +894,6 @@ Opening comment:
 - [[TEST()_4]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -909,15 +913,15 @@ Opening comment:
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_1]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()]] - `contains` [EXTRACTED]
-- [[shape()]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
+- [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

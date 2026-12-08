@@ -21,7 +21,7 @@ tags:
 > hash, and the project keeps the blob (section 12.4). The graph stays small and readable as text, and
 > two revisions that use the same solid share one copy.
 
-Open in VS Code: [docs/ARCHITECTURE.md:171](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:171)
+Open in VS Code: [docs/ARCHITECTURE.md:172](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:172)
 <!-- context:end -->
 
 ## Connections

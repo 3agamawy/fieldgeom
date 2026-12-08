@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Full]] - code - include/fieldgeom/brep/kernel.h
-- [[Half]] - code - include/fieldgeom/brep/kernel.h
+- [[Half_1]] - code - include/fieldgeom/brep/kernel.h
 - [[Major_1]] - code - include/fieldgeom/brep/kernel.h
 - [[Minor_1]] - code - include/fieldgeom/brep/kernel.h
 - [[Sweep]] - code - include/fieldgeom/brep/kernel.h
@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Sweep]] - degree 6, connects to 2 communities

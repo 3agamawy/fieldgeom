@@ -19,32 +19,32 @@ Where its members come from:
 - [[Drawn]] - code - tests/mesh_test.cpp
 - [[Mesh]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
-- [[Scene_13]] - code
+- [[Scene_11]] - code
 - [[Surface_15]] - code
-- [[TEST()_15]] - code - tests/mesh_test.cpp
+- [[TEST()_17]] - code - tests/mesh_test.cpp
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
-- [[a_3]] - code - tests/mesh_test.cpp
-- [[b_2]] - code - tests/mesh_test.cpp
+- [[a_4]] - code - tests/mesh_test.cpp
+- [[b_3]] - code - tests/mesh_test.cpp
 - [[c_3]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
 - [[draw()]] - code - tests/mesh_test.cpp
-- [[engine_6]] - code - tests/mesh_test.cpp
+- [[engine_5]] - code - tests/mesh_test.cpp
 - [[farthest_drawn_point()]] - code - tests/mesh_test.cpp
 - [[farthest_true_point()]] - code - tests/mesh_test.cpp
 - [[open_sides()]] - code - tests/mesh_test.cpp
 - [[print()]] - code - tests/mesh_test.cpp
-- [[scene_14]] - code - tests/mesh_test.cpp
+- [[scene_12]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
-- [[shared_ptr_18]] - code
-- [[size_t_23]] - code
-- [[string_56]] - code
+- [[shared_ptr_19]] - code
+- [[size_t_24]] - code
+- [[string_66]] - code
 - [[surface_16]] - code - tests/mesh_test.cpp
 - [[triangle()]] - code - tests/mesh_test.cpp
-- [[unique_ptr_11]] - code
+- [[unique_ptr_10]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -56,14 +56,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
 - [[distance_to_true()]] - degree 4, connects to 3 communities
-- [[TEST()_15]] - degree 16, connects to 2 communities
+- [[TEST()_17]] - degree 16, connects to 2 communities
 - [[Drawn]] - degree 12, connects to 2 communities
 - [[Triangle]] - degree 6, connects to 2 communities
 - [[distance_to_triangle()]] - degree 3, connects to 2 communities

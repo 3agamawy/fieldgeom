@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
 community: "Community 44"
-location: "L83"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::PatchInfo` · in [[scene.h]] · [include/fieldgeom/api/scene.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:83)
+`fg::api::PatchInfo` · in [[scene.h]] · [include/fieldgeom/api/scene.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:91)
 
 ```cpp
 // What a patch is, in the words of the file.
@@ -34,16 +34,16 @@ struct PatchInfo {
 - [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - `rationale_for` [INFERRED]
 - [[Named]] - `references` [EXTRACTED]
 - [[describe()_3]] - `references` [EXTRACTED]
-- [[face_16]] - `defines` [EXTRACTED]
+- [[face_20]] - `defines` [EXTRACTED]
 - [[has_face]] - `defines` [EXTRACTED]
 - [[known_3]] - `defines` [EXTRACTED]
 - [[part_8]] - `defines` [EXTRACTED]
-- [[path_8]] - `defines` [EXTRACTED]
+- [[path_9]] - `defines` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
-- [[root_4]] - `defines` [EXTRACTED]
+- [[root_5]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[solid_8]] - `defines` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[vector_59]] - `references` [EXTRACTED]
+- [[solid_10]] - `defines` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

@@ -18,7 +18,7 @@ File [graphify-out/memory/query_20261205_043443_09fe6305_why_does_jobcontext_lin
 
 Recent commits:
 
-- 2026-12-04 · `b2e2b30f` · graphify: commit the knowledge graph, its Obsidian vault and the refresh scripts
+- 2026-12-04 · `b2e2b30f7` · graphify: commit the knowledge graph, its Obsidian vault and the refresh scripts
 
 ### Full text
 

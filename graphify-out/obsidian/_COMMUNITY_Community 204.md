@@ -17,14 +17,14 @@ Where its members come from:
 - [[dot-find()_5]] - code - src/brep/check.cpp
 - [[Scratch_2]] - code - src/brep/check.cpp
 - [[first_face]] - code - src/brep/check.cpp
-- [[forward]] - code - src/brep/check.cpp
+- [[forward_1]] - code - src/brep/check.cpp
 - [[parent]] - code - src/brep/check.cpp
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
-- [[uint32_t_28]] - code
-- [[uint8_t_4]] - code
-- [[uses_3]] - code - src/brep/check.cpp
-- [[vector_39]] - code
+- [[uint32_t_29]] - code
+- [[uint8_t_3]] - code
+- [[uses_2]] - code - src/brep/check.cpp
+- [[vector_42]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)

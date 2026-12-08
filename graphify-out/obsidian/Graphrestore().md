@@ -57,7 +57,7 @@ bool Graph::restore(std::vector<Node> nodes, std::vector<Param> params, std::uin
 - [[Node_8]] - `references` [EXTRACTED]
 - [[Param]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[uint64_t_36]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

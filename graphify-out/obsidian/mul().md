@@ -35,7 +35,7 @@ def mul(a, s):
 - [[cylinder_solid()]] - `calls` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[make_frame()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[slope()]] - `calls` [EXTRACTED]
 - [[sphere_bands_solid()]] - `calls` [EXTRACTED]

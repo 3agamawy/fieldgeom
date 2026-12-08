@@ -20,7 +20,7 @@ tags:
   GpuUse use() const;  // since it was made
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:165](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:165):
+Defined at [src/api/gpu_evaluator.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:166):
 
 ```cpp
 GpuUse GpuEvaluator::use() const {

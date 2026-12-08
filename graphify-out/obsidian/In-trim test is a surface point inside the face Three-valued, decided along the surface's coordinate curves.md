@@ -78,7 +78,7 @@ tags:
 >
 > *… 13 more lines in the source.*
 
-Open in VS Code: [docs/ARCHITECTURE.md:328](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:328)
+Open in VS Code: [docs/ARCHITECTURE.md:329](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:329)
 <!-- context:end -->
 
 ## Connections

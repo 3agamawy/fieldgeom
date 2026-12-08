@@ -21,7 +21,7 @@ tags:
 > node, and the root is the union of the root components. `describe(scene, patch)` turns a `PatchId`
 > back into part, solid, face and the path of occurrences. Nothing is dropped in silence:
 
-Open in VS Code: [docs/ARCHITECTURE.md:568](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:568)
+Open in VS Code: [docs/ARCHITECTURE.md:569](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:569)
 <!-- context:end -->
 
 ## Connections

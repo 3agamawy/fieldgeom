@@ -31,11 +31,11 @@ struct Coverage {
 <!-- context:end -->
 
 ## Connections
-- [[Face_1]] - `contains` [EXTRACTED]
+- [[Face_2]] - `contains` [EXTRACTED]
 - [[Report]] - `references` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[in_features]] - `defines` [EXTRACTED]
 - [[unrecognised]] - `defines` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

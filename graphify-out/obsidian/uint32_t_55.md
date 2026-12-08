@@ -24,7 +24,7 @@ tags:
 - [[foot_of()]] - `references` [EXTRACTED]
 - [[loosened()]] - `references` [EXTRACTED]
 - [[nearby()]] - `references` [EXTRACTED]
-- [[size_of()]] - `references` [EXTRACTED]
+- [[size_of()_1]] - `references` [EXTRACTED]
 - [[size_of_face()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
 - [[vote()]] - `references` [EXTRACTED]

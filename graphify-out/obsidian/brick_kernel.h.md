@@ -18,10 +18,10 @@ File [include/fieldgeom/brep/brick_kernel.h](vscode://file/C:/Users/3agamawy/fie
 
 Recent commits:
 
-- 2026-12-07 · `7bd63ef9` · bricks: several solids answered as one, and a second look in float64
-- 2026-12-07 · `165e0bdd` · bricks: far fewer points left over, and each says how far the surface is at least
-- 2026-12-07 · `91951d36` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
+- 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
+- 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
+- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 
 Opening comment:
 
@@ -726,7 +726,7 @@ Opening comment:
 - [[NoVote]] - `contains` [EXTRACTED]
 - [[Radial]] - `contains` [EXTRACTED]
 - [[Reason]] - `contains` [EXTRACTED]
-- [[Side]] - `contains` [EXTRACTED]
+- [[Side_1]] - `contains` [EXTRACTED]
 - [[State]] - `contains` [EXTRACTED]
 - [[V3]] - `contains` [EXTRACTED]
 - [[View]] - `contains` [EXTRACTED]
@@ -739,7 +739,7 @@ Opening comment:
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_4]] - `contains` [EXTRACTED]
+- [[cross()_1]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[dot()_1]] - `contains` [EXTRACTED]
@@ -750,7 +750,7 @@ Opening comment:
 - [[lookup()_1]] - `contains` [EXTRACTED]
 - [[loosened()]] - `contains` [EXTRACTED]
 - [[nearby()]] - `contains` [EXTRACTED]
-- [[norm()_1]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `contains` [EXTRACTED]
 - [[operator+()_3]] - `contains` [EXTRACTED]
 - [[past()]] - `contains` [EXTRACTED]
 - [[radial()_1]] - `contains` [EXTRACTED]
@@ -758,7 +758,7 @@ Opening comment:
 - [[settle_side()]] - `contains` [EXTRACTED]
 - [[side_of()_1]] - `contains` [EXTRACTED]
 - [[size()]] - `contains` [EXTRACTED]
-- [[size_of()]] - `contains` [EXTRACTED]
+- [[size_of()_1]] - `contains` [EXTRACTED]
 - [[size_of_face()]] - `contains` [EXTRACTED]
 - [[smaller()]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `contains` [EXTRACTED]

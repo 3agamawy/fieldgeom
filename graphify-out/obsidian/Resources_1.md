@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 27"
-location: "L116"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:116)
+in [[program.h]] · [include/fieldgeom/compile/program.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:130)
 
 ```cpp
 // Where the imported solids come from: the blob a FaceSet node names by its content hash.

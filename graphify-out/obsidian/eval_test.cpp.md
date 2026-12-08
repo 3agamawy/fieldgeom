@@ -18,7 +18,7 @@ File [tests/eval_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_
 
 Recent commits:
 
-- 2026-12-05 · `2a115310` · eval: the reference evaluator (P2 criteria 3 to 6)
+- 2026-12-05 · `2a1153101` · eval: the reference evaluator (P2 criteria 3 to 6)
 
 Opening comment:
 
@@ -482,7 +482,7 @@ Opening comment:
 - [[TEST()_10]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[block_with_hole()_1]] - `contains` [EXTRACTED]
-- [[build()]] - `contains` [EXTRACTED]
+- [[build()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
@@ -490,7 +490,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_87]] - `imports` [EXTRACTED]
-- [[vector_90]] - `imports` [EXTRACTED]
+- [[string_91]] - `imports` [EXTRACTED]
+- [[vector_94]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

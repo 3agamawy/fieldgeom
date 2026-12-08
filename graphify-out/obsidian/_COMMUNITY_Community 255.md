@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 255
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[a_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[b_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[frame_3]] - code - include/fieldgeom/brep/tessellate.h
-- [[t0_4]] - code - include/fieldgeom/brep/tessellate.h
-- [[t1_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[LeafRange]] - code - include/fieldgeom/compile/program.h
+- [[lower_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
+- [[value_7]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Arc]] - degree 7, connects to 2 communities
+- [[LeafRange]] - degree 6, connects to 3 communities

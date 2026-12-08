@@ -20,7 +20,7 @@ Where its members come from:
 - [[ViewStats]] - code - apps/fg/view.h
 - [[chord_tolerance]] - code - apps/fg/view.h
 - [[chord_tolerance_1]] - code - include/fieldgeom/io/report.h
-- [[complete_4]] - code - include/fieldgeom/io/report.h
+- [[complete_5]] - code - include/fieldgeom/io/report.h
 - [[edges_6]] - code - apps/fg/view.h
 - [[edges_not_drawn]] - code - apps/fg/view.h
 - [[html_text()_1]] - code - apps/fg/view.cpp
@@ -30,13 +30,13 @@ Where its members come from:
 - [[placed_parts]] - code - include/fieldgeom/io/report.h
 - [[segments]] - code - apps/fg/view.h
 - [[solids_10]] - code - include/fieldgeom/io/report.h
-- [[string_71]] - code
+- [[string_79]] - code
 - [[string_view_31]] - code
 - [[tight]] - code - include/fieldgeom/io/report.h
 - [[total_1]] - code - include/fieldgeom/io/report.h
-- [[uint64_t_30]] - code
-- [[uint64_t_31]] - code
-- [[vector_78]] - code
+- [[uint64_t_33]] - code
+- [[uint64_t_34]] - code
+- [[vector_83]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -48,22 +48,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 82]]
 - 5 edges to [[_COMMUNITY_Community 50]]
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 190]]
+- 4 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 218]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 235]]
-- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 6 communities
+- [[view_page()]] - degree 12, connects to 5 communities
 - [[ModelExtent]] - degree 18, connects to 4 communities
-- [[view_model_json()]] - degree 10, connects to 4 communities
+- [[view_model_json()]] - degree 9, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities
 - [[matrix()]] - degree 4, connects to 2 communities

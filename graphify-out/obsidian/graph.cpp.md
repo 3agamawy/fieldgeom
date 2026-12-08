@@ -18,9 +18,9 @@ File [src/graph/graph.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/g
 
 Recent commits:
 
-- 2026-12-05 · `b303582d` · feature layer: features over the graph, edits as commands, a state for every feature
-- 2026-12-05 · `bd78b524` · graph: the shape file, a graph saved as JSON and read back strictly
-- 2026-12-05 · `563f9c52` · graph: the field graph with distance classes and validation
+- 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
+- 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
+- 2026-12-05 · `563f9c527` · graph: the field graph with distance classes and validation
 
 Opening comment:
 

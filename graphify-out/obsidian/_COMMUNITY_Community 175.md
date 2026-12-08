@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 17
 ---
 
 # Community 175
 
-**Members:** 10 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()_2]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body_1]] - code - bench/harness.h
-- [[function]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_19]] - code - bench/harness.h
-- [[run()_2]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[Face_9]] - code
+- [[Model_6]] - code
+- [[edge_text()]] - code - src/brep/fingerprint_text.cpp
+- [[equation_text()]] - code - src/brep/fingerprint_text.cpp
+- [[fine()]] - code - src/brep/fingerprint_text.cpp
+- [[fingerprint_text.cpp]] - code - src/brep/fingerprint_text.cpp
+- [[mm()]] - code - src/brep/fingerprint_text.cpp
+- [[number()_2]] - code - src/brep/fingerprint_text.cpp
+- [[place()]] - code - src/brep/fingerprint_text.cpp
+- [[plain()_1]] - code - src/brep/fingerprint_text.cpp
+- [[read_edge()]] - code - src/brep/fingerprint_text.cpp
+- [[read_equation()]] - code - src/brep/fingerprint_text.cpp
+- [[read_face()]] - code - src/brep/fingerprint_text.cpp
+- [[read_spline()]] - code - src/brep/fingerprint_text.cpp
+- [[string_29]] - code
+- [[surface_text()]] - code - src/brep/fingerprint_text.cpp
+- [[way()]] - code - src/brep/fingerprint_text.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +40,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 236]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 215]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 214]]
+- 9 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 230]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 180]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 249]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 196]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 6 communities
-- [[run()_2]] - degree 8, connects to 4 communities
-- [[Registry]] - degree 8, connects to 3 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[is_selected()]] - degree 4, connects to 2 communities
+- [[fingerprint_text.cpp]] - degree 22, connects to 5 communities
+- [[read_spline()]] - degree 6, connects to 3 communities
+- [[edge_text()]] - degree 10, connects to 2 communities
+- [[equation_text()]] - degree 8, connects to 2 communities
+- [[read_equation()]] - degree 7, connects to 2 communities

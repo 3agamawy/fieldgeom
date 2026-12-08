@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 28
 ---
 
 # Community 59
 
-**Members:** 32 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -30,7 +30,6 @@ Where its members come from:
 - [[NonStandardFormsAreAcceptedAndCounted]] - code
 - [[NotAStepFile]] - code
 - [[Numbers_2]] - code
-- [[Parsed]] - code - tests/part21_test.cpp
 - [[Part21]] - code
 - [[ProgressIsReportedAndCancellationStopsTheWork]] - code
 - [[ReferencesForwardBackwardAndUndefined]] - code
@@ -38,14 +37,11 @@ Where its members come from:
 - [[SeveralDataSectionsAndTheParameterForm]] - code
 - [[SignatureSections]] - code
 - [[Strings]] - code
-- [[TEST()_18]] - code - tests/part21_test.cpp
+- [[TEST()_21]] - code - tests/part21_test.cpp
 - [[TextFormIsAFixedPoint]] - code
 - [[TheEffectNamesTheLinesThatWereSkipped]] - code
 - [[TruncatedFiles]] - code
 - [[UserDefinedKeyword]] - code
-- [[diags_1]] - code - tests/part21_test.cpp
-- [[file_4]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,15 +51,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 145]]
-- 3 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 265]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 216]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[TEST()_18]] - degree 36, connects to 2 communities
-- [[parse()]] - degree 4, connects to 2 communities
+- [[TEST()_21]] - degree 36, connects to 3 communities
 - [[Numbers_2]] - degree 3, connects to 2 communities
