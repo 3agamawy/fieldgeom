@@ -15,6 +15,7 @@
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/brep/fingerprint.h"
 #include "fieldgeom/core/json.h"
+#include "fieldgeom/core/json_value.h"
 #include "fieldgeom/io/report.h"
 #include "fieldgeom/query/query.h"
 #include "fieldgeom/step/reader.h"
@@ -77,7 +78,7 @@ TEST(Cli, SaysHowItIsUsed) {
   r = run({"version"});
   EXPECT_EQ(r.code, 0);
   EXPECT_NE(r.out.find(FG_EXPECTED_VERSION_STRING), std::string::npos) << r.out;
-  EXPECT_NE(r.out.find("engine interface 0.4.0"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("engine interface 0.5.0"), std::string::npos) << r.out;
 }
 
 TEST(Cli, WrongUsageIsAnErrorWithAReason) {
@@ -839,6 +840,61 @@ TEST(View, NamesFromAFileCannotBreakThePage) {
   for (const char* tag : {"</script", "<script", "<!--", "</title"}) {
     EXPECT_EQ(count(page, tag), count(plain, tag)) << tag;
   }
+}
+
+TEST(Cli, SimulateTriesAToolInVersionsOfADesign) {
+  const fs::path dir = fresh_folder("simulate");
+  fs::create_directories(dir);
+  fs::copy_file(shape("block_with_hole.shape.json"), dir / "part.json");
+  fs::copy_file(data("box.stp"), dir / "vise.stp");
+  const auto setup = [&](const std::string& text) {
+    std::ofstream(dir / "setup.json", std::ios::binary) << text;
+    return (dir / "setup.json").string();
+  };
+  // Down the hole, which is 10, 8 and 5 mm wide: a tool of 6 mm has 2 mm and 1 mm left, and cuts
+  // 0.5 mm into the last one. The box is 40 mm by 30.5 mm by 12.7 mm, and it stands under the part.
+  const std::string rest =
+      "\"around\": [{\"file\": \"vise.stp\", \"at\": [-20, -15, -30]}],"
+      "\"tool\": {\"radius\": 3, \"length\": 40, \"holder_radius\": 10, \"holder_length\": 30},"
+      "\"motions\": [[[0, 0, 20], [0, 0, -5]], [[0, 0, 30], [10, 0, 30, 1, 0, 1]]],"
+      "\"margin\": 0.5, \"sizes\": {\"hole_diameter\": [10, 8, 5]}}";
+  const std::string good = setup("{\"part\": \"part.json\", " + rest);
+  Ran r = run({"simulate", good, "--no-gpu"});
+  EXPECT_EQ(r.code, 3) << r.err;
+  EXPECT_EQ(count(r.out, "clear, at least"), 5u) << r.out;
+  EXPECT_EQ(count(r.out, "cuts in at"), 1u) << r.out;
+  EXPECT_NE(r.out.find("0.5000 mm deep"), std::string::npos) << r.out;
+  EXPECT_NE(r.out.find("5 of 6 motions are clear"), std::string::npos) << r.out;
+
+  r = run({"simulate", good, "--no-gpu", "--json"});
+  EXPECT_EQ(r.code, 3) << r.err;
+  fg::JsonValue v;
+  fg::JsonError bad;
+  ASSERT_TRUE(fg::parse_json(r.out, v, bad)) << bad.message;
+  const double beyond = v.get("shank_may_be_larger_by")->number;
+  ASSERT_EQ(v.get("versions")->items.size(), 3u);
+  const double left[] = {2.0, 1.0, -0.5};
+  for (std::size_t i = 0; i < 3; ++i) {
+    const fg::JsonValue& m = v.get("versions")->items[i].get("motions")->items.at(0);
+    EXPECT_NEAR(m.get("clearance")->number, left[i], 1e-3);
+    EXPECT_LE(m.get("at_least")->number, left[i] - beyond + 1e-6);
+    EXPECT_NEAR(m.get("at_least")->number, left[i] - beyond, 1e-2);
+    EXPECT_EQ(m.get("near")->text, "the part");
+  }
+  EXPECT_LT(beyond, 0.101);
+
+  // Without a GPU and with one, the same numbers.
+  const Ran on_gpu = run({"simulate", good, "--json"});
+  EXPECT_EQ(on_gpu.out.substr(on_gpu.out.find("\"shank_may")),
+            r.out.substr(r.out.find("\"shank_may")));
+
+  EXPECT_EQ(run({"simulate"}).code, 1);
+  EXPECT_EQ(run({"simulate", (dir / "none.json").string()}).code, 1);
+  r = run({"simulate", setup("{\"part\": \"none.json\", " + rest), "--no-gpu"});
+  EXPECT_EQ(r.code, 1) << r.out;
+  r = run({"simulate", setup("{\"prat\": \"part.json\", " + rest), "--no-gpu"});
+  EXPECT_EQ(r.code, 1) << r.out;
+  EXPECT_NE(r.err.find("prat"), std::string::npos) << r.err;
 }
 
 }  // namespace

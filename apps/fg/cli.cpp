@@ -15,6 +15,7 @@
 #include "fieldgeom/version.h"
 #include "fingerprint.h"
 #include "probe.h"
+#include "simulate.h"
 #include "view.h"
 
 namespace fg::cli {
@@ -38,8 +39,10 @@ const char* const kUsage =
     "                                    or turned, and changes when the part does\n"
     "                 [--equation]       also the equation of its field\n"
     "                 [--check]          and whether both hold\n"
+    "  fg simulate <setup.json> [--json] does a tool come too close to a part or its fixture?\n"
     "  fg version\n"
-    "All take a STEP file or a shape file (the engine's own JSON), but inspect takes only STEP.\n"
+    "All but simulate take a STEP file or a shape file (the engine's own JSON), but inspect takes "
+    "only STEP.\n"
     "probe, features and fingerprint also take --set <name>=<value>: a parameter of a shape file\n"
     "gets a new value before the field is built (the file is not written).\n";
 
@@ -349,6 +352,7 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "inspect") return inspect(args, out, err);
   if (args[0] == "view") return view(args, out, err);
   if (args[0] == "probe") return probe(args, out, err);
+  if (args[0] == "simulate") return simulate(args, out, err);
   if (args[0] == "features") return features(args, out, err);
   if (args[0] == "fingerprint") return fingerprint(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;

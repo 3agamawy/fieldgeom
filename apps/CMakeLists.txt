@@ -12,7 +12,7 @@ add_custom_command(
   COMMENT "Embedding the page of fg view"
   VERBATIM)
 
-add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/view.cpp
+add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/simulate.cpp fg/view.cpp
                           fg/view_slices.cpp ${FG_VIEW_INC})
 target_include_directories(
   fg_cli
