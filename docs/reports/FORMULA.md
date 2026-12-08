@@ -61,6 +61,10 @@ The ten designs of `speedtest/parts`:
 | `milled_part` at least as fast by its formula as by the bricks, GPU only | 3,599 against 9,646 toolpaths a second | 10,141 against 9,554 |
 | `18-hole-features`: less than 0.1% of the tool places unsure | 22,503 of 1,024,000 (2.2%) | 0 |
 
+The long test asks 100,000 points of `milled_part`, half of them close to the surface. 98,429 are
+exact and none is wrong. My own floor in that test was 98.5%, set on a shorter run. It is now 98.4%
+for this part.
+
 Toolpaths a second on the GTX 1080, 1,000 toolpaths of 1,024 places each. "Whole job" includes the
 processor's share. On all ten: 0 places unsure and 0 wrong, of 1,024,000.
 
