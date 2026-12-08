@@ -221,14 +221,15 @@ to keep what G-code loses. The plan already keeps arcs as arcs and the tool axis
 them, and which surface of the field each stretch belongs to, with G-code written from that. See
 C6 for what it makes possible.
 
-**B11. Exact distances for parts designed here. Due before toolpaths on them.** A design is a min and
+**B11. Exact distances for parts designed here. Done on 2026-12-07 (`reports/DESIGNS.md`), except
+for designs with an offset and designs that hold a STEP solid.** How it was before: a design is a min and
 max of simple pieces, and that gives a lower bound where pieces cut each other. On a milled test part
 the distance was exact at 17,065 of 20,000 points and up to 5.8 mm too small at the rest, never too
 large, and the engine says which is which. A clearance that is too small is safe but wrong, and a
 toolpath needs the true one. You set it aside for later on 2026-12-07.
 
-**B12. Parts designed here on the GPU. Due before an AI optimises designs (U26).** The GPU engine
-takes the faces of a STEP solid. A shape file runs on the processor only (U25 left it out).
+**B12. Parts designed here on the GPU. Done on 2026-12-07 (`reports/DESIGNS.md`), with the same two
+exceptions.** They still run on the processor.
 
 **B13. One identity for a part. Due before the CAD layer (M7). Raised by you on 2026-12-07 as
 something to work out for design.** The fingerprint of a design comes from its features, that of a
@@ -236,9 +237,8 @@ STEP file from its faces. So one part has two codes when it is designed here and
 and two designs of the same shape have two codes. A design tool will need to say "this is the same
 part" across both. Directions, none tried:
 
-- Work out the faces, edges and corners that a design gives, and make the code from those. B11 may
-  need the same faces, so the two should be planned together. The line to a B-rep kernel, which the
-  brief rules out, has to be drawn first.
+- Make the code from the faces, edges and corners that a design gives. The engine works those out
+  since 2026-12-07 (U33, which also draws the line to a B-rep kernel).
 - Keep two codes with two meanings: one for how a part is made, one for its shape.
 - Compare two parts through their fields within a tolerance, without a code.
 
@@ -257,7 +257,7 @@ nothing is redone later:
   (B12), so that a designed fixture and a STEP part run together.
 - A fixture that the engine makes will often be cut from the part's own shape, like soft jaws: a
   block with the part taken out. So a design that holds a STEP solid should be possible on the GPU.
-  To be checked when B12 is planned: it may change its cost.
+  Not possible yet: such a design gets no table (`reports/DESIGNS.md`). It is extra work.
 - A rebuild after a small change adds the new cells and leaves the old ones alone. Then several
   versions of a fixture or a part can be on the GPU at once and share what they have in common,
   which a search over many versions needs. The stock that is cut away in Phase 2 changes in the same

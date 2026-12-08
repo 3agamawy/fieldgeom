@@ -84,13 +84,15 @@ to show you that number, as agreed, before stage 2.**
 Next, in this order. You said "that is fine" to the three on 2026-12-07. The pass marks of each
 are confirmed with you before it starts, and each ends with a stop to show the result:
 
-- [~] 1. Parts designed here: exact distances, and on the GPU (`OPEN_QUESTIONS.md`, B11 and B12).
+- [x] 1. Parts designed here: exact distances, and on the GPU (`reports/DESIGNS.md`).
   A fixture that the engine makes is such a design, never a STEP solid (B14). Through a table of
   faces, edges and corners worked out from the formula (U33)
   - [x] A test file with gaps: `box_displaced_vertex.stp` now goes through the GPU tests, which
     fail at all 5,000 points when the old mistake (G31) is put back
 - [ ] 2. Small changes, with a fixture: only what changed is prepared again. With it, simulations
   that an AI can call, with an engine that stays loaded (B15)
+  - [ ] Look at this with it: where surfaces that touch leave a doubt, give up only the area around
+    that spot and keep the rest of the table, instead of refusing all of it
 - [ ] 3. Freeform faces
 
 Proposed in the review, not agreed:
