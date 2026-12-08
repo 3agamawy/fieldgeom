@@ -3,19 +3,30 @@
 // The field of a scene on the graphics card (docs/reports/STEP5.md, stage 3).
 #pragma once
 
+#include <array>
+#include <cstdint>
 #include <memory>
 #include <mutex>
 #include <string>
+#include <utility>
 
 #include "fieldgeom/api/engine.h"
+#include "fieldgeom/api/scene.h"
 #include "fieldgeom/compile/program.h"
 #include "fieldgeom/eval/evaluator.h"
+#include "fieldgeom/gpu/brick_engine.h"
 
 namespace fg::api {
 
+// An evaluator that uses the card.
+class CardEvaluator : public eval::Evaluator {
+ public:
+  virtual GpuUse use() const = 0;  // since it was made
+};
+
 // Answers points on the card where EvalOptions::within_mm allows it. The reference answers the
 // rest: what the card cannot certify, or not well enough.
-class GpuEvaluator final : public eval::Evaluator {
+class GpuEvaluator final : public CardEvaluator {
  public:
   // Null, with `why`: there is no card, or the field is not made of closed solids in their places.
   static std::shared_ptr<GpuEvaluator> create(std::shared_ptr<const compile::Program> program,
@@ -27,7 +38,7 @@ class GpuEvaluator final : public eval::Evaluator {
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override;
   std::size_t batch() const override;
 
-  GpuUse use() const;  // since it was made
+  GpuUse use() const override;
 
  private:
   GpuEvaluator();
@@ -35,17 +46,55 @@ class GpuEvaluator final : public eval::Evaluator {
   std::unique_ptr<Impl> impl_;
 };
 
-// The evaluator of the scene that was asked about last, so that the next job on it need not prepare
-// it again.
-struct GpuKeeper {
-  std::shared_ptr<GpuEvaluator> get(const std::shared_ptr<const compile::Program>& program,
-                                    unsigned threads, std::string& why);
+// What a job wants of a design. It makes no difference for an import.
+enum class Way {
+  Formula,  // the formula alone
+  Exact,    // the formula, and its faces for what that is not certain of
+  Faces     // the faces alone
+};
+
+// The faces of a design on the card, made the first time somebody needs them.
+class DesignBricks {
+ public:
+  DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads)
+      : scene_(std::move(scene)), threads_(threads) {}
+  std::shared_ptr<GpuEvaluator> get(std::string& why);
+  std::shared_ptr<GpuEvaluator> made() const;  // null: not yet
 
  private:
+  std::shared_ptr<const Scene> scene_;
+  unsigned threads_;
+  mutable std::mutex mutex_;
+  bool tried_ = false;
+  std::shared_ptr<GpuEvaluator> made_;
+  std::string why_;
+};
+
+// The card with the formula of one design at a time, for every evaluator that uses one.
+struct FormulaCard {
+  std::mutex mutex;
+  std::shared_ptr<gpu::BrickEngine> engine;
+  std::uint64_t next = 1;
+  std::uint64_t loaded = 0;  // whose formula is there
+};
+
+// The evaluators of the scene that was asked about last, so that the next job on it need not
+// prepare it again.
+struct GpuKeeper {
+  std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
+                                     unsigned threads, std::string& why);
+
+ private:
+  struct Kept {
+    bool tried = false;
+    std::shared_ptr<CardEvaluator> evaluator;
+    std::string why;
+  };
   std::mutex mutex_;
   std::shared_ptr<const compile::Program> program_;
-  std::shared_ptr<GpuEvaluator> evaluator_;
-  std::string why_;
+  std::array<Kept, 3> kept_;
+  std::shared_ptr<DesignBricks> bricks_;
+  std::shared_ptr<FormulaCard> card_ = std::make_shared<FormulaCard>();
 };
 
 }  // namespace fg::api

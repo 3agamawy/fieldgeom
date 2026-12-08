@@ -322,7 +322,7 @@ TEST(Engine, AShapeFileLoadsAsTheFieldOfItsGraph) {
 
   // It is evaluated as a job like any other scene. The formula answers where it is sure of the
   // distance, and the faces of the part answer everywhere else.
-  ASSERT_NE(scene->exact, nullptr);
+  ASSERT_NE(scene->exact(), nullptr);
   const std::vector<fg::Vec3> points = some_points(500, 7);
   const auto eval = engine->evaluate(scene, points);
   ASSERT_EQ(eval->wait(), JobState::Succeeded) << eval->failure();
@@ -330,7 +330,7 @@ TEST(Engine, AShapeFileLoadsAsTheFieldOfItsGraph) {
   for (std::size_t k = 0; k < points.size(); ++k) {
     fg::eval::Sample want = fg::query::probe(*scene->program, points[k]);
     if (want.status != fg::eval::Status::Certified)
-      want = fg::query::probe(*scene->exact, points[k]);
+      want = fg::query::probe(*scene->exact(), points[k]);
     ASSERT_EQ(eval->samples()[k], want) << k;
     ASSERT_EQ(want.status, fg::eval::Status::Certified) << k;
   }
@@ -495,8 +495,8 @@ TEST(Engine, ADesignedPartRunsOnTheGraphicsCard) {
     ASSERT_EQ(design->wait(), fg::api::JobState::Succeeded);
     ASSERT_EQ(step->wait(), fg::api::JobState::Succeeded);
     const auto scene = design->scene();
-    ASSERT_NE(scene->exact, nullptr);
-    const fg::Box3 box = scene->exact->bounds;
+    ASSERT_NE(scene->exact(), nullptr);
+    const fg::Box3 box = scene->exact()->bounds;
     std::mt19937_64 rng(0x5eed'de51);
     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
     std::vector<fg::Vec3> points(50000);
@@ -534,6 +534,44 @@ TEST(Engine, ADesignedPartRunsOnTheGraphicsCard) {
               << " points within 0.001 mm, " << wrong << " wrong, " << quick->gpu().left
               << " left to the reference, prepared in " << quick->gpu().preparing << " s\n";
   }
+}
+
+// The card holds the formula of one design at a time. Jobs on two designs that run at once must not
+// get each other's.
+TEST(Engine, TwoDesignsAtOnceKeepTheirOwnFormulas) {
+  fg::api::EngineConfig with;
+  with.threads = 2;
+  with.gpu = true;
+  const auto card = fg::api::Engine::create(with);
+  const std::string shapes = std::string(FG_TEST_DATA_DIR) + "/shape/";
+  const std::vector<fg::Vec3> points = some_points(20000, 11);
+  fg::eval::EvalOptions options;
+  options.within_mm = 1e-3;
+  std::vector<std::shared_ptr<const fg::api::Scene>> scenes;
+  std::vector<std::vector<fg::eval::Sample>> right;
+  for (const char* const name : {"block_with_hole", "demo_block"}) {
+    const auto load = card->load_file(shapes + name + ".shape.json");
+    ASSERT_EQ(load->wait(), JobState::Succeeded);
+    scenes.push_back(load->scene());
+    const auto slow = card->evaluate(load->scene(), points);
+    ASSERT_EQ(slow->wait(), JobState::Succeeded);
+    right.emplace_back(slow->samples().begin(), slow->samples().end());
+  }
+  std::vector<std::shared_ptr<fg::api::EvalJob>> jobs;
+  for (std::size_t k = 0; k < 16; ++k) {
+    jobs.push_back(card->evaluate(scenes[k % 2], points, options));
+  }
+  std::size_t wrong = 0;
+  for (std::size_t k = 0; k < jobs.size(); ++k) {
+    ASSERT_EQ(jobs[k]->wait(), JobState::Succeeded);
+    if (!jobs[k]->gpu().used) GTEST_SKIP() << jobs[k]->gpu().why;
+    for (std::size_t i = 0; i < points.size(); ++i) {
+      const fg::eval::Sample& a = right[k % 2][i];
+      const fg::eval::Sample& b = jobs[k]->samples()[i];
+      wrong += std::fabs(a.value - b.value) > a.error_bound + b.error_bound ? 1 : 0;
+    }
+  }
+  EXPECT_EQ(wrong, 0U);
 }
 
 TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {

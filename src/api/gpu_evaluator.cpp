@@ -1,6 +1,8 @@
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 #include "gpu_evaluator.h"
 
+#include "formula_evaluator.h"
+
 #include <algorithm>
 #include <chrono>
 #include <cmath>
@@ -168,21 +170,46 @@ GpuUse GpuEvaluator::use() const {
   return impl_->use;
 }
 
-std::shared_ptr<GpuEvaluator> GpuKeeper::get(const std::shared_ptr<const compile::Program>& program,
-                                             unsigned threads, std::string& why) {
+std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
   const std::lock_guard<std::mutex> lock(mutex_);
-  if (program_ != program) {
-    evaluator_ = nullptr;  // the room on the card first
-    why_.clear();
+  if (!tried_) {
+    tried_ = true;
     try {
-      evaluator_ = GpuEvaluator::create(program, threads, why_);
+      made_ = GpuEvaluator::create(scene_->field(), threads_, why_);
     } catch (const std::bad_alloc&) {
       why_ = "there is not enough memory for it";  // the reference needs far less
     }
-    program_ = program;
   }
-  why = why_;
-  return evaluator_;
+  if (made_ == nullptr) why = why_;
+  return made_;
+}
+std::shared_ptr<GpuEvaluator> DesignBricks::made() const {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  return made_;
+}
+
+std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
+                                              unsigned threads, std::string& why) {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  if (program_ != scene->program) {
+    kept_ = {};  // the room on the card first
+    bricks_ = std::make_shared<DesignBricks>(scene, threads);
+    program_ = scene->program;
+  }
+  const bool design = scene->faces != nullptr;
+  Kept& k = kept_[static_cast<std::size_t>(design ? way : Way::Faces)];
+  if (!k.tried) {
+    k.tried = true;
+    if (design && way != Way::Faces) {
+      k.evaluator = FormulaEvaluator::create(scene, way == Way::Exact ? bricks_ : nullptr, threads,
+                                             card_, k.why);
+    }
+    if (k.evaluator == nullptr && (!design || way != Way::Formula)) {
+      k.evaluator = bricks_->get(k.why);
+    }
+  }
+  why = k.evaluator != nullptr ? "" : k.why;
+  return k.evaluator;
 }
 
 }  // namespace fg::api

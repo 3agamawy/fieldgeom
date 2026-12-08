@@ -15,6 +15,7 @@
 #include <cstdint>
 #include <limits>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <vector>
@@ -45,6 +46,24 @@ struct SceneOccurrence {
   std::uint32_t child = 0;   // index into that component's children
 };
 
+// The faces of a design, worked out the first time somebody needs them
+// (fieldgeom/boundary/table.h).
+class DesignFaces {
+ public:
+  explicit DesignFaces(std::shared_ptr<const compile::Program> design) : design_(design) {}
+  const std::shared_ptr<const compile::Program>& get() const;
+  // Not empty: they were needed, and could not be worked out.
+  std::string failed() const;
+  bool asked() const;  // somebody needed them
+
+ private:
+  std::shared_ptr<const compile::Program> design_;
+  mutable std::mutex mutex_;
+  mutable bool tried_ = false;
+  mutable std::shared_ptr<const compile::Program> made_;
+  mutable std::string why_;
+};
+
 struct Scene {
   io::ImportResult import;
   graph::Graph graph;
@@ -57,14 +76,20 @@ struct Scene {
   std::vector<SceneOccurrence> occurrences;
   // The compiled field. Null when there is nothing to evaluate: the diagnostics say why.
   std::shared_ptr<const compile::Program> program;
-  // A shape file only: the same part as one solid with exact distances
-  // (fieldgeom/boundary/table.h). Null when its faces could not be worked out: scene.no_faces in
-  // the diagnostics says why.
-  std::shared_ptr<const compile::Program> exact;
-  // What to ask about distances. The engine's jobs ask program first where that is quicker.
-  const std::shared_ptr<const compile::Program>& field() const {
-    return exact != nullptr ? exact : program;
+  // A shape file only. Null for an import.
+  std::shared_ptr<const DesignFaces> faces;
+  // The same part as one solid with exact distances, for a shape file. The first call works out its
+  // faces, which can take a second. Null: there are none, and no_faces() says why.
+  std::shared_ptr<const compile::Program> exact() const {
+    return faces != nullptr ? faces->get() : nullptr;
   }
+  // What to ask about distances. The engine's jobs ask program first where that is quicker.
+  std::shared_ptr<const compile::Program> field() const {
+    const std::shared_ptr<const compile::Program> e = exact();
+    return e != nullptr ? e : program;
+  }
+  // scene.no_faces, once the faces were needed and could not be worked out.
+  void no_faces(Diagnostics& out) const;
   // What building the field found, after the import's own diagnostics: face_set.* for what a
   // solid cannot answer, scene.empty for an import without a solid, scene.too_many_placements,
   // scene.part_not_placed, scene.bad_occurrence.

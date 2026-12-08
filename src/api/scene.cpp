@@ -244,16 +244,34 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
   for (Diagnostic& d : compiled.diagnostics) scene->diagnostics.add(std::move(d));
   scene->program = std::move(compiled.program);
   if (scene->program == nullptr) return scene;
-  if (job.cancelled()) return nullptr;
-  job.report("working out the faces", 0.6);
-  boundary::Table table = boundary::build(*scene->program);
-  scene->exact = std::move(table.program);
-  if (scene->exact == nullptr) {
-    scene->diagnostics.add(Severity::Info, "scene.no_faces", {}, 0,
-                           "the faces of the design were not worked out: " + table.why,
-                           "near edges a distance can be too small, and is then marked as a bound");
-  }
+  scene->faces = std::make_shared<const DesignFaces>(scene->program);
   return scene;
+}
+
+const std::shared_ptr<const compile::Program>& DesignFaces::get() const {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  if (!tried_) {
+    boundary::Table table = boundary::build(*design_);
+    made_ = std::move(table.program);
+    why_ = made_ != nullptr ? "" : std::move(table.why);
+    tried_ = true;
+  }
+  return made_;
+}
+std::string DesignFaces::failed() const {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  return tried_ && made_ == nullptr ? why_ : "";
+}
+bool DesignFaces::asked() const {
+  const std::lock_guard<std::mutex> lock(mutex_);
+  return tried_;
+}
+void Scene::no_faces(Diagnostics& out) const {
+  const std::string why = faces != nullptr ? faces->failed() : "";
+  if (why.empty()) return;
+  out.add(Severity::Info, "scene.no_faces", {}, 0,
+          "the faces of the design were not worked out: " + why,
+          "near edges a distance can be too small, and is then marked as a bound");
 }
 
 compile::Resources resources(const Scene& scene) {

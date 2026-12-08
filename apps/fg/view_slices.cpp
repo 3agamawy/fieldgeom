@@ -128,7 +128,7 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
   // Every point shows its own bound.
   eval::EvalOptions options;
   const bool several =
-      scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->exact != nullptr);
+      scene->program != nullptr && (scene->program->leaves.size() > 1 || scene->faces != nullptr);
   options.within_mm = several ? 0.001 : 0.0;
   const auto job = engine.evaluate(scene, std::move(all), options);
   const api::JobState state = job->wait();
@@ -177,7 +177,9 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
   }
   // What the field cannot answer, as building it found.
   j.key("diagnostics").begin_array();
-  for (const Diagnostic& d : scene.diagnostics.items()) {
+  Diagnostics found = scene.diagnostics;
+  scene.no_faces(found);
+  for (const Diagnostic& d : found.items()) {
     j.begin_object();
     j.key("severity").text(to_string(d.severity));
     j.key("code").text(d.code);

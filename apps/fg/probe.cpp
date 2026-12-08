@@ -280,7 +280,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   if (scene == nullptr) return 1;
   // What the field cannot answer, said once, before the answers.
   for (const Diagnostic& d : scene->diagnostics.items()) {
-    if (d.severity != Severity::Info || d.code == "scene.no_faces") {
+    if (d.severity != Severity::Info) {
       err += std::string("fg probe: ") + to_string(d.severity) + " " + d.code + ": " + d.message +
              (d.effect.empty() ? "" : " (" + d.effect + ")") + "\n";
     }
@@ -309,6 +309,11 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   // The nearest surface point is given for a single point only: it costs a second evaluation.
   std::optional<query::Closest> closest;
   if (!from_file) closest = query::closest_point(*scene->field(), points[0]);
+  Diagnostics none;
+  scene->no_faces(none);
+  for (const Diagnostic& d : none.items()) {
+    err += "fg probe: info " + d.code + ": " + d.message + " (" + d.effect + ")" + "\n";
+  }
 
   if (json) {
     JsonWriter w;
