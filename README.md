@@ -160,13 +160,13 @@ Measured, with details in [`docs/reports/P2.md`](docs/reports/P2.md):
   file's own gaps, which are measured and added.
 - **Sign:** 0 disagreements with an independent ray count on 1,588 public STEP files (NIST,
   STEPcode, SolidCraft and the BenchCAD edit set, none of them in this repository). Certified
-  points per folder: benchcad 95.2%, nist 100.0%, solidcraft 100.0%, stepcode-data 99.8%. Nearly all
-  of the rest belongs to files whose solids are not closed or run through themselves.
+  points per folder: benchcad 99.9%, nist 100.0%, solidcraft 100.0%, stepcode-data 99.8%. Most
+  of the rest belongs to one invalid file and to two with a kind of edge that is not read yet.
 - **Against Open CASCADE:** on the 745 before/after pairs of the BenchCAD edit set, 26,956,671
   points were classified by both. They disagreed at 19. Each was checked by hand against the
   part's own geometry, and each was an error of Open CASCADE's. Open CASCADE was used in a test
   script only. It is not part of fieldgeom.
-- **Build:** 443 of 443 tests pass on MSVC and clang-cl, and both compilers give the same bits.
+- **Build:** 453 of 453 tests pass on MSVC and clang-cl, and both compilers give the same bits.
 
 [Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
 and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)

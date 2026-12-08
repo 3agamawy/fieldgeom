@@ -101,9 +101,11 @@ are confirmed with you before it starts, and each ends with a stop to show the r
   - [x] Simulations as a job of the engine, from Python and as `fg simulate`
   - [x] Look at this with it: where surfaces that touch leave a doubt, give up only the area around
     that spot and keep the rest of the table, instead of refusing all of it
-- [x] 3. Freeform faces, on the processor (2026-12-08, `reports/FREEFORM.md`). Two of the three marks
-  passed. The third, under 1% of the points without a side, stands at 5.0%: what is left are files
-  whose solids are not closed or run through themselves (`OPEN_QUESTIONS.md`, A7 and A10)
+- [x] 3. Freeform faces, on the processor (2026-12-08, `reports/FREEFORM.md`). The three marks are
+  passed, the third one after the next item
+- [x] Solids that touch themselves, outlines written the wrong way round, and coils that overlap
+  (2026-12-08, `OPEN_QUESTIONS.md`, A7 and A10). Points without a side on the BenchCAD edit set: from
+  4.96% to 0.20%
 
 Proposed in the review, not agreed:
 
@@ -117,8 +119,8 @@ Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 - [ ] Memory for the largest parts, and a real test on several GPUs
 - [ ] One identity for a part, whether it was designed here or came as STEP. Due before the CAD layer
 - [ ] The one formula for STEP files, worked out from the faces
-- [ ] A mirrored fillet that Open CASCADE writes with its outline the wrong way round: correct it
-  with a warning, or keep refusing it? Your decision, because the brief rules out healing
+- [x] A fillet that Open CASCADE writes with its outline the wrong way round: corrected with a
+  warning since 2026-12-08, on your word (`DECISIONS.md`, G45)
 
 **Order and scope follow `COST_PLAN.md`:** step 1 (P1 plus the edge view), then the hard GATE S1,
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
@@ -133,9 +135,7 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
 - [x] "Certified" with the side open, up to 39.5 mm: fixed 2026-12-06 (E17)
 - [!] A closed shell whose faces cross (A7): the small check exists for solids with freeform faces
   since 2026-12-08. Run it on every solid?
-- [!] 62 BenchCAD files that our reader refuses as not closed (A10). Open CASCADE reads 61 of them
-  as valid. Read the 39 that need no repair? Take the outline's direction from the neighbours, with
-  a warning, in the other 22?
+- [x] 62 BenchCAD files that our reader refused as not closed (A10): 61 are read since 2026-12-08
 - [~] Real STEP files in `samples/step/` (question A1). Two of yours arrived on 2026-12-04 and read
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
