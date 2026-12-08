@@ -16,6 +16,7 @@
 #include <limits>
 #include <memory>
 #include <mutex>
+#include <span>
 #include <string>
 #include <string_view>
 #include <vector>
@@ -28,6 +29,10 @@
 #include "fieldgeom/graph/feature.h"
 #include "fieldgeom/graph/graph.h"
 #include "fieldgeom/io/importer.h"
+
+namespace fg::boundary {
+class Memory;
+}
 
 namespace fg::api {
 
@@ -50,14 +55,23 @@ struct SceneOccurrence {
 // (fieldgeom/boundary/table.h).
 class DesignFaces {
  public:
-  explicit DesignFaces(std::shared_ptr<const compile::Program> design) : design_(design) {}
+  // `memory`: of another version of the same design. The faces do not depend on it, or on the
+  // threads.
+  explicit DesignFaces(std::shared_ptr<const compile::Program> design, unsigned threads = 1,
+                       std::shared_ptr<boundary::Memory> memory = nullptr);
   const std::shared_ptr<const compile::Program>& get() const;
+  // False: there are none, or one of them cannot be evaluated. Near that one nothing is certain.
+  bool whole() const;
   // Not empty: they were needed, and could not be worked out.
   std::string failed() const;
   bool asked() const;  // somebody needed them
+  unsigned threads() const { return threads_; }
+  const std::shared_ptr<boundary::Memory>& memory() const { return memory_; }
 
  private:
   std::shared_ptr<const compile::Program> design_;
+  unsigned threads_;
+  std::shared_ptr<boundary::Memory> memory_;
   mutable std::mutex mutex_;
   mutable bool tried_ = false;
   mutable std::shared_ptr<const compile::Program> made_;
@@ -79,14 +93,15 @@ struct Scene {
   // A shape file only. Null for an import.
   std::shared_ptr<const DesignFaces> faces;
   // The same part as one solid with exact distances, for a shape file. The first call works out its
-  // faces, which can take a second. Null: there are none, and no_faces() says why.
+  // faces, which can take a second. Null: there are none, and no_faces() says why. A few places of
+  // it can be left open (DesignFaces::whole), and there program knows more.
   std::shared_ptr<const compile::Program> exact() const {
     return faces != nullptr ? faces->get() : nullptr;
   }
   // What to ask about distances. The engine's jobs ask program first where that is quicker.
   std::shared_ptr<const compile::Program> field() const {
     const std::shared_ptr<const compile::Program> e = exact();
-    return e != nullptr ? e : program;
+    return e != nullptr && faces->whole() ? e : program;
   }
   // scene.no_faces, once the faces were needed and could not be worked out.
   void no_faces(Diagnostics& out) const;
@@ -107,7 +122,17 @@ std::shared_ptr<const Scene> build_scene(io::ImportResult import, JobContext& jo
 // The field of a shape file (fieldgeom/graph/shape.h): the graph as the file holds it, with
 // nothing imported. A file that cannot be read gives a scene without a program, and the scene's
 // diagnostics say why. Null only when the job was cancelled.
-std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job);
+std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job,
+                                         unsigned threads = 1);
+
+// The same design with other values for some of its parameters. Null, with `why`: it cannot be
+// built. When its faces are needed, only those that changed are worked out again.
+struct NewSize {
+  std::string name;
+  double value = 0.0;
+};
+std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize> sizes,
+                                     std::string& why);
 
 // Where the scene's imported solids are found by the compiler.
 compile::Resources resources(const Scene& scene);

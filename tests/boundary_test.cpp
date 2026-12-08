@@ -3,6 +3,7 @@
 #include <gtest/gtest.h>
 
 #include <algorithm>
+#include <chrono>
 #include <cmath>
 #include <cstring>
 #include <fstream>
@@ -10,16 +11,20 @@
 #include <iterator>
 #include <map>
 #include <random>
+#include <set>
 #include <string>
 #include <vector>
 
 #include "brep_support.h"
+#include "fieldgeom/api/engine.h"
 #include "fieldgeom/boundary/table.h"
 #include "fieldgeom/brep/brick_score.h"
 #include "fieldgeom/compile/formula.h"
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/gpu/brick_engine.h"
+#include "fieldgeom/graph/history.h"
 #include "fieldgeom/graph/shape.h"
+#include "fieldgeom/io/source.h"
 
 namespace {
 
@@ -421,6 +426,35 @@ TEST(Boundary, ManyDesignsAreScoredByTheirFormulas) {
     ASSERT_TRUE(fg::gpu::score(engines, stands, body, poses, kTolerance, there, 4, report, why))
         << why;
     EXPECT_EQ(std::memcmp(here.data(), there.data(), here.size() * sizeof(brick::Score)), 0);
+    // The motions of the first design against all of them: from one copy, or written out.
+    const std::vector<brick::Pose> own(poses.begin(), poses.begin() + kRuns * kSteps);
+    std::vector<brick::Pose> written;
+    const brick::Poses each(own, static_cast<std::uint32_t>(all.size()), kRuns);
+    for (std::size_t i = 0; i < each.size(); ++i) written.push_back(each[i]);
+    EXPECT_EQ(written.back().run, here.size() - 1);
+    EXPECT_EQ(written.back().design, all.size() - 1);
+    std::vector<brick::Score> right(here.size());
+    ASSERT_TRUE(fg::gpu::score(engines, stands, body, written, kTolerance, right, 4, report, why));
+    for (const int way : {0, 1, 2}) {
+      std::vector<brick::Score> got(here.size());
+      if (way == 2) {
+        open.clear();
+        ASSERT_EQ(fg::brep::check_poses(body, each, got.size(), views.size()), "");
+        fg::brep::score(solids, body, each, kTolerance, got, open, 4, views);
+        fg::brep::settle(stands, body, each, kTolerance, got, open, 4);
+      } else {
+        if (way == 1) ASSERT_TRUE(engine->keep(own, why)) << why;
+        ASSERT_TRUE(fg::gpu::score(engines, stands, body, each, kTolerance, got, 4, report, why));
+      }
+      EXPECT_EQ(std::memcmp(right.data(), got.data(), got.size() * sizeof(brick::Score)), 0) << way;
+    }
+    EXPECT_NE(fg::brep::check_poses(body, each, here.size() - 1, views.size()), "");
+    EXPECT_NE(fg::brep::check_poses(body, each, here.size(), views.size() - 1), "");
+    // Stopped half way there is no result, and no error.
+    EXPECT_FALSE(fg::gpu::score(engines, stands, body, each, kTolerance, there, 4, report, why,
+                                [](double) { return false; }));
+    EXPECT_EQ(why, "");
+
     // The same from poses that stay on the GPU, and after other poses in between.
     ASSERT_TRUE(engine->keep(poses, why)) << why;
     const std::vector<brick::Pose> others(poses.begin() + 100, poses.end());
@@ -445,6 +479,65 @@ TEST(Boundary, ManyDesignsAreScoredByTheirFormulas) {
       }
       EXPECT_EQ(different, 0U) << "design " << d;
     }
+  }
+}
+
+// A design with one size changed, again and again: with what is remembered from the version before,
+// and on several threads, the table is the one that a fresh start gives, to the last bit.
+TEST(Boundary, AChangedSizeGivesTheSameTableAsStartingOver) {
+  using Clock = std::chrono::steady_clock;
+  const auto since = [](Clock::time_point from) {
+    return std::chrono::duration<double>(Clock::now() - from).count();
+  };
+  for (const char* const name : {"block_with_hole", "demo_block", "milled_part"}) {
+    const std::string path = std::string(FG_TEST_DATA_DIR) + "/shape/" + name + ".shape.json";
+    std::ifstream in(path, std::ios::binary);
+    const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+    fg::graph::Shape shape;
+    fg::Diagnostics diagnostics;
+    ASSERT_TRUE(fg::graph::from_json(text, shape, diagnostics)) << name;
+    ASSERT_FALSE(shape.graph.params().empty()) << name;
+    fg::boundary::Memory memory;
+    double fresh_seconds = 0.0;
+    double again_seconds = 0.0;
+    int tables = 0;
+    std::set<std::string> ids;
+    for (const fg::graph::Param& param : shape.graph.params()) {
+      for (const double by : {1.0, 0.97, 1.0}) {
+        fg::graph::Shape version = shape;
+        const fg::graph::Command change = fg::graph::SetParam{param.id, by * param.value};
+        ASSERT_TRUE(fg::graph::apply(version, std::span(&change, 1), diagnostics));
+        const auto program = fg::compile::compile(version.graph, version.root).program;
+        ASSERT_NE(program, nullptr);
+        Clock::time_point start = Clock::now();
+        const fg::boundary::Table fresh = fg::boundary::build(*program);
+        fresh_seconds += since(start);
+        start = Clock::now();
+        const fg::boundary::Table again = fg::boundary::build(*program, 4, &memory);
+        again_seconds += since(start);
+        ASSERT_EQ(fresh.why, again.why) << name << " " << param.name;
+        ASSERT_EQ(fresh.solid == nullptr, again.solid == nullptr);
+        if (fresh.solid == nullptr) continue;
+        ++tables;
+        ids.insert(fg::to_hex(fresh.solid->info().id));
+        EXPECT_EQ(fresh.solid->info().id, again.solid->info().id) << name << " " << param.name;
+        ASSERT_EQ(fresh.model->vertices.size(), again.model->vertices.size());
+        for (std::size_t i = 0; i < fresh.model->vertices.size(); ++i) {
+          EXPECT_EQ(fresh.model->vertices[i].point, again.model->vertices[i].point);
+        }
+        const auto& a = *fresh.program->leaves[0].from;
+        const auto& b = *again.program->leaves[0].from;
+        EXPECT_TRUE(
+            std::equal(a.begin(), a.end(), b.begin(), b.end(), [](const auto& x, const auto& y) {
+              return x.source == y.source && x.face == y.face && x.instance == y.instance;
+            }));
+      }
+    }
+    EXPECT_GT(tables, 0) << name;
+    EXPECT_GT(ids.size(), 1U) << name;
+    std::cout << "[ measured ] " << name << ": " << tables << " tables, "
+              << 1e3 * fresh_seconds / tables << " ms each from the start on one thread, "
+              << 1e3 * again_seconds / tables << " ms with the memory and 4 threads" << std::endl;
   }
 }
 
@@ -502,13 +595,73 @@ TEST(Boundary, ADesignGivesTheDistancesOfItsStepVersion) {
 }
 
 // Designs nobody would draw. Sizes and places are whole and half millimetres and most turns are
-// quarter turns, so that faces often coincide, touch or meet in one corner. A design may be
-// refused, but a table that is given must be right.
-TEST(Boundary, ATableOfARandomDesignIsRight) {
-  std::mt19937_64 rng(0x5eed'fa22);
+// quarter turns, so that faces often coincide, touch or meet in one corner.
+NodeId random_design(std::mt19937_64& rng, Graph& g) {
   const auto upto = [&rng](int n) { return static_cast<int>(rng() % static_cast<unsigned>(n)); };
   const auto half = [&](int lo, int hi) { return 0.5 * (lo + upto(hi - lo + 1)); };
+  NodeId shape;
+  const int pieces = 2 + upto(5);
+  for (int i = 0; i < pieces; ++i) {
+    NodeId piece;
+    switch (i == 0 ? upto(2) : upto(9)) {
+      case 0:
+      case 2:
+      case 3:
+        piece = g.add(Kind::Box, {}, {half(8, 40), half(8, 40), half(8, 40)});
+        break;
+      case 1:
+      case 4:
+      case 5:
+        piece = g.add(Kind::Cylinder, {}, {half(4, 30), half(8, 50)});
+        break;
+      case 6:
+        piece = g.add(Kind::Cone, {}, {half(0, 16), half(17, 30), half(8, 30)});
+        break;
+      case 7:
+        piece = g.add(Kind::Sphere, {}, {half(6, 30)});
+        break;
+      default:
+        piece = upto(2) == 0 ? g.add(Kind::Torus, {}, {half(20, 40), half(4, 14)})
+                             : g.add(Kind::Capsule, {}, {half(4, 16), half(8, 30)});
+        break;
+    }
+    if (i > 0) {
+      const double x = half(-16, 16);
+      const double y = upto(3) == 0 ? 0.0 : half(-16, 16);
+      const double z = half(-16, 16);
+      const int turn = upto(8);
+      const double a = turn == 7 ? 0.1 * upto(30) : 0.0;
+      const double c = std::cos(a);
+      const double s = std::sin(a);
+      if (turn < 4) {
+        piece = g.add(Kind::Transform, {piece}, {x, y, z});
+      } else if (turn == 4) {
+        piece =
+            g.add(Kind::Transform, {piece}, {x, y, z, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0});
+      } else if (turn == 5) {
+        piece =
+            g.add(Kind::Transform, {piece}, {x, y, z, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0});
+      } else {
+        piece = g.add(Kind::Transform, {piece}, {x, y, z, c, 0.0, -s, 0.0, 1.0, 0.0, s, 0.0, c});
+      }
+    }
+    const int how = upto(5);
+    shape = i == 0
+                ? piece
+                : g.add(how < 2 ? Kind::Union : (how < 4 ? Kind::Difference : Kind::Intersection),
+                        {shape, piece}, {});
+  }
+  return shape;
+}
+
+// A design may be refused, but a table that is given must be right.
+TEST(Boundary, ATableOfARandomDesignIsRight) {
+  std::mt19937_64 rng(0x5eed'fa22);
   std::map<std::string, std::pair<int, std::string>> refused;
+  std::mt19937_64 rest(0x5eed'0013);
+  std::size_t without = 0;
+  std::size_t open = 0;  // near a face that is not evaluated
+  std::size_t without_exact = 0;
   int given = 0;
   std::size_t quick_exact = 0;
   std::size_t quick_wrong = 0;
@@ -517,58 +670,7 @@ TEST(Boundary, ATableOfARandomDesignIsRight) {
   const int designs = fg::test::full_tier() ? 3000 : 150;
   for (int n = 0; n < designs; ++n) {
     Graph g;
-    NodeId shape;
-    const int pieces = 2 + upto(5);
-    for (int i = 0; i < pieces; ++i) {
-      NodeId piece;
-      switch (i == 0 ? upto(2) : upto(9)) {
-        case 0:
-        case 2:
-        case 3:
-          piece = g.add(Kind::Box, {}, {half(8, 40), half(8, 40), half(8, 40)});
-          break;
-        case 1:
-        case 4:
-        case 5:
-          piece = g.add(Kind::Cylinder, {}, {half(4, 30), half(8, 50)});
-          break;
-        case 6:
-          piece = g.add(Kind::Cone, {}, {half(0, 16), half(17, 30), half(8, 30)});
-          break;
-        case 7:
-          piece = g.add(Kind::Sphere, {}, {half(6, 30)});
-          break;
-        default:
-          piece = upto(2) == 0 ? g.add(Kind::Torus, {}, {half(20, 40), half(4, 14)})
-                               : g.add(Kind::Capsule, {}, {half(4, 16), half(8, 30)});
-          break;
-      }
-      if (i > 0) {
-        const double x = half(-16, 16);
-        const double y = upto(3) == 0 ? 0.0 : half(-16, 16);
-        const double z = half(-16, 16);
-        const int turn = upto(8);
-        const double a = turn == 7 ? 0.1 * upto(30) : 0.0;
-        const double c = std::cos(a);
-        const double s = std::sin(a);
-        if (turn < 4) {
-          piece = g.add(Kind::Transform, {piece}, {x, y, z});
-        } else if (turn == 4) {
-          piece = g.add(Kind::Transform, {piece},
-                        {x, y, z, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0});
-        } else if (turn == 5) {
-          piece = g.add(Kind::Transform, {piece},
-                        {x, y, z, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0});
-        } else {
-          piece = g.add(Kind::Transform, {piece}, {x, y, z, c, 0.0, -s, 0.0, 1.0, 0.0, s, 0.0, c});
-        }
-      }
-      const int how = upto(5);
-      shape = i == 0
-                  ? piece
-                  : g.add(how < 2 ? Kind::Union : (how < 4 ? Kind::Difference : Kind::Intersection),
-                          {shape, piece}, {});
-    }
+    const NodeId shape = random_design(rng, g);
     const auto formula = fg::compile::compile(g, shape).program;
     ASSERT_NE(formula, nullptr) << n;
     const fg::boundary::Table t = fg::boundary::build(*formula);
@@ -576,13 +678,33 @@ TEST(Boundary, ATableOfARandomDesignIsRight) {
       auto& [times, example] = refused[t.why.substr(0, t.why.find(" near "))];
       if (++times <= 4)
         example += " [" + std::to_string(n) + "] " + t.why.substr(t.why.find(" near ") + 1);
+      if (t.why.starts_with("nothing")) continue;
+      // Then the formula has to do. This is how often its distance is exact.
+      const fg::Box3 box = formula->bounds;
+      const auto between = [&rest](double lo, double hi) {
+        return lo - 5.0 + (hi - lo + 10.0) * (static_cast<double>(rest() >> 11) * 0x1.0p-53);
+      };
+      for (int i = 0; i < 400; ++i, ++without) {
+        const Vec3 p{between(box.lo.x, box.hi.x), between(box.lo.y, box.hi.y),
+                     between(box.lo.z, box.hi.z)};
+        without_exact += fg::eval::evaluate(*formula, p).sample.status == Status::Certified ? 1 : 0;
+      }
       continue;
     }
     ++given;
+    const bool partial = t.solid->info().exact != t.solid->info().faces;
+    if (partial) {
+      std::cout << "[ measured ] design " << n << ": " << t.solid->info().exact << " of "
+                << t.solid->info().faces << " faces are exact\n";
+    }
     Quick quick(*formula);
     for (const Vec3& p : points_around(t, t.model->splines.empty() ? 400 : 60)) {
       const fg::eval::Detail f = fg::eval::evaluate(*formula, p);
       const fg::eval::Sample s = fg::eval::evaluate(*t.program, p).sample;
+      if (partial && s.status != Status::Certified) {
+        ++open;
+        continue;
+      }
       quick.ask("design " + std::to_string(n), p, s);
       const double allowed = s.error_bound + f.field.rad() + 1e-9;
       const bool right =
@@ -606,9 +728,65 @@ TEST(Boundary, ATableOfARandomDesignIsRight) {
             << " points, " << quick_wrong << " wrong\n";
   EXPECT_GE(given, designs * 8 / 10);
   std::cout << "[ measured ] random designs: " << given << " of " << designs << " got a table, "
-            << wrong << " wrong answers at " << asked << " points\n";
+            << wrong << " wrong answers at " << asked << " points, " << open
+            << " left open near faces that are not evaluated\n";
+  std::cout << "[ measured ] without a table the formula is exact at " << without_exact << " of "
+            << without << " points\n";
   for (const auto& [why, seen] : refused) {
     std::cout << "[ measured ]   refused " << seen.first << ": " << why << seen.second << "\n";
+  }
+}
+
+// Number 332 of them has a face that cannot be evaluated. The table is kept, and near that face the
+// engine says no less than the formula does. The picture has no hole there.
+TEST(Boundary, AFaceThatCannotBeEvaluatedLeavesTheRest) {
+  std::mt19937_64 rng(0x5eed'fa22);
+  fg::graph::Shape shape;
+  for (int n = 0; n <= 332; ++n) {
+    shape = {};
+    shape.root = random_design(rng, shape.graph);
+  }
+  const auto formula = fg::compile::compile(shape.graph, shape.root).program;
+  ASSERT_NE(formula, nullptr);
+  const fg::boundary::Table t = fg::boundary::build(*formula);
+  ASSERT_NE(t.program, nullptr) << t.why;
+  EXPECT_LT(t.solid->info().exact, t.solid->info().faces);
+
+  const std::vector<Vec3> points = points_around(t, 1000);
+  for (const bool gpu : {false, true}) {
+    fg::api::EngineConfig config;
+    config.threads = 2;
+    config.gpu = gpu;
+    const auto engine = fg::api::Engine::create(config);
+    const auto load =
+        engine->load(std::make_unique<fg::io::MemorySource>("random", fg::graph::to_json(shape)));
+    ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded) << load->failure();
+    fg::eval::EvalOptions options;
+    options.within_mm = gpu ? 1e-3 : 0.0;
+    const auto job = engine->evaluate(load->scene(), points, options);
+    ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+    std::size_t sure = 0;
+    std::size_t by_formula = 0;
+    std::size_t wrong = 0;
+    for (std::size_t i = 0; i < points.size(); ++i) {
+      const fg::eval::Sample f = fg::eval::evaluate(*formula, points[i]).sample;
+      const fg::eval::Sample& s = job->samples()[i];
+      const bool exact = s.status == Status::Certified;
+      sure += exact ? 1 : 0;
+      by_formula += f.status == Status::Certified ? 1 : 0;
+      const double allowed = s.error_bound + f.error_bound + 1e-9;
+      wrong += f.status == Status::Certified
+                   ? (!exact || std::fabs(s.value - f.value) > allowed ? 1 : 0)
+                   : (!exact && s.value != f.value ? 1 : 0);
+    }
+    EXPECT_EQ(wrong, 0U);
+    EXPECT_GT(sure, by_formula);
+    std::cout << "[ measured ] one face is not evaluated" << (gpu ? ", GPU: " : ": ") << sure
+              << " of " << points.size() << " points exact, " << by_formula << " by the formula\n";
+    const auto drawn = engine->surface(load->scene(), {});
+    ASSERT_EQ(drawn->wait(), fg::api::JobState::Succeeded);
+    EXPECT_FALSE(drawn->surface().triangles.empty());
+    EXPECT_EQ(drawn->surface().open, 0U);
   }
 }
 

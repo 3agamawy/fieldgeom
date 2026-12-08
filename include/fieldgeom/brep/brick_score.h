@@ -15,6 +15,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <functional>
 #include <span>
 #include <string>
 #include <vector>
@@ -47,6 +48,39 @@ struct Pose {
 };
 
 inline constexpr std::uint32_t kNoPose = 0xFFFFFFFFU;
+
+// Poses to score. `versions`: all of them once for each of so many designs, without a copy of them.
+// Pose i is then at[i % count] with i / count more as its design, and that many times `runs` more
+// as its run.
+struct Poses {
+  const Pose* at = nullptr;
+  std::size_t count = 0;
+  std::uint32_t versions = 1;
+  std::uint32_t runs = 0;  // of one version
+  // check_poses() has passed these poses once. It need not look at each of them again.
+  bool looked_over = false;
+
+  Poses() = default;
+  Poses(std::span<const Pose> all) : at(all.data()), count(all.size()) {}
+  Poses(const std::vector<Pose>& all) : at(all.data()), count(all.size()) {}
+  Poses(std::span<const Pose> all, std::uint32_t designs, std::uint32_t runs_each)
+      : at(all.data()), count(all.size()), versions(designs), runs(runs_each) {}
+  FG_HD_MEMBER std::size_t size() const { return count * versions; }
+  FG_HD_MEMBER Pose operator[](std::size_t i) const {
+    if (versions == 1) {
+      return at[i];
+    }
+    const auto all = static_cast<std::uint32_t>(count);
+    const std::uint32_t version = static_cast<std::uint32_t>(i) / all;
+    Pose p = at[static_cast<std::uint32_t>(i) % all];
+    p.run += version * runs;
+    p.design += version;
+    return p;
+  }
+};
+
+// Called now and then with the share that is done. False: stop, the scores are not wanted any more.
+using Go = std::function<bool(double)>;
 
 // The clearance of a ball is the distance of its centre less its radius: negative when it cuts in.
 // The true least clearance is between at_least and clearance + bound. The gaps of the file come on
@@ -333,16 +367,16 @@ FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bo
 // the list `open`. Every pose must be finite and name a run (check_poses).
 // The same poses may name designs (Pose::design) when there are any.
 void score(std::span<const brick::Placed> solids, std::span<const brick::Ball> body,
-           std::span<const brick::Pose> poses, float tolerance, std::span<brick::Score> runs,
+           const brick::Poses& poses, float tolerance, std::span<brick::Score> runs,
            std::vector<brick::Open>& open, unsigned threads,
-           std::span<const prim::formula::View> designs = {});
-void score(const Bricks& bricks, std::span<const brick::Ball> body,
-           std::span<const brick::Pose> poses, float tolerance, std::span<brick::Score> runs,
-           std::vector<brick::Open>& open, unsigned threads);
+           std::span<const prim::formula::View> designs = {}, const brick::Go& go = {});
+void score(const Bricks& bricks, std::span<const brick::Ball> body, const brick::Poses& poses,
+           float tolerance, std::span<brick::Score> runs, std::vector<brick::Open>& open,
+           unsigned threads);
 
 // Empty when the poses and the body can be scored. Else it says what is wrong.
 // `designs`: how many there are.
-std::string check_poses(std::span<const brick::Ball> body, std::span<const brick::Pose> poses,
+std::string check_poses(std::span<const brick::Ball> body, const brick::Poses& poses,
                         std::size_t runs, std::size_t designs = 0);
 
 // A solid in its place, for the reference: `at` is its own frame in the world.
@@ -354,12 +388,10 @@ struct Stand {
 // Asks the reference about the open poses that can change a score, and puts the answers in.
 // Returns how many it asked.
 std::size_t settle(std::span<const Stand> solids, std::span<const brick::Ball> body,
-                   std::span<const brick::Pose> poses, float tolerance,
-                   std::span<brick::Score> runs, std::span<const brick::Open> open,
-                   unsigned threads);
-std::size_t settle(const FaceSet& set, std::span<const brick::Ball> body,
-                   std::span<const brick::Pose> poses, float tolerance,
-                   std::span<brick::Score> runs, std::span<const brick::Open> open,
+                   const brick::Poses& poses, float tolerance, std::span<brick::Score> runs,
+                   std::span<const brick::Open> open, unsigned threads);
+std::size_t settle(const FaceSet& set, std::span<const brick::Ball> body, const brick::Poses& poses,
+                   float tolerance, std::span<brick::Score> runs, std::span<const brick::Open> open,
                    unsigned threads);
 
 }  // namespace fg::brep

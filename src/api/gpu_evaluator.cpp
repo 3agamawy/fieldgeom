@@ -14,6 +14,7 @@
 #include "fieldgeom/brep/bricks.h"
 #include "fieldgeom/brep/face_set.h"
 #include "fieldgeom/gpu/brick_engine.h"
+#include "simulator.h"
 
 namespace fg::api {
 namespace {
@@ -25,21 +26,6 @@ constexpr std::size_t kMostPlaces = 4096;
 // Bricks for all the solids together. A cell with its list takes about 600 bytes, so this is a
 // third of a gigabyte. Past it the bricks are coarser, and more points go to the reference.
 constexpr std::size_t kMostCells = 500'000;
-
-// The leaf's own frame in the world. False: it is scaled.
-bool frame_of(const compile::Placement& place, Frame3& out) {
-  out = {};
-  if (place.identity) return true;
-  if (std::fabs(place.stretch.mid() - 1.0) > 1e-9) return false;
-  const IAffine& a = place.to_local;
-  const auto row = [&a](int i) { return Vec3{a.m[i][0].mid(), a.m[i][1].mid(), a.m[i][2].mid()}; };
-  out.x = row(0);
-  out.y = row(1);
-  out.z = row(2);
-  const Vec3 c{a.c.x.mid(), a.c.y.mid(), a.c.z.mid()};
-  out.origin = -(c.x * out.x + c.y * out.y + c.z * out.z);
-  return true;
-}
 
 }  // namespace
 

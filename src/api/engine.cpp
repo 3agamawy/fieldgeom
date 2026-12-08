@@ -13,6 +13,7 @@
 #include "fieldgeom/graph/shape.h"
 #include "fieldgeom/step/reader.h"
 #include "gpu_evaluator.h"
+#include "simulator.h"
 
 namespace fg::api {
 
@@ -77,10 +78,12 @@ class DesignEvaluator final : public eval::Evaluator {
     if (open.empty() || !known()) return;
     std::vector<eval::Sample> answers(open.size());
     faces_->eval(at, options, answers);
-    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = answers[k];
+    for (std::size_t k = 0; k < open.size(); ++k) {
+      if (answers[k].status == eval::Status::Certified) out[open[k]] = answers[k];
+    }
   }
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
-    (boxes_ && known() ? faces_ : formula_)->range(boxes, out);
+    (boxes_ && design_->whole() && known() ? faces_ : formula_)->range(boxes, out);
   }
 
  private:
@@ -135,7 +138,9 @@ struct Chosen {
 }  // namespace
 
 Engine::Engine(const EngineConfig& config)
-    : config_(config), keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr) {}
+    : config_(config),
+      keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr),
+      simulator_(std::make_shared<Simulator>(config.gpu)) {}
 
 // What every job has: its progress, its cancel flag, its failure and its thread.
 struct Job::Core : JobContext {
@@ -314,7 +319,7 @@ struct SurfaceJob::Impl final : Job::Core {
     if (scene->faces == nullptr || simple(*scene->program)) {
       draw(Way::Formula, *scene->program);
       const bool good = surface.suspect == 0 && surface.open == 0 && !surface.triangles.empty();
-      if (cancelled() || good || scene->exact() == nullptr) return end();
+      if (cancelled() || good || scene->field() == scene->program) return end();
     }
     draw(Way::Faces, *scene->field());
     return end();
@@ -347,6 +352,29 @@ const mesh::Surface& SurfaceJob::surface() const {
   return static_cast<const Impl&>(*core_).surface;
 }
 const GpuUse& SurfaceJob::gpu() const { return static_cast<const Impl&>(*core_).use; }
+
+// ----------------------------------------------------------------------------- simulate
+struct SimulateJob::Impl final : Job::Core {
+  Simulation simulation;
+  SimulationResult result;
+  unsigned threads = 1;
+  std::shared_ptr<Simulator> simulator;
+
+  JobState run() {
+    SimulationResult out;
+    if (!simulator->run(simulation, threads, *this, out, failure)) {
+      return failure.empty() ? JobState::Cancelled : JobState::Failed;
+    }
+    result = std::move(out);
+    return JobState::Succeeded;
+  }
+};
+
+SimulateJob::SimulateJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
+
+const SimulationResult& SimulateJob::result() const {
+  return static_cast<const Impl&>(*core_).result;
+}
 
 // ---------------------------------------------------------------------------- importers
 void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
@@ -412,7 +440,7 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
   LoadJob::Impl* job = impl.get();
   job->source = std::move(source);
   const ImporterRegistry* importers = &importers_;
-  job->start("load", [job, importers, options] {
+  job->start("load", [job, importers, options, threads = std::max(1U, config_.threads)] {
     // A shape file is the engine's own format, not an import: it is read here.
     if (io::ByteSource* from = job->source.get(); from != nullptr) {
       char head[64] = {};
@@ -420,7 +448,7 @@ std::unique_ptr<LoadJob> Engine::load(std::unique_ptr<io::ByteSource> source,
       if (graph::looks_like_shape(std::string_view(head, n))) {
         std::string text(static_cast<std::size_t>(from->size()), '\0');
         text.resize(from->read_at(0, text));
-        std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job);
+        std::shared_ptr<const Scene> scene = shape_scene(text, from->name(), *job, threads);
         if (scene == nullptr || job->cancelled()) return JobState::Cancelled;
         job->scene = std::move(scene);
         return JobState::Succeeded;
@@ -475,6 +503,16 @@ std::unique_ptr<SurfaceJob> Engine::surface(std::shared_ptr<const Scene> scene,
   job->keeper = keeper_;
   job->start("surface", [job] { return job->run(); });
   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
+}
+
+std::unique_ptr<SimulateJob> Engine::simulate(Simulation simulation) {
+  auto impl = std::make_unique<SimulateJob::Impl>();
+  SimulateJob::Impl* job = impl.get();
+  job->simulation = std::move(simulation);
+  job->threads = std::max(1U, config_.threads);
+  job->simulator = simulator_;
+  job->start("simulation", [job] { return job->run(); });
+  return std::unique_ptr<SimulateJob>(new SimulateJob(std::move(impl)));
 }
 
 }  // namespace fg::api

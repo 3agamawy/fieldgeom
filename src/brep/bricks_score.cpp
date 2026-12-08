@@ -12,6 +12,7 @@ using brick::Ball;
 using brick::kFar;
 using brick::Open;
 using brick::Pose;
+using brick::Poses;
 using brick::Score;
 
 namespace {
@@ -83,7 +84,7 @@ Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose&
 
 }  // namespace
 
-std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses, std::size_t runs,
+std::string check_poses(std::span<const Ball> body, const Poses& poses, std::size_t runs,
                         std::size_t designs) {
   if (body.empty()) {
     return "the body has no balls";
@@ -97,31 +98,36 @@ std::string check_poses(std::span<const Ball> body, std::span<const Pose> poses,
       return "ball " + std::to_string(i) + " is not a ball";
     }
   }
-  for (std::size_t i = 0; i < poses.size(); ++i) {
-    const Pose& p = poses[i];
+  // One version stands for all: the others have the same places.
+  if (poses.versions != 1 &&
+      (poses.runs == 0 || runs != std::size_t{poses.versions} * poses.runs)) {
+    return "the runs are not those of the versions";
+  }
+  const std::size_t own = poses.versions == 1 ? runs : poses.runs;
+  for (std::size_t i = 0; i < poses.count && !poses.looked_over; ++i) {
+    const Pose& p = poses.at[i];
     const float length = p.turn[0] * p.turn[0] + p.turn[1] * p.turn[1] + p.turn[2] * p.turn[2] +
                          p.turn[3] * p.turn[3];
-    if (p.run >= runs || !std::isfinite(p.x + p.y + p.z) || !(length > 1e-6F && length < 1e6F)) {
+    if (p.run >= own || !std::isfinite(p.x + p.y + p.z) || !(length > 1e-6F && length < 1e6F)) {
       return "pose " + std::to_string(i) +
-             (p.run >= runs ? " names a run that is not there" : " is not a place and a turn");
+             (p.run >= own ? " names a run that is not there" : " is not a place and a turn");
     }
-    if (designs != 0 && p.design >= designs) {
+    if (designs != 0 && std::size_t{p.design} + (poses.versions - 1) >= designs) {
       return "pose " + std::to_string(i) + " names a design that is not there";
     }
   }
   return {};
 }
 
-void score(const Bricks& bricks, std::span<const Ball> body, std::span<const Pose> poses,
-           float tolerance, std::span<Score> runs, std::vector<Open>& open, unsigned threads) {
+void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses, float tolerance,
+           std::span<Score> runs, std::vector<Open>& open, unsigned threads) {
   const brick::Placed alone = brick::placed(bricks.view());
   score(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
 }
 
-void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
-           std::span<const Pose> poses, float tolerance, std::span<Score> runs,
-           std::vector<Open>& open, unsigned threads,
-           std::span<const prim::formula::View> designs) {
+void score(std::span<const brick::Placed> solids, std::span<const Ball> body, const Poses& poses,
+           float tolerance, std::span<Score> runs, std::vector<Open>& open, unsigned threads,
+           std::span<const prim::formula::View> designs, const brick::Go& go) {
   const auto count = static_cast<std::uint32_t>(solids.size());
   const auto balls = static_cast<std::uint32_t>(body.size());
   const float reach = brick::reach_of(body);
@@ -131,22 +137,30 @@ void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
   };
   std::vector<Part> parts(std::max(1U, threads));
   std::atomic<std::size_t> next{0};
+  std::atomic<bool> stopped{false};
   on_threads(static_cast<unsigned>(parts.size()), [&](unsigned number) {
     constexpr std::size_t kShare = 256;
     Part& part = parts[number];
     part.runs.resize(runs.size());
     for (std::size_t at = next.fetch_add(kShare); at < poses.size(); at = next.fetch_add(kShare)) {
+      if (number == 0 && go && !go(static_cast<double>(at) / static_cast<double>(poses.size()))) {
+        stopped = true;
+      }
+      if (stopped) {
+        break;
+      }
       for (std::size_t i = at; i < std::min(poses.size(), at + kShare); ++i) {
+        const Pose pose = poses[i];
         const auto index = static_cast<std::uint32_t>(i);
         const brick::PoseScore o =
             full_score(solids.data(), count, designs.empty() ? nullptr : designs.data(),
-                       body.data(), balls, reach, poses[i]);
+                       body.data(), balls, reach, pose);
         const bool listed = is_open(o);
         const Score s = add_pose(o, index, tolerance, listed);
         if (listed) {
           part.open.push_back({index, o.open, s.gouging, s.unsure});
         }
-        merge(part.runs[poses[i].run], s);
+        merge(part.runs[pose.run], s);
       }
     }
   });
@@ -158,16 +172,16 @@ void score(std::span<const brick::Placed> solids, std::span<const Ball> body,
   }
 }
 
-std::size_t settle(const FaceSet& set, std::span<const Ball> body, std::span<const Pose> poses,
+std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& poses,
                    float tolerance, std::span<Score> runs, std::span<const Open> open,
                    unsigned threads) {
   const Stand alone{&set, Frame3{}};
   return settle(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
 }
 
-std::size_t settle(std::span<const Stand> solids, std::span<const Ball> body,
-                   std::span<const Pose> poses, float tolerance, std::span<Score> runs,
-                   std::span<const Open> open, unsigned threads) {
+std::size_t settle(std::span<const Stand> solids, std::span<const Ball> body, const Poses& poses,
+                   float tolerance, std::span<Score> runs, std::span<const Open> open,
+                   unsigned threads) {
   std::vector<Open> ask_for;
   for (const Open& o : open) {
     if (o.floor < std::max(runs[poses[o.pose].run].clearance, -tolerance)) {

@@ -59,9 +59,8 @@ class BrickEngine {
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
   // As brep::score, for the poses that `take` hands out. Only the scores come back.
-  virtual bool score(std::span<const brep::brick::Ball> body,
-                     std::span<const brep::brick::Pose> poses, float tolerance,
-                     const TakePoses& take, std::span<brep::brick::Score> runs,
+  virtual bool score(std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
+                     float tolerance, const TakePoses& take, std::span<brep::brick::Score> runs,
                      std::vector<brep::brick::Open>& open, std::string& why) = 0;
   // Copies poses to the card, where they stay: while score() is given the same span it does not
   // copy them again. Poses that were changed have to be kept again.
@@ -89,11 +88,11 @@ struct ScoreReport {
 // Scores all poses on all engines at once: one for each card, each with the bricks of the same
 // solid or solids. A card that is done takes the next poses, so a faster one does more. The scores
 // do not depend on how many there are. `solids` are the solids themselves, for what is left over.
-// Every engine must hold the same designs, or none.
+// Every engine must hold the same designs, or none. False with an empty `why`: `go` stopped it.
 bool score(std::span<BrickEngine* const> engines, std::span<const brep::Stand> solids,
-           std::span<const brep::brick::Ball> body, std::span<const brep::brick::Pose> poses,
+           std::span<const brep::brick::Ball> body, const brep::brick::Poses& poses,
            float tolerance, std::vector<brep::brick::Score>& runs, unsigned threads,
-           ScoreReport& report, std::string& why);
+           ScoreReport& report, std::string& why, const brep::brick::Go& go = {});
 
 // Memory the card reads and writes without a copy in between. Null when there is none.
 void* pinned(std::size_t bytes);

@@ -13,19 +13,78 @@
 
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <chrono>
 #include <cmath>
 #include <map>
+#include <mutex>
 #include <numeric>
 #include <random>
+#include <thread>
 #include <tuple>
+#include <unordered_map>
 #include <utility>
 
 #include "curves.h"
 #include "fieldgeom/brep/check.h"
 
 namespace fg::boundary {
+
+// The answers of functions that depend on nothing but the numbers in the key. One that the last
+// call did not need is forgotten.
+struct Memory::Impl {
+  template <class T>
+  struct Kept {
+    std::unordered_map<std::string, T> now;
+    std::unordered_map<std::string, T> before;
+
+    void next() {
+      before = std::move(now);
+      now.clear();
+    }
+    // Null: not known.
+    T* find(const std::string& key) {
+      const auto here = now.find(key);
+      if (here != now.end()) return &here->second;
+      const auto old = before.find(key);
+      if (old == before.end()) return nullptr;
+      T* const out = &(now[key] = std::move(old->second));
+      before.erase(old);
+      return out;
+    }
+  };
+  std::mutex mutex;
+  Kept<std::vector<Curve>> meets;                                  // by two surfaces and a box
+  Kept<std::unordered_map<std::string, std::vector<Split>>> cuts;  // by a curve, then a surface
+};
+Memory::Memory() : impl_(std::make_unique<Impl>()) {}
+Memory::~Memory() = default;
+
 namespace {
+
+void add(std::string& key, double v) { key.append(reinterpret_cast<const char*>(&v), sizeof v); }
+void add(std::string& key, const Vec3& v) {
+  add(key, v.x);
+  add(key, v.y);
+  add(key, v.z);
+}
+void add(std::string& key, const Frame3& f) {
+  for (const Vec3& v : {f.origin, f.x, f.y, f.z}) add(key, v);
+}
+void add(std::string& key, const Carrier& c) {
+  add(key, static_cast<double>(c.kind));
+  add(key, c.f);
+  for (const double v : {c.r, c.big, c.k}) add(key, v);
+}
+std::string key_of(const Curve& k) {
+  std::string key;
+  key.reserve(160 + 24 * k.bezier.size());
+  add(key, static_cast<double>(k.kind));
+  add(key, k.f);
+  for (const double v : {k.a, k.b, k.lo, k.hi, k.closed ? 1.0 : 0.0}) add(key, v);
+  for (const Vec3& p : k.bezier) add(key, p);
+  return key;
+}
 
 using brep::CurveKind;
 using brep::SurfaceKind;
@@ -84,7 +143,8 @@ struct Half {
 
 class Builder {
  public:
-  explicit Builder(const compile::Program& design) : design_(design) {}
+  Builder(const compile::Program& design, unsigned threads, Memory::Impl* memory)
+      : design_(design), threads_(std::max(1U, threads)), memory_(memory) {}
 
   void run(Table& out) {
     if (design_.tape.empty()) throw Refused{"the design is empty"};
@@ -214,26 +274,27 @@ class Builder {
   }
 
   // What the formula says: is p material?
-  bool inside(const Vec3& p) {
-    truth_.resize(design_.tape.size());
+  bool inside(const Vec3& p) { return inside(p, truth_); }
+  bool inside(const Vec3& p, std::vector<char>& truth) const {
+    truth.resize(design_.tape.size());
     for (std::size_t i = 0; i < design_.tape.size(); ++i) {
       const compile::Instr& in = design_.tape[i];
       switch (in.op) {
         case Op::Leaf:
-          truth_[i] = in_piece(pieces_[in.a], p) ? 1 : 0;
+          truth[i] = in_piece(pieces_[in.a], p) ? 1 : 0;
           break;
         case Op::Min:
-          truth_[i] = truth_[in.a] | truth_[in.b];
+          truth[i] = truth[in.a] | truth[in.b];
           break;
         case Op::Max:
-          truth_[i] = truth_[in.a] & truth_[in.b];
+          truth[i] = truth[in.a] & truth[in.b];
           break;
         default:
-          truth_[i] = 1 - truth_[in.a];
+          truth[i] = 1 - truth[in.a];
           break;
       }
     }
-    return truth_.back() != 0;
+    return truth.back() != 0;
   }
 
   // ------------------------------------------------------------------------ 2. the curves
@@ -276,10 +337,28 @@ class Builder {
         }
         if (!any) continue;
         found.clear();
-        meet(carriers_[a], carriers_[b], where, found);
+        meeting(carriers_[a], carriers_[b], where, found);
         for (Curve& k : found) keep(std::move(k), a, b, known);
       }
     }
+  }
+
+  void meeting(const Carrier& a, const Carrier& b, const Box3& where, std::vector<Curve>& found) {
+    if (memory_ == nullptr) {
+      meet(a, b, where, found);
+      return;
+    }
+    std::string key;
+    add(key, a);
+    add(key, b);
+    add(key, where.lo);
+    add(key, where.hi);
+    if (const std::vector<Curve>* const known = memory_->meets.find(key)) {
+      found = *known;
+      return;
+    }
+    meet(a, b, where, found);
+    memory_->meets.now.emplace(std::move(key), found);
   }
 
   void keep(Curve k, std::uint32_t a, std::uint32_t b,
@@ -329,6 +408,12 @@ class Builder {
       if (k.kind != CurveKind::Line) box = grown(box, 0.5 * step * k.speed());
       splits.clear();
       places.clear();
+      std::unordered_map<std::string, std::vector<Split>>* known = nullptr;
+      if (memory_ != nullptr) {
+        const std::string key = key_of(k);
+        known = memory_->cuts.find(key);
+        if (known == nullptr) known = &memory_->cuts.now[key];
+      }
       for (std::uint32_t c = 0; c < carriers_.size(); ++c) {
         if (std::binary_search(k.on.begin(), k.on.end(), c)) continue;
         Box3 unused;
@@ -337,7 +422,15 @@ class Builder {
         });
         if (!near) continue;
         const std::size_t before = splits.size();
-        crossings(k, k.lo, k.hi, carriers_[c], splits);
+        if (known == nullptr) {
+          crossings(k, k.lo, k.hi, carriers_[c], splits);
+        } else {
+          std::string key;
+          add(key, carriers_[c]);
+          const auto [at, fresh] = known->try_emplace(std::move(key));
+          if (fresh) crossings(k, k.lo, k.hi, carriers_[c], at->second);
+          splits.insert(splits.end(), at->second.begin(), at->second.end());
+        }
         for (std::size_t i = before; i < splits.size(); ++i) {
           // Seen from a fitted curve, or along a shallow crossing, a corner is a little off. The
           // three surfaces themselves have it exactly, and every curve that ends there agrees.
@@ -808,7 +901,9 @@ class Builder {
       throw Refused{"the edges miss the faces by " + std::to_string(gaps)};
     out.solid = brep::FaceSet::build(*model, 0, gaps, said);
     const brep::FaceSetInfo& info = out.solid->info();
-    if (!info.closed || info.exact != info.faces || info.inside_out) {
+    // A few faces that cannot be evaluated leave only their own surroundings without an answer.
+    if (!info.closed || info.unbounded != 0 || 4 * info.bound_only > info.faces ||
+        info.inside_out) {
       throw Refused{"the solid cannot be evaluated"};
     }
     hold_against_the_formula(*out.solid);
@@ -833,12 +928,7 @@ class Builder {
   void hold_against_the_formula(const brep::FaceSet& solid) {
     std::mt19937_64 rng(0x5eed'7ab1e);
     const auto share = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
-    const auto ask = [&](const Vec3& p) {
-      const Interval d = solid.eval(p).value;
-      if (d.lo() > 0.0 ? inside(p) : (d.hi() < 0.0 && !inside(p))) {
-        throw Refused{"the faces and the formula disagree at " + place(p)};
-      }
-    };
+    std::vector<Vec3> points;
     for (const Piece& piece : pieces_) {
       Box3 box;
       if (!overlap(piece.box, grown(design_.bounds, 1.0), box)) continue;
@@ -853,15 +943,46 @@ class Builder {
             if (!on_face(group, s, p)) continue;
             ++looked;
             const double h = 1e-3 * std::min(roundness(c, p), 1.0);
-            ask(p + h * normal(c, p));
-            ask(p - h * normal(c, p));
+            points.push_back(p + h * normal(c, p));
+            points.push_back(p - h * normal(c, p));
           }
         }
       }
     }
+    // The first point that is wrong is the one to name, however many threads look.
+    std::atomic<std::size_t> next{0};
+    std::atomic<std::size_t> wrong{points.size()};
+    const auto work = [&] {
+      constexpr std::size_t kSome = 64;
+      std::vector<char> truth;
+      for (std::size_t from = next.fetch_add(kSome); from < wrong; from = next.fetch_add(kSome)) {
+        for (std::size_t i = from; i < std::min(from + kSome, points.size()); ++i) {
+          const brep::FaceSetSample said = solid.eval(points[i]);
+          if (!said.lower_ok || !said.upper_ok) continue;
+          const Interval d = said.value;
+          if (d.lo() > 0.0 ? !inside(points[i], truth)
+                           : (d.hi() >= 0.0 || inside(points[i], truth))) {
+            continue;
+          }
+          std::size_t first = wrong;
+          while (i < first && !wrong.compare_exchange_weak(first, i)) {
+          }
+          break;
+        }
+      }
+    };
+    std::vector<std::thread> pool;
+    for (unsigned t = 1; t < threads_; ++t) pool.emplace_back(work);
+    work();
+    for (std::thread& t : pool) t.join();
+    if (wrong < points.size()) {
+      throw Refused{"the faces and the formula disagree at " + place(points[wrong])};
+    }
   }
 
   const compile::Program& design_;
+  unsigned threads_;
+  Memory::Impl* memory_;  // may be null
   std::vector<Carrier> carriers_;
   std::vector<Piece> pieces_;                      // one for each leaf of the design
   std::vector<std::vector<std::uint32_t>> users_;  // the pieces that each surface belongs to
@@ -875,11 +996,18 @@ class Builder {
 
 }  // namespace
 
-Table build(const compile::Program& design) {
+Table build(const compile::Program& design, unsigned threads, Memory* memory) {
   const auto start = std::chrono::steady_clock::now();
+  Memory::Impl* const kept = memory != nullptr ? &memory->impl() : nullptr;
+  std::unique_lock<std::mutex> turn;
+  if (kept != nullptr) {
+    turn = std::unique_lock<std::mutex>(kept->mutex);
+    kept->meets.next();
+    kept->cuts.next();
+  }
   Table out;
   try {
-    Builder(design).run(out);
+    Builder(design, threads, kept).run(out);
   } catch (const Refused& r) {
     out = Table{};
     out.why = r.why;

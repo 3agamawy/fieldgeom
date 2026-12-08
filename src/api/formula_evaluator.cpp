@@ -133,7 +133,9 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
     if (exact_ == nullptr) exact_ = eval::make_reference_evaluator(scene_->exact(), threads_);
     said.resize(open.size());
     exact_->eval(ask, options, said);
-    for (std::size_t k = 0; k < open.size(); ++k) out[open[k]] = said[k];
+    for (std::size_t k = 0; k < open.size(); ++k) {
+      if (said[k].status == eval::Status::Certified) out[open[k]] = said[k];
+    }
   }
   use_.asking += since(start);
 }

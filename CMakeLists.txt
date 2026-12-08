@@ -64,9 +64,11 @@ add_library(
   src/api/formula_evaluator.cpp
   src/api/gpu_evaluator.cpp
   src/api/scene.cpp
+  src/api/simulator.cpp
   src/api/engine.cpp)
 add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
 target_include_directories(fieldgeom PUBLIC include)
+set_target_properties(fieldgeom PROPERTIES POSITION_INDEPENDENT_CODE ON) # for python/
 target_compile_definitions(
   fieldgeom
   PRIVATE FG_VERSION_MAJOR=${PROJECT_VERSION_MAJOR} FG_VERSION_MINOR=${PROJECT_VERSION_MINOR}
@@ -85,4 +87,8 @@ if(FG_BUILD_BENCH)
 endif()
 if(FG_BUILD_TESTS)
   add_subdirectory(tests)
+endif()
+option(FG_BUILD_PYTHON "Build the Python module" ON)
+if(FG_BUILD_PYTHON)
+  add_subdirectory(python)
 endif()

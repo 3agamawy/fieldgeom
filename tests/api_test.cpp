@@ -3,11 +3,14 @@
 #include <gtest/gtest.h>
 
 #include <algorithm>
+#include <array>
 #include <atomic>
 #include <chrono>
 #include <cmath>
+#include <cstring>
 #include <future>
 #include <iostream>
+#include <limits>
 #include <memory>
 #include <random>
 #include <span>
@@ -80,7 +83,7 @@ class TestImporter final : public fg::io::Importer {
 TEST(Engine, HasAVersionAndReadsStep) {
   const auto engine = Engine::create();
   EXPECT_EQ(engine->version().major, 0);
-  EXPECT_EQ(engine->version().minor, 4);
+  EXPECT_EQ(engine->version().minor, 5);
   const auto list = engine->importers().list();
   ASSERT_EQ(list.size(), 1u);
   EXPECT_EQ(list[0].name, "STEP");
@@ -572,6 +575,192 @@ TEST(Engine, TwoDesignsAtOnceKeepTheirOwnFormulas) {
     }
   }
   EXPECT_EQ(wrong, 0U);
+}
+
+// The balls of a tool cover it as well as they say, and stick out of it no more than they say.
+TEST(Engine, AToolIsCoveredByItsBalls) {
+  const fg::api::BallNoseTool tools[] = {
+      {}, {0.5, 4.0, 10.0, 12.0, 0.02, 0.3}, {5.0, 60.0, 5.0, 8.0}, {3.0, 30.0, 0.0, 0.0}};
+  std::mt19937_64 rng(0x5eed'7001);
+  const auto share = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
+  for (const fg::api::BallNoseTool& t : tools) {
+    const fg::api::ToolBalls made = fg::api::balls(t);
+    ASSERT_FALSE(made.balls.empty());
+    EXPECT_LE(made.miss, t.miss + 1e-4);
+    EXPECT_LE(made.larger, 1.8 * t.holder_miss);
+    const bool holder = made.holder < made.balls.size();
+    EXPECT_EQ(holder, t.holder_radius > 0.0);
+    double most = 0.0;
+    for (int i = 0; i < 20000; ++i) {
+      const double turn = 6.283185307179586 * share();
+      double across = t.radius;
+      double z = t.radius + (t.length - t.radius) * share();
+      if (holder && i % 3 == 1) {
+        across = t.holder_radius;
+        z = t.length + t.holder_length * share();
+      } else if (holder && i % 3 == 2) {
+        across += (t.holder_radius - t.radius) * share();
+        z = t.length;
+      }
+      double least = 1e30;
+      for (const fg::brep::brick::Ball& b : made.balls) {
+        const fg::Vec3 way{across * std::cos(turn) - b.x, across * std::sin(turn) - b.y, z - b.z};
+        least = std::min(least, norm(way) - b.radius);
+      }
+      most = std::max(most, least);
+    }
+    EXPECT_LE(most, made.miss);
+    for (std::size_t i = 0; i < made.balls.size(); ++i) {
+      const fg::brep::brick::Ball& b = made.balls[i];
+      const bool of_holder = i >= made.holder;
+      const double more = of_holder ? made.larger : 0.0;
+      const double side = of_holder ? t.holder_radius : t.radius;
+      EXPECT_LE(std::hypot(b.x, b.y) + b.radius, side + more);
+      EXPECT_GE(b.z - b.radius, (of_holder ? t.length : 0.0) - more);
+    }
+  }
+  EXPECT_TRUE(fg::api::balls({-1.0}).balls.empty());
+  EXPECT_TRUE(fg::api::balls({3.0, 1.0}).balls.empty());
+}
+
+// A fixture beside a part with many versions, on the GPU and on the processor. The versions in one
+// call score as each of them does alone, from a fresh start. The fixture is prepared once.
+TEST(Engine, SimulationsKeepTheFixtureAndTryManyVersions) {
+  namespace brick = fg::brep::brick;
+  const std::string shapes = std::string(FG_TEST_DATA_DIR) + "/shape/";
+  const std::vector<brick::Ball> body = fg::api::balls({}).balls;
+  ASSERT_FALSE(body.empty());
+
+  auto motions = std::make_shared<fg::api::Motions>();
+  motions->body = body;
+  motions->runs = 40;
+  std::mt19937_64 rng(0x5eed'51a1);
+  const auto unit = [&rng] { return 2.0 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 1.0; };
+  for (std::uint32_t run = 0; run < motions->runs; ++run) {
+    fg::Vec3 p{60.0 * unit(), 40.0 * unit(), 12.0 + 12.0 * unit()};
+    const fg::Vec3 way{unit(), unit(), 0.1 * unit()};
+    for (int i = 0; i < 50; ++i, p = p + way) {
+      motions->poses.push_back({p.x, p.y, p.z, {1.0F, 0.0F, 0.0F, 0.0F}, run, 0});
+    }
+  }
+  std::vector<fg::api::SimulationResult> both;
+  for (const bool gpu : {true, false}) {
+    fg::api::EngineConfig config;
+    config.threads = 4;
+    config.gpu = gpu;
+    const auto engine = fg::api::Engine::create(config);
+    const auto part = engine->load_file(shapes + "milled_part.shape.json");
+    const auto clamp = engine->load_file(shapes + "block_with_hole.shape.json");
+    const auto vise = engine->load_file(data("milled_part.stp"));
+    ASSERT_EQ(part->wait(), JobState::Succeeded);
+    ASSERT_EQ(clamp->wait(), JobState::Succeeded);
+    ASSERT_EQ(vise->wait(), JobState::Succeeded) << vise->failure();
+    const fg::graph::Param size = part->scene()->graph.params()[0];
+
+    fg::api::Simulation ask;
+    ask.part = part->scene();
+    ask.motions = motions;
+    ask.around.resize(2);
+    ask.around[0].scene = clamp->scene();
+    ask.around[0].at.origin = {75.0, 0.0, 0.0};
+    ask.around[1].scene = vise->scene();
+    ask.around[1].at.origin = {-110.0, 10.0, 0.0};
+    ask.sizes = {size.name};
+    for (int i = 0; i < 12; ++i) ask.values.push_back(size.value * (1.0 - 0.01 * i));
+    ask.values[5] = std::numeric_limits<double>::quiet_NaN();
+    const auto first = engine->simulate(ask);
+    ASSERT_EQ(first->wait(), JobState::Succeeded) << first->failure();
+    const fg::api::SimulationResult& r = first->result();
+    ASSERT_EQ(r.versions, 12U);
+    ASSERT_EQ(r.scores.size(), 12U * motions->runs);
+    EXPECT_EQ(r.solids, 2U);
+    EXPECT_EQ(r.prepared, 2U);
+    std::array<std::size_t, 3> hits{};
+    std::size_t cut = 0;
+    for (std::uint32_t v = 0; v < r.versions; ++v) {
+      EXPECT_EQ(r.problems[v].empty(), v != 5) << v;
+      for (std::uint32_t run = 0; run < r.runs; ++run) {
+        const fg::api::MotionScore& m = r.scores[v * r.runs + run];
+        if (v == 5) {  // nothing is known, and it must not look free
+          EXPECT_EQ(m.score.at_least, -brick::kFar);
+          EXPECT_EQ(m.score.unsure, 50U);
+          continue;
+        }
+        ASSERT_LT(m.what, 3U);
+        ++hits[m.what];
+        cut += m.score.gouging;
+        EXPECT_EQ(motions->poses[m.score.pose].run, run);
+      }
+    }
+    EXPECT_GT(hits[0], 0U);
+    EXPECT_GT(hits[1] + hits[2], 0U);
+    EXPECT_GT(cut, 0U);
+
+    // One changed size: nothing else is prepared, and it is what a fresh start gives.
+    for (const std::size_t v : {std::size_t{3}, std::size_t{11}}) {
+      fg::api::Simulation one = ask;
+      one.values = {ask.values[v]};
+      const auto again = engine->simulate(one);
+      ASSERT_EQ(again->wait(), JobState::Succeeded) << again->failure();
+      EXPECT_EQ(again->result().prepared, 0U);
+      EXPECT_FALSE(again->result().copied);
+      std::string why;
+      const fg::api::NewSize to{size.name, ask.values[v]};
+      fg::api::Simulation start = one;
+      start.part = fg::api::changed(*ask.part, std::span(&to, 1), why);
+      ASSERT_NE(start.part, nullptr) << why;
+      start.sizes.clear();
+      start.values.clear();
+      const auto other = fg::api::Engine::create(config);
+      const auto fresh = other->simulate(start);
+      ASSERT_EQ(fresh->wait(), JobState::Succeeded) << fresh->failure();
+      EXPECT_EQ(fresh->result().prepared, 2U);
+      for (std::uint32_t run = 0; run < r.runs; ++run) {
+        const fg::api::MotionScore& a = r.scores[v * r.runs + run];
+        for (const auto* const job : {&again, &fresh}) {
+          const fg::api::MotionScore& b = (*job)->result().scores[run];
+          EXPECT_EQ(std::memcmp(&a.score, &b.score, sizeof a.score), 0) << v << " " << run;
+          EXPECT_EQ(a.patch, b.patch);
+          EXPECT_EQ(a.what, b.what);
+        }
+      }
+      // By its faces: everything the formula is certain of holds there too.
+      start.by_faces = true;
+      const auto exact = other->simulate(start);
+      ASSERT_EQ(exact->wait(), JobState::Succeeded) << exact->failure();
+      EXPECT_EQ(exact->result().prepared, 1U);
+      for (std::uint32_t run = 0; run < r.runs; ++run) {
+        const brick::Score& a = r.scores[v * r.runs + run].score;
+        const brick::Score& b = exact->result().scores[run].score;
+        EXPECT_LE(a.at_least, b.clearance + b.bound + 1e-4F);
+        EXPECT_GE(a.clearance + a.bound, b.at_least - 1e-4F);
+        EXPECT_EQ(b.unsure, 0U);
+      }
+    }
+    // A fixture that only moves is not prepared again, and a request that cannot be done says why.
+    ask.around[0].at.origin.x = 70.0;
+    const auto moved = engine->simulate(ask);
+    ASSERT_EQ(moved->wait(), JobState::Succeeded) << moved->failure();
+    EXPECT_EQ(moved->result().prepared, 0U);
+    fg::api::Simulation bad = ask;
+    bad.sizes = {"no such size"};
+    const auto unknown = engine->simulate(bad);
+    ASSERT_EQ(unknown->wait(), JobState::Succeeded) << unknown->failure();
+    EXPECT_NE(unknown->result().problems[0].find("no such size"), std::string::npos);
+    bad.motions = nullptr;
+    const auto none = engine->simulate(bad);
+    EXPECT_EQ(none->wait(), JobState::Failed);
+    EXPECT_NE(none->failure(), "");
+    both.push_back(r);
+    std::cout << "[ measured ] " << (r.device.empty() ? "the processor" : r.device) << ": solids "
+              << 1e3 * r.preparing << " ms, 12 versions " << 1e3 * r.building << " ms, "
+              << r.scores.size() << " motions " << 1e3 * r.scoring << " ms\n";
+  }
+  for (std::size_t i = 0; i < both[0].scores.size(); ++i) {
+    EXPECT_EQ(std::memcmp(&both[0].scores[i].score, &both[1].scores[i].score, sizeof(brick::Score)),
+              0)
+        << i;
+  }
 }
 
 TEST(Engine, AnEvaluationCanBeCancelledAndThenPublishesNothing) {

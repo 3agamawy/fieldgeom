@@ -17,6 +17,7 @@
 #include <vector>
 
 #include "fieldgeom/api/scene.h"
+#include "fieldgeom/api/simulate.h"
 #include "fieldgeom/core/vec.h"
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/io/importer.h"
@@ -26,10 +27,11 @@
 namespace fg::api {
 
 struct GpuKeeper;
+class Simulator;
 
 struct ApiVersion {
   std::uint16_t major = 0;  // a change here may break clients. 0: nothing is promised yet
-  std::uint16_t minor = 4;
+  std::uint16_t minor = 5;
   std::uint16_t patch = 0;
 };
 
@@ -135,6 +137,17 @@ class SurfaceJob final : public Job {
   explicit SurfaceJob(std::unique_ptr<Impl> impl);
 };
 
+// Simulated motions around a part and its fixture.
+class SimulateJob final : public Job {
+ public:
+  const SimulationResult& result() const;  // after wait(). Empty unless the job succeeded
+
+ private:
+  friend class Engine;
+  struct Impl;
+  explicit SimulateJob(std::unique_ptr<Impl> impl);
+};
+
 class ImporterRegistry {
  public:
   void add(std::unique_ptr<io::Importer> importer);
@@ -178,10 +191,16 @@ class Engine {
   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
                                       const mesh::SurfaceOptions& options = {});
 
+  // Starts scoring simulated motions and returns at once. Jobs of one engine take turns, and what
+  // stands around the part stays ready from one to the next. Processor and graphics card give the
+  // same scores.
+  std::unique_ptr<SimulateJob> simulate(Simulation simulation);
+
  private:
   explicit Engine(const EngineConfig& config);
   EngineConfig config_;
   std::shared_ptr<GpuKeeper> keeper_;  // null: no graphics card
+  std::shared_ptr<Simulator> simulator_;
   ImporterRegistry importers_;
 };
 
