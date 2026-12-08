@@ -76,11 +76,30 @@ to show you that number, as agreed, before stage 2.**
 - [x] The fingerprint of a part (U30, U31): `fg fingerprint` gives its field equation and a code.
   All four marks pass (`reports/FINGERPRINT.md`)
 - [x] A part designed here as one formula, in `fg fingerprint` and `fg view` (U32)
+- [x] Review of step 5, all three stages, on 2026-12-07 (`reports/STEP5.md`, "Review"). The
+  numbers hold against the logs. One stated error was too small by a file's gap and is corrected
+  (`DECISIONS.md`, G31), two gaps in the tests are closed, four sentences said more than was
+  measured
 
-Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B11 to B13):
+Next, in this order. You said "that is fine" to the three on 2026-12-07. The pass marks of each
+are confirmed with you before it starts, and each ends with a stop to show the result:
 
-- [ ] Exact distances for parts designed here. Due before toolpaths on them
-- [ ] Parts designed here on the GPU. Due before an AI optimises designs (U26)
+- [ ] 1. Parts designed here: exact distances, and on the GPU (`OPEN_QUESTIONS.md`, B11 and B12).
+  A fixture that the engine makes is such a design, never a STEP solid (B14)
+- [ ] 2. Small changes, with a fixture: only what changed is prepared again
+- [ ] 3. Freeform faces
+
+Proposed in the review, not agreed:
+
+- [ ] Simulations that an AI can call, with an engine that stays loaded (B15). Proposed to go
+  with item 2, which is measured in simulations a second
+- [ ] An engine without a GPU answers from the bricks on the processor (B16). No date
+- [ ] Speed: what the measurements point to (`reports/STEP5.md`, "Where the time goes")
+- [ ] A test file with gaps, and a time limit for the second look on the GPU
+
+Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
+
+- [ ] Memory for the largest parts, and a real test on several GPUs
 - [ ] One identity for a part, whether it was designed here or came as STEP. Due before the CAD layer
 - [ ] The one formula for STEP files, worked out from the faces
 - [ ] A mirrored fillet that Open CASCADE writes with its outline the wrong way round: correct it
