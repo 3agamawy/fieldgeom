@@ -4,3 +4,6 @@
 *.pdf binary
 *.png binary
 graphify-out/** linguist-generated=true
+*.exe binary
+# Left out of GitHub's ZIP download: its file names are too long for many Windows folders.
+graphify-out/** export-ignore

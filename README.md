@@ -10,11 +10,13 @@ adaptive grid is kept only as a cache derived from the analytic fields.
 The aim is one kernel for design, machining and inspection: the same field graph that defines a
 part is what gets machined, simulated and measured.
 
-**Status:** early development, on the CPU. Steps 1 and 2 of Phase 1 are done. The engine reads a
-STEP file (P1), turns each solid into a distance field with a certified error bound, and answers
-queries on it: `fg probe` at any point, slices in `fg view`. Parts can also be written directly as
-fields, in the engine's own shape file, with named parameters and features that check themselves.
-Faces on B-spline surfaces are not converted yet (P5), and nothing runs on the GPU yet (P3).
+**Status:** early development. The engine reads STEP files and its own shape files, turns each part
+into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
+`fg probe` at any point, slices and surfaces in `fg view`. Faces on B-spline surfaces are not
+converted yet (P5).
+
+**Speed:** [measured against Open CASCADE and CadQuery](docs/reports/RACE.md). To compare your own
+GPU with ours, run the [speed test](speedtest/README.md). It needs only Windows and an NVIDIA driver.
 
 ## Why fields, and why on the GPU
 

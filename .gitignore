@@ -21,6 +21,8 @@ Testing/
 *.ilk
 *.exp
 *.pyd
+# The speed test runs on computers without a compiler
+!/speedtest/bin/*.exe
 
 # Caches and local tooling
 /.cache/
