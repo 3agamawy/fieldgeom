@@ -18,6 +18,11 @@ add_executable(fg_speed_check speed_check.cpp)
 target_link_libraries(fg_speed_check PRIVATE fieldgeom::fieldgeom)
 fg_set_compiler_flags(fg_speed_check)
 
+# Our half of the comparison with Open CASCADE (tools/race.py).
+add_executable(fg_engine_race engine_race.cpp)
+target_link_libraries(fg_engine_race PRIVATE fieldgeom::fieldgeom)
+fg_set_compiler_flags(fg_engine_race)
+
 # The harness itself is tested: with a filter that matches nothing it must still write a valid
 # document with an empty result list.
 add_test(

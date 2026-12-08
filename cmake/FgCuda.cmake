@@ -17,13 +17,18 @@ function(fg_add_gpu target)
   endif()
   message(STATUS "fieldgeom: graphics card part with ${FG_NVCC}")
   set(object "${CMAKE_CURRENT_BINARY_DIR}/brick_engine.cu.obj")
+  # The same C++ runtime as the rest: part of the program in a build that runs on its own.
+  set(runtime /MD)
+  if(CMAKE_MSVC_RUNTIME_LIBRARY STREQUAL "MultiThreaded")
+    set(runtime /MT)
+  endif()
   # No fused multiply-add, no flushing of tiny numbers, exact division and square root: the card
   # then gives the same bits as the processor.
   add_custom_command(
     OUTPUT "${object}"
     COMMAND
       "${FG_NVCC}" -c -std=c++20 -arch=${FG_CUDA_ARCH} -O3 -fmad=false -ftz=false -prec-div=true
-      -prec-sqrt=true --extended-lambda -Xcompiler "/MD,/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
+      -prec-sqrt=true --extended-lambda -Xcompiler "${runtime},/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
       "${PROJECT_SOURCE_DIR}/include" -o "${object}" "${PROJECT_SOURCE_DIR}/src/gpu/brick_engine.cu"
     DEPENDS src/gpu/brick_engine.cu include/fieldgeom/gpu/brick_engine.h
             include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_parts.h
