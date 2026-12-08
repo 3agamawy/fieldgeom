@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 158"
-location: "L756"
+location: "L765"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:756](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:756)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:765](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:765)
 
 ```cpp
 std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
@@ -55,8 +55,8 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
 - [[bricks_of()]] - `calls` [INFERRED]
 - [[build_all()]] - `calls` [INFERRED]
 - [[fine_of()]] - `calls` [INFERRED]
-- [[run()]] - `calls` [INFERRED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
+- [[shared_ptr_13]] - `references` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

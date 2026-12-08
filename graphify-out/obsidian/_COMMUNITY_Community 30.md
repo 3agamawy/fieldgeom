@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 46
 ---
 
 # Community 30
 
-**Members:** 38 nodes
+**Members:** 46 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,36 +22,44 @@ Where its members come from:
 - [[Case_4]] - code - tests/kernel_test.cpp
 - [[FootPointsAtSpecialPositions]] - code
 - [[FootPointsOfTheFiveSurfaces]] - code
-- [[Kernel_1]] - code
+- [[Kernel]] - code
 - [[NearestPointAtSpecialPositions]] - code
 - [[NearestPointOfASegmentAnArcAndAnEllipticalArc]] - code
 - [[NormalsAtSurfacePoints]] - code
 - [[RaysCrossSurfacesWhereTheImplicitFunctionChangesSign]] - code
 - [[RootsOfAPolynomialAreAllEnclosed]] - code
-- [[Surface_13]] - code
 - [[Surface_14]] - code
+- [[Surface_15]] - code
 - [[SurfaceGeom]] - code - include/fieldgeom/brep/kernel.h
-- [[TEST()_14]] - code - tests/kernel_test.cpp
+- [[Sweep_4]] - code
+- [[TEST()_18]] - code - tests/kernel_test.cpp
 - [[at()_3]] - code - tests/kernel_test.cpp
 - [[big_2]] - code - include/fieldgeom/brep/kernel.h
 - [[brute_nearest()_1]] - code - tests/kernel_test.cpp
 - [[cone_distance()]] - code - tests/kernel_test.cpp
-- [[distance_4]] - code - tests/kernel_test.cpp
+- [[distance_3]] - code - tests/kernel_test.cpp
 - [[expect_foot()]] - code - tests/kernel_test.cpp
 - [[expect_nearest()]] - code - tests/kernel_test.cpp
-- [[frame_6]] - code - include/fieldgeom/brep/kernel.h
+- [[frame_7]] - code - include/fieldgeom/brep/kernel.h
 - [[implicit()]] - code - tests/kernel_test.cpp
 - [[k_5]] - code - include/fieldgeom/brep/kernel.h
-- [[kind_17]] - code - include/fieldgeom/brep/kernel.h
+- [[kind_21]] - code - include/fieldgeom/brep/kernel.h
+- [[make_stretch()]] - code - tests/kernel_test.cpp
+- [[mt19937_64_9]] - code
 - [[poly()]] - code - tests/kernel_test.cpp
 - [[prepare()]] - code - src/brep/kernel.cpp
-- [[r_3]] - code - include/fieldgeom/brep/kernel.h
+- [[r_4]] - code - include/fieldgeom/brep/kernel.h
+- [[random_case()]] - code - tests/kernel_test.cpp
+- [[random_direction()_1]] - code - tests/kernel_test.cpp
+- [[random_frame()_2]] - code - tests/kernel_test.cpp
+- [[random_surface()]] - code - tests/kernel_test.cpp
 - [[ring_point()]] - code - src/brep/trim.cpp
-- [[span_28]] - code - tests/kernel_test.cpp
-- [[st_2]] - code - tests/kernel_test.cpp
-- [[t_2]] - code - tests/kernel_test.cpp
+- [[span_29]] - code - tests/kernel_test.cpp
+- [[st_1]] - code - tests/kernel_test.cpp
+- [[sweep_of()]] - code - tests/kernel_test.cpp
+- [[t_3]] - code - tests/kernel_test.cpp
 - [[t0_5]] - code - tests/kernel_test.cpp
-- [[vector_61]] - code
+- [[vector_70]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,24 +69,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 108]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 60]]
-- 7 edges to [[_COMMUNITY_Community 94]]
-- 7 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 22]]
+- 16 edges to [[_COMMUNITY_Community 108]]
+- 16 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 154]]
+- 6 edges to [[_COMMUNITY_Community 141]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 187]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 268]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[SurfaceGeom]] - degree 20, connects to 8 communities
-- [[TEST()_14]] - degree 29, connects to 6 communities
+- [[SurfaceGeom]] - degree 20, connects to 7 communities
 - [[expect_foot()]] - degree 14, connects to 6 communities
 - [[expect_nearest()]] - degree 11, connects to 5 communities
-- [[Case_4]] - degree 7, connects to 3 communities
+- [[TEST()_18]] - degree 29, connects to 4 communities
+- [[make_stretch()]] - degree 7, connects to 4 communities

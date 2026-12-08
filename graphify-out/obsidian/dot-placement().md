@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Community 232"
 location: "L1013"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_232
 ---
 
 # .placement()
@@ -26,9 +26,9 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1013](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_8]] - `calls` [EXTRACTED]
+- [[dot-add()_13]] - `calls` [EXTRACTED]
 - [[dot-direction()_1]] - `calls` [EXTRACTED]
-- [[dot-point()_1]] - `calls` [EXTRACTED]
+- [[dot-point()_2]] - `calls` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_232

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L622"
+location: "L719"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:622](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:622)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:719](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:719)
 
 ```text
   static constexpr unsigned kOpenRoom = 1U << 20;

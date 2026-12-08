@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L355"
+location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:355)
+in [[formula.cpp]] · [src/compile/formula.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:348)
 
 ```cpp
 class Maker {
@@ -50,8 +50,7 @@ class Maker {
         s.upright = 1;
         s.k[0] = static_cast<float>(flip ? -in.c.mid() : in.c.mid());
         s.k[1] = static_cast<float>(in.c.rad() + 2.0 * kU * std::fabs(in.c.mid()));
-        out_.steps.push_back(s);
-        out_.from.push_back(0);
+        put(s);
         return true;
       }
       case Op::Min:
@@ -64,13 +63,17 @@ class Maker {
   }
 
  private:
+  void put(const f::Step& s, const Shape& shape = {}, std::uint32_t from = 0) {
+    out_.steps.push_back(s);
+    out_.shapes.push_back(shape);
+    out_.from.push_back(from);
+  }
   void leaf(const Shape& s, std::uint32_t from, bool flip, f::Op op) {
     f::Step step = step_of(s, out_.centre);
     step.open = flip && bounded_ ? open_faces(s) : 0;
     step.flip = flip ? 1 : 0;
     step.op = op;
-    out_.steps.push_back(step);
-    out_.from.push_back(from);
+    put(step, s, from);
   }
 
   // The flat faces of a cut that the whole part is on the inner side of. Cutting on beyond them
@@ -78,6 +81,7 @@ class Maker {
   std::uint32_t open_faces(const Shape& s) const {
     const int first = s.kind == 2 ? 0 : 2;  // axis
     const int low = s.kind == 2 ? 0 : (s.kind == 3 ? 1 : 0);
+    if (s.kind == 5) return open_cone(s);
     if (s.kind != 2 && s.kind != 3 && s.kind != f::kPlate) return 0;
     std::uint32_t open = 0;
     const Vec3 half = 0.5 * (program_.bounds.hi - program_.bounds.lo);
@@ -93,24 +97,22 @@ class Maker {
     }
     return open == 63U ? 0U : open;
   }
-
-  // A whole chain of joins, or of cuts, at once. The negative of one is the other.
-  bool join(std::uint32_t i, bool flip, int waiting, int level) {
-    const bool least = (program_.tape[i].op == Op::Min) != flip;
 ```
-*… 62 more lines: [src/compile/formula.cpp:355-496](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:355)*
+*… 76 more lines: [src/compile/formula.cpp:348-503](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:348)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Maker()]] - `method` [EXTRACTED]
-- [[dot-add()_6]] - `method` [EXTRACTED]
+- [[dot-add()_7]] - `method` [EXTRACTED]
 - [[dot-join()_1]] - `method` [EXTRACTED]
 - [[dot-leaf()_2]] - `method` [EXTRACTED]
+- [[dot-open_cone()]] - `method` [EXTRACTED]
 - [[dot-open_faces()]] - `method` [EXTRACTED]
+- [[dot-put()]] - `method` [EXTRACTED]
 - [[Formula_9]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounded_]] - `defines` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

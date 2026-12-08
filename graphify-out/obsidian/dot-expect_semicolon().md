@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 0"
+community: "Community 197"
 location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_197
 ---
 
 # .expect_semicolon()
@@ -34,4 +34,4 @@ in [[part21.cpp]] · [src/step/part21.cpp:208](vscode://file/C:/Users/3agamawy/f
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[string_view]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_197

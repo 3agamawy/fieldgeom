@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 284"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_87
 ---
 
 # schema.h
@@ -18,6 +18,7 @@ File [src/step/schema.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/sche
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
 Opening comment:
@@ -72,7 +73,7 @@ Opening comment:
 > // What the reader does with a type.
 > enum class Role : std::uint8_t {
 >   Known,        // read
->   Deferred,     // geometry that is read in P5. Today its faces are bound-only
+>   Deferred,     // geometry that may be read later. Its faces are bound-only
 >   Unsupported,  // geometry that is not read
 >   Ignored,      // not geometry: presentation, annotation, administration, property values
 >   Unknown       // not in the table at all
@@ -128,7 +129,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_11]] - `imports` [EXTRACTED]
 - [[Attr]] - `contains` [EXTRACTED]
 - [[Ent]] - `contains` [EXTRACTED]
 - [[EntityInfo]] - `contains` [EXTRACTED]
@@ -138,8 +139,8 @@ Opening comment:
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 - [[string_view_34]] - `imports` [EXTRACTED]
-- [[unordered_map_5]] - `imports` [EXTRACTED]
+- [[unordered_map_6]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_87

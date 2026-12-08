@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 301"
-location: "L296"
+community: "Community 91"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_91
 ---
 
 # NearEdges
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:296](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:296)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:300](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:300)
 
 ```cpp
 // Working memory for side_by_nearest().
@@ -26,12 +26,12 @@ struct NearEdges {
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_6]] - `references` [EXTRACTED]
+- [[Nearest_8]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[near_6]] - `defines` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
-- [[ways]] - `defines` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
+- [[ways_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_91

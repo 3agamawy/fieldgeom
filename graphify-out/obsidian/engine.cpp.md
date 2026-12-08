@@ -566,7 +566,7 @@ Recent commits:
 - [[EvalJobImpl]] - `contains` [EXTRACTED]
 - [[EvalJobgpu()]] - `contains` [EXTRACTED]
 - [[EvalJobsamples()]] - `contains` [EXTRACTED]
-- [[Formula_10]] - `imports` [EXTRACTED]
+- [[Formula_3]] - `imports` [EXTRACTED]
 - [[ImportJobImpl]] - `contains` [EXTRACTED]
 - [[ImportJobImportJob()]] - `contains` [EXTRACTED]
 - [[ImportJobresult()]] - `contains` [EXTRACTED]
@@ -602,8 +602,8 @@ Recent commits:
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[thread_3]] - `imports` [EXTRACTED]
-- [[to_string()_4]] - `contains` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

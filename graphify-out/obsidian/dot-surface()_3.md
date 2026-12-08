@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 41"
-location: "L93"
+community: "Community 151"
+location: "L1035"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_151
 ---
 
 # .surface()
@@ -14,55 +14,62 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:93)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1035](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1035)
 
 ```cpp
-  void surface(const Surface& s, double sense) {
-    const Frame3& f = s.frame;
-    put(static_cast<std::int64_t>(s.kind));
-    if (!is_exact(s.kind)) return;
-    if (s.kind == SurfaceKind::Plane) {
-      direction(sense * f.z);
-      length(sense * dot(f.origin - frame_->origin, f.z));
+  void surface(std::uint32_t index) {
+    if (!known(index < m_.surfaces.size())) {
       return;
     }
-    put(sense > 0.0 ? 1 : 0);
-    if (s.kind == SurfaceKind::Sphere) {
-      point(f.origin);
-      length(s.params[0]);
+    const Surface& s = m_.surfaces[index];
+    u8(static_cast<std::uint8_t>(s.kind));
+    frame(s.frame);
+    for (const double p : s.params) {
+      f64(p);
+    }
+    flag(s.boxed);
+    if (s.boxed) {
+      vec(s.box.lo);
+      vec(s.box.hi);
+    }
+    if (is_exact(s.kind) || !is_freeform(m_, s)) {
       return;
     }
-    if (s.kind == SurfaceKind::Torus) {
-      two_way(f.z, reach_);
-      point(f.origin);
-      length(s.params[0]);
-      length(s.params[1]);
+    if (s.kind != SurfaceKind::BSpline) {
+      curve(m_.curves[s.curve]);
       return;
     }
-    // The file may name any point of an axis. This is the one nearest to the part's own origin.
-    const double along = dot(frame_->origin - f.origin, f.z);
-    point(f.origin + along * f.z);
-    if (s.kind == SurfaceKind::Cylinder) {
-      two_way(f.z, reach_);
-      length(s.params[0]);
-    } else {  // a cone grows along z
-      direction(f.z);
-      length(s.params[0] + along * std::tan(s.params[1]));
-      length(reach_ * std::tan(s.params[1]));
+    const BSplineSurface& b = m_.spline_surfaces[s.spline];
+    u32(b.degree_u);
+    u32(b.degree_v);
+    u32(b.rows);
+    u32(static_cast<std::uint32_t>(b.points.size()));
+    for (const Vec3& p : b.points) {
+      vec(p);
+    }
+    for (const std::vector<double>* list : {&b.weights, &b.knots_u, &b.knots_v}) {
+      u32(static_cast<std::uint32_t>(list->size()));
+      for (const double v : *list) {
+        f64(v);
+      }
     }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-direction()]] - `calls` [EXTRACTED]
-- [[dot-face()_4]] - `calls` [EXTRACTED]
-- [[dot-length()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [EXTRACTED]
-- [[dot-put()_1]] - `calls` [EXTRACTED]
-- [[dot-two_way()]] - `calls` [EXTRACTED]
-- [[Counter]] - `method` [EXTRACTED]
-- [[Surface_15]] - `references` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot-curve()_1]] - `calls` [EXTRACTED]
+- [[dot-f64()]] - `calls` [EXTRACTED]
+- [[dot-flag()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-known()]] - `calls` [EXTRACTED]
+- [[dot-solid()_1]] - `calls` [EXTRACTED]
+- [[dot-u32()]] - `calls` [EXTRACTED]
+- [[dot-u8()]] - `calls` [EXTRACTED]
+- [[dot-vec()]] - `calls` [EXTRACTED]
+- [[Dump]] - `method` [EXTRACTED]
+- [[is_exact()]] - `calls` [INFERRED]
+- [[is_freeform()]] - `calls` [INFERRED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_151

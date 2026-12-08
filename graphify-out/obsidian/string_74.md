@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 50"
+community: "Community 53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_53
 ---
 
 # string
@@ -17,14 +17,18 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[box_text()]] - `references` [EXTRACTED]
-- [[curve_kinds()]] - `references` [EXTRACTED]
-- [[kinds()_1]] - `references` [EXTRACTED]
-- [[many()]] - `references` [EXTRACTED]
-- [[num()]] - `references` [EXTRACTED]
-- [[point()_2]] - `references` [EXTRACTED]
-- [[report_json()]] - `references` [EXTRACTED]
-- [[report_text()]] - `references` [EXTRACTED]
-- [[small()]] - `references` [EXTRACTED]
+- [[Report]] - `references` [EXTRACTED]
+- [[count_of()]] - `references` [EXTRACTED]
+- [[face_text()_1]] - `references` [EXTRACTED]
+- [[feature_text()]] - `references` [EXTRACTED]
+- [[features()]] - `references` [EXTRACTED]
+- [[finding()]] - `references` [EXTRACTED]
+- [[joined()]] - `references` [EXTRACTED]
+- [[label()_1]] - `references` [EXTRACTED]
+- [[node_text()_1]] - `references` [EXTRACTED]
+- [[spaced()]] - `references` [EXTRACTED]
+- [[text_of()_3]] - `references` [EXTRACTED]
+- [[write_json()_1]] - `references` [EXTRACTED]
+- [[write_text()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_53

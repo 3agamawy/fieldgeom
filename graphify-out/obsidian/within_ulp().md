@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 138"
-location: "L139"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:139](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:139)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:153)
 
 ```cpp
 // Criterion 3: within one unit in the last place. `scale` is the size of the quantity the

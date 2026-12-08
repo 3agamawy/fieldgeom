@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 187"
-location: "L39"
+community: "Community 188"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_188
 ---
 
 # box
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:39)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:129)
 
 ```cpp
-  Box3 box;
+    bool cut = true;  // the face's boundary passes through it
+    Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Place]] - `defines` [EXTRACTED]
+- [[Leaf_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_188

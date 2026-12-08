@@ -30,8 +30,8 @@ std::string many_instances(int count) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_59

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L32"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:32)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:33)
 
 ```cpp
 // What one face says about the point.
@@ -33,19 +33,19 @@ struct Hit {
 <!-- context:end -->
 
 ## Connections
-- [[Foot_3]] - `references` [EXTRACTED]
+- [[Foot_4]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[count_7]] - `defines` [EXTRACTED]
-- [[face_9]] - `defines` [EXTRACTED]
+- [[count_6]] - `defines` [EXTRACTED]
+- [[face_10]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `references` [EXTRACTED]
-- [[first_4]] - `defines` [EXTRACTED]
-- [[foot_4]] - `defines` [EXTRACTED]
+- [[first_3]] - `defines` [EXTRACTED]
+- [[foot_5]] - `defines` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
 - [[in_1]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
 - [[reach_3]] - `defines` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

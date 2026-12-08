@@ -1,11 +1,11 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "document"
-community: "Community 47"
+community: "Community 133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # docs/COST_PLAN.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/COST_PLAN.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md) · 117 lines
+File [docs/COST_PLAN.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md) · 118 lines
 
 Recent commits:
 
+- 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
+- 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
 - 2026-12-05 · `3d4ec6f41` · docs: step 2 starts, with fields without STEP and the feature layer
 - 2026-12-04 · `f0e0731b7` · fg view: a file without a solid is called "no solid", not "failed"
 - 2026-12-03 · `c5e9514e5` · docs: cost plan with early edge view and hard gate after step 1
@@ -65,7 +67,8 @@ estimates. The hourly rate was measured on Fable 5.2 only, and step 1 came in be
 
 Later, as their own steps and after step 4 unless you say otherwise: commands that design features
 from primitives (3-6 h), recognising features on imported parts (8-15 h, plus 3-6 h for features
-that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h).
+that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h). Freeform shapes
+designed here, by you or by the AI, belong to M7 too (your question of 2026-12-08). Not estimated yet.
 
 **The view (`fg view`):**
 - One self-contained HTML file per model, written under `out/view/`, which git ignores because the
@@ -156,4 +159,4 @@ What to watch for:
 - [[The cost plan decides the order of work where it conflicts with the brief]] - `references` [EXTRACTED]
 - [[docsTASKS]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_133

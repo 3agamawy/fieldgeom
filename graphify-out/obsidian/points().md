@@ -33,10 +33,10 @@ std::vector<fg::Vec3> points(int count, std::uint64_t seed, double reach) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_27]] - `references` [EXTRACTED]
-- [[vector_76]] - `references` [EXTRACTED]
+- [[vector_85]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

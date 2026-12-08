@@ -41,12 +41,12 @@ class Geo:
 
 ## Connections
 - [[dot-__init__()_10]] - `method` [EXTRACTED]
-- [[dot-circle()]] - `calls` [EXTRACTED]
+- [[dot-circle()_1]] - `calls` [EXTRACTED]
 - [[dot-cone()]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]
 - [[dot-ellipse()]] - `calls` [EXTRACTED]
 - [[dot-hyperbola()]] - `calls` [EXTRACTED]
-- [[dot-line()_1]] - `calls` [EXTRACTED]
+- [[dot-line()_2]] - `calls` [EXTRACTED]
 - [[dot-parabola()]] - `calls` [EXTRACTED]
 - [[dot-plane()]] - `calls` [EXTRACTED]
 - [[dot-sphere()]] - `calls` [EXTRACTED]

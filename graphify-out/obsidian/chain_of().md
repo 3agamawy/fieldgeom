@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 268"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_268
 ---
 
 # chain_of()
@@ -55,7 +55,8 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
       const double L = len * std::sqrt(1.0 + k.arc.turn * k.arc.turn);
       for (std::uint8_t i = 0; i < std::min<std::uint8_t>(e.uses, 2); ++i) {
         const PFace& f = d.faces[e.face[i]];
-        const double by = f.exact ? 0.6 * L * bend(f.g, k.middle, L) : 0.0;
+        // A freeform face is not told apart here, so it asks nothing of a link.
+        const double by = f.exact && f.free == nullptr ? 0.6 * L * bend(f.g, k.middle, L) : 0.0;
         good = good && by + 0.5 * angle + 2.0 * k.arc.turn <= kTurn;
       }
     }
@@ -86,15 +87,14 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
 
 ## Connections
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[bend()]] - `calls` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
 - [[short_arc()]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
-- [[vector_96]] - `references` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_268

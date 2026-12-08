@@ -46,6 +46,15 @@ Attrs::Attrs() {
   surface_v_degree = s.attr(Ent::B_SPLINE_SURFACE, "v_degree");
   surface_points = s.attr(Ent::B_SPLINE_SURFACE, "control_points_list");
   surface_weights = s.attr(Ent::RATIONAL_B_SPLINE_SURFACE, "weights_data");
+  u_multiplicities = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "u_multiplicities");
+  v_multiplicities = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "v_multiplicities");
+  u_knots = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "u_knots");
+  v_knots = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "v_knots");
+  swept_curve = s.attr(Ent::SWEPT_SURFACE, "swept_curve");
+  extrusion_axis = s.attr(Ent::SURFACE_OF_LINEAR_EXTRUSION, "extrusion_axis");
+  axis_position = s.attr(Ent::SURFACE_OF_REVOLUTION, "axis_position");
+  axis1 = s.attr(Ent::AXIS1_PLACEMENT, "axis");
+  trimmed_sense = s.attr(Ent::TRIMMED_CURVE, "sense_agreement");
   surface_position = s.attr(Ent::ELEMENTARY_SURFACE, "position");
   cylinder_radius = s.attr(Ent::CYLINDRICAL_SURFACE, "radius");
   cone_radius = s.attr(Ent::CONICAL_SURFACE, "radius");
@@ -88,17 +97,8 @@ Attrs::Attrs() {
   mapped_representation = s.attr(Ent::REPRESENTATION_MAP, "mapped_representation");
   mapping_source = s.attr(Ent::MAPPED_ITEM, "mapping_source");
   mapping_target = s.attr(Ent::MAPPED_ITEM, "mapping_target");
-  rep_1 = s.attr(Ent::REPRESENTATION_RELATIONSHIP, "rep_1");
-  rep_2 = s.attr(Ent::REPRESENTATION_RELATIONSHIP, "rep_2");
-  transformation_operator =
-      s.attr(Ent::REPRESENTATION_RELATIONSHIP_WITH_TRANSFORMATION, "transformation_operator");
-  transform_item_1 = s.attr(Ent::ITEM_DEFINED_TRANSFORMATION, "transform_item_1");
-  transform_item_2 = s.attr(Ent::ITEM_DEFINED_TRANSFORMATION, "transform_item_2");
-  product_id = s.attr(Ent::PRODUCT, "id");
-  product_name = s.attr(Ent::PRODUCT, "name");
-  of_product = s.attr(Ent::PRODUCT_DEFINITION_FORMATION, "of_product");
 ```
-*… 13 more lines: [src/step/reader.cpp:13-105](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:13)*
+*… 22 more lines: [src/step/reader.cpp:13-114](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:13)*
 <!-- context:end -->
 
 ## Connections

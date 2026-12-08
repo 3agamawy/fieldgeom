@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 313"
-location: "L70"
+community: "Community 8"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_313
+  - community/Community_8
 ---
 
 # Context
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Context` · in [[reader_impl.h]] · [src/step/reader_impl.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:70)
+`fg::step::Reader::Context` · in [[reader_impl.h]] · [src/step/reader_impl.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:72)
 
 ```cpp
   struct Context {
@@ -30,4 +30,4 @@ tags:
 - [[stated_2]] - `defines` [EXTRACTED]
 - [[units_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_313
+#graphify/code #graphify/EXTRACTED #community/Community_8

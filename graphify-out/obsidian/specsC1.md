@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/C1.md"
 type: "document"
-community: "Community 43"
+community: "Community 218"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_218
 ---
 
 # specs/C1.md
@@ -162,4 +162,4 @@ number of boxes, the scene and point counts, and the seeds.
 - [[The cusp test a 20 mm cube, a ball-end mill of R = 2 mm, 41 parallel moves 100 um apart]] - `references` [EXTRACTED]
 - [[What C1 builds tool profile, linear motion, LinearMoveSweep, the height search, the m1_cusp benchmark]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_43
+#graphify/document #graphify/EXTRACTED #community/Community_218

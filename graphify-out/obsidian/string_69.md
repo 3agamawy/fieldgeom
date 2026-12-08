@@ -17,7 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[DesignFaces]] - `references` [EXTRACTED]
-- [[NewSize]] - `references` [EXTRACTED]
+- [[dot-unite()]] - `references` [EXTRACTED]
+- [[DesignFacesfailed()]] - `references` [EXTRACTED]
+- [[changed()]] - `references` [EXTRACTED]
+- [[path_text()]] - `references` [EXTRACTED]
+- [[shape_scene()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

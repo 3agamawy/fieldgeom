@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,865 lines
+File [tools/gen_step_fixtures.py](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py) · 1,857 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `120dcd902` · P1: reader test against the generated STEP files
-- 2026-12-03 · `2bbdd733d` · P1 (in progress): test-file generator and generated STEP test files
+- and 1 earlier
 
 Opening comment:
 
@@ -47,7 +48,7 @@ converting that file to millimetres.
 """
 ```
 
-> [!abstract]- Full source (1,865 lines)
+> [!abstract]- Full source (1,857 lines)
 > ```python
 > #!/usr/bin/env python3
 > """Writes the STEP test files of tests/data/step/ and the values the C++ tests expect.
@@ -1626,7 +1627,7 @@ converting that file to millimetres.
 >         out.file('box_unbalanced.stp', 'damaged', text, 0, [], [], d, True)
 >     single_unbalanced()
 >
->     # --- content the reader recognizes and cannot evaluate yet -----------------------------------
+>     # --- freeform surfaces, and content the reader recognizes and cannot evaluate -----------------
 >     s = box()
 >     top = s.surfs[s.faces[5][0]]
 >
@@ -1662,14 +1663,10 @@ converting that file to millimetres.
 >     rational_curve.edge_range = (0.0, 1.0)
 >     s.curves[edge3[0]].written = rational_curve
 >     single(out, 'box_bspline.stp', 'unsupported', [s], check=False,
->            diags=lambda w, sh, m: [
->                ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][s.faces[5][0]],
->                 w.line_of(sh.solids[0][1]['ids']['surface'][s.faces[5][0]]), 1),
->                ('brep.gap', sh.solids[0][0], 0, 1)])
+>            diags=lambda w, sh, m: [('brep.gap', sh.solids[0][0], 0, 1)])
 >
 >     # The bracket with the end face of its horizontal leg (the plane x = 40) written as a
 >     # B-spline surface: one flat patch that covers the face with 1 mm to spare on every side.
->     # The face is then known only as the box of the four control points.
 >     s = bracket_solid('bracket')
 >     end = s.faces[1][0]
 >
@@ -1679,10 +1676,7 @@ converting that file to millimetres.
 >                      ".F.,.F.,(2,2),(2,2),(0.,1.),(0.,1.),.UNSPECIFIED.)" %
 >                      (pts[0][0], pts[0][1], pts[1][0], pts[1][1])), 'b_spline'
 >     s.surfs[end].written = end_patch
->     single(out, 'bracket_bspline.stp', 'unsupported', [s], genus=2, indirect=True,
->            diags=lambda w, sh, m: [
->                ('step.deferred_surface', sh.solids[0][1]['ids']['surface'][end],
->                 w.line_of(sh.solids[0][1]['ids']['surface'][end]), 1)])
+>     single(out, 'bracket_bspline.stp', 'unsupported', [s], genus=2, indirect=True)
 >
 >     s1 = cylinder_solid('revolved', (0.0, 0.0, 0.0), 6.0, 10.0)
 >     s2 = cylinder_solid('extruded', (30.0, 0.0, 0.0), 6.0, 10.0)
@@ -1699,8 +1693,7 @@ converting that file to millimetres.
 >         return w.add("SURFACE_OF_LINEAR_EXTRUSION('',#%d,#%d)" % (circ, vec)), 'extrusion'
 >     s1.surfs[s1.faces[1][0]].written = revolution
 >     s2.surfs[s2.faces[1][0]].written = extrusion
->     single(out, 'cylinder_swept.stp', 'unsupported', [s1, s2], check=False,
->            diags=[('step.deferred_surface', 0, 0, 2)])
+>     single(out, 'cylinder_swept.stp', 'unsupported', [s1, s2], check=False)
 >
 >     def open_shell(w, shape):
 >         # Five faces of a second box as a surface model, tied to the same product.
@@ -1930,7 +1923,7 @@ converting that file to millimetres.
 - [[Units_1]] - `contains` [EXTRACTED]
 - [[Writer_1]] - `contains` [EXTRACTED]
 - [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `contains` [EXTRACTED]
+- [[add()_2]] - `contains` [EXTRACTED]
 - [[box_solid()]] - `contains` [EXTRACTED]
 - [[box_void_solid()]] - `contains` [EXTRACTED]
 - [[bracket_solid()]] - `contains` [EXTRACTED]
@@ -1939,7 +1932,7 @@ converting that file to millimetres.
 - [[compose()_1]] - `contains` [EXTRACTED]
 - [[cone_apex_solid()]] - `contains` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `contains` [EXTRACTED]
-- [[cross()_4]] - `contains` [EXTRACTED]
+- [[cross()_3]] - `contains` [EXTRACTED]
 - [[cross_hole_solid()]] - `contains` [EXTRACTED]
 - [[cstr()]] - `contains` [EXTRACTED]
 - [[curve_param()]] - `contains` [EXTRACTED]
@@ -1949,7 +1942,7 @@ converting that file to millimetres.
 - [[cut_cylinder_solid()]] - `contains` [EXTRACTED]
 - [[cylinder_solid()]] - `contains` [EXTRACTED]
 - [[div()]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
 - [[dump_geo()]] - `contains` [EXTRACTED]
 - [[dump_part()]] - `contains` [EXTRACTED]
 - [[edge_range()]] - `contains` [EXTRACTED]
@@ -1960,7 +1953,7 @@ converting that file to millimetres.
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
 - [[inverse()_1]] - `contains` [EXTRACTED]
-- [[main()_9]] - `contains` [EXTRACTED]
+- [[main()_10]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
@@ -1990,7 +1983,7 @@ converting that file to millimetres.
 - [[unit()_3]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
-- [[write_assembly()]] - `contains` [EXTRACTED]
+- [[write_assembly()_1]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 

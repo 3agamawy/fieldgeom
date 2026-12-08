@@ -46,11 +46,11 @@ std::string along(Vec3 d, Vec3 from, bool even) {
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[along()]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[from_axis()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[number()_3]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

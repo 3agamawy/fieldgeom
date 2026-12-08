@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 254"
-location: "L36"
+community: "Community 153"
+location: "L663"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_153
 ---
 
 # Part
@@ -14,24 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:36)
+`fg::brep::PatchSolver::Part` · in [[patch.cpp]] · [src/brep/patch.cpp:663](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:663)
 
 ```cpp
-struct Part {
-  Graph graph;
-  NodeId root;
-};
+  struct Part {
+    double u0, u1, v0, v1;
+    bool cut;
+    int depth;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[everything()]] - `references` [EXTRACTED]
-- [[graph_2]] - `defines` [EXTRACTED]
-- [[part_of()]] - `references` [EXTRACTED]
-- [[parts()]] - `references` [EXTRACTED]
-- [[root_4]] - `defines` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-settle()_1]] - `references` [EXTRACTED]
+- [[PatchSolver]] - `contains` [EXTRACTED]
+- [[cut]] - `defines` [EXTRACTED]
+- [[depth]] - `defines` [EXTRACTED]
+- [[u0]] - `defines` [EXTRACTED]
+- [[u1]] - `defines` [EXTRACTED]
+- [[v0_2]] - `defines` [EXTRACTED]
+- [[v1_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_153

@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 149"
-location: "L202"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::read_header` · in [[reader_impl.h]] · [src/step/reader_impl.h:202](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:202)
+`fg::step::Reader::read_header` · in [[reader_impl.h]] · [src/step/reader_impl.h:212](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:212)
 
 ```cpp
   void read_header();
 ```
 
-Defined at [src/step/reader.cpp:370](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:370):
+Defined at [src/step/reader.cpp:379](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:379):
 
 ```cpp
 void Reader::read_header() {

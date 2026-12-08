@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 86"
+community: "Community 9"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_9
 ---
 
 # own_frame()
@@ -79,15 +79,15 @@ Frame3 own_frame(const OwnVectors& own,
 - [[Frame3]] - `references` [EXTRACTED]
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
-- [[cross()_2]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
 - [[fingerprint()_1]] - `calls` [INFERRED]
-- [[function_4]] - `references` [EXTRACTED]
+- [[function_6]] - `references` [EXTRACTED]
 - [[norm()_4]] - `calls` [INFERRED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[smallest_group()]] - `calls` [EXTRACTED]
 - [[steps()]] - `calls` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_9

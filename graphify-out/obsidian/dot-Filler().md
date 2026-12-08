@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 158"
-location: "L247"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:247](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:247)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:248](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:248)
 
 ```cpp
   Filler(const FaceSet::Data& d, const Vec3& mid, brick::Tables& t) : d_(d), mid_(mid), t_(t) {}
@@ -22,7 +22,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:247](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Tables_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

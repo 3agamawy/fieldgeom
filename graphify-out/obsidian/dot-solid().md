@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 152"
-location: "L176"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::solid` · in [[reader_impl.h]] · [src/step/reader_impl.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:176)
+`fg::step::Reader::solid` · in [[reader_impl.h]] · [src/step/reader_impl.h:186](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:186)
 
 ```cpp
   void solid(Inst s);

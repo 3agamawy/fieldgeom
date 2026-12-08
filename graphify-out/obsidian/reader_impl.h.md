@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader_impl.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h) · 286 lines
+File [src/step/reader_impl.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h) · 296 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
@@ -40,7 +41,7 @@ Opening comment:
 // part of its boundary reports "step.incomplete_face". Nothing is dropped without one of these.
 ```
 
-> [!abstract]- Full source (286 lines)
+> [!abstract]- Full source (296 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -84,6 +85,8 @@ Opening comment:
 >   Attr basis_curve, curve_3d;
 >   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
 >   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
+>   Attr u_multiplicities, v_multiplicities, u_knots, v_knots;
+>   Attr swept_curve, extrusion_axis, axis_position, axis1, trimmed_sense;
 >   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
 >   Attr major_radius, minor_radius;
 >   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -198,14 +201,22 @@ Opening comment:
 >   bool point3(Inst p, const Context& c, Vec3& out);
 >   bool direction3(Inst d, Vec3& out);
 >   bool frame(Inst placement, const Context& c, Frame3& out);
->   std::uint32_t curve(Inst edge);    // the curve of an edge: always an index into model.curves
+>   std::uint32_t curve(Inst edge);  // the curve of an edge: always an index into model.curves
+>   // The same for a curve instance. `owner`: whose curve it is, in words.
+>   std::uint32_t curve_at(Inst c, const std::string& owner);
 >   std::uint32_t surface(Inst face);  // the surface of a face: always an index into model.surfaces
 >   // The data of a B-spline curve: an index into model.splines, or brep::kNoIndex after
 >   // reporting why they cannot be used.
 >   std::uint32_t spline(Inst curve);
->   // The box of the control points of a B-spline surface, which holds the surface. False after
->   // reporting why there is none.
->   bool surface_box(Inst surface, std::string_view face_text, Box3& out);
+>   // The knots of a B-spline curve or of a surface in one of its two directions, for `count`
+>   // control points. False after reporting why they cannot be used.
+>   bool knots_of(Inst i, Attr multiplicities, Attr knots, std::size_t count, std::int64_t degree,
+>                 std::string_view effect, std::vector<double>& out);
+>   // The control points and weights of a B-spline surface, and the box that holds the surface.
+>   // False after reporting why there is none.
+>   bool surface_box(Inst surface, std::string_view face_text, brep::BSplineSurface& data, Box3& out);
+>   // The curve and the axis of a surface of revolution or of extrusion. False after reporting.
+>   bool swept(Inst surface, std::string_view face_text, brep::Surface& out);
 >   std::uint32_t placeholder_curve(brep::CurveKind kind, Inst source);
 >   std::uint32_t placeholder_surface(brep::SurfaceKind kind, Inst source);
 >
@@ -348,12 +359,12 @@ Opening comment:
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
 - [[reader_units.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
-- [[span_29]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[span_30]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[string_view_34]] - `imports` [EXTRACTED]
-- [[unordered_map_5]] - `imports` [EXTRACTED]
+- [[unordered_map_6]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

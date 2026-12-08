@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 12"
-location: "L85"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PFace` · in [[face_set_data.h]] · [src/brep/face_set_data.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:85)
+`fg::brep::PFace` · in [[face_set_data.h]] · [src/brep/face_set_data.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:87)
 
 ```cpp
 struct PFace {
@@ -22,7 +22,10 @@ struct PFace {
   bool exact = false;  // evaluated. Otherwise only the box counts
   bool boxed = false;  // `box` contains the whole face
   SurfaceGeom g;
-  double sense = 1.0;  // +1: the face's normal is its surface's normal. -1: the opposite
+  // A freeform face. Then `g` says nothing, and neither do `known`, `around` and `tube`.
+  std::shared_ptr<const PatchFace> free;
+  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  double sense = 1.0;       // +1: the face's normal is its surface's normal. -1: the opposite
   // The edges that bound the face, seams left out. Empty: the face is the whole surface.
   std::vector<TrimUse> trim;
   // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
@@ -44,22 +47,26 @@ struct PFace {
 ## Connections
 - [[dot-corners()_1]] - `references` [EXTRACTED]
 - [[dot-face()_3]] - `references` [EXTRACTED]
+- [[dot-freeform()]] - `references` [EXTRACTED]
 - [[dot-tip()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[KnownPoint]] - `references` [EXTRACTED]
 - [[Node_1]] - `references` [EXTRACTED]
+- [[PatchFace]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_3]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
 - [[exact_1]] - `defines` [EXTRACTED]
+- [[face_normal()]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
+- [[free]] - `defines` [EXTRACTED]
 - [[g]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
@@ -72,18 +79,20 @@ struct PFace {
 - [[nodes]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[order]] - `defines` [EXTRACTED]
+- [[parts_2]] - `defines` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
 - [[round_edges()]] - `references` [EXTRACTED]
 - [[sense]] - `defines` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

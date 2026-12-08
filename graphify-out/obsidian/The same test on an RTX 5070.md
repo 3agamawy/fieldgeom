@@ -2,7 +2,7 @@
 source_file: "docs/reports/FORMULA.md"
 type: "document"
 community: "Community 269"
-location: "L67"
+location: "L117"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
+> [!quote] [[FORMULA_10|docs/reports/FORMULA.md]] › The formula of a design on the GPU
 > **The same test on an RTX 5070**
 >
 > You ran `speedtest` on another computer on 2026-12-07, twice: RTX 5070, Ryzen 7 9800X3D slowed to
@@ -31,7 +31,7 @@ tags:
 > The time of the simulations includes the processor looking over all tool places and copying them to
 > the GPU, so the GPU itself may be more than 4 times as fast.
 
-Open in VS Code: [docs/reports/FORMULA.md:67](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:67)
+Open in VS Code: [docs/reports/FORMULA.md:117](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:117)
 <!-- context:end -->
 
 ## Connections

@@ -100,7 +100,7 @@ Detail evaluate_with(const Program& program, const Vec3& p, const EvalOptions& o
 - [[Program]] - `references` [EXTRACTED]
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[evaluate()_2]] - `calls` [EXTRACTED]
+- [[evaluate()_3]] - `calls` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[run()_5]] - `calls` [EXTRACTED]
 - [[witness()]] - `calls` [EXTRACTED]

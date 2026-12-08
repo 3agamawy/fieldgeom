@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L84"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:84)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:85)
 
 ```cpp
 // Brings `best` down to the distance of the face's nearest edge, if that is smaller.
@@ -53,13 +53,13 @@ void try_edges(const FaceSet::Data& d, Scratch& s, const PFace& f, const Vec3& p
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box_distance()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
-- [[near_of()]] - `calls` [EXTRACTED]
+- [[near_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

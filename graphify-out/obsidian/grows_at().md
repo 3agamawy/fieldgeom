@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 268"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_268
 ---
 
 # grows_at()
@@ -30,7 +30,6 @@ Vec3 grows_at(const Stretch& st, const Vec3& x) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_268

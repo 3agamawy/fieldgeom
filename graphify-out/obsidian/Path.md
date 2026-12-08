@@ -50,9 +50,9 @@ struct Path {
 - [[outer_1]] - `defines` [EXTRACTED]
 - [[q]] - `defines` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
-- [[s_1]] - `defines` [EXTRACTED]
+- [[s]] - `defines` [EXTRACTED]
 - [[settle()]] - `references` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
-- [[u]] - `defines` [EXTRACTED]
+- [[u_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

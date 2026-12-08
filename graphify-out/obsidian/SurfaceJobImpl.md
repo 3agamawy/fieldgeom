@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 159"
+community: "Community 54"
 location: "L306"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_54
 ---
 
 # SurfaceJob::Impl
@@ -66,7 +66,7 @@ struct SurfaceJob::Impl final : Job::Core {
 ## Connections
 - [[dot-draw()]] - `method` [EXTRACTED]
 - [[dot-end()]] - `method` [EXTRACTED]
-- [[dot-run()_9]] - `method` [EXTRACTED]
+- [[dot-run()_10]] - `method` [EXTRACTED]
 - [[dot-simple()]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
@@ -76,11 +76,11 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper_1]] - `defines` [EXTRACTED]
-- [[options_2]] - `defines` [EXTRACTED]
-- [[scene_8]] - `defines` [EXTRACTED]
+- [[options_3]] - `defines` [EXTRACTED]
+- [[scene_24]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
-- [[surface_6]] - `defines` [EXTRACTED]
-- [[threads_3]] - `defines` [EXTRACTED]
+- [[surface_20]] - `defines` [EXTRACTED]
+- [[threads_4]] - `defines` [EXTRACTED]
 - [[use_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_54

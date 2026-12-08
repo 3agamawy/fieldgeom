@@ -29,10 +29,10 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:135](vscode://file/C:/Users/3agamawy
 - [[Hash]] - `references` [EXTRACTED]
 - [[Sample_13]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[index_1]] - `defines` [EXTRACTED]
-- [[samples_3]] - `defines` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[index]] - `defines` [EXTRACTED]
+- [[samples_4]] - `defines` [EXTRACTED]
+- [[uint32_t_68]] - `references` [EXTRACTED]
 - [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

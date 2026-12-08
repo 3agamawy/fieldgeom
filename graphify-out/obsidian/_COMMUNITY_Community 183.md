@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[FootF]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[n_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[off_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[s_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[off_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[s_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[sense_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[stretch_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[valid]] - code - include/fieldgeom/brep/brick_kernel.h

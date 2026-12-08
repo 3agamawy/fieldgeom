@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_40
 ---
 
 # formula.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/compile/formula.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp) · 522 lines
+File [src/compile/formula.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp) · 541 lines
 
 Recent commits:
 
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (522 lines)
+> [!abstract]- Full source (541 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/compile/formula.h"
@@ -49,14 +50,7 @@ Opening comment:
 > constexpr std::size_t kMostSteps = 4096;
 > constexpr int kMostLevels = 500;
 >
-> // A simple shape in its place, in float64: q = turn * (p - at), and sizes in world millimetres.
-> struct Shape {
->   double at[3] = {0.0, 0.0, 0.0};
->   double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
->   double k[4] = {0.0, 0.0, 0.0, 0.0};
->   double round = 0.0;  // of a plate
->   std::uint32_t kind = 0;
-> };
+> using Shape = Formula::Shape;
 > Shape shape_of(const Leaf& leaf) {
 >   Shape s;
 >   double scale = 1.0;
@@ -415,8 +409,7 @@ Opening comment:
 >         s.upright = 1;
 >         s.k[0] = static_cast<float>(flip ? -in.c.mid() : in.c.mid());
 >         s.k[1] = static_cast<float>(in.c.rad() + 2.0 * kU * std::fabs(in.c.mid()));
->         out_.steps.push_back(s);
->         out_.from.push_back(0);
+>         put(s);
 >         return true;
 >       }
 >       case Op::Min:
@@ -429,13 +422,17 @@ Opening comment:
 >   }
 >
 >  private:
+>   void put(const f::Step& s, const Shape& shape = {}, std::uint32_t from = 0) {
+>     out_.steps.push_back(s);
+>     out_.shapes.push_back(shape);
+>     out_.from.push_back(from);
+>   }
 >   void leaf(const Shape& s, std::uint32_t from, bool flip, f::Op op) {
 >     f::Step step = step_of(s, out_.centre);
 >     step.open = flip && bounded_ ? open_faces(s) : 0;
 >     step.flip = flip ? 1 : 0;
 >     step.op = op;
->     out_.steps.push_back(step);
->     out_.from.push_back(from);
+>     put(step, s, from);
 >   }
 >
 >   // The flat faces of a cut that the whole part is on the inner side of. Cutting on beyond them
@@ -443,6 +440,7 @@ Opening comment:
 >   std::uint32_t open_faces(const Shape& s) const {
 >     const int first = s.kind == 2 ? 0 : 2;  // axis
 >     const int low = s.kind == 2 ? 0 : (s.kind == 3 ? 1 : 0);
+>     if (s.kind == 5) return open_cone(s);
 >     if (s.kind != 2 && s.kind != 3 && s.kind != f::kPlate) return 0;
 >     std::uint32_t open = 0;
 >     const Vec3 half = 0.5 * (program_.bounds.hi - program_.bounds.lo);
@@ -457,6 +455,17 @@ Opening comment:
 >       if (mid + reach < k - 1e-6) open |= 1U << (face + 1);
 >     }
 >     return open == 63U ? 0U : open;
+>   }
+>
+>   // Only its wide end: its side goes on from there.
+>   std::uint32_t open_cone(const Shape& s) const {
+>     const Vec3 half = 0.5 * (program_.bounds.hi - program_.bounds.lo);
+>     double mid = 0.0;
+>     for (int j = 0; j < 3; ++j) mid += s.turn[2][j] * (out_.centre[j] - s.at[j]);
+>     const double reach = std::fabs(s.turn[2][0]) * half.x + std::fabs(s.turn[2][1]) * half.y +
+>                          std::fabs(s.turn[2][2]) * half.z;
+>     if (s.k[1] > s.k[0]) return mid + reach < s.k[2] - 1e-6 ? 4U : 0U;
+>     return s.k[0] > s.k[1] && mid - reach > -s.k[2] + 1e-6 ? 2U : 0U;
 >   }
 >
 >   // A whole chain of joins, or of cuts, at once. The negative of one is the other.
@@ -493,12 +502,11 @@ Opening comment:
 >         f::Step s{};
 >         s.op = least ? f::kMinTop : f::kMaxTop;
 >         s.upright = 1;
->         out_.steps.push_back(s);
->         out_.from.push_back(0);
+>         put(s);
 >       }
 >       first = false;
 >     }
->     const auto put = [&](const Shape& s, std::uint32_t from, bool turned) {
+>     const auto next = [&](const Shape& s, std::uint32_t from, bool turned) {
 >       leaf(s, from, turned, first ? f::kLoad : (least ? f::kMinLeaf : f::kMaxLeaf));
 >       first = false;
 >     };
@@ -507,13 +515,13 @@ Opening comment:
 >       // Only where the boxes are joined: metal by a union, or air by cuts.
 >       if (least != turned) {
 >         for (Plates::Plate& p : Plates(group).find()) {
->           put(p.shape, Formula::kPlateFrom + static_cast<std::uint32_t>(out_.plates.size()),
->               turned);
+>           next(p.shape, Formula::kPlateFrom + static_cast<std::uint32_t>(out_.plates.size()),
+>                turned);
 >           out_.plates.push_back(std::move(p.faces));
 >         }
 >       }
 >       for (const Group& g : group) {
->         if (!g.used) put(g.shape, g.leaf, turned);
+>         if (!g.used) next(g.shape, g.leaf, turned);
 >       }
 >     }
 >     return true;
@@ -545,8 +553,20 @@ Opening comment:
 >     out.centre[1] = mid.y;
 >     out.centre[2] = mid.z;
 >   }
->   return Maker(program, out, why)
->       .add(static_cast<std::uint32_t>(program.tape.size() - 1), false, 0, 0);
+>   if (!Maker(program, out, why)
+>            .add(static_cast<std::uint32_t>(program.tape.size() - 1), false, 0, 0)) {
+>     return false;
+>   }
+>   out.grown = std::ranges::any_of(out.steps, [](const f::Step& s) { return s.op == f::kOffset; });
+>   const Vec3 half = 0.5 * (program.bounds.hi - program.bounds.lo);
+>   const double most = std::max({half.x, half.y, half.z});
+>   if (std::isfinite(most) && most > 0.0 && !out.grown && out.steps.size() <= f::kMostActive) {
+>     for (int i = 0; i < 3; ++i) {
+>       const double own = i == 0 ? half.x : (i == 1 ? half.y : half.z);
+>       out.cell[i] = static_cast<float>(std::max(1.001 * own, 0.4 * most) / 5.0);
+>     }
+>   }
+>   return true;
 > }
 >
 > }  // namespace fg::compile
@@ -557,13 +577,12 @@ Opening comment:
 - [[Group_1]] - `contains` [EXTRACTED]
 - [[Maker]] - `contains` [EXTRACTED]
 - [[Plates]] - `contains` [EXTRACTED]
-- [[Shape_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[make_formula()]] - `contains` [EXTRACTED]
-- [[shape_of()]] - `contains` [EXTRACTED]
+- [[shape_of()_1]] - `contains` [EXTRACTED]
 - [[step_of()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 173"
+community: "Community 186"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_186
 ---
 
 # shape.h
@@ -150,6 +150,7 @@ Opening comment:
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.cpp]] - `imports` [EXTRACTED]
+- [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[history.h]] - `imports` [EXTRACTED]
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
@@ -157,7 +158,7 @@ Opening comment:
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[string_view_34]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_186

@@ -46,7 +46,7 @@ const Loaded& loaded(const std::string& file) {
 
 ## Connections
 - [[Loaded]] - `references` [EXTRACTED]
-- [[TEST()_28]] - `calls` [EXTRACTED]
+- [[TEST()_29]] - `calls` [EXTRACTED]
 - [[face_cloud()]] - `calls` [INFERRED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]

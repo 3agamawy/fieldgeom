@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 212"
-location: "L46"
+community: "Community 80"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_80
 ---
 
 # list
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:46)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:103)
 
 ```cpp
-  std::string note;  // when there are none: why
-  std::vector<Slice> list;
+  std::vector<Feature> list;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slices]] - `defines` [EXTRACTED]
+- [[Features]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_80

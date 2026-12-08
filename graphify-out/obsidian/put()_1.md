@@ -1,12 +1,12 @@
 ---
-source_file: "tests/determinism_test.cpp"
+source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 274"
-location: "L80"
+community: "Community 272"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/Community_272
 ---
 
 # put()
@@ -14,30 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[determinism_test.cpp]] · [tests/determinism_test.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:80)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:38)
 
 ```cpp
-// Numbers go into the digest byte by byte, lowest first, so that it does not depend on how the
-// machine stores them.
-void put(fg::Sha256& h, std::uint64_t v) {
-  std::uint8_t bytes[8];
-  for (int i = 0; i < 8; ++i) {
-    bytes[i] = static_cast<std::uint8_t>(v >> (8 * i));
+// The bytes of a number, lowest first, whatever the machine.
+template <typename Bits>
+void put(std::vector<unsigned char>& out, Bits bits) {
+  for (std::size_t k = 0; k < sizeof(Bits); ++k) {
+    out.push_back(static_cast<unsigned char>((bits >> (8 * k)) & 0xff));
   }
-  h.update(bytes);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `references` [EXTRACTED]
-- [[Sha256]] - `references` [EXTRACTED]
-- [[Status_5]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [INFERRED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[determinism_test.cpp]] - `contains` [EXTRACTED]
-- [[digest_of()]] - `calls` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
-- [[uint64_t_20]] - `references` [EXTRACTED]
+- [[put_f32()]] - `calls` [EXTRACTED]
+- [[put_f32_up()]] - `calls` [EXTRACTED]
+- [[put_f64()]] - `calls` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
+- [[view_slices.cpp]] - `contains` [EXTRACTED]
+- [[view_slices_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_274
+#graphify/code #graphify/EXTRACTED #community/Community_272

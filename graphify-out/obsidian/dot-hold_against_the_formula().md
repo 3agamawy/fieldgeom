@@ -77,9 +77,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:928](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[dot-inside()_1]] - `calls` [EXTRACTED]
 - [[dot-join()_2]] - `calls` [EXTRACTED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-on_face()]] - `calls` [EXTRACTED]
@@ -87,7 +87,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:928](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[FaceSet_9]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[grown()]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [INFERRED]
 - [[value_6]] - `calls` [INFERRED]

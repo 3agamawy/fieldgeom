@@ -31,10 +31,10 @@ FG_HD int size_of(std::uint32_t head) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[evaluate()_4]] - `calls` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 - [[vote()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

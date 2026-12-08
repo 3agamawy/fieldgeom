@@ -38,7 +38,7 @@ struct ToolBalls {
 - [[holder]] - `defines` [EXTRACTED]
 - [[larger]] - `defines` [EXTRACTED]
 - [[miss_1]] - `defines` [EXTRACTED]
-- [[uint32_t_13]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_146

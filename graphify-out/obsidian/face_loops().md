@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L226"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:226](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:226)
+in [[brep_support.h]] · [tests/brep_support.h:238](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:238)
 
 ```cpp
 inline LoopPoints face_loops(const brep::Model& m, const brep::Face& face, int per_edge) {
@@ -28,10 +28,10 @@ inline LoopPoints face_loops(const brep::Model& m, const brep::Face& face, int p
 <!-- context:end -->
 
 ## Connections
-- [[Face_8]] - `references` [EXTRACTED]
+- [[Face_9]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
 - [[Model_5]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[loop_points()]] - `calls` [EXTRACTED]
 - [[to_boundary()]] - `calls` [EXTRACTED]

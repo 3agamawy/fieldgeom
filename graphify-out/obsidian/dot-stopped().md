@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 7"
-location: "L147"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::stopped` · in [[reader_impl.h]] · [src/step/reader_impl.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:147)
+`fg::step::Reader::stopped` · in [[reader_impl.h]] · [src/step/reader_impl.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:149)
 
 ```cpp
   bool stopped();
 ```
 
-Defined at [src/step/reader.cpp:356](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:356):
+Defined at [src/step/reader.cpp:365](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:365):
 
 ```cpp
 bool Reader::stopped() {

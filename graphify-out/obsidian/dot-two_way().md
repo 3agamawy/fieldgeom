@@ -27,7 +27,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:88](vscode://file/C:/Use
 
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[dot-turned()_1]] - `calls` [EXTRACTED]
 - [[dot-vector()_1]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]

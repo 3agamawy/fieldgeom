@@ -177,8 +177,9 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
-- [[span_29]] - `imports` [EXTRACTED]
+- [[patch.h]] - `imports` [EXTRACTED]
+- [[span_30]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

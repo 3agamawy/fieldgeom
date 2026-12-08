@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 86"
-location: "L656"
+community: "Community 91"
+location: "L699"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_91
 ---
 
 # .corners()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:656)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:699](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:699)
 
 ```cpp
   // Adds the corners of one face to the normals of its vertices.
@@ -40,7 +40,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/
         const Vec3 arrive = travel(d, pin, along_in, along_in);
         const Vec3 leave = travel(d, pout, !along_out, along_out);
         IVec3 box;
-        if (!normal_at(f.g, IVec3(m.vertices[v].point), box)) {
+        if (!face_normal(f, IVec3(m.vertices[v].point), box)) {
           vertex_bad[v] = 1;  // the apex of a cone, a point of an axis
           continue;
         }
@@ -66,14 +66,12 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:656](vscode://file/C:/
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
-- [[Face_29]] - `references` [EXTRACTED]
+- [[Face_34]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[normal_at()]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
+- [[face_normal()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_91

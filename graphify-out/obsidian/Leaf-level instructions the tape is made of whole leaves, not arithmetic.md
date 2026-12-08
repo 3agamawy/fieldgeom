@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 293"
 location: "L610"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # Leaf-level instructions: the tape is made of whole leaves, not arithmetic
@@ -21,7 +21,7 @@ tags:
 >   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
 >   result (identity, closest point, distance class, error bound) are properties of leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:650](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:650)
+Open in VS Code: [docs/ARCHITECTURE.md:685](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:685)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:650](vscode://file/C:/Users/3agamawy/fiel
 - [[N2 tape instructions are whole primitives, not arithmetic operations]] - `semantically_similar_to` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

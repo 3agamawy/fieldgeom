@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 19
 ---
 
 # Community 232
 
-**Members:** 6 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Arc_2]] - code - src/brep/trim.cpp
-- [[Kind]] - code - src/brep/trim.cpp
-- [[Ray_1]] - code - src/brep/trim.cpp
-- [[Rim]] - code - src/brep/trim.cpp
-- [[Ruling]] - code - src/brep/trim.cpp
-- [[Tube_1]] - code - src/brep/trim.cpp
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_13]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-product()_1]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
+- [[Writer_1]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +42,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[Kind]] - degree 6, connects to 1 community
+- [[Writer_1]] - degree 17, connects to 2 communities
+- [[real()]] - degree 9, connects to 2 communities
+- [[dot-text()_2]] - degree 5, connects to 2 communities
+- [[dot-point()_2]] - degree 5, connects to 1 community
+- [[extrusion()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/race.py"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 68"
-location: "L266"
+community: "Community 46"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_46
 ---
 
 # draw()
@@ -14,21 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[race.py]] · [tools/race.py:266](vscode://file/C:/Users/3agamawy/fieldgeom/tools/race.py:266)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:37)
 
-```python
-            def draw(work):
-                times = []
-                for _ in range(3):
-                    BRepTools.Clean_s(shape)
-                    start = time.perf_counter()
-                    work()
-                    times.append(time.perf_counter() - start)
-                return sorted(times)[1]
+```cpp
+Drawn draw(const std::string& path, unsigned threads = std::thread::hardware_concurrency()) {
+  Drawn out;
+  fg::api::EngineConfig config;
+  config.threads = threads;
+  out.engine = fg::api::Engine::create(config);
+  const auto load = out.engine->load_file(path);
+  EXPECT_EQ(load->wait(), fg::api::JobState::Succeeded) << load->failure();
+  out.scene = load->scene();
+  const auto job = out.engine->surface(out.scene);
+  EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+  out.surface = job->surface();
+  return out;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[run()_6]] - `contains` [EXTRACTED]
+- [[Drawn]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[mesh_test.cpp]] - `contains` [EXTRACTED]
+- [[scene_22]] - `calls` [EXTRACTED]
+- [[string_71]] - `references` [EXTRACTED]
+- [[surface_19]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_46

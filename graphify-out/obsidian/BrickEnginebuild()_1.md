@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L727"
+location: "L828"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::build` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:727](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:727)
+`fg::gpu::BrickEngine::build` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:828](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:828)
 
 ```text
 std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& tables, double& seconds,
@@ -37,7 +37,7 @@ std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& table
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

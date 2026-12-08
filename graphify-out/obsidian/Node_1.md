@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 122"
-location: "L65"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Node` · in [[face_set_data.h]] · [src/brep/face_set_data.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:65)
+`fg::brep::Node` · in [[face_set_data.h]] · [src/brep/face_set_data.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:67)
 
 ```cpp
 // A node of a hierarchy of boxes: over the faces of the solid, or over the edges of one face.
@@ -31,11 +31,11 @@ struct Node {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[box_4]] - `defines` [EXTRACTED]
+- [[box_5]] - `defines` [EXTRACTED]
 - [[child]] - `defines` [EXTRACTED]
-- [[count_2]] - `defines` [EXTRACTED]
+- [[count_3]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[first]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Community 232"
 location: "L958"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_232
 ---
 
 # Writer
@@ -102,22 +102,22 @@ class Writer:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_9]] - `method` [EXTRACTED]
-- [[dot-add()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-add()_13]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
 - [[dot-direction()_1]] - `method` [EXTRACTED]
 - [[dot-line_of()]] - `method` [EXTRACTED]
 - [[dot-placement()]] - `method` [EXTRACTED]
-- [[dot-point()_1]] - `method` [EXTRACTED]
+- [[dot-point()_2]] - `method` [EXTRACTED]
 - [[dot-product()_1]] - `method` [EXTRACTED]
 - [[dot-reserve()]] - `method` [EXTRACTED]
-- [[dot-set()_1]] - `method` [EXTRACTED]
+- [[dot-set()_2]] - `method` [EXTRACTED]
 - [[dot-text()_2]] - `method` [EXTRACTED]
 - [[Collects the instances of one file. One instance per line, so lines are known.]] - `rationale_for` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_232

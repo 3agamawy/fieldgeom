@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_26
 ---
 
 # cli_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 900 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 914 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `7a096ca06` · fg view: a slice shows a distance only where the engine certified one
-- 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
-- and 6 earlier
+- and 7 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (900 lines)
+> [!abstract]- Full source (914 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -696,8 +696,21 @@ Opening comment:
 >   }
 > }
 >
+> // cylinder_swept.stp with its surface of revolution turned into a kind that is not read, so that
+> // nothing says how far the face reaches.
+> std::string without_a_box(const fs::path& dir) {
+>   std::string text = read_file(data("cylinder_swept.stp"));
+>   const std::string kind = "SURFACE_OF_REVOLUTION";
+>   text.replace(text.find(kind), kind.size(), "OFFSET_SURFACE");
+>   fs::create_directories(dir);
+>   const fs::path path = dir / "without_a_box.stp";
+>   std::ofstream(path, std::ios::binary) << text;
+>   return path.string();
+> }
+>
 > TEST(Slices, AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy) {
->   const Loaded swept = load("cylinder_swept.stp");
+>   const fs::path dir = fresh_folder("no_box");
+>   const Loaded swept = load_path(without_a_box(dir));
 >   fg::cli::Slices slices = fg::cli::plan_slices(*swept.scene, 5, 81);
 >   EXPECT_TRUE(slices.list.empty());
 >   EXPECT_NE(slices.note.find("no box"), std::string::npos) << slices.note;
@@ -714,6 +727,7 @@ Opening comment:
 >   slices = fg::cli::plan_slices(*box.scene, 0, 81);
 >   EXPECT_TRUE(slices.list.empty());
 >   EXPECT_FALSE(slices.note.empty());
+>   fs::remove_all(dir);
 > }
 >
 > TEST(Cli, ViewTakesTheNumberOfSlices) {
@@ -738,7 +752,7 @@ Opening comment:
 >     EXPECT_NE(r.err.find("--slices"), std::string::npos) << r.err;
 >   }
 >   // A solid that the field cannot bound is drawn, and the line says what is missing.
->   r = run({"view", data("cylinder_swept.stp"), "--out", dir.string()});
+>   r = run({"view", without_a_box(dir), "--out", dir.string()});
 >   EXPECT_NE(r.out.find("no slices: "), std::string::npos) << r.out;
 >   fs::remove_all(dir);
 > }
@@ -942,7 +956,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_2]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
@@ -973,12 +987,13 @@ Opening comment:
 - [[read_file()_1]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
+- [[without_a_box()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_26

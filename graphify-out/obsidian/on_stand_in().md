@@ -34,7 +34,7 @@ Vec3 on_stand_in(const fg::brep::ShortArc& arc, double s) {
 - [[TEST()_2]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

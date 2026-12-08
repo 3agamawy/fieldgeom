@@ -98,12 +98,12 @@ def write_parts(out):
            diags=lambda w, sh, m: [
                ('brep.open_loop', sh.solids[0][1]['ids']['face'][3], 0, 1),
 ```
-*… 231 more lines: [tools/gen_step_fixtures.py:1448-1758](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1448)*
+*… 223 more lines: [tools/gen_step_fixtures.py:1448-1750](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1448)*
 <!-- context:end -->
 
 ## Connections
 - [[Units_1]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [EXTRACTED]
@@ -112,7 +112,7 @@ def write_parts(out):
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()_4]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [EXTRACTED]
 - [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
@@ -123,7 +123,7 @@ def write_parts(out):
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_9]] - `calls` [EXTRACTED]
+- [[main()_10]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[no_part()]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `indirect_call` [INFERRED]

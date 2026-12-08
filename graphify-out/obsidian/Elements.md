@@ -54,7 +54,7 @@ class Elements {
 - [[dot-blob()]] - `method` [EXTRACTED]
 - [[dot-same_skin()]] - `method` [EXTRACTED]
 - [[dot-see()]] - `method` [EXTRACTED]
-- [[dot-size()_4]] - `method` [EXTRACTED]
+- [[dot-size()_5]] - `method` [EXTRACTED]
 - [[Builder_1]] - `references` [EXTRACTED]
 - [[Element]] - `references` [EXTRACTED]
 - [[Place_3]] - `contains` [EXTRACTED]
@@ -62,6 +62,6 @@ class Elements {
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[list_]] - `defines` [EXTRACTED]
 - [[places_]] - `defines` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

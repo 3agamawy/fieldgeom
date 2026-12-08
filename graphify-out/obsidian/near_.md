@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 9"
-location: "L808"
+community: "Community 155"
+location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_155
 ---
 
 # near_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:808](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:808)
+in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:506](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:506)
 
 ```cpp
-  std::vector<std::uint32_t> near_;
+  double near_ = 0.0;  // an edge is on the surface when it is within this of it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `defines` [EXTRACTED]
+- [[PatchTracer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_155

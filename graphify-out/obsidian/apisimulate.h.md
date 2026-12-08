@@ -151,9 +151,8 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[simulator.h]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

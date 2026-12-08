@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
 community: "Community 25"
-location: "L25"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:25)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:37)
 
 ```cpp
   std::vector<std::uint32_t> from;        // per step: its leaf, or kPlateFrom + where in `plates`

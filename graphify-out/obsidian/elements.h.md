@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 284"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_173
 ---
 
 # elements.h
@@ -122,6 +122,6 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_173

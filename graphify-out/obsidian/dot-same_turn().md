@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L258"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:258](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:258)
+in [[formula.cpp]] · [src/compile/formula.cpp:251](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:251)
 
 ```cpp
   static bool same_turn(const Shape& a, const Shape& b) {
@@ -31,6 +31,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:258](vscode://file/C:/Users/3agam
 - [[dot-crossed()]] - `calls` [EXTRACTED]
 - [[dot-deepen()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

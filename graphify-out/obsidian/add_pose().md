@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L354"
+location: "L475"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,9 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:354](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:354)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:475](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:475)
 
 ```cpp
+// Turns what a pose says into what it adds to its run. `listed`: it is on the open list.
 FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bool listed) {
   Score s = o.known;
   s.pose = s.clearance < kFar ? pose : kNoPose;
@@ -32,11 +33,11 @@ FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bo
 ## Connections
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
+- [[post()_1]] - `calls` [INFERRED]
 - [[score()]] - `calls` [INFERRED]
-- [[score_poses()]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

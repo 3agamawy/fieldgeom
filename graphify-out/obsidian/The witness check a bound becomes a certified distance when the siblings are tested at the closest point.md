@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 16"
+community: "Community 293"
 location: "L684"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # The witness check: a bound becomes a certified distance when the siblings are tested at the closest point
@@ -16,47 +16,12 @@ tags:
 
 **Why:** If the check fails nothing is claimed and the status stays bound-only
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
-> ```cpp
-> namespace fg::eval {
->
-> enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
->
-> struct PatchId { std::uint64_t node; std::uint32_t face; std::uint32_t instance; };
->
-> struct Sample {
->   double value;         // field value in mm, negative inside
->   double error_bound;   // >= 0, mm; meaning depends on status, below
->   Vec3 gradient;        // gradient of the winning leaf, in world axes
->   PatchId patch;        // the winning leaf and which of its faces
->   Status status;
-> };
->
-> struct Range { double lo, hi; };    // guaranteed: lo <= f(x) <= hi for every x in the box
->
-> enum class Certify : std::uint8_t { None, Witness, Exact };
-> struct EvalOptions {
->   bool gradient = true;
->   Certify certify = Certify::Witness;
->   double exact_tolerance_mm = 0.0;      // for Certify::Exact
->   std::uint32_t exact_budget = 0;       // maximum branch-and-bound steps for Certify::Exact
->   double within_mm = 0.0;               // above 0: a certified value may be off by this, on top of the
->                                         // file's gaps, and a GPU may answer. 0: the reference, bit for bit
-> };
->
-> class Evaluator {
->  public:
->   virtual void eval(std::span<const Vec3> points, const EvalOptions&,
->                     std::span<Sample> out) const = 0;
->   virtual void range(std::span<const Box3> boxes, std::span<Range> out) const = 0;
->   virtual std::size_t batch() const;    // how many points to ask for at once
->   virtual ~Evaluator() = default;
-> };
->
-> }  // namespace fg::eval
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
+> - **Leaf-level instructions.** Keeter's tapes are made of arithmetic operations, which is right for
+>   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
+>   result (identity, closest point, distance class, error bound) are properties of leaves.
 
-Open in VS Code: [docs/ARCHITECTURE.md:684](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:684)
+Open in VS Code: [docs/ARCHITECTURE.md:685](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:685)
 
 Groups it belongs to:
 
@@ -75,4 +40,4 @@ Groups it belongs to:
 - [[The witness check moves into P2]] - `references` [INFERRED]
 - [[What a result from a face set promises certified, with rounding, in-trim and tolerance terms]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_293

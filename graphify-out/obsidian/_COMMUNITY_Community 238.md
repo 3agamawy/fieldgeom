@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 17
 ---
 
 # Community 238
 
-**Members:** 11 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error_3]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_4]] - code - bench/harness.h
-- [[options_3]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions]] - code - bench/harness.h
+- [[RefPart]] - code - tests/assembly_test.cpp
+- [[Truth]] - code - tests/assembly_test.cpp
+- [[assembly_points()]] - code - tests/assembly_test.cpp
+- [[box_of()_1]] - code - tests/assembly_test.cpp
+- [[margin_1]] - code - tests/assembly_test.cpp
+- [[mt19937_64_7]] - code
+- [[nearest_5]] - code - tests/assembly_test.cpp
+- [[part_10]] - code - tests/assembly_test.cpp
+- [[path_7]] - code - tests/assembly_test.cpp
+- [[program_6]] - code - tests/assembly_test.cpp
+- [[reference()]] - code - tests/assembly_test.cpp
+- [[second]] - code - tests/assembly_test.cpp
+- [[shared_ptr_20]] - code
+- [[size_t_24]] - code
+- [[truth()]] - code - tests/assembly_test.cpp
+- [[value_7]] - code - tests/assembly_test.cpp
+- [[vector_50]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[RefPart]] - degree 13, connects to 4 communities
+- [[assembly_points()]] - degree 8, connects to 4 communities
+- [[reference()]] - degree 6, connects to 4 communities
+- [[truth()]] - degree 6, connects to 3 communities
+- [[box_of()_1]] - degree 5, connects to 2 communities

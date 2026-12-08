@@ -16,11 +16,15 @@ tags:
 
 **Why:** Recommendation: keep all four possible and decide after GATE 1 with measurements
 
-> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › C. Product questions that do not block Phase 1
->
-> **C1. Where does the GPU run for customers?** Not decided, and the engine does not depend on it.
+> [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › A. Affecting Phase 1 results now
+> | What the file does | Files | What we could do |
+> |---|---|---|
+> | An edge is used four times: two parts of a solid touch along a line | 27 | Read it as valid: each pair of faces is told apart by direction and angle. No repair of the file |
+> | The same, and loops whose edges are not listed in order | 12 | The same, and put the edges of a loop in order |
+> | Two faces disagree about which side is outside (mirrored fillets) | 22 | Turn the face round, with a warning. That is a repair, and the brief rules out healing |
+> | Both the first and the third | 1 | Both |
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:288](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:288)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:146](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:146)
 <!-- context:end -->
 
 ## Connections

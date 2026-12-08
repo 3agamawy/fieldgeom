@@ -42,13 +42,13 @@ struct EntityInfo {
 - [[label]] - `defines` [EXTRACTED]
 - [[layout]] - `defines` [EXTRACTED]
 - [[name]] - `defines` [EXTRACTED]
-- [[pair_1]] - `references` [EXTRACTED]
+- [[pair_2]] - `references` [EXTRACTED]
 - [[role_2]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 - [[string_view_2]] - `references` [EXTRACTED]
 - [[supers]] - `defines` [EXTRACTED]
 - [[uint16_t]] - `references` [EXTRACTED]
-- [[uint64_t_1]] - `references` [EXTRACTED]
+- [[uint64_t]] - `references` [EXTRACTED]
 - [[vector_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

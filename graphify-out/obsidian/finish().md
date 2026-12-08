@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 188"
-location: "L625"
+community: "Community 163"
+location: "L987"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_163
 ---
 
 # finish()
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:625](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:625)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:987](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:987)
 
 ```cpp
 // What run() said about the point, with the looks for the end that is missing.
-FG_HD Answer finish(const View& v, const Point& p, const Slot& s) {
+template <Look kLook = kAll>
+FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
   const Step l = step_at(v, s.step);
   const Near n = near_of(l, p);
   const V deeper = times(l.flip != 0U ? 1.0F : -1.0F, n.hair);  // a hair into the metal
@@ -28,50 +29,31 @@ FG_HD Answer finish(const View& v, const Point& p, const Slot& s) {
   a.lo = at_least(s);
   a.hi = (s.facts & kUpper) != 0U ? s.hi : kFar;
   V to = n.to;
-  if (a.hi == kFar) {
-    const V metal = sum(n.to, deeper);
-    if (inside(run(v, moved(p, metal)))) {
-      a.hi = most_of(metal);
-    } else if (a.lo > 0.0F) {
-      Hint h;
-      run(v, p, h);
-      a.lo = max_of(a.lo, h.lo);
-      const float far = length(h.line);
-      if (far > 0.0F) {
-        const V edge = times(1.0F + 8.0F * h.e / far, h.line);
-        if (inside(run(v, moved(p, edge)))) {
-          a.hi = most_of(edge);
-          to = h.line;
+  float noise = n.e;
+  // The far end: in the metal behind the surface, or in the air. Right at the surface neither end
+  // is known, and both are looked for.
+  float lost = a.hi == kFar ? 1.0F : (a.lo == -kFar ? -1.0F : 0.0F);
+  while (lost != 0.0F) {
+    const V behind = sum(n.to, times(lost, deeper));
+    const Slot t = run(v, moved(p, behind));
+    if (lost > 0.0F ? inside(t) : outside(t)) {
+      (lost > 0.0F ? a.hi : a.lo) = lost * most_of(behind);
+    } else if constexpr (kLook != kQuick) {
+      if (kLook == kEdges || v.edges != nullptr) {
+        if (lost > 0.0F ? a.lo > 0.0F : a.hi < 0.0F) {
+          close_look(v, p, lost > 0.0F, a, to, noise);
         }
       }
-      if (h.has && a.hi - a.lo > 12.0F * n.e) {
-        // The rim is on from c to the next shape.
-        const Point c = moved(p, h.to);
-        const Slot t = run(v, c);
-        const Step next = step_at(v, t.step);
-        const Near m = near_of(next, c);
-        const float way = length(h.to);
-        const float down = max_of(way - 2.0F * h.e - h.slack, 0.0F);
-        const float aside = max_of(at_least(t) - 2.0F * h.e - h.slack, 0.0F);
-        a.lo = max_of(a.lo, min_of((1.0F - 1.0e-6F) * length(down, aside), h.other));
-        const V rim = sum(h.to, m.to);
-        const V behind = sum(sum(rim, times(next.flip != 0U ? 1.0F : -1.0F, m.hair)),
-                             times(2.5F * h.e / way, h.to));
-        if (most_of(behind) < a.hi && inside(run(v, moved(p, behind)))) {
-          a.hi = most_of(behind);
-          to = rim;
-          a.step = t.step;
-          a.face = m.face;
+      if constexpr (kLook == kAll) {
+        if ((v.edges == nullptr || v.spaces != 0U) && lost > 0.0F && a.lo > 0.0F &&
+            a.hi - a.lo > 16.0F * noise) {
+          rim_look(v, p, n.e, a, to);
         }
       }
     }
-  } else if (a.lo == -kFar) {
-    const V air = sum(n.to, times(-1.0F, deeper));
-    if (outside(run(v, moved(p, air)))) {
-      a.lo = -most_of(air);
-    }
+    lost = lost > 0.0F && a.lo == -kFar ? -1.0F : 0.0F;
   }
-  a.state = a.hi - a.lo <= 16.0F * n.e ? kExact : (a.lo > 0.0F || a.hi < 0.0F ? kSide : kNothing);
+  a.state = a.hi - a.lo <= 16.0F * noise ? kExact : (a.lo > 0.0F || a.hi < 0.0F ? kSide : kNothing);
   const bool touching = length(to) <= 16.0F * n.e;
   const bool in_air = a.lo > 0.0F || (a.hi >= 0.0F && s.lo + s.hi > 0.0F);
   to = touching ? deeper : to;
@@ -85,23 +67,23 @@ FG_HD Answer finish(const View& v, const Point& p, const Slot& s) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[at_least()]] - `calls` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
-- [[inside()_1]] - `calls` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[evaluate()_2]] - `calls` [EXTRACTED]
+- [[inside()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
-- [[max_of()]] - `calls` [EXTRACTED]
-- [[min_of()]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
-- [[moved()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[moved()_1]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[rim_look()]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
-- [[times()_1]] - `calls` [EXTRACTED]
+- [[times()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Community 266"
-location: "L608"
+location: "L617"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:608](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:608)
+in [[reader.cpp]] · [src/step/reader.cpp:617](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:617)
 
 ```cpp
 class StepImporter final : public io::Importer {

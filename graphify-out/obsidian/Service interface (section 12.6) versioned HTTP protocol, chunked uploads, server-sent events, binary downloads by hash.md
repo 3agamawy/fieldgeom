@@ -14,17 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
-> *As built in step 2c* (`graph/history.h`; `DECISIONS.md`, L8 to L10). Eleven commands exist as
-> typed values, under the names their JSON form will have: `graph.set_param`, `graph.add_node`,
-> `graph.set_node`, `graph.suppress`, `graph.remove_node`, `graph.set_root`, `feature.declare`,
-> `feature.set`, `feature.remove`, `datum.add` and `datum.remove`. Several applied together are one
-> history entry and are all applied or none. `History` holds whole shapes, so a revision does not
-> yet share what it did not change with the one before, and an edit after an undo drops what was
-> undone instead of starting a branch. The command record with `type`, `version` and JSON `args`
-> comes with the service (P4).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
+> As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`; step 3 made it 0.3.0 with
+> `Engine::surface` and its `SurfaceJob`, the drawn surface): there is no `Project` yet.
+> `Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
+> `Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
+> building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)
+> only after it succeeded; `wait()` returns the final state and `failure()` the reason in words. A
+> batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
+> samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1187](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1187)
+Open in VS Code: [docs/ARCHITECTURE.md:1186](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1186)
 <!-- context:end -->
 
 ## Connections

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L98"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:98)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:102)
 
 ```cpp
 // A box around one edge, whatever its curve. `pieces`: the edge's stretch of a B-spline curve,
@@ -70,10 +70,10 @@ bool edge_box(const Model& m, const Edge& e, const PieceCurve* pieces, Box3& out
 ## Connections
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Edge]] - `references` [EXTRACTED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Edge_13]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_2]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inside_its_points()]] - `calls` [INFERRED]

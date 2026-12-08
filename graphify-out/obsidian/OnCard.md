@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 28"
-location: "L45"
+community: "Community 131"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_131
 ---
 
 # OnCard
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:45)
+`fg::gpu::OnCard` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:47)
 
 ```text
 // Runs the steps of brick_tree.h on the graphics card. Remembers the first thing that failed, and
@@ -98,7 +98,7 @@ class OnCard {
     return at;
   }
 ```
-*… 68 more lines: [src/gpu/brick_engine.cu:43-190](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:43)*
+*… 68 more lines: [src/gpu/brick_engine.cu:45-192](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:45)*
 <!-- context:end -->
 
 ## Connections
@@ -111,7 +111,7 @@ class OnCard {
 - [[dot-give_back()]] - `method` [EXTRACTED]
 - [[dot-ok()_1]] - `method` [EXTRACTED]
 - [[dot-operator=()_4]] - `method` [EXTRACTED]
-- [[dot-put()_3]] - `method` [EXTRACTED]
+- [[dot-put()_4]] - `method` [EXTRACTED]
 - [[dot-read()_4]] - `method` [EXTRACTED]
 - [[dot-rounded()_1]] - `method` [EXTRACTED]
 - [[dot-take()_4]] - `method` [EXTRACTED]
@@ -121,9 +121,9 @@ class OnCard {
 - [[Engine]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[kKept]] - `defines` [EXTRACTED]
-- [[kept__1]] - `defines` [EXTRACTED]
+- [[kept_]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_131

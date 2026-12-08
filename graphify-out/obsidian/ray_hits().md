@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 60"
+community: "Community 108"
 location: "L575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_108
 ---
 
 # ray_hits()
@@ -106,7 +106,7 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_14]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[by_rays()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
@@ -115,6 +115,6 @@ bool ray_hits(const SurfaceGeom& g, const Vec3& p, const Vec3& d, std::vector<In
 - [[roots()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqr_norm()]] - `calls` [INFERRED]
-- [[vector_81]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_108

@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L256"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:256](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:256)
+in [[reader_impl.h]] · [src/step/reader_impl.h:266](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:266)
 
 ```cpp
   std::uint64_t work_limit_ = 0;

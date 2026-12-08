@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 290
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
-- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
-- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
-- [[features_3]] - code - include/fieldgeom/api/scene.h
-- [[html_text()]] - code - apps/fg/cli.cpp
-- [[index_page()]] - code - apps/fg/cli.cpp
-- [[run()_4]] - code - apps/fg/cli.cpp
-- [[string_58]] - code
-- [[string_view_20]] - code
-- [[vector_60]] - code
-- [[view()]] - code - apps/fg/cli.cpp
+- [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
+- [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[Features_3]] - code
+- [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[components_1]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_4]] - code - include/fieldgeom/api/scene.h
+- [[faces_11]] - code - include/fieldgeom/api/scene.h
+- [[features_4]] - code - include/fieldgeom/api/scene.h
+- [[graph_3]] - code - include/fieldgeom/api/scene.h
+- [[import]] - code - include/fieldgeom/api/scene.h
+- [[occurrences_1]] - code - include/fieldgeom/api/scene.h
+- [[program_8]] - code - include/fieldgeom/api/scene.h
+- [[root_5]] - code - include/fieldgeom/api/scene.h
+- [[solids_7]] - code - include/fieldgeom/api/scene.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,23 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 180]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 261]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 248]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
-- [[view()]] - degree 17, connects to 9 communities
-- [[run()_4]] - degree 8, connects to 4 communities
-- [[index_page()]] - degree 7, connects to 3 communities
-- [[string_58]] - degree 6, connects to 2 communities
-- [[P1.13 fg view, a 3D edge outline beside the inspect report]] - degree 3, connects to 2 communities
+- [[Scene]] - degree 30, connects to 11 communities
+- [[features_4]] - degree 2, connects to 1 community

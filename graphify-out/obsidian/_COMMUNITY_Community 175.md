@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 31
 ---
 
 # Community 175
 
-**Members:** 16 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_5]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_11]] - code
-- [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_6]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_6]] - code
-- [[read_file()_1]] - code - tests/cli_test.cpp
-- [[scene_12]] - code - tests/cli_test.cpp
-- [[shape()]] - code - tests/cli_test.cpp
-- [[shared_ptr_12]] - code
-- [[string_19]] - code
-- [[unique_ptr_7]] - code
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - code
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - code
+- [[ASurfaceThatPassesThroughItselfHasNoInside]] - code
+- [[As]] - code - tests/patch_test.cpp
+- [[BSplineSurface]] - code - include/fieldgeom/brep/model.h
+- [[Face_12]] - code
+- [[Model_6]] - code
+- [[Splines]] - code - tests/patch_test.cpp
+- [[Swept]] - code - tests/patch_test.cpp
+- [[TEST()_6]] - code - tests/patch_test.cpp
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - code
+- [[alone()]] - code - tests/patch_test.cpp
+- [[basis()_1]] - code - tests/patch_test.cpp
+- [[brute()]] - code - tests/patch_test.cpp
+- [[by_definition()]] - code - tests/patch_test.cpp
+- [[degree_u]] - code - include/fieldgeom/brep/model.h
+- [[degree_v]] - code - include/fieldgeom/brep/model.h
+- [[draw()]] - code - tests/patch_test.cpp
+- [[knots_u]] - code - include/fieldgeom/brep/model.h
+- [[knots_v]] - code - include/fieldgeom/brep/model.h
+- [[mt19937_64_4]] - code
+- [[points_7]] - code - include/fieldgeom/brep/model.h
+- [[rewrite()]] - code - tests/patch_test.cpp
+- [[rows]] - code - include/fieldgeom/brep/model.h
+- [[sheet()]] - code - tests/patch_test.cpp
+- [[size_t_18]] - code
+- [[some_knots()]] - code - tests/patch_test.cpp
+- [[uint32_t_23]] - code
+- [[vector_35]] - code
+- [[wavy_block()]] - code - tests/patch_test.cpp
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,14 +54,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 173]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 252]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[data()_1]] - degree 4, connects to 2 communities
-- [[fresh_folder()]] - degree 4, connects to 2 communities
+- [[BSplineSurface]] - degree 17, connects to 5 communities
+- [[TEST()_6]] - degree 15, connects to 5 communities
+- [[brute()]] - degree 6, connects to 4 communities
+- [[rewrite()]] - degree 8, connects to 3 communities
+- [[draw()]] - degree 8, connects to 2 communities

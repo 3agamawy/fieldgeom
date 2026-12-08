@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 312"
-location: "L49"
+community: "Community 41"
+location: "L65"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_312
+  - graphify/INFERRED
+  - community/Community_41
 ---
 
 # is_exact()
@@ -14,12 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.cpp]] · [src/brep/model.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:49)
+in [[brepmodel.cpp]] · [src/brep/model.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:65)
 
 ```cpp
 bool is_exact(const Model& m, const Face& f) noexcept {
   if (!f.complete || f.surface >= m.surfaces.size()) return false;
-  if (!is_exact(m.surfaces[f.surface].kind)) return false;
+  const Surface& s = m.surfaces[f.surface];
+  if (!is_exact(s.kind) && !is_freeform(m, s)) return false;
   for (const Loop& loop : f.loops) {
     for (const CoEdge& ce : loop.coedges) {
       if (ce.edge >= m.edges.size()) return false;
@@ -39,10 +40,17 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Face_22]] - `references` [EXTRACTED]
-- [[Model_13]] - `references` [EXTRACTED]
+- [[dot-edge()_4]] - `calls` [INFERRED]
+- [[dot-surface()_3]] - `calls` [INFERRED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
+- [[Face_28]] - `references` [EXTRACTED]
+- [[Model_17]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
+- [[check()]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_exact()]] - `calls` [EXTRACTED]
+- [[is_freeform()]] - `calls` [EXTRACTED]
+- [[make_stretch()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_312
+#graphify/code #graphify/INFERRED #community/Community_41

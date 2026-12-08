@@ -50,12 +50,12 @@ struct Simulation {
 - [[by_faces]] - `defines` [EXTRACTED]
 - [[make_version()]] - `references` [EXTRACTED]
 - [[motions_3]] - `defines` [EXTRACTED]
-- [[part_6]] - `defines` [EXTRACTED]
-- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[part_8]] - `defines` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
 - [[sizes]] - `defines` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_29]] - `references` [EXTRACTED]
 - [[tolerance_3]] - `defines` [EXTRACTED]
 - [[values_1]] - `defines` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

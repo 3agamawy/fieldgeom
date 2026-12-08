@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 124"
+community: "Community 259"
 location: "L59"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_124
+  - community/Community_259
 ---
 
 # .evaluate()
@@ -26,6 +26,6 @@ tags:
 ## Connections
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
+- [[run()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_124
+#graphify/code #graphify/INFERRED #community/Community_259

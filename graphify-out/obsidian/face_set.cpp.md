@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 513 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 562 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
@@ -35,11 +36,12 @@ Opening comment:
 // The distance to a face is the smaller of two things: the distance to the nearest point of its
 // whole surface, when that point is inside the face, and the distance to its boundary edges.
 // (On each of the five surfaces the nearest point of the whole surface is the only place inside
-// a face where the distance can have a low point.) The distance to the solid is the smallest over
-// its faces, and the sign comes from the feature the nearest point lies on.
+// a face where the distance can have a low point. A freeform surface can have many: patch.h looks
+// for all of them.) The distance to the solid is the smallest over its faces, and the sign comes
+// from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (513 lines)
+> [!abstract]- Full source (562 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -48,8 +50,9 @@ Opening comment:
 > // The distance to a face is the smaller of two things: the distance to the nearest point of its
 > // whole surface, when that point is inside the face, and the distance to its boundary edges.
 > // (On each of the five surfaces the nearest point of the whole surface is the only place inside
-> // a face where the distance can have a low point.) The distance to the solid is the smallest over
-> // its faces, and the sign comes from the feature the nearest point lies on.
+> // a face where the distance can have a low point. A freeform surface can have many: patch.h looks
+> // for all of them.) The distance to the solid is the smallest over its faces, and the sign comes
+> // from the feature the nearest point lies on.
 > #include "fieldgeom/brep/face_set.h"
 >
 > #include <algorithm>
@@ -164,6 +167,20 @@ Opening comment:
 >   const PFace& f = d.faces[index];
 >   Hit h;
 >   h.face = index;
+>   if (f.free != nullptr) {
+>     // The face is asked with the distance to its own edges and nothing else, so that its answer
+>     // does not depend on what was looked at before.
+>     double edge = kInf;
+>     try_edges(d, s, f, p, edge);
+>     const PatchFoot at = f.free->nearest(p, edge);
+>     best = std::min({best, edge, at.hi});
+>     h.in = !(at.lo < kInf) ? Tri::No : (at.hi < kInf ? Tri::Yes : Tri::Maybe);
+>     h.foot.distance = Interval(at.lo, at.hi);
+>     h.foot.point = inflate(IVec3(at.at), f.free->surface().error + 1e-13 * (1.0 + d.reach));
+>     h.foot.side = at.side != 0 ? Interval(at.side) : Interval(-1.0, 1.0);
+>     h.foot.normal = IVec3(at.normal);
+>     return h;
+>   }
 >   h.foot = foot(f.g, p);
 >   try_edges(d, s, f, p, best);
 >   if (h.foot.distance.lo() <= best) {
@@ -181,7 +198,8 @@ Opening comment:
 > double finish_hit(const FaceSet::Data& d, Scratch& s, const Vec3& p, double best, Hit& h) {
 >   const PFace& f = d.faces[h.face];
 >   const bool near_surface = h.foot.distance.lo() <= best;
->   const double reach = near_surface ? std::max(best, h.foot.distance.hi()) : best;
+>   const bool freeform = f.free != nullptr;
+>   const double reach = near_surface && !freeform ? std::max(best, h.foot.distance.hi()) : best;
 >   h.first = static_cast<std::uint32_t>(s.uses.size());
 >   for_edges(
 >       d.edges, f, [&](const Box3& box) { return box_distance(box, p) > reach; },
@@ -203,7 +221,8 @@ Opening comment:
 >   // No: the point that was tested is a nearest point of the surface only up to rounding. If the
 >   // true one is inside the face after all, the boundary passes between the two, no farther from
 >   // p than the tested point is.
->   h.interior = h.in != Tri::No || lo <= h.foot.distance.hi();
+>   // (A freeform face keeps clear of its boundary by more than that.)
+>   h.interior = h.in != Tri::No || (!freeform && lo <= h.foot.distance.hi());
 >   return h.interior ? std::min(lo, h.foot.distance.lo()) : lo;
 > }
 >
@@ -220,7 +239,7 @@ Opening comment:
 >   const PFace& b = d.faces[e.face[1]];
 >   IVec3 na;
 >   IVec3 nb;
->   if (!a.exact || !b.exact || !normal_at(a.g, x, na) || !normal_at(b.g, x, nb)) {
+>   if (!a.exact || !b.exact || !face_normal(a, x, na) || !face_normal(b, x, nb)) {
 >     return 0;
 >   }
 >   return sign_of(dot(IVec3(p) - x, Interval(a.sense) * na + Interval(b.sense) * nb));
@@ -304,6 +323,13 @@ Opening comment:
 >     std::sort(s.met.begin(), s.met.end());
 >     for (std::size_t k = 0; k < s.met.size() && ok; ++k) {
 >       const PFace& f = d.faces[s.met[k]];
+>       if (f.free != nullptr) {
+>         // No crossings are counted on a freeform face.
+>         for (const Box3& part : f.parts) {
+>           ok = ok && !ray_may_meet(part, p, way, pad + margin);
+>         }
+>         continue;
+>       }
 >       bool starts_on = false;
 >       if (!ray_hits(f.g, p, way, s.ray, &starts_on)) {
 >         ok = false;
@@ -363,6 +389,10 @@ Opening comment:
 >   const PFace& f = d.faces[d.of_model[face]];
 >   if (!f.exact) {
 >     return Tri::Maybe;
+>   }
+>   if (f.free != nullptr) {
+>     const PatchFoot at = f.free->nearest_untrimmed(q);
+>     return f.free->inside(at.u, at.v);
 >   }
 >   return fg::brep::in_trim(d, f, foot(f.g, q).point);
 > }
@@ -460,6 +490,7 @@ Opening comment:
 >     return out;
 >   }
 >   const PFace& face = d.faces[winner->face];
+>   const Vec3 normal = winner->foot.normal.mid();
 >   out.face = face.model_face;
 >   out.closest =
 >       winning_edge == kNoIndex ? winner->foot.point : near_of(d, s, winning_edge, p).point;
@@ -469,6 +500,8 @@ Opening comment:
 >   const double widen = d.slack + 64.0 * 2.3e-16 * norm(p);
 >   const double a = std::nextafter(lo - widen, -kInf);
 >   const double b = std::nextafter(best + widen, kInf);
+>   const double dark = unevaluated(p);
+>   out.clear = std::max(0.0, std::min(a, dark));
 >
 >   int sign = 0;
 >   if (!(a > 0.0)) {
@@ -518,6 +551,24 @@ Opening comment:
 >       const Tri inside = by_rays(d, s, p);
 >       sign = inside == Tri::Yes ? -1 : (inside == Tri::No ? 1 : 0);
 >       out.sign_by = sign != 0 ? SignBy::Rays : SignBy::None;
+>       // Walk along a ray in steps that are shorter than what is clear around each place. No surface
+>       // is crossed on the way, so the first place that knows its side answers for all of them.
+>       // (This uses the working memory of the thread again: nothing of it is read after this.)
+>       if (query.walk && !query.rays_only && d.info.freeform != 0) {
+>         for (std::size_t k = 0; k < std::size(kRays) && sign == 0; ++k) {
+>           Vec3 q = p;
+>           double clear = out.clear;
+>           for (int step = 0; step < 48 && sign == 0 && clear > 1e-6; ++step) {
+>             q = q + (0.9 * clear) * kRays[k];
+>             const FaceSetSample there = eval(q, {query.hierarchy, false, false});
+>             if (there.lower_ok && there.upper_ok) {
+>               sign = there.value.lo() > 0.0 ? 1 : (there.value.hi() < 0.0 ? -1 : 0);
+>             }
+>             clear = there.clear;
+>           }
+>         }
+>         out.sign_by = sign != 0 && out.sign_by == SignBy::None ? SignBy::Walk : out.sign_by;
+>       }
 >     }
 >   }
 >   out.value = sign > 0 ? Interval(a, b) : (sign < 0 ? Interval(-b, -a) : Interval(-b, b));
@@ -526,7 +577,7 @@ Opening comment:
 >   }
 >
 >   // A face that is not evaluated may be nearer than everything found. Then nothing is promised.
->   const bool shadowed = unevaluated(p) <= b;
+>   const bool shadowed = dark <= b;
 >   out.lower_ok = out.upper_ok = d.info.closed && !shadowed;
 >   // Without an inside there is no solid whose surface the point could be the nearest of.
 >   out.has_closest = d.info.closed && !shadowed;
@@ -539,10 +590,10 @@ Opening comment:
 >     out.gradient = (static_cast<double>(sign) / length) * away;
 >   } else {
 >     IVec3 n;
->     if (normal_at(face.g, out.closest, n)) {
+>     if (face_normal(face, out.closest, n)) {
 >       out.gradient = (d.flip * face.sense) * n.mid();
 >     } else if (winning_edge == kNoIndex) {
->       out.gradient = (d.flip * face.sense) * winner->foot.normal.mid();
+>       out.gradient = (d.flip * face.sense) * normal;
 >     }
 >   }
 >   // The file's curves lie within the tolerance of its surfaces, so a point of the surface as
@@ -575,12 +626,12 @@ Opening comment:
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[finish_hit()]] - `contains` [EXTRACTED]
 - [[hit_face()]] - `contains` [EXTRACTED]
-- [[near_of()]] - `contains` [EXTRACTED]
+- [[near_of()_1]] - `contains` [EXTRACTED]
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
 - [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

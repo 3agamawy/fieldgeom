@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L338"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:338](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:338)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:340](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:340)
 
 ```cpp
 // The design on the GPU: by its table in an engine of its own, or by its formula in `formulas`.
@@ -38,7 +38,7 @@ fg::gpu::BrickEngine* load(const Case& c, bool table, fg::gpu::BrickEngine& form
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `calls` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 - [[unique_ptr_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

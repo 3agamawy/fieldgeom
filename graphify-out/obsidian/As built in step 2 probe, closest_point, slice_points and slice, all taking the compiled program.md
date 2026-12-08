@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
-> *As built in step 2c* (`DECISIONS.md`, L1 to L15). The records are in `fg::graph`
-> (`graph/feature.h`): `Feature`, `FaceName` (role, number, and the node and face it comes from now),
-> `FaceRef`, `Datum`, and a catalogue of 27 kinds with a rule per role. They are stored in the shape
-> file. `owner_of` turns a `PatchId` into the feature and face name, and `resolve` turns a reference
-> into faces, by name only. What state a feature is in is worked out in a module of its own,
-> `fg::feature` (`feature/check.h`), which needs the compiled field: it samples the field on each
-> named face. Not built: recognising features in an import, datums taken from faces, names for the
-> pieces of a face that is cut in two, and the tree of features in the view page.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 10. Queries
+> As built in step 2 (`include/fieldgeom/query/query.h`): `probe`, `closest_point`, `slice_points`
+> and `slice` exist, and they take the compiled `compile::Program`. The `Scene` of the sketch below
+> arrives with the spatial index in P3. `closest_point` gives a point only where the witness check
+> certifies it (`found`), because the search behind the rest is not built yet. `fg probe` and the
+> slices of `fg view` are clients of these, and a slice sample is bit for bit the probe at its point.
 
-Open in VS Code: [docs/ARCHITECTURE.md:982](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:982)
+Open in VS Code: [docs/ARCHITECTURE.md:1024](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1024)
 <!-- context:end -->
 
 ## Connections

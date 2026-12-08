@@ -31,13 +31,13 @@ struct Assembly {
 - [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - `conceptually_related_to` [INFERRED]
 - [[Component]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `references` [EXTRACTED]
+- [[TEST()_30]] - `references` [EXTRACTED]
 - [[components]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[roots]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 - [[visit()]] - `references` [EXTRACTED]
-- [[write_assembly()_1]] - `references` [EXTRACTED]
+- [[write_assembly()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

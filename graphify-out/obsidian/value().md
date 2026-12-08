@@ -44,7 +44,7 @@ double value(const Carrier& c, const Vec3& p) {
 - [[crossings()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]

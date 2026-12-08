@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/assembly_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp) · 457 lines
+File [tests/assembly_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp) · 461 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
 Opening comment:
@@ -33,7 +34,7 @@ Opening comment:
 // true distance to the assembly.
 ```
 
-> [!abstract]- Full source (457 lines)
+> [!abstract]- Full source (461 lines)
 > ```cpp
 > // Tests for an import as one field (docs/specs/P2.md, section 2.2 step 9, criteria 12 and 18): a
 > // part that is used many times is stored once, every placement is right, a result names its
@@ -354,7 +355,11 @@ Opening comment:
 >                         {"box_missing_face.stp", "face_set.open"}};
 >   for (const Case& c : cases) {
 >     SCOPED_TRACE(c.file);
->     const ScenePtr scene = scene_of(c.file);
+>     fg::io::ImportResult read = import_step(c.file);
+>     for (fg::io::Part& part : read.parts) {
+>       part.model = with_unevaluated_splines(part.model);
+>     }
+>     const ScenePtr scene = fg::api::build_scene(std::move(read), fg::null_job_context());
 >     ASSERT_NE(scene, nullptr);
 >     ASSERT_NE(scene->program, nullptr);
 >     EXPECT_GT(scene->diagnostics.count(c.code), 0U);
@@ -498,7 +503,7 @@ Opening comment:
 ## Connections
 - [[RefPart]] - `contains` [EXTRACTED]
 - [[ScenePtr]] - `contains` [EXTRACTED]
-- [[TEST()_29]] - `contains` [EXTRACTED]
+- [[TEST()_30]] - `contains` [EXTRACTED]
 - [[Truth]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_points()]] - `contains` [EXTRACTED]
@@ -516,9 +521,9 @@ Opening comment:
 - [[reference()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[scene_of()]] - `contains` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[tower()]] - `contains` [EXTRACTED]
 - [[truth()]] - `contains` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

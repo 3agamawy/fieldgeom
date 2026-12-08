@@ -18,6 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[Solid_2]] - `references` [EXTRACTED]
-- [[only()_1]] - `references` [EXTRACTED]
+- [[only()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

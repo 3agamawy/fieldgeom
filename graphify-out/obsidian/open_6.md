@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 307"
-location: "L82"
+community: "Community 56"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_56
 ---
 
 # open
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:82)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:52)
 
 ```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
+  // Ends that are only there because a surface without an end was cut off: at the first and last u
+  // and v, as bits 0 to 3. A face that reaches one of them is not bounded.
+  std::uint8_t open = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_307
+#graphify/code #graphify/EXTRACTED #community/Community_56

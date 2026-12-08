@@ -25,11 +25,11 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:337](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()]] - `calls` [EXTRACTED]
-- [[dot-look()]] - `calls` [EXTRACTED]
+- [[dot-grow()_1]] - `calls` [EXTRACTED]
+- [[dot-look()_1]] - `calls` [EXTRACTED]
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[uint32_t_68]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

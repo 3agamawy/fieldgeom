@@ -18,7 +18,7 @@ in [[schema.h]] · [src/step/schema.h:37](vscode://file/C:/Users/3agamawy/fieldg
 
 ```cpp
   Known,        // read
-  Deferred,     // geometry that is read in P5. Today its faces are bound-only
+  Deferred,     // geometry that may be read later. Its faces are bound-only
   Unsupported,  // geometry that is not read
 ```
 <!-- context:end -->

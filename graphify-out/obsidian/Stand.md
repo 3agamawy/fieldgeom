@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 29"
-location: "L383"
+location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:383](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:383)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:504](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:504)
 
 ```cpp
 // A solid in its place, for the reference: `at` is its own frame in the world.
@@ -29,8 +29,8 @@ struct Stand {
 - [[FaceSet_12]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[ask()_2]] - `references` [EXTRACTED]
-- [[at_13]] - `defines` [EXTRACTED]
+- [[ask()_1]] - `references` [EXTRACTED]
+- [[at_20]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[set_6]] - `defines` [EXTRACTED]

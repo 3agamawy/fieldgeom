@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 265"
-location: "L484"
+community: "Community 153"
+location: "L669"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_153
 ---
 
 # Found
@@ -14,25 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:484)
+in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:669)
 
 ```cpp
-struct Found {
-  const fg::brep::Model* model = nullptr;
-  const fg::brep::Curve* curve = nullptr;
-  const fg::brep::Edge* edge = nullptr;
-};
+  // A place where the nearest point may be.
+  struct Found {
+    double lo;
+    double hi;
+    Vec3 at;
+    Vec3 normal;
+    double u, v;
+    int side;
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve_1]] - `references` [EXTRACTED]
-- [[Edge]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
-- [[curve_7]] - `defines` [EXTRACTED]
-- [[edge_6]] - `defines` [EXTRACTED]
-- [[find_curve()]] - `references` [EXTRACTED]
-- [[model_10]] - `defines` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-add()_10]] - `references` [EXTRACTED]
+- [[PatchSolver]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
+- [[hi_3]] - `defines` [EXTRACTED]
+- [[lo_3]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
+- [[side_4]] - `defines` [EXTRACTED]
+- [[u_3]] - `defines` [EXTRACTED]
+- [[v_6]] - `defines` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_153

@@ -20,7 +20,7 @@ Where its members come from:
 - [[Small changes with a fixture, and simulations an AI can call]] - document - docs/reports/SIMULATE.md
 - [[Three ways in]] - document - docs/reports/SIMULATE.md
 - [[Versions and simulations a second]] - document - docs/reports/SIMULATE.md
-- [[What it does not do_2]] - document - docs/reports/SIMULATE.md
+- [[What it does not do_3]] - document - docs/reports/SIMULATE.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L153"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:153)
+in [[formula.cpp]] · [src/compile/formula.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:146)
 
 ```cpp
   static double size_of(const Shape& s) {
@@ -29,6 +29,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:153](vscode://file/C:/Users/3agam
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[dot-same()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

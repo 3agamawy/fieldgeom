@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L192"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:192](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:192)
+in [[formula.cpp]] · [src/compile/formula.cpp:185](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:185)
 
 ```cpp
   void use(const std::size_t* found, std::size_t first_face, Plate& p) {
@@ -32,6 +32,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:192](vscode://file/C:/Users/3agam
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

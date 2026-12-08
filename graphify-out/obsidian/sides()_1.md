@@ -97,7 +97,7 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree) {
 - [[View]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `calls` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [INFERRED]
+- [[evaluate()_4]] - `calls` [INFERRED]
 - [[half_of()]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
 - [[size()]] - `calls` [INFERRED]

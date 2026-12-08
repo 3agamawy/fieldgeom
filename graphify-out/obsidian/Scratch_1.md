@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L45"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:45)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:46)
 
 ```cpp
 // Working memory of one thread, reused from query to query.
@@ -36,7 +36,7 @@ struct Scratch {
 ## Connections
 - [[Hit]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]
 - [[edge_stack]] - `defines` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
@@ -46,14 +46,14 @@ struct Scratch {
 - [[met]] - `defines` [EXTRACTED]
 - [[near_4]] - `defines` [EXTRACTED]
 - [[near_stamp]] - `defines` [EXTRACTED]
-- [[ray]] - `defines` [EXTRACTED]
+- [[ray_1]] - `defines` [EXTRACTED]
 - [[scratch_for()]] - `references` [EXTRACTED]
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 - [[uses_2]] - `defines` [EXTRACTED]
-- [[vector_28]] - `references` [EXTRACTED]
+- [[vector_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 52"
-location: "L106"
+community: "Community 246"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_246
 ---
 
 # child
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:106)
+in [[surface.cpp]] · [src/mesh/surface.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:149)
 
 ```cpp
-    std::uint32_t parent = 0;  // components
-    std::uint32_t child = 0;
+  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
+  std::uint32_t child = kNone;                  // the first of eight
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Usage]] - `defines` [EXTRACTED]
+- [[Cell_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_246

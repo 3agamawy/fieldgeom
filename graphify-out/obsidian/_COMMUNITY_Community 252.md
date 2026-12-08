@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 252
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ran]] - code - tests/cli_test.cpp
-- [[code_3]] - code - tests/cli_test.cpp
-- [[count()]] - code - tests/cli_test.cpp
-- [[err_3]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[out_6]] - code - tests/cli_test.cpp
-- [[run()_3]] - code - tests/cli_test.cpp
-- [[size_t_23]] - code
-- [[string_view_15]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_48]] - code
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_2]] - code - include/fieldgeom/graph/feature.h
+- [[kind_18]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span_16]] - code
+- [[span_17]] - code
+- [[string_view_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +37,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 173]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 254]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
-- [[count()]] - degree 5, connects to 3 communities
-- [[run()_3]] - degree 5, connects to 3 communities
-- [[Ran]] - degree 6, connects to 2 communities
-- [[next_text()]] - degree 4, connects to 2 communities
-- [[number_at()]] - degree 4, connects to 2 communities
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 2 communities
+- [[catalogue()]] - degree 3, connects to 1 community

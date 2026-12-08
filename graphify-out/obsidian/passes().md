@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L60"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:60)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:61)
 
 ```cpp
 // Finishing passes: over a raster the tool comes down along its axis until the tip touches. `tilt`:
@@ -86,7 +86,7 @@ std::vector<brick::Pose> passes(const fg::brep::Bricks& bricks, std::size_t runs
 - [[check()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[prepare()_1]] - `calls` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
-- [[vector_85]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[vector_93]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

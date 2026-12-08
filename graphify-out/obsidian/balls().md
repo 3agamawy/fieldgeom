@@ -2,7 +2,7 @@
 source_file: "src/api/simulator.cpp"
 type: "code"
 community: "Community 146"
-location: "L389"
+location: "L391"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.cpp]] · [src/api/simulator.cpp:389](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:389)
+in [[simulator.cpp]] · [src/api/simulator.cpp:391](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:391)
 
 ```cpp
 ToolBalls balls(const BallNoseTool& tool) {

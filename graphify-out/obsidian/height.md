@@ -23,5 +23,6 @@ in [[query.h]] · [include/fieldgeom/query/query.h:44](vscode://file/C:/Users/3a
 
 ## Connections
 - [[SliceRequest]] - `defines` [EXTRACTED]
+- [[TEST()_6]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_119

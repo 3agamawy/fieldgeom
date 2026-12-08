@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 157"
-location: "L293"
+community: "Community 116"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_116
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:293)
+in [[patch_math.h]] · [src/brep/patch_math.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:39)
 
 ```cpp
-    std::unordered_map<std::uint32_t, std::vector<std::size_t>> at;  // by vertex
+  Control at, u, v, uu, uv, vv;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Points]] - `defines` [EXTRACTED]
+- [[Jet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_116

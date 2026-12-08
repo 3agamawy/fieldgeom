@@ -16,16 +16,16 @@ Where its members come from:
 ## Members
 - [[Case_3]] - code - tests/oracle_test.cpp
 - [[OutsideCheck]] - code
-- [[TEST()_7]] - code - tests/oracle_test.cpp
+- [[TEST()_8]] - code - tests/oracle_test.cpp
 - [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
 - [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
 - [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_4]] - code - tests/oracle_test.cpp
-- [[id_11]] - code - tests/oracle_test.cpp
-- [[lo_4]] - code - tests/oracle_test.cpp
+- [[hi_8]] - code - tests/oracle_test.cpp
+- [[id_10]] - code - tests/oracle_test.cpp
+- [[lo_8]] - code - tests/oracle_test.cpp
 - [[path_1]] - code
 - [[read_file()_2]] - code - tests/oracle_test.cpp
-- [[string_35]] - code
+- [[string_34]] - code
 - [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -36,10 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 173]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Case_3]] - degree 6, connects to 1 community
-- [[TEST()_7]] - degree 6, connects to 1 community
+- [[TEST()_8]] - degree 6, connects to 1 community
 - [[file_of()]] - degree 4, connects to 1 community
 - [[read_file()_2]] - degree 4, connects to 1 community

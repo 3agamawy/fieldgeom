@@ -35,9 +35,9 @@ FG_HD int size_of_face(std::uint32_t kind) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[evaluate()_4]] - `calls` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

@@ -101,6 +101,6 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:670](vscode://file
 - [[norm()]] - `calls` [EXTRACTED]
 - [[spread()]] - `calls` [EXTRACTED]
 - [[times()]] - `calls` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

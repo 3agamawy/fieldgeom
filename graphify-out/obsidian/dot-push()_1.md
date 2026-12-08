@@ -29,7 +29,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:408](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-face_set()]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
-- [[Leaf_3]] - `references` [EXTRACTED]
+- [[Leaf_5]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
 

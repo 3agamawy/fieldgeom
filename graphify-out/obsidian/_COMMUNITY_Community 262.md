@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 262
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Star()]] - code - tests/face_set_test.cpp
-- [[dot-distance()]] - code - tests/face_set_test.cpp
-- [[Star]] - code - tests/face_set_test.cpp
-- [[corner_2]] - code - tests/face_set_test.cpp
-- [[hole_1]] - code - tests/face_set_test.cpp
-- [[kHalf]] - code - tests/face_set_test.cpp
-- [[kSides]] - code - tests/face_set_test.cpp
-- [[vector_50]] - code
+- [[dot-PatchSolver()]] - code - src/brep/patch.cpp
+- [[PatchFacenearest()]] - code - src/brep/patch.cpp
+- [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
+- [[PatchFoot]] - code - include/fieldgeom/brep/patch.h
+- [[at_18]] - code - include/fieldgeom/brep/patch.h
+- [[hi_11]] - code - include/fieldgeom/brep/patch.h
+- [[lo_12]] - code - include/fieldgeom/brep/patch.h
+- [[normal_5]] - code - include/fieldgeom/brep/patch.h
+- [[side_7]] - code - include/fieldgeom/brep/patch.h
+- [[u_4]] - code - include/fieldgeom/brep/patch.h
+- [[v_8]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +34,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Star]] - degree 10, connects to 3 communities
-- [[dot-distance()]] - degree 2, connects to 1 community
-- [[vector_50]] - degree 2, connects to 1 community
+- [[PatchFoot]] - degree 13, connects to 3 communities
+- [[PatchFacenearest()]] - degree 5, connects to 3 communities
+- [[PatchFacenearest_untrimmed()]] - degree 5, connects to 3 communities
+- [[dot-PatchSolver()]] - degree 5, connects to 3 communities

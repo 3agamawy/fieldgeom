@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 6"
-location: "L26"
+community: "Community 188"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_188
 ---
 
 # first
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:26)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:142)
 
 ```cpp
-  std::uint32_t first = 0;  // its control points are number first to first + degree
+    std::uint32_t first = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece]] - `defines` [EXTRACTED]
+- [[Node_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_188

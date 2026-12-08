@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 253"
-location: "L457"
+location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Hint` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:457](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:457)
+`fg::prim::formula::Hint` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:499](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:499)
 
 ```cpp
 // What is known of the metal when the point is in the air. It is at least lo away. With `has` there
@@ -36,17 +36,17 @@ struct Hint {
 
 ## Connections
 - [[V]] - `references` [EXTRACTED]
-- [[e_1]] - `defines` [EXTRACTED]
+- [[e_2]] - `defines` [EXTRACTED]
 - [[greatest()]] - `references` [EXTRACTED]
-- [[grown()_1]] - `references` [EXTRACTED]
+- [[grown()]] - `references` [EXTRACTED]
 - [[has]] - `defines` [EXTRACTED]
-- [[least()_2]] - `references` [EXTRACTED]
+- [[least()_1]] - `references` [EXTRACTED]
 - [[line_4]] - `defines` [EXTRACTED]
-- [[lo_8]] - `defines` [EXTRACTED]
+- [[lo_10]] - `defines` [EXTRACTED]
 - [[main]] - `defines` [EXTRACTED]
-- [[other_1]] - `defines` [EXTRACTED]
+- [[other_2]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
 - [[slack_5]] - `defines` [EXTRACTED]
 - [[to_2]] - `defines` [EXTRACTED]
 

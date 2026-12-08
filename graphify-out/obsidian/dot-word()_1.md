@@ -31,7 +31,7 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:73](vscode://file/C:/Users/3ag
 - [[dot-fail()_2]] - `calls` [EXTRACTED]
 - [[dot-value()_1]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [INFERRED]
+- [[evaluate()_4]] - `calls` [INFERRED]
 - [[string_view_33]] - `references` [EXTRACTED]
 - [[vote()]] - `calls` [INFERRED]
 

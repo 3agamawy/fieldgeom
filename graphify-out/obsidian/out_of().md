@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 218"
-location: "L166"
+community: "Community 163"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_163
 ---
 
 # out_of()
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:166](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:166)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:188](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:188)
 
 ```cpp
-FG_HD V out_of(const Step& l, V d) {
+FG_HOT V out_of(const Step& l, V d) {
   if (l.upright != 0U) {
     return d;
   }
@@ -29,11 +29,12 @@ FG_HD V out_of(const Step& l, V d) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -35,8 +35,8 @@ Shape block_with_hole() {
 ## Connections
 - [[Graph]] - `references` [INFERRED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[Shape_22]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[Shape_24]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[edited()_1]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 

@@ -23,19 +23,19 @@ enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancell
 
 ## Connections
 - [[dot-end()]] - `references` [EXTRACTED]
-- [[dot-finish()_3]] - `references` [EXTRACTED]
+- [[dot-finish()_4]] - `references` [EXTRACTED]
 - [[dot-read()_3]] - `references` [EXTRACTED]
-- [[dot-run()_7]] - `references` [EXTRACTED]
 - [[dot-run()_8]] - `references` [EXTRACTED]
 - [[dot-run()_9]] - `references` [EXTRACTED]
-- [[Cancelled_1]] - `case_of` [EXTRACTED]
-- [[Failed_1]] - `case_of` [EXTRACTED]
+- [[dot-run()_10]] - `references` [EXTRACTED]
+- [[Cancelled_3]] - `case_of` [EXTRACTED]
+- [[Failed]] - `case_of` [EXTRACTED]
 - [[Jobwait()]] - `references` [EXTRACTED]
 - [[JobProgress]] - `references` [EXTRACTED]
 - [[Queued]] - `case_of` [EXTRACTED]
 - [[Running]] - `case_of` [EXTRACTED]
 - [[Succeeded]] - `case_of` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[to_string()_4]] - `references` [EXTRACTED]
+- [[to_string()_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

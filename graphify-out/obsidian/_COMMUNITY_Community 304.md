@@ -18,7 +18,7 @@ Where its members come from:
 - [[CardEvaluator]] - code - src/api/gpu_evaluator.h
 - [[Kept_1]] - code - src/api/gpu_evaluator.h
 - [[evaluator_2]] - code - src/api/gpu_evaluator.h
-- [[string_60]] - code
+- [[string_59]] - code
 - [[tried]] - code - src/api/gpu_evaluator.h
 - [[why_6]] - code - src/api/gpu_evaluator.h
 
@@ -30,8 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 295]]
-- 1 edge to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 142]]
 - 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 147]]
@@ -41,5 +40,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[CardEvaluator]] - degree 8, connects to 6 communities
-- [[Kept_1]] - degree 7, connects to 2 communities
-- [[string_60]] - degree 2, connects to 1 community
+- [[Kept_1]] - degree 7, connects to 1 community
+- [[string_59]] - degree 2, connects to 1 community

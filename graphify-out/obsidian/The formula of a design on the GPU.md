@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md`
+> [!quote] [[FORMULA_10|docs/reports/FORMULA.md]]
 > **The formula of a design on the GPU**
 >
 > 2026-12-07, GTX 1080 and i7-8700K (8 threads). First part of "small changes, with a fixture"
@@ -67,25 +67,26 @@ tags:
 > - **A cut that ends outside the part has no end.** That end would only be in the way.
 > - **Rims and chamfer edges** get one more look, from the place where the missing face would be.
 >
-> **What it does not do**
+> **The last 1%, 2026-12-08**
 >
-> - **It slows down with the number of shapes.** At 18 shapes the bricks are 2 to 3 times as fast, once
->   they are made. For many toolpaths on one complex design that does not change, bricks stay better.
-> - **Other pockets drawn in pieces**, such as an L, keep their seams, and tool places near those can be
->   unsure.
-> - **The stated error grows with the size of the part.** `milled_part` is 100 mm long and has
->   the 0.0015 mm above. Larger parts are not measured.
+> The formula now gives the exact distance too where the nearest place is an edge between two shapes.
+> The ten designs of `speedtest/parts`:
 >
-> *… 21 more lines in the source.*
+> | Agreed mark | Before | Now |
+> |---|---|---|
+> | At least 99.9% of the distances exact by the formula, 0 wrong | about 99% | 199,987 of 200,000 (99.99%), 0 wrong |
+>
+> *… 71 more lines in the source.*
 
 Open in VS Code: [docs/reports/FORMULA.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:1)
 <!-- context:end -->
 
 ## Connections
-- [[FORMULA_11]] - `contains` [EXTRACTED]
+- [[FORMULA_10]] - `contains` [EXTRACTED]
 - [[How it works]] - `contains` [EXTRACTED]
 - [[Simulated toolpaths]] - `contains` [EXTRACTED]
 - [[Single distances]] - `contains` [EXTRACTED]
+- [[The last 1%, 2026-12-08]] - `contains` [EXTRACTED]
 - [[The same test on an RTX 5070]] - `contains` [EXTRACTED]
 - [[What it does not do_1]] - `contains` [EXTRACTED]
 

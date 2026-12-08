@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 212"
-location: "L40"
+community: "Community 157"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_157
 ---
 
 # at
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:40)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:302](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:302)
 
 ```cpp
-  char axis = 'x';                    // the model axis the plane is at right angles to
-  double at = 0.0;                    // where it cuts that axis, mm
+    std::unordered_map<std::uint32_t, std::vector<std::size_t>> at;  // by vertex
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slice]] - `defines` [EXTRACTED]
+- [[Points]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -19,7 +19,7 @@ Where its members come from:
 - [[dot-fail()_1]] - code - src/graph/shape.cpp
 - [[dot-feature()]] - code - src/graph/shape.cpp
 - [[dot-id()]] - code - src/graph/shape.cpp
-- [[dot-known()]] - code - src/graph/shape.cpp
+- [[dot-known()_1]] - code - src/graph/shape.cpp
 - [[dot-member()]] - code - src/graph/shape.cpp
 - [[dot-node()]] - code - src/graph/shape.cpp
 - [[dot-param()]] - code - src/graph/shape.cpp
@@ -28,9 +28,9 @@ Where its members come from:
 - [[dot-small()]] - code - src/graph/shape.cpp
 - [[H3 the shape reader refuses everything it does not know, with a diagnostic code for each fault; nothing of a refused file is used]] - rationale - docs/DECISIONS.md
 - [[H5 a shape file is told by its content (it starts with a brace), not by its name]] - rationale - docs/DECISIONS.md
-- [[Node_5]] - code
+- [[Node_6]] - code
 - [[Reader_1]] - code - src/graph/shape.cpp
-- [[Shape_11]] - code
+- [[Shape_12]] - code
 - [[from_json()]] - code - src/graph/shape.cpp
 - [[hex_to()]] - code - src/graph/shape.cpp
 - [[initializer_list]] - code
@@ -38,12 +38,12 @@ Where its members come from:
 - [[looks_like_shape()]] - code - src/graph/shape.cpp
 - [[node_lines_]] - code - src/graph/shape.cpp
 - [[ok_]] - code - src/graph/shape.cpp
-- [[string_21]] - code
-- [[string_view_10]] - code
+- [[string_24]] - code
+- [[string_view_13]] - code
 - [[type_name()]] - code - src/graph/shape.cpp
-- [[uint32_t_23]] - code
-- [[uint64_t_14]] - code
-- [[vector_29]] - code
+- [[uint32_t_26]] - code
+- [[uint64_t_17]] - code
+- [[vector_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,9 +62,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 271]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 

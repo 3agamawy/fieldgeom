@@ -51,10 +51,10 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
 
 ## Connections
 - [[Answer]] - `references` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [EXTRACTED]
+- [[evaluate()_4]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 - [[size()]] - `calls` [EXTRACTED]

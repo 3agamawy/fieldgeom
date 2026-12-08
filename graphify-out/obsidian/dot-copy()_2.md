@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L477"
+location: "L556"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::copy` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:477](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:477)
+`fg::gpu::Engine::copy` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:556](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:556)
 
 ```text
   bool copy(brep::Bricks& out, std::string& why) override {
@@ -39,6 +39,6 @@ tags:
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

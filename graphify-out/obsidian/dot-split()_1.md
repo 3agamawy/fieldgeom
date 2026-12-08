@@ -89,7 +89,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:743](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

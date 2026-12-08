@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L293"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:293)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:294)
 
 ```cpp
 std::unique_ptr<fg::gpu::BrickEngine> on_gpu(const fg::boundary::Table& table, std::string& why) {
@@ -34,7 +34,7 @@ std::unique_ptr<fg::gpu::BrickEngine> on_gpu(const fg::boundary::Table& table, s
 - [[Table]] - `references` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[load()_2]] - `calls` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 - [[unique_ptr_16]] - `references` [EXTRACTED]
 - [[versions()]] - `calls` [EXTRACTED]
 

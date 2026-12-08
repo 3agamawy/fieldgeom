@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 285"
-location: "L101"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:101)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:123](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:123)
 
 ```cpp
   kNothing,  // not even the side is certain

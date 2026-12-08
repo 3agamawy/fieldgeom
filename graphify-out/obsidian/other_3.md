@@ -1,0 +1,29 @@
+---
+source_file: "tests/brep_support.h"
+type: "code"
+community: "Community 93"
+location: "L441"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_93
+---
+
+# other
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brep_support.h]] · [tests/brep_support.h:441](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:441)
+
+```cpp
+  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
+  std::uint32_t face = brep::kNoIndex;                        // the face it is on
+  double other = std::numeric_limits<double>::infinity();     // nearest sample of any other face
+```
+<!-- context:end -->
+
+## Connections
+- [[NearestFace]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_93

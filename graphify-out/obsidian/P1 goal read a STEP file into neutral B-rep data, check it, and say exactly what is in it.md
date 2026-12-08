@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 144"
+community: "Community 43"
 location: "L8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_43
 ---
 
 # P1 goal: read a STEP file into neutral B-rep data, check it, and say exactly what is in it
@@ -32,4 +32,4 @@ Open in VS Code: [docs/specs/P1.md:8](vscode://file/C:/Users/3agamawy/fieldgeom/
 - [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_43

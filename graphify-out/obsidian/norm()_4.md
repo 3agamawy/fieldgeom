@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 9"
 location: "L145"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_86
+  - community/Community_9
 ---
 
 # norm()
@@ -23,53 +23,38 @@ FG_HD float norm(V3 a) { return root(dot(a, a)); }
 
 ## Connections
 - [[dot-Builder()_1]] - `calls` [INFERRED]
-- [[dot-add()_4]] - `calls` [INFERRED]
-- [[dot-build()_2]] - `calls` [INFERRED]
-- [[dot-corners()_1]] - `calls` [INFERRED]
+- [[dot-build()_3]] - `calls` [INFERRED]
 - [[dot-find_crossings()]] - `calls` [INFERRED]
-- [[dot-link()_1]] - `calls` [INFERRED]
 - [[dot-make_triangles()]] - `calls` [INFERRED]
-- [[dot-normal_of()]] - `calls` [INFERRED]
 - [[dot-place_corners()]] - `calls` [INFERRED]
-- [[dot-run()_4]] - `calls` [INFERRED]
 - [[dot-upper()]] - `calls` [INFERRED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `calls` [INFERRED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[TEST()_2]] - `calls` [INFERRED]
-- [[TEST()_28]] - `calls` [INFERRED]
 - [[V3]] - `references` [EXTRACTED]
 - [[along()_1]] - `calls` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `calls` [INFERRED]
-- [[chain_of()]] - `calls` [INFERRED]
-- [[corners_of()]] - `calls` [INFERRED]
-- [[dot()_4]] - `calls` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[expect_honest()]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [EXTRACTED]
+- [[evaluate()_4]] - `calls` [EXTRACTED]
 - [[extract()]] - `calls` [INFERRED]
 - [[finish_radial()]] - `calls` [EXTRACTED]
 - [[from_axis()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[make_runs()]] - `calls` [INFERRED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [INFERRED]
+- [[nearest_on()_1]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[place_text()]] - `calls` [INFERRED]
-- [[placed()]] - `calls` [INFERRED]
-- [[pointers_of()]] - `calls` [INFERRED]
-- [[prepare_sphere()]] - `calls` [INFERRED]
+- [[placed()_2]] - `calls` [INFERRED]
 - [[random_direction()]] - `calls` [INFERRED]
 - [[root()_1]] - `calls` [EXTRACTED]
 - [[sample()]] - `calls` [INFERRED]
 - [[set_origin()]] - `calls` [INFERRED]
 - [[short_arc()]] - `calls` [INFERRED]
-- [[stretch_box()]] - `calls` [INFERRED]
 - [[to_segment()]] - `calls` [INFERRED]
 - [[to_stand_in()]] - `calls` [INFERRED]
-- [[travel()]] - `calls` [INFERRED]
 - [[travel_at()]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [INFERRED]
 - [[unit()_6]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_86
+#graphify/code #graphify/INFERRED #community/Community_9

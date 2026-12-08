@@ -26,7 +26,7 @@ Where its members come from:
 - [[Formula_1]] - code - tests/shape_fingerprint_test.cpp
 - [[i_]] - code - tests/shape_fingerprint_test.cpp
 - [[p__1]] - code - tests/shape_fingerprint_test.cpp
-- [[size_t_7]] - code
+- [[size_t_10]] - code
 - [[string_9]] - code
 - [[text__1]] - code - tests/shape_fingerprint_test.cpp
 

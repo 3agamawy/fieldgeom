@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h) · 489 lines
+File [tests/brep_support.h](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h) · 501 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
@@ -32,7 +33,7 @@ Opening comment:
 // clouds of points for brute-force searches.
 ```
 
-> [!abstract]- Full source (489 lines)
+> [!abstract]- Full source (501 lines)
 > ```cpp
 > // Test helpers for imported solids. Everything here is a reference the production code is
 > // compared against, and shares nothing with it: the test models once more as Booleans of
@@ -79,6 +80,18 @@ Opening comment:
 >   std::ostringstream text;
 >   text << in.rdbuf();
 >   return fg::step::read(text.str(), name, fg::null_job_context());
+> }
+>
+> // The model with every freeform surface made one that is not evaluated: a B-spline surface by a
+> // degree above the highest that is, a swept one by taking its curve away.
+> inline fg::brep::Model with_unevaluated_splines(fg::brep::Model m) {
+>   for (fg::brep::BSplineSurface& s : m.spline_surfaces) {
+>     s.degree_u = fg::brep::kMaxSurfaceDegree + 1;
+>   }
+>   for (fg::brep::Surface& s : m.surfaces) {
+>     s.curve = fg::brep::kNoIndex;
+>   }
+>   return m;
 > }
 >
 > // ------------------------------------------------------------------------------------- twins
@@ -530,7 +543,6 @@ Opening comment:
 - [[FaceCloud]] - `contains` [EXTRACTED]
 - [[FacePoint]] - `contains` [EXTRACTED]
 - [[LoopPoints]] - `contains` [EXTRACTED]
-- [[Model_5]] - `imports` [EXTRACTED]
 - [[NearestFace]] - `contains` [EXTRACTED]
 - [[Twin]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -538,6 +550,7 @@ Opening comment:
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[box_between()]] - `contains` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[chart()]] - `contains` [EXTRACTED]
 - [[check_2]] - `imports` [EXTRACTED]
@@ -558,10 +571,11 @@ Opening comment:
 - [[job.h]] - `imports` [EXTRACTED]
 - [[loop_points()]] - `contains` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
-- [[moved()_1]] - `contains` [EXTRACTED]
+- [[moved()_2]] - `contains` [EXTRACTED]
 - [[nearest_face()]] - `contains` [EXTRACTED]
 - [[on_twin_surface()]] - `contains` [EXTRACTED]
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
+- [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
@@ -569,12 +583,13 @@ Opening comment:
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_points()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[surface_point()]] - `contains` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[to_boundary()]] - `contains` [EXTRACTED]
 - [[twin_of()]] - `contains` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 - [[winding()]] - `contains` [EXTRACTED]
+- [[with_unevaluated_splines()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

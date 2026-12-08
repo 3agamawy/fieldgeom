@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L236"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:236](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:236)
+in [[formula.cpp]] · [src/compile/formula.cpp:229](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:229)
 
 ```cpp
   bool slot(std::size_t i, int up, Plate& p) {
@@ -50,6 +50,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:236](vscode://file/C:/Users/3agam
 - [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

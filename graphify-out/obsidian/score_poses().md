@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
-location: "L278"
+community: "Community 82"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_82
 ---
 
 # score_poses()
@@ -14,13 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:278](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:278)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:330](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:330)
 
 ```text
-// kDesigns: there are designs. Without them all their code falls away.
-template <bool kAlone, bool kAgain, bool kDesigns>
-__global__ void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
-                            Poses poses, unsigned base, Again again, unsigned from,
+template <Field kField, bool kAgain>
+__global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void score_poses(Solids solids, const Ball* body, unsigned balls, float reach,
+                            Poses poses, unsigned base, Again again, Looks looks, unsigned from,
                             unsigned n, unsigned first, float tolerance, Board board, Score* said) {
   const unsigned k = blockIdx.x * blockDim.x + threadIdx.x;
   if (k >= n) {
@@ -29,56 +28,40 @@ __global__ void score_poses(Solids solids, const Ball* body, unsigned balls, flo
   const unsigned i = kAgain ? again.list[from + k] : k;
   const Pose pose = poses[base + i];
   const unsigned run = pose.run;
-  brep::brick::PoseScore o;
-  if constexpr (kAlone) {
+  PoseScore o;
+  Later later;
+  if constexpr (kField == kAloneSolid) {
     const Placed one = only(solids);
-    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose);
+    o = brep::brick::score_pose<kAgain>(&one, 1, nullptr, body, balls, reach, pose, later);
   } else {
-    o = brep::brick::score_pose<kAgain>(solids.list, solids.count,
-                                        kDesigns ? solids.designs : nullptr, body, balls, reach,
-                                        pose);
+    o = brep::brick::score_pose<kAgain>(
+        kField == kDesigns ? nullptr : solids.list, kField == kDesigns ? 0U : solids.count,
+        kField == kSolids ? nullptr : solids.designs, body, balls, reach, pose, later);
   }
-  if (!kAgain && is_open(o)) {
+  if (!kAgain && (is_open(o) || later.count > Later::kMost)) {
     again.add(i);
-    return;
-  }
-  unsigned slot = board.open_room;
-  if (is_open(o)) {
-    slot = atomicAdd(board.open_count, 1U);
-  }
-  const bool listed = slot < board.open_room;
-  const Score s = add_pose(o, first + i, tolerance, listed);
-  if (listed) {
-    board.open[slot] = {first + i, o.open, s.gouging, s.unsure};
-  }
-  said[i] = s;
-  if (s.pose != brep::brick::kNoPose) {
-    atomicMin(board.best + run, key(s));
-  }
-  atomicMin(board.low + run, ordered(s.at_least));
-  if (s.gouging != 0U) {
-    atomicAdd(board.gouging + run, 1U);
-  }
-  if (s.unsure != 0U) {
-    atomicAdd(board.unsure + run, 1U);
+  } else if (!kAgain && needs_look(o, later)) {
+    looks.list[atomicAdd(looks.count, 1U)] = {o, later, i};
+  } else {
+    post(o, i, first + i, pose.run, tolerance, board, said);
   }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_7]] - `calls` [INFERRED]
+- [[dot-add()_12]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
-- [[Poses_1]] - `references` [EXTRACTED]
+- [[Looks]] - `references` [EXTRACTED]
+- [[Poses_6]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
-- [[add_pose()]] - `calls` [INFERRED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[is_open()]] - `calls` [INFERRED]
-- [[key()]] - `calls` [EXTRACTED]
-- [[only()]] - `calls` [EXTRACTED]
-- [[ordered()]] - `calls` [EXTRACTED]
+- [[needs_look()]] - `calls` [INFERRED]
+- [[only()_1]] - `calls` [EXTRACTED]
+- [[post()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_82

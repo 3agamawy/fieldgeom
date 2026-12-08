@@ -95,17 +95,17 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 <!-- context:end -->
 
 ## Connections
+- [[dot-size()_1]] - `calls` [INFERRED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Placed_3]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[larger]] - `calls` [INFERRED]
 - [[may_look_again()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

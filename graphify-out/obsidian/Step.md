@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 214"
-location: "L55"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Step` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:55)
+`fg::prim::formula::Step` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:63)
 
 ```cpp
 // One step, with its simple shape in its place. Sizes are in world millimetres.
@@ -38,33 +38,38 @@ struct alignas(16) Step {
 <!-- context:end -->
 
 ## Connections
+- [[dot-plate()]] - `references` [EXTRACTED]
+- [[dot-put()]] - `references` [EXTRACTED]
 - [[Formula]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
+- [[along_cone()]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `references` [EXTRACTED]
-- [[at_9]] - `defines` [EXTRACTED]
+- [[at_14]] - `defines` [EXTRACTED]
 - [[beside()]] - `references` [EXTRACTED]
 - [[beyond()]] - `references` [EXTRACTED]
 - [[distance()]] - `references` [EXTRACTED]
 - [[flip_1]] - `defines` [EXTRACTED]
 - [[foot()_2]] - `references` [EXTRACTED]
+- [[foot_on()]] - `references` [EXTRACTED]
 - [[into()]] - `references` [EXTRACTED]
 - [[k_3]] - `defines` [EXTRACTED]
-- [[near_of()_1]] - `references` [EXTRACTED]
-- [[off_3]] - `defines` [EXTRACTED]
+- [[near_of()]] - `references` [EXTRACTED]
+- [[off_4]] - `defines` [EXTRACTED]
 - [[off_at()]] - `references` [EXTRACTED]
 - [[op_3]] - `defines` [EXTRACTED]
-- [[open_5]] - `defines` [EXTRACTED]
+- [[open_4]] - `defines` [EXTRACTED]
 - [[out_of()]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
-- [[rest]] - `defines` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
+- [[rest_2]] - `defines` [EXTRACTED]
 - [[round]] - `defines` [EXTRACTED]
 - [[shape_15]] - `defines` [EXTRACTED]
-- [[size_4]] - `defines` [EXTRACTED]
+- [[size_3]] - `defines` [EXTRACTED]
+- [[stduint32_t face_count()]] - `references` [EXTRACTED]
 - [[step_of()]] - `references` [EXTRACTED]
-- [[turn_3]] - `defines` [EXTRACTED]
+- [[turn_4]] - `defines` [EXTRACTED]
 - [[uint16_t_1]] - `references` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 - [[upright]] - `defines` [EXTRACTED]
 - [[within()]] - `references` [EXTRACTED]
 

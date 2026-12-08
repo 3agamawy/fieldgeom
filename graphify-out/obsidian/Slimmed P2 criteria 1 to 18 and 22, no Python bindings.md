@@ -27,7 +27,7 @@ tags:
 > compilers (20, 21), only at checkpoints. Use the quick test tier while developing and the full tier
 > once at the end of the step.
 
-Open in VS Code: [docs/COST_PLAN.md:65](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:65)
+Open in VS Code: [docs/COST_PLAN.md:66](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:66)
 <!-- context:end -->
 
 ## Connections

@@ -24,7 +24,7 @@ double ring(const Vec3& l) { return std::sqrt(l.x * l.x + l.y * l.y); }
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]

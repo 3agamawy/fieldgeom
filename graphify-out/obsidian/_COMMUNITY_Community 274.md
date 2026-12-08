@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 274
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Determinism]] - code
-- [[Status_5]] - code
-- [[TEST()_13]] - code - tests/determinism_test.cpp
-- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()_1]] - code - tests/determinism_test.cpp
-- [[put()_1]] - code - tests/determinism_test.cpp
-- [[string_51]] - code
-- [[uint64_t_20]] - code
-- [[update_wanted()]] - code - tests/determinism_test.cpp
-- [[vector_55]] - code
+- [[A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered]] - concept - apps/fg/view_page.html
+- [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - concept - apps/fg/view_page.html
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
+- [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
+- [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - rationale - docs/DECISIONS.md
+- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
+- [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
+- [[plan_slices()]] - code - apps/fg/view_slices.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,16 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 173]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[put()_1]] - degree 10, connects to 5 communities
-- [[digest_of()]] - degree 7, connects to 3 communities
-- [[points_around()_1]] - degree 6, connects to 2 communities
-- [[TEST()_13]] - degree 5, connects to 1 community
-- [[update_wanted()]] - degree 2, connects to 1 community
+- [[plan_slices()]] - degree 6, connects to 4 communities
+- [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - degree 3, connects to 2 communities
+- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - degree 5, connects to 1 community
+- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - degree 2, connects to 1 community

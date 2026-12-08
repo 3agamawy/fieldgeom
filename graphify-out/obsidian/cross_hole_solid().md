@@ -59,12 +59,12 @@ def cross_hole_solid(name, big, h, small, n=32):
 <!-- context:end -->
 
 ## Connections
-- [[dot-circle()]] - `calls` [INFERRED]
+- [[dot-circle()_1]] - `calls` [INFERRED]
 - [[dot-cyl()]] - `calls` [INFERRED]
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
 - [[dot-plane()]] - `calls` [INFERRED]
-- [[dot-point()_1]] - `indirect_call` [INFERRED]
+- [[dot-point()_2]] - `indirect_call` [INFERRED]
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-spline()_1]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]

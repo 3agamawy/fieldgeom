@@ -1,12 +1,12 @@
 ---
-source_file: "tests/boundary_test.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L146"
+community: "Community 46"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_46
 ---
 
 # TEST()
@@ -14,40 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:146)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Boundary.EveryDesignAgreesWithItsFormula`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:146)
-- [`Boundary.APocketDrawnInPiecesBecomesOneShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:163): Pockets that are drawn as boxes, cylinders, rings and balls become one shape in the formula, in whatever direction they go, and its answers are those of the table. With one piece a little off they stay as they are drawn, and are right too.
-- [`Boundary.ManyDesignsAreScoredByTheirFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:300): Designs on the GPU by their formulas alone, many at once, with a solid beside them whose bricks were made before: the GPU gives the bits of the processor, and the true least clearance of every motion is where its score says.
-- [`Boundary.AChangedSizeGivesTheSameTableAsStartingOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:487): A design with one size changed, again and again: with what is remembered from the version before, and on several threads, the table is the one that a fresh start gives, to the last bit.
-- [`Boundary.EdgesWithoutAClosedFormAreFitted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:546): Edges that are no line, circle or ellipse: two holes of different size that cross, a hole beside a ball, and a wall that cuts a ring.
-- [`Boundary.ADesignGivesTheDistancesOfItsStepVersion`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:568): The pass mark of the item: no wrong answer against the STEP version of the same part, which Open CASCADE wrote, and a distance within 0.001 mm at 99% of the points or more.
-- [`Boundary.ATableOfARandomDesignIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:658): A design may be refused, but a table that is given must be right.
-- [`Boundary.AFaceThatCannotBeEvaluatedLeavesTheRest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:742): Number 332 of them has a face that cannot be evaluated. The table is kept, and near that face the engine says no less than the formula does. The picture has no hole there.
-- [`Boundary.ADesignWithoutATableSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:793)
+- [`Mesh.TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:194): Criterion 39, on the two shapes it names and on the smallest one.
+- [`Mesh.TheDemoBlockEnclosesItsVolume`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:224): Sizes that can be worked out by hand: 60 x 40 x 20, two holes of 8, a pocket 30 x 16 x 4.
+- [`Mesh.NormalsPointOutOfTheMaterial`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:232): Normals point out of the material: a short step along one is outside, against it inside.
+- [`Mesh.TheSameWhateverTheNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:245)
+- [`Mesh.AHopelessShapeEndsAndClaimsNothingWrong`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:255): A shape 123 km long with a ball of 1.3 mm in it: what cannot be resolved must not hang, and must not be claimed.
+- [`Mesh.AShapeWithoutAnEndHasNoSurfaceAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:262)
 <!-- context:end -->
 
 ## Connections
-- [[AChangedSizeGivesTheSameTableAsStartingOver]] - `references` [EXTRACTED]
-- [[ADesignGivesTheDistancesOfItsStepVersion]] - `references` [EXTRACTED]
-- [[ADesignWithoutATableSaysWhy]] - `references` [EXTRACTED]
-- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
-- [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
-- [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
-- [[Boundary_1]] - `references` [EXTRACTED]
-- [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
-- [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
-- [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
-- [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[design()]] - `calls` [EXTRACTED]
-- [[points_around()]] - `calls` [EXTRACTED]
-- [[put()_1]] - `calls` [INFERRED]
-- [[random_design()]] - `calls` [EXTRACTED]
-- [[rest]] - `calls` [INFERRED]
-- [[to_string()_4]] - `calls` [INFERRED]
+- [[AHopelessShapeEndsAndClaimsNothingWrong]] - `references` [EXTRACTED]
+- [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [INFERRED]
+- [[Mesh]] - `references` [EXTRACTED]
+- [[NormalsPointOutOfTheMaterial]] - `references` [EXTRACTED]
+- [[TheDemoBlockEnclosesItsVolume]] - `references` [EXTRACTED]
+- [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - `references` [EXTRACTED]
+- [[TheSameWhateverTheNumberOfThreads]] - `references` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
+- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
+- [[farthest_true_point()]] - `calls` [EXTRACTED]
+- [[mesh_test.cpp]] - `contains` [EXTRACTED]
+- [[open_sides()]] - `calls` [EXTRACTED]
+- [[shape()_2]] - `calls` [EXTRACTED]
+- [[triangle()]] - `calls` [EXTRACTED]
+- [[volume()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_46

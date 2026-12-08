@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 9"
-location: "L343"
+community: "Community 91"
+location: "L1186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_91
 ---
 
 # .look()
@@ -14,69 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:343)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1186](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1186)
 
 ```cpp
-  // Appends the elements that reach into a cell to near_. True when the cell is fine enough.
-  bool look(std::uint32_t c) {
-    const Cell cell = cells_[c];
-    const Vec3 from = centre(c);
-    const double half = 0.5 * unit_ * cell.size;
-    const double reach = 1.7320508075688772 * half;
-    const double thin = out_.tolerance;
-    bool ok = cell.size <= units_ / 8;
-    if (only_solids_) {
-      // Nothing to see here that the field does not say: grow() asks it next, and it is as near as
-      // the nearest solid.
-      for (std::uint32_t i = 0; i < cell.near_count; ++i) near_.push_back(near_[cell.near + i]);
-      return ok && cell.size <= std::max(1U, units_ / 128);
+  // The first places lie on the freeform faces, spread evenly over their leaves. The others are
+  // spread over the box, and the walks begin beside the surface nearest to them.
+  bool look(std::size_t i, Vec3& where) const {
+    Vec3 at;
+    Vec3 way;
+    if (i < on_faces_) {
+      std::size_t leaf = (2 * i + 1) * leaves_ / (2 * on_faces_);
+      std::size_t f = 0;
+      while (leaf >= faces_[f]->leaves()) {
+        leaf -= faces_[f++]->leaves();
+      }
+      if (!faces_[f]->middle(leaf, at, way)) {
+        return false;
+      }
+    } else {
+      const auto n = static_cast<double>(i - on_faces_ + 1);
+      const auto part = [n](double step) { return 0.5 + n * step - std::floor(0.5 + n * step); };
+      const Vec3 d = box_.hi - box_.lo;
+      const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
+                                    part(0.5497004779019703) * d.z};
+      const FaceSetSample s = set_.eval(p, {true, false, false});
+      at = s.closest.mid();
+      const double length = norm(p - at);
+      if (!s.has_closest || !(length > 0.0)) {
+        return false;
+      }
+      way = (p - at) / length;
     }
-    struct Kept {
-      Seen seen;
-      std::uint32_t element;
-    };
-    std::vector<Kept> kept;
-    for (std::uint32_t i = 0; i < cell.near_count; ++i) {
-      const std::uint32_t e = near_[cell.near + i];
-      const Seen s = elements_.see(e, from);
-      if (s.distance > reach * (1.0 + 1e-9)) continue;
-      if (elements_.blob(e)) {
-        near_.push_back(e);
-        if (cell.size > std::max(1U, units_ / 128)) ok = false;
-        continue;
-      }
-      // How far the cell itself reaches towards the element. The inside of a curved wall comes
-      // nearer than the plane that touches it at its nearest point.
-      const double support =
-          half * (std::abs(s.toward.x) + std::abs(s.toward.y) + std::abs(s.toward.z));
-      if (s.distance > (support + reach * reach / s.radius) * (1.0 + 1e-9)) continue;
-      near_.push_back(e);
-      if (2.0 * half > 0.5 * s.radius) ok = false;
-      bool one_more = true;
-      for (const Kept& k : kept) {
-        const double along = dot(s.normal, k.seen.normal);
-        if ((along > 0.995 && std::abs(dot(s.point - k.seen.point, s.normal)) <= thin) ||
-            (along > 0.8 && elements_.same_skin(e, k.element))) {
-          one_more = false;  // the same surface going on, as far as the eye can tell
-          break;
-        }
-      }
-      if (!one_more) continue;
-      for (const Kept& k : kept) {
-        if (std::abs(dot(s.normal, k.seen.normal)) > 0.9) ok = false;
-      }
-      kept.push_back({s, e});
-    }
-    return ok && kept.size() <= 3;
+    const double off = 1e-3 * size_;
+    return walk(at + off * way, where) || walk(at - off * way, where);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-centre()]] - `calls` [EXTRACTED]
-- [[dot-grow()]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[dot-found()]] - `calls` [EXTRACTED]
+- [[dot-mid()]] - `calls` [INFERRED]
+- [[dot-walk()]] - `calls` [EXTRACTED]
+- [[CrossingSearch]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[size_t_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_91

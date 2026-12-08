@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 163"
-location: "L195"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:195](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:195)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:223](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:223)
 
 ```cpp
 // How far q is outside of the sides and the low end. `o`: outline().
-FG_HD float around_low_end(const Step& l, float o, V q) {
+FG_HOT float around_low_end(const Step& l, float o, V q) {
   const float u = o + l.round;
   const float below = beyond(l, -q.z, l.k[2], 0U);
   const float w = below + l.round;
@@ -28,7 +28,7 @@ FG_HD float around_low_end(const Step& l, float o, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 7"
-location: "L142"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::follow_item` · in [[reader_impl.h]] · [src/step/reader_impl.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:142)
+`fg::step::Reader::follow_item` · in [[reader_impl.h]] · [src/step/reader_impl.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:144)
 
 ```cpp
   // The same for one element of a list attribute.

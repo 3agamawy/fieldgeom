@@ -78,7 +78,7 @@ void as_splines(fg::brep::Model& m) {
 
 ## Connections
 - [[Model_15]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[make_case()]] - `calls` [EXTRACTED]
 

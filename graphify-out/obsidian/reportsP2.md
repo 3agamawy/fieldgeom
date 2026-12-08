@@ -18,6 +18,7 @@ File [docs/reports/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports
 
 Recent commits:
 
+- 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-06 · `bc613362d` · docs: the outside check against Open CASCADE and two fixes (E16, E17)
 - 2026-12-06 · `b1a776440` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9f` · docs: step 2c as built, and its part of the report
@@ -508,7 +509,7 @@ side is `fg probe --points --json`, and a point counts when its side is certain.
 |---|---|
 | Files read, of 1,490 | 1,490: none failed |
 | Points compared | 26,956,671 |
-| Points without a certain side from us | 2,843,329 (10.5%), all beside faces on B-spline surfaces (P5) |
+| Points without a certain side from us | 2,843,329: 9.5% of all points, or 10.5% when counted against the points compared. Corrected on 2026-12-08: this line said that all of them lie beside faces on B-spline surfaces. 1,240,000 of them belong to 62 files whose solid is not closed (`OPEN_QUESTIONS.md`, A10) |
 | Disagreements | 19, in 5 files |
 
 Each disagreement was checked by hand against the part's own geometry, read from the file or from

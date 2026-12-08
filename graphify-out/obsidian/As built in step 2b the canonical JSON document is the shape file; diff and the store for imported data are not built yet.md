@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> *As built in step 2b* (`graph/shape.h`, `DECISIONS.md` H1 to H10): the document is the shape file,
-> `"fieldgeom_shape": 1`, with the root node and the units beside the tables. `graph::to_json` writes
-> it and `graph::from_json` reads it strictly. `Engine::load` accepts it beside STEP and tells it by
-> its content, so `fg probe` and `fg view` take either. Not built yet: `diff`, and the store for
-> imported data (a file that names an imported solid loads without a field and says so).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.4 Where customer CAD files are stored and who can see them
+> - An uploaded file goes from the browser to the local service and into a project folder on the
+>   local disk. Nothing leaves the machine. The service makes no outgoing connections and sends no
+>   usage data.
+> - The service listens on the loopback address only, and requires a random token created at start,
+>   so another program or web page on the same machine cannot read projects through it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1422](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1422)
+Open in VS Code: [docs/ARCHITECTURE.md:1404](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1404)
 <!-- context:end -->
 
 ## Connections

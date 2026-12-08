@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 52"
-location: "L77"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::RepInfo` · in [[reader_impl.h]] · [src/step/reader_impl.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:77)
+`fg::step::Reader::RepInfo` · in [[reader_impl.h]] · [src/step/reader_impl.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:79)
 
 ```cpp
   struct RepInfo {
@@ -36,8 +36,8 @@ tags:
 - [[inst]] - `defines` [EXTRACTED]
 - [[mapped_1]] - `defines` [EXTRACTED]
 - [[solids_9]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 - [[usage_1]] - `defines` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

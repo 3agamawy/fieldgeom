@@ -50,7 +50,7 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 
 ## Connections
 - [[Extent]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - `rationale_for` [INFERRED]
 - [[Reach]] - `references` [EXTRACTED]
 - [[Solid_12]] - `references` [EXTRACTED]
@@ -58,7 +58,7 @@ Extent extent_of(const Reach& r, const Transform& placement) {
 - [[at()]] - `calls` [INFERRED]
 - [[compose()]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [EXTRACTED]
-- [[grow()]] - `calls` [EXTRACTED]
+- [[grow()_1]] - `calls` [EXTRACTED]
 - [[reach_of()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 

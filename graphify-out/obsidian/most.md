@@ -2,7 +2,7 @@
 source_file: "tests/boundary_test.cpp"
 type: "code"
 community: "Community 247"
-location: "L53"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:53)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:59)
 
 ```cpp
-  double most = 0.0;  // the largest bound of an exact answer
+  std::size_t other_bits = 0;  // where leaving out the shapes that do not matter changes the value
+  double most = 0.0;           // the largest bound of an exact answer
 ```
 <!-- context:end -->
 

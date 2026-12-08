@@ -41,7 +41,7 @@ Frame3 frame_about(const Vec3& origin, const Vec3& z) {
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
 

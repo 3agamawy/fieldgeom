@@ -26,8 +26,8 @@ struct SetNode {  // "graph.set_node": replaces the node that has node.id
 ## Connections
 - [[dot-operator()()_2]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
-- [[Node_14]] - `references` [EXTRACTED]
+- [[Node_16]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
-- [[node_16]] - `defines` [EXTRACTED]
+- [[node_18]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

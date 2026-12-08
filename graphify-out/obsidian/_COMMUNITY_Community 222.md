@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge_1]] - code - src/boundary/table.cpp
+- [[Edge_3]] - code - src/boundary/table.cpp
 - [[Use]] - code - src/boundary/table.cpp
-- [[array_8]] - code
+- [[array_7]] - code
 - [[c0]] - code - src/boundary/table.cpp
 - [[c1_1]] - code - src/boundary/table.cpp
 - [[carrier_3]] - code - src/boundary/table.cpp
-- [[curve_5]] - code - src/boundary/table.cpp
+- [[curve_8]] - code - src/boundary/table.cpp
 - [[forward_1]] - code - src/boundary/table.cpp
 - [[out_4]] - code - src/boundary/table.cpp
 - [[probe_2]] - code - src/boundary/table.cpp
@@ -37,9 +37,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 
 ## Top bridge nodes
 - [[Use]] - degree 9, connects to 3 communities
-- [[Edge_1]] - degree 11, connects to 2 communities
+- [[Edge_3]] - degree 11, connects to 2 communities

@@ -17,8 +17,8 @@ tags:
 > [!quote] [[README|README.md]] › fieldgeom
 > **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 > into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
-> `fg probe` at any point, slices and surfaces in `fg view`. Faces on B-spline surfaces are not
-> converted yet (P5).
+> `fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
+> surfaces of revolution and extrusion) are [[FREEFORM_1|read too]].
 
 Open in VS Code: [README.md:13](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:13)
 <!-- context:end -->

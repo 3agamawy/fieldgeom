@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 70"
-location: "L106"
+community: "Community 175"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_175
 ---
 
 # weights
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:106)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:105)
 
 ```cpp
   std::vector<double> weights;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:106](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `defines` [EXTRACTED]
+- [[BSplineSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_175

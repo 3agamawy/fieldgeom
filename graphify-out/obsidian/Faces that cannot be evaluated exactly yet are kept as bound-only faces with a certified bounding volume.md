@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 133"
 location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_133
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -16,15 +16,14 @@ tags:
 
 **Why:** A model with a few unsupported faces loads and says unknown only near them
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
-> A face is **exact-kind** when its surface, every one of its edge curves and its loop structure are
-> of kinds the kernel evaluates exactly. In P2 that means the surfaces and curves of sections 4.2 and
-> 4.3. Every other face is kept as a **bound-only face**: a certified bounding volume that contains
-> the face, and nothing else. For a B-spline surface the volume comes from its control points. For an
-> analytic surface with a B-spline edge it comes from the surface's own extent and the edge's control
-> points.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
+> **Checks at import.** A shell is accepted as closed and oriented when every edge is used exactly
+> twice, once in each direction. The Euler characteristic is computed and reported. Whether the
+> normals point outward is checked by evaluating the sign at a point outside the bounding box. An
+> outer shell that turns out to be inside out is reported and read as the bounded solid. Void shells
+> of a solid with cavities are expected to face the other way.
 
-Open in VS Code: [docs/ARCHITECTURE.md:475](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:475)
+Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
 <!-- context:end -->
 
 ## Connections
@@ -39,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:475](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_133

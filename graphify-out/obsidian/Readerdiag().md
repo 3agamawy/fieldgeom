@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 261"
-location: "L292"
+community: "Community 149"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_149
 ---
 
 # Reader::diag()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::diag` · in [[reader.cpp]] · [src/step/reader.cpp:292](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:292)
+`fg::step::Reader::diag` · in [[reader.cpp]] · [src/step/reader.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:301)
 
 ```cpp
 void Reader::diag(Severity s, std::string_view code, Inst i, std::string message,
@@ -39,7 +39,7 @@ void Reader::diag(Severity s, std::string_view code, Inst i, std::string message
 - [[Reader]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_149

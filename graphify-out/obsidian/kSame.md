@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L137"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:137)
+in [[formula.cpp]] · [src/compile/formula.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:130)
 
 ```cpp
   static constexpr double kSame = 1e-9;

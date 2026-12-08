@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 17"
-location: "L114"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:114)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:119)
 
 ```cpp
 // Calls `visit` with the position in f.trim of every edge that `skip` does not rule out by its
@@ -64,6 +64,6 @@ bool for_edges(const std::vector<PEdge>& edges, const PFace& f, const Skip& skip
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[finish_hit()]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [INFERRED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

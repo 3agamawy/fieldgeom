@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.h"
+source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 275"
-location: "L53"
+community: "Community 223"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_223
 ---
 
 # hi
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.h]] · [src/boundary/curves.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:53)
+in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:27)
 
 ```cpp
-  double lo = 0.0;  // the stretch of the parameter that matters
-  double hi = kTurn;
+  double lo[3], hi[3];  // the solid's box, in its own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve]] - `defines` [EXTRACTED]
+- [[Placed_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_275
+#graphify/code #graphify/EXTRACTED #community/Community_223

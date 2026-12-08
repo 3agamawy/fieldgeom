@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 89"
-location: "L683"
+community: "Community 25"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_25
 ---
 
 # .put()
@@ -14,20 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:683](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:683)
+in [[formula.cpp]] · [src/compile/formula.cpp:394](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:394)
 
 ```cpp
-  template <class T>
-  const T* put(Array<T>& to, const std::vector<T>& from) const {
-    to.all() = from;
-    return to.data();
+  void put(const f::Step& s, const Shape& shape = {}, std::uint32_t from = 0) {
+    out_.steps.push_back(s);
+    out_.shapes.push_back(shape);
+    out_.from.push_back(from);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Array_1]] - `references` [EXTRACTED]
-- [[OnThreads]] - `method` [EXTRACTED]
-- [[vector_96]] - `references` [EXTRACTED]
+- [[dot-add()_7]] - `calls` [EXTRACTED]
+- [[dot-join()_1]] - `calls` [EXTRACTED]
+- [[dot-leaf()_2]] - `calls` [EXTRACTED]
+- [[Maker]] - `method` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_25

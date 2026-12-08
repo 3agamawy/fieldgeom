@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 242"
 location: "L805"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_242
 ---
 
 # Not adopted for values: replacing far-away parts of the tree by a constant
@@ -21,7 +21,7 @@ tags:
 > constant. That keeps a lower bound, not the same value. It may be used to classify cells and to
 > step rays, never to answer a query that is reported as certified.
 
-Open in VS Code: [docs/ARCHITECTURE.md:848](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:848)
+Open in VS Code: [docs/ARCHITECTURE.md:883](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:883)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:848](vscode://file/C:/Users/3agamawy/fiel
 - [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - `semantically_similar_to` [INFERRED]
 - [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_242

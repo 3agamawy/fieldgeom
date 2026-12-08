@@ -53,7 +53,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:349](vscode://file/C:/
 - [[Term]] - `references` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

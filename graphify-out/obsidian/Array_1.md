@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L609"
+location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:609](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:609)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:618](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:618)
 
 ```cpp
   template <class T>
@@ -42,11 +42,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:609](vscode://file/C:/User
 - [[dot-Array()_1]] - `method` [EXTRACTED]
 - [[dot-all()]] - `method` [EXTRACTED]
 - [[dot-data()]] - `method` [EXTRACTED]
-- [[dot-grow()_1]] - `method` [EXTRACTED]
-- [[dot-put()]] - `references` [EXTRACTED]
+- [[dot-grow()_2]] - `method` [EXTRACTED]
+- [[dot-put()_1]] - `references` [EXTRACTED]
 - [[dot-resize()]] - `method` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[v_]] - `defines` [EXTRACTED]
-- [[vector_96]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

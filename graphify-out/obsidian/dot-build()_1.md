@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 69"
-location: "L48"
+community: "Community 56"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_56
 ---
 
 # .build()
@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::build` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:48)
+`fg::brep::PatchFace::build` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:102)
 
 ```cpp
-  // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
-  static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
-                                            std::string& why, int device = 0);
+  // Prepares a face. `sense` is +1 when the face's normal is its surface's, and -1 otherwise.
+  // `runs` holds the boundary without the edges that the face uses twice. Returns nullptr, or
+  // the reason as words that finish the sentence "its boundary ...".
+  const char* build(PatchSurface surface, double sense, std::span<const BoundaryRun> runs,
+                    double tolerance);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickEngine]] - `method` [EXTRACTED]
+- [[PatchFace]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -31,7 +31,7 @@ inline Interval sqrt(const Interval& a) {
 ## Connections
 - [[dot-invalid()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[box_of()]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
@@ -45,7 +45,7 @@ inline Interval sqrt(const Interval& a) {
 - [[foot()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [INFERRED]
+- [[nearest_on()_1]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]

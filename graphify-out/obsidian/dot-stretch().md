@@ -104,7 +104,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-along()]] - `calls` [INFERRED]
 - [[dot-at()]] - `calls` [INFERRED]
-- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[dot-inside()_1]] - `calls` [EXTRACTED]
 - [[dot-matters()]] - `calls` [EXTRACTED]
 - [[dot-place()]] - `calls` [INFERRED]
 - [[dot-radius()]] - `calls` [INFERRED]
@@ -113,7 +113,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 - [[value_6]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_20

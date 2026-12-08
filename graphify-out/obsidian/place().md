@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint_text.cpp"
+source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 240"
-location: "L49"
+community: "Community 116"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_116
 ---
 
 # place()
@@ -14,20 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:49)
+in [[patch_math.h]] · [src/brep/patch_math.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:16)
 
 ```cpp
-std::string place(Vec3 p) { return "(" + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.z) + ")"; }
+inline Vec3 place(const Control& c) { return {c.x / c.w, c.y / c.w, c.z / c.w}; }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[Control]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[edge_text()]] - `calls` [EXTRACTED]
-- [[equation_text()]] - `calls` [EXTRACTED]
-- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[mm()]] - `calls` [EXTRACTED]
-- [[string_40]] - `references` [EXTRACTED]
-- [[surface_text()]] - `calls` [EXTRACTED]
+- [[longer()]] - `calls` [EXTRACTED]
+- [[patch_math.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_116

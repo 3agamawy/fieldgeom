@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 122"
-location: "L51"
+community: "Community 12"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_12
 ---
 
 # PEdge
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PEdge` · in [[face_set_data.h]] · [src/brep/face_set_data.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:51)
+`fg::brep::PEdge` · in [[face_set_data.h]] · [src/brep/face_set_data.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:53)
 
 ```cpp
 struct PEdge {
@@ -38,26 +38,26 @@ struct PEdge {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_5]] - `defines` [EXTRACTED]
+- [[box_3]] - `defines` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
-- [[face_6]] - `defines` [EXTRACTED]
+- [[face_5]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
 - [[middle_of()]] - `references` [EXTRACTED]
-- [[nearest_on()_1]] - `references` [EXTRACTED]
+- [[nearest_on()_2]] - `references` [EXTRACTED]
 - [[pieces]] - `defines` [EXTRACTED]
 - [[plain()]] - `references` [EXTRACTED]
 - [[read_ends()]] - `references` [EXTRACTED]
 - [[seam]] - `defines` [EXTRACTED]
 - [[st]] - `defines` [EXTRACTED]
 - [[travel()]] - `references` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 - [[uint8_t]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
 - [[v0_1]] - `defines` [EXTRACTED]
 - [[v1_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_12

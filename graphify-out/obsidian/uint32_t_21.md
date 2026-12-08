@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 17"
+community: "Community 163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_163
 ---
 
 # uint32_t
@@ -17,10 +17,20 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetin_trim()]] - `references` [EXTRACTED]
-- [[Hit]] - `references` [EXTRACTED]
-- [[Scratch_1]] - `references` [EXTRACTED]
-- [[hit_face()]] - `references` [EXTRACTED]
-- [[vertex_sign()]] - `references` [EXTRACTED]
+- [[Answer_1]] - `references` [EXTRACTED]
+- [[Foot_1]] - `references` [EXTRACTED]
+- [[Near_1]] - `references` [EXTRACTED]
+- [[Plain]] - `references` [EXTRACTED]
+- [[Slot]] - `references` [EXTRACTED]
+- [[Step]] - `references` [EXTRACTED]
+- [[View_1]] - `references` [EXTRACTED]
+- [[beside()]] - `references` [EXTRACTED]
+- [[beyond()]] - `references` [EXTRACTED]
+- [[in_space()]] - `references` [EXTRACTED]
+- [[map_cell()]] - `references` [EXTRACTED]
+- [[map_end()]] - `references` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
+- [[step_at()]] - `references` [EXTRACTED]
+- [[within()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_163

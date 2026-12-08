@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 17"
-location: "L41"
+community: "Community 188"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_188
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:41)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:151)
 
 ```cpp
-  std::uint32_t count = 0;
+    std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Node2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_188

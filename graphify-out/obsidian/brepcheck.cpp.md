@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp) · 438 lines
+File [src/brep/check.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp) · 447 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `570d8c8fa` · brep: brep.gap says between which two entities the widest gap is
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
-> [!abstract]- Full source (438 lines)
+> [!abstract]- Full source (447 lines)
 > ```cpp
 > #include "fieldgeom/brep/check.h"
 >
@@ -32,6 +33,7 @@ Recent commits:
 > #include <numeric>
 > #include <string>
 >
+> #include "fieldgeom/brep/patch.h"
 > #include "fieldgeom/brep/tessellate.h"
 >
 > namespace fg::brep {
@@ -389,7 +391,18 @@ Recent commits:
 >         const SurfaceKind kind =
 >             has_surface ? model.surfaces[face.surface].kind : SurfaceKind::Unsupported;
 >         ++sc.faces_by_kind[static_cast<int>(kind)];
->         const bool exact_surface = has_surface && is_exact(kind);
+>         // A freeform surface is measured as a whole, without the face's boundary.
+>         PatchFace whole;
+>         PatchSurface patches;
+>         const bool freeform = has_surface && !is_exact(kind) &&
+>                               is_freeform(model, model.surfaces[face.surface]) &&
+>                               patches_of(model, face, patches) == nullptr &&
+>                               whole.build(std::move(patches), 1.0, {}, 0.0) == nullptr;
+>         const bool exact_surface = (has_surface && is_exact(kind)) || freeform;
+>         const auto off = [&](Vec3 p) {
+>           return freeform ? whole.nearest_untrimmed(p).hi
+>                           : distance_to(model.surfaces[face.surface], p);
+>         };
 >         for (const Loop& loop : face.loops) {
 >           // A gap that is not a number is no measurement: it is left out.
 >           const auto gap = [&](double g, const char* first, const SourceRef& a, const char* second,
@@ -402,8 +415,7 @@ Recent commits:
 >           };
 >           if (loop.coedges.empty() && loop.vertex < model.vertices.size() && exact_surface) {
 >             const Vertex& alone = model.vertices[loop.vertex];
->             gap(distance_to(model.surfaces[face.surface], alone.point), "vertex", alone.source,
->                 "the surface of face", face.source);
+>             gap(off(alone.point), "vertex", alone.source, "the surface of face", face.source);
 >           }
 >           for (const CoEdge& ce : loop.coedges) {
 >             if (!valid(model, ce)) continue;
@@ -427,12 +439,10 @@ Recent commits:
 >               ++sc.unmeasured;
 >               continue;
 >             }
->             const Surface& surface = model.surfaces[face.surface];
 >             for (int k = 0; k <= steps; ++k) {
 >               Vec3 p;
 >               if (point_on(model, e, e.t0 + (e.t1 - e.t0) * k / steps, p)) {
->                 gap(distance_to(surface, p), "the curve of edge", e.source, "the surface of face",
->                     face.source);
+>                 gap(off(p), "the curve of edge", e.source, "the surface of face", face.source);
 >               }
 >             }
 >           }
@@ -479,10 +489,11 @@ Recent commits:
 - [[number()]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[parameter_of()]] - `contains` [EXTRACTED]
+- [[patch.h]] - `imports` [EXTRACTED]
 - [[planar_area()]] - `contains` [EXTRACTED]
 - [[point_at()_1]] - `contains` [EXTRACTED]
 - [[ref()]] - `contains` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[valid()]] - `contains` [EXTRACTED]
 

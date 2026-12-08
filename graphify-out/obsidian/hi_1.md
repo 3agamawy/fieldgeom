@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 140"
-location: "L111"
+community: "Community 124"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_124
 ---
 
 # hi
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:111)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:59)
 
 ```cpp
-  P<R> lo, hi;  // a box around it
+  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
+  double hi = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceT]] - `defines` [EXTRACTED]
+- [[Range]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_124

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L35"
+community: "Community 48"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_48
 ---
 
 # TEST()
@@ -14,45 +14,49 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:163](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:163)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
-- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
-- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
-- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
-- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
-- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
-- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
-- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
-- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
-- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
+- [`Bricks.EveryAnswerIsWithinItsBoundOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:163)
+- [`Bricks.TheSecondLookIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:178): Where float32 cannot tell whether a foot is inside its face, float64 is asked (brick_fine.h). Only those points, held against the reference.
+- [`Bricks.TheGraphicsCardGivesTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:209): The graphics card runs the same kernel and gives the same bits, answer for answer. Skipped on a computer without one, and in a build without the CUDA toolkit.
+- [`Bricks.TheGraphicsCardBuildsTheSameBricks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:238): The card also builds the bricks, with the same steps and the same bits.
+- [`Bricks.SeveralSolidsAreAnsweredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:402): Several solids are answered as one, with the same bits on the card and on the processor, and a certified answer is true of them all: it has their side and no surface of the whole is nearer.
+- [`Bricks.SeveralSolidsAreScoredAsOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:467): A tool against several solids, a part and its fixture: the least clearance to any of them.
+- [`Bricks.ScoresAreThoseOfTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:529): The scores against the reference asked about every ball of every pose.
+- [`Bricks.OneCardOrTwoGiveTheSameScores`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:610): The card gives the scores of the processor, bit for bit, also when two engines share the work.
+- [`Bricks.OpenPosesAreSettledByTheReference`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:651): Every third pose is left out and put on the open list instead. The reference then has to bring the same scores.
+- [`Bricks.PosesThatMeanNothingAreRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:688)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
-- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
-- [[JsonReader]] - `references` [EXTRACTED]
-- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_22]] - `references` [EXTRACTED]
-- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
-- [[block_with_hole()_2]] - `calls` [EXTRACTED]
-- [[edited()_1]] - `calls` [EXTRACTED]
-- [[one_of_everything()]] - `calls` [EXTRACTED]
-- [[points()]] - `calls` [EXTRACTED]
-- [[same_bits()_1]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[stored()_1]] - `calls` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
+- [[EveryAnswerIsWithinItsBoundOfTheReference]] - `references` [EXTRACTED]
+- [[OneCardOrTwoGiveTheSameScores]] - `references` [EXTRACTED]
+- [[OpenPosesAreSettledByTheReference]] - `references` [EXTRACTED]
+- [[PosesThatMeanNothingAreRefused]] - `references` [EXTRACTED]
+- [[ScoresAreThoseOfTheReference]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreAnsweredAsOne]] - `references` [EXTRACTED]
+- [[SeveralSolidsAreScoredAsOne]] - `references` [EXTRACTED]
+- [[TheGraphicsCardBuildsTheSameBricks]] - `references` [EXTRACTED]
+- [[TheGraphicsCardGivesTheSameBits]] - `references` [EXTRACTED]
+- [[TheSecondLookIsRight]] - `references` [EXTRACTED]
+- [[add_pose()]] - `calls` [INFERRED]
+- [[brick_tables()]] - `calls` [INFERRED]
+- [[bricks_of()]] - `calls` [EXTRACTED]
+- [[bricks_test.cpp]] - `contains` [EXTRACTED]
+- [[compare()]] - `calls` [EXTRACTED]
+- [[full_score()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[groups()]] - `calls` [EXTRACTED]
+- [[may_look_again()]] - `calls` [INFERRED]
+- [[merge()]] - `calls` [INFERRED]
+- [[motion_of()]] - `calls` [EXTRACTED]
+- [[placed_8]] - `calls` [EXTRACTED]
+- [[points_of()_1]] - `calls` [EXTRACTED]
+- [[report()]] - `calls` [EXTRACTED]
+- [[settle()_1]] - `calls` [INFERRED]
+- [[stand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_48

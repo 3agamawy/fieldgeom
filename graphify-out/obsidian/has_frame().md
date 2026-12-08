@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 94"
-location: "L162"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:162)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:176)
 
 ```cpp
 // The kinds whose placement and numbers the reader holds.

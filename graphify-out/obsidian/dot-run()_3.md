@@ -40,7 +40,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:149](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-curves()]] - `calls` [EXTRACTED]
 - [[dot-faces()]] - `calls` [EXTRACTED]
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[dot-merge()]] - `calls` [EXTRACTED]
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[dot-take_apart()]] - `calls` [EXTRACTED]

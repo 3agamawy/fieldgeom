@@ -18,14 +18,14 @@ Where its members come from:
 - [[at()_1]] - code - tests/face_set_test.cpp
 - [[box_7]] - code - tests/face_set_test.cpp
 - [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_2]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_6]] - code - tests/face_set_test.cpp
-- [[program_3]] - code - tests/face_set_test.cpp
+- [[diagnostics_3]] - code - tests/face_set_test.cpp
+- [[file_2]] - code - tests/face_set_test.cpp
+- [[model_7]] - code - tests/face_set_test.cpp
+- [[program_4]] - code - tests/face_set_test.cpp
 - [[result_3]] - code - tests/face_set_test.cpp
 - [[set_4]] - code - tests/face_set_test.cpp
-- [[shared_ptr_13]] - code
-- [[string_20]] - code
+- [[shared_ptr_16]] - code
+- [[string_23]] - code
 - [[tolerance_2]] - code - tests/face_set_test.cpp
 - [[twin_1]] - code - tests/face_set_test.cpp
 
@@ -38,12 +38,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 - 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 75]]
 

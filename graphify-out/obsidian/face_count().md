@@ -32,14 +32,14 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 
 ## Connections
 - [[dot-face()_2]] - `calls` [EXTRACTED]
-- [[Leaf_3]] - `references` [EXTRACTED]
+- [[Leaf_5]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[face_count()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[is_primitive()_1]] - `calls` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
-- [[shape_of()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[shape_of()]] - `calls` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

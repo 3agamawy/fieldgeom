@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 21"
-location: "L162"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Solid` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:162)
+`fg::brep::Solid` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:183)
 
 ```cpp
 struct Solid {
@@ -30,10 +30,10 @@ struct Solid {
 - [[Shell]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[name_19]] - `defines` [EXTRACTED]
+- [[name_17]] - `defines` [EXTRACTED]
 - [[shells_2]] - `defines` [EXTRACTED]
-- [[source_9]] - `defines` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[source_7]] - `defines` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

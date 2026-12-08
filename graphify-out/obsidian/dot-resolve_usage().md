@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L187"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::resolve_usage` · in [[reader_impl.h]] · [src/step/reader_impl.h:187](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:187)
+`fg::step::Reader::resolve_usage` · in [[reader_impl.h]] · [src/step/reader_impl.h:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:197)
 
 ```cpp
   void resolve_usage(Inst usage);

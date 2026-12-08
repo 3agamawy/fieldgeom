@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_173
 ---
 
 # formula_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp) · 152 lines
+File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp) · 153 lines
 
 Recent commits:
 
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (152 lines)
+> [!abstract]- Full source (153 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "formula_evaluator.h"
@@ -61,6 +62,7 @@ Opening comment:
 >   const Clock::time_point start = Clock::now();
 >   auto out = std::make_shared<FormulaEvaluator>();
 >   if (!compile::make_formula(*scene->program, out->formula_, why)) return nullptr;
+>   compile::make_edges(*scene->program, out->formula_);
 >   out->card_ = std::move(card);
 >   {
 >     const std::lock_guard<std::mutex> lock(out->card_->mutex);
@@ -189,7 +191,7 @@ Opening comment:
 - [[dot-eval()]] - `contains` [EXTRACTED]
 - [[dot-load()_1]] - `contains` [EXTRACTED]
 - [[dot-range()]] - `contains` [EXTRACTED]
-- [[Clock_4]] - `contains` [EXTRACTED]
+- [[Clock_1]] - `contains` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
@@ -197,6 +199,6 @@ Opening comment:
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[since()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_173

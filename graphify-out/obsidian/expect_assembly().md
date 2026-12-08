@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 102"
-location: "L354"
+location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:354](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:354)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:371](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:371)
 
 ```cpp
 // Criterion 6: the occurrence tree and every transform.

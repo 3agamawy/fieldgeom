@@ -14,8 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_5]] - code
-- [[Node_2]] - code
+- [[Kind_6]] - code
+- [[Node_3]] - code
 - [[Placed_1]] - code - tests/scene_support.h
 - [[Scene_1]] - code - tests/scene_support.h
 - [[SceneOptions]] - code - tests/scene_support.h
@@ -35,7 +35,7 @@ Where its members come from:
 - [[kernel_sizes()]] - code - tests/scene_support.h
 - [[mt19937_64]] - code
 - [[nearest()]] - code - tests/scene_support.h
-- [[node_3]] - code - tests/scene_support.h
+- [[node_4]] - code - tests/scene_support.h
 - [[offsets]] - code - tests/scene_support.h
 - [[placed_primitives()]] - code - tests/scene_support.h
 - [[plain_field()]] - code - tests/scene_support.h
@@ -52,7 +52,7 @@ Where its members come from:
 - [[scene_support.h]] - code - tests/scene_support.h
 - [[shape_5]] - code - tests/scene_support.h
 - [[surface_cloud()]] - code - tests/scene_support.h
-- [[vector_5]] - code
+- [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,27 +63,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 21 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 154]]
-- 6 edges to [[_COMMUNITY_Community 187]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 187]]
+- 5 edges to [[_COMMUNITY_Community 154]]
 - 5 edges to [[_COMMUNITY_Community 141]]
 - 4 edges to [[_COMMUNITY_Community 230]]
 - 3 edges to [[_COMMUNITY_Community 22]]
 - 3 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 271]]
 - 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
 - [[plain_field()]] - degree 19, connects to 8 communities
-- [[scene_support.h]] - degree 31, connects to 6 communities
-- [[surface_cloud()]] - degree 14, connects to 6 communities
+- [[scene_support.h]] - degree 31, connects to 5 communities
+- [[surface_cloud()]] - degree 14, connects to 5 communities
 - [[collect()]] - degree 14, connects to 3 communities
 - [[Placed_1]] - degree 12, connects to 3 communities

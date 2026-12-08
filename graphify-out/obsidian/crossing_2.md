@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 256"
-location: "L793"
+community: "Community 264"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_264
 ---
 
 # crossing
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:793](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:793)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:31)
 
 ```cpp
-    std::array<std::uint32_t, 3> c;  // corners
-    std::uint32_t crossing;
+  std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
+  bool closed = false;           // every shell is closed, so inside and outside exist
+  bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Triangle_1]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_264

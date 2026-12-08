@@ -30,11 +30,11 @@ struct Instr {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Op_1]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[a_6]] - `defines` [EXTRACTED]
-- [[b_5]] - `defines` [EXTRACTED]
+- [[a_7]] - `defines` [EXTRACTED]
+- [[b_7]] - `defines` [EXTRACTED]
 - [[c_6]] - `defines` [EXTRACTED]
 - [[op_6]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_68]] - `references` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_73

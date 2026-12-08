@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 292"
-location: "L32"
+community: "Community 264"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/Community_264
 ---
 
 # bounds
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:32)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:34)
 
 ```cpp
   bool inside_out = false;       // the faces point into the material: read the other way round
@@ -26,4 +26,4 @@ in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:32](vscode://file/C:/Use
 ## Connections
 - [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/Community_264

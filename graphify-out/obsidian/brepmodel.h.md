@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 87"
+community: "Community 284"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_284
 ---
 
 # brep/model.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h) · 183 lines
+File [include/fieldgeom/brep/model.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h) · 209 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
@@ -50,7 +51,7 @@ Opening comment:
 //     Torus     origin + (R + r cos(v)) (c x + s y) + r sin(v) z   R > r > 0
 ```
 
-> [!abstract]- Full source (183 lines)
+> [!abstract]- Full source (209 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -98,7 +99,7 @@ Opening comment:
 >   Torus,  // these five are exact
 >   BSpline,
 >   Revolution,
->   Extrusion,   // recognized, read in P5
+>   Extrusion,   // these three are evaluated as patches (brep/patch.h)
 >   Unsupported  // anything else, or one of the above with invalid values
 > };
 > inline constexpr int kSurfaceKindCount = 9;
@@ -134,13 +135,34 @@ Opening comment:
 >   Frame3 frame;
 >   // Cylinder, sphere: {r}. Cone: {r, half angle}. Torus: {R, r}.
 >   std::array<double, 4> params{};
+>   // BSpline: index into Model::spline_surfaces, or kNoIndex when its data could not be read.
+>   std::uint32_t spline = kNoIndex;
+>   // Revolution, Extrusion: the curve that is swept, an index into Model::curves. A revolution
+>   // turns it about the frame's z axis, and its normal is (the way it turns) x (the way the curve
+>   // runs). An extrusion moves it along the frame's z, and its normal is (the way the curve runs)
+>   // x z.
+>   std::uint32_t curve = kNoIndex;
 >   SourceRef source;
->   // For a surface that is not evaluated: a box that holds the whole surface, when the importer
->   // could establish one. A B-spline surface lies inside the box of its control points as long
->   // as every weight is positive. Without a box nothing says how far the surface reaches.
+>   // For a B-spline surface: a box that holds the whole surface, when the importer could establish
+>   // one. It lies inside the box of its control points as long as every weight is positive. It is
+>   // what is left of a face that cannot be evaluated: without a box nothing says how far it reaches.
 >   bool boxed = false;
 >   Box3 box;
 > };
+>
+> // A B-spline surface. Its control points are written row after row: u grows from row to row, and
+> // v within a row. `weights` is empty for a polynomial surface.
+> struct BSplineSurface {
+>   std::uint32_t degree_u = 1;
+>   std::uint32_t degree_v = 1;
+>   std::uint32_t rows = 0;
+>   std::vector<Vec3> points;
+>   std::vector<double> weights;
+>   std::vector<double> knots_u;  // rows + degree_u + 1 of them, not decreasing
+>   std::vector<double> knots_v;
+> };
+> // The highest degree a freeform surface may have, in u and in v, for its faces to be evaluated.
+> inline constexpr int kMaxSurfaceDegree = 16;
 >
 > struct Curve {
 >   CurveKind kind = CurveKind::Unsupported;
@@ -224,14 +246,19 @@ Opening comment:
 >   std::vector<Surface> surfaces;
 >   std::vector<Curve> curves;
 >   std::vector<BSplineCurve> splines;
+>   std::vector<BSplineSurface> spline_surfaces;
 >   std::vector<Vertex> vertices;
 >   std::vector<Edge> edges;
 >   std::vector<Face> faces;
 >   std::vector<Solid> solids;
 > };
 >
-> // True when the face can be evaluated exactly today: an exact surface, a complete boundary, and
-> // on every edge a line, a conic or a B-spline curve with its data and a degree up to 16.
+> // True for a B-spline surface, a surface of revolution or one of extrusion whose data were read and
+> // whose degrees are in range.
+> bool is_freeform(const Model& m, const Surface& s) noexcept;
+> // True when the face can be evaluated: an exact or a freeform surface, a complete boundary, and on
+> // every edge a line, a conic or a B-spline curve with its data and a degree up to 16. A freeform
+> // face can still turn out not to fit its boundary when its solid is prepared.
 > bool is_exact(const Model& m, const Face& f) noexcept;
 >
 > }  // namespace fg::brep
@@ -239,12 +266,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_11]] - `imports` [EXTRACTED]
 - [[BSplineCurve]] - `contains` [EXTRACTED]
+- [[BSplineSurface]] - `contains` [EXTRACTED]
 - [[CoEdge]] - `contains` [EXTRACTED]
 - [[Curve_1]] - `contains` [EXTRACTED]
 - [[CurveKind]] - `contains` [EXTRACTED]
-- [[Edge]] - `contains` [EXTRACTED]
+- [[Edge_1]] - `contains` [EXTRACTED]
 - [[Face]] - `contains` [EXTRACTED]
 - [[Loop]] - `contains` [EXTRACTED]
 - [[Model]] - `contains` [EXTRACTED]
@@ -256,20 +284,25 @@ Opening comment:
 - [[Vertex]] - `contains` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brepmodel.cpp]] - `imports` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_conic()]] - `contains` [EXTRACTED]
 - [[is_exact()_1]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
+- [[patch.h]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
+- [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_284

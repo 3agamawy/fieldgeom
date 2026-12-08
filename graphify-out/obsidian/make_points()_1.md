@@ -1,12 +1,12 @@
 ---
-source_file: "bench/engine_race.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 228"
-location: "L61"
+community: "Community 38"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_228
+  - community/Community_38
 ---
 
 # make_points()
@@ -14,20 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine_race.cpp]] · [bench/engine_race.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/bench/engine_race.cpp:61)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:65)
 
 ```cpp
-// Points in the box and a fifth of its size around it, the same ones every time.
-std::vector<fg::Vec3> make_points(const fg::Box3& box, std::size_t count) {
-  std::mt19937_64 rng(0x5eed'4ace);
-  const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
-  std::vector<fg::Vec3> out(count);
-  for (fg::Vec3& p : out) {
-    const fg::Vec3 size = box.hi - box.lo;
-    const double x = unit();
-    const double y = unit();
-    const double z = unit();
-    p = box.lo + fg::Vec3{x * size.x, y * size.y, z * size.z};
+// Points in the box of the solid and a fifth of its size around it: anywhere, or as the pixels of
+// one slice after another.
+std::vector<Vec3> make_points(const fg::Box3& box, std::size_t n, bool slices) {
+  const Vec3 size = box.hi - box.lo;
+  const double more = 0.2 * std::max({size.x, size.y, size.z});
+  const Vec3 lo = box.lo - Vec3{more, more, more};
+  const Vec3 span = size + Vec3{2.0 * more, 2.0 * more, 2.0 * more};
+  std::vector<Vec3> out(n);
+  std::mt19937_64 rng(0x5eed'0004);
+  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
+  constexpr std::size_t kWide = 1024;
+  const std::size_t layers = (n + kWide * kWide - 1) / (kWide * kWide);
+  for (std::size_t i = 0; i < n; ++i) {
+    if (slices) {
+      const auto x = static_cast<double>(i % kWide);
+      const auto y = static_cast<double>(i / kWide % kWide);
+      const auto z = static_cast<double>(i / (kWide * kWide));
+      out[i] = {lo.x + span.x * (x + 0.5) / kWide, lo.y + span.y * (y + 0.5) / kWide,
+                lo.z + span.z * (z + 0.5) / static_cast<double>(layers)};
+    } else {
+      const double x = unit();
+      const double y = unit();
+      out[i] = {lo.x + span.x * x, lo.y + span.y * y, lo.z + span.z * unit()};
+    }
   }
   return out;
 }
@@ -37,10 +50,9 @@ std::vector<fg::Vec3> make_points(const fg::Box3& box, std::size_t count) {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[main()_4]] - `calls` [EXTRACTED]
-- [[processor()]] - `calls` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[size_t_17]] - `references` [EXTRACTED]
+- [[speed_check.cpp]] - `contains` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_228
+#graphify/code #graphify/EXTRACTED #community/Community_38

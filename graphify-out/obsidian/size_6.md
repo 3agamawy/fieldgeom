@@ -24,7 +24,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:148](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-check_triangles()]] - `calls` [EXTRACTED]
 - [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-grow()]] - `calls` [EXTRACTED]
+- [[dot-grow()_1]] - `calls` [EXTRACTED]
 - [[dot-make_triangles()]] - `calls` [EXTRACTED]
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[dot-split()]] - `calls` [EXTRACTED]

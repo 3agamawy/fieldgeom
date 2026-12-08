@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_9]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_12]] - code - include/fieldgeom/compile/program.h
 - [[Max_3]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
 - [[Min_3]] - code - include/fieldgeom/compile/program.h
@@ -23,14 +23,14 @@ Where its members come from:
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
 - [[Op_1]] - code - include/fieldgeom/compile/program.h
-- [[a_6]] - code - include/fieldgeom/compile/program.h
-- [[b_5]] - code - include/fieldgeom/compile/program.h
+- [[a_7]] - code - include/fieldgeom/compile/program.h
+- [[b_7]] - code - include/fieldgeom/compile/program.h
 - [[c_6]] - code - include/fieldgeom/compile/program.h
 - [[codes()_2]] - code - tests/compile_test.cpp
 - [[op_6]] - code - include/fieldgeom/compile/program.h
 - [[ops()]] - code - tests/compile_test.cpp
-- [[string_85]] - code
-- [[vector_88]] - code
+- [[string_83]] - code
+- [[vector_96]] - code
 
 ## Live Query (requires Dataview plugin)
 

@@ -17,7 +17,7 @@ tags:
 in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:47)
 
 ```cpp
-  Extrusion,   // recognized, read in P5
+  Extrusion,   // these three are evaluated as patches (brep/patch.h)
 ```
 <!-- context:end -->
 

@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L270"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:270](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:270)
+in [[brep_support.h]] · [tests/brep_support.h:282](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:282)
 
 ```cpp
 // The distance from q to the face's own loops, taken as chains of straight pieces.
@@ -35,13 +35,14 @@ inline double to_boundary(const LoopPoints& loops, Vec3 q) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_8]] - `references` [EXTRACTED]
+- [[Face_9]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
 - [[Model_5]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_29]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
+- [[dot()_2]] - `calls` [INFERRED]
 - [[face_loops()]] - `calls` [EXTRACTED]
 - [[to_boundary()]] - `calls` [EXTRACTED]
 

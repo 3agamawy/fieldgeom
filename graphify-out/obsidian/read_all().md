@@ -43,7 +43,7 @@ bool read_all(ByteSource& source, std::uint64_t max_bytes, std::string& out) {
 - [[dot-size()]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[string_92]] - `references` [EXTRACTED]
+- [[uint64_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_266

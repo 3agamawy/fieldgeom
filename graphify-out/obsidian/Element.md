@@ -38,12 +38,12 @@ struct Element {
 
 ## Connections
 - [[Elements]] - `references` [EXTRACTED]
-- [[Kind_3]] - `defines` [EXTRACTED]
+- [[Kind_4]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[flipped]] - `defines` [EXTRACTED]
 - [[place_4]] - `defines` [EXTRACTED]
-- [[side_2]] - `defines` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[side_3]] - `defines` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
 - [[v_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

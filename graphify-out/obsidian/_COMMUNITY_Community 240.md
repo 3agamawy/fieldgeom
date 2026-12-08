@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_16]] - code
-- [[Model_9]] - code
-- [[edge_text()]] - code - src/brep/fingerprint_text.cpp
-- [[equation_text()]] - code - src/brep/fingerprint_text.cpp
-- [[fine()]] - code - src/brep/fingerprint_text.cpp
-- [[fingerprint_text.cpp]] - code - src/brep/fingerprint_text.cpp
-- [[mm()]] - code - src/brep/fingerprint_text.cpp
-- [[number()_4]] - code - src/brep/fingerprint_text.cpp
-- [[place()]] - code - src/brep/fingerprint_text.cpp
-- [[plain()_1]] - code - src/brep/fingerprint_text.cpp
-- [[read_edge()]] - code - src/brep/fingerprint_text.cpp
-- [[read_equation()]] - code - src/brep/fingerprint_text.cpp
-- [[read_face()]] - code - src/brep/fingerprint_text.cpp
-- [[read_spline()]] - code - src/brep/fingerprint_text.cpp
-- [[string_40]] - code
-- [[surface_text()]] - code - src/brep/fingerprint_text.cpp
-- [[way()]] - code - src/brep/fingerprint_text.cpp
+- [[Brute_1]] - code - tests/bezier_test.cpp
+- [[Ref]] - code - tests/bezier_test.cpp
+- [[at_16]] - code - tests/bezier_test.cpp
+- [[brute_nearest()]] - code - tests/bezier_test.cpp
+- [[distance_1]] - code - tests/bezier_test.cpp
+- [[first_7]] - code - tests/bezier_test.cpp
+- [[pieces_2]] - code - tests/bezier_test.cpp
+- [[pts]] - code - tests/bezier_test.cpp
+- [[size_5]] - code - tests/bezier_test.cpp
+- [[size_t_26]] - code
+- [[spans]] - code - tests/bezier_test.cpp
+- [[string_41]] - code
+- [[t_1]] - code - tests/bezier_test.cpp
+- [[to_ref]] - code - tests/bezier_test.cpp
+- [[ts]] - code - tests/bezier_test.cpp
+- [[vector_53]] - code
+- [[what_2]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 265]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 302]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 12 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[fingerprint_text.cpp]] - degree 22, connects to 6 communities
-- [[read_spline()]] - degree 6, connects to 3 communities
-- [[edge_text()]] - degree 10, connects to 2 communities
-- [[equation_text()]] - degree 8, connects to 2 communities
-- [[read_equation()]] - degree 7, connects to 2 communities
+- [[Ref]] - degree 24, connects to 5 communities
+- [[brute_nearest()]] - degree 6, connects to 3 communities
+- [[Brute_1]] - degree 4, connects to 1 community
+- [[at_16]] - degree 2, connects to 1 community
+- [[size_5]] - degree 2, connects to 1 community

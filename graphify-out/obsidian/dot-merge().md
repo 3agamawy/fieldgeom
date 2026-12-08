@@ -62,7 +62,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:580](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[dot-run()_3]] - `calls` [EXTRACTED]
-- [[dot-score()_1]] - `calls` [INFERRED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[score()]] - `calls` [INFERRED]
 - [[score()_1]] - `calls` [INFERRED]

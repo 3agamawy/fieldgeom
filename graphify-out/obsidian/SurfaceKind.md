@@ -25,7 +25,7 @@ enum class SurfaceKind : std::uint8_t {
   Torus,  // these five are exact
   BSpline,
   Revolution,
-  Extrusion,   // recognized, read in P5
+  Extrusion,   // these three are evaluated as patches (brep/patch.h)
   Unsupported  // anything else, or one of the above with invalid values
 };
 ```
@@ -49,6 +49,6 @@ enum class SurfaceKind : std::uint8_t {
 - [[has_frame()]] - `references` [EXTRACTED]
 - [[is_exact()_1]] - `references` [EXTRACTED]
 - [[random_surface()]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

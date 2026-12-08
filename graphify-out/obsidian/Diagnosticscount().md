@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/diagnostic.cpp"
 type: "code"
-community: "Community 258"
+community: "Community 84"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_84
 ---
 
 # Diagnostics::count()
@@ -27,7 +27,7 @@ std::uint64_t Diagnostics::count(std::string_view code) const {
 ## Connections
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[diagnostic.cpp]] - `contains` [EXTRACTED]
-- [[string_view_16]] - `references` [EXTRACTED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[string_view_31]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_84

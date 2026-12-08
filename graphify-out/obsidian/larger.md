@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 111"
+community: "Community 146"
 location: "L97"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_111
+  - graphify/EXTRACTED
+  - community/Community_146
 ---
 
 # larger
@@ -23,7 +23,5 @@ in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:97](vscode://file/C:/U
 
 ## Connections
 - [[ToolBalls]] - `defines` [EXTRACTED]
-- [[reach_of()]] - `calls` [INFERRED]
-- [[score_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_146

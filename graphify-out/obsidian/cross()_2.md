@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 141"
-location: "L141"
+community: "Community 22"
+location: "L65"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_141
+  - graphify/EXTRACTED
+  - community/Community_22
 ---
 
 # cross()
@@ -14,39 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:141)
+in [[ivec.h]] · [include/fieldgeom/core/ivec.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:65)
 
 ```cpp
-FG_HD V3 cross(V3 a, V3 b) {
+inline IVec3 cross(const IVec3& a, const IVec3& b) {
   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()_1]] - `calls` [INFERRED]
-- [[dot-edge()_3]] - `calls` [INFERRED]
-- [[dot-link()_1]] - `calls` [INFERRED]
-- [[dot-make_triangles()]] - `calls` [INFERRED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
-- [[V3]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[from_axis()]] - `calls` [INFERRED]
-- [[grows_at()]] - `calls` [INFERRED]
-- [[in_ruled()]] - `calls` [INFERRED]
-- [[in_sphere()]] - `calls` [INFERRED]
-- [[left_of()]] - `calls` [INFERRED]
-- [[make_runs()]] - `calls` [INFERRED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[on_arc()]] - `calls` [INFERRED]
-- [[on_stand_in()]] - `calls` [INFERRED]
-- [[own_frame()]] - `calls` [INFERRED]
-- [[random_frame()_1]] - `calls` [INFERRED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[side_by_nearest()]] - `calls` [INFERRED]
-- [[to_stand_in()]] - `calls` [INFERRED]
-- [[torus_along_ring()]] - `calls` [INFERRED]
-- [[torus_to_ring()]] - `calls` [INFERRED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[ivec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_22

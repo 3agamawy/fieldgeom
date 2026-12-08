@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 135"
+community: "Community 62"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_135
+  - community/Community_62
 ---
 
 # FileInfo
@@ -36,19 +36,19 @@ struct FileInfo {
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[application_protocol]] - `defines` [EXTRACTED]
 - [[bytes]] - `defines` [EXTRACTED]
-- [[complete]] - `defines` [EXTRACTED]
+- [[complete_4]] - `defines` [EXTRACTED]
 - [[format]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[lines]] - `defines` [EXTRACTED]
-- [[name_9]] - `defines` [EXTRACTED]
-- [[originating_system]] - `defines` [EXTRACTED]
+- [[lines_1]] - `defines` [EXTRACTED]
+- [[name_30]] - `defines` [EXTRACTED]
+- [[originating_system_1]] - `defines` [EXTRACTED]
 - [[preprocessor]] - `defines` [EXTRACTED]
-- [[schemas]] - `defines` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[time_stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
+- [[schemas_1]] - `defines` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[time_stamp_1]] - `defines` [EXTRACTED]
+- [[uint32_t_9]] - `references` [EXTRACTED]
 - [[uint64_t_28]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 - [[write_file()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_135
+#graphify/code #graphify/EXTRACTED #community/Community_62

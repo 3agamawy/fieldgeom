@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 207"
-location: "L97"
+community: "Community 159"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_159
 ---
 
 # radius
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:97)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:24)
 
 ```cpp
-  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
-  double radius = 0.0;  // 0: a segment
+  // By rows of four, as the GPU reads them. The first two are enough for most.
+  float at[3];  // the middle of a line, the centre of a circle, from the design's centre
+  float radius;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_159

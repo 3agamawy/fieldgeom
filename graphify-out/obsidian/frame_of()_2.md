@@ -26,10 +26,10 @@ Frame3 frame_of(const Graph& g, const Node& n) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Node_7]] - `references` [EXTRACTED]
+- [[Node_9]] - `references` [EXTRACTED]
 - [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 

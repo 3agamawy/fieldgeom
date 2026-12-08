@@ -29,10 +29,10 @@ struct ScoreReport {
 ## Connections
 - [[asked_1]] - `defines` [EXTRACTED]
 - [[brick_engine.h]] - `contains` [EXTRACTED]
-- [[open_6]] - `defines` [EXTRACTED]
+- [[open_5]] - `defines` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[seconds_1]] - `defines` [EXTRACTED]
 - [[settling]] - `defines` [EXTRACTED]
-- [[size_t_28]] - `references` [EXTRACTED]
+- [[size_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_307

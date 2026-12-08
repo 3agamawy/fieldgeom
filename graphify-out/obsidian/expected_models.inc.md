@@ -1,12 +1,12 @@
 ---
 source_file: "tests/data/step/expected_models.inc"
 type: "code"
-community: "Community 193"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_87
 ---
 
 # expected_models.inc
@@ -18,6 +18,7 @@ File [tests/data/step/expected_models.inc](vscode://file/C:/Users/3agamawy/field
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
 - 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `120dcd902` · P1: reader test against the generated STEP files
-- 2026-12-03 · `2bbdd733d` · P1 (in progress): test-file generator and generated STEP test files
+- and 1 earlier
 
 Opening comment:
 
@@ -849,7 +850,7 @@ Opening comment:
 >      {{178, "box", false, {0x0.0p+0, 0x0.0p+0, 0x0.0p+0}, {0x0.0p+0, 0x0.0p+0, 0x0.0p+0}, {{177, false, true, 0, 8, 12, 6, 6, 0, 0, 0, 0, {141, 148, 155, 162, 169, 176}}}}}},
 >    },
 >    {},
->    {{"step.deferred_surface", 59, 57, 1}, {"brep.gap", 178, 0, 1}}}
+>    {{"brep.gap", 178, 0, 1}}}
 > )
 > FG_EXPECTED_FILE(
 >   {"bracket_bspline.stp", "unsupported", true, 406,
@@ -916,7 +917,7 @@ Opening comment:
 >      {{413, "bracket", true, {0x0.0p+0, 0x0.0p+0, 0x0.0p+0}, {0x1.4000000000000p+5, 0x1.8000000000000p+4, 0x1.0000000000000p+5}, {{412, false, true, 2, 22, 33, 13, 17, 0, 0, 0, 0, {308, 315, 325, 332, 343, 350, 361, 368, 379, 390, 397, 404, 411}}}}}},
 >    },
 >    {},
->    {{"step.deferred_surface", 39, 37, 1}}}
+>    {}}
 > )
 > FG_EXPECTED_FILE(
 >   {"cylinder_swept.stp", "unsupported", true, 132,
@@ -945,7 +946,7 @@ Opening comment:
 >      {{85, "revolved", true, {-0x1.8000000000000p+2, -0x1.8000000000000p+2, 0x0.0p+0}, {0x1.8000000000000p+2, 0x1.8000000000000p+2, 0x1.4000000000000p+3}, {{84, false, true, 0, 2, 3, 3, 3, 0, 0, 0, 0, {72, 79, 83}}}}, {141, "extruded", true, {0x1.8000000000000p+4, -0x1.8000000000000p+2, 0x0.0p+0}, {0x1.2000000000000p+5, 0x1.8000000000000p+2, 0x1.4000000000000p+3}, {{140, false, true, 0, 2, 3, 3, 3 …
 >    },
 >    {},
->    {{"step.deferred_surface", 0, 0, 2}}}
+>    {}}
 > )
 > FG_EXPECTED_FILE(
 >   {"box_open_shell.stp", "unsupported", true, 322,
@@ -1664,4 +1665,7 @@ Opening comment:
 > ```
 <!-- context:end -->
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+## Connections
+- [[reader_test.cpp]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_87

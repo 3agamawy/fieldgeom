@@ -24,7 +24,7 @@ bool parallel(const Vec3& a, const Vec3& b) { return norm(cross(a, b)) < kSame; 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[same()]] - `calls` [EXTRACTED]
 

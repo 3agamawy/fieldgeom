@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 111"
-location: "L113"
+community: "Community 121"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_121
 ---
 
 # open
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:113)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:53)
 
 ```cpp
-  Score known;         // at_least: of the balls that are not left to the reference
-  float open = kFar;   // of those that are
+  std::uint64_t open = 0;  // places left out because the side of a point is not known
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PoseScore]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_121

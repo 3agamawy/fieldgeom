@@ -76,11 +76,11 @@ std::vector<Diagnostic> check_node(const Graph& g, const Node& n) {
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Graphvalidate()]] - `calls` [EXTRACTED]
-- [[Node_11]] - `references` [EXTRACTED]
-- [[describe()_2]] - `calls` [EXTRACTED]
+- [[Node_13]] - `references` [EXTRACTED]
+- [[describe()_3]] - `calls` [EXTRACTED]
 - [[error()]] - `calls` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `calls` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

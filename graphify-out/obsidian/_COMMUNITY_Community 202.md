@@ -21,15 +21,15 @@ Where its members come from:
 - [[Place_7]] - code
 - [[Tables_5]] - code
 - [[brick_engine_none.cpp]] - code - src/gpu/brick_engine_none.cpp
-- [[devices()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[pinned()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[shared_ptr_17]] - code
-- [[size_t_17]] - code
-- [[span_12]] - code
-- [[string_32]] - code
-- [[unique_ptr_9]] - code
-- [[unpin()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[vector_37]] - code
+- [[devices()]] - code - src/gpu/brick_engine_none.cpp
+- [[pinned()]] - code - src/gpu/brick_engine_none.cpp
+- [[shared_ptr_19]] - code
+- [[size_t_22]] - code
+- [[span_13]] - code
+- [[string_31]] - code
+- [[unique_ptr_8]] - code
+- [[unpin()]] - code - src/gpu/brick_engine_none.cpp
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[BrickEnginecreate()]] - degree 5, connects to 2 communities

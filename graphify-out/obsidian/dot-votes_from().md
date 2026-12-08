@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[Batch]] - `method` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 

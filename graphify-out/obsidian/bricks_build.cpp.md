@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 268"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_268
 ---
 
 # bricks_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 823 lines
+File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 832 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
@@ -58,7 +59,7 @@ Opening comment:
 // line for D. tests/bricks_test.cpp measures how much of that is used.
 ```
 
-> [!abstract]- Full source (823 lines)
+> [!abstract]- Full source (832 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -274,7 +275,8 @@ Opening comment:
 >       const double L = len * std::sqrt(1.0 + k.arc.turn * k.arc.turn);
 >       for (std::uint8_t i = 0; i < std::min<std::uint8_t>(e.uses, 2); ++i) {
 >         const PFace& f = d.faces[e.face[i]];
->         const double by = f.exact ? 0.6 * L * bend(f.g, k.middle, L) : 0.0;
+>         // A freeform face is not told apart here, so it asks nothing of a link.
+>         const double by = f.exact && f.free == nullptr ? 0.6 * L * bend(f.g, k.middle, L) : 0.0;
 >         good = good && by + 0.5 * angle + 2.0 * k.arc.turn <= kTurn;
 >       }
 >     }
@@ -328,7 +330,15 @@ Opening comment:
 >       t_.entries.push_back(point(p));
 >     }
 >     for (const std::uint32_t index : d_.exact) {
->       face(d_.faces[index]);
+>       const PFace& f = d_.faces[index];
+>       if (f.free == nullptr) {
+>         face(f);
+>       }
+>       // A freeform face is a set of boxes: where one of them may be nearest, the reference is
+>       // asked.
+>       for (const Box3& part : f.parts) {
+>         t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
+>       }
 >     }
 >     for (const std::uint32_t index : d_.boxes) {
 >       t_.entries.push_back(
@@ -508,7 +518,7 @@ Opening comment:
 >       const PFace& b = d_.faces[e.face[1]];
 >       IVec3 na;
 >       IVec3 nb;
->       if (!a.exact || !b.exact || !normal_at(a.g, IVec3(x), na) || !normal_at(b.g, IVec3(x), nb)) {
+>       if (!a.exact || !b.exact || !face_normal(a, IVec3(x), na) || !face_normal(b, IVec3(x), nb)) {
 >         return Vec3{};
 >       }
 >       return (d_.flip * a.sense) * na.mid() + (d_.flip * b.sense) * nb.mid();
@@ -905,7 +915,7 @@ Opening comment:
 - [[condition_variable_1]] - `imports` [EXTRACTED]
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
-- [[evaluate()]] - `contains` [EXTRACTED]
+- [[evaluate()_1]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -913,9 +923,9 @@ Opening comment:
 - [[left_of()]] - `contains` [EXTRACTED]
 - [[mutex_12]] - `imports` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
-- [[thread_3]] - `imports` [EXTRACTED]
-- [[unit()_1]] - `contains` [EXTRACTED]
-- [[unordered_map_5]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
+- [[unit()_2]] - `contains` [EXTRACTED]
+- [[unordered_map_6]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_268

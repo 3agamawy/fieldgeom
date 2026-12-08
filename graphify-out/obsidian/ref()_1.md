@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L17"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:17)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:21)
 
 ```cpp
 std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); }
@@ -27,6 +27,6 @@ std::string ref(const SourceRef& s) { return "#" + std::to_string(s.entity_id); 
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[string_94]] - `references` [EXTRACTED]
+- [[string_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

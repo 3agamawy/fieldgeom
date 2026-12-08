@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 120"
-location: "L133"
+community: "Community 111"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_111
 ---
 
 # kMost
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:133](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:133)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:206](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:206)
 
 ```cpp
-  static constexpr int kMost = 4;
+  static constexpr std::uint32_t kMost = 6;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Anchors]] - `defines` [EXTRACTED]
+- [[Later]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_111

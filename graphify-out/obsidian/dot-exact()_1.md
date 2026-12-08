@@ -30,9 +30,8 @@ tags:
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[dot-field()_1]] - `calls` [EXTRACTED]
 - [[dot-get()_2]] - `calls` [EXTRACTED]
-- [[dot-place()]] - `calls` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Scene]] - `method` [EXTRACTED]
-- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

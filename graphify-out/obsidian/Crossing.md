@@ -29,10 +29,10 @@ struct Crossing {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[at_14]] - `defines` [EXTRACTED]
+- [[at_22]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[certain]] - `defines` [EXTRACTED]
-- [[piece_2]] - `defines` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[piece_3]] - `defines` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

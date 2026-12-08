@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 91"
-location: "L970"
+community: "Community 18"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_18
 ---
 
 # .known()
@@ -14,23 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:970](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:970)
+in [[shape.cpp]] · [src/graph/shape.cpp:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:238)
 
 ```cpp
-  // Writes whether the thing is there at all, and says so.
-  bool known(bool there) {
-    flag(there);
-    return there;
+  // Refuses every member whose name is not in `names`.
+  void known(const JsonValue& object, const std::string& who,
+             std::initializer_list<std::string_view> names) {
+    for (const auto& m : object.members) {
+      bool found = false;
+      for (const std::string_view name : names) {
+        found = found || m.first == name;
+      }
+      if (!found) {
+        fail("shape.unknown_member", m.second.line,
+             who + " has a member \"" + m.first + "\", which this program does not know");
+      }
+    }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `calls` [EXTRACTED]
-- [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-solid()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_4]] - `calls` [EXTRACTED]
-- [[dot-vertex()_1]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
+- [[dot-datum()]] - `calls` [EXTRACTED]
+- [[dot-fail()_1]] - `calls` [EXTRACTED]
+- [[dot-feature()]] - `calls` [EXTRACTED]
+- [[dot-node()]] - `calls` [EXTRACTED]
+- [[dot-param()]] - `calls` [EXTRACTED]
+- [[dot-read()_2]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[Reader_1]] - `method` [EXTRACTED]
+- [[initializer_list]] - `references` [EXTRACTED]
+- [[string_24]] - `references` [EXTRACTED]
+- [[string_view_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -45,11 +45,11 @@ Tri in_sphere(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]

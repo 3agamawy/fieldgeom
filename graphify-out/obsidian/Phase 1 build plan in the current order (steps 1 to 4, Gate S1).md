@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 47"
+community: "Community 133"
 location: "L145"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # Phase 1 build plan in the current order (steps 1 to 4, Gate S1)
@@ -39,4 +39,4 @@ Open in VS Code: [README.md:192](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - `semantically_similar_to` [INFERRED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_133

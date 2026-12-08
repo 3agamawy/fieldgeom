@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 20"
-location: "L987"
+community: "Community 155"
+location: "L512"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_155
 ---
 
 # pieces_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:987](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:987)
+in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:512)
 
 ```cpp
-  std::vector<Piece> pieces_;                      // one for each leaf of the design
+  std::vector<std::vector<Sample>> pieces_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `defines` [EXTRACTED]
+- [[PatchTracer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_155

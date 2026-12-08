@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 211"
-location: "L589"
+community: "Community 15"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_15
 ---
 
 # run()
@@ -14,51 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:589](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:589)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:64)
 
 ```cpp
-// Runs the steps at one point, for a Slot or a Hint.
-template <class T>
-FG_HD void run(const View& v, const Point& p, T& now) {
-  T waiting[kDepth];
-  int depth = 0;
-  for (std::uint32_t i = 0; i < v.count; ++i) {
-    const Step s = step_at(v, i);
-    T b;
-    if (s.op <= kMaxLeaf) {
-      read(b, s, i, p);
-      if (s.op == kLoad) {
-        if (i != 0U) {
-          waiting[depth++] = now;
-        }
-        now = b;
-        continue;
-      }
-    } else if (s.op == kOffset) {
-      now = grown(now, s.k[0], s.k[1]);
-      continue;
-    } else {
-      b = now;
-      now = waiting[--depth];
-    }
-    now = s.op == kMinLeaf || s.op == kMinTop ? least(now, b) : greatest(now, b);
-  }
+Ran run(const std::vector<std::string>& args) {
+  Ran r;
+  r.code = fg::cli::run(args, r.out, r.err);
+  return r;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
-- [[Point]] - `references` [EXTRACTED]
-- [[View_1]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
-- [[finish()]] - `calls` [EXTRACTED]
-- [[greatest()]] - `calls` [EXTRACTED]
-- [[grown()_1]] - `calls` [EXTRACTED]
-- [[least()_2]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[step_at()]] - `calls` [EXTRACTED]
+- [[Ran]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_15

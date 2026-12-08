@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 144"
+community: "Community 193"
 location: "L1398"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_193
 ---
 
 # Machine models: a chain of axes with solids that are fields; collision is query::clearance
@@ -14,12 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
->
-> The solids are fields, so machine, fixture and holder collision is `query::clearance`, which needs
-> only outside lower bounds and is certified when it reports a positive clearance.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.4 Where customer CAD files are stored and who can see them
+> In Phase 1 the service runs on the user's own machine:
 
-Open in VS Code: [docs/ARCHITECTURE.md:1492](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1492)
+Open in VS Code: [docs/ARCHITECTURE.md:1398](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1398)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +25,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1492](vscode://file/C:/Users/3agamawy/fie
 - [[Q2.5 Machine models kinematics, travel limits, collision]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_193

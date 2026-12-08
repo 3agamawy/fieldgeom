@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 7"
-location: "L134"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::reported` · in [[reader_impl.h]] · [src/step/reader_impl.h:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:134)
+`fg::step::Reader::reported` · in [[reader_impl.h]] · [src/step/reader_impl.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:136)
 
 ```cpp
   void reported(Inst i) { state_[i] = State::Reported; }
@@ -27,7 +27,7 @@ tags:
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readerbound()]] - `calls` [EXTRACTED]
 - [[Readerbuild_part()]] - `calls` [EXTRACTED]
-- [[Readercurve()]] - `calls` [EXTRACTED]
+- [[Readercurve_at()]] - `calls` [EXTRACTED]
 - [[Readerdirection3()]] - `calls` [EXTRACTED]
 - [[Readeredge()]] - `calls` [EXTRACTED]
 - [[Readerface()]] - `calls` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 70"
-location: "L103"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::BSplineCurve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:103)
+`fg::brep::BSplineCurve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:124)
 
 ```cpp
 // A B-spline curve: `points.size() + degree + 1` knots, not decreasing. It runs over
@@ -36,11 +36,11 @@ struct BSplineCurve {
 - [[add_spline()]] - `references` [EXTRACTED]
 - [[append()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[by_definition()]] - `references` [EXTRACTED]
+- [[by_definition()_1]] - `references` [EXTRACTED]
 - [[circle()]] - `references` [EXTRACTED]
 - [[circle_spline()]] - `references` [EXTRACTED]
 - [[cubic()]] - `references` [EXTRACTED]
-- [[degree_2]] - `defines` [EXTRACTED]
+- [[degree_3]] - `defines` [EXTRACTED]
 - [[high()_1]] - `references` [EXTRACTED]
 - [[high()]] - `references` [EXTRACTED]
 - [[inside_its_points()]] - `references` [EXTRACTED]
@@ -50,18 +50,18 @@ struct BSplineCurve {
 - [[low()]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
-- [[point_at()_3]] - `references` [EXTRACTED]
-- [[points_14]] - `defines` [EXTRACTED]
+- [[point_at()_4]] - `references` [EXTRACTED]
+- [[points_17]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[random_spline()]] - `references` [EXTRACTED]
 - [[refuse()]] - `references` [EXTRACTED]
 - [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
-- [[weights_1]] - `defines` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
+- [[weights_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

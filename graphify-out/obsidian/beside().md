@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 163"
-location: "L468"
+location: "L510"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:468](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:468)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:510](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:510)
 
 ```cpp
 // Inside a hole, with the nearest place on a flat end or side: how near the rest of its wall is.
-FG_HD float beside(const Step& l, V q, std::uint32_t face) {
+FG_HOT float beside(const Step& l, V q, std::uint32_t face) {
   const float* k = l.k;
   switch (l.shape) {
     case 0:
@@ -52,7 +52,7 @@ FG_HD float beside(const Step& l, V q, std::uint32_t face) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
@@ -61,7 +61,7 @@ FG_HD float beside(const Step& l, V q, std::uint32_t face) {
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

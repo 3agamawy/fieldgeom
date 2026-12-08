@@ -26,6 +26,7 @@ tags:
 - [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
+- [[reader.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 

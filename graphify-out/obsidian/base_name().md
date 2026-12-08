@@ -27,7 +27,7 @@ std::string_view base_name(std::string_view path) noexcept {
 ## Connections
 - [[report_text()]] - `calls` [INFERRED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_view_25]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 - [[write_file()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

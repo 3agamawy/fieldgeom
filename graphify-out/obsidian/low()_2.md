@@ -25,7 +25,7 @@ FG_HD P<float> low(const P<double>& v) {
 
 ## Connections
 - [[dot-centre()_1]] - `calls` [EXTRACTED]
-- [[FG_HD_6]] - `references` [EXTRACTED]
+- [[FG_HD_5]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 

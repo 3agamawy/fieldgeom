@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 48"
-location: "L318"
+community: "Community 25"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_25
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:318)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:25)
 
 ```cpp
-    Vec3 turn;  // a rotation vector, in radians
+    double turn[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[One]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_25

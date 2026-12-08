@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 261"
-location: "L127"
+community: "Community 149"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_149
 ---
 
 # .type_text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::type_text` · in [[reader_impl.h]] · [src/step/reader_impl.h:127](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:127)
+`fg::step::Reader::type_text` · in [[reader_impl.h]] · [src/step/reader_impl.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:129)
 
 ```cpp
   std::string type_text(Inst i) const;  // "ADVANCED_FACE", or "A+B+C" for several type names
@@ -27,4 +27,4 @@ tags:
 - [[Readerdiag()]] - `calls` [EXTRACTED]
 - [[Readerlabel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_149

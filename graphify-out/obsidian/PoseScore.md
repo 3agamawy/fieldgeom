@@ -27,13 +27,17 @@ struct PoseScore {
 <!-- context:end -->
 
 ## Connections
+- [[Saved]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[add_pose()]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
 - [[is_open()]] - `references` [EXTRACTED]
 - [[known_1]] - `defines` [EXTRACTED]
-- [[open_2]] - `defines` [EXTRACTED]
+- [[look_closer()]] - `references` [EXTRACTED]
+- [[needs_look()]] - `references` [EXTRACTED]
+- [[open_1]] - `defines` [EXTRACTED]
+- [[post()_1]] - `references` [EXTRACTED]
 - [[score_solid()]] - `references` [EXTRACTED]
 - [[vague]] - `defines` [EXTRACTED]
 

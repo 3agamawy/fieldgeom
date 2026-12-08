@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 3"
+community: "Community 83"
 location: "L1080"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_83
 ---
 
 # Results of a job do not depend on scheduling or on the number of threads
@@ -14,42 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.1 The facade
-> ```cpp
-> namespace fg::api {
->
-> struct ApiVersion { std::uint16_t major, minor, patch; };   // a major change may break clients
->
-> class Engine {                       // owns the backend, the job system and the plugin registry
->  public:
->   static std::unique_ptr<Engine> create(const EngineConfig&);   // threads, backend, memory limit, seed
->   ApiVersion version() const;
->   BackendInfo backend() const;
->   std::unique_ptr<Project> new_project();
->   std::unique_ptr<Project> open_project(ByteSource&);
->   ImporterRegistry& importers();
->   ExporterRegistry& exporters();
-> };
->
-> class Project {                      // one document: a history of immutable revisions
->  public:
->   RevisionId head() const;
->   const project::State& state(RevisionId) const;     // a snapshot that never changes
->   CommandResult apply(const Command&);                // the only way to change a project
->   bool undo();
->   bool redo();
->   std::span<const HistoryEntry> history() const;
->   std::unique_ptr<Job> start(const JobRequest&);      // import, build cache, slice, mesh, report ...
->   void save(ByteSink&, RevisionId) const;             // deterministic bytes
-> };
->
-> }  // namespace fg::api
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
+> - **The engine never blocks its caller.** `start` returns at once. Progress is polled or pushed.
+> - **Cancellation is cooperative and clean.** Workers check between chunks. A cancelled job
+>   publishes nothing: outputs appear only when a job succeeds, all at once.
+> - **Results do not depend on scheduling.** The output of a job is a function of its inputs, its
+>   parameters, the engine version and the backend's precision class. It does not depend on the
+>   number of threads or on what else is running.
+> - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
+>   from the store, and a large output can be fetched in pieces.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1080](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1080)
+Open in VS Code: [docs/ARCHITECTURE.md:1174](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1174)
 <!-- context:end -->
 
 ## Connections
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_83

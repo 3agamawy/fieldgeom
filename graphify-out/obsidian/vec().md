@@ -28,6 +28,6 @@ void vec(JsonWriter& j, Vec3 v) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box()_2]] - `calls` [EXTRACTED]
 - [[report.cpp]] - `contains` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

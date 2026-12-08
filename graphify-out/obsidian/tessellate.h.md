@@ -118,6 +118,8 @@ Opening comment:
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[face_set_build.cpp]] - `imports` [EXTRACTED]
+- [[patch.cpp]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
@@ -127,7 +129,7 @@ Opening comment:
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

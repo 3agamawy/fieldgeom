@@ -1,12 +1,12 @@
 ---
-source_file: "tests/kernel_test.cpp"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 30"
-location: "L82"
+community: "Community 51"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_51
 ---
 
 # distance
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel_test.cpp]] · [tests/kernel_test.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:82)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:92)
 
 ```cpp
-  double distance = 0.0;
+  Interval field;  // contains the value of the min/max expression at the point
+  Interval
+      distance;  // contains the true signed distance; an end is infinite where nothing is known
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Brute]] - `defines` [EXTRACTED]
+- [[Detail]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_51

@@ -35,8 +35,8 @@ struct Owner {
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[number_3]] - `defines` [EXTRACTED]
 - [[owner_of()]] - `references` [EXTRACTED]
-- [[role_6]] - `defines` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[role_7]] - `defines` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

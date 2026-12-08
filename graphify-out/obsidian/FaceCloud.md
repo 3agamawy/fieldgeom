@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 93"
-location: "L295"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::test::FaceCloud` · in [[brep_support.h]] · [tests/brep_support.h:295](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:295)
+`fg::test::FaceCloud` · in [[brep_support.h]] · [tests/brep_support.h:307](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:307)
 
 ```cpp
 struct FaceCloud {
@@ -33,8 +33,8 @@ struct FaceCloud {
 - [[cover_2]] - `defines` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
-- [[points_15]] - `defines` [EXTRACTED]
+- [[points_18]] - `defines` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
-- [[vector_100]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_93

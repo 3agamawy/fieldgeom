@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L63"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:63)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:68)
 
 ```cpp
   bool hierarchy = true;  // false: test every face, for checking the hierarchy against

@@ -2,7 +2,7 @@
 source_file: "docs/reports/FORMULA.md"
 type: "document"
 community: "Community 269"
-location: "L53"
+location: "L100"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,8 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
+> [!quote] [[FORMULA_10|docs/reports/FORMULA.md]] › The formula of a design on the GPU
 > **What it does not do**
+>
+> This list is from 2026-12-07. The section above replaces its first and last points.
+>
 >
 > - **It slows down with the number of shapes.** At 18 shapes the bricks are 2 to 3 times as fast, once
 >   they are made. For many toolpaths on one complex design that does not change, bricks stay better.
@@ -30,7 +33,7 @@ tags:
 > `fg` and the engine's interface ask the formula first (`RACE.md`).
 >
 
-Open in VS Code: [docs/reports/FORMULA.md:53](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:53)
+Open in VS Code: [docs/reports/FORMULA.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:100)
 <!-- context:end -->
 
 ## Connections

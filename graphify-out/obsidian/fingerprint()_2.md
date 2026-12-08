@@ -21,7 +21,10 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
   Fingerprint out;
   const Model alone = in_frame(model, solid, Frame3{});
   std::size_t dark = 0;
-  for (const Face& f : alone.faces) dark += is_exact(alone, f) ? 0 : 1;
+  for (const Face& f : alone.faces) {
+    const bool told = is_exact(alone, f) && is_exact(alone.surfaces[f.surface].kind);
+    dark += told ? 0 : 1;
+  }
   if (dark != 0) {
     out.missing = std::to_string(dark) + " of " + std::to_string(alone.faces.size()) +
                   " faces have no equation yet";
@@ -49,10 +52,11 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 - [[code_of()_1]] - `calls` [EXTRACTED]
 - [[equation_text()]] - `calls` [INFERRED]
 - [[in_frame()]] - `calls` [EXTRACTED]
+- [[is_exact()]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [EXTRACTED]
 - [[seams_of()]] - `calls` [EXTRACTED]
 - [[seen_from()]] - `calls` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

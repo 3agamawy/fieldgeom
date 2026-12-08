@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 256"
-location: "L167"
+community: "Community 294"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_294
 ---
 
 # patch
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:167)
+in [[query.h]] · [include/fieldgeom/query/query.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:34)
 
 ```cpp
-  eval::PatchId patch;
+  double distance = 0.0;     // from p to the surface, mm, never negative
+  double error_bound = 0.0;  // of the distance, with the meaning the status gives it
+  eval::PatchId patch;       // the surface the point lies on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Crossing_1]] - `defines` [EXTRACTED]
+- [[Closest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_294

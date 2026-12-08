@@ -28,9 +28,9 @@ struct Case {
 
 ## Connections
 - [[file_of()]] - `references` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
-- [[id_11]] - `defines` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
+- [[hi_8]] - `defines` [EXTRACTED]
+- [[id_10]] - `defines` [EXTRACTED]
+- [[lo_8]] - `defines` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
 - [[volume]] - `defines` [EXTRACTED]
 

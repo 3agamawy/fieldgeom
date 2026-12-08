@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Community 149"
-location: "L263"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::type_text` · in [[reader.cpp]] · [src/step/reader.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:263)
+`fg::step::Reader::type_text` · in [[reader.cpp]] · [src/step/reader.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:272)
 
 ```cpp
 std::string Reader::type_text(Inst i) const {
@@ -39,6 +39,6 @@ std::string Reader::type_text(Inst i) const {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

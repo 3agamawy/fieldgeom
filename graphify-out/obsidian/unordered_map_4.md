@@ -19,6 +19,5 @@ tags:
 ## Connections
 - [[Kept]] - `references` [EXTRACTED]
 - [[MemoryImpl]] - `references` [EXTRACTED]
-- [[Reader]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_278

@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L169"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:169)
+in [[formula.cpp]] · [src/compile/formula.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:162)
 
 ```cpp
   // A shape that is not used yet, at (x, y, z) in the frame of `in`, whose own z goes along axis
@@ -43,8 +43,8 @@ in [[formula.cpp]] · [src/compile/formula.cpp:169](vscode://file/C:/Users/3agam
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[dot-size_of()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

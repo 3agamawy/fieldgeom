@@ -51,12 +51,12 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:253](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-check_triangles()]] - `calls` [EXTRACTED]
 - [[dot-find_crossings()]] - `calls` [EXTRACTED]
-- [[dot-grow()]] - `calls` [EXTRACTED]
+- [[dot-grow()_1]] - `calls` [EXTRACTED]
 - [[dot-make_triangles()]] - `calls` [EXTRACTED]
 - [[dot-place_corners()]] - `calls` [EXTRACTED]
 - [[dot-split()]] - `calls` [EXTRACTED]
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Surface_5]] - `references` [EXTRACTED]
+- [[Surface_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

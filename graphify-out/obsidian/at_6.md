@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 194"
-location: "L30"
+community: "Community 155"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_155
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:30)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:93)
 
 ```cpp
-  Frame3 at;  // its own frame in the world
+  std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PlacedScene]] - `defines` [EXTRACTED]
+- [[BoundaryRun]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_155

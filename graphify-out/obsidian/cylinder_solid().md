@@ -37,7 +37,7 @@ def cylinder_solid(name, c0, r, h, seam=True):
 <!-- context:end -->
 
 ## Connections
-- [[dot-circle()]] - `calls` [INFERRED]
+- [[dot-circle()_1]] - `calls` [INFERRED]
 - [[dot-cyl()]] - `calls` [INFERRED]
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
@@ -45,10 +45,10 @@ def cylinder_solid(name, c0, r, h, seam=True):
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_23

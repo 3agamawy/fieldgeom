@@ -55,7 +55,7 @@ def cut_cone_solid(name, r0, height, d, zc):
 <!-- context:end -->
 
 ## Connections
-- [[dot-circle()]] - `calls` [INFERRED]
+- [[dot-circle()_1]] - `calls` [INFERRED]
 - [[dot-cone()]] - `calls` [INFERRED]
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
@@ -66,7 +66,7 @@ def cut_cone_solid(name, r0, height, d, zc):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A cone, base radius r0 at z = 0 and apex at `height`, cut by two planes. The…]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]

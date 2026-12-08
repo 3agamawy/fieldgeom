@@ -42,7 +42,7 @@ int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IV
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Ends_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
@@ -50,7 +50,7 @@ int read_ends(const IVec3& p0, const IVec3& p1, const Path& path, Ends& ends, IV
 - [[above()]] - `calls` [EXTRACTED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[read_ends()]] - `calls` [EXTRACTED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 

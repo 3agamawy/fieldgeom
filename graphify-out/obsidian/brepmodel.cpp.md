@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/model.cpp"
 type: "code"
-community: "Community 312"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_312
+  - community/Community_41
 ---
 
 # brep/model.cpp
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp) · 68 lines
+File [src/brep/model.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp) · 85 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
-> [!abstract]- Full source (68 lines)
+> [!abstract]- Full source (85 lines)
 > ```cpp
 > #include "fieldgeom/brep/model.h"
 >
@@ -71,9 +72,26 @@ Recent commits:
 >   return "unknown";
 > }
 >
+> bool is_freeform(const Model& m, const Surface& s) noexcept {
+>   constexpr std::uint32_t most = kMaxSurfaceDegree;
+>   if (s.kind == SurfaceKind::BSpline) {
+>     if (s.spline >= m.spline_surfaces.size()) return false;
+>     const BSplineSurface& b = m.spline_surfaces[s.spline];
+>     return b.degree_u >= 1 && b.degree_u <= most && b.degree_v >= 1 && b.degree_v <= most;
+>   }
+>   if (s.kind != SurfaceKind::Revolution && s.kind != SurfaceKind::Extrusion) return false;
+>   if (s.curve >= m.curves.size()) return false;
+>   const Curve& c = m.curves[s.curve];
+>   if (is_exact(c.kind)) return true;
+>   if (c.kind != CurveKind::BSpline || c.spline >= m.splines.size()) return false;
+>   const std::uint32_t degree = m.splines[c.spline].degree;
+>   return degree >= 1 && degree <= most;
+> }
+>
 > bool is_exact(const Model& m, const Face& f) noexcept {
 >   if (!f.complete || f.surface >= m.surfaces.size()) return false;
->   if (!is_exact(m.surfaces[f.surface].kind)) return false;
+>   const Surface& s = m.surfaces[f.surface];
+>   if (!is_exact(s.kind) && !is_freeform(m, s)) return false;
 >   for (const Loop& loop : f.loops) {
 >     for (const CoEdge& ce : loop.coedges) {
 >       if (ce.edge >= m.edges.size()) return false;
@@ -98,6 +116,7 @@ Recent commits:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
-- [[to_string()_3]] - `contains` [EXTRACTED]
+- [[is_freeform()]] - `contains` [EXTRACTED]
+- [[to_string()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_312
+#graphify/code #graphify/EXTRACTED #community/Community_41

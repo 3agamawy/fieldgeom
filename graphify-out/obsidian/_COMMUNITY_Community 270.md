@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 9
 ---
 
 # Community 270
 
-**Members:** 14 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ADamagedTextDoesNoHarm]] - code
-- [[APartThatIsAThousandthLongerHasAnotherOne]] - code
-- [[APartThatIsNotAllThereSaysSo]] - code
-- [[DifferentPartsHaveDifferentOnes]] - code
-- [[EveryNumberOfThePartCounts]] - code
-- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
-- [[Model_11]] - code
-- [[TEST()_11]] - code - tests/fingerprint_test.cpp
-- [[TheEquationGivesTheDistancesOfTheEngine]] - code
-- [[code_of()]] - code - tests/fingerprint_test.cpp
-- [[mirrored()]] - code - tests/fingerprint_test.cpp
-- [[model_of()]] - code - tests/fingerprint_test.cpp
-- [[stretched()]] - code - tests/fingerprint_test.cpp
-- [[string_49]] - code
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - concept - docs/reports/P2.md
+- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - rationale - docs/DECISIONS.md
+- [[NOTICE]] - document - tests/data/oracle/NOTICE.md
+- [[Not taken from SolidCraft its recipe format, its code and its other data; the shape files are written by fieldgeom from parts built again out of its own primitives]] - concept - tests/data/oracle/NOTICE.md
+- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - concept - docs/specs/P2.md
+- [[SolidCraft is licensed MIT OR Apache-2.0 and is used here under the MIT licence; its name and artwork are not covered]] - concept - tests/data/oracle/NOTICE.md
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - concept - tests/data/oracle/NOTICE.md
+- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - rationale - docs/DECISIONS.md
+- [[Where these reference parts come from]] - document - tests/data/oracle/NOTICE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,20 +32,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 302]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 299]]
 
 ## Top bridge nodes
-- [[TEST()_11]] - degree 22, connects to 9 communities
-- [[model_of()]] - degree 6, connects to 2 communities
-- [[stretched()]] - degree 4, connects to 2 communities
-- [[code_of()]] - degree 4, connects to 1 community
-- [[mirrored()]] - degree 3, connects to 1 community
+- [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - degree 5, connects to 3 communities
+- [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - degree 5, connects to 1 community
+- [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - degree 4, connects to 1 community
+- [[P2 criterion 29, the outside check volumes of about a dozen SolidCraft reference parts within four standard errors]] - degree 3, connects to 1 community
+- [[U21 pass criteria 23 to 29 confirmed on 2026-12-05]] - degree 2, connects to 1 community

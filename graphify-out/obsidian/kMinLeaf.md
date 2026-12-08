@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 273"
-location: "L38"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:38)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:46)
 
 ```cpp
   kLoad,     // a new value: the shape. The one before waits

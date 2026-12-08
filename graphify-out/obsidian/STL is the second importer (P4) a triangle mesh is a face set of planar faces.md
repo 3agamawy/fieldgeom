@@ -14,13 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.3 Commands, revisions, undo and redo
-> ```cpp
-> struct Command { std::string type; std::uint32_t version; Json args; };
-> // examples: "project.import", "graph.set_param", "graph.add_node", "part.rename", "setup.set_wcs"
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
+> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
+>   a face set whose faces are all planar, so it uses the same leaf.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1167](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1167)
+Open in VS Code: [docs/ARCHITECTURE.md:1287](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1287)
 <!-- context:end -->
 
 ## Connections

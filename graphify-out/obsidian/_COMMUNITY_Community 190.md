@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 27
 ---
 
 # Community 190
 
-**Members:** 13 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-eval()_4]] - code - src/eval/reference.cpp
-- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
-- [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
-- [[Exact_4]] - code - include/fieldgeom/eval/evaluator.h
-- [[None_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_8]] - code
-- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
-- [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
-- [[exact_tolerance_mm]] - code - include/fieldgeom/eval/evaluator.h
-- [[gradient_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[span_11]] - code
-- [[within_mm]] - code - include/fieldgeom/eval/evaluator.h
+- [[Curve_6]] - code
+- [[Face_16]] - code
+- [[Model_9]] - code
+- [[PatchFacemiddle()]] - code - src/brep/patch.cpp
+- [[Profile]] - code - src/brep/patch.cpp
+- [[Surface_10]] - code
+- [[boundary_corners()]] - code - src/brep/patch.cpp
+- [[boundary_points()]] - code - src/brep/patch.cpp
+- [[cuts]] - code - src/brep/patch.cpp
+- [[cuts_of()]] - code - src/brep/patch.cpp
+- [[degree_1]] - code - src/brep/patch.cpp
+- [[ellipse()]] - code - src/brep/patch.cpp
+- [[from_extrusion()]] - code - src/brep/patch.cpp
+- [[from_revolution()]] - code - src/brep/patch.cpp
+- [[from_spline()]] - code - src/brep/patch.cpp
+- [[keep_one_stretch()]] - code - src/brep/patch.cpp
+- [[mix()]] - code - src/brep/patch.cpp
+- [[patch.cpp]] - code - src/brep/patch.cpp
+- [[patches_of()]] - code - src/brep/patch.cpp
+- [[point_at()_2]] - code - src/brep/patch.cpp
+- [[points_9]] - code - src/brep/patch.cpp
+- [[profile_of()]] - code - src/brep/patch.cpp
+- [[size_t_20]] - code
+- [[sound()]] - code - src/brep/patch.cpp
+- [[to_pieces()]] - code - src/brep/patch.cpp
+- [[vector_40]] - code
+- [[weighted()]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,20 +50,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 10 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_Community 116]]
+- 5 edges to [[_COMMUNITY_Community 154]]
+- 3 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 262]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 303]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[EvalOptions]] - degree 17, connects to 7 communities
-- [[dot-eval()_4]] - degree 6, connects to 3 communities
-- [[Certify]] - degree 6, connects to 2 communities
-- [[span_11]] - degree 2, connects to 1 community
+- [[patch.cpp]] - degree 29, connects to 9 communities
+- [[from_extrusion()]] - degree 10, connects to 3 communities
+- [[boundary_points()]] - degree 9, connects to 3 communities
+- [[patches_of()]] - degree 9, connects to 3 communities
+- [[from_revolution()]] - degree 10, connects to 2 communities

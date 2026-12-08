@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 190 lines
+File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 202 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
@@ -30,7 +31,7 @@ Opening comment:
 // What a FaceSet holds after preparation. Internal to src/brep.
 ```
 
-> [!abstract]- Full source (190 lines)
+> [!abstract]- Full source (202 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -39,12 +40,14 @@ Opening comment:
 >
 > #include <cstdint>
 > #include <limits>
+> #include <memory>
 > #include <vector>
 >
 > #include "fieldgeom/brep/bezier.h"
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/brep/kernel.h"
 > #include "fieldgeom/brep/model.h"
+> #include "fieldgeom/brep/patch.h"
 > #include "fieldgeom/core/interval.h"
 > #include "fieldgeom/core/ivec.h"
 > #include "fieldgeom/core/vec.h"
@@ -121,7 +124,10 @@ Opening comment:
 >   bool exact = false;  // evaluated. Otherwise only the box counts
 >   bool boxed = false;  // `box` contains the whole face
 >   SurfaceGeom g;
->   double sense = 1.0;  // +1: the face's normal is its surface's normal. -1: the opposite
+>   // A freeform face. Then `g` says nothing, and neither do `known`, `around` and `tube`.
+>   std::shared_ptr<const PatchFace> free;
+>   std::vector<Box3> parts;  // freeform: boxes that together hold the face
+>   double sense = 1.0;       // +1: the face's normal is its surface's normal. -1: the opposite
 >   // The edges that bound the face, seams left out. Empty: the face is the whole surface.
 >   std::vector<TrimUse> trim;
 >   // Sphere: where the arcs of the trim test end. Torus: the same, for a face that is no
@@ -199,6 +205,13 @@ Opening comment:
 >   return e.pieces == kNoIndex ? nearest_on(e.st, p) : nearest_on(d.curves[e.pieces], p);
 > }
 >
+> // The normal of the face's surface at its point nearest to x, for every x in the box. False where
+> // there is none or it cannot be told.
+> inline bool face_normal(const PFace& f, const IVec3& x, IVec3& normal) {
+>   return f.free == nullptr ? normal_at(f.g, x, normal)
+>                            : f.free->normal_near(x.mid(), rad(x), normal);
+> }
+>
 > // Is the point of the face's surface that q encloses inside the face? q is a thin box.
 > Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q);
 >
@@ -228,7 +241,6 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
-- [[Model_12]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]
@@ -236,8 +248,10 @@ Opening comment:
 - [[TrimUse]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[both()]] - `contains` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[face_normal()]] - `contains` [EXTRACTED]
 - [[face_set.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
@@ -246,12 +260,14 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[nearest_on()_1]] - `contains` [EXTRACTED]
+- [[memory_5]] - `imports` [EXTRACTED]
+- [[nearest_on()_2]] - `contains` [EXTRACTED]
+- [[patch.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]
 - [[trim.cpp]] - `imports` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

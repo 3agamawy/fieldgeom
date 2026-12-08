@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 146"
-location: "L25"
+community: "Community 162"
+location: "L323"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_162
 ---
 
 # runs
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:25)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:323](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:323)
 
 ```cpp
-  std::vector<brep::brick::Ball> body;   // the tool with its holder
-  std::vector<brep::brick::Pose> poses;  // Pose::run is the motion, Pose::design is 0
-  std::uint32_t runs = 0;                // how many motions
+  std::size_t runs = 0;  // more than none: only simulations
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_162

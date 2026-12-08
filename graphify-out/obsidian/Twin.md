@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L49"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::test::Twin` · in [[brep_support.h]] · [tests/brep_support.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:49)
+`fg::test::Twin` · in [[brep_support.h]] · [tests/brep_support.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:61)
 
 ```cpp
 // ------------------------------------------------------------------------------------- twins
@@ -33,7 +33,7 @@ struct Twin {
 - [[ask_refused()]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[on_twin_surface()]] - `references` [EXTRACTED]
 - [[root_2]] - `defines` [EXTRACTED]
 - [[twin_of()]] - `references` [EXTRACTED]

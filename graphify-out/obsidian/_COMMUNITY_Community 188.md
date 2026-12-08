@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 27
 ---
 
 # Community 188
 
-**Members:** 14 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Slot]] - code - include/fieldgeom/prim/formula.h
-- [[at_least()]] - code - include/fieldgeom/prim/formula.h
-- [[facts]] - code - include/fieldgeom/prim/formula.h
-- [[finish()]] - code - include/fieldgeom/prim/formula.h
-- [[greatest()]] - code - include/fieldgeom/prim/formula.h
-- [[hi_3]] - code - include/fieldgeom/prim/formula.h
-- [[inside()_1]] - code - include/fieldgeom/prim/formula.h
-- [[least()_2]] - code - include/fieldgeom/prim/formula.h
-- [[lo_3]] - code - include/fieldgeom/prim/formula.h
-- [[min_of()]] - code - include/fieldgeom/prim/formula.h
-- [[negated()]] - code - include/fieldgeom/prim/formula.h
-- [[outside()]] - code - include/fieldgeom/prim/formula.h
-- [[step_1]] - code - include/fieldgeom/prim/formula.h
-- [[wedge()]] - code - include/fieldgeom/prim/formula.h
+- [[Leaf_1]] - code - include/fieldgeom/brep/patch.h
+- [[Node_2]] - code - include/fieldgeom/brep/patch.h
+- [[Node2]] - code - include/fieldgeom/brep/patch.h
+- [[Side]] - code - include/fieldgeom/brep/patch.h
+- [[a_2]] - code - include/fieldgeom/brep/patch.h
+- [[after]] - code - include/fieldgeom/brep/patch.h
+- [[b_2]] - code - include/fieldgeom/brep/patch.h
+- [[band]] - code - include/fieldgeom/brep/patch.h
+- [[band_1]] - code - include/fieldgeom/brep/patch.h
+- [[before_1]] - code - include/fieldgeom/brep/patch.h
+- [[box_9]] - code - include/fieldgeom/brep/patch.h
+- [[box_10]] - code - include/fieldgeom/brep/patch.h
+- [[child_1]] - code - include/fieldgeom/brep/patch.h
+- [[child_2]] - code - include/fieldgeom/brep/patch.h
+- [[count_7]] - code - include/fieldgeom/brep/patch.h
+- [[count_8]] - code - include/fieldgeom/brep/patch.h
+- [[cut_1]] - code - include/fieldgeom/brep/patch.h
+- [[first_4]] - code - include/fieldgeom/brep/patch.h
+- [[first_5]] - code - include/fieldgeom/brep/patch.h
+- [[first_6]] - code - include/fieldgeom/brep/patch.h
+- [[hi_7]] - code - include/fieldgeom/brep/patch.h
+- [[lo_7]] - code - include/fieldgeom/brep/patch.h
+- [[u0_1]] - code - include/fieldgeom/brep/patch.h
+- [[u1_1]] - code - include/fieldgeom/brep/patch.h
+- [[uint32_t_31]] - code
+- [[v0_4]] - code - include/fieldgeom/brep/patch.h
+- [[v1_4]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,14 +50,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 163]]
-- 15 edges to [[_COMMUNITY_Community 218]]
-- 7 edges to [[_COMMUNITY_Community 211]]
-- 3 edges to [[_COMMUNITY_Community 253]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[Slot]] - degree 15, connects to 4 communities
-- [[greatest()]] - degree 10, connects to 4 communities
-- [[least()_2]] - degree 9, connects to 4 communities
-- [[finish()]] - degree 18, connects to 3 communities
-- [[min_of()]] - degree 9, connects to 2 communities
+- [[Leaf_1]] - degree 10, connects to 2 communities
+- [[Node_2]] - degree 7, connects to 2 communities
+- [[Node2]] - degree 8, connects to 1 community
+- [[Side]] - degree 7, connects to 1 community
+- [[uint32_t_31]] - degree 5, connects to 1 community

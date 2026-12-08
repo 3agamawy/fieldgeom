@@ -24,7 +24,7 @@ def norm(a):
 
 ## Connections
 - [[check_solid()]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [EXTRACTED]

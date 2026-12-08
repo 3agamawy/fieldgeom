@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 188"
-location: "L394"
+community: "Community 163"
+location: "L434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_163
 ---
 
 # Slot
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Slot` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:394](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:394)
+`fg::prim::formula::Slot` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:434](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:434)
 
 ```cpp
 struct Slot {
@@ -30,16 +30,17 @@ struct Slot {
 - [[facts]] - `defines` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[greatest()]] - `references` [EXTRACTED]
-- [[grown()_1]] - `references` [EXTRACTED]
-- [[hi_3]] - `defines` [EXTRACTED]
-- [[inside()_1]] - `references` [EXTRACTED]
-- [[least()_2]] - `references` [EXTRACTED]
-- [[lo_3]] - `defines` [EXTRACTED]
+- [[grown()]] - `references` [EXTRACTED]
+- [[hi_6]] - `defines` [EXTRACTED]
+- [[inside()]] - `references` [EXTRACTED]
+- [[least()_1]] - `references` [EXTRACTED]
+- [[lo_6]] - `defines` [EXTRACTED]
 - [[negated()]] - `references` [EXTRACTED]
+- [[off_surface()]] - `references` [EXTRACTED]
 - [[outside()]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
-- [[step_1]] - `defines` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
+- [[step_3]] - `defines` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_163

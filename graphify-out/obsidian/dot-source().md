@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
 community: "Community 25"
-location: "L33"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Formula::source` · in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:33)
+`fg::compile::Formula::source` · in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:55)
 
 ```cpp
   // What an Answer's step and face are in the program.
@@ -26,8 +26,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-eval()]] - `calls` [INFERRED]
 - [[Formula]] - `method` [EXTRACTED]
 - [[From]] - `references` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

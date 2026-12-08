@@ -1,0 +1,744 @@
+---
+source_file: "tests/patch_test.cpp"
+type: "code"
+community: "Community 40"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_40
+---
+
+# patch_test.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [tests/patch_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp) · 681 lines
+
+Recent commits:
+
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
+
+Opening comment:
+
+```cpp
+// Freeform faces (brep/patch.h). Three references, none of which shares anything with the code
+// under test:
+//   surfaces written out by the definition of the B-spline basis functions,
+//   the nearest of very many points of a surface, for the distance,
+//   the same solids with their planes, cylinders, cones, spheres and tori, which are exact.
+```
+
+> [!abstract]- Full source (681 lines)
+> ```cpp
+> // Freeform faces (brep/patch.h). Three references, none of which shares anything with the code
+> // under test:
+> //   surfaces written out by the definition of the B-spline basis functions,
+> //   the nearest of very many points of a surface, for the distance,
+> //   the same solids with their planes, cylinders, cones, spheres and tori, which are exact.
+> #include "fieldgeom/brep/patch.h"
+>
+> #include <gtest/gtest.h>
+>
+> #include <algorithm>
+> #include <cmath>
+> #include <cstdio>
+> #include <random>
+> #include <string>
+> #include <vector>
+>
+> #include "brep_support.h"
+> #include "fieldgeom/brep/face_set.h"
+>
+> namespace {
+>
+> using namespace fg::test;
+> using fg::Vec3;
+> using fg::brep::BSplineSurface;
+> using fg::brep::Control;
+> using fg::brep::Face;
+> using fg::brep::FaceSet;
+> using fg::brep::FaceSetSample;
+> using fg::brep::Model;
+> using fg::brep::PatchFace;
+> using fg::brep::PatchFoot;
+> using fg::brep::PatchSurface;
+> using fg::brep::Surface;
+> using fg::brep::SurfaceKind;
+>
+> constexpr std::uint64_t kPatchSeed = 0x5eed3f01;
+>
+> double draw(std::mt19937_64& rng, double lo, double hi) {
+>   return lo + (hi - lo) * static_cast<double>(rng() >> 11) * 0x1p-53;
+> }
+>
+> // The basis function number i of degree p, by its definition.
+> double basis(const std::vector<double>& k, std::size_t i, std::uint32_t p, double t, double last) {
+>   if (p == 0) {
+>     return (k[i] <= t && t < k[i + 1]) || (t == last && k[i] < t && t == k[i + 1]) ? 1.0 : 0.0;
+>   }
+>   double out = 0.0;
+>   if (k[i + p] > k[i]) {
+>     out += (t - k[i]) / (k[i + p] - k[i]) * basis(k, i, p - 1, t, last);
+>   }
+>   if (k[i + p + 1] > k[i + 1]) {
+>     out += (k[i + p + 1] - t) / (k[i + p + 1] - k[i + 1]) * basis(k, i + 1, p - 1, t, last);
+>   }
+>   return out;
+> }
+>
+> Vec3 by_definition(const BSplineSurface& s, double u, double v) {
+>   const std::size_t columns = s.points.size() / s.rows;
+>   Vec3 sum;
+>   double weight = 0.0;
+>   for (std::size_t i = 0; i < s.rows; ++i) {
+>     const double bu = basis(s.knots_u, i, s.degree_u, u, s.knots_u[s.rows]);
+>     for (std::size_t j = 0; j < columns && bu != 0.0; ++j) {
+>       const double w = (s.weights.empty() ? 1.0 : s.weights[i * columns + j]) * bu *
+>                        basis(s.knots_v, j, s.degree_v, v, s.knots_v[columns]);
+>       sum = sum + w * s.points[i * columns + j];
+>       weight += w;
+>     }
+>   }
+>   return sum / weight;
+> }
+>
+> // Knots that start and end `degree + 1` deep, or that run on past the range.
+> std::vector<double> some_knots(std::mt19937_64& rng, std::size_t count, std::uint32_t degree,
+>                                bool clamped) {
+>   std::vector<double> out(count + degree + 1);
+>   double at = draw(rng, -2.0, 2.0);
+>   for (std::size_t i = 0; i < out.size(); ++i) {
+>     const bool hold = clamped && (i <= degree || i > count);
+>     const bool twice = i > degree + 1 && i < count && degree > 1 && rng() % 4 == 0;
+>     if (i > 0 && !hold && !twice) {
+>       at += draw(rng, 0.3, 1.5);
+>     }
+>     out[i] = at;
+>   }
+>   return out;
+> }
+>
+> // A wavy sheet of about 20 x 20 mm.
+> BSplineSurface sheet(std::mt19937_64& rng, std::uint32_t du, std::uint32_t dv, std::size_t rows,
+>                      std::size_t columns, bool rational, double height, bool clamped = true) {
+>   BSplineSurface s;
+>   s.degree_u = du;
+>   s.degree_v = dv;
+>   s.rows = static_cast<std::uint32_t>(rows);
+>   for (std::size_t i = 0; i < rows; ++i) {
+>     for (std::size_t j = 0; j < columns; ++j) {
+>       const double x = 20.0 * static_cast<double>(i) / static_cast<double>(rows - 1);
+>       const double y = 20.0 * static_cast<double>(j) / static_cast<double>(columns - 1);
+>       s.points.push_back(
+>           {x + draw(rng, -1.0, 1.0), y + draw(rng, -1.0, 1.0), draw(rng, -height, height)});
+>       if (rational) {
+>         s.weights.push_back(draw(rng, 0.4, 1.6));
+>       }
+>     }
+>   }
+>   s.knots_u = some_knots(rng, rows, du, clamped);
+>   s.knots_v = some_knots(rng, columns, dv, clamped);
+>   return s;
+> }
+>
+> // A model whose only face is the whole surface.
+> Model alone(const BSplineSurface& s) {
+>   Model m;
+>   m.spline_surfaces.push_back(s);
+>   Surface surface;
+>   surface.kind = SurfaceKind::BSpline;
+>   surface.spline = 0;
+>   m.surfaces.push_back(surface);
+>   Face face;
+>   face.surface = 0;
+>   m.faces.push_back(face);
+>   return m;
+> }
+>
+> TEST(Patch, ASurfaceInPatchesIsTheSurfaceOfTheDefinition) {
+>   std::mt19937_64 rng(kPatchSeed);
+>   for (int round = 0; round < 40; ++round) {
+>     const auto du = static_cast<std::uint32_t>(1 + round % 5);
+>     const auto dv = static_cast<std::uint32_t>(1 + round / 5 % 7);
+>     const BSplineSurface s = sheet(rng, du, dv, du + 1 + rng() % 5, dv + 1 + rng() % 5,
+>                                    round % 2 == 1, 6.0, round % 3 != 0);
+>     const Model m = alone(s);
+>     PatchSurface patches;
+>     ASSERT_EQ(fg::brep::patches_of(m, m.faces[0], patches), nullptr);
+>     for (int i = 0; i < 100; ++i) {
+>       const double u = draw(rng, patches.ku.front(), patches.ku.back());
+>       const double v = draw(rng, patches.kv.front(), patches.kv.back());
+>       const fg::brep::SurfacePoint q = point_at(patches, u, v);
+>       ASSERT_LE(fg::norm(q.at - by_definition(s, u, v)), 1e-11);
+>       // The derivatives against steps of 1e-5.
+>       const double h = 1e-5 * (patches.ku.back() - patches.ku.front());
+>       const double u0 = std::clamp(u, patches.ku.front() + h, patches.ku.back() - h);
+>       double in = 0.0;
+>       bool crosses = false;  // a knot between the two places: the second derivative may jump
+>       for (const double k : patches.ku) {
+>         crosses = crosses || std::fabs(k - u0) <= h;
+>       }
+>       if (!crosses) {
+>         const Vec3 step =
+>             (point_at(patches, u0 + h, v).at - point_at(patches, u0 - h, v).at) / (2.0 * h);
+>         in = fg::norm(step - point_at(patches, u0, v).u);
+>         ASSERT_LE(in, 1e-4 * (1.0 + fg::norm(step)));
+>       }
+>     }
+>   }
+> }
+>
+> // The distance from p to the surface by brute force: the nearest of a grid of points, walked
+> // downhill from the best few with ever smaller steps.
+> double brute(const PatchSurface& s, const std::vector<Vec3>& grid, int n, const Vec3& p) {
+>   std::vector<std::size_t> best(grid.size());
+>   for (std::size_t i = 0; i < best.size(); ++i) {
+>     best[i] = i;
+>   }
+>   const auto far = [&](std::size_t i) { return dot(grid[i] - p, grid[i] - p); };
+>   std::partial_sort(best.begin(), best.begin() + 12, best.end(),
+>                     [&](std::size_t a, std::size_t b) { return far(a) < far(b); });
+>   double least = 1e300;
+>   const double lo[2] = {s.ku.front(), s.kv.front()};
+>   const double hi[2] = {s.ku.back(), s.kv.back()};
+>   for (int k = 0; k < 12; ++k) {
+>     double at[2] = {lo[0] + (hi[0] - lo[0]) * static_cast<double>(best[k] / (n + 1)) / n,
+>                     lo[1] + (hi[1] - lo[1]) * static_cast<double>(best[k] % (n + 1)) / n};
+>     double here = far(best[k]);
+>     for (double step = 1.0 / n; step > 1e-9;) {
+>       bool moved = false;
+>       for (int way = 0; way < 8; ++way) {
+>         static constexpr int kWay[8][2] = {{1, 0}, {-1, 0}, {0, 1},  {0, -1},
+>                                            {1, 1}, {-1, 1}, {1, -1}, {-1, -1}};
+>         const double u = std::clamp(at[0] + kWay[way][0] * step * (hi[0] - lo[0]), lo[0], hi[0]);
+>         const double v = std::clamp(at[1] + kWay[way][1] * step * (hi[1] - lo[1]), lo[1], hi[1]);
+>         const Vec3 d = point_at(s, u, v).at - p;
+>         if (dot(d, d) < here) {
+>           here = dot(d, d);
+>           at[0] = u;
+>           at[1] = v;
+>           moved = true;
+>         }
+>       }
+>       step = moved ? step : 0.5 * step;
+>     }
+>     least = std::min(least, here);
+>   }
+>   return std::sqrt(least);
+> }
+>
+> TEST(Patch, TheNearestPointOfASheetAgreesWithBruteForce) {
+>   std::mt19937_64 rng(kPatchSeed + 1);
+>   const int sheets = full_tier() ? 60 : 12;
+>   const int points = full_tier() ? 400 : 100;
+>   double widest = 0.0;
+>   double worst = 0.0;
+>   int asked = 0;
+>   int stuck = 0;
+>   for (int round = 0; round < sheets; ++round) {
+>     const std::uint32_t degrees[6][2] = {{1, 1}, {3, 3}, {2, 5}, {3, 1}, {6, 8}, {4, 4}};
+>     const std::uint32_t* d = degrees[round % 6];
+>     const double height = round % 4 == 3 ? 12.0 : 4.0;
+>     const BSplineSurface s =
+>         sheet(rng, d[0], d[1], d[0] + 1 + rng() % 4, d[1] + 1 + rng() % 4, round % 2 == 1, height);
+>     const Model m = alone(s);
+>     PatchSurface patches;
+>     ASSERT_EQ(fg::brep::patches_of(m, m.faces[0], patches), nullptr);
+>     PatchFace face;
+>     ASSERT_EQ(face.build(patches, 1.0, {}, 0.0), nullptr);
+>     const int n = 60;
+>     std::vector<Vec3> grid;
+>     for (int i = 0; i <= n; ++i) {
+>       for (int j = 0; j <= n; ++j) {
+>         grid.push_back(
+>             point_at(patches, patches.ku.front() + (patches.ku.back() - patches.ku.front()) * i / n,
+>                      patches.kv.front() + (patches.kv.back() - patches.kv.front()) * j / n)
+>                 .at);
+>       }
+>     }
+>     for (int i = 0; i < points; ++i) {
+>       Vec3 p{draw(rng, -8.0, 28.0), draw(rng, -8.0, 28.0), draw(rng, -16.0, 16.0)};
+>       if (i % 4 == 0) {  // close to the surface
+>         p = grid[rng() % grid.size()] + draw(rng, -0.01, 0.01) * Vec3{0.3, 0.2, 0.93};
+>       }
+>       const PatchFoot foot = face.nearest(p, 1e300);
+>       const double slow = brute(patches, grid, n, p);
+>       ++asked;
+>       ASSERT_LE(foot.lo, slow + 1e-10) << "sheet " << round << " point " << i;
+>       ASSERT_LE(foot.hi, slow + fg::brep::kPatchGap + 1e-10) << "sheet " << round << " point " << i;
+>       // The place found is on the surface, and that far away. (Now and then the brute force ends in
+>       // the wrong hollow, and the place found is nearer.)
+>       ASSERT_LE(fg::norm(point_at(patches, foot.u, foot.v).at - foot.at), 1e-10);
+>       ASSERT_TRUE(foot.u >= patches.ku.front() && foot.u <= patches.ku.back());
+>       ASSERT_TRUE(foot.v >= patches.kv.front() && foot.v <= patches.kv.back());
+>       ASSERT_NEAR(fg::norm(foot.at - p), foot.hi, 1e-10);
+>       stuck += foot.hi < slow - 1e-6 ? 1 : 0;
+>       widest = std::max(widest, foot.hi - foot.lo);
+>       worst = std::max(worst, foot.hi - slow);
+>     }
+>   }
+>   std::printf(
+>       "[ measured ] %d points on %d sheets: widest answer %.3g mm, found at most %.3g mm "
+>       "farther than brute force, which missed the nearest place at %d\n",
+>       asked, sheets, widest, worst, stuck);
+>   EXPECT_LE(widest, 1e-4);
+>   EXPECT_LE(1000 * stuck, asked);
+> }
+>
+> // ----------------------------------------------------------------- a solid without an exact twin
+>
+> constexpr double kWide = 20.0;
+> constexpr double kDeep = -6.0;
+>
+> // A block, 20 x 20 mm, from z = -6 up to a wavy B-spline surface. The control points are placed so
+> // that x = 20 u and y = 20 v, which makes the side of any point a matter of one height.
+> Model wavy_block(std::mt19937_64& rng, std::uint32_t degree, double wave, bool turned) {
+>   Model m;
+>   BSplineSurface top;
+>   top.degree_u = top.degree_v = degree;
+>   top.rows = degree + 4;
+>   top.knots_u.assign(degree + 1, 0.0);
+>   for (const double k : {0.2, 0.5, 0.7}) {
+>     top.knots_u.push_back(k);
+>   }
+>   top.knots_u.insert(top.knots_u.end(), degree + 1, 1.0);
+>   top.knots_v = top.knots_u;
+>   const auto place = [&](std::uint32_t i) {  // where the function t has its control value i
+>     double sum = 0.0;
+>     for (std::uint32_t k = 1; k <= degree; ++k) {
+>       sum += top.knots_u[i + k];
+>     }
+>     return kWide * sum / degree;
+>   };
+>   for (std::uint32_t i = 0; i < top.rows; ++i) {
+>     for (std::uint32_t j = 0; j < top.rows; ++j) {
+>       top.points.push_back({place(i), place(j), draw(rng, -wave, wave)});
+>     }
+>   }
+>   const std::uint32_t n = top.rows;
+>   m.spline_surfaces.push_back(top);
+>   // The corners: 0 to 3 around the bottom, 4 to 7 around the top above them.
+>   const double corner[4][2] = {{0.0, 0.0}, {kWide, 0.0}, {kWide, kWide}, {0.0, kWide}};
+>   const std::uint32_t at[4] = {0, (n - 1) * n, n * n - 1, n - 1};
+>   for (int k = 0; k < 8; ++k) {
+>     fg::brep::Vertex v;
+>     v.point = {corner[k % 4][0], corner[k % 4][1], k < 4 ? kDeep : top.points[at[k % 4]].z};
+>     m.vertices.push_back(v);
+>   }
+>   const auto edge = [&](fg::brep::Curve c, std::uint32_t v0, std::uint32_t v1, double t1) {
+>     fg::brep::Edge e;
+>     e.curve = static_cast<std::uint32_t>(m.curves.size());
+>     e.v0 = v0;
+>     e.v1 = v1;
+>     e.t1 = t1;
+>     m.curves.push_back(c);
+>     m.edges.push_back(e);
+>   };
+>   const auto line = [&](std::uint32_t v0, std::uint32_t v1) {
+>     const Vec3 d = m.vertices[v1].point - m.vertices[v0].point;
+>     const double len = fg::norm(d);
+>     fg::brep::Curve c;
+>     c.kind = fg::brep::CurveKind::Line;
+>     const Vec3 x = d / len;
+>     const Vec3 y = std::abs(x.z) > 0.5 ? Vec3{1.0, 0.0, 0.0} : Vec3{0.0, 0.0, 1.0};
+>     c.frame = {m.vertices[v0].point, x, y, cross(x, y)};
+>     edge(c, v0, v1, len);
+>   };
+>   // Edges 0 to 3 around the bottom, 4 to 7 up, 8 to 11 around the top.
+>   for (std::uint32_t k = 0; k < 4; ++k) {
+>     line(k, (k + 1) % 4);
+>   }
+>   for (std::uint32_t k = 0; k < 4; ++k) {
+>     line(k, k + 4);
+>   }
+>   for (std::uint32_t k = 0; k < 4; ++k) {
+>     fg::brep::BSplineCurve rim;
+>     rim.degree = degree;
+>     for (std::uint32_t i = 0; i < n; ++i) {
+>       const std::uint32_t j = n - 1 - i;
+>       rim.points.push_back(top.points[k == 0   ? i * n
+>                                       : k == 1 ? (n - 1) * n + i
+>                                       : k == 2 ? j * n + n - 1
+>                                                : j]);
+>     }
+>     rim.knots = top.knots_u;
+>     if (k >= 2) {
+>       for (std::size_t i = 0; i < rim.knots.size(); ++i) {
+>         rim.knots[i] = 1.0 - top.knots_u[top.knots_u.size() - 1 - i];
+>       }
+>     }
+>     fg::brep::Curve c;
+>     c.kind = fg::brep::CurveKind::BSpline;
+>     c.spline = static_cast<std::uint32_t>(m.splines.size());
+>     m.splines.push_back(rim);
+>     edge(c, k + 4, (k + 1) % 4 + 4, 1.0);
+>   }
+>   const auto face = [&](const Surface& s, bool same, std::vector<fg::brep::CoEdge> loop) {
+>     Face f;
+>     f.surface = static_cast<std::uint32_t>(m.surfaces.size());
+>     f.same_sense = same;
+>     f.loops.push_back({std::move(loop), fg::brep::kNoIndex});
+>     m.surfaces.push_back(s);
+>     m.faces.push_back(f);
+>   };
+>   Surface flat;
+>   flat.kind = SurfaceKind::Plane;
+>   flat.frame = {{0.0, 0.0, kDeep}, {0.0, 1.0, 0.0}, {1.0, 0.0, 0.0}, {0.0, 0.0, -1.0}};
+>   face(flat, true, {{3, true}, {2, true}, {1, true}, {0, true}});
+>   for (std::uint32_t k = 0; k < 4; ++k) {
+>     const Vec3 along = m.curves[k].frame.x;
+>     flat.frame = {m.vertices[k].point, along, {0.0, 0.0, 1.0}, cross(along, Vec3{0.0, 0.0, 1.0})};
+>     face(flat, true, {{k, false}, {(k + 1) % 4 + 4, false}, {k + 8, true}, {k + 4, true}});
+>   }
+>   if (turned) {
+>     // The same surface with u and v changed over, so that its normal points down.
+>     BSplineSurface& t = m.spline_surfaces[0];
+>     for (std::uint32_t i = 0; i < n; ++i) {
+>       for (std::uint32_t j = 0; j < n; ++j) {
+>         t.points[i * n + j] = top.points[j * n + i];
+>       }
+>     }
+>   }
+>   Surface wavy;
+>   wavy.kind = SurfaceKind::BSpline;
+>   wavy.spline = 0;
+>   face(wavy, !turned, {{8, false}, {9, false}, {10, false}, {11, false}});
+>   m.solids.resize(1);
+>   m.solids[0].shells.resize(1);
+>   m.solids[0].shells[0].faces = {0, 1, 2, 3, 4, 5};
+>   return m;
+> }
+>
+> TEST(Patch, ASolidWithAWavyTopAgreesWithBruteForce) {
+>   std::mt19937_64 rng(kPatchSeed + 3);
+>   const int blocks = full_tier() ? 24 : 6;
+>   const int points = full_tier() ? 2000 : 300;
+>   int asked = 0;
+>   int open = 0;
+>   double widest = 0.0;
+>   for (int round = 0; round < blocks; ++round) {
+>     SCOPED_TRACE(round);
+>     const auto degree = static_cast<std::uint32_t>(2 + round % 3);
+>     Model m = wavy_block(rng, degree, round % 2 == 0 ? 2.0 : 5.0, round % 4 >= 2);
+>     fg::Diagnostics diagnostics;
+>     const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+>     ASSERT_TRUE(m.solids[0].shells[0].closed);
+>     ASSERT_LE(checked.measured_tolerance, 1e-9);
+>     const auto set = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
+>     ASSERT_EQ(diagnostics.items().size(), 0U) << diagnostics.items()[0].message;
+>     ASSERT_EQ(set->info().freeform, 1U);
+>     PatchSurface top;
+>     ASSERT_EQ(fg::brep::patches_of(m, m.faces[5], top), nullptr);
+>     const auto height = [&](double x, double y) {
+>       const bool turned = round % 4 >= 2;
+>       return by_definition(m.spline_surfaces[0], (turned ? y : x) / kWide, (turned ? x : y) / kWide)
+>           .z;
+>     };
+>     const int n = 60;
+>     std::vector<Vec3> grid;
+>     for (int i = 0; i <= n; ++i) {
+>       for (int j = 0; j <= n; ++j) {
+>         grid.push_back(point_at(top, static_cast<double>(i) / n, static_cast<double>(j) / n).at);
+>       }
+>     }
+>     for (int i = 0; i < points; ++i) {
+>       Vec3 p{draw(rng, -5.0, 25.0), draw(rng, -5.0, 25.0), draw(rng, -10.0, 10.0)};
+>       if (i % 4 == 0) {
+>         p = grid[rng() % grid.size()] + draw(rng, -0.01, 0.01) * Vec3{0.1, 0.2, 0.97};
+>       }
+>       // The top by brute force. A wall or the bottom counts where p stands square to it. The way
+>       // to the rest of their outline ends on the top or on one of the straight edges.
+>       double slow = brute(top, grid, n, p);
+>       const double x = std::clamp(p.x, 0.0, kWide);
+>       const double y = std::clamp(p.y, 0.0, kWide);
+>       slow = std::min(slow, fg::norm(p - Vec3{x, y, kDeep}));
+>       for (const double side : {0.0, kWide}) {
+>         const double low_x = std::clamp(p.z, kDeep, height(side, y));
+>         const double low_y = std::clamp(p.z, kDeep, height(x, side));
+>         slow = std::min(slow, fg::norm(p - Vec3{side, y, low_x}));
+>         slow = std::min(slow, fg::norm(p - Vec3{x, side, low_y}));
+>       }
+>       const bool in = p.x == x && p.y == y && p.z > kDeep && p.z < height(x, y);
+>       const double truth = in ? -slow : slow;
+>       const FaceSetSample s = set->eval(p);
+>       ASSERT_TRUE(s.lower_ok && s.upper_ok)
+>           << p.x << " " << p.y << " " << p.z << ": " << s.value.lo() << " " << s.value.hi()
+>           << " clear " << s.clear << " face " << s.face << " bound only " << set->info().bound_only
+>           << " true " << truth;
+>       ASSERT_LE(s.value.lo(), truth + 1e-9) << p.x << " " << p.y << " " << p.z;
+>       ASSERT_GE(s.value.hi(), truth - 1e-9) << p.x << " " << p.y << " " << p.z;
+>       const bool certain = s.value.lo() > 0.0 || s.value.hi() < 0.0;
+>       open += !certain && slow > 1e-4 ? 1 : 0;
+>       widest = std::max(widest, certain ? s.value.hi() - s.value.lo() : 0.0);
+>       ++asked;
+>     }
+>   }
+>   std::printf(
+>       "[ measured ] %d points on %d blocks with a wavy top: side open at %d, widest answer "
+>       "%.3g mm\n",
+>       asked, blocks, open, widest);
+>   EXPECT_EQ(open, 0);
+>   EXPECT_LE(widest, 1e-3);
+> }
+>
+> // A closed shell that is not the boundary of a solid (OPEN_QUESTIONS.md, A7): the wavy top dips
+> // through the bottom. No side of such a solid may be called certain.
+> TEST(Patch, ASurfaceThatPassesThroughItselfHasNoInside) {
+>   std::mt19937_64 rng(kPatchSeed + 4);
+>   for (const double dip : {-30.0, -60.0, -200.0}) {
+>     SCOPED_TRACE(dip);
+>     Model m = wavy_block(rng, 3, 1.0, false);
+>     BSplineSurface& top = m.spline_surfaces[0];
+>     top.points[top.rows * 3 + 3].z = dip;
+>     fg::Diagnostics diagnostics;
+>     const fg::brep::ModelCheck checked = fg::brep::check(m, 1e-9, diagnostics);
+>     ASSERT_TRUE(m.solids[0].shells[0].closed);
+>     const auto set = FaceSet::build(m, 0, checked.measured_tolerance, diagnostics);
+>     EXPECT_TRUE(set->info().crossing);
+>     EXPECT_FALSE(set->info().closed);
+>     ASSERT_GE(diagnostics.items().size(), 1U);
+>     EXPECT_EQ(diagnostics.items().back().code, "face_set.crossing");
+>     for (int i = 0; i < 200; ++i) {
+>       const FaceSetSample s =
+>           set->eval({draw(rng, -5.0, 25.0), draw(rng, -5.0, 25.0), draw(rng, -10.0, 10.0)});
+>       ASSERT_FALSE(s.lower_ok || s.upper_ok);
+>     }
+>   }
+> }
+>
+> // ------------------------------------------------------------------- solids with an exact twin
+>
+> enum class As { Swept, Splines };
+>
+> // Writes a surface again as a freeform one. Planes become B-spline surfaces whose parameters run
+> // unevenly. With As::Splines, the swept surfaces are written as B-spline surfaces as well.
+> void rewrite(Model& m, Face& face, As as, std::mt19937_64& rng) {
+>   const Surface old = m.surfaces[face.surface];
+>   const fg::Frame3& f = old.frame;
+>   Surface s;
+>   s.source = old.source;
+>   fg::brep::Curve c;
+>   if (old.kind == SurfaceKind::Plane) {
+>     double far = 1.0;
+>     for (const fg::brep::Loop& loop : face.loops) {
+>       for (const fg::brep::CoEdge& ce : loop.coedges) {
+>         for (int k = 0; k <= 16; ++k) {
+>           const fg::brep::Edge& e = m.edges[ce.edge];
+>           Vec3 p;
+>           if (point_on(m, e, e.t0 + (e.t1 - e.t0) * k / 16, p)) {
+>             far = std::max(far, fg::norm(p - f.origin));
+>           }
+>         }
+>       }
+>     }
+>     const std::uint32_t degree = as == As::Swept ? 1 : 3;
+>     BSplineSurface b;
+>     b.degree_u = b.degree_v = degree;
+>     b.rows = degree + 1;
+>     const double uneven = degree == 3 ? draw(rng, -0.1, 0.1) : 0.0;
+>     for (std::uint32_t i = 0; i <= degree; ++i) {
+>       for (std::uint32_t j = 0; j <= degree; ++j) {
+>         const double x = 2.0 * i / degree - 1.0 + (i == 1 && degree == 3 ? uneven : 0.0);
+>         const double y = 2.0 * j / degree - 1.0 + (j == 1 && i == 2 ? uneven : 0.0);
+>         b.points.push_back(f.origin + (1.1 * far * x) * f.x + (1.1 * far * y) * f.y);
+>       }
+>     }
+>     b.knots_u.assign(degree + 1, 0.0);
+>     b.knots_u.resize(2 * degree + 2, 1.0);
+>     b.knots_v = b.knots_u;
+>     s.kind = SurfaceKind::BSpline;
+>     s.spline = static_cast<std::uint32_t>(m.spline_surfaces.size());
+>     m.spline_surfaces.push_back(b);
+>     face.surface = static_cast<std::uint32_t>(m.surfaces.size());
+>     m.surfaces.push_back(s);
+>     return;
+>   }
+>   s.kind = SurfaceKind::Revolution;
+>   s.frame = f;
+>   if (old.kind == SurfaceKind::Cylinder) {
+>     if (rng() % 2 == 0) {
+>       s.kind = SurfaceKind::Extrusion;
+>       c.kind = fg::brep::CurveKind::Circle;
+>       c.frame = f;
+>       c.params[0] = old.params[0];
+>     } else {
+>       c.kind = fg::brep::CurveKind::Line;
+>       c.frame = {f.origin + old.params[0] * f.x, f.z, f.x, f.y};
+>     }
+>   } else if (old.kind == SurfaceKind::Cone) {
+>     c.kind = fg::brep::CurveKind::Line;
+>     const Vec3 way = std::sin(old.params[1]) * f.x + std::cos(old.params[1]) * f.z;
+>     c.frame = {f.origin + old.params[0] * f.x, way, f.y, cross(way, f.y)};
+>   } else if (old.kind == SurfaceKind::Torus) {
+>     c.kind = fg::brep::CurveKind::Circle;
+>     c.frame = {f.origin + old.params[0] * f.x, f.x, f.z, -f.y};
+>     c.params[0] = old.params[1];
+>   } else {
+>     // Half a circle from the south pole to the north pole.
+>     c.kind = fg::brep::CurveKind::BSpline;
+>     c.spline = static_cast<std::uint32_t>(m.splines.size());
+>     const double r = old.params[0];
+>     fg::brep::BSplineCurve half;
+>     half.degree = 2;
+>     half.points = {f.origin - r * f.z, f.origin - r * f.z + r * f.x, f.origin + r * f.x,
+>                    f.origin + r * f.x + r * f.z, f.origin + r * f.z};
+>     half.weights = {1.0, std::sqrt(0.5), 1.0, std::sqrt(0.5), 1.0};
+>     half.knots = {0.0, 0.0, 0.0, 1.0, 1.0, 2.0, 2.0, 2.0};
+>     m.splines.push_back(half);
+>   }
+>   s.curve = static_cast<std::uint32_t>(m.curves.size());
+>   m.curves.push_back(c);
+>   face.surface = static_cast<std::uint32_t>(m.surfaces.size());
+>   m.surfaces.push_back(s);
+>   if (as == As::Swept) {
+>     return;
+>   }
+>   PatchSurface p;
+>   ASSERT_EQ(fg::brep::patches_of(m, face, p), nullptr);
+>   BSplineSurface b;
+>   b.degree_u = static_cast<std::uint32_t>(p.du);
+>   b.degree_v = static_cast<std::uint32_t>(p.dv);
+>   const std::size_t nu = p.ku.size() - 1;
+>   const std::size_t nv = p.kv.size() - 1;
+>   const std::size_t du = b.degree_u;
+>   const std::size_t dv = b.degree_v;
+>   b.rows = static_cast<std::uint32_t>(nu * du + 1);
+>   for (std::size_t i = 0; i <= nu * du; ++i) {
+>     for (std::size_t j = 0; j <= nv * dv; ++j) {
+>       const std::size_t a = std::min(i / du, nu - 1);
+>       const std::size_t d = std::min(j / dv, nv - 1);
+>       const Control& q =
+>           p.points[(a * nv + d) * (du + 1) * (dv + 1) + (i - a * du) * (dv + 1) + (j - d * dv)];
+>       b.points.push_back({q.x / q.w, q.y / q.w, q.z / q.w});
+>       b.weights.push_back(q.w);
+>     }
+>   }
+>   const auto knots = [](const std::vector<double>& cuts, std::size_t degree) {
+>     std::vector<double> out{cuts.front()};
+>     for (const double k : cuts) {
+>       out.insert(out.end(), degree, k);
+>     }
+>     out.push_back(cuts.back());
+>     return out;
+>   };
+>   b.knots_u = knots(p.ku, du);
+>   b.knots_v = knots(p.kv, dv);
+>   Surface spline;
+>   spline.kind = SurfaceKind::BSpline;
+>   spline.spline = static_cast<std::uint32_t>(m.spline_surfaces.size());
+>   spline.source = old.source;
+>   m.spline_surfaces.push_back(b);
+>   m.surfaces.back() = spline;
+> }
+>
+> class FreeformTwin : public testing::TestWithParam<const char*> {};
+>
+> // A solid is written again with freeform surfaces, all of them or half of them, and must give the
+> // same distances as with its exact ones.
+> TEST_P(FreeformTwin, GivesTheDistancesOfTheExactSolid) {
+>   const fg::io::ImportResult r = import_step(GetParam());
+>   ASSERT_EQ(r.parts.size(), 1U);
+>   const double tolerance = r.parts[0].check.solids.at(0).measured_tolerance;
+>   fg::Diagnostics quiet;
+>   const auto exact = FaceSet::build(r.parts[0].model, 0, tolerance, quiet);
+>   const fg::Box3 bounds = exact->info().bounds;
+>   const Vec3 size = bounds.hi - bounds.lo;
+>   const int points = full_tier() ? 20000 : 1500;
+>   for (const As as : {As::Swept, As::Splines}) {
+>     for (const bool half : {false, true}) {
+>       SCOPED_TRACE((as == As::Swept ? "swept" : "splines") + std::string(half ? ", half" : ""));
+>       std::mt19937_64 rng(kPatchSeed + 7);
+>       Model m = r.parts[0].model;
+>       for (std::size_t i = 0; i < m.faces.size(); ++i) {
+>         if (!half || i % 2 == 0) {
+>           rewrite(m, m.faces[i], as, rng);
+>         }
+>       }
+>       fg::Diagnostics diagnostics;
+>       const auto set = FaceSet::build(m, 0, tolerance, diagnostics);
+>       for (const fg::Diagnostic& d : diagnostics.items()) {
+>         ADD_FAILURE() << d.message;
+>       }
+>       ASSERT_EQ(set->info().exact, set->info().faces);
+>       ASSERT_GT(set->info().freeform, 0U);
+>       int open = 0;
+>       int other_bits = 0;
+>       double widest = 0.0;
+>       for (int i = 0; i < points; ++i) {
+>         Vec3 p{draw(rng, bounds.lo.x - 0.3 * size.x, bounds.hi.x + 0.3 * size.x),
+>                draw(rng, bounds.lo.y - 0.3 * size.y, bounds.hi.y + 0.3 * size.y),
+>                draw(rng, bounds.lo.z - 0.3 * size.z, bounds.hi.z + 0.3 * size.z)};
+>         if (i % 3 == 0) {  // next to the surface
+>           const FaceSetSample s = exact->eval(p);
+>           p = s.closest.mid() + draw(rng, -0.02, 0.02) * s.gradient;
+>         }
+>         const FaceSetSample a = exact->eval(p);
+>         const FaceSetSample b = set->eval(p);
+>         ASSERT_TRUE(b.lower_ok && b.upper_ok);
+>         // Both contain the true distance, so they must meet.
+>         ASSERT_LE(b.value.lo(), a.value.hi() + 1e-9)
+>             << p.x << " " << p.y << " " << p.z << " exact " << a.value.mid();
+>         ASSERT_GE(b.value.hi(), a.value.lo() - 1e-9)
+>             << p.x << " " << p.y << " " << p.z << " exact " << a.value.mid();
+>         const double wide = b.value.hi() - b.value.lo();
+>         const bool certain = b.value.lo() > 0.0 || b.value.hi() < 0.0;
+>         open += !certain && (a.value.lo() > 1e-3 || a.value.hi() < -1e-3) ? 1 : 0;
+>         widest = std::max(widest, certain ? wide - 4.0 * tolerance : 0.0);
+>         const FaceSetSample slow = i % 8 == 0 ? set->eval(p, {false}) : b;
+>         other_bits += slow.value == b.value && slow.face == b.face ? 0 : 1;
+>       }
+>       std::printf("[ measured ] %s, %s%s: side open at %d of %d points, widest answer %.3g mm\n",
+>                   GetParam(), as == As::Swept ? "swept" : "splines", half ? ", half" : "", open,
+>                   points, widest);
+>       EXPECT_EQ(open, 0);
+>       EXPECT_EQ(other_bits, 0);
+>       EXPECT_LE(widest, 1e-3);
+>     }
+>   }
+> }
+>
+> INSTANTIATE_TEST_SUITE_P(Files, FreeformTwin,
+>                          testing::Values("box.stp", "cylinder_seam.stp", "cylinder_seamless.stp",
+>                                          "sphere_seam.stp", "sphere_vertex_loop.stp", "torus.stp",
+>                                          "cone_frustum.stp", "cone_apex.stp", "cone_bare_apex.stp",
+>                                          "cylinder_cut.stp", "cylinder_rounded.stp", "bracket.stp",
+>                                          "box_void.stp", "wedge.stp", "sphere_cap.stp",
+>                                          "cylinder_cross_hole.stp"),
+>                          [](const testing::TestParamInfo<const char*>& info) {
+>                            std::string name = info.param;
+>                            name.resize(name.size() - 4);
+>                            return name;
+>                          });
+>
+> }  // namespace
+> ```
+<!-- context:end -->
+
+## Connections
+- [[As]] - `contains` [EXTRACTED]
+- [[FreeformTwin]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
+- [[TEST_P()_1]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[alone()]] - `contains` [EXTRACTED]
+- [[basis()_1]] - `contains` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
+- [[brute()]] - `contains` [EXTRACTED]
+- [[by_definition()]] - `contains` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[cstdio]] - `imports` [EXTRACTED]
+- [[draw()]] - `contains` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
+- [[gtest]] - `imports` [EXTRACTED]
+- [[patch.h]] - `imports` [EXTRACTED]
+- [[random]] - `imports` [EXTRACTED]
+- [[rewrite()]] - `contains` [EXTRACTED]
+- [[sheet()]] - `contains` [EXTRACTED]
+- [[some_knots()]] - `contains` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
+- [[wavy_block()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_40

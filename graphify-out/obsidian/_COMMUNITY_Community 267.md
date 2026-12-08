@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Array_11]] - code - include/fieldgeom/core/json_value.h
+- [[Array_12]] - code - include/fieldgeom/core/json_value.h
 - [[Bool]] - code - include/fieldgeom/core/json_value.h
 - [[Null]] - code - include/fieldgeom/core/json_value.h
 - [[Number]] - code - include/fieldgeom/core/json_value.h
 - [[Object]] - code - include/fieldgeom/core/json_value.h
-- [[String_100]] - code - include/fieldgeom/core/json_value.h
+- [[String_102]] - code - include/fieldgeom/core/json_value.h
 - [[Type]] - code - include/fieldgeom/core/json_value.h
 
 ## Live Query (requires Dataview plugin)

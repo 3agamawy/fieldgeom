@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 184"
-location: "L177"
+community: "Community 175"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_175
 ---
 
 # points
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:177)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:104)
 
 ```cpp
   std::vector<Vec3> points;
@@ -22,6 +22,6 @@ in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Cloud]] - `defines` [EXTRACTED]
+- [[BSplineSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_175

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L932"
+community: "Community 151"
+location: "L980"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # .frame()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:932](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:932)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:980](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:980)
 
 ```cpp
   void frame(const Frame3& f) {
@@ -27,10 +27,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:932](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_4]] - `calls` [EXTRACTED]
+- [[dot-curve()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-vec()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 28"
-location: "L67"
+community: "Community 89"
+location: "L624"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_89
 ---
 
 # .grow()
@@ -14,31 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::grow` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:67)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:624](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:624)
 
-```text
-    // Keeps what is there.
+```cpp
     T* grow(std::size_t n) {
-      if (n > room_) {
-        T* old = data_;
-        const std::size_t had = room_;
-        take(had == 0 ? n : std::max(n, had + had / 2), n);
-        if (old != nullptr && run_->ok()) {
-          run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
-        }
-        run_->give_back(old, had * sizeof(T));
+      if (n > v_.size()) {
+        v_.resize(n);
       }
-      return data_;
+      return v_.data();
     }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [INFERRED]
-- [[dot-give_back()]] - `calls` [INFERRED]
-- [[dot-ok()_1]] - `calls` [INFERRED]
-- [[dot-take()_3]] - `calls` [EXTRACTED]
-- [[Array]] - `method` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
+- [[dot-resize()]] - `calls` [EXTRACTED]
+- [[Array_1]] - `method` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_89

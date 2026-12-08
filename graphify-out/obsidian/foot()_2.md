@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 163"
-location: "L259"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:259](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:259)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:288](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:288)
 
 ```cpp
-FG_HD Foot foot(const Step& l, V q) {
+FG_HOT Foot foot(const Step& l, V q) {
   const float* k = l.k;
   const float rho = length(q.x, q.y);
   const float ux = rho > 0.0F ? q.x / rho : 1.0F;
@@ -41,31 +41,36 @@ FG_HD Foot foot(const Step& l, V q) {
       return {{k[0] * u.x, k[0] * u.y, zc + k[0] * u.z}, u, face};
     }
     case 2: {
+      // Written so that the GPU needs no memory for it: no index that depends on q.
       const float c[3] = {q.x, q.y, q.z};
       float g[3];
       float ex[3];
       int axis = 0;
+      float most = -kFar;
       bool outside = false;
       for (int i = 0; i < 3; ++i) {
         const auto low = static_cast<std::uint32_t>(2 * i);
         ex[i] = max_of(beyond(l, -c[i], k[i], low), beyond(l, c[i], k[i], low + 1U));
         g[i] = within(l, c[i], k[i], low, low + 1U);
-        axis = !outside && ex[i] > (i == 0 ? -kFar : (ex[i] > 0.0F ? 0.0F : ex[axis])) ? i : axis;
+        if (!outside && (i == 0 || ex[i] > 0.0F || ex[i] > most)) {
+          axis = i;
+          most = ex[i];
+        }
         outside = outside || ex[i] > 0.0F;
       }
-      if (!outside) {
-        const auto low = static_cast<std::uint32_t>(2 * axis);
-        g[axis] = beyond(l, c[axis], k[axis], low + 1U) > beyond(l, -c[axis], k[axis], low)
-                      ? k[axis]
-                      : -k[axis];
-      }
       float out[3];
+      float side = 0.0F;
       for (int i = 0; i < 3; ++i) {
+        const auto low = static_cast<std::uint32_t>(2 * i);
+        if (!outside && i == axis) {
+          g[i] = beyond(l, c[i], k[i], low + 1U) > beyond(l, -c[i], k[i], low) ? k[i] : -k[i];
+        }
         out[i] = i == axis || ex[i] > 0.0F ? (g[i] < 0.0F ? -1.0F : 1.0F) : 0.0F;
+        side = i == axis ? out[i] : side;
       }
       return {{g[0], g[1], g[2]},
               {out[0], out[1], out[2]},
-              static_cast<std::uint32_t>(2 * axis) + (out[axis] > 0.0F ? 1U : 0U)};
+              static_cast<std::uint32_t>(2 * axis) + (side > 0.0F ? 1U : 0U)};
     }
     case 3: {
       const float dr = rho - k[0];
@@ -84,37 +89,34 @@ FG_HD Foot foot(const Step& l, V q) {
       const float a = rho - k[0];
       const float b = q.z + k[2];
       const float slope = length(run, rise);
-      const float t = min_of(max_of((a * run + b * rise) / (run * run + rise * rise), 0.0F), 1.0F);
+      const float t = along_cone(l, (a * run + b * rise) / (run * run + rise * rise));
       const float side = length(a - t * run, b - t * rise);
-      const float bottom = length(max_of(a, 0.0F), b);
-      const float top = length(max_of(rho - k[1], 0.0F), q.z - k[2]);
+      const float bottom = (l.open & 2U) != 0U ? kFar : length(max_of(a, 0.0F), b);
+      const float top = (l.open & 4U) != 0U ? kFar : length(max_of(rho - k[1], 0.0F), q.z - k[2]);
       if (side <= bottom && side <= top) {
-        const float end = t <= 0.0F ? -1.0F : (t >= 1.0F ? 1.0F : 0.0F);
+        const float end = t == 0.0F ? -1.0F : (t == 1.0F ? 1.0F : 0.0F);
         return around(k[0] + t * run, t * rise - k[2], rise / slope, end - run / slope, 0U);
       }
-      return bottom <= top ? around(min_of(rho, k[0]), -k[2], 0.0F, -1.0F, 1U)
-                           : around(min_of(rho, k[1]), k[2], 0.0F, 1.0F, 2U);
-    }
-    case kTorus: {
-      const float w = rho - k[0];
 ```
-*… 53 more lines: [include/fieldgeom/prim/formula.h:259-391](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:259)*
+*… 58 more lines: [include/fieldgeom/prim/formula.h:288-425](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:288)*
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
+- [[along_cone()]] - `calls` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
 - [[beyond()]] - `calls` [EXTRACTED]
+- [[foot_on()]] - `calls` [INFERRED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 - [[within()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

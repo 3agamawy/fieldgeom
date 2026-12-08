@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 7"
-location: "L120"
+community: "Community 168"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_168
 ---
 
 # .text()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::text` · in [[reader_impl.h]] · [src/step/reader_impl.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:120)
+`fg::step::Reader::text` · in [[reader_impl.h]] · [src/step/reader_impl.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:122)
 
 ```cpp
   std::string_view text(const Value* v) const;
@@ -29,4 +29,4 @@ tags:
 - [[Readersolid()]] - `calls` [EXTRACTED]
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_168

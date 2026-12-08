@@ -42,8 +42,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:346](vscode://file/C:/Users/3agamawy
 - [[Box3]] - `references` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_4]] - `references` [EXTRACTED]
-- [[add()]] - `calls` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[Curve_7]] - `references` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

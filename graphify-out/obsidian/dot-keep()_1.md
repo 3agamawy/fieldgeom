@@ -57,10 +57,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:364](vscode://file/C:/Users/3agamawy
 - [[dot-at()]] - `calls` [INFERRED]
 - [[dot-curves()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Curve_4]] - `references` [EXTRACTED]
+- [[Curve_7]] - `references` [EXTRACTED]
 - [[map_2]] - `references` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 - [[value_6]] - `calls` [INFERRED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

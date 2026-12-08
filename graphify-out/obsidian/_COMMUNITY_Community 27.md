@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 48
 ---
 
 # Community 27
 
-**Members:** 49 nodes
+**Members:** 48 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,13 +15,11 @@ Where its members come from:
 
 ## Members
 - [[dot-Lowering()]] - code - src/compile/compile.cpp
-- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
 - [[dot-emit()]] - code - src/compile/compile.cpp
 - [[dot-error()]] - code - src/compile/compile.cpp
 - [[dot-everything()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-face_set()]] - code - src/compile/compile.cpp
 - [[dot-instance_of()]] - code - src/compile/compile.cpp
-- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-lower()]] - code - src/compile/compile.cpp
 - [[dot-negate()]] - code - src/compile/compile.cpp
 - [[dot-primitive()]] - code - src/compile/compile.cpp
@@ -31,38 +29,39 @@ Where its members come from:
 - [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
 - [[dot-world_box()]] - code - src/compile/compile.cpp
 - [[Context_1]] - code - src/compile/compile.cpp
-- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Kind_19]] - code
 - [[Lowering]] - code - src/compile/compile.cpp
-- [[Node_10]] - code
-- [[Placement_2]] - code
+- [[Node_12]] - code
+- [[Placement_3]] - code
 - [[Resources_1]] - code - include/fieldgeom/compile/program.h
-- [[Shape_19]] - code
+- [[Shape_21]] - code
+- [[Size]] - code - src/compile/compile.cpp
 - [[Slot_1]] - code - src/compile/compile.cpp
-- [[at_12]] - code - src/compile/compile.cpp
-- [[box_13]] - code - src/compile/compile.cpp
-- [[c_3]] - code - include/fieldgeom/core/ivec.h
+- [[at_19]] - code - src/compile/compile.cpp
+- [[box_15]] - code - src/compile/compile.cpp
 - [[compile.cpp]] - code - src/compile/compile.cpp
-- [[describe()_1]] - code - src/compile/compile.cpp
+- [[describe()_2]] - code - src/compile/compile.cpp
 - [[finish_placement()]] - code - src/compile/compile.cpp
-- [[identity]] - code - src/compile/compile.cpp
+- [[identity_1]] - code - src/compile/compile.cpp
 - [[intersection()]] - code - src/compile/compile.cpp
 - [[is_primitive()_2]] - code - src/compile/compile.cpp
 - [[leaf_eval()]] - code - src/compile/compile.cpp
 - [[leaf_range()]] - code - src/compile/compile.cpp
-- [[m_3]] - code - include/fieldgeom/core/ivec.h
-- [[number()_5]] - code - src/compile/compile.cpp
-- [[path_8]] - code - src/compile/compile.cpp
+- [[name_23]] - code - src/compile/compile.cpp
+- [[number()_4]] - code - src/compile/compile.cpp
+- [[path_9]] - code - src/compile/compile.cpp
 - [[scale_3]] - code - src/compile/compile.cpp
-- [[shape_of()_1]] - code - src/compile/compile.cpp
-- [[string_48]] - code
-- [[then()]] - code - include/fieldgeom/core/ivec.h
-- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[shape_of()_2]] - code - src/compile/compile.cpp
+- [[sizes_of()]] - code - src/compile/compile.cpp
+- [[span_19]] - code
+- [[string_52]] - code
+- [[string_view_20]] - code
 - [[to_local]] - code - src/compile/compile.cpp
 - [[to_own()]] - code - src/compile/compile.cpp
 - [[to_world()_1]] - code - src/compile/compile.cpp
-- [[uint32_t_42]] - code
-- [[vector_53]] - code
-- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
+- [[uint32_t_46]] - code
+- [[vector_63]] - code
+- [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,34 +71,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 108]]
-- 8 edges to [[_COMMUNITY_Community 154]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 256]]
 - 7 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 284]]
+- 5 edges to [[_COMMUNITY_Community 38]]
 - 5 edges to [[_COMMUNITY_Community 91]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 305]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 108]]
 - 3 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 99]]
 - 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 187]]
 - 2 edges to [[_COMMUNITY_Community 234]]
-- 2 edges to [[_COMMUNITY_Community 216]]
 - 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 286]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 216]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[leaf_range()]] - degree 12, connects to 6 communities
 - [[compile.cpp]] - degree 23, connects to 5 communities
 - [[leaf_eval()]] - degree 13, connects to 5 communities
-- [[IAffine]] - degree 14, connects to 4 communities
+- [[leaf_range()]] - degree 12, connects to 5 communities
+- [[dot-lower()]] - degree 16, connects to 4 communities
 - [[dot-everything()]] - degree 7, connects to 4 communities

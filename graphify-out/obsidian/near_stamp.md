@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L47"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:47)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:48)
 
 ```cpp
   std::vector<std::uint32_t> near_stamp;

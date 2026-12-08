@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 5
 ---
 
 # Community 297
 
-**Members:** 8 nodes
+**Members:** 5 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_1]] - code - tests/report_test.cpp
-- [[Transform_2]] - code - include/fieldgeom/core/vec.h
-- [[max_1]] - code - tests/report_test.cpp
-- [[min_1]] - code - tests/report_test.cpp
-- [[placed_7]] - code - tests/report_test.cpp
-- [[uint32_t_44]] - code
-- [[uint64_t_22]] - code
-- [[walk()]] - code - tests/report_test.cpp
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_58]] - code
+- [[text_of()_2]] - code - apps/fg/model.cpp
+- [[vector_69]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[walk()]] - degree 8, connects to 3 communities
-- [[Box_1]] - degree 7, connects to 2 communities
-- [[Transform_2]] - degree 4, connects to 2 communities
+- [[load_model()]] - degree 11, connects to 8 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()_2]] - degree 3, connects to 1 community

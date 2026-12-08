@@ -34,7 +34,7 @@ tags:
 - [[torus_piece_solid()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

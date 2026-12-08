@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 163"
-location: "L203"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:203](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:203)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:231](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:231)
 
 ```cpp
 // The formulas of prim/kernels.h. The numbers are those of prim::Shape.
-FG_HD float distance(const Step& l, V q) {
+FG_HOT float distance(const Step& l, V q) {
   const float* k = l.k;
   switch (l.shape) {
     case 0:  // plane
@@ -46,12 +46,13 @@ FG_HD float distance(const Step& l, V q) {
       const float rise = 2.0F * k[2];
       const float a = rho - k[0];
       const float b = q.z + k[2];
-      const float t = min_of(max_of((a * run + b * rise) / (run * run + rise * rise), 0.0F), 1.0F);
+      const float t = along_cone(l, (a * run + b * rise) / (run * run + rise * rise));
       const float side = length(a - t * run, b - t * rise);
-      const float bottom = length(max_of(a, 0.0F), b);
-      const float top = length(max_of(rho - k[1], 0.0F), q.z - k[2]);
+      const float bottom = (l.open & 2U) != 0U ? kFar : length(max_of(a, 0.0F), b);
+      const float top = (l.open & 4U) != 0U ? kFar : length(max_of(rho - k[1], 0.0F), q.z - k[2]);
       const float d = min_of(side, min_of(bottom, top));
-      return max_of(abs_of(q.z) - k[2], a * rise - b * run) < 0.0F ? -d : d;
+      const float out = max_of(beyond(l, -q.z, k[2], 1U), beyond(l, q.z, k[2], 2U));
+      return max_of(out, a * rise - b * run) < 0.0F ? -d : d;
     }
     case kTorus:
       return length(length(q.x, q.y) - k[0], q.z) - k[1];
@@ -70,17 +71,20 @@ FG_HD float distance(const Step& l, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
+- [[along_cone()]] - `calls` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
 - [[beyond()]] - `calls` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[in_space()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

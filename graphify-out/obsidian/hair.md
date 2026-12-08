@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 283"
-location: "L440"
+location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:440](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:440)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:482](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:482)
 
 ```cpp
   V to;    // there

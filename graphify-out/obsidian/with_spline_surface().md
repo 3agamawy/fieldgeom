@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 128"
-location: "L572"
+location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:572](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:572)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:601](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:601)
 
 ```cpp
 // The surface of bracket_bspline.stp, written again with other data. `points` and `weights` are
@@ -46,6 +46,6 @@ std::string with_spline_surface(const std::string& points, const std::string& we
 - [[TEST()]] - `calls` [EXTRACTED]
 - [[read_file()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_128

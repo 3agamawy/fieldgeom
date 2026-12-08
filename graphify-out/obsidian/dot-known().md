@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/shape.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 18"
-location: "L238"
+community: "Community 151"
+location: "L1018"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_151
 ---
 
 # .known()
@@ -14,37 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape.cpp]] · [src/graph/shape.cpp:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/shape.cpp:238)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1018](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1018)
 
 ```cpp
-  // Refuses every member whose name is not in `names`.
-  void known(const JsonValue& object, const std::string& who,
-             std::initializer_list<std::string_view> names) {
-    for (const auto& m : object.members) {
-      bool found = false;
-      for (const std::string_view name : names) {
-        found = found || m.first == name;
-      }
-      if (!found) {
-        fail("shape.unknown_member", m.second.line,
-             who + " has a member \"" + m.first + "\", which this program does not know");
-      }
-    }
+  // Writes whether the thing is there at all, and says so.
+  bool known(bool there) {
+    flag(there);
+    return there;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-datum()]] - `calls` [EXTRACTED]
-- [[dot-fail()_1]] - `calls` [EXTRACTED]
-- [[dot-feature()]] - `calls` [EXTRACTED]
-- [[dot-node()]] - `calls` [EXTRACTED]
-- [[dot-param()]] - `calls` [EXTRACTED]
-- [[dot-read()_2]] - `calls` [EXTRACTED]
-- [[JsonValue]] - `references` [EXTRACTED]
-- [[Reader_1]] - `method` [EXTRACTED]
-- [[initializer_list]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[dot-curve()_1]] - `calls` [EXTRACTED]
+- [[dot-edge()_1]] - `calls` [EXTRACTED]
+- [[dot-flag()_2]] - `calls` [EXTRACTED]
+- [[dot-solid()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[dot-vertex()_1]] - `calls` [EXTRACTED]
+- [[Dump]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_151

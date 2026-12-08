@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 41"
-location: "L76"
+community: "Community 89"
+location: "L692"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_89
 ---
 
 # .put()
@@ -14,19 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:76)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:692](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:692)
 
 ```cpp
-  void put(std::int64_t v) { to_->push_back(v); }
+  template <class T>
+  const T* put(Array<T>& to, const std::vector<T>& from) const {
+    to.all() = from;
+    return to.data();
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-face()_4]] - `calls` [EXTRACTED]
-- [[dot-length()]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
-- [[Counter]] - `method` [EXTRACTED]
-- [[int64_t_6]] - `references` [EXTRACTED]
+- [[Array_1]] - `references` [EXTRACTED]
+- [[OnThreads]] - `method` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_89

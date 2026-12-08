@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Community 149"
-location: "L285"
+location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::src` · in [[reader.cpp]] · [src/step/reader.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:285)
+`fg::step::Reader::src` · in [[reader.cpp]] · [src/step/reader.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:294)
 
 ```cpp
 SourceRef Reader::src(Inst i) const {

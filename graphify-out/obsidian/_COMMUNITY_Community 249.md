@@ -18,7 +18,7 @@ Where its members come from:
 - [[dp]] - code - src/boundary/curves.cpp
 - [[dz]] - code - src/boundary/curves.cpp
 - [[p_6]] - code - src/boundary/curves.cpp
-- [[r_2]] - code - src/boundary/curves.cpp
+- [[r_1]] - code - src/boundary/curves.cpp
 - [[round_1]] - code - src/boundary/curves.cpp
 - [[z_14]] - code - src/boundary/curves.cpp
 

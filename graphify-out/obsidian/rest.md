@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 56"
-location: "L58"
+community: "Community 111"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_111
 ---
 
 # rest
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:58)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:208](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:208)
 
 ```cpp
-  float rest[3];          // what float32 leaves of `at`
+  float floor = kFar;       // none of the balls that need a closer look has less clearance
+  float rest = kFar;        // nor has any other ball that was not asked about
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
-- [[TEST()_21]] - `calls` [INFERRED]
+- [[Later]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_111

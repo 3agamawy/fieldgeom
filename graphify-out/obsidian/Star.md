@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 262"
-location: "L906"
+community: "Community 74"
+location: "L913"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_74
 ---
 
 # Star
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:906](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:906)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:913](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:913)
 
 ```cpp
 // ------------------------------------------------------------- faces with many edges
@@ -98,7 +98,7 @@ struct Star {
       line(i, n + i);  // edge number 2 n + i
     }
 ```
-*… 76 more lines: [tests/face_set_test.cpp:902-1057](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:902)*
+*… 76 more lines: [tests/face_set_test.cpp:909-1064](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:909)*
 <!-- context:end -->
 
 ## Connections
@@ -111,6 +111,6 @@ struct Star {
 - [[hole_1]] - `defines` [EXTRACTED]
 - [[kHalf]] - `defines` [EXTRACTED]
 - [[kSides]] - `defines` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_74

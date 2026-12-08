@@ -53,7 +53,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:34](vscode://file/C:/Users/3agamawy/
 - [[Field]] - `method` [EXTRACTED]
 - [[Sample_13]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[span_15]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[span_18]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

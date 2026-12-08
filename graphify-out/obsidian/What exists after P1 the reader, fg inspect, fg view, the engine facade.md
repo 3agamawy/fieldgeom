@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P1.md"
 type: "concept"
-community: "Community 47"
+community: "Community 144"
 location: "L6"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_47
+  - community/Community_144
 ---
 
 # What exists after P1: the reader, fg inspect, fg view, the engine facade
@@ -35,4 +35,4 @@ Open in VS Code: [docs/reports/P1.md:6](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[reportsP1]] - `references` [EXTRACTED]
 - [[view()]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_47
+#graphify/concept #graphify/INFERRED #community/Community_144

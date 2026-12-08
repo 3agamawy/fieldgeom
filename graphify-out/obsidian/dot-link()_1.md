@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L388"
+location: "L397"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:388](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:388)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:397](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:397)
 
 ```cpp
   void link(const Link& l) {
@@ -49,14 +49,12 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:388](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
 - [[dot-box()]] - `calls` [EXTRACTED]
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

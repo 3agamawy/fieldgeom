@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L243"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:243)
+in [[reader_impl.h]] · [src/step/reader_impl.h:253](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:253)
 
 ```cpp
   std::unordered_map<Inst, std::uint32_t> group_of_product_;

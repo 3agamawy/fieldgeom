@@ -31,7 +31,7 @@ struct SourceRef {
 - [[Curve_1]] - `references` [EXTRACTED]
 - [[Diagnosticsadd()]] - `references` [EXTRACTED]
 - [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
-- [[Edge]] - `references` [EXTRACTED]
+- [[Edge_1]] - `references` [EXTRACTED]
 - [[Every item keeps the id and type of its STEP entity (SourceRef)]] - `implements` [INFERRED]
 - [[Face]] - `references` [EXTRACTED]
 - [[Occurrence]] - `references` [EXTRACTED]
@@ -47,7 +47,7 @@ struct SourceRef {
 - [[ref()]] - `references` [EXTRACTED]
 - [[ref()_1]] - `references` [EXTRACTED]
 - [[source()]] - `references` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 - [[uint64_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

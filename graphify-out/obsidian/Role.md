@@ -20,7 +20,7 @@ tags:
 // What the reader does with a type.
 enum class Role : std::uint8_t {
   Known,        // read
-  Deferred,     // geometry that is read in P5. Today its faces are bound-only
+  Deferred,     // geometry that may be read later. Its faces are bound-only
   Unsupported,  // geometry that is not read
   Ignored,      // not geometry: presentation, annotation, administration, property values
   Unknown       // not in the table at all

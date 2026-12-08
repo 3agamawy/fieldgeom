@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/formula_evaluator.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 148"
-location: "L40"
+community: "Community 142"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_148
+  - community/Community_142
 ---
 
 # scene_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:40)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:65)
 
 ```cpp
   std::shared_ptr<const Scene> scene_;
@@ -22,6 +22,6 @@ in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:40](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[FormulaEvaluator]] - `defines` [EXTRACTED]
+- [[DesignBricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_148
+#graphify/code #graphify/EXTRACTED #community/Community_142

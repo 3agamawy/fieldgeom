@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L301"
+location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:301](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:301)
+in [[brep_support.h]] · [tests/brep_support.h:313](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:313)
 
 ```cpp
 // A point of a surface from its two parameters, and the normal there, by brep/model.h.
@@ -57,8 +57,8 @@ inline FacePoint surface_point(const brep::Surface& s, double u, double v) {
 ## Connections
 - [[FacePoint]] - `references` [EXTRACTED]
 - [[Surface_7]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_29]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 14
 ---
 
 # Community 93
 
-**Members:** 17 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,18 +19,15 @@ Where its members come from:
 - [[NearestFace]] - code - tests/brep_support.h
 - [[cover_2]] - code - tests/brep_support.h
 - [[distance_7]] - code - tests/brep_support.h
-- [[face_30]] - code - tests/brep_support.h
-- [[face_31]] - code - tests/brep_support.h
-- [[mt19937_64_10]] - code
+- [[face_35]] - code - tests/brep_support.h
+- [[face_36]] - code - tests/brep_support.h
 - [[nearest_face()]] - code - tests/brep_support.h
-- [[normal_5]] - code - tests/brep_support.h
+- [[normal_7]] - code - tests/brep_support.h
 - [[on_edge]] - code - tests/brep_support.h
-- [[other_2]] - code - tests/brep_support.h
-- [[point_11]] - code - tests/brep_support.h
-- [[points_15]] - code - tests/brep_support.h
-- [[solid_points()]] - code - tests/brep_support.h
-- [[uint32_t_65]] - code
-- [[vector_100]] - code
+- [[other_3]] - code - tests/brep_support.h
+- [[point_12]] - code - tests/brep_support.h
+- [[points_18]] - code - tests/brep_support.h
+- [[uint32_t_70]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 169]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 141]]
+- 4 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[solid_points()]] - degree 14, connects to 8 communities
-- [[FaceCloud]] - degree 11, connects to 5 communities
-- [[nearest_face()]] - degree 6, connects to 4 communities
+- [[FaceCloud]] - degree 11, connects to 6 communities
+- [[nearest_face()]] - degree 7, connects to 5 communities
 - [[FacePoint]] - degree 9, connects to 3 communities
 - [[NearestFace]] - degree 6, connects to 1 community
+- [[uint32_t_70]] - degree 3, connects to 1 community

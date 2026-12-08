@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L160"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:160)
+in [[formula.cpp]] · [src/compile/formula.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:153)
 
 ```cpp
   // Where the origin of s is in the frame of `in`, against (x, y, z).
@@ -33,6 +33,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:160](vscode://file/C:/Users/3agam
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

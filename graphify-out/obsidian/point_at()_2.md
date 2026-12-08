@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 6"
-location: "L687"
+community: "Community 190"
+location: "L610"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_190
 ---
 
 # point_at()
@@ -14,63 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:687](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:687)
+in [[patch.cpp]] · [src/brep/patch.cpp:610](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:610)
 
 ```cpp
-IVec3 point_at(const PieceCurve& c, std::uint32_t index, const Interval& t) {
-  const Piece& piece = c.pieces[index];
-  const int n = static_cast<int>(piece.degree);
-  const double t0 = std::clamp(t.lo(), 0.0, 1.0);
-  const double t1 = std::clamp(t.hi(), 0.0, 1.0);
-  IVec3 part[kTop + 1];
-  Interval weight[kTop + 1];
-  if (t0 == t1) {
-    // One place: de Casteljau's steps.
-    const Interval at(t0);
-    const Interval rest = Interval(1.0) - at;
-    std::copy(&c.xyz[piece.first], &c.xyz[piece.first] + n + 1, part);
-    std::copy(&c.w[piece.first], &c.w[piece.first] + n + 1, weight);
-    for (int r = 1; r <= n; ++r) {
-      for (int i = 0; i + r <= n; ++i) {
-        part[i] = rest * part[i] + at * part[i + 1];
-        if (piece.rational) {
-          weight[i] = rest * weight[i] + at * weight[i + 1];
-        }
-      }
-    }
-    return piece.rational ? divide(part[0], weight[0]) : part[0];
-  }
-  // A stretch: it lies inside the hull of its own control points.
-  restricted(&c.xyz[piece.first], n, t0, t1, part);
-  if (!piece.rational) {
-    return hull_of(part, n);
-  }
-  restricted(&c.w[piece.first], n, t0, t1, weight);
-  IVec3 out = divide(part[0], weight[0]);
-  for (int i = 1; i <= n; ++i) {
-    out = hull(out, divide(part[i], weight[i]));
-  }
-  return out;
+SurfacePoint point_at(const PatchSurface& s, double u, double v) {
+  double a = 0.0;
+  double b = 0.0;
+  const std::size_t i = patch::cell(s.ku, u, a);
+  const std::size_t j = patch::cell(s.kv, v, b);
+  const std::size_t at = (i * (s.kv.size() - 1) + j) * static_cast<std::size_t>(s.size());
+  const SurfacePoint q = patch::divided(patch::evaluate(&s.points[at], s.du, s.dv, a, b));
+  const double pu = 1.0 / (s.ku[i + 1] - s.ku[i]);
+  const double pv = 1.0 / (s.kv[j + 1] - s.kv[j]);
+  return {q.at, pu * q.u, pv * q.v, (pu * pu) * q.uu, (pu * pv) * q.uv, (pv * pv) * q.vv};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
-- [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[cross_edge()]] - `calls` [INFERRED]
-- [[cross_pieces()]] - `calls` [INFERRED]
-- [[crossings()_1]] - `calls` [EXTRACTED]
-- [[divide()]] - `calls` [EXTRACTED]
-- [[hull_of()]] - `calls` [EXTRACTED]
-- [[middle_of()]] - `calls` [INFERRED]
-- [[nearest_on()_2]] - `calls` [EXTRACTED]
-- [[restricted()]] - `calls` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[dot-size()_1]] - `calls` [INFERRED]
+- [[PatchFacemiddle()]] - `calls` [EXTRACTED]
+- [[PatchFacenormal_near()]] - `calls` [EXTRACTED]
+- [[PatchSurface]] - `references` [EXTRACTED]
+- [[SurfacePoint]] - `references` [EXTRACTED]
+- [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_190

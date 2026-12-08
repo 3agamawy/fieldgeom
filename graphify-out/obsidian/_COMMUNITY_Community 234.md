@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_12]] - code - include/fieldgeom/compile/program.h
+- [[Box_13]] - code - include/fieldgeom/compile/program.h
 - [[Capsule_2]] - code - include/fieldgeom/compile/program.h
 - [[Cone_2]] - code - include/fieldgeom/compile/program.h
 - [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
@@ -34,11 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 216]]
 - 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 216]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 277]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[LeafKind]] - degree 17, connects to 5 communities
+- [[LeafKind]] - degree 17, connects to 4 communities

@@ -58,7 +58,7 @@ Where its members come from:
 - [[unique_ptr]] - code
 - [[use_1]] - code - src/api/engine.cpp
 - [[use_2]] - code - src/api/engine.cpp
-- [[vector_6]] - code
+- [[vector_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,32 +68,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 88]]
+- 17 edges to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 88]]
 - 10 edges to [[_COMMUNITY_Community 266]]
-- 10 edges to [[_COMMUNITY_Community 54]]
-- 8 edges to [[_COMMUNITY_Community 180]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 159]]
-- 7 edges to [[_COMMUNITY_Community 83]]
+- 8 edges to [[_COMMUNITY_Community 83]]
+- 7 edges to [[_COMMUNITY_Community 180]]
 - 5 edges to [[_COMMUNITY_Community 221]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 190]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 173]]
+- 3 edges to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 - 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 304]]
+- 1 edge to [[_COMMUNITY_Community 150]]
 - 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 168]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 54, connects to 14 communities
-- [[EvalJobImpl]] - degree 18, connects to 6 communities
+- [[engine.cpp]] - degree 54, connects to 16 communities
+- [[EvalJobImpl]] - degree 18, connects to 5 communities
 - [[Engineevaluate()]] - degree 9, connects to 4 communities
 - [[unique_ptr]] - degree 17, connects to 3 communities
 - [[Chosen]] - degree 10, connects to 3 communities

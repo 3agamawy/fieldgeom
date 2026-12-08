@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 273"
-location: "L42"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:42)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:50)
 
 ```cpp
   kOffset  // by k[0], which can be k[1] off

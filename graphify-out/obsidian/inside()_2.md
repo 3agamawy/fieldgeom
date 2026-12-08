@@ -25,10 +25,10 @@ Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_2]] - `calls` [EXTRACTED]
+- [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[turned()_2]] - `calls` [EXTRACTED]
+- [[turned()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

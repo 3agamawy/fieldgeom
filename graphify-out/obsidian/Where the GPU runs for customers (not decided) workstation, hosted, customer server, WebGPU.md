@@ -14,12 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.1 Proposed stack and licences
-> Already decided for the engine: GoogleTest (BSD-3-Clause, tests only), nanobind (BSD-3-Clause),
-> pytest (MIT), NumPy (BSD-style licence text; GitHub does not classify the file because it also
-> lists bundled components).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.4 Where customer CAD files are stored and who can see them
+> For the other ways of running it, the answer depends on the option chosen in section 13.5, and the
+> table there states it for each. The design constraint is the same in all of them: storage sits
+> behind one interface (a local folder now, an object store later), every request carries who is
+> asking and for which customer, and those two facts are checked in one place.
+>
 
-Open in VS Code: [docs/ARCHITECTURE.md:1300](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1300)
+Open in VS Code: [docs/ARCHITECTURE.md:1410](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1410)
 <!-- context:end -->
 
 ## Connections

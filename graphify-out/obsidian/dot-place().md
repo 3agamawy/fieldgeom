@@ -21,7 +21,7 @@ tags:
              std::string& why) const;
 ```
 
-Defined at [src/api/simulator.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:71):
+Defined at [src/api/simulator.cpp:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:73):
 
 ```cpp
 bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
@@ -57,12 +57,10 @@ bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
 <!-- context:end -->
 
 ## Connections
-- [[dot-exact()_1]] - `calls` [INFERRED]
 - [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
 - [[dot-join()_2]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [INFERRED]
-- [[DesignFaces]] - `references` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Scene_14]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
@@ -70,8 +68,8 @@ bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
 - [[compose()]] - `calls` [INFERRED]
 - [[frame_of()_1]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

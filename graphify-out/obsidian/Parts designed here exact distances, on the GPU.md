@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/DESIGNS.md"
 type: "document"
-community: "Community 58"
+community: "Community 289"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_289
 ---
 
 # Parts designed here: exact distances, on the GPU
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[DESIGNS_1|docs/reports/DESIGNS.md]]
+> [!quote] `docs/reports/DESIGNS.md`
 > **Parts designed here: exact distances, on the GPU**
 >
 > 2026-12-07. First of the three items agreed after step 5 (`TASKS.md`), through a table of faces,
@@ -72,9 +72,9 @@ Open in VS Code: [docs/reports/DESIGNS.md:1](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[DESIGNS_1]] - `contains` [EXTRACTED]
+- [[DESIGNS]] - `contains` [EXTRACTED]
 - [[How a design is answered]] - `contains` [EXTRACTED]
-- [[Result_6]] - `contains` [EXTRACTED]
-- [[What it does not do_3]] - `contains` [EXTRACTED]
+- [[Result_4]] - `contains` [EXTRACTED]
+- [[What it does not do_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_58
+#graphify/document #graphify/EXTRACTED #community/Community_289

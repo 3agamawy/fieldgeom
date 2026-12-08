@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 108"
+community: "Community 60"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_60
 ---
 
 # product()
@@ -26,4 +26,4 @@ inline double product(double x, double y) { return (x == 0.0 || y == 0.0) ? 0.0 
 - [[interval.h]] - `contains` [EXTRACTED]
 - [[operator-()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_60

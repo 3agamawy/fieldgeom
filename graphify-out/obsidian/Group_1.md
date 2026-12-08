@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L83"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:83)
+in [[formula.cpp]] · [src/compile/formula.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:76)
 
 ```cpp
 struct Group {  // shapes that are joined, or cut away, by one operation
@@ -28,11 +28,11 @@ struct Group {  // shapes that are joined, or cut away, by one operation
 ## Connections
 - [[dot-Plates()]] - `references` [EXTRACTED]
 - [[Plates]] - `references` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[leaf_7]] - `defines` [EXTRACTED]
-- [[shape_17]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[leaf_10]] - `defines` [EXTRACTED]
+- [[shape_19]] - `defines` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 - [[used_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

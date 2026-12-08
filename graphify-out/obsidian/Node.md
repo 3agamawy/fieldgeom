@@ -35,7 +35,7 @@ struct Node {
 ## Connections
 - [[dot-nodes()]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_2]] - `references` [EXTRACTED]
+- [[Kind_3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
@@ -43,11 +43,11 @@ struct Node {
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[id_4]] - `defines` [EXTRACTED]
 - [[inputs]] - `defines` [EXTRACTED]
-- [[kind_8]] - `defines` [EXTRACTED]
-- [[name_12]] - `defines` [EXTRACTED]
+- [[kind_9]] - `defines` [EXTRACTED]
+- [[name_10]] - `defines` [EXTRACTED]
 - [[resources]] - `defines` [EXTRACTED]
 - [[string_10]] - `references` [EXTRACTED]
 - [[suppressed]] - `defines` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

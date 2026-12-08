@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 138
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Part_4]] - code
 - [[XV3]] - code - tests/reader_test.cpp
 - [[by_entity()]] - code - tests/reader_test.cpp
 - [[expect_geometry()]] - code - tests/reader_test.cpp
@@ -37,21 +38,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 102]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 112]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 237]]
-- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[expect_part()]] - degree 10, connects to 6 communities
+- [[expect_part()]] - degree 10, connects to 5 communities
 - [[XV3]] - degree 10, connects to 4 communities
 - [[expect_geometry()]] - degree 9, connects to 4 communities
 - [[expect_vec()]] - degree 8, connects to 3 communities
-- [[by_entity()]] - degree 7, connects to 2 communities
+- [[by_entity()]] - degree 7, connects to 3 communities

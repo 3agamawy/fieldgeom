@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 103"
-location: "L20"
+community: "Community 101"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_101
 ---
 
 # Kind
@@ -14,25 +14,52 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::mesh::Element::Kind` · in [[elements.h]] · [src/mesh/elements.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:20)
+`fg::graph::Kind` · in [[graph.h]] · [include/fieldgeom/graph/graph.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:64)
 
 ```cpp
-  enum class Kind : std::uint8_t {
-    Plane,    // v = the plane's four numbers, with its distance moved by the offset
-    BoxPart,  // a face of a box, or a rounded edge or corner of one that was grown
-    Segment,  // turned about z: the line from (v0, v1) to (v2, v3) with the normal (v4, v5)
-    Arc,      // turned about z: the circle about (v0, v1) with the radius v2
-    Blob      // an imported solid, whose faces are not listed here
-  };
+enum class Kind : std::uint8_t {
+  Plane,
+  Sphere,
+  Box,
+  Cylinder,
+  Capsule,
+  Cone,
+  Torus,
+  Profile2D,
+  Revolve,
+  FaceSet,
+  Transform,
+  Scale,
+  Union,
+  Intersection,
+  Difference,
+  Complement,
+  Offset,
+  Sweep,
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc_1]] - `case_of` [EXTRACTED]
-- [[Blob]] - `case_of` [EXTRACTED]
-- [[BoxPart]] - `case_of` [EXTRACTED]
-- [[Element]] - `defines` [EXTRACTED]
-- [[Plane_1]] - `case_of` [EXTRACTED]
-- [[Segment]] - `case_of` [EXTRACTED]
+- [[Box_2]] - `case_of` [EXTRACTED]
+- [[Capsule]] - `case_of` [EXTRACTED]
+- [[Complement]] - `case_of` [EXTRACTED]
+- [[Cone]] - `case_of` [EXTRACTED]
+- [[Cylinder]] - `case_of` [EXTRACTED]
+- [[Difference]] - `case_of` [EXTRACTED]
+- [[FaceSet_2]] - `case_of` [EXTRACTED]
+- [[Intersection]] - `case_of` [EXTRACTED]
+- [[Node]] - `references` [EXTRACTED]
+- [[Offset]] - `case_of` [EXTRACTED]
+- [[Plane]] - `case_of` [EXTRACTED]
+- [[Profile2D]] - `case_of` [EXTRACTED]
+- [[Revolve]] - `case_of` [EXTRACTED]
+- [[Scale]] - `case_of` [EXTRACTED]
+- [[Sphere]] - `case_of` [EXTRACTED]
+- [[Sweep_1]] - `case_of` [EXTRACTED]
+- [[Torus]] - `case_of` [EXTRACTED]
+- [[Transform]] - `case_of` [EXTRACTED]
+- [[Union]] - `case_of` [EXTRACTED]
+- [[graph.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_101

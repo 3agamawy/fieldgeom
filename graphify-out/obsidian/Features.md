@@ -43,13 +43,13 @@ struct Features {
 - [[datums]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[feature_text()]] - `references` [INFERRED]
-- [[list_5]] - `defines` [EXTRACTED]
+- [[list_3]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [INFERRED]
 - [[next_datum]] - `defines` [EXTRACTED]
 - [[next_feature]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [INFERRED]
 - [[uint64_t_37]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [INFERRED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_101]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

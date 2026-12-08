@@ -50,7 +50,7 @@ def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
 <!-- context:end -->
 
 ## Connections
-- [[dot-circle()]] - `calls` [INFERRED]
+- [[dot-circle()_1]] - `calls` [INFERRED]
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
 - [[dot-sphere()]] - `calls` [INFERRED]
@@ -58,7 +58,7 @@ def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A ball in three faces of one sphere below a level circle, between two, and…]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]

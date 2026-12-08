@@ -365,11 +365,11 @@ Opening comment:
 
 ## Connections
 - [[Formula_1]] - `contains` [EXTRACTED]
-- [[Part_1]] - `contains` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[Part_2]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()]] - `contains` [EXTRACTED]
-- [[any_place()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -381,12 +381,12 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[part_of()]] - `contains` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
-- [[placed()_1]] - `contains` [EXTRACTED]
+- [[placed()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 26"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_173
 ---
 
 # brick_engine.h
@@ -145,7 +145,7 @@ Opening comment:
 ## Connections
 - [[BrickEngine]] - `contains` [EXTRACTED]
 - [[BrickTimes]] - `contains` [EXTRACTED]
-- [[Formula_10]] - `imports` [EXTRACTED]
+- [[Formula_3]] - `imports` [EXTRACTED]
 - [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]
 - [[TakePoses]] - `contains` [EXTRACTED]
@@ -165,10 +165,10 @@ Opening comment:
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[span_29]] - `imports` [EXTRACTED]
+- [[span_30]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_173

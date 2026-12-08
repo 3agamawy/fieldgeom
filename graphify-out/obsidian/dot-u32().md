@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L916"
+community: "Community 151"
+location: "L964"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # .u32()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:916](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:916)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:964](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:964)
 
 ```cpp
   void u32(std::uint32_t v) {
@@ -26,11 +26,12 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:916](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_1]] - `calls` [EXTRACTED]
+- [[dot-curve()_1]] - `calls` [EXTRACTED]
 - [[dot-first()]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
+- [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

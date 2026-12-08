@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 125"
-location: "L192"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:192](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:192)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:206](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:206)
 
 ```cpp
 // A loop may start at any of its edges: the same cycle, compared up to rotation.
@@ -38,7 +38,7 @@ bool same_cycle(const fg::brep::Model& m, const fg::brep::Loop& loop, const XLoo
 <!-- context:end -->
 
 ## Connections
-- [[Loop]] - `references` [EXTRACTED]
+- [[Loop_2]] - `references` [EXTRACTED]
 - [[Model_4]] - `references` [EXTRACTED]
 - [[XLoop]] - `references` [EXTRACTED]
 - [[expect_part()]] - `calls` [EXTRACTED]

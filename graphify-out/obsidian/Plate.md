@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L94"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:94)
+in [[formula.cpp]] · [src/compile/formula.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:87)
 
 ```cpp
   struct Plate {
@@ -33,9 +33,9 @@ in [[formula.cpp]] · [src/compile/formula.cpp:94](vscode://file/C:/Users/3agama
 - [[dot-use()_3]] - `references` [EXTRACTED]
 - [[From]] - `references` [EXTRACTED]
 - [[Plates]] - `contains` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[faces_9]] - `defines` [EXTRACTED]
-- [[shape_18]] - `defines` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[shape_20]] - `defines` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

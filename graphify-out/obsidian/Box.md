@@ -65,11 +65,11 @@ struct Box {
 ## Connections
 - [[dot-Box()_1]] - `method` [EXTRACTED]
 - [[dot-with()]] - `method` [EXTRACTED]
-- [[a_5]] - `defines` [EXTRACTED]
-- [[b_4]] - `defines` [EXTRACTED]
-- [[curve_9]] - `defines` [EXTRACTED]
+- [[a_6]] - `defines` [EXTRACTED]
+- [[b_6]] - `defines` [EXTRACTED]
+- [[curve_14]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
 - [[text_2]] - `defines` [EXTRACTED]
 - [[uint64_t_30]] - `references` [EXTRACTED]
 

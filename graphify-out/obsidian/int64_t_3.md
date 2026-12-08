@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 155"
+community: "Community 20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_20
 ---
 
 # int64_t
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[fingerprint_code()]] - `references` [EXTRACTED]
-- [[steps()]] - `references` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_20

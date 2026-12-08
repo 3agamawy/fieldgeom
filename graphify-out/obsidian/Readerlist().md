@@ -2,7 +2,7 @@
 source_file: "src/step/reader.cpp"
 type: "code"
 community: "Community 149"
-location: "L215"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::list` · in [[reader.cpp]] · [src/step/reader.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:215)
+`fg::step::Reader::list` · in [[reader.cpp]] · [src/step/reader.cpp:224](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:224)
 
 ```cpp
 std::span<const Value> Reader::list(const Value* v) const {

@@ -30,7 +30,7 @@ void merge(Extent& into, const Extent& other) {
 
 ## Connections
 - [[Extent]] - `references` [EXTRACTED]
-- [[grow()]] - `calls` [EXTRACTED]
+- [[grow()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L567"
+location: "L571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:567](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:567)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:571)
 
 ```cpp
 struct Builder {
@@ -98,25 +98,26 @@ struct Builder {
     }
     return why;
 ```
-*… 244 more lines: [src/brep/face_set_build.cpp:567-890](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:567)*
+*… 288 more lines: [src/brep/face_set_build.cpp:571-938](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:571)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-bound_only()]] - `method` [EXTRACTED]
 - [[dot-corners()_1]] - `method` [EXTRACTED]
 - [[dot-edge()_4]] - `method` [EXTRACTED]
+- [[dot-freeform()]] - `method` [EXTRACTED]
 - [[dot-hierarchies()]] - `method` [EXTRACTED]
 - [[dot-read_loops()]] - `method` [EXTRACTED]
 - [[dot-run()_4]] - `method` [EXTRACTED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

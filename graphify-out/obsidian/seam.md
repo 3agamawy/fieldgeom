@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 122"
-location: "L60"
+community: "Community 12"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_12
 ---
 
 # seam
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:60)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:62)
 
 ```cpp
   bool seam = false;  // used twice by one face: it lies inside that face and bounds nothing
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:60](vscode://file/C:/Users/3
 ## Connections
 - [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L337"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:337](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:337)
+in [[brep_support.h]] · [tests/brep_support.h:349](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:349)
 
 ```cpp
 // Samples every face of one solid on an n by n grid of its surface's parameters, keeping the
@@ -98,14 +98,14 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
           }
           if (keep) {
 ```
-*… 10 more lines: [tests/brep_support.h:335-424](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:335)*
+*… 10 more lines: [tests/brep_support.h:347-436](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:347)*
 <!-- context:end -->
 
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
 - [[Model_5]] - `references` [EXTRACTED]
+- [[TEST()_30]] - `calls` [INFERRED]
 - [[TEST()_29]] - `calls` [INFERRED]
-- [[TEST()_28]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[load()_1]] - `calls` [INFERRED]
@@ -114,7 +114,7 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
 - [[make_case()]] - `calls` [INFERRED]
 - [[on_twin_surface()]] - `calls` [EXTRACTED]
 - [[surface_point()]] - `calls` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[uint32_t_70]] - `references` [EXTRACTED]
 - [[winding()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_169

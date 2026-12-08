@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 273"
-location: "L36"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Op` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:36)
+`fg::prim::formula::Op` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:44)
 
 ```cpp
 enum Op : std::uint16_t {

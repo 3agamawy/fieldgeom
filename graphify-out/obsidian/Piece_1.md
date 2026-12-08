@@ -28,10 +28,10 @@ struct Piece {
 - [[dot-in_piece()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
-- [[Side]] - `references` [EXTRACTED]
+- [[Side_1]] - `references` [EXTRACTED]
 - [[any]] - `defines` [EXTRACTED]
-- [[box_10]] - `defines` [EXTRACTED]
+- [[box_11]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

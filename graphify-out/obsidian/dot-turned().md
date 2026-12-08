@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L143"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:143)
+in [[formula.cpp]] · [src/compile/formula.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:136)
 
 ```cpp
   // The box's frame with axis `up` as z. axis[i]: which axis of the box is axis i of the plate.
@@ -36,6 +36,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:143](vscode://file/C:/Users/3agam
 - [[dot-deepen()]] - `calls` [EXTRACTED]
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

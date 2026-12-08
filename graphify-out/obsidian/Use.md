@@ -29,13 +29,13 @@ struct Use {
 
 ## Connections
 - [[dot-use_of()]] - `references` [EXTRACTED]
-- [[Edge_1]] - `references` [EXTRACTED]
+- [[Edge_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[carrier_3]] - `defines` [EXTRACTED]
 - [[forward_1]] - `defines` [EXTRACTED]
 - [[out_4]] - `defines` [EXTRACTED]
 - [[probe_2]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

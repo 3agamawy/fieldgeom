@@ -37,7 +37,7 @@ struct CurveT {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_5]] - `references` [EXTRACTED]
+- [[dot-add()_6]] - `references` [EXTRACTED]
 - [[dot-beats()]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
@@ -48,7 +48,7 @@ struct CurveT {
 - [[fat]] - `defines` [EXTRACTED]
 - [[flags]] - `defines` [EXTRACTED]
 - [[hi]] - `defines` [EXTRACTED]
-- [[kind_4]] - `defines` [EXTRACTED]
+- [[kind_5]] - `defines` [EXTRACTED]
 - [[len]] - `defines` [EXTRACTED]
 - [[lo]] - `defines` [EXTRACTED]
 - [[n0]] - `defines` [EXTRACTED]
@@ -58,7 +58,7 @@ struct CurveT {
 - [[off]] - `defines` [EXTRACTED]
 - [[radius]] - `defines` [EXTRACTED]
 - [[span()]] - `references` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 - [[v0]] - `defines` [EXTRACTED]
 - [[v1]] - `defines` [EXTRACTED]
 - [[z]] - `defines` [EXTRACTED]

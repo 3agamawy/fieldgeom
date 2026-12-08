@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_40
 ---
 
 # brep/fingerprint.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp) · 373 lines
+File [src/brep/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp) · 376 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
@@ -29,7 +30,7 @@ Opening comment:
 // The own frame of a part and its code. The text of the equation is in fingerprint_text.cpp.
 ```
 
-> [!abstract]- Full source (373 lines)
+> [!abstract]- Full source (376 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -383,7 +384,10 @@ Opening comment:
 >   Fingerprint out;
 >   const Model alone = in_frame(model, solid, Frame3{});
 >   std::size_t dark = 0;
->   for (const Face& f : alone.faces) dark += is_exact(alone, f) ? 0 : 1;
+>   for (const Face& f : alone.faces) {
+>     const bool told = is_exact(alone, f) && is_exact(alone.surfaces[f.surface].kind);
+>     dark += told ? 0 : 1;
+>   }
 >   if (dark != 0) {
 >     out.missing = std::to_string(dark) + " of " + std::to_string(alone.faces.size()) +
 >                   " faces have no equation yet";
@@ -408,11 +412,11 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_11]] - `imports` [EXTRACTED]
 - [[Counter]] - `contains` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[code_of()_1]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `contains` [EXTRACTED]
@@ -424,6 +428,6 @@ Opening comment:
 - [[seams_of()]] - `contains` [EXTRACTED]
 - [[seen_from()]] - `contains` [EXTRACTED]
 - [[upper_half()]] - `contains` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_40

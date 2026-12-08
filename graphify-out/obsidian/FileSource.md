@@ -44,13 +44,13 @@ class FileSource final : public ByteSource {
 - [[dot-ok()_2]] - `method` [EXTRACTED]
 - [[dot-operator=()_5]] - `method` [EXTRACTED]
 - [[dot-read_at()_1]] - `method` [EXTRACTED]
-- [[dot-size()_2]] - `method` [EXTRACTED]
+- [[dot-size()_3]] - `method` [EXTRACTED]
 - [[ByteSource]] - `inherits` [EXTRACTED]
 - [[FileSourceread_at()]] - `method` [EXTRACTED]
-- [[TEST()_27]] - `references` [EXTRACTED]
+- [[TEST()_28]] - `references` [EXTRACTED]
 - [[file_]] - `defines` [EXTRACTED]
 - [[source.h]] - `contains` [EXTRACTED]
-- [[string_98]] - `references` [EXTRACTED]
-- [[uint64_t_42]] - `references` [EXTRACTED]
+- [[string_100]] - `references` [EXTRACTED]
+- [[uint64_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

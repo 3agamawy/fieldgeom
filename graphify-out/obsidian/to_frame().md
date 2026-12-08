@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 12"
-location: "L24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:24)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:26)
 
 ```cpp
 // A point in the frame's own coordinates, and back. The frame is taken to be orthonormal, which
@@ -29,7 +29,7 @@ inline IVec3 to_frame(const Frame3& f, const IVec3& p) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[in_ruled()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]

@@ -48,7 +48,7 @@ bool outline(const Carrier& c, const Frame3& axis, Outline& out) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Outline]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]

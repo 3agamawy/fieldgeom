@@ -33,7 +33,7 @@ enum class LeafKind : std::uint8_t {
 <!-- context:end -->
 
 ## Connections
-- [[Box_12]] - `case_of` [EXTRACTED]
+- [[Box_13]] - `case_of` [EXTRACTED]
 - [[Capsule_2]] - `case_of` [EXTRACTED]
 - [[Cone_2]] - `case_of` [EXTRACTED]
 - [[Cylinder_2]] - `case_of` [EXTRACTED]
@@ -48,7 +48,7 @@ enum class LeafKind : std::uint8_t {
 - [[is_primitive()_2]] - `references` [EXTRACTED]
 - [[is_primitive()_1]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[shape_of()_1]] - `references` [EXTRACTED]
 - [[shape_of()_2]] - `references` [EXTRACTED]
+- [[shape_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

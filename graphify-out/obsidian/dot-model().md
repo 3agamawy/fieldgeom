@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 74"
-location: "L925"
+location: "L932"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:925](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:925)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:932](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:932)
 
 ```cpp
   fg::brep::Model model() const {
@@ -98,11 +98,11 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:925](vscode://file/C:/Users
         c.frame = frame({h.x, h.y, z}, {1.0, 0.0, 0.0}, {0.0, 0.0, 1.0});
         c.params[0] = r;
 ```
-*… 27 more lines: [tests/face_set_test.cpp:925-1031](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:925)*
+*… 27 more lines: [tests/face_set_test.cpp:932-1038](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:932)*
 <!-- context:end -->
 
 ## Connections
-- [[Model_22]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[Star]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L68"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:68)
+`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:74)
 
 ```cpp
 class FaceSet {
@@ -25,6 +25,9 @@ class FaceSet {
   //   face_set.unbounded (error): a face has no box either
   //   face_set.open (error): the solid is not closed, so it has no inside
   //   face_set.inside_out (warning): the solid is read the other way round
+  //   face_set.crossing (error): the surface passes through itself, so it has no clear inside.
+  //     Only looked for in solids with freeform faces, at a fixed number of places: when nothing
+  //     is found, nothing is proven
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
                                               double tolerance, Diagnostics& diagnostics);
@@ -41,7 +44,7 @@ class FaceSet {
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
   Tri in_trim(std::uint32_t face, const Vec3& q) const;
   // Is p inside the solid, by counting crossings along rays alone? This does not use any face
-  // normal. Maybe: no ray gave an answer.
+  // normal. Maybe: no ray gave an answer. A ray that may meet a freeform face gives none.
   Tri inside_by_rays(const Vec3& p) const;
 
   struct Data;
@@ -60,7 +63,7 @@ class FaceSet {
 - [[dot-data()_1]] - `method` [EXTRACTED]
 - [[dot-eval()_2]] - `method` [EXTRACTED]
 - [[dot-face_set()]] - `references` [INFERRED]
-- [[dot-finish()_1]] - `references` [INFERRED]
+- [[dot-finish()_2]] - `references` [INFERRED]
 - [[dot-hold_against_the_formula()]] - `references` [INFERRED]
 - [[dot-in_trim()]] - `method` [EXTRACTED]
 - [[dot-info()]] - `method` [EXTRACTED]
@@ -68,7 +71,7 @@ class FaceSet {
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `references` [INFERRED]
 - [[dot-unevaluated()]] - `method` [EXTRACTED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
 - [[FaceSetin_trim()]] - `method` [EXTRACTED]
@@ -80,7 +83,7 @@ class FaceSet {
 - [[face_set.h]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
-- [[points_around()]] - `references` [INFERRED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[points_around()_1]] - `references` [INFERRED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

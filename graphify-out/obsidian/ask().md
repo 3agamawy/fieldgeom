@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L224"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:224](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:224)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:254](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:254)
 
 ```cpp
-  // Everything that can be said about ball i.
-  FG_HD_MEMBER void ask(std::uint32_t i) const {
+  // Everything that can be said about ball i. Where that needs a closer look than kQuick, the least
+  // clearance that it can have, or else kFar.
+  template <prim::formula::Look kLook>
+  FG_HD_MEMBER float ask(std::uint32_t i) const {
     namespace f = prim::formula;
     const f::Point p = centre(i);
-    const f::Answer a = f::evaluate(design, p);
+    const f::Answer a = f::evaluate<kLook>(design, p);
     const float radius = body[i].radius;
     const bool exact = a.state == f::kExact;
     if (a.hi < kFar) {
@@ -38,16 +40,24 @@ in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:224](vscode://file
         o.known.solid = number;
       }
     }
+    const float least = a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar;
+    if constexpr (kLook == f::kQuick) {
+      if (!exact) {
+        return least;
+      }
+    }
     float& into = exact ? o.known.at_least : o.vague;
-    into = smaller(into, a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar);
+    into = smaller(into, least);
+    return kFar;
   }
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-size()_1]] - `calls` [INFERRED]
 - [[FG_HD_MEMBER]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

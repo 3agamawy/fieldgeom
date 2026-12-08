@@ -17,6 +17,7 @@ File [apps/fg/view_page.html](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
 - 2026-12-07 · `0663b9c53` · fg view: the fingerprint of every solid, with its equation
 - 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `165530e1a` · fg view: the file's header line reads "File exported by"
-- 2026-12-03 · `903588cb8` · fg view: keep words whole in the report panel
-- and 1 earlier
+- and 2 earlier
 
 > [!abstract]- Full source (1,611 lines)
 > ```html
@@ -1300,7 +1300,7 @@ Recent commits:
 >     ['Vertices', s.vertices], ['Placed parts', model.instances.length]]);
 >   if (s.faces_not_exact > 0) {
 >     side.appendChild(el('p', plural(s.faces_not_exact, 'face is', 'faces are') +
->         ' not evaluated exactly yet: a surface or an edge curve that is read later.', 'warn'));
+>         ' not evaluated exactly: the surface, an edge curve or the outline could not be used.', 'warn'));
 >   }
 >
 >   section(side, 'Units');
@@ -1366,7 +1366,7 @@ Recent commits:
 >     table(side, ['Entity type', 'Count', 'Treatment', 'Reported'],
 >           left.map((c) => [c.type.split('+').join(' + '), c.count,
 >                            c.treatment + (c.kind && c.treatment !== 'read' ? ': ' + c.kind : ''), c.reported]), [1, 3], [0]);
->     side.appendChild(el('p', '"deferred": recognized, read in a later step (freeform geometry). "unsupported": recognized,' +
+>     side.appendChild(el('p', '"deferred": B-spline geometry of a form that is not read. "unsupported": recognized,' +
 >         ' not read. "unknown": a type this reader does not know.', 'dim'));
 >   }
 >

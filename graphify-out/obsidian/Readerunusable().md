@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 261"
-location: "L348"
+community: "Community 7"
+location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_7
 ---
 
 # Reader::unusable()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::unusable` · in [[reader.cpp]] · [src/step/reader.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:348)
+`fg::step::Reader::unusable` · in [[reader.cpp]] · [src/step/reader.cpp:357](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:357)
 
 ```cpp
 void Reader::unusable(Inst i, Attr a, Inst because, std::string_view effect) {
@@ -36,6 +36,6 @@ void Reader::unusable(Inst i, Attr a, Inst because, std::string_view effect) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_17]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_7

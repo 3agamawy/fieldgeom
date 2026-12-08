@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 284"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_173
 ---
 
 # surface.cpp
@@ -863,7 +863,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_11]] - `imports` [EXTRACTED]
 - [[Builder_1]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
@@ -875,14 +875,14 @@ Opening comment:
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[extract()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_7]] - `imports` [EXTRACTED]
-- [[meet()]] - `contains` [EXTRACTED]
-- [[span_29]] - `imports` [EXTRACTED]
+- [[map_9]] - `imports` [EXTRACTED]
+- [[meet()_1]] - `contains` [EXTRACTED]
+- [[span_30]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[tuple_1]] - `imports` [EXTRACTED]
 - [[unit()_6]] - `contains` [EXTRACTED]
-- [[unordered_map_5]] - `imports` [EXTRACTED]
+- [[unordered_map_6]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_173

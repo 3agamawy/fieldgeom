@@ -23,7 +23,7 @@ Where its members come from:
 - [[cq_join()]] - code - tools/race.py
 - [[cq_make()]] - code - tools/race.py
 - [[document()]] - code - tools/race.py
-- [[draw()_1]] - code - tools/race.py
+- [[draw()_2]] - code - tools/race.py
 - [[glob]] - concept
 - [[multiprocessing]] - concept
 - [[occt_ask()]] - code - tools/race.py
@@ -62,13 +62,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 291]]
+- 8 edges to [[_COMMUNITY_Community 291]]
+- 2 edges to [[_COMMUNITY_Community 81]]
 - 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 171]]
 - 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[race.py]] - degree 42, connects to 3 communities
+- [[race.py]] - degree 42, connects to 4 communities
 - [[Json]] - degree 7, connects to 3 communities
 - [[prep()]] - degree 13, connects to 2 communities
 - [[run()_6]] - degree 15, connects to 1 community

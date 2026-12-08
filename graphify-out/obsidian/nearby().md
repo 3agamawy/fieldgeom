@@ -85,18 +85,18 @@ FG_HD Near nearby(std::uint32_t head, const float* v, V3 p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[cross()_2]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [EXTRACTED]
+- [[evaluate()_4]] - `calls` [EXTRACTED]
 - [[loosened()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
 - [[past()]] - `calls` [EXTRACTED]
 - [[radial()_1]] - `calls` [EXTRACTED]
 - [[root()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 - [[unit_of()]] - `calls` [EXTRACTED]
 - [[v3()]] - `calls` [EXTRACTED]
 - [[vote()]] - `calls` [EXTRACTED]

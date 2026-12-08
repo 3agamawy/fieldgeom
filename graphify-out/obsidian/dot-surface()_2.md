@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L158"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::surface` · in [[reader_impl.h]] · [src/step/reader_impl.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:158)
+`fg::step::Reader::surface` · in [[reader_impl.h]] · [src/step/reader_impl.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:162)
 
 ```cpp
-  std::uint32_t curve(Inst edge);    // the curve of an edge: always an index into model.curves
   std::uint32_t surface(Inst face);  // the surface of a face: always an index into model.surfaces
 ```
 <!-- context:end -->

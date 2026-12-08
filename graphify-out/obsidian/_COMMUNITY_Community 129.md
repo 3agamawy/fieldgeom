@@ -34,7 +34,7 @@ Where its members come from:
 - [[lay_out()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[nodes_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[open_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[open_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[places]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_2]] - code - include/fieldgeom/brep/brick_tree.h
@@ -57,7 +57,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 282]]

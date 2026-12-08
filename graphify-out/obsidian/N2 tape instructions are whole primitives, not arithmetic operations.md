@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 293"
 location: "L95"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # N2: tape instructions are whole primitives, not arithmetic operations
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:109](vscode://file/C:/Users/3agamawy/fieldge
 - [[Leaf-level instructions the tape is made of whole leaves, not arithmetic]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

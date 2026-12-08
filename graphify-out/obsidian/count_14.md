@@ -1,0 +1,27 @@
+---
+source_file: "src/gpu/brick_engine.cu"
+type: "code"
+community: "Community 82"
+location: "L302"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_82
+---
+
+# count
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:302](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:302)
+
+```text
+  unsigned* count;
+```
+<!-- context:end -->
+
+## Connections
+- [[Looks]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_82

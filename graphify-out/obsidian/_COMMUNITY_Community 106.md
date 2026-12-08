@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-put()_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dot-put()_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-put_word()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[dot-set()]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dot-set()_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[CurveT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[PartsT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[Sink]] - code - include/fieldgeom/brep/brick_parts.h
@@ -31,7 +31,7 @@ Where its members come from:
 - [[fat]] - code - include/fieldgeom/brep/brick_parts.h
 - [[flags]] - code - include/fieldgeom/brep/brick_parts.h
 - [[hi]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_5]] - code - include/fieldgeom/brep/brick_parts.h
 - [[len]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lo]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
@@ -43,7 +43,7 @@ Where its members come from:
 - [[radius]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
-- [[uint32_t_2]] - code
+- [[uint32_t_1]] - code
 - [[uses]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v1]] - code - include/fieldgeom/brep/brick_parts.h
@@ -71,5 +71,5 @@ SORT file.name ASC
 - [[PartsT]] - degree 15, connects to 7 communities
 - [[CurveT]] - degree 25, connects to 4 communities
 - [[UseT]] - degree 13, connects to 3 communities
-- [[uint32_t_2]] - degree 9, connects to 2 communities
+- [[uint32_t_1]] - degree 9, connects to 2 communities
 - [[Sink]] - degree 7, connects to 1 community

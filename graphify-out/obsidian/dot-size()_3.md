@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
 community: "Damage Records"
-location: "L33"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::MemorySource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:33)
+`fg::io::FileSource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:51)
 
 ```cpp
-  std::uint64_t size() const override { return bytes_.size(); }
+  std::uint64_t size() const override { return size_; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_2]] - `calls` [EXTRACTED]
-- [[MemorySource]] - `method` [EXTRACTED]
-- [[uint64_t_42]] - `references` [EXTRACTED]
+- [[dot-size()_4]] - `calls` [EXTRACTED]
+- [[FileSource]] - `method` [EXTRACTED]
+- [[uint64_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Damage_Records

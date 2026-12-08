@@ -26,11 +26,11 @@ struct Resolved {
 
 ## Connections
 - [[FaceOrigin]] - `references` [EXTRACTED]
-- [[Found_1]] - `references` [EXTRACTED]
+- [[Found_2]] - `references` [EXTRACTED]
 - [[faces_16]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[how]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_101]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

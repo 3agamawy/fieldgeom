@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 218"
-location: "L444"
+community: "Community 17"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_17
 ---
 
 # near_of()
@@ -14,31 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:444](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:444)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:76)
 
 ```cpp
-FG_HD Near near_of(const Step& l, const Point& p) {
-  const V q = into(l, p);
-  const Foot f = foot(l, q);
-  const float e = off_at(l, q);
-  const float clear = 2.0F * off_at(l, f.at) + 0.5F * e;
-  return {out_of(l, {f.at.x - q.x, f.at.y - q.y, f.at.z - q.z}), out_of(l, times(clear, f.out)), e,
-          f.face};
+const Nearest& near_of(const FaceSet::Data& d, Scratch& s, std::uint32_t edge, const Vec3& p) {
+  if (s.near_stamp[edge] != s.stamp) {
+    s.near[edge] = nearest_on(d, d.edges[edge], p);
+    s.near_stamp[edge] = s.stamp;
+  }
+  return s.near[edge];
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
-- [[Point]] - `references` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
-- [[finish()]] - `calls` [EXTRACTED]
-- [[foot()_2]] - `calls` [EXTRACTED]
-- [[into()]] - `calls` [EXTRACTED]
-- [[off_at()]] - `calls` [EXTRACTED]
-- [[out_of()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
-- [[times()_1]] - `calls` [EXTRACTED]
+- [[FaceSeteval()]] - `calls` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
+- [[face_set.cpp]] - `contains` [EXTRACTED]
+- [[finish_hit()]] - `calls` [EXTRACTED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
+- [[try_edges()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_17

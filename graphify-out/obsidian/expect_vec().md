@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 138"
-location: "L146"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:146)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:160)
 
 ```cpp
 void expect_vec(const fg::Vec3& got, const XV3& want, const std::string& what) {
@@ -34,7 +34,7 @@ void expect_vec(const fg::Vec3& got, const XV3& want, const std::string& what) {
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[scale_of()]] - `calls` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

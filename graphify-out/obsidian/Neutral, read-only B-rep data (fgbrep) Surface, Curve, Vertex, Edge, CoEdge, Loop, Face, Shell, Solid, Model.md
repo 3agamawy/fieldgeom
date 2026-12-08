@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 144"
+community: "Community 43"
 location: "L245"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_43
 ---
 
 # Neutral, read-only B-rep data (fg::brep): Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model
@@ -21,10 +21,10 @@ tags:
 > struct SourceRef { std::uint64_t entity_id; std::string_view entity_type; };   // "#1234", "ADVANCED_FACE"
 >
 > enum class SurfaceKind : std::uint8_t { Plane, Cylinder, Cone, Sphere, Torus,      // exact in P2
->                                         BSpline, Revolution, Extrusion,            // P5
+>                                         BSpline, Revolution, Extrusion,            // 4.10
 >                                         Unsupported };
 > enum class CurveKind : std::uint8_t { Line, Circle, Ellipse,                       // exact in P2
->                                       BSpline,                                     // P5
+>                                       BSpline,                                     // part 2d
 >                                       Unsupported };
 >
 > struct Surface { SurfaceKind kind; Frame3 frame; std::array<double, 4> params; SourceRef source; };
@@ -58,4 +58,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:246](vscode://file/C:/Users/3agamawy/fiel
 - [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - `references` [EXTRACTED]
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_43

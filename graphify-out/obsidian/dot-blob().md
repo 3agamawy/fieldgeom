@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[Elements]] - `method` [EXTRACTED]
-- [[uint32_t_1]] - `references` [EXTRACTED]
+- [[uint32_t]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_103

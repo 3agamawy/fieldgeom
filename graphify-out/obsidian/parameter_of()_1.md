@@ -86,7 +86,7 @@ double parameter_of(const BSplineCurve& c, Vec3 p) noexcept {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[high()_1]] - `calls` [EXTRACTED]
 - [[low()_1]] - `calls` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
+- [[point_at()_4]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 

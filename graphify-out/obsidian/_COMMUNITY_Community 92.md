@@ -22,8 +22,8 @@ Where its members come from:
 - [[NumbersAreShortAndReadBackExactly]] - code
 - [[Report_1]] - code
 - [[StringsAreEscaped]] - code
-- [[TEST()_30]] - code - tests/report_test.cpp
-- [[TEST_P()_1]] - code - tests/report_test.cpp
+- [[TEST()_31]] - code - tests/report_test.cpp
+- [[TEST_P()_2]] - code - tests/report_test.cpp
 - [[TextThatIsNotUtf8IsReplaced]] - code
 - [[TheLayoutIsFixed]] - code
 - [[TheTextFormSaysTheSame]] - code
@@ -32,9 +32,9 @@ Where its members come from:
 - [[path_10]] - code
 - [[read_file()_5]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
-- [[string_95]] - code
+- [[string_97]] - code
 - [[update_wanted()_1]] - code - tests/report_test.cpp
-- [[vector_99]] - code
+- [[vector_107]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,16 +44,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 297]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 245]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[TEST()_30]] - degree 16, connects to 3 communities
-- [[TEST_P()_1]] - degree 7, connects to 3 communities
+- [[TEST()_31]] - degree 16, connects to 3 communities
+- [[TEST_P()_2]] - degree 7, connects to 3 communities
 - [[read_model()]] - degree 6, connects to 2 communities
 - [[read_file()_5]] - degree 5, connects to 1 community
 - [[model_names()]] - degree 4, connects to 1 community

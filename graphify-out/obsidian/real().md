@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Community 232"
 location: "L923"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_232
 ---
 
 # real()
@@ -33,7 +33,7 @@ def real(x):
 ## Connections
 - [[dot-context()]] - `calls` [EXTRACTED]
 - [[dot-direction()_1]] - `calls` [EXTRACTED]
-- [[dot-point()_1]] - `calls` [EXTRACTED]
+- [[dot-point()_2]] - `calls` [EXTRACTED]
 - [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - `rationale_for` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 - [[extrusion()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ def real(x):
 - [[rational_curve()]] - `calls` [EXTRACTED]
 - [[write_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_232

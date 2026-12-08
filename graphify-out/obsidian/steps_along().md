@@ -5,7 +5,7 @@ community: "Community 117"
 location: "L166"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_117
 ---
 
@@ -30,12 +30,14 @@ int steps_along(const Model& m, const Edge& e) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `references` [EXTRACTED]
-- [[Model_19]] - `references` [EXTRACTED]
+- [[dot-freeform()]] - `calls` [INFERRED]
+- [[Edge_1]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
+- [[boundary_points()]] - `calls` [INFERRED]
 - [[check()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/INFERRED #community/Community_117

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L440"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:440](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:440)
+`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:518](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:518)
 
 ```text
   bool evaluate(std::uint32_t design, std::span<const Vec3> points,
@@ -36,7 +36,8 @@ tags:
                             cudaMemcpyHostToDevice));
       const Clock::time_point kernel = Clock::now();
       if (run_.ok()) {
-        ask_design<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
+        const auto ask = rims_ ? ask_design<prim::formula::kAll> : ask_design<prim::formula::kEdges>;
+        ask<<<static_cast<unsigned>((count + 255) / 256), 256>>>(
             designs_.data(), design, reinterpret_cast<const double*>(points_.data()),
             said_design_.data(), static_cast<unsigned>(count));
         run_.check(cudaGetLastError());
@@ -62,14 +63,13 @@ tags:
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
 - [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
-- [[Answer_2]] - `references` [EXTRACTED]
+- [[Answer_4]] - `references` [EXTRACTED]
 - [[BrickTimes]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[ask_design()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

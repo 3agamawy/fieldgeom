@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 200"
+community: "Community 87"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_200
+  - community/Community_87
 ---
 
 # The tests are told where samples/ and the test data live
@@ -17,6 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:36)
 
 ```cmake
+  spline_test.cpp
   api_test.cpp
   determinism_test.cpp
   report_test.cpp
@@ -41,7 +42,6 @@ fg_set_compiler_flags(fg_tests)
 if(TARGET fg_bench_harness)
   target_sources(fg_tests PRIVATE bench_harness_test.cpp)
   target_link_libraries(fg_tests PRIVATE fg_bench_harness)
-endif()
 ```
 <!-- context:end -->
 
@@ -51,4 +51,4 @@ endif()
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_200
+#graphify/concept #graphify/INFERRED #community/Community_87

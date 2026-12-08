@@ -56,10 +56,10 @@ std::string check_poses(std::span<const Ball> body, const Poses& poses, std::siz
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[Poses_3]] - `references` [EXTRACTED]
+- [[Poses_2]] - `references` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[size_t_31]] - `references` [EXTRACTED]
+- [[span_21]] - `references` [EXTRACTED]
 - [[string_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

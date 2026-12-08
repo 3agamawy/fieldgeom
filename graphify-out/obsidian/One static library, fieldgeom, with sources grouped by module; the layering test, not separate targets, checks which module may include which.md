@@ -41,9 +41,9 @@ add_library(
   src/brep/check.cpp
   src/brep/tessellate.cpp
   src/brep/kernel.cpp
+  src/brep/patch.cpp
+  src/brep/patch_trim.cpp
   src/brep/bezier.cpp
-  src/brep/trim.cpp
-  src/brep/face_set_build.cpp
 ```
 
 Groups it belongs to:

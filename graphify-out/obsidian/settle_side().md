@@ -39,7 +39,7 @@ FG_HD Answer settle_side(const View& view, double px, double py, double pz, cons
 
 ## Connections
 - [[Answer]] - `references` [EXTRACTED]
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[View]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[larger()]] - `calls` [EXTRACTED]

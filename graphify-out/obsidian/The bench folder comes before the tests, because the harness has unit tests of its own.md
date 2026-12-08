@@ -14,9 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-78](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
+From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-80](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/boundary/table.cpp
+  src/io/source.cpp
+  src/io/importer.cpp
   src/io/report.cpp
   src/step/part21.cpp
   src/step/schema.cpp
@@ -39,7 +42,6 @@ target_compile_definitions(
           FG_VERSION_PATCH=${PROJECT_VERSION_PATCH} FG_VERSION_STRING="${PROJECT_VERSION}")
 fg_set_compiler_flags(fieldgeom)
 include(cmake/FgCuda.cmake)
-fg_add_gpu(fieldgeom)
 ```
 <!-- context:end -->
 

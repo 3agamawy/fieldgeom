@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 298"
+community: "Community 235"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_298
+  - community/Community_235
 ---
 
 # .__init__()
@@ -57,4 +57,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:207](vscode://file/C:/Users/
 - [[Result_1]] - `method` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_298
+#graphify/code #graphify/EXTRACTED #community/Community_235

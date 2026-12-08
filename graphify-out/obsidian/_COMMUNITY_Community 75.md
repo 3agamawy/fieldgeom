@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 27
 ---
 
 # Community 75
 
-**Members:** 38 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,36 +22,25 @@ Where its members come from:
 - [[BuildingTwiceGivesTheSameField]] - code
 - [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - code
 - [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - code
-- [[RefPart]] - code - tests/assembly_test.cpp
-- [[Scene_24]] - code
+- [[FreeformTwin]] - code - tests/patch_test.cpp
+- [[GivesTheDistancesOfTheExactSolid]] - code
+- [[Scene_25]] - code
 - [[ScenePtr]] - code - tests/assembly_test.cpp
-- [[TEST()_29]] - code - tests/assembly_test.cpp
+- [[TEST()_30]] - code - tests/assembly_test.cpp
+- [[TEST_P()_1]] - code - tests/patch_test.cpp
+- [[TestWithParamconst char]] - code
 - [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - code
-- [[Truth]] - code - tests/assembly_test.cpp
 - [[WhatASolidCannotAnswerIsInTheDiagnostics]] - code
-- [[assembly_points()]] - code - tests/assembly_test.cpp
-- [[box_of()_1]] - code - tests/assembly_test.cpp
+- [[full_tier()]] - code - tests/brep_support.h
 - [[import_step()]] - code - tests/brep_support.h
 - [[loaded()]] - code - tests/face_set_test.cpp
-- [[margin_1]] - code - tests/assembly_test.cpp
-- [[mt19937_64_9]] - code
 - [[names()]] - code - tests/assembly_test.cpp
-- [[nearest_8]] - code - tests/assembly_test.cpp
-- [[part_12]] - code - tests/assembly_test.cpp
-- [[path_9]] - code - tests/assembly_test.cpp
-- [[program_9]] - code - tests/assembly_test.cpp
-- [[reference()]] - code - tests/assembly_test.cpp
 - [[scene_of()]] - code - tests/assembly_test.cpp
-- [[second]] - code - tests/assembly_test.cpp
-- [[shared_ptr_30]] - code
-- [[size_t_34]] - code
-- [[string_86]] - code
-- [[string_87]] - code
+- [[string_84]] - code
+- [[string_85]] - code
 - [[tower()]] - code - tests/assembly_test.cpp
-- [[truth()]] - code - tests/assembly_test.cpp
-- [[uint32_t_57]] - code
-- [[value_11]] - code - tests/assembly_test.cpp
-- [[vector_89]] - code
+- [[uint32_t_61]] - code
+- [[with_unevaluated_splines()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,27 +50,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 135]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 74]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 238]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 175]]
+- 3 edges to [[_COMMUNITY_Community 254]]
+- 3 edges to [[_COMMUNITY_Community 34]]
 - 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 270]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[TEST()_29]] - degree 27, connects to 9 communities
-- [[import_step()]] - degree 15, connects to 7 communities
+- [[TEST()_30]] - degree 27, connects to 8 communities
+- [[full_tier()]] - degree 11, connects to 8 communities
+- [[import_step()]] - degree 16, connects to 7 communities
 - [[loaded()]] - degree 6, connects to 5 communities
-- [[RefPart]] - degree 13, connects to 3 communities
-- [[assembly_points()]] - degree 8, connects to 3 communities
+- [[with_unevaluated_splines()]] - degree 5, connects to 4 communities

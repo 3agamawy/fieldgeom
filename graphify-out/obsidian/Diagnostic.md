@@ -52,7 +52,7 @@ struct Diagnostic {
 - [[message]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
 - [[string_89]] - `references` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
 - [[uint64_t_38]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 

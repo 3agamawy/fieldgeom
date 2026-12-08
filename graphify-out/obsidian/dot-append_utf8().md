@@ -40,7 +40,7 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:196](vscode://file/C:/Users/3a
 ## Connections
 - [[dot-string()]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[string_1]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

@@ -107,7 +107,7 @@ class Reader {
 - [[dot-fail()_1]] - `method` [EXTRACTED]
 - [[dot-feature()]] - `method` [EXTRACTED]
 - [[dot-id()]] - `method` [EXTRACTED]
-- [[dot-known()]] - `method` [EXTRACTED]
+- [[dot-known()_1]] - `method` [EXTRACTED]
 - [[dot-member()]] - `method` [EXTRACTED]
 - [[dot-node()]] - `method` [EXTRACTED]
 - [[dot-param()]] - `method` [EXTRACTED]
@@ -120,7 +120,7 @@ class Reader {
 - [[node_lines_]] - `defines` [EXTRACTED]
 - [[ok_]] - `defines` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[vector_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

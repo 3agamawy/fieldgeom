@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp) · 648 lines
+File [src/step/reader.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp) · 657 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
 - 2026-12-03 · `936aa5bdc` · P1: exact boxes along arcs, saved views are not placements, census kinds
@@ -25,7 +26,7 @@ Recent commits:
 - 2026-12-03 · `02b021fff` · P1: 10,000 corrupted copies through the whole reader, and the crash they found
 - 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
 
-> [!abstract]- Full source (648 lines)
+> [!abstract]- Full source (657 lines)
 > ```cpp
 > #include "fieldgeom/step/reader.h"
 >
@@ -68,6 +69,15 @@ Recent commits:
 >   surface_v_degree = s.attr(Ent::B_SPLINE_SURFACE, "v_degree");
 >   surface_points = s.attr(Ent::B_SPLINE_SURFACE, "control_points_list");
 >   surface_weights = s.attr(Ent::RATIONAL_B_SPLINE_SURFACE, "weights_data");
+>   u_multiplicities = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "u_multiplicities");
+>   v_multiplicities = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "v_multiplicities");
+>   u_knots = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "u_knots");
+>   v_knots = s.attr(Ent::B_SPLINE_SURFACE_WITH_KNOTS, "v_knots");
+>   swept_curve = s.attr(Ent::SWEPT_SURFACE, "swept_curve");
+>   extrusion_axis = s.attr(Ent::SURFACE_OF_LINEAR_EXTRUSION, "extrusion_axis");
+>   axis_position = s.attr(Ent::SURFACE_OF_REVOLUTION, "axis_position");
+>   axis1 = s.attr(Ent::AXIS1_PLACEMENT, "axis");
+>   trimmed_sense = s.attr(Ent::TRIMMED_CURVE, "sense_agreement");
 >   surface_position = s.attr(Ent::ELEMENTARY_SURFACE, "position");
 >   cylinder_radius = s.attr(Ent::CYLINDRICAL_SURFACE, "radius");
 >   cone_radius = s.attr(Ent::CONICAL_SURFACE, "radius");
@@ -709,10 +719,10 @@ Recent commits:
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[attrs()]] - `contains` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[check_2]] - `imports` [EXTRACTED]
 - [[make_importer()]] - `contains` [EXTRACTED]
-- [[map_7]] - `imports` [EXTRACTED]
-- [[read()_1]] - `contains` [EXTRACTED]
+- [[map_9]] - `imports` [EXTRACTED]
+- [[read()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]

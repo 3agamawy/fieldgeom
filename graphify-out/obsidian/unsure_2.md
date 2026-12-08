@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 29"
-location: "L107"
+community: "Community 82"
+location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_82
 ---
 
 # unsure
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:107)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:269](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:269)
 
-```cpp
-  float floor;            // no such ball of the pose has less clearance
-  std::uint32_t gouging;  // how the pose is counted so far, as in Score
-  std::uint32_t unsure;
+```text
+  unsigned* unsure;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Open]] - `defines` [EXTRACTED]
+- [[Board]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_82

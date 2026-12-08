@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L433"
+location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:433](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:433)
+in [[formula.cpp]] · [src/compile/formula.cpp:441](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:441)
 
 ```cpp
   // A whole chain of joins, or of cuts, at once. The negative of one is the other.
@@ -51,12 +51,11 @@ in [[formula.cpp]] · [src/compile/formula.cpp:433](vscode://file/C:/Users/3agam
         f::Step s{};
         s.op = least ? f::kMinTop : f::kMaxTop;
         s.upright = 1;
-        out_.steps.push_back(s);
-        out_.from.push_back(0);
+        put(s);
       }
       first = false;
     }
-    const auto put = [&](const Shape& s, std::uint32_t from, bool turned) {
+    const auto next = [&](const Shape& s, std::uint32_t from, bool turned) {
       leaf(s, from, turned, first ? f::kLoad : (least ? f::kMinLeaf : f::kMaxLeaf));
       first = false;
     };
@@ -65,13 +64,13 @@ in [[formula.cpp]] · [src/compile/formula.cpp:433](vscode://file/C:/Users/3agam
       // Only where the boxes are joined: metal by a union, or air by cuts.
       if (least != turned) {
         for (Plates::Plate& p : Plates(group).find()) {
-          put(p.shape, Formula::kPlateFrom + static_cast<std::uint32_t>(out_.plates.size()),
-              turned);
+          next(p.shape, Formula::kPlateFrom + static_cast<std::uint32_t>(out_.plates.size()),
+               turned);
           out_.plates.push_back(std::move(p.faces));
         }
       }
       for (const Group& g : group) {
-        if (!g.used) put(g.shape, g.leaf, turned);
+        if (!g.used) next(g.shape, g.leaf, turned);
       }
     }
     return true;
@@ -81,10 +80,11 @@ in [[formula.cpp]] · [src/compile/formula.cpp:433](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[dot-Plates()]] - `calls` [EXTRACTED]
-- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-add()_7]] - `calls` [EXTRACTED]
 - [[dot-leaf()_2]] - `calls` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
-- [[shape_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[shape_of()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

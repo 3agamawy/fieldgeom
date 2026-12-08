@@ -36,7 +36,6 @@ struct View {
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[Bricksview()]] - `references` [EXTRACTED]
 - [[Cell]] - `references` [EXTRACTED]
 - [[Fine_1]] - `references` [EXTRACTED]
 - [[Placed_2]] - `references` [EXTRACTED]
@@ -51,7 +50,7 @@ struct View {
 - [[lookup()_1]] - `references` [EXTRACTED]
 - [[may_look_again()]] - `references` [EXTRACTED]
 - [[nodes_4]] - `defines` [EXTRACTED]
-- [[placed()]] - `references` [EXTRACTED]
+- [[placed()_2]] - `references` [EXTRACTED]
 - [[scale_2]] - `defines` [EXTRACTED]
 - [[second_look()]] - `references` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
@@ -60,11 +59,11 @@ struct View {
 - [[slack_3]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 - [[why_unsure()]] - `references` [EXTRACTED]
 - [[words_2]] - `defines` [EXTRACTED]
 - [[x_11]] - `defines` [EXTRACTED]
-- [[y_9]] - `defines` [EXTRACTED]
-- [[z_11]] - `defines` [EXTRACTED]
+- [[y_8]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_170

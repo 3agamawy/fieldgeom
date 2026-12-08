@@ -26,7 +26,7 @@ struct NodeId {
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_2]] - `references` [EXTRACTED]
+- [[dot-build()_3]] - `references` [EXTRACTED]
 - [[dot-instance_of()]] - `references` [EXTRACTED]
 - [[dot-lower()]] - `references` [EXTRACTED]
 - [[dot-of()]] - `references` [EXTRACTED]
@@ -48,7 +48,7 @@ struct NodeId {
 - [[Leaf]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Pair]] - `references` [EXTRACTED]
-- [[Part_1]] - `references` [EXTRACTED]
+- [[Part_2]] - `references` [EXTRACTED]
 - [[Placed_1]] - `references` [EXTRACTED]
 - [[RemoveNode]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
@@ -75,13 +75,13 @@ struct NodeId {
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
 - [[has_kind()]] - `references` [EXTRACTED]
-- [[moved()_1]] - `references` [EXTRACTED]
+- [[moved()_2]] - `references` [EXTRACTED]
 - [[node_text()_1]] - `references` [EXTRACTED]
 - [[node_text()]] - `references` [EXTRACTED]
 - [[nodes_under()]] - `references` [EXTRACTED]
 - [[part_twin()]] - `references` [EXTRACTED]
 - [[place()_2]] - `references` [EXTRACTED]
-- [[placed()_1]] - `references` [EXTRACTED]
+- [[placed()]] - `references` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
 - [[plain_field()]] - `references` [EXTRACTED]
 - [[random_design()]] - `references` [EXTRACTED]
@@ -91,7 +91,7 @@ struct NodeId {
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
-- [[v_5]] - `defines` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
+- [[v_9]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

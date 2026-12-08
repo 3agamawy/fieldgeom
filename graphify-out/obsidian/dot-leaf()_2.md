@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L402"
+location: "L399"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:402](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:402)
+in [[formula.cpp]] · [src/compile/formula.cpp:399](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:399)
 
 ```cpp
   void leaf(const Shape& s, std::uint32_t from, bool flip, f::Op op) {
@@ -22,20 +22,20 @@ in [[formula.cpp]] · [src/compile/formula.cpp:402](vscode://file/C:/Users/3agam
     step.open = flip && bounded_ ? open_faces(s) : 0;
     step.flip = flip ? 1 : 0;
     step.op = op;
-    out_.steps.push_back(step);
-    out_.from.push_back(from);
+    put(step, s, from);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-add()_7]] - `calls` [EXTRACTED]
 - [[dot-join()_1]] - `calls` [EXTRACTED]
 - [[dot-open_faces()]] - `calls` [EXTRACTED]
+- [[dot-put()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[Op_5]] - `references` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
 - [[step_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

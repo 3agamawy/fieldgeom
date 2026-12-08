@@ -30,7 +30,7 @@ Where its members come from:
 - [[dot-vote_stays()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-votes_from()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-write()_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[FG_HD_6]] - code
+- [[FG_HD_5]] - code
 - [[Writer_2]] - code
 - [[brick_tree.h]] - code - include/fieldgeom/brep/brick_tree.h
 - [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
@@ -57,27 +57,26 @@ SORT file.name ASC
 - 15 edges to [[_COMMUNITY_Community 129]]
 - 7 edges to [[_COMMUNITY_Community 282]]
 - 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 170]]
 - 2 edges to [[_COMMUNITY_Community 306]]
 - 2 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 160]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 170]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 268]]
 
 ## Top bridge nodes
-- [[brick_tree.h]] - degree 35, connects to 16 communities
-- [[grow()_3]] - degree 33, connects to 6 communities
+- [[brick_tree.h]] - degree 35, connects to 15 communities
+- [[grow()_3]] - degree 33, connects to 7 communities
 - [[u32]] - degree 30, connects to 6 communities
 - [[sides()_1]] - degree 9, connects to 4 communities
 - [[dot-decide()]] - degree 10, connects to 3 communities

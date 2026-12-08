@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 138"
-location: "L209"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:209](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:209)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:223](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:223)
 
 ```cpp
 void expect_part(const fg::io::Part& part, const XPart& x, const std::string& group) {
@@ -35,7 +35,10 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
   // Criterion 3: counts and values. Every entity the generator wrote is there, nothing else.
   if (!lenient) {
     EXPECT_EQ(m.vertices.size(), x.vertices.size());
-    EXPECT_EQ(m.curves.size(), x.curves.size());
+    // The curves that surfaces sweep are kept with those of the edges.
+    const auto swept = std::count_if(m.surfaces.begin(), m.surfaces.end(),
+                                     [](const auto& s) { return s.curve != fg::brep::kNoIndex; });
+    EXPECT_EQ(m.curves.size(), x.curves.size() + static_cast<std::size_t>(swept));
     EXPECT_EQ(m.surfaces.size(), x.surfaces.size());
     EXPECT_EQ(m.edges.size(), x.edges.size());
     EXPECT_EQ(m.faces.size(), x.faces.size());
@@ -94,15 +97,12 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
     // A face whose surface could not be read keeps a stand-in without an id.
     if (!(lenient && surface_id == 0)) EXPECT_EQ(surface_id, xf.surface) << tag;
     EXPECT_EQ(f.same_sense, xf.same) << tag;
-    ASSERT_EQ(f.loops.size(), xf.loops.size()) << tag;
-    for (std::size_t l = 0; l < f.loops.size(); ++l) {
-      const auto& loop = f.loops[l];
 ```
-*… 63 more lines: [tests/reader_test.cpp:209-351](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:209)*
+*… 66 more lines: [tests/reader_test.cpp:223-368](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:223)*
 <!-- context:end -->
 
 ## Connections
-- [[Part]] - `references` [EXTRACTED]
+- [[Part_4]] - `references` [EXTRACTED]
 - [[TEST_P()]] - `calls` [EXTRACTED]
 - [[XPart]] - `references` [EXTRACTED]
 - [[by_entity()]] - `calls` [EXTRACTED]
@@ -110,7 +110,7 @@ void expect_part(const fg::io::Part& part, const XPart& x, const std::string& gr
 - [[expect_vec()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `calls` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

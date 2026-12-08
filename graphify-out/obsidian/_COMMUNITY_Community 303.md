@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 303
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
-- [[imported_samples]] - code - include/fieldgeom/feature/check.h
-- [[samples_5]] - code - include/fieldgeom/feature/check.h
-- [[sectors_1]] - code - include/fieldgeom/feature/check.h
-- [[seed]] - code - include/fieldgeom/feature/check.h
-- [[uint32_t_45]] - code
-- [[uint64_t_23]] - code
+- [[dot-add()_4]] - code - src/brep/patch.cpp
+- [[Range_1]] - code - src/brep/patch.cpp
+- [[hi_13]] - code - src/brep/patch.cpp
+- [[lo_14]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +27,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 
 ## Top bridge nodes
-- [[CheckOptions]] - degree 11, connects to 4 communities
-- [[uint32_t_45]] - degree 2, connects to 1 community
+- [[Range_1]] - degree 4, connects to 1 community

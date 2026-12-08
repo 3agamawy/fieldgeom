@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 0"
+community: "Community 176"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_176
 ---
 
 # is_lower()
@@ -28,4 +28,4 @@ constexpr bool is_lower(char c) { return c >= 'a' && c <= 'z'; }
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_176

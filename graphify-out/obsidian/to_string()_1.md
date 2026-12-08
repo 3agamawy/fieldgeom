@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/diagnostic.cpp"
+source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 258"
-location: "L7"
+community: "Community 288"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_288
 ---
 
 # to_string()
@@ -14,17 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.cpp]] · [src/core/diagnostic.cpp:7](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/diagnostic.cpp:7)
+in [[importer.cpp]] · [src/io/importer.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/importer.cpp:5)
 
 ```cpp
-const char* to_string(Severity s) noexcept {
-  switch (s) {
-    case Severity::Info:
-      return "info";
-    case Severity::Warning:
-      return "warning";
-    case Severity::Error:
-      return "error";
+const char* to_string(Treatment t) noexcept {
+  switch (t) {
+    case Treatment::Read:
+      return "read";
+    case Treatment::Ignored:
+      return "ignored";
+    case Treatment::Deferred:
+      return "deferred";
+    case Treatment::Unsupported:
+      return "unsupported";
+    case Treatment::Unknown:
+      return "unknown";
   }
   return "unknown";
 }
@@ -32,7 +36,7 @@ const char* to_string(Severity s) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Severity]] - `references` [EXTRACTED]
-- [[diagnostic.cpp]] - `contains` [EXTRACTED]
+- [[Treatment]] - `references` [EXTRACTED]
+- [[importer.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_288

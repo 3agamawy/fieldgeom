@@ -31,9 +31,9 @@ std::string place(const Vec3& p) {
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[string_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

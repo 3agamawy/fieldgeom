@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 149"
-location: "L201"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::account` · in [[reader_impl.h]] · [src/step/reader_impl.h:201](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:201)
+`fg::step::Reader::account` · in [[reader_impl.h]] · [src/step/reader_impl.h:211](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:211)
 
 ```cpp
   // --- accounting (reader.cpp) -----------------------------------------------------------------
   void account();
 ```
 
-Defined at [src/step/reader.cpp:421](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:421):
+Defined at [src/step/reader.cpp:430](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:430):
 
 ```cpp
 // Gives every instance that is still unseen its final state, reports what was not converted,

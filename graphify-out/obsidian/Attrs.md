@@ -25,6 +25,8 @@ struct Attrs {
   Attr basis_curve, curve_3d;
   Attr spline_degree, control_points_list, knot_multiplicities, spline_knots, weights_data;
   Attr surface_u_degree, surface_v_degree, surface_points, surface_weights;
+  Attr u_multiplicities, v_multiplicities, u_knots, v_knots;
+  Attr swept_curve, extrusion_axis, axis_position, axis1, trimmed_sense;
   Attr surface_position, cylinder_radius, cone_radius, cone_semi_angle, sphere_radius;
   Attr major_radius, minor_radius;
   Attr vertex_geometry, edge_start, edge_end, edge_geometry, edge_same_sense;
@@ -49,6 +51,8 @@ struct Attrs {
 - [[Attr]] - `references` [EXTRACTED]
 - [[Reader]] - `references` [EXTRACTED]
 - [[axis]] - `defines` [EXTRACTED]
+- [[axis1]] - `defines` [EXTRACTED]
+- [[axis_position]] - `defines` [EXTRACTED]
 - [[basis_curve]] - `defines` [EXTRACTED]
 - [[bound]] - `defines` [EXTRACTED]
 - [[bound_orientation]] - `defines` [EXTRACTED]
@@ -73,6 +77,7 @@ struct Attrs {
 - [[edge_orientation]] - `defines` [EXTRACTED]
 - [[edge_same_sense]] - `defines` [EXTRACTED]
 - [[edge_start]] - `defines` [EXTRACTED]
+- [[extrusion_axis]] - `defines` [EXTRACTED]
 - [[face_bounds]] - `defines` [EXTRACTED]
 - [[face_geometry]] - `defines` [EXTRACTED]
 - [[face_same_sense]] - `defines` [EXTRACTED]
@@ -121,9 +126,13 @@ struct Attrs {
 - [[surface_u_degree]] - `defines` [EXTRACTED]
 - [[surface_v_degree]] - `defines` [EXTRACTED]
 - [[surface_weights]] - `defines` [EXTRACTED]
+- [[swept_curve]] - `defines` [EXTRACTED]
 - [[transform_item_1]] - `defines` [EXTRACTED]
 - [[transform_item_2]] - `defines` [EXTRACTED]
 - [[transformation_operator]] - `defines` [EXTRACTED]
+- [[trimmed_sense]] - `defines` [EXTRACTED]
+- [[u_knots]] - `defines` [EXTRACTED]
+- [[u_multiplicities]] - `defines` [EXTRACTED]
 - [[uncertainty]] - `defines` [EXTRACTED]
 - [[unit_component]] - `defines` [EXTRACTED]
 - [[unit_name]] - `defines` [EXTRACTED]
@@ -131,6 +140,8 @@ struct Attrs {
 - [[usage_id]] - `defines` [EXTRACTED]
 - [[usage_name]] - `defines` [EXTRACTED]
 - [[used_representation]] - `defines` [EXTRACTED]
+- [[v_knots]] - `defines` [EXTRACTED]
+- [[v_multiplicities]] - `defines` [EXTRACTED]
 - [[value_component]] - `defines` [EXTRACTED]
 - [[vector_orientation]] - `defines` [EXTRACTED]
 - [[vertex_geometry]] - `defines` [EXTRACTED]

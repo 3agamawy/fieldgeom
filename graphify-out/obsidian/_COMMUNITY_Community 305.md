@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 305
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_18]] - code
-- [[Size]] - code - src/compile/compile.cpp
-- [[name_24]] - code - src/compile/compile.cpp
-- [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_19]] - code
-- [[string_view_21]] - code
-- [[zero_ok]] - code - src/compile/compile.cpp
+- [[Turn]] - code - tests/bezier_test.cpp
+- [[angle_1]] - code - tests/bezier_test.cpp
+- [[st_2]] - code - tests/bezier_test.cpp
+- [[u0_2]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,9 +27,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[Size]] - degree 5, connects to 1 community
-- [[sizes_of()]] - degree 5, connects to 1 community
-- [[string_view_21]] - degree 2, connects to 1 community
+- [[Turn]] - degree 6, connects to 2 communities

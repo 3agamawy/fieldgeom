@@ -24,10 +24,11 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 
 ## Connections
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[dot-turned()_1]] - `calls` [EXTRACTED]
 - [[dot-vector()_1]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[prepare_torus_rings()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

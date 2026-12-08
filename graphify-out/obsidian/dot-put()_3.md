@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 131"
-location: "L116"
+community: "Community 106"
+location: "L552"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_131
+  - graphify/EXTRACTED
+  - community/Community_106
 ---
 
 # .put()
@@ -14,31 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::put` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:116](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:116)
+`fg::brep::brick::Sink::put` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:552](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:552)
 
-```text
-  template <class T>
-  const T* put(Array<T>& to, const std::vector<T>& from) {
-    T* at = to.resize(std::max<std::size_t>(1, from.size()));
-    if (!from.empty() && ok()) {
-      check(cudaMemcpy(at, from.data(), from.size() * sizeof(T), cudaMemcpyHostToDevice));
+```cpp
+  FG_HD void put(double v) {
+    if (to != nullptr) {
+      to[size] = static_cast<float>(v);
     }
-    return at;
+    ++size;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-check()]] - `calls` [EXTRACTED]
-- [[dot-designs()_1]] - `calls` [INFERRED]
-- [[dot-keep()_2]] - `calls` [INFERRED]
-- [[dot-load()_2]] - `calls` [INFERRED]
-- [[dot-none_again()]] - `calls` [INFERRED]
-- [[dot-ok()_1]] - `calls` [EXTRACTED]
-- [[dot-ready()]] - `calls` [INFERRED]
-- [[dot-score()_1]] - `calls` [INFERRED]
-- [[Array]] - `references` [EXTRACTED]
-- [[OnCard]] - `method` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[dot-put()_3]] - `calls` [EXTRACTED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[Sink]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_106

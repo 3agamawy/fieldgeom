@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Diagnostics Test Helpers"
+community: "Community 23"
 location: "L736"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_23
 ---
 
 # The part of a ball above a plane: a face of a sphere bounded by one circle,…
@@ -33,4 +33,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[sphere_cap_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_23

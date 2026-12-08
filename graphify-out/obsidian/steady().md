@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L350"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:350](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:350)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:352](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:352)
 
 ```cpp
 // Simulations a second of the GPU alone.
@@ -54,8 +54,8 @@ double steady(fg::gpu::BrickEngine& engine, const Case& c, std::span<const brick
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[since()_4]] - `calls` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
-- [[span_25]] - `references` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

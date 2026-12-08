@@ -1,12 +1,12 @@
 ---
-source_file: "tests/graph_test.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 35"
-location: "L49"
+community: "Community 34"
+location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_34
 ---
 
 # has()
@@ -14,19 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph_test.cpp]] · [tests/graph_test.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/tests/graph_test.cpp:49)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:457](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:457)
 
 ```cpp
-bool has(const std::vector<std::string>& list, const std::string& code) {
-  return std::find(list.begin(), list.end(), code) != list.end();
+bool has(const std::string& text, const std::string& part) {
+  return text.find(part) != std::string::npos;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_17]] - `calls` [EXTRACTED]
-- [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_34

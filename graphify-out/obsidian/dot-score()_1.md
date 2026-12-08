@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L535"
+location: "L614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:535](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:535)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:614](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:614)
 
 ```text
   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -26,8 +26,10 @@ tags:
     // Short enough for Windows, which stops a card that is busy for two seconds.
     const bool with = design_count_ != 0;
     const std::size_t work = 1 + places_ / 4 + (with ? most_steps_ / 16 : 0);
-    const std::size_t most =
-        std::clamp<std::size_t>((std::size_t{1} << 23) / balls / work, 256, 1U << 18);
+    // Designs alone are quick, and large portions leave fewer lanes waiting at their ends.
+    const std::size_t more = with && places_ == 0 ? 2 : 0;
+    const std::size_t most = std::clamp<std::size_t>((std::size_t{1} << (23 + more)) / balls / work,
+                                                     256, std::size_t{1} << (18 + more));
     const float reach = brep::brick::reach_of(body);
     run_.put(body_, std::vector<Ball>(body.begin(), body.end()));
     run_.put(nearest_, std::vector<Score>(n));
@@ -40,6 +42,7 @@ tags:
     Poses there = poses;
     poses_.resize(most);
     said_.resize(most);
+    saved_.resize(with ? most : 1);
     open_.resize(kOpenRoom);
     const Board board{best_.data(),    counts_.data(), counts_.data() + n, counts_.data() + 2 * n,
                       nearest_.data(), open_.data(),   counts_.data() + 3 * n, kOpenRoom};
@@ -64,41 +67,38 @@ tags:
           break;
         }
         const Again again = none_again(some);
-        const auto quick = with     ? score_poses<false, false, true>
-                           : alone_ ? score_poses<true, false, false>
-                                    : score_poses<false, false, false>;
-        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base, again, 0U, some, static_cast<unsigned>(first),
+        const Looks looks{saved_.data(), again_count_.data() + 1};
+        const auto quick = with && places_ == 0 ? score_poses<kDesigns, false>
+                           : with               ? score_poses<kSolidsAndDesigns, false>
+                           : alone_             ? score_poses<kAloneSolid, false>
+                                                : score_poses<kSolids, false>;
+        quick<<<(some + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
+                                             again, looks, 0U, some, static_cast<unsigned>(first),
                                              tolerance, board, said_.data());
         run_.check(cudaGetLastError());
-        const auto fine = with     ? score_poses<false, true, true>
-                          : alone_ ? score_poses<true, true, false>
-                                   : score_poses<false, true, false>;
-        in_pieces(again, 1U << 14, [&](unsigned from, unsigned n_again) {
-          fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base, again, from, n_again,
+        if (with) {
+          const auto look = rims_ ? look_at_designs<prim::formula::kAll>
+                                  : look_at_designs<prim::formula::kEdges>;
+          in_pieces(looks.count, 1U << 16, [&](unsigned from, unsigned n_looks) {
+            look<<<(n_looks + 127U) / 128U, 128>>>(solids(), body_.data(), there, base, again,
+                                                   looks, from, n_looks,
+                                                   static_cast<unsigned>(first), tolerance, board,
+                                                   said_.data());
+          });
+        }
+        const auto fine = with && places_ == 0 ? score_poses<kDesigns, true>
+                          : with               ? score_poses<kSolidsAndDesigns, true>
+                          : alone_             ? score_poses<kAloneSolid, true>
+                                               : score_poses<kSolids, true>;
+        in_pieces(again.count, 1U << 14, [&](unsigned from, unsigned n_again) {
+          fine<<<(n_again + 127U) / 128U, 128>>>(solids(), body_.data(), balls, reach, there, base,
+                                                 again, looks, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
                                                  said_.data());
         });
         keep_nearest<<<(some + 127U) / 128U, 128>>>(there, base, some, board, said_.data());
-        run_.check(cudaGetLastError());
-        run_.check(cudaDeviceSynchronize());
-      }
-    }
-    counts = run_.copy(counts_.data(), counts.size());
-    const std::vector<Score> nearest = run_.copy(nearest_.data(), n);
-    const std::vector<Open> left =
-        run_.copy(open_.data(), std::min<std::size_t>(kOpenRoom, counts[3 * n]));
-    why = run_.why();
-    if (!run_.ok()) {
-      return false;
-    }
-    for (std::size_t i = 0; i < n; ++i) {
-      Score s = nearest[i];
-      s.at_least = unordered(counts[i]);
-      s.gouging = counts[n + i];
-      s.unsure = counts[2 * n + i];
-      merge(runs[i], s);
 ```
-*… 4 more lines: [src/gpu/brick_engine.cu:535-618](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:535)*
+*… 22 more lines: [src/gpu/brick_engine.cu:614-715](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:614)*
 <!-- context:end -->
 
 ## Connections
@@ -106,23 +106,23 @@ tags:
 - [[dot-copy()_3]] - `calls` [INFERRED]
 - [[dot-data()_2]] - `calls` [EXTRACTED]
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
-- [[dot-merge()]] - `calls` [INFERRED]
 - [[dot-none_again()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
-- [[dot-put()_3]] - `calls` [INFERRED]
+- [[dot-put()_4]] - `calls` [INFERRED]
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
 - [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Poses_1]] - `references` [EXTRACTED]
+- [[Poses_6]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[TakePoses]] - `references` [EXTRACTED]
+- [[merge()]] - `calls` [INFERRED]
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

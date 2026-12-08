@@ -21,7 +21,7 @@ tags:
                SimulationResult& out, std::string& why);
 ```
 
-Defined at [src/api/simulator.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:102):
+Defined at [src/api/simulator.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:104):
 
 ```cpp
 // Every solid that is not ready yet, and then all of them in their places.
@@ -99,13 +99,14 @@ bool Simulator::prepare(const std::vector<Stands>& all, unsigned threads, JobCon
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-lose()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
+- [[dot-run()_4]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L287"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,23 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:287](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:287)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:404](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:404)
 
 ```cpp
-// `reach`: reach_of(body). `designs` can be null.
+// `reach`: reach_of(body). `designs` can be null. Without kFine it leaves things over: `later`, and
+// what is_open() says.
 template <bool kFine>
 FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
                            const prim::formula::View* designs, const Ball* body,
-                           std::uint32_t balls, float reach, const Pose& pose) {
-  const double w = static_cast<double>(pose.turn[0]);
-  const double x = static_cast<double>(pose.turn[1]);
-  const double y = static_cast<double>(pose.turn[2]);
-  const double z = static_cast<double>(pose.turn[3]);
-  const double s = 2.0 / (w * w + x * x + y * y + z * z);
-  const double turn[9] = {
-      1.0 - s * (y * y + z * z), s * (x * y - w * z),       s * (x * z + w * y),
-      s * (x * y + w * z),       1.0 - s * (x * x + z * z), s * (y * z - w * x),
-      s * (x * z - w * y),       s * (y * z + w * x),       1.0 - s * (x * x + y * y)};
+                           std::uint32_t balls, float reach, const Pose& pose, Later& later) {
+  double turn[9];
+  turn_of(pose, turn);
   PoseScore o;
   for (std::uint32_t i = 0; i < count; ++i) {
     const Placed solid = solids[i];  // a copy: the card keeps it at hand
@@ -56,7 +50,12 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
   if (designs != nullptr) {
     const prim::formula::View design = designs[pose.design];
     const double place[3] = {pose.x, pose.y, pose.z};
-    score_design(DesignScorer{design, count, body, place, turn, o}, balls);
+    score_design<kFine ? prim::formula::kAll : prim::formula::kQuick>(
+        DesignScorer{design, count, body, place, turn, o}, balls, later);
+    if (needs_look(o, later)) {
+      return o;
+    }
+    o.known.at_least = smaller(o.known.at_least, later.rest);
   }
   o.known.at_least = smaller(o.known.at_least, o.vague);
   return o;
@@ -67,15 +66,18 @@ FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
+- [[Later]] - `references` [EXTRACTED]
 - [[Placed_3]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[View_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]
 - [[full_score()]] - `calls` [EXTRACTED]
+- [[needs_look()]] - `calls` [EXTRACTED]
 - [[score_design()]] - `calls` [EXTRACTED]
 - [[score_solid()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[turn_of()]] - `calls` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

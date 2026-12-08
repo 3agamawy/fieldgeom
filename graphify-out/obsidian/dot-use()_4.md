@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L322"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:322](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:322)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:331](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:331)
 
 ```cpp
   std::uint32_t use(std::uint32_t curve, const Vec3& n, std::uint32_t name) {
@@ -37,6 +37,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:322](vscode://file/C:/User
 - [[Point_1]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

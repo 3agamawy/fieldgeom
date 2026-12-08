@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 299"
+community: "Community 87"
 location: "L51"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_299
+  - community/Community_87
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -17,7 +17,7 @@ tags:
 From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:51)
 
 ```cmake
-          FG_EXPECTED_VERSION_MINOR=${PROJECT_VERSION_MINOR}
+  PRIVATE FG_EXPECTED_VERSION_MAJOR=${PROJECT_VERSION_MAJOR}
 ```
 
 Groups it belongs to:
@@ -32,4 +32,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_299
+#graphify/concept #graphify/INFERRED #community/Community_87

@@ -32,10 +32,10 @@ tags:
 > struct SourceRef { std::uint64_t entity_id; std::string_view entity_type; };   // "#1234", "ADVANCED_FACE"
 >
 > enum class SurfaceKind : std::uint8_t { Plane, Cylinder, Cone, Sphere, Torus,      // exact in P2
->                                         BSpline, Revolution, Extrusion,            // P5
+>                                         BSpline, Revolution, Extrusion,            // 4.10
 >                                         Unsupported };
 > enum class CurveKind : std::uint8_t { Line, Circle, Ellipse,                       // exact in P2
->                                       BSpline,                                     // P5
+>                                       BSpline,                                     // part 2d
 >                                       Unsupported };
 >
 > struct Surface { SurfaceKind kind; Frame3 frame; std::array<double, 4> params; SourceRef source; };
@@ -78,7 +78,7 @@ tags:
 >
 > The foot points of the five analytic surfaces have closed forms:
 >
-> *… 312 more lines in the source.*
+> *… 347 more lines in the source.*
 
 Open in VS Code: [docs/ARCHITECTURE.md:237](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:237)
 

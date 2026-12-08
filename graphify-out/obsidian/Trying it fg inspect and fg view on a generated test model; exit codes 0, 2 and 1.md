@@ -1,12 +1,12 @@
 ---
 source_file: "README.md"
 type: "concept"
-community: "Community 173"
+community: "Community 47"
 location: "L224"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_173
+  - community/Community_47
 ---
 
 # Trying it: fg inspect and fg view on a generated test model; exit codes 0, 2 and 1
@@ -19,7 +19,7 @@ tags:
 > index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
 > errors, and 1 when it could not be read at all.
 
-Open in VS Code: [README.md:292](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:292)
+Open in VS Code: [README.md:291](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:291)
 <!-- context:end -->
 
 ## Connections
@@ -27,4 +27,4 @@ Open in VS Code: [README.md:292](vscode://file/C:/Users/3agamawy/fieldgeom/READM
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[gen_step_fixtures.py]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_173
+#graphify/concept #graphify/INFERRED #community/Community_47

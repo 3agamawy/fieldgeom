@@ -44,6 +44,6 @@ std::vector<Vec3> smallest_group(const OwnVectors& own, const KeyOf& key, const 
 - [[Vec3]] - `references` [EXTRACTED]
 - [[own_frame()]] - `calls` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

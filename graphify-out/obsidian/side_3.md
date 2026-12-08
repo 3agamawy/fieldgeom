@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 170"
-location: "L85"
+community: "Community 103"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_103
 ---
 
 # side
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:85)
+in [[elements.h]] · [src/mesh/elements.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:30)
 
 ```cpp
-  std::uint32_t first;  // where its list starts, in words
-  std::uint32_t count;  // how many entries it has
-  std::uint32_t side;
+  // BoxPart: -1, 0 or +1 per axis, the axes the part faces. Arc: which side of its centre it
+  // keeps to, away from the axis and along it (0: both).
+  signed char side[3] = {0, 0, 0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell]] - `defines` [EXTRACTED]
+- [[Element]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_103

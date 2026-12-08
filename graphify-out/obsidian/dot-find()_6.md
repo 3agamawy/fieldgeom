@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L101"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:101)
+in [[formula.cpp]] · [src/compile/formula.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:94)
 
 ```cpp
   // What is in a plate is marked as used.
@@ -62,6 +62,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:101](vscode://file/C:/Users/3agam
 - [[dot-slot()]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

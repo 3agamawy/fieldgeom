@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 279
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[dot-report()_3]] - code - tests/part21_test.cpp
-- [[Parsed]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[diags_1]] - code - tests/part21_test.cpp
-- [[file_2]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_view_18]] - code
+- [[Patch]] - code - tests/prim_support.h
+- [[ball()]] - code - tests/prim_support.h
+- [[function_4]] - code
+- [[lu]] - code - tests/prim_support.h
+- [[lv]] - code - tests/prim_support.h
+- [[patches()]] - code - tests/prim_support.h
+- [[rect()]] - code - tests/prim_support.h
+- [[turned()_2]] - code - tests/prim_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,15 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 
 ## Top bridge nodes
-- [[RecordingJob]] - degree 11, connects to 3 communities
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[first()]] - degree 6, connects to 3 communities
-- [[parse()]] - degree 4, connects to 2 communities
-- [[string_view_18]] - degree 4, connects to 1 community
+- [[Patch]] - degree 11, connects to 4 communities
+- [[patches()]] - degree 9, connects to 3 communities
+- [[rect()]] - degree 5, connects to 3 communities
+- [[ball()]] - degree 3, connects to 1 community
+- [[turned()_2]] - degree 3, connects to 1 community

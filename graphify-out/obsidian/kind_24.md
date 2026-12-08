@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Fixture Part Writers"
-location: "L129"
+community: "Community 38"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_38
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:129)
+in [[curves.h]] · [src/boundary/curves.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:31)
 
 ```cpp
-  std::string_view kind;
+  brep::SurfaceKind kind = brep::SurfaceKind::Plane;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindRule]] - `defines` [EXTRACTED]
+- [[Carrier]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_38

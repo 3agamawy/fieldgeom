@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 103 lines
+File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h) · 112 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
 - 2026-12-05 · `dd8be2a65` · brep: a face set carries the content id of its solid
@@ -36,7 +37,7 @@ Opening comment:
 // A FaceSet never changes after it is built, and any number of threads may query it at once.
 ```
 
-> [!abstract]- Full source (103 lines)
+> [!abstract]- Full source (112 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -63,10 +64,12 @@ Opening comment:
 >
 > struct FaceSetInfo {
 >   std::uint32_t faces = 0;       // faces of the solid
->   std::uint32_t exact = 0;       // evaluated exactly
+>   std::uint32_t exact = 0;       // evaluated
+>   std::uint32_t freeform = 0;    // of those, the ones evaluated as patches (brep/patch.h)
 >   std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
 >   std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
 >   bool closed = false;           // every shell is closed, so inside and outside exist
+>   bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
 >   bool inside_out = false;       // the faces point into the material: read the other way round
 >   double tolerance = 0.0;        // the largest gap measured in the solid, in mm
 >   Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
@@ -81,7 +84,8 @@ Opening comment:
 >   None,      // not found: the value spans both signs
 >   Surface,   // the point is on the surface within the bound, so no sign is needed
 >   Features,  // from the nearest face, edge or vertex
->   Rays       // by counting crossings along a ray, because the nearest feature could not tell
+>   Rays,      // by counting crossings along a ray, because the nearest feature could not tell
+>   Walk       // from another point with no surface between the two, because rays could not tell
 > };
 >
 > struct FaceSetSample {
@@ -94,7 +98,9 @@ Opening comment:
 >   // A box that contains a point of the surface, a nearest one up to the width of `value`.
 >   bool has_closest = false;
 >   IVec3 closest;
->   Vec3 gradient;                  // unit vector: the direction in which the distance grows
+>   double clear =
+>       0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
+>   Vec3 gradient;  // unit vector: the direction in which the distance grows
 >   std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
 >   SignBy sign_by = SignBy::None;
 > };
@@ -102,7 +108,8 @@ Opening comment:
 > struct FaceSetQuery {
 >   bool hierarchy = true;  // false: test every face, for checking the hierarchy against
 >   bool rays_only =
->       false;  // true: take the sign from rays alone, for checking the other rule against
+>       false;         // true: take the sign from rays alone, for checking the other rule against
+>   bool walk = true;  // false: do not walk to another point for the sign
 > };
 >
 > class FaceSet {
@@ -113,6 +120,9 @@ Opening comment:
 >   //   face_set.unbounded (error): a face has no box either
 >   //   face_set.open (error): the solid is not closed, so it has no inside
 >   //   face_set.inside_out (warning): the solid is read the other way round
+>   //   face_set.crossing (error): the surface passes through itself, so it has no clear inside.
+>   //     Only looked for in solids with freeform faces, at a fixed number of places: when nothing
+>   //     is found, nothing is proven
 >   // Never returns null.
 >   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
 >                                               double tolerance, Diagnostics& diagnostics);
@@ -129,7 +139,7 @@ Opening comment:
 >   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
 >   Tri in_trim(std::uint32_t face, const Vec3& q) const;
 >   // Is p inside the solid, by counting crossings along rays alone? This does not use any face
->   // normal. Maybe: no ray gave an answer.
+>   // normal. Maybe: no ray gave an answer. A ray that may meet a freeform face gives none.
 >   Tri inside_by_rays(const Vec3& p) const;
 >
 >   struct Data;
@@ -150,9 +160,9 @@ Opening comment:
 - [[FaceSetInfo]] - `contains` [EXTRACTED]
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
-- [[Model_12]] - `imports` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
@@ -170,6 +180,7 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
+- [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 284"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_40
 ---
 
 # cstring
@@ -25,6 +25,7 @@ tags:
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
+- [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[native.cpp]] - `imports` [EXTRACTED]
 - [[part21.cpp]] - `imports` [EXTRACTED]
 - [[source.cpp]] - `imports` [EXTRACTED]
@@ -32,4 +33,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_284
+#graphify/concept #graphify/EXTRACTED #community/Community_40

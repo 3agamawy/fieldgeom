@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 128"
-location: "L521"
+location: "L538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:521](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:521)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:538](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:538)
 
 ```cpp
 // A file may refer to the same face a hundred thousand times. The reader stops at a budget
 // that an honest file of the same size cannot reach, and says so once.
 // ---------------------------------------------------------------- B-spline surfaces
-// A B-spline surface is not evaluated before P5. What the reader keeps of it is a box: the
-// surface lies inside the box of its control points as long as every weight is positive.
+// The reader keeps the data of a B-spline surface and a box: the surface lies inside the box of its
+// control points as long as every weight is positive.
 const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
   const fg::brep::Surface* found = nullptr;
   int count = 0;
@@ -31,7 +31,7 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
         found = &s;
         ++count;
       } else {
-        EXPECT_FALSE(s.boxed) << "only a surface that is not evaluated carries a box";
+        EXPECT_FALSE(s.boxed) << "only a B-spline surface carries a box";
       }
     }
   }
@@ -43,7 +43,7 @@ const fg::brep::Surface* spline_surface(const fg::io::ImportResult& r) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[Surface_4]] - `references` [EXTRACTED]
+- [[Surface_5]] - `references` [EXTRACTED]
 - [[TEST()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 

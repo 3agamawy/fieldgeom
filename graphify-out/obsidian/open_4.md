@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 129"
-location: "L112"
+community: "Community 214"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_214
 ---
 
 # open
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:112)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:76)
 
 ```cpp
-  Array<Place> places;  // of the cells
-  Array<u32> open;      // of the cells: the surface may pass through
+  // Faces of a cut that are beyond the whole part, a bit for each: there the cut goes on without
+  // end.
+  std::uint32_t open;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tree]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_214

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L1061"
+community: "Community 151"
+location: "L1132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # next_edge_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1061](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1061)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1132](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1132)
 
 ```cpp
   std::uint32_t next_edge_ = 0;
@@ -24,4 +24,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1061](vscode://file/C:
 ## Connections
 - [[Dump]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

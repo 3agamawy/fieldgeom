@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 47"
+community: "Community 133"
 location: "L80"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # A stop report of at most 12 lines after each step
@@ -20,10 +20,10 @@ tags:
 > start step 2. A general "continue", or a reply about something else, does not open the gate. The
 > rule in `PROJECT_BRIEF.md` section 9 that P1 to P6 run without waiting does not apply here.
 
-Open in VS Code: [docs/COST_PLAN.md:80](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:80)
+Open in VS Code: [docs/COST_PLAN.md:81](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:81)
 <!-- context:end -->
 
 ## Connections
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_133

@@ -1,0 +1,38 @@
+---
+source_file: "include/fieldgeom/brep/patch.h"
+type: "code"
+community: "Community 155"
+location: "L92"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_155
+---
+
+# BoundaryRun
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::brep::BoundaryRun` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:92)
+
+```cpp
+// One edge of a face's boundary, run the way its loop runs it.
+struct BoundaryRun {
+  std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
+  int steps = 16;                         // how many equal steps show its shape
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-follow()_1]] - `references` [EXTRACTED]
+- [[dot-run()_12]] - `references` [EXTRACTED]
+- [[dot-walk()_2]] - `references` [EXTRACTED]
+- [[PatchFacebuild()]] - `references` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
+- [[function_1]] - `references` [EXTRACTED]
+- [[patch.h]] - `contains` [EXTRACTED]
+- [[steps]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_155

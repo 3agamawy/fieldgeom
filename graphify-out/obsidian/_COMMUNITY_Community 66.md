@@ -27,8 +27,8 @@ Where its members come from:
 - [[plan_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vector_84]] - code
-- [[view_8]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vector_92]] - code
+- [[view_9]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 

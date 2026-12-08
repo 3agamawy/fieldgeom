@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L438"
+location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:438](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:438)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:447](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:447)
 
 ```cpp
   // An edge and its ends as entries of a cell.
@@ -29,7 +29,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:438](vscode://file/C:/User
       const PFace& b = d_.faces[e.face[1]];
       IVec3 na;
       IVec3 nb;
-      if (!a.exact || !b.exact || !normal_at(a.g, IVec3(x), na) || !normal_at(b.g, IVec3(x), nb)) {
+      if (!a.exact || !b.exact || !face_normal(a, IVec3(x), na) || !face_normal(b, IVec3(x), nb)) {
         return Vec3{};
       }
       return (d_.flip * a.sense) * na.mid() + (d_.flip * b.sense) * nb.mid();
@@ -64,9 +64,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:438](vscode://file/C:/User
 - [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
-- [[normal_at()]] - `calls` [INFERRED]
+- [[face_normal()]] - `calls` [INFERRED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

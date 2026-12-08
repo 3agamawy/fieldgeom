@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 240"
+community: "Community 78"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_78
 ---
 
 # read_spline()
@@ -48,10 +48,10 @@ void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
 
 ## Connections
 - [[Curve_1]] - `references` [EXTRACTED]
-- [[Edge]] - `references` [EXTRACTED]
+- [[Edge_1]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_78

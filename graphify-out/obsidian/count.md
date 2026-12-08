@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 116"
-location: "L160"
+community: "Community 111"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_111
 ---
 
 # count
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:160)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:209](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:209)
 
 ```cpp
-  std::uint32_t count = 0;
+  float floor = kFar;       // none of the balls that need a closer look has less clearance
+  float rest = kFar;        // nor has any other ball that was not asked about
+  std::uint32_t count = 0;  // of those that need it. More than kMost: the pose is done anew
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sheet]] - `defines` [EXTRACTED]
+- [[Later]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_111

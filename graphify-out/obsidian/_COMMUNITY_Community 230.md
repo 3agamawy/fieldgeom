@@ -21,7 +21,7 @@ Where its members come from:
 - [[Eval]] - code
 - [[OffsetsScaleAndComplement]] - code
 - [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_8]] - code - tests/eval_test.cpp
+- [[TEST()_11]] - code - tests/eval_test.cpp
 - [[TheBlockWithAHole]] - code
 - [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
 - [[TouchingPartsReportABoundOnly]] - code
@@ -29,9 +29,9 @@ Where its members come from:
 - [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
 - [[block_2]] - code - tests/eval_test.cpp
 - [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[g_2]] - code - tests/eval_test.cpp
+- [[g_3]] - code - tests/eval_test.cpp
 - [[hole]] - code - tests/eval_test.cpp
-- [[part_7]] - code - tests/eval_test.cpp
+- [[part_9]] - code - tests/eval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,6 +48,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[TEST()_8]] - degree 21, connects to 5 communities
+- [[TEST()_11]] - degree 21, connects to 5 communities
 - [[Block]] - degree 8, connects to 2 communities
 - [[block_with_hole()_1]] - degree 3, connects to 1 community

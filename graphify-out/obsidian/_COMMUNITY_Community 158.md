@@ -29,9 +29,9 @@ Where its members come from:
 - [[margin]] - code - include/fieldgeom/brep/bricks.h
 - [[most_error]] - code - include/fieldgeom/brep/bricks.h
 - [[motion_options()]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_9]] - code
+- [[shared_ptr_13]] - code
 - [[threads_2]] - code - include/fieldgeom/brep/bricks.h
-- [[uint32_t_19]] - code
+- [[uint32_t_18]] - code
 - [[worth]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
@@ -43,10 +43,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 162]]
-- 5 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 268]]
 - 2 edges to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 17]]
@@ -55,7 +56,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[build_bricks()]] - degree 11, connects to 6 communities
-- [[brick_tables()]] - degree 11, connects to 3 communities
+- [[brick_tables()]] - degree 11, connects to 4 communities
 - [[dot-Filler()]] - degree 5, connects to 3 communities
 - [[BrickOptions]] - degree 16, connects to 2 communities
 - [[dot-data()_1]] - degree 3, connects to 2 communities

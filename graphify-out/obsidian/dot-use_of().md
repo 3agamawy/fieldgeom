@@ -22,7 +22,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:629](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_1]] - `calls` [EXTRACTED]
+- [[dot-finish()_2]] - `calls` [EXTRACTED]
 - [[dot-from()]] - `calls` [EXTRACTED]
 - [[dot-leaving()]] - `calls` [EXTRACTED]
 - [[dot-split()_1]] - `calls` [EXTRACTED]

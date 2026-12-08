@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_173
 ---
 
 # simulator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/simulator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp) · 435 lines
+File [src/api/simulator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp) · 437 lines
 
 Recent commits:
 
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (435 lines)
+> [!abstract]- Full source (437 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "simulator.h"
@@ -78,7 +79,9 @@ Opening comment:
 >     if (scene == nullptr) return out;
 >     out.program = scene->program;
 >   }
->   compile::make_formula(*out.program, out.formula, out.why);
+>   if (compile::make_formula(*out.program, out.formula, out.why)) {
+>     compile::make_edges(*out.program, out.formula);
+>   }
 >   return out;
 > }
 >
@@ -471,8 +474,7 @@ Opening comment:
 - [[dot-prepare()]] - `contains` [EXTRACTED]
 - [[dot-run()_1]] - `contains` [EXTRACTED]
 - [[dot-simulate()_1]] - `contains` [EXTRACTED]
-- [[Clock_6]] - `contains` [EXTRACTED]
-- [[Formula_10]] - `imports` [EXTRACTED]
+- [[Clock_3]] - `contains` [EXTRACTED]
 - [[Numbers_1]] - `imports` [EXTRACTED]
 - [[Version_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -481,13 +483,14 @@ Opening comment:
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
 - [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[since()_1]] - `contains` [EXTRACTED]
-- [[thread_3]] - `imports` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_173

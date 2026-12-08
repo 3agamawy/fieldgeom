@@ -31,7 +31,7 @@ inline Frame3 frame_of(const Graph& g, const Node& n) {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
-- [[Node_2]] - `references` [EXTRACTED]
+- [[Node_3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[plain_field()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]

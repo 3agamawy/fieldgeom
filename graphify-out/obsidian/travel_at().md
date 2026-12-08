@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 86"
+community: "Community 6"
 location: "L834"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_6
 ---
 
 # travel_at()
@@ -52,4 +52,4 @@ Vec3 travel_at(const PieceCurve& c, bool at_end) {
 - [[norm()_4]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_6

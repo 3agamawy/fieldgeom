@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/tessellate.cpp"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 55"
-location: "L30"
+community: "Community 236"
+location: "L1108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_236
 ---
 
 # grow()
@@ -14,27 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:30)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1108](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1108)
 
-```cpp
-void grow(Extent& e, Vec3 p) {
-  if (!is_finite(p)) return;  // a placement far outside the range of numbers: never in a box
-  if (!e.valid) {
-    e.min = e.max = p;
-    e.valid = true;
-    return;
-  }
-  e.min = {std::min(e.min.x, p.x), std::min(e.min.y, p.y), std::min(e.min.z, p.z)};
-  e.max = {std::max(e.max.x, p.x), std::max(e.max.y, p.y), std::max(e.max.z, p.z)};
-}
+```python
+    def grow(b, p):
+        for i in range(3):
+            b[0][i] = min(b[0][i], p[i])
+            b[1][i] = max(b[1][i], p[i])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[extent_of()]] - `calls` [EXTRACTED]
-- [[merge()_1]] - `calls` [EXTRACTED]
-- [[tessellate.cpp]] - `contains` [EXTRACTED]
+- [[emit_solid()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_236

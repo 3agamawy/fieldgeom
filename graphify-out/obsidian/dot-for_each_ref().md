@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 149"
-location: "L146"
+location: "L148"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::for_each_ref` · in [[reader_impl.h]] · [src/step/reader_impl.h:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:146)
+`fg::step::Reader::for_each_ref` · in [[reader_impl.h]] · [src/step/reader_impl.h:148](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:148)
 
 ```cpp
   // Calls fn(target) for every reference the instance holds.

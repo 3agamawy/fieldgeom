@@ -69,8 +69,8 @@ Opening comment:
 - [[BrickEngineempty()]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
-- [[devices()_1]] - `contains` [EXTRACTED]
-- [[pinned()_1]] - `contains` [EXTRACTED]
-- [[unpin()_1]] - `contains` [EXTRACTED]
+- [[devices()]] - `contains` [EXTRACTED]
+- [[pinned()]] - `contains` [EXTRACTED]
+- [[unpin()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 28"
-location: "L177"
+community: "Community 131"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_131
 ---
 
 # kKept
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:177](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:177)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:179](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:179)
 
 ```text
   static constexpr std::size_t kKept = std::size_t{1} << 28;
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:177](vscode://file/C:/Users/3
 ## Connections
 - [[OnCard]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_131

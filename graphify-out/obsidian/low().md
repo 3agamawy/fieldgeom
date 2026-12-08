@@ -23,8 +23,8 @@ double low(const BSplineCurve& c) { return c.knots[c.degree]; }
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
-- [[by_definition()]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[by_definition()_1]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

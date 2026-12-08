@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 187"
-location: "L88"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:88)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:39)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:88](vscode://file/C:/Users
 <!-- context:end -->
 
 ## Connections
-- [[Surface]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

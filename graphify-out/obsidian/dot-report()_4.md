@@ -23,6 +23,6 @@ in [[job.cpp]] · [src/core/job.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom
 
 ## Connections
 - [[NullJobContext]] - `method` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

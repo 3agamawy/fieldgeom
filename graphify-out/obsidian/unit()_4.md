@@ -26,7 +26,7 @@ Vec3 unit(const Vec3& v) { return v / norm(v); }
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[frame_about()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[plane_cylinder()]] - `calls` [EXTRACTED]

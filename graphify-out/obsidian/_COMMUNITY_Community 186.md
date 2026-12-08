@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 26
 ---
 
 # Community 186
 
-**Members:** 31 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[Commands as built in step 2c eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4)]] - concept - docs/ARCHITECTURE.md
 - [[FaceSet_7]] - code
-- [[Model_7]] - code
+- [[Features as built in step 2c Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fggraph, stored in the shape file; owner_of and resolve by name only; not built recognition, datu_b82a127e]] - concept - docs/ARCHITECTURE.md
+- [[L12 a datum holds fixed numbers or parameters point, axis, plane or frame]] - rationale - docs/DECISIONS.md
+- [[L1 features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1]] - rationale - docs/DECISIONS.md
+- [[L8 edits are eleven typed commands, applied all or none; their JSON form comes with the service (P4)]] - rationale - docs/DECISIONS.md
+- [[Model_8]] - code
 - [[Scene_13]] - code
-- [[Version]] - code - include/fieldgeom/version.h
-- [[any_place()_1]] - code - apps/fg/fingerprint.cpp
-- [[charconv]] - concept
+- [[any_place()]] - code - apps/fg/fingerprint.cpp
 - [[check()_1]] - code - apps/fg/fingerprint.cpp
-- [[edited()]] - code - apps/fg/model.cpp
+- [[compare]] - concept
+- [[feature.h]] - code - include/fieldgeom/graph/feature.h
+- [[featurecheck.h]] - code - include/fieldgeom/feature/check.h
 - [[fgfingerprint.cpp]] - code - apps/fg/fingerprint.cpp
-- [[fgmodel.cpp]] - code - apps/fg/model.cpp
 - [[fingerprint()]] - code - apps/fg/fingerprint.cpp
-- [[harness.cpp]] - code - bench/harness.cpp
-- [[json_value.cpp]] - code - src/core/json_value.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[major_version]] - code - include/fieldgeom/version.h
-- [[minor_version]] - code - include/fieldgeom/version.h
-- [[mt19937_64_4]] - code
-- [[patch_version]] - code - include/fieldgeom/version.h
-- [[psapi]] - concept
-- [[resource_1]] - concept
+- [[graph.h]] - code - include/fieldgeom/graph/graph.h
+- [[graphfingerprint.h]] - code - include/fieldgeom/graph/fingerprint.h
+- [[history.h]] - code - include/fieldgeom/graph/history.h
+- [[mt19937_64_5]] - code
 - [[shape()_1]] - code - apps/fg/fingerprint.cpp
+- [[shape.h]] - code - include/fieldgeom/graph/shape.h
 - [[short_number()]] - code - apps/fg/fingerprint.cpp
-- [[string_24]] - code
-- [[string_25]] - code
-- [[system_error]] - concept
-- [[text_of()_2]] - code - apps/fg/model.cpp
-- [[uint32_t_25]] - code
-- [[vector_31]] - code
-- [[vector_32]] - code
-- [[version.h]] - code - include/fieldgeom/version.h
-- [[windows]] - concept
+- [[string_26]] - code
+- [[uint32_t_28]] - code
+- [[variant]] - concept
+- [[vector_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,39 +49,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 40]]
-- 11 edges to [[_COMMUNITY_Community 173]]
-- 7 edges to [[_COMMUNITY_Community 153]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 238]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 22 edges to [[_COMMUNITY_Community 26]]
+- 22 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Community 87]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_Community 80]]
+- 6 edges to [[_COMMUNITY_Community 173]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 178]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 252]]
+- 2 edges to [[_COMMUNITY_Community 216]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 233]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 297]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 299]]
 
 ## Top bridge nodes
-- [[harness.cpp]] - degree 30, connects to 10 communities
-- [[charconv]] - degree 12, connects to 8 communities
-- [[fgfingerprint.cpp]] - degree 17, connects to 6 communities
-- [[fgmodel.cpp]] - degree 14, connects to 6 communities
-- [[load_model()]] - degree 11, connects to 6 communities
+- [[graph.h]] - degree 29, connects to 13 communities
+- [[feature.h]] - degree 38, connects to 9 communities
+- [[featurecheck.h]] - degree 18, connects to 9 communities
+- [[shape.h]] - degree 21, connects to 7 communities
+- [[history.h]] - degree 30, connects to 6 communities

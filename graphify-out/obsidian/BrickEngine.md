@@ -59,7 +59,7 @@ class BrickEngine {
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_1]] - `method` [EXTRACTED]
+- [[dot-build()_2]] - `method` [EXTRACTED]
 - [[dot-copy()]] - `method` [EXTRACTED]
 - [[dot-create()_3]] - `method` [EXTRACTED]
 - [[dot-designs()]] - `method` [EXTRACTED]

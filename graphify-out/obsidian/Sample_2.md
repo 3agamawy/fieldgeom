@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 119"
+community: "Community 155"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_155
 ---
 
 # Sample
@@ -13,11 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+`fg::brep::PatchTracer::Sample` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:117](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:117)
+
+```cpp
+  struct Sample {
+    double t = 0.0;
+    double at[2] = {0.0, 0.0};
+    double e = 0.0, f = 0.0, g = 0.0;  // how long steps in u and v are on the surface here
+    double off = 0.0;  // how far the boundary strays up to the next sample, in scaled parameters
+  };
+```
 <!-- context:end -->
 
 ## Connections
-- [[probe()]] - `references` [EXTRACTED]
-- [[slice()]] - `references` [EXTRACTED]
+- [[dot-add()_11]] - `references` [EXTRACTED]
+- [[dot-settle()_2]] - `references` [EXTRACTED]
+- [[dot-simplify()]] - `references` [EXTRACTED]
+- [[dot-stray()]] - `references` [EXTRACTED]
+- [[dot-to_its_side()]] - `references` [EXTRACTED]
+- [[dot-walk()_2]] - `references` [EXTRACTED]
+- [[PatchTracer]] - `contains` [EXTRACTED]
+- [[at_7]] - `defines` [EXTRACTED]
+- [[e_1]] - `defines` [EXTRACTED]
+- [[f_1]] - `defines` [EXTRACTED]
+- [[g_1]] - `defines` [EXTRACTED]
+- [[off_1]] - `defines` [EXTRACTED]
+- [[t]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_155

@@ -25,6 +25,5 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:150](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Cell_1]] - `defines` [EXTRACTED]
-- [[TEST()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_246

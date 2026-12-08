@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 145
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-bytes()]] - code - include/fieldgeom/brep/bricks.h
 - [[dot-data()]] - code - src/brep/bricks_build.cpp
 - [[dot-view()]] - code - include/fieldgeom/brep/bricks.h
+- [[Answer_2]] - code
 - [[Bricks]] - code - include/fieldgeom/brep/bricks.h
 - [[Bricksview()]] - code - src/brep/bricks_build.cpp
 - [[Cell_3]] - code
@@ -24,18 +25,19 @@ Where its members come from:
 - [[Fine_4]] - code
 - [[Placed_5]] - code
 - [[Tables_1]] - code - include/fieldgeom/brep/bricks.h
+- [[View_3]] - code
 - [[cells_2]] - code - include/fieldgeom/brep/bricks.h
-- [[evaluate()]] - code - src/brep/bricks_build.cpp
+- [[evaluate()_1]] - code - src/brep/bricks_build.cpp
 - [[fine_3]] - code - include/fieldgeom/brep/bricks.h
 - [[grid_1]] - code - include/fieldgeom/brep/bricks.h
 - [[nodes_3]] - code - include/fieldgeom/brep/bricks.h
 - [[set_3]] - code - include/fieldgeom/brep/bricks.h
-- [[shape_8]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_7]] - code
+- [[shape_9]] - code - include/fieldgeom/brep/bricks.h
+- [[shared_ptr_8]] - code
 - [[slack_2]] - code - include/fieldgeom/brep/bricks.h
 - [[span_7]] - code
 - [[tables_3]] - code - include/fieldgeom/brep/bricks.h
-- [[vector_20]] - code
+- [[vector_23]] - code
 - [[words_1]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
@@ -49,13 +51,12 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 162]]
 - 3 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 170]]
 - 2 edges to [[_COMMUNITY_Community 158]]
 - 2 edges to [[_COMMUNITY_Community 250]]
-- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 236]]
+- 2 edges to [[_COMMUNITY_Community 268]]
+- 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 29]]
@@ -64,7 +65,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Bricks]] - degree 41, connects to 12 communities
-- [[evaluate()]] - degree 8, connects to 3 communities
-- [[Bricksview()]] - degree 4, connects to 2 communities
+- [[evaluate()_1]] - degree 8, connects to 2 communities
+- [[Bricksview()]] - degree 4, connects to 1 community
 - [[Tables_1]] - degree 2, connects to 1 community
 - [[dot-data()]] - degree 2, connects to 1 community

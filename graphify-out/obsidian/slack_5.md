@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 253"
-location: "L463"
+location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:463](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:463)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:505](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:505)
 
 ```cpp
   V main;  // off an edge of a shape: the way to the one of its faces that is farther off

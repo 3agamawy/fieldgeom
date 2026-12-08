@@ -62,7 +62,7 @@ bool settle(const FaceSet::Data& d, const Path& path, const Ends& ends, bool clo
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Ends_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]

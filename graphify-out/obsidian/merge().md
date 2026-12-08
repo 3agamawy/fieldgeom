@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
 community: "Community 111"
-location: "L334"
+location: "L449"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:334](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:334)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:449](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:449)
 
 ```cpp
 FG_HD void merge(Score& a, const Score& b) {
@@ -30,9 +30,10 @@ FG_HD void merge(Score& a, const Score& b) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-score()_1]] - `calls` [INFERRED]
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[nearer()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]

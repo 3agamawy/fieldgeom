@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L291"
+location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:291](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:291)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:300](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:300)
 
 ```cpp
   struct Points {
@@ -40,15 +40,15 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:291](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_4]] - `method` [EXTRACTED]
+- [[dot-add()_5]] - `method` [EXTRACTED]
 - [[dot-edge_entries()]] - `references` [EXTRACTED]
 - [[Filler]] - `contains` [EXTRACTED]
 - [[Point_1]] - `references` [EXTRACTED]
 - [[all]] - `defines` [EXTRACTED]
-- [[at_3]] - `defines` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[at_8]] - `defines` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_96]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

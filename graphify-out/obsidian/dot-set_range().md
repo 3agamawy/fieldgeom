@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L171"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::set_range` · in [[reader_impl.h]] · [src/step/reader_impl.h:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:171)
+`fg::step::Reader::set_range` · in [[reader_impl.h]] · [src/step/reader_impl.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:181)
 
 ```cpp
   // --- topology (reader_topology.cpp) ----------------------------------------------------------

@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L328"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:328](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:328)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:329)
 
 ```cpp
 ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
@@ -55,7 +55,18 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
         const SurfaceKind kind =
             has_surface ? model.surfaces[face.surface].kind : SurfaceKind::Unsupported;
         ++sc.faces_by_kind[static_cast<int>(kind)];
-        const bool exact_surface = has_surface && is_exact(kind);
+        // A freeform surface is measured as a whole, without the face's boundary.
+        PatchFace whole;
+        PatchSurface patches;
+        const bool freeform = has_surface && !is_exact(kind) &&
+                              is_freeform(model, model.surfaces[face.surface]) &&
+                              patches_of(model, face, patches) == nullptr &&
+                              whole.build(std::move(patches), 1.0, {}, 0.0) == nullptr;
+        const bool exact_surface = (has_surface && is_exact(kind)) || freeform;
+        const auto off = [&](Vec3 p) {
+          return freeform ? whole.nearest_untrimmed(p).hi
+                          : distance_to(model.surfaces[face.surface], p);
+        };
         for (const Loop& loop : face.loops) {
           // A gap that is not a number is no measurement: it is left out.
           const auto gap = [&](double g, const char* first, const SourceRef& a, const char* second,
@@ -68,8 +79,7 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
           };
           if (loop.coedges.empty() && loop.vertex < model.vertices.size() && exact_surface) {
             const Vertex& alone = model.vertices[loop.vertex];
-            gap(distance_to(model.surfaces[face.surface], alone.point), "vertex", alone.source,
-                "the surface of face", face.source);
+            gap(off(alone.point), "vertex", alone.source, "the surface of face", face.source);
           }
           for (const CoEdge& ce : loop.coedges) {
             if (!valid(model, ce)) continue;
@@ -87,18 +97,8 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
                     "its first vertex", model.vertices[e.v0].source);
                 gap(norm(end - model.vertices[e.v1].point), "the curve of edge", e.source,
                     "its second vertex", model.vertices[e.v1].source);
-              }
-            }
-            if (steps == 0 || !exact_surface) {
-              ++sc.unmeasured;
-              continue;
-            }
-            const Surface& surface = model.surfaces[face.surface];
-            for (int k = 0; k <= steps; ++k) {
-              Vec3 p;
-              if (point_on(model, e, e.t0 + (e.t1 - e.t0) * k / steps, p)) {
 ```
-*… 29 more lines: [src/brep/check.cpp:328-436](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:328)*
+*… 37 more lines: [src/brep/check.cpp:329-445](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:329)*
 <!-- context:end -->
 
 ## Connections
@@ -108,10 +108,15 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[Model_3]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[P1.7 validation and measured tolerance]] - `implements` [INFERRED]
+- [[PatchFace]] - `references` [INFERRED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[distance_to()]] - `calls` [EXTRACTED]
+- [[dot()_2]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
+- [[is_freeform()]] - `calls` [INFERRED]
 - [[number()]] - `calls` [EXTRACTED]
+- [[patches_of()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[ref()]] - `calls` [EXTRACTED]

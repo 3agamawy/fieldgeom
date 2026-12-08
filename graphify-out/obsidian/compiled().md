@@ -27,7 +27,7 @@ std::shared_ptr<const fg::compile::Program> compiled(const Shape& s) {
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_7]] - `references` [EXTRACTED]
+- [[Shape_8]] - `references` [EXTRACTED]
 - [[TEST()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_4]] - `references` [EXTRACTED]

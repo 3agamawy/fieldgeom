@@ -1,0 +1,37 @@
+---
+source_file: "src/api/gpu_evaluator.h"
+type: "code"
+community: "Community 304"
+location: "L88"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_304
+---
+
+# Kept
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::GpuKeeper::Kept` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:88)
+
+```cpp
+  struct Kept {
+    bool tried = false;
+    std::shared_ptr<CardEvaluator> evaluator;
+    std::string why;
+  };
+```
+<!-- context:end -->
+
+## Connections
+- [[CardEvaluator]] - `references` [EXTRACTED]
+- [[GpuKeeper]] - `defines` [EXTRACTED]
+- [[evaluator_2]] - `defines` [EXTRACTED]
+- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
+- [[tried]] - `defines` [EXTRACTED]
+- [[why_6]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_304

@@ -95,9 +95,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:178](vscode://file/C:/Users/3agamawy
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-side()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[Leaf_3]] - `references` [EXTRACTED]
+- [[Leaf_5]] - `references` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[grown()]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[rotate()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

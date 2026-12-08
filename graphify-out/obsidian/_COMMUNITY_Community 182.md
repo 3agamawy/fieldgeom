@@ -17,14 +17,14 @@ Where its members come from:
 - [[dot-operator()()_6]] - code - include/fieldgeom/brep/brick_fine.h
 - [[Fine]] - code - include/fieldgeom/brep/brick_fine.h
 - [[FineVote]] - code - include/fieldgeom/brep/brick_fine.h
-- [[error_2]] - code - include/fieldgeom/brep/brick_fine.h
+- [[error_1]] - code - include/fieldgeom/brep/brick_fine.h
 - [[face_at]] - code - include/fieldgeom/brep/brick_fine.h
 - [[fine_6]] - code - include/fieldgeom/brep/brick_fine.h
 - [[mid]] - code - include/fieldgeom/brep/brick_fine.h
 - [[names_1]] - code - include/fieldgeom/brep/brick_fine.h
 - [[p_5]] - code - include/fieldgeom/brep/brick_fine.h
-- [[parts_2]] - code - include/fieldgeom/brep/brick_fine.h
-- [[uint32_t_24]] - code
+- [[parts_4]] - code - include/fieldgeom/brep/brick_fine.h
+- [[uint32_t_27]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +35,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 223]]
+- 3 edges to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 211"
-location: "L257"
+community: "Community 177"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_177
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:257](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:257)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:32)
 
 ```cpp
-  std::uint32_t face;
+  IVec3 closest;           // contains a point that is exactly on the surface: a nearest one
+  Vec3 gradient;           // unit vector, the direction in which the distance grows fastest
+  std::uint32_t face = 0;  // the face of the primitive that `closest` is on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `defines` [EXTRACTED]
+- [[Sample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_177

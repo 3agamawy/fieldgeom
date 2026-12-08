@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/entity_table.inc"
 type: "code"
-community: "Community 200"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_43
 ---
 
 # entity_table.inc
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/step/entity_table.inc](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/entity_table.inc) · 297 lines
+File [src/step/entity_table.inc](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/entity_table.inc) · 301 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `9f2e69ce4` · P1.0: verify format sources, add checked entity table
 
@@ -39,12 +40,12 @@ Opening comment:
 // FG_CLASS(pattern, role, "label")
 //   What happens to an instance of a type that nothing the reader uses refers to. The first
 //   matching line wins. A pattern may begin or end with "*". Roles:
-//     Deferred     geometry that will be read in P5; today its faces are bound-only
+//     Deferred     B-spline geometry of a form that is not read; a face on it is bound-only
 //     Unsupported  geometry that is not read
 //     Ignored      not geometry: presentation, annotation, administration, property values
 ```
 
-> [!abstract]- Full source (297 lines)
+> [!abstract]- Full source (301 lines)
 > ```cpp
 > // The STEP entity types the reader understands. Included by src/step/schema.cpp.
 > //
@@ -61,7 +62,7 @@ Opening comment:
 > // FG_CLASS(pattern, role, "label")
 > //   What happens to an instance of a type that nothing the reader uses refers to. The first
 > //   matching line wins. A pattern may begin or end with "*". Roles:
-> //     Deferred     geometry that will be read in P5; today its faces are bound-only
+> //     Deferred     B-spline geometry of a form that is not read; a face on it is bound-only
 > //     Unsupported  geometry that is not read
 > //     Ignored      not geometry: presentation, annotation, administration, property values
 >
@@ -238,14 +239,18 @@ Opening comment:
 > FG_CLASS("BEZIER_CURVE", Known, "")
 > FG_CLASS("UNIFORM_CURVE", Known, "")
 > FG_CLASS("QUASI_UNIFORM_CURVE", Known, "")
-> // Geometry that P5 will read.
-> FG_CLASS("B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
-> FG_CLASS("RATIONAL_B_SPLINE_*", Deferred, "B-spline geometry, read in P5")
-> FG_CLASS("BEZIER_*", Deferred, "B-spline geometry, read in P5")
-> FG_CLASS("UNIFORM_SURFACE", Deferred, "B-spline geometry, read in P5")
-> FG_CLASS("QUASI_UNIFORM_*", Deferred, "B-spline geometry, read in P5")
-> FG_CLASS("SURFACE_OF_REVOLUTION", Deferred, "surface of revolution, read in P5")
-> FG_CLASS("SURFACE_OF_LINEAR_EXTRUSION", Deferred, "extrusion surface, read in P5")
+> // So are B-spline surfaces.
+> FG_CLASS("B_SPLINE_SURFACE", Known, "")
+> FG_CLASS("B_SPLINE_SURFACE_WITH_KNOTS", Known, "")
+> FG_CLASS("RATIONAL_B_SPLINE_SURFACE", Known, "")
+> FG_CLASS("BEZIER_SURFACE", Known, "")
+> FG_CLASS("UNIFORM_SURFACE", Known, "")
+> FG_CLASS("QUASI_UNIFORM_SURFACE", Known, "")
+> // Relatives of them that no part is known to use.
+> FG_CLASS("B_SPLINE_*", Deferred, "B-spline geometry that is not read")
+> FG_CLASS("RATIONAL_B_SPLINE_*", Deferred, "B-spline geometry that is not read")
+> FG_CLASS("BEZIER_*", Deferred, "B-spline geometry that is not read")
+> FG_CLASS("QUASI_UNIFORM_*", Deferred, "B-spline geometry that is not read")
 > // Geometry that is not read.
 > FG_CLASS("DEGENERATE_TOROIDAL_SURFACE", Unsupported, "self-intersecting torus")
 > FG_CLASS("OFFSET_*", Unsupported, "offset curve or surface")
@@ -351,4 +356,4 @@ Opening comment:
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - `rationale_for` [EXTRACTED]
 - [[schema.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_43

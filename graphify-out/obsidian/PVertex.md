@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 122"
-location: "L42"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PVertex` · in [[face_set_data.h]] · [src/brep/face_set_data.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:42)
+`fg::brep::PVertex` · in [[face_set_data.h]] · [src/brep/face_set_data.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:44)
 
 ```cpp
 struct PVertex {

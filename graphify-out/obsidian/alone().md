@@ -1,0 +1,42 @@
+---
+source_file: "tests/patch_test.cpp"
+type: "code"
+community: "Community 175"
+location: "L113"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_175
+---
+
+# alone()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[patch_test.cpp]] · [tests/patch_test.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:113)
+
+```cpp
+// A model whose only face is the whole surface.
+Model alone(const BSplineSurface& s) {
+  Model m;
+  m.spline_surfaces.push_back(s);
+  Surface surface;
+  surface.kind = SurfaceKind::BSpline;
+  surface.spline = 0;
+  m.surfaces.push_back(surface);
+  Face face;
+  face.surface = 0;
+  m.faces.push_back(face);
+  return m;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[BSplineSurface]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_175

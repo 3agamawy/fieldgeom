@@ -31,7 +31,7 @@ struct Term {
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_2]] - `references` [EXTRACTED]
+- [[dot-build()_3]] - `references` [EXTRACTED]
 - [[dot-count()_2]] - `references` [EXTRACTED]
 - [[dot-gather()]] - `references` [EXTRACTED]
 - [[dot-is_sum()]] - `references` [EXTRACTED]
@@ -42,19 +42,19 @@ struct Term {
 - [[Kind_13]] - `references` [EXTRACTED]
 - [[Op]] - `references` [EXTRACTED]
 - [[ResourceId]] - `references` [EXTRACTED]
-- [[array_9]] - `references` [EXTRACTED]
-- [[at_10]] - `defines` [EXTRACTED]
+- [[array_8]] - `references` [EXTRACTED]
+- [[at_15]] - `defines` [EXTRACTED]
 - [[by_2]] - `defines` [EXTRACTED]
 - [[collect()_1]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[in_2]] - `defines` [EXTRACTED]
 - [[kind_14]] - `defines` [EXTRACTED]
-- [[name_21]] - `defines` [EXTRACTED]
+- [[name_18]] - `defines` [EXTRACTED]
 - [[op_4]] - `defines` [EXTRACTED]
 - [[points_of()]] - `references` [EXTRACTED]
-- [[size_5]] - `defines` [EXTRACTED]
+- [[size_4]] - `defines` [EXTRACTED]
 - [[solid_8]] - `defines` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 278"
-location: "L58"
+community: "Community 190"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_190
 ---
 
 # cuts
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:58)
+in [[patch.cpp]] · [src/brep/patch.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:173)
 
 ```cpp
-  Kept<std::vector<Curve>> meets;                                  // by two surfaces and a box
-  Kept<std::unordered_map<std::string, std::vector<Split>>> cuts;  // by a curve, then a surface
+  std::vector<double> cuts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[MemoryImpl]] - `defines` [EXTRACTED]
+- [[Profile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_190

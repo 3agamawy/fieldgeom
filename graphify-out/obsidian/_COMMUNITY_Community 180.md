@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 16
 ---
 
 # Community 180
 
-**Members:** 22 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,22 +18,16 @@ Where its members come from:
 - [[dot-surface()_1]] - code - include/fieldgeom/api/engine.h
 - [[FormulaEvaluatoruse()]] - code - src/api/formula_evaluator.cpp
 - [[GpuUse]] - code - include/fieldgeom/api/engine.h
-- [[Jobprogress()]] - code - src/api/engine.cpp
-- [[JobProgress]] - code - include/fieldgeom/api/engine.h
 - [[Surface_8]] - code
 - [[SurfaceJob]] - code - include/fieldgeom/api/engine.h
 - [[SurfaceJobgpu()]] - code - src/api/engine.cpp
 - [[SurfaceJobsurface()]] - code - src/api/engine.cpp
 - [[asking]] - code - include/fieldgeom/api/engine.h
-- [[device_1]] - code - include/fieldgeom/api/engine.h
-- [[fraction]] - code - include/fieldgeom/api/engine.h
-- [[left_1]] - code - include/fieldgeom/api/engine.h
-- [[points_6]] - code - include/fieldgeom/api/engine.h
-- [[preparing_1]] - code - include/fieldgeom/api/engine.h
-- [[stage]] - code - include/fieldgeom/api/engine.h
-- [[state_4]] - code - include/fieldgeom/api/engine.h
-- [[string_22]] - code
-- [[uint64_t_15]] - code
+- [[device]] - code - include/fieldgeom/api/engine.h
+- [[left]] - code - include/fieldgeom/api/engine.h
+- [[points_8]] - code - include/fieldgeom/api/engine.h
+- [[preparing]] - code - include/fieldgeom/api/engine.h
+- [[uint64_t_18]] - code
 - [[used]] - code - include/fieldgeom/api/engine.h
 - [[why_2]] - code - include/fieldgeom/api/engine.h
 
@@ -45,20 +39,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 109]]
 - 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 159]]
-- 2 edges to [[_COMMUNITY_Community 148]]
 - 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 239]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[GpuUse]] - degree 21, connects to 7 communities
 - [[SurfaceJob]] - degree 8, connects to 4 communities
-- [[JobProgress]] - degree 9, connects to 3 communities
 - [[FormulaEvaluatoruse()]] - degree 3, connects to 2 communities
-- [[Jobprogress()]] - degree 3, connects to 2 communities
+- [[SurfaceJobgpu()]] - degree 3, connects to 1 community
+- [[SurfaceJobsurface()]] - degree 3, connects to 1 community

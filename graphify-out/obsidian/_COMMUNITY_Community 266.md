@@ -39,9 +39,9 @@ Where its members come from:
 - [[importers_]] - code - include/fieldgeom/api/engine.h
 - [[make_importer()]] - code - src/step/reader.cpp
 - [[read_all()]] - code - src/io/source.cpp
+- [[unique_ptr_10]] - code
 - [[unique_ptr_11]] - code
-- [[unique_ptr_12]] - code
-- [[vector_52]] - code
+- [[vector_62]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,30 +52,26 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 109]]
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 5 edges to [[_COMMUNITY_Community 150]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 150]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 149]]
 - 3 edges to [[_COMMUNITY_Damage Records]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 112]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 261]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 159]]
 
 ## Top bridge nodes
 - [[ByteSource]] - degree 20, connects to 6 communities
-- [[Engineload()]] - degree 12, connects to 6 communities
-- [[dot-read()_3]] - degree 10, connects to 5 communities
+- [[Engineload()]] - degree 12, connects to 5 communities
 - [[dot-import()_3]] - degree 9, connects to 5 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
+- [[ImporterRegistry]] - degree 16, connects to 4 communities
+- [[dot-read()_3]] - degree 10, connects to 4 communities

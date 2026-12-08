@@ -22,7 +22,7 @@ FG_HD float root(float x) { return sqrtf(x); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_5]] - `references` [EXTRACTED]
+- [[FG_HD_4]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
 - [[from_box()]] - `calls` [INFERRED]

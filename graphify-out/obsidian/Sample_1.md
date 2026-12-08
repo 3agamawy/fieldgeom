@@ -36,7 +36,7 @@ struct Sample {
 - [[error_bound]] - `defines` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[gradient]] - `defines` [EXTRACTED]
-- [[patch_2]] - `defines` [EXTRACTED]
+- [[patch_1]] - `defines` [EXTRACTED]
 - [[status_3]] - `defines` [EXTRACTED]
 - [[value_1]] - `defines` [EXTRACTED]
 

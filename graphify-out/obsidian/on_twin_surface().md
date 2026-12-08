@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L263"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:263](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:263)
+in [[brep_support.h]] · [tests/brep_support.h:275](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:275)
 
 ```cpp
 // Is the plain field of the twin on both sides of zero next to q? Then q is on the solid's
@@ -28,8 +28,8 @@ inline bool on_twin_surface(const Twin& t, Vec3 q, Vec3 normal, double step = 1e
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_29]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]

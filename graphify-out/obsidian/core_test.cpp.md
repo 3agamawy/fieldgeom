@@ -18,6 +18,7 @@ File [tests/core_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/core_
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `72672e9dc` · brep: curve kernel for B-spline, hyperbola and parabola edges
 - 2026-12-05 · `ebc8d3799` · core: SHA-256, the content hash that names stored blobs
 - 2026-12-05 · `83f8c787e` · step reader: a B-spline surface keeps the box of its control points
@@ -342,8 +343,8 @@ Opening comment:
 >   EXPECT_FALSE(fg::brep::is_exact(CurveKind::BSpline));
 >
 >   fg::brep::Model m;
->   m.surfaces.push_back({SurfaceKind::Plane, {}, {}, {}, false, {}});
->   m.surfaces.push_back({SurfaceKind::BSpline, {}, {}, {}, false, {}});
+>   m.surfaces.emplace_back().kind = SurfaceKind::Plane;
+>   m.surfaces.emplace_back().kind = SurfaceKind::BSpline;
 >   m.curves.push_back({CurveKind::Line, {}, {}, fg::brep::kNoIndex, {}});
 >   m.curves.push_back({CurveKind::BSpline, {}, {}, fg::brep::kNoIndex, {}});
 >   m.edges.push_back({0, 0, 1, 0.0, 1.0, true, {}});
@@ -425,7 +426,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_27]] - `contains` [EXTRACTED]
+- [[TEST()_28]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bytes_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -440,8 +441,8 @@ Opening comment:
 - [[random_vec()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_29]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[span_30]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[uniform()_1]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 

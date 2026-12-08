@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Community 7"
-location: "L290"
+location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::spline` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:290)
+`fg::step::Reader::spline` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:386](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:386)
 
 ```cpp
 std::uint32_t Reader::spline(Inst c) {
@@ -57,48 +57,32 @@ std::uint32_t Reader::spline(Inst c) {
     out.points.push_back(q);
   }
   const std::size_t n = out.points.size();
-  const std::string size_text =
-      std::to_string(n) + " control point(s) and degree " + std::to_string(degree);
-  if (n < out.degree + 1) return wrong("has " + size_text + ": too few points");
+  if (!knots_of(c, a_.knot_multiplicities, a_.spline_knots, n, degree, kNoData, out.knots)) {
+    return brep::kNoIndex;
+  }
 
-  // The knots: stated with how often each one counts, or implied by the kind of the curve.
-  const std::size_t needed = n + out.degree + 1;
-  out.knots.reserve(needed);
-  if (is(c, Ent::B_SPLINE_CURVE_WITH_KNOTS)) {
-    const Value* mult_value = get(c, a_.knot_multiplicities);
-    const Value* knot_value = get(c, a_.spline_knots);
-    if (mult_value == nullptr || mult_value->kind != ValueKind::List || knot_value == nullptr ||
-        knot_value->kind != ValueKind::List) {
-      return missing("lacks its knots or how often each one counts");
+  if (is(c, Ent::RATIONAL_B_SPLINE_CURVE)) {
+    const Value* weight_value = get(c, a_.weights_data);
+    if (weight_value == nullptr || weight_value->kind != ValueKind::List) {
+      return missing("lacks its weights");
     }
-    const auto mults = list(mult_value);
-    const auto knots = list(knot_value);
-    if (mults.size() != knots.size()) {
-      return wrong("lists " + std::to_string(knots.size()) + " knot(s) and " +
-                   std::to_string(mults.size()) + " multiplicities");
+    const auto weights = list(weight_value);
+    if (weights.size() != n) {
+      return wrong("has " + std::to_string(weights.size()) + " weight(s) for " + std::to_string(n) +
+                   " control point(s)");
     }
-    for (std::size_t i = 0; i < knots.size(); ++i) {
-      double knot = 0.0;
-      if (mults[i].kind != ValueKind::Integer || !number(&knots[i], knot)) {
-        return missing("has a knot or a multiplicity that is not a number");
-      }
-      const std::int64_t mult = mults[i].integer;
-      if (mult < 1 || mult > degree + 1) {
-        return wrong("counts a knot " + std::to_string(mult) + " times: degree " +
-                     std::to_string(degree) + " allows 1 to " + std::to_string(degree + 1));
-      }
-      if (out.knots.size() + static_cast<std::size_t>(mult) > needed) {
-        return wrong("has more knots than " + size_text + " need, which is " +
-                     std::to_string(needed));
-      }
-      out.knots.insert(out.knots.end(), static_cast<std::size_t>(mult), knot);
+    out.weights.reserve(n);
+    for (const Value& v : weights) {
+      double w = 0.0;
+      if (!number(&v, w)) return missing("has a weight that is not a number");
+      if (!(w > 0.0) || !std::isfinite(w)) return wrong("has a weight that is not positive");
+      out.weights.push_back(w);
     }
-  } else if (is(c, Ent::BEZIER_CURVE)) {
-    // Pieces of `degree + 1` points that share their end points.
-    if ((n - 1) % out.degree != 0) {
-      return wrong("has " + size_text + ": that is not a whole number of Bezier pieces");
+  }
+  part_->model.splines.push_back(std::move(out));
+  return static_cast<std::uint32_t>(part_->model.splines.size() - 1);
+}
 ```
-*… 58 more lines: [src/step/reader_geometry.cpp:290-427](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:290)*
 <!-- context:end -->
 
 ## Connections
@@ -106,6 +90,7 @@ std::uint32_t Reader::spline(Inst c) {
 - [[dot-follow_item()]] - `calls` [EXTRACTED]
 - [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
+- [[dot-knots_of()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-point3()]] - `calls` [EXTRACTED]
@@ -114,6 +99,6 @@ std::uint32_t Reader::spline(Inst c) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

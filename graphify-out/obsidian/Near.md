@@ -32,7 +32,7 @@ struct Near {
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[dist_2]] - `defines` [EXTRACTED]
 - [[loosened()]] - `references` [EXTRACTED]
-- [[w_2]] - `defines` [EXTRACTED]
-- [[y_13]] - `defines` [EXTRACTED]
+- [[w_3]] - `defines` [EXTRACTED]
+- [[y_14]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

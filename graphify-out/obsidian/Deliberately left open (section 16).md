@@ -14,25 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 15. What the reading changed, and what each source contributed
-> | Source | Used for |
-> |---|---|
-> | Sullivan 2012 | per-cell reference lists, count-based subdivision, inverted trajectory, the C1 test |
-> | Keeter 2020 | interval pruning rule, per-region tapes, wide shallow hierarchy on the GPU |
-> | Pei 2026 | the idea of a per-query certificate with an honest "unknown" |
-> | Snyder 1992 | range functions as the universal interface, branch-and-bound queries |
-> | Bálint 2019, Hart 1996 | the offset rule; the classical rules for distance bounds |
-> | Galin 2020, Barbier 2025 | rate-of-change bounds as a second range enclosure |
-> | Bærentzen 2005, Bao 2025, Pujol 2023 | the face-set leaf: sign, in-trim test, per-cell face lists |
-> | Wang 2024, Sellán 2021, von Dziegielewski 2010 | M4 alternatives and two ideas reused in our own sweep |
-> | Schnös 2021, Kurfess 2018, Miers 2021, Hasegawa 2018 | what the voxel and sampled-field baselines are and how their accuracy is stated |
-> | Sifakis 2026 | NanoVDB as a dynamic GPU index |
-> | Bank 2026 | engagement as a region on the tool surface |
-> | Ju 2002, Kobbelt 2001 | mesh extraction |
-> | Shapiro 2007 | R-function blends for M7 |
->
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> **Persistent identity and picking.** Every evaluation result carries a `PatchId` (section 9). Mesh
+> triangles, slices, mass-property contributions, deviation reports, probe points and toolpath
+> targets inherit it. Picking is a ray cast that returns it. Design-side names are node names plus
+> face numbers. Manufacturing provenance is the sweep node plus the move index. Both are the same
+> mechanism.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1540](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1540)
+Open in VS Code: [docs/ARCHITECTURE.md:1460](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1460)
 <!-- context:end -->
 
 ## Connections

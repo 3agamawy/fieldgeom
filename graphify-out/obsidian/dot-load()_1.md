@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 69"
+community: "Community 259"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_259
 ---
 
 # .load()
@@ -21,7 +21,7 @@ tags:
   bool load(std::string& why) const;
 ```
 
-Defined at [src/api/formula_evaluator.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:49):
+Defined at [src/api/formula_evaluator.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:50):
 
 ```cpp
 bool FormulaEvaluator::load(std::string& why) const {
@@ -44,8 +44,9 @@ bool FormulaEvaluator::load(std::string& why) const {
 ## Connections
 - [[dot-designs()]] - `calls` [INFERRED]
 - [[dot-eval()]] - `calls` [INFERRED]
+- [[dot-view()_1]] - `calls` [INFERRED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_259

@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L217"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:217](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:217)
+in [[reader_impl.h]] · [src/step/reader_impl.h:227](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:227)
 
 ```cpp
   std::unordered_set<Inst> without_context_;  // representations already reported as such

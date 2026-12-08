@@ -16,25 +16,17 @@ tags:
 
 **Why:** A feature that exists in one face exists in all three, because there is one implementation
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
-> 8. **An imported solid is one leaf, a "face set".** Its value is the exact distance to the nearest
->    point of its faces, found directly on the trimmed analytic surfaces. It is not converted to a
->    Boolean expression and not tessellated (section 4).
-> 9. **The sign comes from the nearest face, edge or vertex**, using the topology that STEP states
->    explicitly. A second, independent method checks it in the tests and takes over at the few
->    features where the first cannot decide (section 4.4).
-> 10. **The tolerance of the file is measured on import and is part of every error bound**
->     (section 4.5).
-> 11. **A face the engine cannot evaluate exactly yet is kept as a "bound-only" face. Nothing is
->     dropped.** Results that could depend on such a face say so (section 4.6).
-> 12. **One engine facade with three faces (C++, Python, HTTP service).** Every change to a project
->     is a command, and undo is a walk back through immutable revisions (section 12).
-> 13. **Web stack:** a small C++ service in front of the engine, and a browser UI in TypeScript with
->     React and three.js. All proposed dependencies are permissively licensed (section 13).
-> 14. **Where the GPU runs for customers stays open.** Four options are laid out and the engine does
->     not depend on the choice (section 13.5).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
+> *As built in step 2c* (`DECISIONS.md`, L1 to L15). The records are in `fg::graph`
+> (`graph/feature.h`): `Feature`, `FaceName` (role, number, and the node and face it comes from now),
+> `FaceRef`, `Datum`, and a catalogue of 27 kinds with a rule per role. They are stored in the shape
+> file. `owner_of` turns a `PatchId` into the feature and face name, and `resolve` turns a reference
+> into faces, by name only. What state a feature is in is worked out in a module of its own,
+> `fg::feature` (`feature/check.h`), which needs the compiled field: it samples the field on each
+> named face. Not built: recognising features in an import, datums taken from faces, names for the
+> pieces of a face that is cut in two, and the tree of features in the view page.
 
-Open in VS Code: [docs/ARCHITECTURE.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:75)
+Open in VS Code: [docs/ARCHITECTURE.md:1010](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1010)
 
 Groups it belongs to:
 

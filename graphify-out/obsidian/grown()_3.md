@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L94"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:94)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:98)
 
 ```cpp
 Box3 grown(const Box3& b, double by) { return inflate(IVec3(b), by).box(); }

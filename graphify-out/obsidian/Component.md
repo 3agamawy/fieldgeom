@@ -36,9 +36,9 @@ struct Component {
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[int32_t]] - `references` [EXTRACTED]
 - [[name_8]] - `defines` [EXTRACTED]
-- [[part_2]] - `defines` [EXTRACTED]
+- [[part_3]] - `defines` [EXTRACTED]
 - [[source_3]] - `defines` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[string_1]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

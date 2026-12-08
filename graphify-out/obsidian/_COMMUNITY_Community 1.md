@@ -1,11 +1,11 @@
 ---
 type: community
-members: 88
+members: 97
 ---
 
 # Community 1
 
-**Members:** 88 nodes
+**Members:** 97 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,8 @@ Where its members come from:
 ## Members
 - [[Attrs]] - code - src/step/reader_impl.h
 - [[axis]] - code - src/step/reader_impl.h
+- [[axis1]] - code - src/step/reader_impl.h
+- [[axis_position]] - code - src/step/reader_impl.h
 - [[basis_curve]] - code - src/step/reader_impl.h
 - [[bound]] - code - src/step/reader_impl.h
 - [[bound_orientation]] - code - src/step/reader_impl.h
@@ -40,6 +42,7 @@ Where its members come from:
 - [[edge_orientation]] - code - src/step/reader_impl.h
 - [[edge_same_sense]] - code - src/step/reader_impl.h
 - [[edge_start]] - code - src/step/reader_impl.h
+- [[extrusion_axis]] - code - src/step/reader_impl.h
 - [[face_bounds]] - code - src/step/reader_impl.h
 - [[face_geometry]] - code - src/step/reader_impl.h
 - [[face_same_sense]] - code - src/step/reader_impl.h
@@ -87,9 +90,13 @@ Where its members come from:
 - [[surface_u_degree]] - code - src/step/reader_impl.h
 - [[surface_v_degree]] - code - src/step/reader_impl.h
 - [[surface_weights]] - code - src/step/reader_impl.h
+- [[swept_curve]] - code - src/step/reader_impl.h
 - [[transform_item_1]] - code - src/step/reader_impl.h
 - [[transform_item_2]] - code - src/step/reader_impl.h
 - [[transformation_operator]] - code - src/step/reader_impl.h
+- [[trimmed_sense]] - code - src/step/reader_impl.h
+- [[u_knots]] - code - src/step/reader_impl.h
+- [[u_multiplicities]] - code - src/step/reader_impl.h
 - [[uncertainty]] - code - src/step/reader_impl.h
 - [[unit_component]] - code - src/step/reader_impl.h
 - [[unit_name]] - code - src/step/reader_impl.h
@@ -97,6 +104,8 @@ Where its members come from:
 - [[usage_id]] - code - src/step/reader_impl.h
 - [[usage_name]] - code - src/step/reader_impl.h
 - [[used_representation]] - code - src/step/reader_impl.h
+- [[v_knots]] - code - src/step/reader_impl.h
+- [[v_multiplicities]] - code - src/step/reader_impl.h
 - [[value_component]] - code - src/step/reader_impl.h
 - [[vector_orientation]] - code - src/step/reader_impl.h
 - [[vertex_geometry]] - code - src/step/reader_impl.h
@@ -112,8 +121,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Attrs]] - degree 90, connects to 3 communities
+- [[Attrs]] - degree 99, connects to 3 communities

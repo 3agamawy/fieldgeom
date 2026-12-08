@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 16"
+community: "Community 293"
 location: "L735"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # Floating point (section 6.4): float64, no fast-math, outward rounding with nextafter, degenerate intervals
@@ -14,14 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
-> Let `p` be the query point and let the winning leaf at `p` be `w`, with an EXACT class on the side
-> `p` is on. Let `q` be a closest point to `p` on the surface of `w`, which every leaf returns. Walk
-> from `w` up to the root. At each min node on the way, every other child must be positive at `q` by
-> more than a margin. At each max node, every other child must be negative at `q` by more than the
-> margin. The margin is the position error of `q` plus the error bounds of the sibling values.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.4 Floating point
+> - **The reference backend evaluates point values as degenerate intervals.** The half-width of the
+>   result is the rounding error, reported in `error_bound`. It costs a small constant factor, which
+>   is acceptable for a reference whose job is to be right.
 
-Open in VS Code: [docs/ARCHITECTURE.md:735](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:735)
+Open in VS Code: [docs/ARCHITECTURE.md:821](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:821)
 
 Groups it belongs to:
 
@@ -37,4 +35,4 @@ Groups it belongs to:
 - [[N6 no fast-math and no fused multiply-add contraction, checked by a test]] - `references` [INFERRED]
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_16
+#graphify/concept #graphify/INFERRED #community/Community_293

@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 20"
-location: "L277"
+community: "Community 56"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_56
 ---
 
 # .inside()
@@ -14,22 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:277](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:277)
+`fg::brep::PatchFace::inside` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:119)
 
 ```cpp
-  // What the formula says: is p material?
-  bool inside(const Vec3& p) { return inside(p, truth_); }
+  // Is the surface's point at (u, v) inside the face? Maybe: too close to the boundary to tell.
+  Tri inside(double u, double v) const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-faces()]] - `calls` [EXTRACTED]
-- [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
-- [[dot-in_piece()]] - `calls` [EXTRACTED]
-- [[dot-inside()]] - `calls` [EXTRACTED]
-- [[dot-stretch()]] - `calls` [EXTRACTED]
-- [[Builder]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[PatchFace]] - `method` [EXTRACTED]
+- [[PatchFacebuild()]] - `calls` [EXTRACTED]
+- [[PatchFacefinish()]] - `calls` [EXTRACTED]
+- [[PatchFacemiddle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_56

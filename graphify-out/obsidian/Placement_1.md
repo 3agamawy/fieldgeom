@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 241"
-location: "L190"
+community: "Community 8"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Community_8
 ---
 
 # Placement
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Placement` · in [[reader_impl.h]] · [src/step/reader_impl.h:190](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:190)
+`fg::step::Reader::Placement` · in [[reader_impl.h]] · [src/step/reader_impl.h:200](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:200)
 
 ```cpp
   enum class Placement : std::uint8_t { Ok, Unsupported, Failed };  // the last two: reported
@@ -22,9 +22,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Failed]] - `case_of` [EXTRACTED]
+- [[Failed_1]] - `case_of` [EXTRACTED]
 - [[Ok_2]] - `case_of` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
-- [[Unsupported_1]] - `case_of` [EXTRACTED]
+- [[Unsupported_2]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/EXTRACTED #community/Community_8

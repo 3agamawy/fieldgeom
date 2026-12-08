@@ -28,15 +28,15 @@ struct Drawn {
 ## Connections
 - [[Engine_1]] - `references` [EXTRACTED]
 - [[Scene_21]] - `references` [EXTRACTED]
-- [[Surface_16]] - `references` [EXTRACTED]
-- [[draw()]] - `references` [EXTRACTED]
+- [[Surface_18]] - `references` [EXTRACTED]
+- [[draw()_1]] - `references` [EXTRACTED]
 - [[engine_8]] - `defines` [EXTRACTED]
 - [[farthest_drawn_point()]] - `references` [EXTRACTED]
 - [[farthest_true_point()]] - `references` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[scene_22]] - `defines` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
-- [[surface_17]] - `defines` [EXTRACTED]
+- [[shared_ptr_30]] - `references` [EXTRACTED]
+- [[surface_19]] - `defines` [EXTRACTED]
 - [[unique_ptr_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

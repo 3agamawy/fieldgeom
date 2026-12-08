@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L728"
+location: "L771"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:728)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:771](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:771)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -68,9 +68,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/
       const Face& face = m.faces[f.model_face];
       const bool geom = face.surface < m.surfaces.size() && prepare(m.surfaces[face.surface], f.g);
       std::string why;
-      if (!geom) {
-        why = "its surface is not a plane, cylinder, cone, sphere or torus";
-      } else if (!loops_why[index].empty()) {
+      if (!loops_why[index].empty()) {
         why = loops_why[index];
       } else {
         for (const TrimUse& use : uses[index]) {
@@ -78,7 +76,9 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/
             f.trim.push_back(use);
           }
         }
-        if (f.g.kind == SurfaceKind::Sphere) {
+        if (!geom) {
+          why = freeform(face, f);
+        } else if (f.g.kind == SurfaceKind::Sphere) {
           if (!f.trim.empty() && !prepare_sphere(d, f)) {
             why = "no point of its sphere could be placed inside or outside its boundary";
           }
@@ -95,29 +95,29 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/
         f.trim.clear();
         f.known.clear();
       }
-      f.boxed = face_box(m, d, edge_of, face, geom, f.g, f.box);
-      is_cone[index] = geom && f.g.kind == SurfaceKind::Cone ? 1 : 0;
+      // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
+      if (Box3 box; f.free == nullptr && face_box(m, d, edge_of, face, geom, f.g, box)) {
 ```
-*… 82 more lines: [src/brep/face_set_build.cpp:728-889](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:728)*
+*… 87 more lines: [src/brep/face_set_build.cpp:771-937](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:771)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
 - [[dot-corners()_1]] - `calls` [EXTRACTED]
 - [[dot-everything()]] - `calls` [EXTRACTED]
+- [[dot-freeform()]] - `calls` [EXTRACTED]
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
+- [[dot-in_trim()]] - `calls` [INFERRED]
+- [[dot-prepare()]] - `calls` [INFERRED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()_3]] - `calls` [EXTRACTED]
-- [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[norm()_4]] - `calls` [INFERRED]
-- [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

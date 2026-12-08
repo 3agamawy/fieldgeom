@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 138"
-location: "L167"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:167)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:181](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:181)
 
 ```cpp
 // `lenient`: an expected item the reader never reached is not a fault (damaged files).
@@ -53,7 +53,7 @@ void expect_geometry(const std::vector<Item>& items, const std::vector<XGeo>& wa
 - [[has_frame()]] - `calls` [EXTRACTED]
 - [[is_zero()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 - [[within_ulp()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_138

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 211"
-location: "L254"
+community: "Community 301"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_301
 ---
 
 # Foot
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Foot` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:254](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:254)
+`fg::prim::formula::Foot` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:283](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:283)
 
 ```cpp
 // A nearest place on the leaf's surface, its face, and the direction out of the leaf there. At an
@@ -29,10 +29,10 @@ struct Foot {
 
 ## Connections
 - [[V]] - `references` [EXTRACTED]
-- [[at_7]] - `defines` [EXTRACTED]
-- [[face_13]] - `defines` [EXTRACTED]
-- [[out_3]] - `defines` [EXTRACTED]
+- [[at_21]] - `defines` [EXTRACTED]
+- [[face_25]] - `defines` [EXTRACTED]
+- [[out_6]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_301

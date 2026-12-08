@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 12"
-location: "L35"
+location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:35)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:37)
 
 ```cpp
 inline Tri both(Tri a, Tri b) {

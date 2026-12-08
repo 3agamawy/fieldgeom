@@ -43,12 +43,12 @@ struct Sink {
 <!-- context:end -->
 
 ## Connections
-- [[dot-put()_2]] - `method` [EXTRACTED]
+- [[dot-put()_3]] - `method` [EXTRACTED]
 - [[dot-put_word()]] - `method` [EXTRACTED]
-- [[dot-set()]] - `method` [EXTRACTED]
+- [[dot-set()_1]] - `method` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[size_1]] - `defines` [EXTRACTED]
 - [[to]] - `defines` [EXTRACTED]
-- [[uint32_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

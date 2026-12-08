@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 54"
-location: "L268"
+community: "Community 28"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_28
 ---
 
 # .run()
@@ -14,45 +14,44 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:268)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:47)
 
 ```cpp
-  JobState run() {
-    if (scene == nullptr) {
-      failure = "there is no scene to evaluate";
-      return JobState::Failed;
+  bool run() {
+    if (!std::isfinite(norm(box_.hi - box_.lo))) return false;
+    size_ = norm(box_.hi - box_.lo);
+    middle_ = 0.5 * (box_.lo + box_.hi);
+    for (std::uint32_t i = 0; i < formula_.steps.size(); ++i) {
+      const f::Step& s = formula_.steps[i];
+      if (s.op == f::kOffset) return false;
+      if (s.op <= f::kMaxLeaf) add(i);
     }
-    if (scene->program == nullptr) {
-      failure = "the scene has no field to evaluate";
-      return JobState::Failed;
+    const std::size_t n = surfaces_.size();
+    near_.assign(n * n, view_.count > f::kMostActive ? 1 : 0);
+    if (view_.count <= f::kMostActive) {
+      std::vector<std::uint32_t> all(n);
+      for (std::uint32_t i = 0; i < n; ++i) all[i] = i;
+      find_pairs(middle_, 0.5 * (box_.hi - box_.lo) + Vec3{1e-3, 1e-3, 1e-3}, all_, all);
     }
-    // Without a certificate the caller asks for what min and max give by themselves.
-    const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
-    const eval::Evaluator* evaluator = chosen.evaluator.get();
-    // In pieces, so that the job can be cancelled and can say how far it is.
-    const std::size_t piece =
-        chosen.card != nullptr ? std::size_t{1} << 21 : std::size_t{1024} * threads;
-    std::vector<eval::Sample> out(points.size());
-    for (std::size_t at = 0; at < points.size(); at += piece) {
-      if (cancelled()) return JobState::Cancelled;
-      const std::size_t n = std::min(piece, points.size() - at);
-      evaluator->eval(std::span<const Vec3>(points).subspan(at, n), options,
-                      std::span<eval::Sample>(out).subspan(at, n));
-      report("evaluating", static_cast<double>(at + n) / static_cast<double>(points.size()));
+    for (std::size_t a = 0; a < n; ++a) {
+      for (std::size_t b = a + 1; b < n; ++b) {
+        if (near_[a * n + b] == 0) continue;
+        if (!meet(surfaces_[a], surfaces_[b])) meet_somehow(surfaces_[a], surfaces_[b]);
+        if (formula_.edges.size() > kMostEdges) return false;
+      }
     }
-    chosen.report(use);
-    samples = std::move(out);
-    return JobState::Succeeded;
+    return true;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
-- [[dot-eval()_3]] - `calls` [INFERRED]
-- [[dot-report()_5]] - `calls` [EXTRACTED]
-- [[EvalJobImpl]] - `method` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
+- [[dot-add()_8]] - `calls` [EXTRACTED]
+- [[dot-clear_of()]] - `calls` [EXTRACTED]
+- [[dot-corner()_1]] - `calls` [EXTRACTED]
+- [[dot-find_pairs()]] - `calls` [EXTRACTED]
+- [[dot-meet()]] - `calls` [EXTRACTED]
+- [[dot-meet_somehow()]] - `calls` [EXTRACTED]
+- [[Finder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_28

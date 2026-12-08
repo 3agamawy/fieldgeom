@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 246"
+community: "Community 188"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_188
 ---
 
 # child
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:149)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:149)
 
 ```cpp
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
-  std::uint32_t child = kNone;                  // the first of eight
+    double band = 0.0;  // the widest of the sides below it
+    std::uint32_t child[2] = {kNoIndex, kNoIndex};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell_1]] - `defines` [EXTRACTED]
+- [[Node2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_188

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 197"
+community: "Community 123"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_123
 ---
 
 # History
@@ -48,18 +48,18 @@ class History {
 - [[dot-head()]] - `method` [EXTRACTED]
 - [[dot-label()_1]] - `method` [EXTRACTED]
 - [[dot-redo()]] - `method` [EXTRACTED]
-- [[dot-size()_1]] - `method` [EXTRACTED]
+- [[dot-size()_2]] - `method` [EXTRACTED]
 - [[dot-undo()]] - `method` [EXTRACTED]
 - [[Historyapply()]] - `method` [EXTRACTED]
 - [[Historyredo()]] - `method` [EXTRACTED]
 - [[Historyundo()]] - `method` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
+- [[Shape_6]] - `references` [EXTRACTED]
 - [[TEST()_1]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 - [[labels_]] - `defines` [EXTRACTED]
 - [[revisions_]] - `defines` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[size_t_5]] - `references` [EXTRACTED]
+- [[string_4]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_123

@@ -25,37 +25,37 @@ Where its members come from:
 - [[Vertex]] - code - include/fieldgeom/brep/model.h
 - [[closed_1]] - code - include/fieldgeom/brep/model.h
 - [[coedges_1]] - code - include/fieldgeom/brep/model.h
-- [[complete_2]] - code - include/fieldgeom/brep/model.h
+- [[complete_1]] - code - include/fieldgeom/brep/model.h
 - [[curves_3]] - code - include/fieldgeom/brep/model.h
-- [[edge_5]] - code - include/fieldgeom/brep/model.h
+- [[edge_8]] - code - include/fieldgeom/brep/model.h
 - [[edges_4]] - code - include/fieldgeom/brep/model.h
 - [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
 - [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
+- [[faces_6]] - code - include/fieldgeom/brep/model.h
 - [[faces_7]] - code - include/fieldgeom/brep/model.h
-- [[faces_8]] - code - include/fieldgeom/brep/model.h
 - [[is_void_1]] - code - include/fieldgeom/brep/model.h
 - [[loops_2]] - code - include/fieldgeom/brep/model.h
-- [[name_18]] - code - include/fieldgeom/brep/model.h
-- [[name_19]] - code - include/fieldgeom/brep/model.h
+- [[name_16]] - code - include/fieldgeom/brep/model.h
+- [[name_17]] - code - include/fieldgeom/brep/model.h
 - [[point_6]] - code - include/fieldgeom/brep/model.h
 - [[reversed_1]] - code - include/fieldgeom/brep/model.h
 - [[same_sense_1]] - code - include/fieldgeom/brep/model.h
 - [[shells_2]] - code - include/fieldgeom/brep/model.h
 - [[solids_5]] - code - include/fieldgeom/brep/model.h
+- [[source_5]] - code - include/fieldgeom/brep/model.h
+- [[source_6]] - code - include/fieldgeom/brep/model.h
 - [[source_7]] - code - include/fieldgeom/brep/model.h
 - [[source_8]] - code - include/fieldgeom/brep/model.h
-- [[source_9]] - code - include/fieldgeom/brep/model.h
-- [[source_10]] - code - include/fieldgeom/brep/model.h
-- [[splines]] - code - include/fieldgeom/brep/model.h
-- [[string_33]] - code
-- [[string_view_13]] - code
-- [[surface_10]] - code - include/fieldgeom/brep/model.h
+- [[spline_surfaces]] - code - include/fieldgeom/brep/model.h
+- [[splines_1]] - code - include/fieldgeom/brep/model.h
+- [[string_32]] - code
+- [[string_view_15]] - code
+- [[surface_11]] - code - include/fieldgeom/brep/model.h
 - [[surfaces_1]] - code - include/fieldgeom/brep/model.h
-- [[uint32_t_30]] - code
-- [[vector_39]] - code
+- [[uint32_t_35]] - code
+- [[vector_45]] - code
 - [[vertex_2]] - code - include/fieldgeom/brep/model.h
 - [[vertices_3]] - code - include/fieldgeom/brep/model.h
-- [[write_shell()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,34 +65,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 187]]
+- 8 edges to [[_COMMUNITY_Community 284]]
+- 6 edges to [[_COMMUNITY_Community 241]]
 - 3 edges to [[_COMMUNITY_Community 117]]
 - 3 edges to [[_COMMUNITY_Community 265]]
 - 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 175]]
+- 3 edges to [[_COMMUNITY_Community 84]]
 - 2 edges to [[_COMMUNITY_Community 112]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 258]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
-- [[SourceRef]] - degree 22, connects to 12 communities
-- [[Model]] - degree 20, connects to 7 communities
-- [[Shell]] - degree 13, connects to 4 communities
-- [[Loop]] - degree 9, connects to 3 communities
-- [[uint32_t_30]] - degree 7, connects to 3 communities
+- [[SourceRef]] - degree 22, connects to 11 communities
+- [[Model]] - degree 22, connects to 8 communities
+- [[Shell]] - degree 13, connects to 5 communities
+- [[uint32_t_35]] - degree 9, connects to 4 communities
+- [[P1.1 core additions, B-rep data model, byte sources]] - degree 4, connects to 3 communities

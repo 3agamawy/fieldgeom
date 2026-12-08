@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 93"
-location: "L293"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:293](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:293)
+in [[brep_support.h]] · [tests/brep_support.h:305](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:305)
 
 ```cpp
   Vec3 normal;         // of the surface there

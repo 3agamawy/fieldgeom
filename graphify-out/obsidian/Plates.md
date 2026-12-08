@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L92"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:92)
+in [[formula.cpp]] · [src/compile/formula.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:85)
 
 ```cpp
 // Boxes and cylinders that make a plate with rounded corners together: two crossed boxes with four
@@ -98,7 +98,7 @@ class Plates {
   // A shape that is not used yet, at (x, y, z) in the frame of `in`, whose own z goes along axis
   // `axis` of it, with these sizes.
 ```
-*… 185 more lines: [src/compile/formula.cpp:89-353](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)*
+*… 185 more lines: [src/compile/formula.cpp:82-346](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:82)*
 <!-- context:end -->
 
 ## Connections
@@ -123,6 +123,6 @@ class Plates {
 - [[Plate]] - `contains` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 - [[kSame]] - `defines` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

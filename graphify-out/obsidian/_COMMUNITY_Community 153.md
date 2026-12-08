@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 37
 ---
 
 # Community 153
 
-**Members:** 19 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_2]] - code - bench/harness.h
-- [[dot-metric()]] - code - bench/harness.h
-- [[dot-no_accuracy()]] - code - bench/harness.h
-- [[BuildInfo]] - code - bench/harness.h
-- [[Context_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()]] - code - bench/harness.cpp
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[function]] - code
-- [[int64_t_2]] - code
-- [[library_version]] - code - bench/harness.h
-- [[main()]] - code - bench/main.cpp
-- [[probe_model()]] - code - bench/main.cpp
-- [[string_13]] - code
-- [[string_view_8]] - code
-- [[to_json()_1]] - code - bench/harness.cpp
-- [[vector_23]] - code
+- [[dot-add()_10]] - code - src/brep/patch.cpp
+- [[dot-along()_2]] - code - src/brep/patch.cpp
+- [[dot-answer()]] - code - src/brep/patch.cpp
+- [[dot-away()]] - code - src/brep/patch.cpp
+- [[dot-found()]] - code - src/brep/face_set_build.cpp
+- [[dot-gap()]] - code - src/brep/patch.cpp
+- [[dot-leaf()_3]] - code - src/brep/patch.cpp
+- [[dot-middle()_1]] - code - src/brep/patch.cpp
+- [[dot-room()]] - code - src/brep/patch.cpp
+- [[dot-run()_11]] - code - src/brep/patch.cpp
+- [[dot-settle()_1]] - code - src/brep/patch.cpp
+- [[Found]] - code - src/brep/patch.cpp
+- [[Leaf_4]] - code
+- [[Part_1]] - code - src/brep/patch.cpp
+- [[PatchSolver]] - code - src/brep/patch.cpp
+- [[at_5]] - code - src/brep/patch.cpp
+- [[best__1]] - code - src/brep/patch.cpp
+- [[budget_]] - code - src/brep/patch.cpp
+- [[cut]] - code - src/brep/patch.cpp
+- [[depth]] - code - src/brep/patch.cpp
+- [[err_]] - code - src/brep/patch.cpp
+- [[hi_3]] - code - src/brep/patch.cpp
+- [[kBudget]] - code - src/brep/patch.cpp
+- [[kDeepest]] - code - src/brep/patch.cpp
+- [[kMostParts]] - code - src/brep/patch.cpp
+- [[lo_3]] - code - src/brep/patch.cpp
+- [[normal_1]] - code - src/brep/patch.cpp
+- [[p__2]] - code - src/brep/patch.cpp
+- [[side_4]] - code - src/brep/patch.cpp
+- [[size_]] - code - src/brep/patch.cpp
+- [[trimmed_]] - code - src/brep/patch.cpp
+- [[u_3]] - code - src/brep/patch.cpp
+- [[u0]] - code - src/brep/patch.cpp
+- [[u1]] - code - src/brep/patch.cpp
+- [[v_6]] - code - src/brep/patch.cpp
+- [[v0_2]] - code - src/brep/patch.cpp
+- [[v1_2]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +60,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 186]]
-- 4 edges to [[_COMMUNITY_Community 251]]
-- 4 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 238]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 4 edges to [[_COMMUNITY_Community 154]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 262]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 190]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[to_json()_1]] - degree 12, connects to 4 communities
-- [[BuildInfo]] - degree 6, connects to 2 communities
-- [[probe_model()]] - degree 6, connects to 2 communities
-- [[dot-add()_2]] - degree 5, connects to 2 communities
-- [[dot-metric()]] - degree 4, connects to 2 communities
+- [[PatchSolver]] - degree 26, connects to 4 communities
+- [[dot-settle()_1]] - degree 10, connects to 3 communities
+- [[dot-along()_2]] - degree 5, connects to 3 communities
+- [[Found]] - degree 11, connects to 2 communities
+- [[dot-found()]] - degree 6, connects to 2 communities

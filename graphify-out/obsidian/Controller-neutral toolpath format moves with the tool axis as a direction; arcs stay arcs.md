@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 47"
+community: "Community 193"
 location: "L1367"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_193
 ---
 
 # Controller-neutral toolpath format: moves with the tool axis as a direction; arcs stay arcs
@@ -30,7 +30,7 @@ tags:
 >   Post         id, target controller, options
 > ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:1210](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1210)
+Open in VS Code: [docs/ARCHITECTURE.md:1245](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1245)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1210](vscode://file/C:/Users/3agamawy/fie
 - [[Hook C3 the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame]] - `semantically_similar_to` [INFERRED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_193

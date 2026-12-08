@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 184"
-location: "L38"
+community: "Community 175"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_175
 ---
 
 # TEST()
@@ -14,50 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:126)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
-- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
-- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
-- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
-- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
-- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
-- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
-- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
-- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
-- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
-- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
-- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
-- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:126)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:198)
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:380)
+- [`Patch.ASurfaceThatPassesThroughItselfHasNoInside`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:454): A closed shell that is not the boundary of a solid (OPEN_QUESTIONS.md, A7): the wavy top dips through the bottom. No side of such a solid may be called certain.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:606): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
-- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
-- [[FaceNumbers]] - `references` [EXTRACTED]
-- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
-- [[HandComputedValues]] - `references` [EXTRACTED]
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
-- [[Prim]] - `references` [EXTRACTED]
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
-- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
-- [[SizesAreChecked]] - `references` [EXTRACTED]
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[cases()]] - `calls` [INFERRED]
-- [[check()_2]] - `calls` [INFERRED]
-- [[f]] - `calls` [INFERRED]
-- [[inside()]] - `calls` [INFERRED]
-- [[label()]] - `calls` [INFERRED]
-- [[prim_test.cpp]] - `contains` [EXTRACTED]
-- [[query_points()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[sample_surface()]] - `calls` [INFERRED]
-- [[width()]] - `calls` [INFERRED]
+- [[dot-items()]] - `calls` [INFERRED]
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - `references` [EXTRACTED]
+- [[ASurfaceThatPassesThroughItselfHasNoInside]] - `references` [EXTRACTED]
+- [[Patch]] - `references` [EXTRACTED]
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[alone()]] - `calls` [EXTRACTED]
+- [[brute()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[height]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[sheet()]] - `calls` [EXTRACTED]
+- [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_175

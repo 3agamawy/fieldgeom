@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 122"
-location: "L147"
+location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:147](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:147)
+`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:152)
 
 ```cpp
 struct FaceSet::Data {
@@ -55,8 +55,8 @@ struct FaceSet::Data {
 - [[order_1]] - `defines` [EXTRACTED]
 - [[reach_1]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
-- [[vector_10]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[vector_13]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

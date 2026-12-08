@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 253
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,13 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Hint]] - code - include/fieldgeom/prim/formula.h
-- [[e_1]] - code - include/fieldgeom/prim/formula.h
-- [[grown()_1]] - code - include/fieldgeom/prim/formula.h
+- [[e_2]] - code - include/fieldgeom/prim/formula.h
 - [[has]] - code - include/fieldgeom/prim/formula.h
 - [[line_4]] - code - include/fieldgeom/prim/formula.h
-- [[lo_8]] - code - include/fieldgeom/prim/formula.h
+- [[lo_10]] - code - include/fieldgeom/prim/formula.h
 - [[main]] - code - include/fieldgeom/prim/formula.h
-- [[other_1]] - code - include/fieldgeom/prim/formula.h
+- [[other_2]] - code - include/fieldgeom/prim/formula.h
 - [[slack_5]] - code - include/fieldgeom/prim/formula.h
 - [[to_2]] - code - include/fieldgeom/prim/formula.h
 
@@ -33,11 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 163]]
-- 3 edges to [[_COMMUNITY_Community 188]]
-- 2 edges to [[_COMMUNITY_Community 218]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 6 edges to [[_COMMUNITY_Community 163]]
 
 ## Top bridge nodes
-- [[grown()_1]] - degree 6, connects to 4 communities
-- [[Hint]] - degree 14, connects to 3 communities
+- [[Hint]] - degree 14, connects to 1 community

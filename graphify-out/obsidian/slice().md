@@ -29,7 +29,7 @@ void slice(const compile::Program& program, const SliceRequest& request,
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Sample_2]] - `references` [EXTRACTED]
+- [[Sample_3]] - `references` [EXTRACTED]
 - [[SliceRequest]] - `references` [EXTRACTED]
 - [[probe()]] - `calls` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]

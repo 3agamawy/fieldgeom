@@ -34,9 +34,9 @@ Found find_curve(const fg::io::ImportResult& r, std::uint64_t id) {
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `references` [EXTRACTED]
+- [[Found_1]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_30]] - `references` [EXTRACTED]
 

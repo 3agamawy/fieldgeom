@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 16"
+community: "Community 293"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_293
 ---
 
 # N6: no fast-math and no fused multiply-add contraction, checked by a test
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldge
 - [[N5 kernels use only correctly rounded operations]] - `references` [EXTRACTED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_16
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

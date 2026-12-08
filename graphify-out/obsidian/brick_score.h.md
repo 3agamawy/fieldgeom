@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/brep/brick_score.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h) · 397 lines
+File [include/fieldgeom/brep/brick_score.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h) · 518 lines
 
 Recent commits:
 
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
@@ -41,7 +42,7 @@ Opening comment:
 // beside them: every pose says which one, so many versions of a design are tried in one call.
 ```
 
-> [!abstract]- Full source (397 lines)
+> [!abstract]- Full source (518 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -243,6 +244,34 @@ Opening comment:
 >   }
 > }
 >
+> FG_HD bool is_open(const PoseScore& o) { return o.open < o.known.clearance; }
+>
+> // What a first run leaves over of a pose in a design. The GPU does many poses in step, and they
+> // would all wait for the few that need a closer look. So those are done by themselves.
+> struct Later {
+>   static constexpr std::uint32_t kMost = 6;
+>   float floor = kFar;       // none of the balls that need a closer look has less clearance
+>   float rest = kFar;        // nor has any other ball that was not asked about
+>   std::uint32_t count = 0;  // of those that need it. More than kMost: the pose is done anew
+>   std::uint32_t ball[kMost] = {};
+>   float least[kMost] = {};  // their clearance is no less
+>
+>   FG_HD_MEMBER void add(std::uint32_t i, float clearance) {
+>     floor = smaller(floor, clearance);
+>     for (std::uint32_t k = 0; k < kMost; ++k) {  // no index that the GPU would need memory for
+>       if (k == count) {
+>         ball[k] = i;
+>         least[k] = clearance;
+>       }
+>     }
+>     ++count;
+>   }
+> };
+> FG_HD bool needs_look(const PoseScore& o, const Later& l) { return l.floor < o.known.clearance; }
+> // Nearer by less than this does not count. A shank along a wall touches it with every ball, and one
+> // of them will do.
+> inline constexpr float kNoNearer = 1.0e-4F;
+>
 > // The same for a design. Score::face is then 32 * step + face of its formula.
 > struct DesignScorer {
 >   const prim::formula::View& design;
@@ -265,11 +294,13 @@ Opening comment:
 >     const float lo = prim::formula::at_least(s);
 >     return lo > -kFar ? (lo - radius) - 4.8e-7F * (size(lo) + radius) : -kFar;
 >   }
->   // Everything that can be said about ball i.
->   FG_HD_MEMBER void ask(std::uint32_t i) const {
+>   // Everything that can be said about ball i. Where that needs a closer look than kQuick, the least
+>   // clearance that it can have, or else kFar.
+>   template <prim::formula::Look kLook>
+>   FG_HD_MEMBER float ask(std::uint32_t i) const {
 >     namespace f = prim::formula;
 >     const f::Point p = centre(i);
->     const f::Answer a = f::evaluate(design, p);
+>     const f::Answer a = f::evaluate<kLook>(design, p);
 >     const float radius = body[i].radius;
 >     const bool exact = a.state == f::kExact;
 >     if (a.hi < kFar) {
@@ -286,15 +317,56 @@ Opening comment:
 >         o.known.solid = number;
 >       }
 >     }
+>     const float least = a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar;
+>     if constexpr (kLook == f::kQuick) {
+>       if (!exact) {
+>         return least;
+>       }
+>     }
 >     float& into = exact ? o.known.at_least : o.vague;
->     into = smaller(into, a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar);
+>     into = smaller(into, least);
+>     return kFar;
 >   }
 > };
-> // A quick look at all balls first, and then everything about those that can be the nearest. The
-> // GPU does many poses in step: they would wait for each other if every ball were done at once.
-> FG_HD void score_design(const DesignScorer& s, std::uint32_t balls) {
+> // The centres of the balls in float32, for the quick looks: float64 is slow on most GPUs. `off`:
+> // how far off one can be.
+> struct QuickPlace {
+>   float at[3];
+>   float turn[9];
+>
+>   FG_HD_MEMBER prim::formula::Point centre(const Ball& b, float& off) const {
+>     const prim::formula::V p{at[0] + (turn[0] * b.x + turn[1] * b.y + turn[2] * b.z),
+>                              at[1] + (turn[3] * b.x + turn[4] * b.y + turn[5] * b.z),
+>                              at[2] + (turn[6] * b.x + turn[7] * b.y + turn[8] * b.z)};
+>     off = 5.0e-7F * (size(b.x) + size(b.y) + size(b.z)) +
+>           1.3e-7F * (size(p.x) + size(p.y) + size(p.z));
+>     return {p, {0.0F, 0.0F, 0.0F}};
+>   }
+> };
+> // A quick look at all balls first, and then everything about those that can be the nearest. With
+> // kQuick the ones that need a closer look go into `later`, and nothing is known yet of how near
+> // they are. Then balls that have kGuess more clearance than such a one has at least are left out:
+> // most of the time they are farther off.
+> template <prim::formula::Look kLook>
+> FG_HD void score_design(const DesignScorer& s, std::uint32_t balls, Later& later) {
 >   constexpr std::uint32_t kSome = 32;
->   s.ask(0);
+>   constexpr float kGuess = 1.0F;
+>   const auto ask = [&](std::uint32_t i) {
+>     const float least = s.ask<kLook>(i);
+>     if (least < kFar) {
+>       later.add(i, least);
+>     }
+>   };
+>   // Who has more clearance than this does not matter.
+>   const auto bar = [&] { return smaller(s.o.known.clearance, later.floor + kGuess); };
+>   ask(0);
+>   QuickPlace quick;
+>   for (int i = 0; i < 3; ++i) {
+>     quick.at[i] = static_cast<float>(s.place[i] - s.design.centre[i]);
+>   }
+>   for (int i = 0; i < 9; ++i) {
+>     quick.turn[i] = static_cast<float>(s.turn[i]);
+>   }
 >   for (std::uint32_t from = 0; from < balls; from += kSome) {
 >     float least[kSome];
 >     float room = -kFar;
@@ -304,43 +376,82 @@ Opening comment:
 >       const Ball& ball = s.body[from + k];
 >       const V3 centre{ball.x, ball.y, ball.z};
 >       least[k] = kFar;
->       if (from + k == 0 ||
->           room - 1.00001F * (norm(centre - from_ball) + ball.radius) > s.o.known.clearance) {
+>       if (from + k == 0) {
 >         continue;
 >       }
->       const prim::formula::Slot slot = prim::formula::run(s.design, s.centre(from + k));
+>       const float seen = room - 1.00001F * (norm(centre - from_ball) + ball.radius);
+>       if (seen > bar()) {
+>         later.rest = smaller(later.rest, seen);
+>         continue;
+>       }
+>       float off = 0.0F;
+>       const prim::formula::Point p = quick.centre(ball, off);
+>       const prim::formula::Slot slot = prim::formula::run(s.design, p);
 >       from_ball = centre;
->       room = prim::formula::at_least(slot);
->       least[k] = s.least(slot, ball.radius);
+>       room = prim::formula::at_least(slot) - off;
+>       least[k] = s.least(slot, ball.radius) - off;
 >     }
 >     while (true) {
 >       std::uint32_t next = 0;
 >       for (std::uint32_t k = 1; k < count; ++k) {
 >         next = least[k] < least[next] ? k : next;
 >       }
->       if (least[next] >= kFar || least[next] > s.o.known.clearance) {
+>       if (least[next] >= kFar || least[next] > bar() - kNoNearer) {
+>         later.rest = smaller(later.rest, least[next]);
 >         break;
 >       }
->       s.ask(from + next);
 >       least[next] = kFar;
+>       ask(from + next);
 >     }
 >   }
 > }
 >
-> // `reach`: reach_of(body). `designs` can be null.
-> template <bool kFine>
-> FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
->                            const prim::formula::View* designs, const Ball* body,
->                            std::uint32_t balls, float reach, const Pose& pose) {
+> FG_HD void turn_of(const Pose& pose, double* turn) {
 >   const double w = static_cast<double>(pose.turn[0]);
 >   const double x = static_cast<double>(pose.turn[1]);
 >   const double y = static_cast<double>(pose.turn[2]);
 >   const double z = static_cast<double>(pose.turn[3]);
 >   const double s = 2.0 / (w * w + x * x + y * y + z * z);
->   const double turn[9] = {
->       1.0 - s * (y * y + z * z), s * (x * y - w * z),       s * (x * z + w * y),
->       s * (x * y + w * z),       1.0 - s * (x * x + z * z), s * (y * z - w * x),
->       s * (x * z - w * y),       s * (y * z + w * x),       1.0 - s * (x * x + y * y)};
+>   turn[0] = 1.0 - s * (y * y + z * z);
+>   turn[1] = s * (x * y - w * z);
+>   turn[2] = s * (x * z + w * y);
+>   turn[3] = s * (x * y + w * z);
+>   turn[4] = 1.0 - s * (x * x + z * z);
+>   turn[5] = s * (y * z - w * x);
+>   turn[6] = s * (x * z - w * y);
+>   turn[7] = s * (y * z + w * x);
+>   turn[8] = 1.0 - s * (x * x + y * y);
+> }
+>
+> // The closer looks that score_pose<false> left over. False: one of the balls that it did not ask
+> // about may be nearer after all, so the pose has to be done anew, with score_pose<true>.
+> template <prim::formula::Look kLook = prim::formula::kAll>
+> FG_HD bool look_closer(const prim::formula::View& design, const Ball* body, const Pose& pose,
+>                        const Later& later, std::uint32_t solids, PoseScore& o) {
+>   double turn[9];
+>   turn_of(pose, turn);
+>   const double place[3] = {pose.x, pose.y, pose.z};
+>   const DesignScorer s{design, solids, body, place, turn, o};
+>   float rest = later.rest;
+>   for (std::uint32_t k = 0; k < later.count && k < Later::kMost; ++k) {
+>     if (later.least[k] > o.known.clearance - kNoNearer) {
+>       rest = smaller(rest, later.least[k]);
+>     } else {
+>       s.ask<kLook>(later.ball[k]);
+>     }
+>   }
+>   o.known.at_least = smaller(o.known.at_least, smaller(o.vague, rest));
+>   return rest > o.known.clearance - kNoNearer;
+> }
+>
+> // `reach`: reach_of(body). `designs` can be null. Without kFine it leaves things over: `later`, and
+> // what is_open() says.
+> template <bool kFine>
+> FG_HD PoseScore score_pose(const Placed* solids, std::uint32_t count,
+>                            const prim::formula::View* designs, const Ball* body,
+>                            std::uint32_t balls, float reach, const Pose& pose, Later& later) {
+>   double turn[9];
+>   turn_of(pose, turn);
 >   PoseScore o;
 >   for (std::uint32_t i = 0; i < count; ++i) {
 >     const Placed solid = solids[i];  // a copy: the card keeps it at hand
@@ -366,7 +477,12 @@ Opening comment:
 >   if (designs != nullptr) {
 >     const prim::formula::View design = designs[pose.design];
 >     const double place[3] = {pose.x, pose.y, pose.z};
->     score_design(DesignScorer{design, count, body, place, turn, o}, balls);
+>     score_design<kFine ? prim::formula::kAll : prim::formula::kQuick>(
+>         DesignScorer{design, count, body, place, turn, o}, balls, later);
+>     if (needs_look(o, later)) {
+>       return o;
+>     }
+>     o.known.at_least = smaller(o.known.at_least, later.rest);
 >   }
 >   o.known.at_least = smaller(o.known.at_least, o.vague);
 >   return o;
@@ -386,16 +502,22 @@ Opening comment:
 >   a.unsure = unsure;
 > }
 >
-> // Turns what a pose says into what it adds to its run. True: it belongs on the open list. `listed`
-> // says that there is room on it.
-> FG_HD bool is_open(const PoseScore& o) { return o.open < o.known.clearance; }
-> // First without the second look, and then with it where that left the pose open.
+> // First the quick run, then the closer looks at the design, and all of it where that left the pose
+> // open.
 > inline PoseScore full_score(const Placed* solids, std::uint32_t count,
 >                             const prim::formula::View* designs, const Ball* body,
 >                             std::uint32_t balls, float reach, const Pose& pose) {
->   const PoseScore o = score_pose<false>(solids, count, designs, body, balls, reach, pose);
->   return is_open(o) ? score_pose<true>(solids, count, designs, body, balls, reach, pose) : o;
+>   Later later;
+>   PoseScore o = score_pose<false>(solids, count, designs, body, balls, reach, pose, later);
+>   if (!is_open(o) &&
+>       (!needs_look(o, later) || (later.count <= Later::kMost &&
+>                                  look_closer(designs[pose.design], body, pose, later, count, o)))) {
+>     return o;
+>   }
+>   Later none;
+>   return score_pose<true>(solids, count, designs, body, balls, reach, pose, none);
 > }
+> // Turns what a pose says into what it adds to its run. `listed`: it is on the open list.
 > FG_HD Score add_pose(const PoseScore& o, std::uint32_t pose, float tolerance, bool listed) {
 >   Score s = o.known;
 >   s.pose = s.clearance < kFar ? pose : kNoPose;
@@ -445,11 +567,12 @@ Opening comment:
 
 ## Connections
 - [[Ball]] - `contains` [EXTRACTED]
-- [[Formula_10]] - `imports` [EXTRACTED]
 - [[Go]] - `contains` [EXTRACTED]
+- [[Later]] - `contains` [EXTRACTED]
 - [[Open]] - `contains` [EXTRACTED]
 - [[Pose]] - `contains` [EXTRACTED]
 - [[PoseScore]] - `contains` [EXTRACTED]
+- [[QuickPlace]] - `contains` [EXTRACTED]
 - [[Score]] - `contains` [EXTRACTED]
 - [[Stand]] - `contains` [EXTRACTED]
 - [[add_pose()]] - `contains` [EXTRACTED]
@@ -469,16 +592,20 @@ Opening comment:
 - [[full_score()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[is_open()]] - `contains` [EXTRACTED]
-- [[least()_1]] - `contains` [EXTRACTED]
+- [[least()_2]] - `contains` [EXTRACTED]
+- [[look_closer()]] - `contains` [EXTRACTED]
 - [[merge()]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
+- [[needs_look()]] - `contains` [EXTRACTED]
 - [[operator()]] - `contains` [EXTRACTED]
+- [[primformula.h]] - `imports` [EXTRACTED]
 - [[reach_of()]] - `contains` [EXTRACTED]
 - [[score_design()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[score_solid()]] - `contains` [EXTRACTED]
-- [[span_29]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[span_30]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
+- [[turn_of()]] - `contains` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

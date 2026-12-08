@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 292"
+community: "Community 264"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_292
+  - community/Community_264
 ---
 
 # FaceSetInfo
@@ -19,10 +19,12 @@ tags:
 ```cpp
 struct FaceSetInfo {
   std::uint32_t faces = 0;       // faces of the solid
-  std::uint32_t exact = 0;       // evaluated exactly
+  std::uint32_t exact = 0;       // evaluated
+  std::uint32_t freeform = 0;    // of those, the ones evaluated as patches (brep/patch.h)
   std::uint32_t bound_only = 0;  // not evaluated: only a box that contains the face is known
   std::uint32_t unbounded = 0;   // not even a box. Then no query of this solid has an answer
   bool closed = false;           // every shell is closed, so inside and outside exist
+  bool crossing = false;         // the surface was found to pass through itself. Then not `closed`
   bool inside_out = false;       // the faces point into the material: read the other way round
   double tolerance = 0.0;        // the largest gap measured in the solid, in mm
   Box3 bounds;                   // contains the whole surface. Infinite when a face has no box
@@ -41,14 +43,16 @@ struct FaceSetInfo {
 - [[FaceSetinfo()]] - `references` [EXTRACTED]
 - [[bound_only_1]] - `defines` [EXTRACTED]
 - [[bounds_1]] - `defines` [EXTRACTED]
-- [[closed_3]] - `defines` [EXTRACTED]
-- [[exact_6]] - `defines` [EXTRACTED]
+- [[closed_2]] - `defines` [EXTRACTED]
+- [[crossing_2]] - `defines` [EXTRACTED]
+- [[exact_5]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[faces_11]] - `defines` [EXTRACTED]
-- [[id_13]] - `defines` [EXTRACTED]
+- [[faces_10]] - `defines` [EXTRACTED]
+- [[freeform]] - `defines` [EXTRACTED]
+- [[id_12]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
-- [[tolerance_5]] - `defines` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[tolerance_4]] - `defines` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_292
+#graphify/code #graphify/EXTRACTED #community/Community_264

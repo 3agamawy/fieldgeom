@@ -76,11 +76,11 @@ def run(folder):
 
 ## Connections
 - [[Json]] - `calls` [EXTRACTED]
-- [[ask()_3]] - `calls` [EXTRACTED]
+- [[ask()_2]] - `calls` [EXTRACTED]
 - [[cq_join()]] - `indirect_call` [INFERRED]
 - [[cq_make()]] - `indirect_call` [INFERRED]
 - [[document()]] - `calls` [EXTRACTED]
-- [[draw()_1]] - `contains` [EXTRACTED]
+- [[draw()_2]] - `contains` [EXTRACTED]
 - [[middle()]] - `calls` [EXTRACTED]
 - [[multiprocessing]] - `calls` [EXTRACTED]
 - [[occt_join()]] - `indirect_call` [INFERRED]

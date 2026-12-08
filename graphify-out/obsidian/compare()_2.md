@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L467"
+location: "L489"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:467](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:467)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:489](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:489)
 
 ```cpp
 int compare(std::span<const std::string> files, std::size_t runs, double seconds,
@@ -104,12 +104,12 @@ int compare(std::span<const std::string> files, std::size_t runs, double seconds
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[load()_2]] - `calls` [EXTRACTED]
-- [[main()_8]] - `calls` [EXTRACTED]
+- [[main()_9]] - `calls` [EXTRACTED]
 - [[prepare()_1]] - `calls` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
-- [[span_25]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
 - [[steady()]] - `calls` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 - [[tool()_1]] - `calls` [EXTRACTED]
 - [[versions()]] - `calls` [EXTRACTED]
 - [[whole()]] - `calls` [EXTRACTED]

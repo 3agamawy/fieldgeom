@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 124"
+community: "Community 259"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_124
+  - community/Community_259
 ---
 
 # .eval()
@@ -21,7 +21,7 @@ tags:
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/formula_evaluator.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:64):
+Defined at [src/api/formula_evaluator.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:65):
 
 ```cpp
 void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -113,13 +113,14 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-load()_1]] - `calls` [INFERRED]
 - [[dot-made()]] - `calls` [INFERRED]
+- [[dot-source()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [INFERRED]
-- [[Sample_3]] - `references` [EXTRACTED]
+- [[Sample_12]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[since()_3]] - `calls` [EXTRACTED]
-- [[span_13]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_124
+#graphify/code #graphify/INFERRED #community/Community_259

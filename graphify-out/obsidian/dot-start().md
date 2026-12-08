@@ -41,8 +41,8 @@ tags:
 
 ## Connections
 - [[dot-cancelled()_4]] - `calls` [EXTRACTED]
-- [[dot-finish()_3]] - `calls` [EXTRACTED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
-- [[thread_2]] - `calls` [EXTRACTED]
+- [[thread_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L897"
+community: "Community 151"
+location: "L945"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # Dump
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:897](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:897)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:945](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:945)
 
 ```cpp
 // The bytes the content id is the hash of: every number and flag an answer depends on, in the
@@ -98,26 +98,27 @@ class Dump {
   bool known(bool there) {
     flag(there);
 ```
-*… 91 more lines: [src/brep/face_set_build.cpp:892-1062](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:892)*
+*… 114 more lines: [src/brep/face_set_build.cpp:940-1133](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:940)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Dump()]] - `method` [EXTRACTED]
+- [[dot-curve()_1]] - `method` [EXTRACTED]
 - [[dot-edge()_1]] - `method` [EXTRACTED]
 - [[dot-f64()]] - `method` [EXTRACTED]
-- [[dot-finish()_2]] - `method` [EXTRACTED]
+- [[dot-finish()_3]] - `method` [EXTRACTED]
 - [[dot-first()]] - `method` [EXTRACTED]
 - [[dot-flag()_2]] - `method` [EXTRACTED]
 - [[dot-flush()]] - `method` [EXTRACTED]
 - [[dot-frame()_2]] - `method` [EXTRACTED]
-- [[dot-known()_1]] - `method` [EXTRACTED]
+- [[dot-known()]] - `method` [EXTRACTED]
 - [[dot-solid()_1]] - `method` [EXTRACTED]
-- [[dot-surface()_4]] - `method` [EXTRACTED]
+- [[dot-surface()_3]] - `method` [EXTRACTED]
 - [[dot-u32()]] - `method` [EXTRACTED]
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
 - [[bytes__1]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
@@ -125,9 +126,9 @@ class Dump {
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

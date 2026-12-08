@@ -24,7 +24,7 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:48](vscode://file/C:/Us
 
 ## Connections
 - [[Placement]] - `defines` [EXTRACTED]
-- [[meet()_1]] - `calls` [INFERRED]
+- [[meet()]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [INFERRED]
 - [[outline()_1]] - `calls` [INFERRED]
 - [[pipe_and_bend()]] - `calls` [INFERRED]

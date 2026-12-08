@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L353"
+location: "L362"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:353)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:362](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:362)
 
 ```cpp
   // The curves of an edge.
@@ -57,15 +57,14 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:353](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_5]] - `calls` [EXTRACTED]
+- [[dot-add()_6]] - `calls` [EXTRACTED]
 - [[dot-all()_1]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[chain_of()]] - `calls` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

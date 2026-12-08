@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 176"
-location: "L90"
+community: "Community 157"
+location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_157
 ---
 
 # normal
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:90)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:296](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:296)
 
 ```cpp
-  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
-  IVec3 normal;       // the surface normal at the point (model.h says which way it points)
+    Vec3 normal;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `defines` [EXTRACTED]
+- [[Point_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/score.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_173
 ---
 
 # score.cpp
@@ -130,6 +130,6 @@ Opening comment:
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[score()_1]] - `contains` [EXTRACTED]
-- [[thread_3]] - `imports` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_173

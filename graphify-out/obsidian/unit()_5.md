@@ -26,7 +26,7 @@ double unit(std::mt19937_64& rng) {
 
 ## Connections
 - [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[mt19937_64_12]] - `references` [EXTRACTED]
 - [[pick()]] - `calls` [EXTRACTED]
 - [[random_value()]] - `calls` [EXTRACTED]
 

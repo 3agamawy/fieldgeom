@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 214"
-location: "L61"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:61)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:69)
 
 ```cpp
   float size;             // about how large it is

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 11
 ---
 
 # Community 259
 
-**Members:** 5 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,9 +15,15 @@ Where its members come from:
 
 ## Members
 - [[dot-create()_1]] - code - src/api/formula_evaluator.h
-- [[Scene_17]] - code
-- [[shared_ptr_19]] - code
+- [[dot-eval()]] - code - src/api/formula_evaluator.h
+- [[dot-evaluate()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-load()_1]] - code - src/api/formula_evaluator.h
+- [[dot-made()]] - code - src/api/gpu_evaluator.h
+- [[Sample_12]] - code
+- [[Scene_18]] - code
+- [[shared_ptr_23]] - code
 - [[since()_3]] - code - src/api/formula_evaluator.cpp
+- [[string_50]] - code
 - [[time_point_3]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -28,14 +34,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 295]]
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 173]]
+- 3 edges to [[_COMMUNITY_Community 148]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 308]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
-- [[dot-create()_1]] - degree 9, connects to 6 communities
-- [[since()_3]] - degree 4, connects to 2 communities
+- [[dot-eval()]] - degree 16, connects to 10 communities
+- [[dot-create()_1]] - degree 9, connects to 4 communities
+- [[dot-load()_1]] - degree 6, connects to 4 communities
+- [[dot-made()]] - degree 5, connects to 4 communities
+- [[dot-evaluate()_1]] - degree 3, connects to 2 communities

@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L303"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:303)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:304)
 
 ```cpp
 bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& c,
@@ -32,6 +32,7 @@ bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& 
   if (program == nullptr || !fg::compile::make_formula(*program, c.formula, why)) {
     return false;
   }
+  fg::compile::make_edges(*program, c.formula);
   c.table = fg::boundary::build(*program);
   if (c.table.solid == nullptr) {
     why = c.table.why;
@@ -58,7 +59,7 @@ bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& 
 - [[compare()_2]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[passes()]] - `calls` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

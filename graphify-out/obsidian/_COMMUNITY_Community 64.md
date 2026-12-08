@@ -20,8 +20,8 @@ Where its members come from:
 - [[extract_ref_text.py]] - code - tools/extract_ref_text.py
 - [[fetch()]] - code - tools/fetch_refs.py
 - [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_6]] - code - tools/extract_ref_text.py
-- [[main()_7]] - code - tools/fetch_refs.py
+- [[main()_7]] - code - tools/extract_ref_text.py
+- [[main()_8]] - code - tools/fetch_refs.py
 - [[pypdf]] - concept
 - [[read_manifest()]] - code - tools/fetch_refs.py
 - [[urllib_error]] - concept
@@ -45,5 +45,5 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[fetch_refs.py]] - degree 12, connects to 3 communities
 - [[extract_ref_text.py]] - degree 7, connects to 2 communities
-- [[main()_7]] - degree 6, connects to 2 communities
-- [[main()_6]] - degree 3, connects to 1 community
+- [[main()_8]] - degree 6, connects to 2 communities
+- [[main()_7]] - degree 3, connects to 1 community

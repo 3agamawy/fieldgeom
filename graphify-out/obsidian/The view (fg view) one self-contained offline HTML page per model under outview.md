@@ -19,7 +19,7 @@ tags:
 >   file holds the geometry of the sample files. It works offline: plain WebGL and JavaScript inside
 >   the file, no web service, no Node, no React, nothing loaded from the internet.
 
-Open in VS Code: [docs/COST_PLAN.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:46)
+Open in VS Code: [docs/COST_PLAN.md:47](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:47)
 <!-- context:end -->
 
 ## Connections

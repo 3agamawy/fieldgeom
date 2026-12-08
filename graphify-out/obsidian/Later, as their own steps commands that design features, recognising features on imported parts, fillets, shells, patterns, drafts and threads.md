@@ -17,7 +17,8 @@ tags:
 > [!quote] [[docsCOST_PLAN|docs/COST_PLAN.md]] › Cost plan › New order
 > Later, as their own steps and after step 4 unless you say otherwise: commands that design features
 > from primitives (3-6 h), recognising features on imported parts (8-15 h, plus 3-6 h for features
-> that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h).
+> that interact), fillets, shells, patterns, drafts and threads (M7, 10-20 h). Freeform shapes
+> designed here, by you or by the AI, belong to M7 too (your question of 2026-12-08). Not estimated yet.
 
 Open in VS Code: [docs/COST_PLAN.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:42)
 <!-- context:end -->

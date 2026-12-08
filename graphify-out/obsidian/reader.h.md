@@ -18,6 +18,7 @@ File [include/fieldgeom/step/reader.h](vscode://file/C:/Users/3agamawy/fieldgeom
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-03 · `cfddbe112` · P1: reformat the list of diagnostic codes in the reader header
 - 2026-12-03 · `2e072c142` · P1: B-spline edge curves read as data, edges as polylines, extents
 - 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface
@@ -28,10 +29,10 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 //
 // The STEP importer: ISO 10303-21 files written to AP203, AP214 or AP242. Read-only and our own
-// code. It reads solids bounded by planes, cylinders, cones, spheres and tori with edges that are
-// lines, circles and ellipses, the units of each shape, and the assembly structure. Everything
-// else in a file is counted and reported: see io::ImportResult. B-spline curves of edges are
-// read as data, so that the edges can be drawn and measured: they are not evaluated exactly.
+// code. It reads solids bounded by planes, cylinders, cones, spheres, tori, B-spline surfaces and
+// surfaces of revolution and of linear extrusion, with edges that are lines, conics and B-spline
+// curves, the units of each shape, and the assembly structure. Everything else in a file is
+// counted and reported: see io::ImportResult.
 //
 // Diagnostic codes of this layer, besides those of the exchange-file layer (step/part21.h) and
 // of the checks (brep/check.h):
@@ -52,10 +53,10 @@ Opening comment:
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
 > // The STEP importer: ISO 10303-21 files written to AP203, AP214 or AP242. Read-only and our own
-> // code. It reads solids bounded by planes, cylinders, cones, spheres and tori with edges that are
-> // lines, circles and ellipses, the units of each shape, and the assembly structure. Everything
-> // else in a file is counted and reported: see io::ImportResult. B-spline curves of edges are
-> // read as data, so that the edges can be drawn and measured: they are not evaluated exactly.
+> // code. It reads solids bounded by planes, cylinders, cones, spheres, tori, B-spline surfaces and
+> // surfaces of revolution and of linear extrusion, with edges that are lines, conics and B-spline
+> // curves, the units of each shape, and the assembly structure. Everything else in a file is
+> // counted and reported: see io::ImportResult.
 > //
 > // Diagnostic codes of this layer, besides those of the exchange-file layer (step/part21.h) and
 > // of the checks (brep/check.h):

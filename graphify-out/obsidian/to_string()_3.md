@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/model.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 50"
-location: "L5"
+community: "Community 54"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_54
 ---
 
 # to_string()
@@ -14,29 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
+in [[engine.cpp]] · [src/api/engine.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:20)
 
 ```cpp
-const char* to_string(SurfaceKind k) noexcept {
-  switch (k) {
-    case SurfaceKind::Plane:
-      return "plane";
-    case SurfaceKind::Cylinder:
-      return "cylinder";
-    case SurfaceKind::Cone:
-      return "cone";
-    case SurfaceKind::Sphere:
-      return "sphere";
-    case SurfaceKind::Torus:
-      return "torus";
-    case SurfaceKind::BSpline:
-      return "b_spline";
-    case SurfaceKind::Revolution:
-      return "revolution";
-    case SurfaceKind::Extrusion:
-      return "extrusion";
-    case SurfaceKind::Unsupported:
-      return "unsupported";
+const char* to_string(JobState s) noexcept {
+  switch (s) {
+    case JobState::Queued:
+      return "queued";
+    case JobState::Running:
+      return "running";
+    case JobState::Succeeded:
+      return "succeeded";
+    case JobState::Failed:
+      return "failed";
+    case JobState::Cancelled:
+      return "cancelled";
   }
   return "unknown";
 }
@@ -44,11 +36,11 @@ const char* to_string(SurfaceKind k) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `references` [EXTRACTED]
-- [[SurfaceKind]] - `references` [EXTRACTED]
-- [[brepmodel.cpp]] - `contains` [EXTRACTED]
-- [[report_text()]] - `calls` [INFERRED]
-- [[write_census()]] - `calls` [INFERRED]
-- [[write_diagnostics()]] - `calls` [INFERRED]
+- [[dot-finish()_4]] - `calls` [EXTRACTED]
+- [[JobState]] - `references` [EXTRACTED]
+- [[TEST()_18]] - `calls` [INFERRED]
+- [[engine.cpp]] - `contains` [EXTRACTED]
+- [[probe()_1]] - `calls` [INFERRED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_54

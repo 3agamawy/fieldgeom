@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 74
 ---
 
 # Community 7
 
-**Members:** 62 nodes
+**Members:** 74 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-attr_name()]] - code - src/step/schema.h
 - [[dot-diag()]] - code - src/step/reader_impl.h
 - [[dot-direction3()]] - code - src/step/reader_impl.h
 - [[dot-flag()_1]] - code - src/step/reader_impl.h
 - [[dot-follow()]] - code - src/step/reader_impl.h
 - [[dot-follow_item()]] - code - src/step/reader_impl.h
+- [[dot-follow_optional()]] - code - src/step/reader_impl.h
 - [[dot-frame()]] - code - src/step/reader_impl.h
 - [[dot-get()_4]] - code - src/step/reader_impl.h
 - [[dot-is()]] - code - src/step/reader_impl.h
+- [[dot-knots_of()]] - code - src/step/reader_impl.h
 - [[dot-label()]] - code - src/step/reader_impl.h
 - [[dot-missing_face()]] - code - src/step/reader_impl.h
 - [[dot-number()_1]] - code - src/step/reader_impl.h
@@ -31,31 +34,35 @@ Where its members come from:
 - [[dot-role()]] - code - src/step/reader_impl.h
 - [[dot-src()]] - code - src/step/reader_impl.h
 - [[dot-stopped()]] - code - src/step/reader_impl.h
-- [[dot-text()_1]] - code - src/step/reader_impl.h
-- [[dot-unit_factor()]] - code - src/step/reader_impl.h
+- [[dot-target()]] - code - src/step/reader_impl.h
 - [[dot-unusable()]] - code - src/step/reader_impl.h
-- [[dot-use()_6]] - code - src/step/reader_impl.h
 - [[dot-vertex()]] - code - src/step/reader_impl.h
+- [[Attr]] - code - src/step/schema.h
 - [[Context_4]] - code
 - [[Context_5]] - code
 - [[Context_6]] - code
-- [[Face_28]] - code
+- [[Face_32]] - code
 - [[Inst_1]] - code - src/step/reader_impl.h
 - [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
+- [[Placement_4]] - code
 - [[Readerbound()]] - code - src/step/reader_topology.cpp
 - [[Readercontext_of()]] - code - src/step/reader_units.cpp
-- [[Readercurve()]] - code - src/step/reader_geometry.cpp
+- [[Readercurve_at()]] - code - src/step/reader_geometry.cpp
 - [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
 - [[Readeredge()]] - code - src/step/reader_topology.cpp
 - [[Readerface()]] - code - src/step/reader_topology.cpp
+- [[Readerfollow()]] - code - src/step/reader.cpp
+- [[Readerfollow_item()]] - code - src/step/reader.cpp
+- [[Readerfollow_optional()]] - code - src/step/reader.cpp
 - [[Readerframe()]] - code - src/step/reader_geometry.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
+- [[Readerknots_of()]] - code - src/step/reader_geometry.cpp
 - [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
 - [[Readerplaceholder_curve()]] - code - src/step/reader_geometry.cpp
 - [[Readerplaceholder_surface()]] - code - src/step/reader_geometry.cpp
 - [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
 - [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
+- [[Readerremove_cycles()]] - code - src/step/reader_assembly.cpp
+- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
 - [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
 - [[Readerscan_items()]] - code - src/step/reader_assembly.cpp
 - [[Readerset_range()]] - code - src/step/reader_topology.cpp
@@ -64,18 +71,23 @@ Where its members come from:
 - [[Readerspline()]] - code - src/step/reader_geometry.cpp
 - [[Readersurface()]] - code - src/step/reader_geometry.cpp
 - [[Readersurface_box()]] - code - src/step/reader_geometry.cpp
-- [[Readerunit_factor()]] - code - src/step/reader_units.cpp
+- [[Readerswept()]] - code - src/step/reader_geometry.cpp
+- [[Readerunusable()]] - code - src/step/reader.cpp
 - [[Readervertex()]] - code - src/step/reader_topology.cpp
 - [[Solid_13]] - code
-- [[int32_t_3]] - code
+- [[Surface_22]] - code
+- [[index_1]] - code - src/step/schema.h
+- [[int64_t_7]] - code
+- [[owner_3]] - code - src/step/schema.h
 - [[reader_geometry.cpp]] - code - src/step/reader_geometry.cpp
 - [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
-- [[string_83]] - code
+- [[size_t_40]] - code
+- [[string_81]] - code
+- [[string_view_27]] - code
 - [[string_view_28]] - code
-- [[string_view_29]] - code
-- [[uint32_t_55]] - code
-- [[uint32_t_56]] - code
-- [[vector_86]] - code
+- [[uint32_t_59]] - code
+- [[uint32_t_60]] - code
+- [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,28 +97,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 71 edges to [[_COMMUNITY_Community 8]]
-- 37 edges to [[_COMMUNITY_Community 152]]
-- 22 edges to [[_COMMUNITY_Community 261]]
-- 14 edges to [[_COMMUNITY_Community 149]]
-- 7 edges to [[_COMMUNITY_Community 168]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 154]]
-- 5 edges to [[_COMMUNITY_Community 87]]
+- 79 edges to [[_COMMUNITY_Community 8]]
+- 47 edges to [[_COMMUNITY_Community 152]]
+- 25 edges to [[_COMMUNITY_Community 149]]
+- 16 edges to [[_COMMUNITY_Community 168]]
+- 9 edges to [[_COMMUNITY_Community 52]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 187]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 154]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 265]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
-- [[Inst_1]] - degree 52, connects to 7 communities
-- [[dot-diag()]] - degree 30, connects to 4 communities
-- [[dot-reported()]] - degree 26, connects to 4 communities
-- [[Readerframe()]] - degree 16, connects to 4 communities
-- [[reader_topology.cpp]] - degree 15, connects to 4 communities
+- [[Inst_1]] - degree 55, connects to 7 communities
+- [[dot-diag()]] - degree 32, connects to 4 communities
+- [[Readerface()]] - degree 19, connects to 4 communities
+- [[dot-follow()]] - degree 18, connects to 4 communities
+- [[dot-unusable()]] - degree 16, connects to 4 communities

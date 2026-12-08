@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
-> - The siblings are evaluated at `q` with the expression that is valid **at `q`**, not the pruned
->   expression of the region that contains `p`.
-> - A tie at `q` fails the check. Coincident and tangent surfaces therefore report bound-only. Parts
->   of an assembly that touch are the common case (section 4.9).
-> - For a face-set leaf the position error of `q` includes the leaf's tolerance term.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.1 Interface
+> Queries see only this interface. The first implementation is an octree on the CPU. A hash grid of
+> bricks and a NanoVDB index grid are the candidates for the GPU. NanoVDB can now change its tree on
+> the GPU (Sifakis 2026), which a growing stock needs, and we would use it as an index and not as the
+> field itself. Its licence was checked as the brief asks: the OpenVDB repository, which contains
+> NanoVDB, carries the Apache License 2.0 (read from the repository on 2026-12-03). Nothing is built
+> on it before you say so, and gate G1 compares it with the hash grid.
 
-Open in VS Code: [docs/ARCHITECTURE.md:751](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:751)
+Open in VS Code: [docs/ARCHITECTURE.md:860](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:860)
 <!-- context:end -->
 
 ## Connections

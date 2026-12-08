@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L62"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader` · in [[reader_impl.h]] · [src/step/reader_impl.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:62)
+`fg::step::Reader` · in [[reader_impl.h]] · [src/step/reader_impl.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:64)
 
 ```cpp
 class Reader {
@@ -98,7 +98,7 @@ class Reader {
   Inst follow_optional(Inst from, Attr a, std::string_view effect);
   // The same for one element of a list attribute.
 ```
-*… 118 more lines: [src/step/reader_impl.h:62-259](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:62)*
+*… 126 more lines: [src/step/reader_impl.h:64-269](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:64)*
 <!-- context:end -->
 
 ## Connections
@@ -111,6 +111,7 @@ class Reader {
 - [[dot-component_for_product()]] - `method` [EXTRACTED]
 - [[dot-context_of()]] - `method` [EXTRACTED]
 - [[dot-curve()]] - `method` [EXTRACTED]
+- [[dot-curve_at()]] - `method` [EXTRACTED]
 - [[dot-diag()]] - `method` [EXTRACTED]
 - [[dot-direction3()]] - `method` [EXTRACTED]
 - [[dot-edge()]] - `method` [EXTRACTED]
@@ -127,6 +128,7 @@ class Reader {
 - [[dot-id()_1]] - `method` [EXTRACTED]
 - [[dot-is()]] - `method` [EXTRACTED]
 - [[dot-is_view()]] - `method` [EXTRACTED]
+- [[dot-knots_of()]] - `method` [EXTRACTED]
 - [[dot-label()]] - `method` [EXTRACTED]
 - [[dot-list()_1]] - `method` [EXTRACTED]
 - [[dot-loose_solids()]] - `method` [EXTRACTED]
@@ -160,6 +162,7 @@ class Reader {
 - [[dot-stopped()]] - `method` [EXTRACTED]
 - [[dot-surface()_2]] - `method` [EXTRACTED]
 - [[dot-surface_box()]] - `method` [EXTRACTED]
+- [[dot-swept()]] - `method` [EXTRACTED]
 - [[dot-target()]] - `method` [EXTRACTED]
 - [[dot-text()_1]] - `method` [EXTRACTED]
 - [[dot-type_text()]] - `method` [EXTRACTED]
@@ -178,7 +181,7 @@ class Reader {
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - `implements` [INFERRED]
 - [[Mapped]] - `defines` [EXTRACTED]
-- [[Part]] - `references` [EXTRACTED]
+- [[Part_15]] - `references` [EXTRACTED]
 - [[Placement_1]] - `contains` [EXTRACTED]
 - [[R3 a saved view (draughting model) places nothing]] - `rationale_for` [INFERRED]
 - [[Readeradd_occurrence()]] - `method` [EXTRACTED]
@@ -189,6 +192,7 @@ class Reader {
 - [[Readercomponent_for_product()]] - `method` [EXTRACTED]
 - [[Readercontext_of()]] - `method` [EXTRACTED]
 - [[Readercurve()]] - `method` [EXTRACTED]
+- [[Readercurve_at()]] - `method` [EXTRACTED]
 - [[Readerdiag()]] - `method` [EXTRACTED]
 - [[Readerdirection3()]] - `method` [EXTRACTED]
 - [[Readeredge()]] - `method` [EXTRACTED]
@@ -202,6 +206,7 @@ class Reader {
 - [[Readerget()]] - `method` [EXTRACTED]
 - [[Readeris()]] - `method` [EXTRACTED]
 - [[Readeris_view()]] - `method` [EXTRACTED]
+- [[Readerknots_of()]] - `method` [EXTRACTED]
 - [[Readerlabel()]] - `method` [EXTRACTED]
 - [[Readerlist()]] - `method` [EXTRACTED]
 - [[Readerloose_solids()]] - `method` [EXTRACTED]
@@ -228,6 +233,7 @@ class Reader {
 - [[Readersrc()]] - `method` [EXTRACTED]
 - [[Readersurface()]] - `method` [EXTRACTED]
 - [[Readersurface_box()]] - `method` [EXTRACTED]
+- [[Readerswept()]] - `method` [EXTRACTED]
 - [[Readertarget()]] - `method` [EXTRACTED]
 - [[Readertext()]] - `method` [EXTRACTED]
 - [[Readertype_text()]] - `method` [EXTRACTED]
@@ -261,13 +267,13 @@ class Reader {
 - [[reps_]] - `defines` [EXTRACTED]
 - [[solids_read_]] - `defines` [EXTRACTED]
 - [[stamp_]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 - [[uint64_t_36]] - `references` [EXTRACTED]
-- [[unordered_map_4]] - `references` [EXTRACTED]
+- [[unordered_map_5]] - `references` [EXTRACTED]
 - [[unordered_set]] - `references` [EXTRACTED]
 - [[usage_of_mapped_]] - `defines` [EXTRACTED]
 - [[usages_]] - `defines` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 - [[without_context_]] - `defines` [EXTRACTED]
 - [[work_]] - `defines` [EXTRACTED]
 - [[work_limit_]] - `defines` [EXTRACTED]

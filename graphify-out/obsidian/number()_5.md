@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 27"
-location: "L29"
+community: "Community 78"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_78
 ---
 
 # number()
@@ -14,21 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:29)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:39)
 
 ```cpp
-std::string number(double x) {
-  char buffer[40];
-  std::snprintf(buffer, sizeof buffer, "%.17g", x);
-  return buffer;
+std::string number(double v, double per_unit) {
+  v = std::round(v * per_unit) / per_unit;
+  char buffer[400];
+  const auto end =
+      std::to_chars(buffer, buffer + sizeof buffer, v == 0.0 ? 0.0 : v, std::chars_format::fixed)
+          .ptr;
+  return std::string(buffer, end);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-sizes()]] - `calls` [EXTRACTED]
-- [[dot-transform_of()]] - `calls` [EXTRACTED]
-- [[compile.cpp]] - `contains` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[string_87]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_78

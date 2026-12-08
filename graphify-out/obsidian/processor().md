@@ -36,9 +36,9 @@ int processor(unsigned threads, const std::string& design, const std::string& so
 
 ## Connections
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[main()_4]] - `calls` [EXTRACTED]
-- [[make_points()_1]] - `calls` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
+- [[make_points()]] - `calls` [EXTRACTED]
 - [[middle_of_three()]] - `calls` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

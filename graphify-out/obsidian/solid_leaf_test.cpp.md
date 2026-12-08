@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp) · 518 lines
+File [tests/solid_leaf_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp) · 519 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `54f041186` · eval: a witness completes a value only on a known side
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
@@ -30,7 +31,7 @@ Opening comment:
 // the model put through the same graph, which reaches the evaluator through the primitives only.
 ```
 
-> [!abstract]- Full source (518 lines)
+> [!abstract]- Full source (519 lines)
 > ```cpp
 > // Tests for an imported solid as a leaf of a field graph (docs/specs/P2.md, section 2.2): alone,
 > // placed and scaled, and inside Booleans with primitives. The reference is the Boolean twin of
@@ -418,8 +419,8 @@ Opening comment:
 >   const std::unique_ptr<Solid> whole = load("bracket.stp");
 >   const fg::io::ImportResult r = import_step("bracket_bspline.stp");
 >   fg::Diagnostics diagnostics;
->   const std::shared_ptr<const FaceSet> set =
->       FaceSet::build(r.parts.at(0).model, 0, whole->set->info().tolerance, diagnostics);
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(
+>       with_unevaluated_splines(r.parts.at(0).model), 0, whole->set->info().tolerance, diagnostics);
 >   ASSERT_EQ(set->info().bound_only, 1U);
 >   {
 >     Graph g;
@@ -475,8 +476,8 @@ Opening comment:
 >   const std::unique_ptr<Solid> whole = load("bracket.stp");
 >   const fg::io::ImportResult r = import_step("bracket_bspline.stp");
 >   fg::Diagnostics diagnostics;
->   const std::shared_ptr<const FaceSet> set =
->       FaceSet::build(r.parts.at(0).model, 0, whole->set->info().tolerance, diagnostics);
+>   const std::shared_ptr<const FaceSet> set = FaceSet::build(
+>       with_unevaluated_splines(r.parts.at(0).model), 0, whole->set->info().tolerance, diagnostics);
 >   ASSERT_EQ(set->info().bound_only, 1U);
 >   Graph g;
 >   const NodeId leaf = g.add_face_set(ResourceId{set->info().id}, false);
@@ -528,11 +529,12 @@ Opening comment:
 >     bool finite;
 >   };
 >   for (const Case& k : {Case{"open shell", &open.parts.at(0), true},
->                         Case{"swept surface", &swept.parts.at(0), false}}) {
+>                         Case{"swept surface without its curve", &swept.parts.at(0), false}}) {
 >     SCOPED_TRACE(k.what);
 >     fg::Diagnostics diagnostics;
->     const std::shared_ptr<const FaceSet> set = FaceSet::build(
->         k.part->model, 0, k.part->check.solids.at(0).measured_tolerance, diagnostics);
+>     const std::shared_ptr<const FaceSet> set =
+>         FaceSet::build(with_unevaluated_splines(k.part->model), 0,
+>                        k.part->check.solids.at(0).measured_tolerance, diagnostics);
 >     Graph g;
 >     const NodeId exact = g.add_face_set(ResourceId{set->info().id}, true);
 >     EXPECT_EQ(fg::compile::compile(g, exact, only(set)).program, nullptr);
@@ -556,7 +558,7 @@ Opening comment:
 ## Connections
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_2]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_20]] - `contains` [EXTRACTED]
 - [[Tally_1]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -571,12 +573,12 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[load()_1]] - `contains` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
-- [[only()_1]] - `contains` [EXTRACTED]
+- [[only()]] - `contains` [EXTRACTED]
 - [[place()_2]] - `contains` [EXTRACTED]
-- [[placed()_2]] - `contains` [EXTRACTED]
+- [[placed()_1]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

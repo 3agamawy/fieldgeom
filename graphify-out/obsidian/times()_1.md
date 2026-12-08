@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 218"
-location: "L435"
+community: "Community 116"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_116
 ---
 
 # times()
@@ -14,19 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:435](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:435)
+in [[patch_math.h]] · [src/brep/patch_math.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:21)
 
 ```cpp
-FG_HD V times(float s, V a) { return {s * a.x, s * a.y, s * a.z}; }
+inline Control times(double s, const Control& a) { return {s * a.x, s * a.y, s * a.z, s * a.w}; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
-- [[V]] - `references` [EXTRACTED]
-- [[finish()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[wedge()]] - `calls` [EXTRACTED]
+- [[Control]] - `references` [EXTRACTED]
+- [[one_low_point()]] - `calls` [EXTRACTED]
+- [[patch_math.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_116

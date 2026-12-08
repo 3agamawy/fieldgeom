@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 104"
-location: "L251"
+community: "Community 82"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_82
 ---
 
 # best
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:251](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:251)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:266](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:266)
 
 ```text
   unsigned long long* best;  // key() of the nearest pose of each run
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:251](vscode://file/C:/Users/3
 ## Connections
 - [[Board]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_82

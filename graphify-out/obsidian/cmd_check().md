@@ -81,7 +81,7 @@ def cmd_check(argv):
 ## Connections
 - [[express_attrs.py]] - `contains` [EXTRACTED]
 - [[full_order()]] - `calls` [EXTRACTED]
-- [[main()_3]] - `calls` [EXTRACTED]
+- [[main()_1]] - `calls` [EXTRACTED]
 - [[parse_schema()]] - `calls` [EXTRACTED]
 - [[re]] - `calls` [EXTRACTED]
 - [[table_full()]] - `contains` [EXTRACTED]

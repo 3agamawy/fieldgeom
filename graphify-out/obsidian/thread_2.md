@@ -1,12 +1,11 @@
 ---
-source_file: "src/api/engine.cpp"
-type: "code"
-community: "Community 54"
-location: "L210"
+source_file: ""
+type: "concept"
+community: "Community 173"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_173
 ---
 
 # thread
@@ -14,15 +13,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:210](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:210)
-
-```cpp
-  std::thread thread;
-```
+`std::thread` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[dot-start()]] - `calls` [EXTRACTED]
-- [[JobCore]] - `defines` [EXTRACTED]
+- [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[bricks_build.cpp]] - `imports` [EXTRACTED]
+- [[bricks_score.cpp]] - `imports` [EXTRACTED]
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
+- [[cli.cpp]] - `imports` [EXTRACTED]
+- [[design_speed.cpp]] - `imports` [EXTRACTED]
+- [[engine.cpp]] - `imports` [EXTRACTED]
+- [[face_set_build.cpp]] - `imports` [EXTRACTED]
+- [[mesh_test.cpp]] - `imports` [EXTRACTED]
+- [[probe.cpp]] - `imports` [EXTRACTED]
+- [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[reference.cpp]] - `imports` [EXTRACTED]
+- [[score.cpp]] - `imports` [EXTRACTED]
+- [[simulate.cpp]] - `imports` [EXTRACTED]
+- [[simulator.cpp]] - `imports` [EXTRACTED]
+- [[speed_check.cpp]] - `imports` [EXTRACTED]
+- [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/concept #graphify/EXTRACTED #community/Community_173

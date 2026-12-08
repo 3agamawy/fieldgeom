@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L225"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:225](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:225)
+in [[brep_support.h]] · [tests/brep_support.h:237](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:237)
 
 ```cpp
 // Every loop of a face as points, for the two slow tests below when they are asked many times.

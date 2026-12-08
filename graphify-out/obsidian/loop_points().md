@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 169"
-location: "L181"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:181)
+in [[brep_support.h]] · [tests/brep_support.h:193](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:193)
 
 ```cpp
 // ------------------------------------------------------------------- the slow in-trim test
@@ -38,13 +38,13 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
 <!-- context:end -->
 
 ## Connections
-- [[Loop]] - `references` [EXTRACTED]
+- [[Loop_3]] - `references` [EXTRACTED]
 - [[Model_5]] - `references` [EXTRACTED]
-- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_29]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
 - [[face_loops()]] - `calls` [EXTRACTED]
-- [[vector_100]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_169

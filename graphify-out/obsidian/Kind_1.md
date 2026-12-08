@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 203"
-location: "L51"
+community: "Community 295"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_203
+  - community/Community_295
 ---
 
 # Kind
@@ -14,35 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Kind` · in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:51)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:29)
 
 ```cpp
-enum Kind : std::uint32_t {
-  kPlane = 1,
-  kCylinder,
-  kSphere,
-  kCone,
-  kTorus,
-  kLine,
-  kCircle,
-  kPoint,
-  kRedo,  // a box with something in it that float32 cannot answer: near it the point is redone
-  kDark   // a box around a face that nobody can evaluate: near it nothing is known
-};
+  enum Kind { kPlane, kCylinder, kCone, kBall, kRing } kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[kCircle]] - `case_of` [EXTRACTED]
-- [[kCone]] - `case_of` [EXTRACTED]
-- [[kCylinder]] - `case_of` [EXTRACTED]
-- [[kDark]] - `case_of` [EXTRACTED]
-- [[kLine]] - `case_of` [EXTRACTED]
-- [[kPlane]] - `case_of` [EXTRACTED]
-- [[kPoint]] - `case_of` [EXTRACTED]
-- [[kRedo]] - `case_of` [EXTRACTED]
-- [[kSphere]] - `case_of` [EXTRACTED]
-- [[kTorus]] - `case_of` [EXTRACTED]
+- [[Surface_2]] - `defines` [EXTRACTED]
+- [[kBall]] - `case_of` [EXTRACTED]
+- [[kCone_1]] - `case_of` [EXTRACTED]
+- [[kCylinder_1]] - `case_of` [EXTRACTED]
+- [[kPlane_1]] - `case_of` [EXTRACTED]
+- [[kRing]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_203
+#graphify/code #graphify/EXTRACTED #community/Community_295

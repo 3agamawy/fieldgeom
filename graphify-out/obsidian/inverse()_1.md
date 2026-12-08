@@ -25,8 +25,8 @@ def inverse(f):
 <!-- context:end -->
 
 ## Connections
-- [[dot()_2]] - `calls` [EXTRACTED]
+- [[dot()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[place()_3]] - `calls` [EXTRACTED]
+- [[place()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_81

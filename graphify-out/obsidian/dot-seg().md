@@ -25,7 +25,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:339](vscode://file/C:
 
 ## Connections
 - [[dot-e()]] - `calls` [EXTRACTED]
-- [[dot-line()_1]] - `calls` [EXTRACTED]
+- [[dot-line()_2]] - `calls` [EXTRACTED]
 - [[A straight edge from v0 to v1.]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `method` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [INFERRED]

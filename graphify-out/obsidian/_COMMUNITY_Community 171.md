@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 25
 ---
 
 # Community 171
 
-**Members:** 22 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -20,7 +20,10 @@ Where its members come from:
 - [[A place (3 numbers), or an origin with x, y and z axes (4 by 3).]] - rationale - python/fieldgeom/__init__.py
 - [[A tool as balls x, y, z and radius, with the tip at 0 and the axis along z.…]] - rationale - python/fieldgeom/__init__.py
 - [[CDLL]] - code
+- [[Error]] - code - python/fieldgeom/__init__.py
 - [[Run by ctest python test_fieldgeom.py testsdata. The same module an AI…]] - rationale - python/test_fieldgeom.py
+- [[RuntimeError]] - code
+- [[The engine says why it cannot do something.]] - rationale - python/fieldgeom/__init__.py
 - [[The quaternions that turn the tool's axis from +z to these directions.]] - rationale - python/fieldgeom/__init__.py
 - [[Tool]] - code - python/fieldgeom/__init__.py
 - [[__init__.py]] - code - python/fieldgeom/__init__.py
@@ -45,18 +48,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 235]]
-- 4 edges to [[_COMMUNITY_Community 298]]
+- 10 edges to [[_COMMUNITY_Community 235]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 291]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 81]]
 - 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 314]]
+- 2 edges to [[_COMMUNITY_Community 291]]
 - 1 edge to [[_COMMUNITY_Community 200]]
 
 ## Top bridge nodes
-- [[__init__.py]] - degree 20, connects to 5 communities
 - [[sys]] - degree 9, connects to 5 communities
-- [[dot-__init__()]] - degree 5, connects to 2 communities
+- [[__init__.py]] - degree 20, connects to 3 communities
 - [[test_fieldgeom.py]] - degree 6, connects to 1 community
 - [[_doubles()]] - degree 5, connects to 1 community
+- [[_frame()]] - degree 5, connects to 1 community

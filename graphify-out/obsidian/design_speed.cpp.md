@@ -1,12 +1,12 @@
 ---
 source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_173
 ---
 
 # design_speed.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/design_speed.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp) · 578 lines
+File [bench/design_speed.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp) · 600 lines
 
 Recent commits:
 
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -40,7 +41,7 @@ Opening comment:
 //   fg_design_speed --gpu <seconds> [--runs n] <design.shape.json> ...
 ```
 
-> [!abstract]- Full source (578 lines)
+> [!abstract]- Full source (600 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -56,6 +57,7 @@ Opening comment:
 > //
 > //   fg_design_speed --gpu <seconds> [--runs n] <design.shape.json> ...
 > #include <algorithm>
+> #include <atomic>
 > #include <chrono>
 > #include <cmath>
 > #include <cstdio>
@@ -359,6 +361,7 @@ Opening comment:
 >   if (program == nullptr || !fg::compile::make_formula(*program, c.formula, why)) {
 >     return false;
 >   }
+>   fg::compile::make_edges(*program, c.formula);
 >   c.table = fg::boundary::build(*program);
 >   if (c.table.solid == nullptr) {
 >     why = c.table.why;
@@ -461,26 +464,46 @@ Opening comment:
 >   std::vector<fg::compile::Formula> formulas(count);
 >   std::vector<fg::prim::formula::View> views;
 >   fg::gpu::ScoreReport report;
->   for (std::size_t k = 0; k < count; ++k) {
+>   const auto make = [&](std::size_t k) -> std::shared_ptr<const fg::compile::Program> {
 >     fg::graph::Shape version = c.shape;
 >     fg::Diagnostics diagnostics;
 >     const fg::graph::Command change = fg::graph::SetParam{
 >         first.id, first.value * (1.0 - 0.1 * static_cast<double>(k) / static_cast<double>(count))};
->     if (!fg::graph::apply(version, std::span(&change, 1), diagnostics)) {
+>     return fg::graph::apply(version, std::span(&change, 1), diagnostics)
+>                ? fg::compile::compile(version.graph, version.root).program
+>                : nullptr;
+>   };
+>   if (!table) {
+>     std::atomic<std::size_t> next{0};
+>     std::atomic<bool> good{true};
+>     std::vector<std::jthread> pool;
+>     for (unsigned t = 0; t < std::max(1U, threads); ++t) {
+>       pool.emplace_back([&] {
+>         for (std::size_t k = next++; k < count; k = next++) {
+>           const auto program = make(k);
+>           std::string ignored;
+>           if (program == nullptr || !fg::compile::make_formula(*program, formulas[k], ignored)) {
+>             good = false;
+>             return;
+>           }
+>           fg::compile::make_edges(*program, formulas[k]);
+>         }
+>       });
+>     }
+>     pool.clear();
+>     if (!good) {
 >       why = "a version is not possible";
 >       return 0.0;
 >     }
->     const auto program = fg::compile::compile(version.graph, version.root).program;
+>     for (const fg::compile::Formula& f : formulas) {
+>       views.push_back(f.view());
+>     }
+>   }
+>   for (std::size_t k = 0; k < count && table; ++k) {
+>     const auto program = make(k);
 >     if (program == nullptr) {
 >       why = "a version is not possible";
 >       return 0.0;
->     }
->     if (!table) {
->       if (!fg::compile::make_formula(*program, formulas[k], why)) {
->         return 0.0;
->       }
->       views.push_back(formulas[k].view());
->       continue;
 >     }
 >     const fg::boundary::Table made = fg::boundary::build(*program);
 >     const auto engine = on_gpu(made, why);
@@ -625,15 +648,16 @@ Opening comment:
 
 ## Connections
 - [[Case_2]] - `contains` [EXTRACTED]
-- [[Clock_2]] - `contains` [EXTRACTED]
-- [[Formula_10]] - `imports` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[check()_4]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compare()_2]] - `contains` [EXTRACTED]
+- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -642,19 +666,19 @@ Opening comment:
 - [[history.h]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
 - [[load()_2]] - `contains` [EXTRACTED]
-- [[main()_8]] - `contains` [EXTRACTED]
+- [[main()_9]] - `contains` [EXTRACTED]
 - [[on_gpu()]] - `contains` [EXTRACTED]
 - [[passes()]] - `contains` [EXTRACTED]
 - [[prepare()_1]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[since()_4]] - `contains` [EXTRACTED]
 - [[steady()]] - `contains` [EXTRACTED]
-- [[string_101]] - `imports` [EXTRACTED]
+- [[string_103]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
-- [[thread_3]] - `imports` [EXTRACTED]
+- [[thread_2]] - `imports` [EXTRACTED]
 - [[tool()_1]] - `contains` [EXTRACTED]
-- [[vector_103]] - `imports` [EXTRACTED]
+- [[vector_110]] - `imports` [EXTRACTED]
 - [[versions()]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_173

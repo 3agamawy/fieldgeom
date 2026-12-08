@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 262"
-location: "L912"
+community: "Community 74"
+location: "L919"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_74
 ---
 
 # .Star()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:912](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:912)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:919](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:919)
 
 ```cpp
   Star() {
@@ -35,4 +35,4 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:912](vscode://file/C:/Users
 ## Connections
 - [[Star]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_74

@@ -19,11 +19,11 @@ Where its members come from:
 - [[TEST()_4]] - code - tests/real_files_test.cpp
 - [[TheSignAgreesWithRaysAndTheStatusesAreMeasured]] - code
 - [[WholeImport]] - code
-- [[path_5]] - code
+- [[path_6]] - code
 - [[sample_files()]] - code - tests/real_files_test.cpp
-- [[string_15]] - code
+- [[string_18]] - code
 - [[top_folder()]] - code - tests/real_files_test.cpp
-- [[vector_26]] - code
+- [[vector_31]] - code
 
 ## Live Query (requires Dataview plugin)
 

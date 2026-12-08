@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 158"
-location: "L723"
+location: "L732"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:723](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:723)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:732](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:732)
 
 ```cpp
 std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options) {
@@ -57,12 +57,12 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
 - [[dot-data()_1]] - `calls` [INFERRED]
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[FaceSet_5]] - `references` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Tables_4]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [INFERRED]
+- [[shared_ptr_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

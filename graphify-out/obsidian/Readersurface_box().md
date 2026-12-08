@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Community 7"
-location: "L432"
+location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::surface_box` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:432](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:432)
+`fg::step::Reader::surface_box` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:455](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:455)
 
 ```cpp
 // A B-spline surface is a weighted mean of its control points, with weights that are never
 // negative as long as the surface's own weights are positive. So it lies inside their box. The
-// knots do not matter for that and are read in P5 with the rest.
-bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
+// knots do not matter for that.
+bool Reader::surface_box(Inst s, std::string_view face_text, brep::BSplineSurface& data,
+                         Box3& out) {
   const auto fail = [&](std::string_view code, const std::string& what) {
     diag(Severity::Error, code, s,
          label(s) + " " + what + ": it is the surface of " + std::string(face_text),
@@ -42,6 +43,7 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
     }
     // A degree beyond any real surface: more points than that are never asked for.
     least[k] = static_cast<std::size_t>(std::min<std::int64_t>(degree->integer, 1 << 20)) + 1;
+    (k == 0 ? data.degree_u : data.degree_v) = static_cast<std::uint32_t>(least[k] - 1);
   }
 
   const Value* grid = get(s, a_.surface_points);
@@ -77,8 +79,10 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
       }
       box = first ? Box3{q, q} : hull(box, Box3{q, q});
       first = false;
+      data.points.push_back(q);
     }
   }
+  data.rows = static_cast<std::uint32_t>(rows.size());
 
   if (is(s, Ent::RATIONAL_B_SPLINE_SURFACE)) {
     const Value* weight_value = get(s, a_.surface_weights);
@@ -93,12 +97,8 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
     for (const Value& row : weight_rows) {
       if (row.kind != ValueKind::List) return missing("has weights that are not in rows");
       const auto weights = list(&row);
-      if (weights.size() != columns) {
-        return wrong("has a row of " + std::to_string(weights.size()) + " weight(s) for " +
-                     std::to_string(columns) + " control point(s)");
-      }
 ```
-*… 11 more lines: [src/step/reader_geometry.cpp:429-519](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:429)*
+*… 16 more lines: [src/step/reader_geometry.cpp:452-547](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:452)*
 <!-- context:end -->
 
 ## Connections
@@ -111,10 +111,11 @@ bool Reader::surface_box(Inst s, std::string_view face_text, Box3& out) {
 - [[dot-point3()]] - `calls` [EXTRACTED]
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
+- [[BSplineSurface]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_29]] - `references` [EXTRACTED]
+- [[string_view_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

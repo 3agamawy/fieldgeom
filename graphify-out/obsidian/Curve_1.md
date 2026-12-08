@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 187"
-location: "L91"
+community: "Community 241"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_187
+  - community/Community_241
 ---
 
 # Curve
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Curve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:91)
+`fg::brep::Curve` · in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:112)
 
 ```cpp
 struct Curve {
@@ -31,24 +31,21 @@ struct Curve {
 
 ## Connections
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[Found]] - `references` [EXTRACTED]
+- [[Found_1]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[Ring]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array_7]] - `references` [EXTRACTED]
+- [[array_9]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[conic_polyline()]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
-- [[has_data()]] - `references` [EXTRACTED]
-- [[kind_11]] - `defines` [EXTRACTED]
+- [[frame_4]] - `defines` [EXTRACTED]
+- [[kind_15]] - `defines` [EXTRACTED]
 - [[one_edge()]] - `references` [EXTRACTED]
-- [[parameter_of()]] - `references` [EXTRACTED]
-- [[params_1]] - `defines` [EXTRACTED]
-- [[point_at()_1]] - `references` [EXTRACTED]
+- [[params_2]] - `defines` [EXTRACTED]
 - [[read_spline()]] - `references` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_187
+#graphify/code #graphify/EXTRACTED #community/Community_241

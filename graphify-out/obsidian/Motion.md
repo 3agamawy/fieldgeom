@@ -31,9 +31,9 @@ struct Motion {
 - [[body_3]] - `defines` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
-- [[poses_5]] - `defines` [EXTRACTED]
+- [[poses_4]] - `defines` [EXTRACTED]
 - [[runs_4]] - `defines` [EXTRACTED]
-- [[size_t_30]] - `references` [EXTRACTED]
-- [[vector_70]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
+- [[vector_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

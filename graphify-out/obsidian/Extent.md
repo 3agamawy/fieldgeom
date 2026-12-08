@@ -31,19 +31,19 @@ struct Extent {
 
 ## Connections
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `references` [EXTRACTED]
+- [[TEST()_27]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box()_2]] - `references` [EXTRACTED]
 - [[box_text()]] - `references` [EXTRACTED]
 - [[edges_not_measured_1]] - `defines` [EXTRACTED]
 - [[extent_of()]] - `references` [EXTRACTED]
 - [[faces_beyond_edges_1]] - `defines` [EXTRACTED]
-- [[grow()]] - `references` [EXTRACTED]
+- [[grow()_1]] - `references` [EXTRACTED]
 - [[max_2]] - `defines` [EXTRACTED]
 - [[merge()_1]] - `references` [EXTRACTED]
 - [[min_2]] - `defines` [EXTRACTED]
 - [[tessellate.h]] - `contains` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 - [[valid_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

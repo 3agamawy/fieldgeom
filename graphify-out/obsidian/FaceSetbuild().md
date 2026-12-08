@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 91"
-location: "L1066"
+location: "L1261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::build` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1066](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1066)
+`fg::brep::FaceSet::build` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1261](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1261)
 
 ```cpp
 std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
@@ -56,6 +56,19 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
       }
       break;
     }
+    Vec3 where;
+    if (d.info.freeform != 0 && CrossingSearch(*set).found(where)) {
+      d.info.closed = false;
+      d.info.crossing = true;
+      char place[96];
+      std::snprintf(place, sizeof place, "(%.6g, %.6g, %.6g)", where.x, where.y, where.z);
+      const Solid& source = model.solids[solid];
+      diagnostics.add(
+          Severity::Error, "face_set.crossing", source.source, 0,
+          "the surface of solid " + ref(source.source) + " passes through itself, next to " + place,
+          "it has no clear inside: distances to its faces are given without a sign "
+          "and are not certified");
+    }
   }
   return set;
 }
@@ -63,18 +76,18 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
 <!-- context:end -->
 
 ## Connections
+- [[dot-CrossingSearch()]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
-- [[dot-finish()_2]] - `calls` [EXTRACTED]
+- [[dot-finish()_3]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceSet_17]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_32]] - `references` [EXTRACTED]
-- [[uint32_t_64]] - `references` [EXTRACTED]
+- [[shared_ptr_33]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

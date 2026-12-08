@@ -22,11 +22,11 @@ Where its members come from:
 - [[err_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[far]] - code - include/fieldgeom/brep/brick_parts.h
 - [[in]] - code - include/fieldgeom/brep/brick_tree.h
-- [[kMost]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kMost_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lowest]] - code - include/fieldgeom/brep/brick_tree.h
 - [[near_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[near_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[nearest_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[nearest_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[out_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tau]] - code - include/fieldgeom/brep/brick_tree.h
 - [[upper_1]] - code - include/fieldgeom/brep/brick_tree.h

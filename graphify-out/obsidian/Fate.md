@@ -28,9 +28,9 @@ struct Fate {
 ## Connections
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[count_10]] - `defines` [EXTRACTED]
-- [[error_5]] - `defines` [EXTRACTED]
-- [[side_7]] - `defines` [EXTRACTED]
+- [[count_11]] - `defines` [EXTRACTED]
+- [[error_4]] - `defines` [EXTRACTED]
+- [[side_9]] - `defines` [EXTRACTED]
 - [[split_1]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[words_3]] - `defines` [EXTRACTED]

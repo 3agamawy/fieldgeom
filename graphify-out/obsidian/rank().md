@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 289"
+community: "Community 216"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_289
+  - community/Community_216
 ---
 
 # rank()
@@ -39,8 +39,8 @@ int rank(State s) {
 
 ## Connections
 - [[dot-of()_1]] - `calls` [EXTRACTED]
-- [[State_7]] - `references` [EXTRACTED]
+- [[State_5]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[note()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_289
+#graphify/code #graphify/EXTRACTED #community/Community_216

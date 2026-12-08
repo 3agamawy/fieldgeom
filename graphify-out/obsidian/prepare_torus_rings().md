@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 12"
-location: "L409"
+community: "Community 91"
+location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_91
 ---
 
 # prepare_torus_rings()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:409](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:409)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:413](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:413)
 
 ```cpp
 // Torus, for a face that is no rectangle in the two angles: finds points on the rings of
@@ -98,16 +98,17 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
           f.known.push_back({next, inside, r});
           here = next;
 ```
-*… 10 more lines: [src/brep/face_set_build.cpp:405-494](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:405)*
+*… 10 more lines: [src/brep/face_set_build.cpp:409-498](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:409)*
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[direction()]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[foot_5]] - `calls` [INFERRED]
 - [[middle_of()]] - `calls` [EXTRACTED]
 - [[ring_point()]] - `calls` [INFERRED]
 - [[round_edges()]] - `calls` [EXTRACTED]
@@ -115,4 +116,4 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_91

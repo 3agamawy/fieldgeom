@@ -1,12 +1,12 @@
 ---
-source_file: "tests/fingerprint_test.cpp"
+source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 270"
-location: "L75"
+community: "Community 230"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_270
+  - community/Community_230
 ---
 
 # TEST()
@@ -14,44 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
+in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
-- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
-- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
-- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
-- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
-- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
-- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
-- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
-- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:372): Mark 4.
-- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:389): A damaged text is refused or gives some other solid. It never does anything worse.
+- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
+- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
+- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
+- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
+- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
+- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
+- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
+- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
+- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
 <!-- context:end -->
 
 ## Connections
-- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
-- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
-- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
-- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
-- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
-- [[Fingerprint]] - `references` [EXTRACTED]
-- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
-- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
-- [[any_place()_2]] - `calls` [EXTRACTED]
-- [[code_of()]] - `calls` [EXTRACTED]
-- [[cut()]] - `calls` [INFERRED]
-- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[in_frame()]] - `calls` [INFERRED]
-- [[mirrored()]] - `calls` [EXTRACTED]
-- [[model_of()]] - `calls` [EXTRACTED]
-- [[read_equation()]] - `calls` [INFERRED]
-- [[stretched()]] - `calls` [EXTRACTED]
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
+- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
+- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
+- [[Eval]] - `references` [EXTRACTED]
+- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
+- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
+- [[TheBlockWithAHole]] - `references` [EXTRACTED]
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
+- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
+- [[changes_sign_near()]] - `calls` [INFERRED]
+- [[eval_test.cpp]] - `contains` [EXTRACTED]
+- [[evaluate()_3]] - `calls` [INFERRED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_scene()]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_270
+#graphify/code #graphify/EXTRACTED #community/Community_230

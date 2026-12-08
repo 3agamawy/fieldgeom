@@ -31,17 +31,17 @@ Where its members come from:
 - [[EvaluationAgreesWithTheDefinitionOfTheBasisFunctions]] - code
 - [[EveryFormOfABSplineCurveIsReadAsItIsWritten]] - code
 - [[IncludesASplineEdgeThatLeavesTheBox]] - code
-- [[Model_21]] - code
+- [[Model_22]] - code
 - [[OfASolidWithCircleEdgesIsTheBoxOfItsCircles]] - code
 - [[ParameterOfFindsTheNearestPointAndTheEndsExactly]] - code
 - [[Polyline]] - code
-- [[Spline_1]] - code
+- [[Spline_2]] - code
 - [[SplineReader]] - code
-- [[TEST()_26]] - code - tests/spline_test.cpp
+- [[TEST()_27]] - code - tests/spline_test.cpp
 - [[TheEdgeOverTheStartOfAClosedCurveIsDrawnThroughIt]] - code
-- [[by_definition()]] - code - tests/spline_test.cpp
+- [[by_definition()_1]] - code - tests/spline_test.cpp
 - [[cubic()]] - code - tests/spline_test.cpp
-- [[degree_2]] - code - include/fieldgeom/brep/model.h
+- [[degree_3]] - code - include/fieldgeom/brep/model.h
 - [[distance_to_polyline()]] - code - tests/spline_test.cpp
 - [[distance_to_segment()]] - code - tests/spline_test.cpp
 - [[high()]] - code - tests/spline_test.cpp
@@ -49,10 +49,10 @@ Where its members come from:
 - [[low()]] - code - tests/spline_test.cpp
 - [[one_edge()]] - code - tests/spline_test.cpp
 - [[one_spline_edge()]] - code - tests/spline_test.cpp
-- [[points_14]] - code - include/fieldgeom/brep/model.h
+- [[points_17]] - code - include/fieldgeom/brep/model.h
 - [[quarter()]] - code - tests/spline_test.cpp
 - [[uniform()]] - code - tests/spline_test.cpp
-- [[weights_1]] - code - include/fieldgeom/brep/model.h
+- [[weights_2]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,22 +62,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 87]]
+- 11 edges to [[_COMMUNITY_Community 87]]
 - 8 edges to [[_COMMUNITY_Community 72]]
-- 7 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 67]]
 - 5 edges to [[_COMMUNITY_Community 154]]
 - 4 edges to [[_COMMUNITY_Community 6]]
 - 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 141]]
 - 3 edges to [[_COMMUNITY_Community 127]]
 - 2 edges to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 265]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
 - [[BSplineCurve]] - degree 34, connects to 8 communities
-- [[TEST()_26]] - degree 41, connects to 4 communities
-- [[by_definition()]] - degree 7, connects to 3 communities
+- [[TEST()_27]] - degree 41, connects to 5 communities
+- [[by_definition()_1]] - degree 7, connects to 3 communities
 - [[distance_to_polyline()]] - degree 5, connects to 3 communities
 - [[one_edge()]] - degree 5, connects to 2 communities

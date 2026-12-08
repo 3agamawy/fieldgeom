@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 94 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 97 lines
 
 Recent commits:
 
+- 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -25,11 +27,9 @@ Recent commits:
 - 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
-- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
-- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- and 18 earlier
+- and 20 earlier
 
-> [!abstract]- Full source (94 lines)
+> [!abstract]- Full source (97 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -67,6 +67,8 @@ Recent commits:
 >   src/brep/check.cpp
 >   src/brep/tessellate.cpp
 >   src/brep/kernel.cpp
+>   src/brep/patch.cpp
+>   src/brep/patch_trim.cpp
 >   src/brep/bezier.cpp
 >   src/brep/trim.cpp
 >   src/brep/face_set_build.cpp
@@ -77,6 +79,7 @@ Recent commits:
 >   src/brep/bricks_score.cpp
 >   src/compile/compile.cpp
 >   src/compile/formula.cpp
+>   src/compile/formula_edges.cpp
 >   src/eval/reference.cpp
 >   src/query/query.cpp
 >   src/feature/check.cpp

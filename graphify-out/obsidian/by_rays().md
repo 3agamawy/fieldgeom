@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L226"
+location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:226](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:226)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:243](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:243)
 
 ```cpp
 // Inside or outside by the number of times a ray from p passes through the surface. A ray that
@@ -58,6 +58,13 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
     std::sort(s.met.begin(), s.met.end());
     for (std::size_t k = 0; k < s.met.size() && ok; ++k) {
       const PFace& f = d.faces[s.met[k]];
+      if (f.free != nullptr) {
+        // No crossings are counted on a freeform face.
+        for (const Box3& part : f.parts) {
+          ok = ok && !ray_may_meet(part, p, way, pad + margin);
+        }
+        continue;
+      }
       bool starts_on = false;
       if (!ray_hits(f.g, p, way, s.ray, &starts_on)) {
         ok = false;
@@ -90,15 +97,8 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
               });
           if (!ok) {
             break;
-          }
-        }
-        count += in == Tri::Yes ? 1 : 0;
-      }
-    }
-    if (ok) {
-      return (count & 1) != 0 ? Tri::Yes : Tri::No;
 ```
-*… 4 more lines: [src/brep/face_set.cpp:223-306](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:223)*
+*… 11 more lines: [src/brep/face_set.cpp:240-330](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:240)*
 <!-- context:end -->
 
 ## Connections
@@ -107,7 +107,7 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[A6 inside or outside by rays in a file with large gaps a known limit, not a question for the user]] - `conceptually_related_to` [INFERRED]
 - [[A7 a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified a known gap, found in three files of the BenchCAD edit set]] - `conceptually_related_to` [INFERRED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[F6 inside or outside by rays six fixed directions; a ray is given up within 4 x tau of a face's edges]] - `rationale_for` [INFERRED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `calls` [EXTRACTED]
@@ -116,8 +116,9 @@ Tri by_rays(const FaceSet::Data& d, Scratch& s, const Vec3& p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box_distance()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_4]] - `calls` [EXTRACTED]
+- [[foot_5]] - `calls` [EXTRACTED]
 - [[for_edges()]] - `calls` [INFERRED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [EXTRACTED]
 

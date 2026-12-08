@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 52"
-location: "L94"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Mapped` · in [[reader_impl.h]] · [src/step/reader_impl.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:94)
+`fg::step::Reader::Mapped` · in [[reader_impl.h]] · [src/step/reader_impl.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:96)
 
 ```cpp
   // A mapped item: one representation placed inside another.
@@ -38,11 +38,11 @@ tags:
 - [[child_group]] - `defines` [EXTRACTED]
 - [[done]] - `defines` [EXTRACTED]
 - [[item_1]] - `defines` [EXTRACTED]
-- [[map_6]] - `defines` [EXTRACTED]
+- [[map_8]] - `defines` [EXTRACTED]
 - [[mapped_rep]] - `defines` [EXTRACTED]
 - [[origin_3]] - `defines` [EXTRACTED]
 - [[parent_group]] - `defines` [EXTRACTED]
 - [[rep]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[XEdge]] - code - tests/reader_test.cpp
-- [[curve_3]] - code - tests/reader_test.cpp
-- [[id_9]] - code - tests/reader_test.cpp
+- [[curve_5]] - code - tests/reader_test.cpp
+- [[id_8]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
 - [[t0_2]] - code - tests/reader_test.cpp
 - [[t1_2]] - code - tests/reader_test.cpp
-- [[v0_2]] - code - tests/reader_test.cpp
-- [[v1_2]] - code - tests/reader_test.cpp
+- [[v0_3]] - code - tests/reader_test.cpp
+- [[v1_3]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

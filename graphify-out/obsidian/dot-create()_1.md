@@ -36,6 +36,7 @@ std::shared_ptr<FormulaEvaluator> FormulaEvaluator::create(std::shared_ptr<const
   const Clock::time_point start = Clock::now();
   auto out = std::make_shared<FormulaEvaluator>();
   if (!compile::make_formula(*scene->program, out->formula_, why)) return nullptr;
+  compile::make_edges(*scene->program, out->formula_);
   out->card_ = std::move(card);
   {
     const std::lock_guard<std::mutex> lock(out->card_->mutex);
@@ -59,10 +60,10 @@ std::shared_ptr<FormulaEvaluator> FormulaEvaluator::create(std::shared_ptr<const
 - [[DesignBricks]] - `references` [EXTRACTED]
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[Scene_17]] - `references` [EXTRACTED]
+- [[Scene_18]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
 - [[since()_3]] - `calls` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_259

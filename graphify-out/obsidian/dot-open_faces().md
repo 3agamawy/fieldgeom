@@ -2,7 +2,7 @@
 source_file: "src/compile/formula.cpp"
 type: "code"
 community: "Community 25"
-location: "L413"
+location: "L409"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:413](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:413)
+in [[formula.cpp]] · [src/compile/formula.cpp:409](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:409)
 
 ```cpp
   // The flat faces of a cut that the whole part is on the inner side of. Cutting on beyond them
@@ -22,6 +22,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:413](vscode://file/C:/Users/3agam
   std::uint32_t open_faces(const Shape& s) const {
     const int first = s.kind == 2 ? 0 : 2;  // axis
     const int low = s.kind == 2 ? 0 : (s.kind == 3 ? 1 : 0);
+    if (s.kind == 5) return open_cone(s);
     if (s.kind != 2 && s.kind != 3 && s.kind != f::kPlate) return 0;
     std::uint32_t open = 0;
     const Vec3 half = 0.5 * (program_.bounds.hi - program_.bounds.lo);
@@ -42,8 +43,9 @@ in [[formula.cpp]] · [src/compile/formula.cpp:413](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[dot-leaf()_2]] - `calls` [EXTRACTED]
+- [[dot-open_cone()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
-- [[Shape_1]] - `references` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[Shape_18]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

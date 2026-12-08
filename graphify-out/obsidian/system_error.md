@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 186"
+community: "Community 26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_26
 ---
 
 # system_error
@@ -24,4 +24,4 @@ tags:
 - [[part21.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_186
+#graphify/concept #graphify/EXTRACTED #community/Community_26

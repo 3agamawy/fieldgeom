@@ -23,6 +23,6 @@ in [[mesh_test.cpp]] · [tests/mesh_test.cpp:34](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Drawn]] - `defines` [EXTRACTED]
-- [[draw()]] - `calls` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

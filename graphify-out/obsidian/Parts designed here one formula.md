@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FINGERPRINT_3|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
+> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
 > **Parts designed here: one formula**
 >
 > A shape file is a field from the start, so nothing has to be worked out (U32). `fg fingerprint

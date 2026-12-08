@@ -17,7 +17,6 @@ tags:
 in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:48)
 
 ```cpp
-  Extrusion,   // recognized, read in P5
   Unsupported  // anything else, or one of the above with invalid values
 };
 ```

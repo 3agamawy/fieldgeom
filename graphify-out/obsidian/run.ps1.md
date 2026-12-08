@@ -307,6 +307,6 @@ Opening comment:
 - [[Set-Clock()]] - `contains` [EXTRACTED]
 - [[Start-Watch()]] - `contains` [EXTRACTED]
 - [[Stop-Watch()]] - `contains` [EXTRACTED]
-- [[Times()_2]] - `contains` [EXTRACTED]
+- [[Times()_3]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_257

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Diagnostics Counts"
-location: "L59"
+community: "Community 82"
+location: "L202"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_82
 ---
 
 # only()
@@ -14,23 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:59)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:202](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:202)
 
-```cpp
-fg::compile::Resources only(const std::shared_ptr<const FaceSet>& set) {
-  return [set](const ResourceId& id) {
-    return id.hash == set->info().id ? set : std::shared_ptr<const FaceSet>();
-  };
+```text
+__device__ inline Placed only(const Solids& solids) {
+  Placed one{};
+  one.view = solids.alone;
+  one.still = 1;
+  return one;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_15]] - `references` [EXTRACTED]
-- [[Resources_1]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
-- [[both()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[Solids]] - `references` [EXTRACTED]
+- [[ask()_3]] - `calls` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[score_poses()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_82

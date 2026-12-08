@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L315"
+location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::in_trim` · in [[face_set.cpp]] · [src/brep/face_set.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:315)
+`fg::brep::FaceSet::in_trim` · in [[face_set.cpp]] · [src/brep/face_set.cpp:339](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:339)
 
 ```cpp
 Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
@@ -26,6 +26,10 @@ Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
   if (!f.exact) {
     return Tri::Maybe;
   }
+  if (f.free != nullptr) {
+    const PatchFoot at = f.free->nearest_untrimmed(q);
+    return f.free->inside(at.u, at.v);
+  }
   return fg::brep::in_trim(d, f, foot(f.g, q).point);
 }
 ```
@@ -33,10 +37,11 @@ Tri FaceSet::in_trim(std::uint32_t face, const Vec3& q) const {
 
 ## Connections
 - [[FaceSet_1]] - `method` [EXTRACTED]
+- [[PatchFace]] - `references` [INFERRED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[foot_4]] - `calls` [EXTRACTED]
-- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[foot_5]] - `calls` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

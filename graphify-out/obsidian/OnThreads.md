@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 89"
-location: "L606"
+location: "L615"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:606](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:606)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:615](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:615)
 
 ```cpp
 // Runs the steps of brick_tree.h on the processor's threads.
@@ -98,7 +98,7 @@ class OnThreads {
   const T* put(Array<T>& to, const std::vector<T>& from) const {
     to.all() = from;
 ```
-*… 35 more lines: [src/brep/bricks_build.cpp:605-719](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:605)*
+*… 35 more lines: [src/brep/bricks_build.cpp:614-728](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:614)*
 <!-- context:end -->
 
 ## Connections
@@ -108,7 +108,7 @@ class OnThreads {
 - [[dot-fail()_3]] - `method` [EXTRACTED]
 - [[dot-ok()]] - `method` [EXTRACTED]
 - [[dot-operator=()]] - `method` [EXTRACTED]
-- [[dot-put()]] - `method` [EXTRACTED]
+- [[dot-put()_1]] - `method` [EXTRACTED]
 - [[dot-read()_1]] - `method` [EXTRACTED]
 - [[dot-wait_for_work()]] - `method` [EXTRACTED]
 - [[dot-~OnThreads()]] - `method` [EXTRACTED]
@@ -123,13 +123,13 @@ class OnThreads {
 - [[mutex__6]] - `defines` [EXTRACTED]
 - [[pool_]] - `defines` [EXTRACTED]
 - [[round_]] - `defines` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
 - [[start_]] - `defines` [EXTRACTED]
 - [[stop_]] - `defines` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
-- [[thread_1]] - `references` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
-- [[vector_96]] - `references` [EXTRACTED]
+- [[string_94]] - `references` [EXTRACTED]
+- [[thread]] - `references` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 - [[why__2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

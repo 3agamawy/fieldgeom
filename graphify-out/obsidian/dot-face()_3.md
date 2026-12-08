@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
-location: "L473"
+community: "Community 268"
+location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_268
 ---
 
 # .face()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:473](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:473)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:482](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:482)
 
 ```cpp
   void face(const PFace& f) {
@@ -98,7 +98,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:473](vscode://file/C:/User
     if (g.kind == SurfaceKind::Cone) {
       tip(f, o.sense);
 ```
-*… 2 more lines: [src/brep/bricks_build.cpp:473-554](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:473)*
+*… 2 more lines: [src/brep/bricks_build.cpp:482-563](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:482)*
 <!-- context:end -->
 
 ## Connections
@@ -106,17 +106,16 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:473](vscode://file/C:/User
 - [[dot-end_point()]] - `calls` [EXTRACTED]
 - [[dot-has_ends()]] - `calls` [EXTRACTED]
 - [[dot-normal_of()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [INFERRED]
 - [[dot-tip()]] - `calls` [EXTRACTED]
 - [[dot-use()_4]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_2]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[grows_at()]] - `calls` [EXTRACTED]
 - [[left_of()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[unit()_1]] - `calls` [EXTRACTED]
+- [[unit()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_268

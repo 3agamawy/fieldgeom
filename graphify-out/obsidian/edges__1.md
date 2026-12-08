@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 41"
-location: "L175"
+community: "Community 20"
+location: "L993"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_20
 ---
 
 # edges_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:175)
+in [[table.cpp]] · [src/boundary/table.cpp:993](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:993)
 
 ```cpp
-  std::vector<Numbers> edges_;
+  std::vector<Edge> edges_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Counter]] - `defines` [EXTRACTED]
+- [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 2"
+community: "Community 293"
 location: "L894"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_293
 ---
 
 # Frisken et al. 2000: Adaptively Sampled Distance Fields
@@ -41,4 +41,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:894](vscode://file/C:/Users/3agamawy
 - [[P3 GPU evaluation]] - `conceptually_related_to` [EXTRACTED]
 - [[Papers the brief expected to be local already]] - `references` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_2
+#graphify/paper #graphify/EXTRACTED #community/Community_293

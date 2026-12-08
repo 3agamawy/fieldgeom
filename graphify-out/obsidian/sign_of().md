@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L167"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:167)
+in [[face_set.cpp]] · [src/brep/face_set.cpp:184](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:184)
 
 ```cpp
 int sign_of(const Interval& v) { return v.lo() > 0.0 ? 1 : (v.hi() < 0.0 ? -1 : 0); }

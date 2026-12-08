@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 218"
-location: "L117"
+community: "Community 163"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_163
 ---
 
 # Point
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::Point` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:117)
+`fg::prim::formula::Point` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:139)
 
 ```cpp
 struct Point {  // the sum of the two, from the centre
@@ -25,15 +25,20 @@ struct Point {  // the sum of the two, from the centre
 
 ## Connections
 - [[V]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `references` [EXTRACTED]
+- [[active_in()]] - `references` [EXTRACTED]
+- [[close_look()]] - `references` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
-- [[hi_6]] - `defines` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
+- [[in_space()]] - `references` [EXTRACTED]
 - [[into()]] - `references` [EXTRACTED]
-- [[lo_6]] - `defines` [EXTRACTED]
-- [[moved()]] - `references` [EXTRACTED]
-- [[near_of()_1]] - `references` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
+- [[moved()_1]] - `references` [EXTRACTED]
+- [[near_of()]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
-- [[run()_1]] - `references` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
+- [[rim_look()]] - `references` [EXTRACTED]
+- [[run()_3]] - `references` [EXTRACTED]
+- [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 0"
+community: "Community 176"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_176
 ---
 
 # part21.cpp
@@ -1389,7 +1389,7 @@ Recent commits:
 - [[system_error]] - `imports` [EXTRACTED]
 - [[to_text()]] - `contains` [EXTRACTED]
 - [[to_upper()]] - `contains` [EXTRACTED]
-- [[unordered_map_5]] - `imports` [EXTRACTED]
+- [[unordered_map_6]] - `imports` [EXTRACTED]
 - [[utf8_sequence()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_176

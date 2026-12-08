@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 188"
-location: "L122"
+community: "Community 163"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_163
 ---
 
 # min_of()
@@ -14,22 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:122)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:144](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:144)
 
 ```cpp
-FG_HD float min_of(float a, float b) { return a < b ? a : b; }
+FG_HOT float min_of(float a, float b) { return a < b ? a : b; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[active_in()]] - `calls` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
-- [[finish()]] - `calls` [EXTRACTED]
 - [[foot()_2]] - `calls` [EXTRACTED]
 - [[greatest()]] - `calls` [EXTRACTED]
-- [[least()_2]] - `calls` [EXTRACTED]
+- [[least()_1]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
+- [[rim_look()]] - `calls` [EXTRACTED]
 - [[wedge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -15,13 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> **Persistent identity and picking.** Every evaluation result carries a `PatchId` (section 9). Mesh
-> triangles, slices, mass-property contributions, deviation reports, probe points and toolpath
-> targets inherit it. Picking is a ray cast that returns it. Design-side names are node names plus
-> face numbers. Manufacturing provenance is the sweep node plus the move index. Both are the same
-> mechanism.
+> **Inspection (CMM).** Probe contact is a sphere cast followed by the certified distance at the
+> contact. A deviation report is the certified distance from measured points to the design, grouped
+> by face through `PatchId`.
+>
 
-Open in VS Code: [docs/ARCHITECTURE.md:1425](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1425)
+Open in VS Code: [docs/ARCHITECTURE.md:1541](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1541)
 <!-- context:end -->
 
 ## Connections

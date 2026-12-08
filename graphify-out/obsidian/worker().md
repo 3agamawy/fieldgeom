@@ -31,7 +31,7 @@ def worker(job):
 
 ## Connections
 - [[One share of the points. The file is opened before the clock starts.]] - `rationale_for` [EXTRACTED]
-- [[ask()_3]] - `indirect_call` [INFERRED]
+- [[ask()_2]] - `indirect_call` [INFERRED]
 - [[occt_open()]] - `calls` [EXTRACTED]
 - [[os]] - `calls` [EXTRACTED]
 - [[race.py]] - `contains` [EXTRACTED]

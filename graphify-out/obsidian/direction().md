@@ -51,7 +51,6 @@ inline bool direction(const IVec3& v, IVec3& out) {
 - [[norm()_2]] - `calls` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
-- [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[radial()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]

@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 35"
-location: "L75"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:75)
+in [[brep_support.h]] · [tests/brep_support.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:87)
 
 ```cpp
 // The twin of a test file, with the sizes of tools/gen_step_fixtures.py. root.v == 0: none.
@@ -98,13 +98,13 @@ inline Twin twin_of(const std::string& file) {
   } else if (file == "cone_two_cuts.stp") {
     // A cone cut by a plane along its axis (a hyperbola) and by a plane along one of its
 ```
-*… 24 more lines: [tests/brep_support.h:74-177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:74)*
+*… 24 more lines: [tests/brep_support.h:86-189](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:86)*
 <!-- context:end -->
 
 ## Connections
+- [[TEST()_30]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
 - [[TEST()_29]] - `calls` [INFERRED]
-- [[TEST()_16]] - `calls` [INFERRED]
-- [[TEST()_28]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[both()_1]] - `calls` [INFERRED]
 - [[box_between()]] - `calls` [EXTRACTED]
@@ -114,7 +114,7 @@ inline Twin twin_of(const std::string& file) {
 - [[load()_1]] - `calls` [INFERRED]
 - [[loaded()]] - `calls` [INFERRED]
 - [[make_case()]] - `calls` [INFERRED]
-- [[moved()_1]] - `calls` [EXTRACTED]
-- [[string_87]] - `references` [EXTRACTED]
+- [[moved()_2]] - `calls` [EXTRACTED]
+- [[string_85]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

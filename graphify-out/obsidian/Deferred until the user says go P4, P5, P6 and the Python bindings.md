@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 47"
+community: "Community 133"
 location: "L57"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # Deferred until the user says go: P4, P5, P6 and the Python bindings
@@ -18,7 +18,7 @@ tags:
 > **Deferred until the user says go:** the full web viewer (P4), freeform faces (P5), real-file
 > hardening (P6), Python bindings.
 
-Open in VS Code: [docs/COST_PLAN.md:75](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:75)
+Open in VS Code: [docs/COST_PLAN.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/COST_PLAN.md:76)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/COST_PLAN.md:75](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P6 hardening on real files]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_133

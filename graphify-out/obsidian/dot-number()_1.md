@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 7"
-location: "L118"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::number` · in [[reader_impl.h]] · [src/step/reader_impl.h:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:118)
+`fg::step::Reader::number` · in [[reader_impl.h]] · [src/step/reader_impl.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:120)
 
 ```cpp
   bool number(const Value* v, double& out) const;
@@ -24,8 +24,9 @@ tags:
 ## Connections
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readercontext_of()]] - `calls` [EXTRACTED]
-- [[Readercurve()]] - `calls` [EXTRACTED]
+- [[Readercurve_at()]] - `calls` [EXTRACTED]
 - [[Readerdirection3()]] - `calls` [EXTRACTED]
+- [[Readerknots_of()]] - `calls` [EXTRACTED]
 - [[Readerpoint3()]] - `calls` [EXTRACTED]
 - [[Readerspline()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]

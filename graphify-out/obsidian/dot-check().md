@@ -2,10 +2,10 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L131"
+location: "L133"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_131
 ---
 
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:131)
+`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:133)
 
 ```text
   void check(cudaError_t e) {
@@ -27,13 +27,14 @@ tags:
 
 ## Connections
 - [[dot-copy()_3]] - `calls` [EXTRACTED]
+- [[dot-designs()_1]] - `calls` [INFERRED]
 - [[dot-evaluate()_2]] - `calls` [INFERRED]
 - [[dot-fail()_6]] - `calls` [EXTRACTED]
-- [[dot-grow()_2]] - `calls` [INFERRED]
+- [[dot-grow()_3]] - `calls` [INFERRED]
 - [[dot-in_pieces()]] - `calls` [INFERRED]
 - [[dot-make()]] - `calls` [INFERRED]
 - [[dot-operator=()_4]] - `calls` [EXTRACTED]
-- [[dot-put()_3]] - `calls` [EXTRACTED]
+- [[dot-put()_4]] - `calls` [EXTRACTED]
 - [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[dot-take()_4]] - `calls` [EXTRACTED]
@@ -41,4 +42,4 @@ tags:
 - [[OnCard]] - `method` [EXTRACTED]
 - [[cudaError_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/INFERRED #community/Community_131

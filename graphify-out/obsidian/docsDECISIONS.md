@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 288 lines
+File [docs/DECISIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md) · 295 lines
 
 Recent commits:
 
+- 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
+- 2026-12-08 · `3c814be7e` · Report on the last 1% of the distances, and freeform design noted for M7
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-07 · `8a668d4ec` · Docs: step 5, stage 3
 - 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
 - 2026-12-07 · `bd8d11b17` · Docs: the fingerprint, its four marks and what was measured
-- 2026-12-07 · `10285bdf9` · docs: decisions of step 5, stage 2 (G15 to G20)
-- 2026-12-07 · `730775c07` · docs: a moved or turned part keeps its fingerprint (U30)
-- and 22 earlier
+- and 24 earlier
 
 ### Full text
 
@@ -319,6 +319,13 @@ commercial licence.
 | G34 | **Python talks to the engine through a small C interface with ctypes and NumPy, not nanobind** (`python/`) | Nothing has to be installed or fetched, and one file works with every Python version. Arrays go across without a copy into text | Cheap: the Python classes stay the same if nanobind comes later |
 | G35 | **The engine keeps what a simulation prepared: the solids, joined on every GPU, and the motions. What is asked again is recognised and not made again** (`src/api/simulator.cpp`) | U26: an AI asks thousands of times with the same fixture. A GPU that fails drops everything, and the next call starts over | Cheap |
 | G36 | **The balls of a tool's shank lie inside it, and what they miss is taken off the clearance. The balls of the holder cover it and are up to 1.5 mm too large** (`api/simulate.h`) | With one allowance for both, the 1 mm of the holder was taken off where the exact nose was nearest. A holder that is taken a little too large is the safe side | Cheap: exact tool shapes belong to Phase 2 |
+| G37 | **A design's formula carries a list of the edges where its shapes meet. The exact distance is the smallest over the faces and those edges** (`compile/formula_edges.cpp`, `prim/formula_edges.h`) | Where the nearest place is such an edge, the formula alone gives only a lower bound. Each answer has a certain lower end and a place checked on the surface as its upper end, so a missing edge can only leave it open | Cheap |
+| G38 | **A map of 16 x 16 x 16 cells per design says which shapes matter in each cell** (`active_in` in `prim/formula.h`) | 18 shapes at every point were 2.7 times slower than the bricks. A shape is left out only where its distance loses by more than the cell's size, so no bit of the answer changes and the processor needs no map | Cheap |
+| G39 | **Every freeform surface becomes a grid of Bezier patches, and one search answers for all of them** (`brep/patch.h`) | B-spline surfaces and surfaces of revolution and extrusion are the same thing then, up to rounding, so there is one piece of code to prove right | Expensive: the whole search rests on it |
+| G40 | **The search ends when a piece provably has one low point, and otherwise when both bounds are within 5e-5 mm** (`src/brep/patch.cpp`) | The control values of the squared distance give the proof without an interval Newton step. It also covers a ball's centre, where the nearest place is not a single point | Cheap |
+| G41 | **Where rays cannot count a freeform face, the side is found by walking clear of the surface to a place whose side is known** (`FaceSetQuery::walk`) | A ray test for patches would be a second search to prove right. A step is 0.9 times what is certainly clear, so the side cannot change on the way | Cheap |
+| G42 | **On the GPU a freeform face is a set of boxes that says "ask the processor"** (`bricks_build.cpp`) | Right answers now, at the processor's speed near such faces. The search on the GPU is a step of its own | Cheap: the boxes stay as the fallback |
+| G43 | **A solid with freeform faces is searched for a surface that passes through itself. When it does, no side is given** (`CrossingSearch` in `face_set_build.cpp`) | Coil springs whose turns overlap got wrong sides that were called certain. A crossing found is a proof, so a sound solid is never refused. Only for freeform solids so far: A7 is your choice | Cheap |
 <!-- context:end -->
 
 ## Connections

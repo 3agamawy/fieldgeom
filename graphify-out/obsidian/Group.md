@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 52"
-location: "L86"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::Group` · in [[reader_impl.h]] · [src/step/reader_impl.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:86)
+`fg::step::Reader::Group` · in [[reader_impl.h]] · [src/step/reader_impl.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:88)
 
 ```cpp
   // Representations that describe one shape: joined by relationships without a transformation,
@@ -33,12 +33,12 @@ tags:
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[component_3]] - `defines` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
-- [[part_11]] - `defines` [EXTRACTED]
+- [[int32_t_2]] - `references` [EXTRACTED]
+- [[part_14]] - `defines` [EXTRACTED]
 - [[products]] - `defines` [EXTRACTED]
 - [[reps]] - `defines` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_54]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

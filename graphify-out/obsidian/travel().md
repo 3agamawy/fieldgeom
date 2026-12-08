@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 86"
-location: "L267"
+community: "Community 91"
+location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_91
 ---
 
 # travel()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:267)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:271](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:271)
 
 ```cpp
 // The way the loop travels along an edge at one of the edge's two ends, as a unit vector. The
@@ -40,11 +40,10 @@ Vec3 travel(const FaceSet::Data& d, const PEdge& e, bool at_end, bool along) {
 
 ## Connections
 - [[dot-corners()_1]] - `calls` [EXTRACTED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[norm()_4]] - `calls` [INFERRED]
 - [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_91

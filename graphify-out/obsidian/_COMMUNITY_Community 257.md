@@ -27,7 +27,7 @@ Where its members come from:
 - [[Set-Clock()]] - code - speedtest/run.ps1
 - [[Start-Watch()]] - code - speedtest/run.ps1
 - [[Stop-Watch()]] - code - speedtest/run.ps1
-- [[Times()_2]] - code - speedtest/run.ps1
+- [[Times()_3]] - code - speedtest/run.ps1
 - [[run.ps1]] - code - speedtest/run.ps1
 
 ## Live Query (requires Dataview plugin)

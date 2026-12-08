@@ -2,7 +2,7 @@
 source_file: "src/step/reader_impl.h"
 type: "code"
 community: "Community 8"
-location: "L181"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::build_part` · in [[reader_impl.h]] · [src/step/reader_impl.h:181](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:181)
+`fg::step::Reader::build_part` · in [[reader_impl.h]] · [src/step/reader_impl.h:191](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:191)
 
 ```cpp
   void build_part(std::uint32_t group);

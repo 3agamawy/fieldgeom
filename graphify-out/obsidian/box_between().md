@@ -2,7 +2,7 @@
 source_file: "tests/brep_support.h"
 type: "code"
 community: "Community 35"
-location: "L56"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:56)
+in [[brep_support.h]] · [tests/brep_support.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:68)
 
 ```cpp
 inline NodeId box_between(Graph& g, Vec3 lo, Vec3 hi) {
@@ -29,7 +29,7 @@ inline NodeId box_between(Graph& g, Vec3 lo, Vec3 hi) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[moved()_1]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [EXTRACTED]
 - [[part_twin()]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 

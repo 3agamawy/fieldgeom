@@ -88,11 +88,11 @@ struct Builder {
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_2]] - `method` [EXTRACTED]
+- [[dot-build()_3]] - `method` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[pieces_2]] - `defines` [EXTRACTED]
-- [[size_t_19]] - `references` [EXTRACTED]
+- [[pieces_1]] - `defines` [EXTRACTED]
+- [[size_t_25]] - `references` [EXTRACTED]
 - [[solids_6]] - `defines` [EXTRACTED]
 - [[too_many]] - `defines` [EXTRACTED]
 

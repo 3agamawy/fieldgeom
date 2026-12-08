@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 218"
-location: "L156"
+community: "Community 163"
+location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_163
 ---
 
 # into()
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:156)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:178](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:178)
 
 ```cpp
 // The point in the leaf's own frame. Near numbers are subtracted, so nothing is lost there.
-FG_HD V into(const Step& l, const Point& p) {
+FG_HOT V into(const Step& l, const Point& p) {
   const V d{(p.hi.x - l.at[0]) + (p.lo.x - l.rest[0]), (p.hi.y - l.at[1]) + (p.lo.y - l.rest[1]),
             (p.hi.z - l.at[2]) + (p.lo.z - l.rest[2])};
   if (l.upright != 0U) {
@@ -32,11 +32,13 @@ FG_HD V into(const Step& l, const Point& p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_2]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[in_space()]] - `calls` [EXTRACTED]
+- [[near_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_163

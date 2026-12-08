@@ -25,6 +25,7 @@ tags:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
+- [[patch_math.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "bench/design_speed.cpp"
 type: "code"
 community: "Community 69"
-location: "L123"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:123)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:124)
 
 ```cpp
 bool check(const std::string& file, std::size_t runs, fg::gpu::BrickEngine& formulas,
@@ -98,21 +98,22 @@ bool check(const std::string& file, std::size_t runs, fg::gpu::BrickEngine& form
            (s.gouging > t.gouging || s.gouging + s.unsure < t.gouging) &&
            k < (i + 1) * kRaster * kRaster;
 ```
-*… 80 more lines: [bench/design_speed.cpp:123-282](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:123)*
+*… 80 more lines: [bench/design_speed.cpp:124-283](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:124)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-designs()]] - `calls` [INFERRED]
 - [[dot-params()]] - `calls` [INFERRED]
+- [[dot-view()_1]] - `calls` [INFERRED]
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[fail()]] - `calls` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
-- [[main()_8]] - `calls` [EXTRACTED]
+- [[main()_9]] - `calls` [EXTRACTED]
 - [[passes()]] - `calls` [EXTRACTED]
 - [[since()_4]] - `calls` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[string_80]] - `references` [EXTRACTED]
 - [[tool()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

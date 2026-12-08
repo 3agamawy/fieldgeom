@@ -14,19 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.2 Rendering, picking and what the browser computes
-> - **Orbit view.** The engine extracts meshes from the field (on the GPU from P3) and sends them.
->   Each triangle carries its patch id, so colouring by face, highlighting a picked face and hiding a
->   part are done in the shader.
-> - **Picking and probing.** A click becomes a ray. The engine casts it against the field itself,
->   not against the mesh, and returns the point, the distance, the error bound and the patch id.
->   What the user reads off is therefore the engine's certified answer, at any zoom.
-> - **Cross-sections.** The engine evaluates the field on a grid in the section plane and sends
->   value, error bound and patch id per sample. The browser maps them to colours.
-> - **Error-bound heat map and deviation map.** The same samples, coloured by `error_bound`, or by
->   the deviation of an uploaded STL from the STEP-derived field.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+> **Undo and redo.** Section 12.3. A consequence of immutable revisions, not a separate mechanism.
+>
+> **Serialization.** One canonical JSON document: a schema version, the parameter table, and the
+> nodes sorted by id, each with its kind, inputs, arguments, resources and name. Numbers are written
+> in the shortest form that reads back to the same float64. The same project always produces the
+> same bytes, so files can be compared as text and `diff` can report added, removed and changed nodes
+> by id. Imported data is referenced by hash and stored beside it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1337](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1337)
+Open in VS Code: [docs/ARCHITECTURE.md:1447](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1447)
 <!-- context:end -->
 
 ## Connections

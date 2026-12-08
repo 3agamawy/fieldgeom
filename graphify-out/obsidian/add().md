@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 20"
-location: "L65"
+community: "Community 116"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_116
 ---
 
 # add()
@@ -14,22 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:65)
+in [[patch_math.h]] · [src/brep/patch_math.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:22)
 
 ```cpp
-void add(std::string& key, double v) { key.append(reinterpret_cast<const char*>(&v), sizeof v); }
+inline void add(Control& to, double s, const Control& a) {
+  to.x += s * a.x;
+  to.y += s * a.y;
+  to.z += s * a.z;
+  to.w += s * a.w;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-meeting()]] - `calls` [EXTRACTED]
-- [[dot-stretches()]] - `calls` [EXTRACTED]
-- [[Carrier]] - `references` [EXTRACTED]
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[add()]] - `calls` [EXTRACTED]
-- [[key_of()]] - `calls` [EXTRACTED]
-- [[string_31]] - `references` [EXTRACTED]
-- [[table.cpp]] - `contains` [EXTRACTED]
+- [[Control]] - `references` [EXTRACTED]
+- [[evaluate()]] - `calls` [EXTRACTED]
+- [[patch_math.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_116

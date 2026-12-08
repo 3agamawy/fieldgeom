@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 118"
-location: "L52"
+community: "Community 121"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_121
 ---
 
 # patch
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:52)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:39)
 
 ```cpp
-  double error_bound = 0.0;  // >= 0, mm; what it means depends on the status
-  Vec3 gradient;             // gradient of the winning leaf, in world axes
-  PatchId patch;             // the winning leaf and which of its faces
+  std::vector<Vec3> normals;             // unit vectors, out of the material
+  std::vector<std::uint32_t> patch;      // an index into `patches`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_1]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_121

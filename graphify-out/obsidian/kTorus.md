@@ -22,6 +22,6 @@ in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:56](vscode://fil
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Kind_2]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_203

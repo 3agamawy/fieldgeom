@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 39 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 44 lines
 
 Recent commits:
 
+- 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
 - 2026-12-07 · `986ce8b68` · bench: fg_speed_check, the graphics card against all cores at the same error
@@ -29,7 +30,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (39 lines)
+> [!abstract]- Full source (44 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -60,6 +61,11 @@ Opening comment:
 > add_executable(fg_design_speed design_speed.cpp)
 > target_link_libraries(fg_design_speed PRIVATE fieldgeom::fieldgeom)
 > fg_set_compiler_flags(fg_design_speed)
+>
+> # Where the formula of a design is not exact.
+> add_executable(fg_formula_gaps formula_gaps.cpp)
+> target_link_libraries(fg_formula_gaps PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_formula_gaps)
 >
 > # The harness itself is tested: with a filter that matches nothing it must still write a valid
 > # document with an empty result list.

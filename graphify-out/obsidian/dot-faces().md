@@ -65,7 +65,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:645](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-inside()]] - `calls` [EXTRACTED]
+- [[dot-inside()_1]] - `calls` [EXTRACTED]
 - [[dot-join()_2]] - `calls` [EXTRACTED]
 - [[dot-matters()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]

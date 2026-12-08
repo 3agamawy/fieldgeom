@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 122"
-location: "L79"
+community: "Community 12"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_12
 ---
 
 # KnownPoint
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::KnownPoint` · in [[face_set_data.h]] · [src/brep/face_set_data.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:79)
+`fg::brep::KnownPoint` · in [[face_set_data.h]] · [src/brep/face_set_data.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:81)
 
 ```cpp
 // A point of a sphere or of a torus whose side of the face is known.
@@ -35,4 +35,4 @@ struct KnownPoint {
 - [[ring_1]] - `defines` [EXTRACTED]
 - [[uint8_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_12

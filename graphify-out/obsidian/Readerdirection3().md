@@ -2,7 +2,7 @@
 source_file: "src/step/reader_geometry.cpp"
 type: "code"
 community: "Community 7"
-location: "L55"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Reader::direction3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:55)
+`fg::step::Reader::direction3` · in [[reader_geometry.cpp]] · [src/step/reader_geometry.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_geometry.cpp:57)
 
 ```cpp
 bool Reader::direction3(Inst d, Vec3& out) {

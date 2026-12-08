@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 214"
-location: "L56"
+community: "Community 159"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_159
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:56)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:23)
 
 ```cpp
-  float at[3];            // the origin of the shape, from the design's centre
+  // By rows of four, as the GPU reads them. The first two are enough for most.
+  float at[3];  // the middle of a line, the centre of a circle, from the design's centre
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_159

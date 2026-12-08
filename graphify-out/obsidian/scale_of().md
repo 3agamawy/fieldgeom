@@ -2,7 +2,7 @@
 source_file: "tests/reader_test.cpp"
 type: "code"
 community: "Community 138"
-location: "L143"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:143)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:157)
 
 ```cpp
 double scale_of(const XV3& v) { return std::max({std::fabs(v.x), std::fabs(v.y), std::fabs(v.z)}); }

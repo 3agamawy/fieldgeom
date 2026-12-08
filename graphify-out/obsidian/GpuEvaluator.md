@@ -55,6 +55,7 @@ class GpuEvaluator final : public CardEvaluator {
 - [[GpuEvaluatorbatch()]] - `method` [EXTRACTED]
 - [[GpuEvaluatoruse()]] - `method` [EXTRACTED]
 - [[Impl]] - `references` [EXTRACTED]
+- [[Impl_1]] - `references` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[impl_]] - `defines` [EXTRACTED]
 - [[unique_ptr_2]] - `references` [EXTRACTED]

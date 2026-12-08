@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/TEST_PLAN.md"
 type: "concept"
-community: "Community 43"
+community: "Community 218"
 location: "L87"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_218
 ---
 
 # Brute-force reference sizes: spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model
@@ -31,4 +31,4 @@ Open in VS Code: [docs/specs/TEST_PLAN.md:87](vscode://file/C:/Users/3agamawy/fi
 - [[Brute-force reference surface samples are kept only where the composite field changes sign]] - `references` [INFERRED]
 - [[specsTEST_PLAN]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_218

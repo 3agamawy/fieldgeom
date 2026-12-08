@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 285"
-location: "L100"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::prim::formula::State` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:100)
+`fg::prim::formula::State` · in [[primformula.h]] · [include/fieldgeom/prim/formula.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:122)
 
 ```cpp
 enum State : std::uint32_t {
