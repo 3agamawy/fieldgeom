@@ -71,7 +71,8 @@ to show you that number, as agreed, before stage 2.**
 - [x] Step 4, the GPU speed check (`specs/STEP4.md`, `reports/STEP4.md`). Marks 40 and 41 pass
 - [x] Step 5, stage 1: preparing a part on the GPU
 - [x] Step 5, stage 2: simulations scored on the GPU, almost no leftover points (`reports/STEP5.md`)
-- [ ] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
+- [x] Step 5, stage 3: `fg view` and `fg probe` use the GPU, with every solid of a file
+      (`reports/STEP5.md`)
 - [x] The fingerprint of a part (U30, U31): `fg fingerprint` gives its field equation and a code.
   All four marks pass (`reports/FINGERPRINT.md`)
 - [x] A part designed here as one formula, in `fg fingerprint` and `fg view` (U32)
