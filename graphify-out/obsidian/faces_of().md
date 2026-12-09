@@ -29,8 +29,8 @@ std::uint32_t faces_of(const fg::brep::Model& m) {
 
 ## Connections
 - [[Model_25]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[uint32_t_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

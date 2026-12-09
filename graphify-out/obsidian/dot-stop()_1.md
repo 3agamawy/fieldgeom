@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 236"
+community: "Community 230"
 location: "L776"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_230
 ---
 
 # .stop()
@@ -33,4 +33,4 @@ tags:
 - [[ServiceService()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_230

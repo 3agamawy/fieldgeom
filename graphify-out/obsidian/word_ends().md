@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 217"
 location: "L830"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_217
 ---
 
 # word_ends()
@@ -45,6 +45,6 @@ std::vector<std::uint32_t> word_ends(const Bricks& whole) {
 - [[part_bytes()]] - `calls` [EXTRACTED]
 - [[split_bricks()]] - `calls` [EXTRACTED]
 - [[uint32_t_21]] - `references` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_217

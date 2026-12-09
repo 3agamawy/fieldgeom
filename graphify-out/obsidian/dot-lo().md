@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 6"
+community: "Community 322"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_6
+  - community/Community_322
 ---
 
 # .lo()
@@ -78,4 +78,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/INFERRED #community/Community_322

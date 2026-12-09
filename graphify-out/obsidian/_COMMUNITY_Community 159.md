@@ -16,15 +16,15 @@ Where its members come from:
 ## Members
 - [[Edge]] - code - include/fieldgeom/prim/formula_edges.h
 - [[FG_HOT]] - code
-- [[Point_3]] - code
-- [[at_11]] - code - include/fieldgeom/prim/formula_edges.h
+- [[Point_4]] - code
+- [[at_13]] - code - include/fieldgeom/prim/formula_edges.h
 - [[axis_1]] - code - include/fieldgeom/prim/formula_edges.h
 - [[close_look()]] - code - include/fieldgeom/prim/formula.h
 - [[cos]] - code - include/fieldgeom/prim/formula_edges.h
 - [[dot()_2]] - code - include/fieldgeom/prim/formula_edges.h
 - [[edge_at()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[edge_off()]] - code - include/fieldgeom/prim/formula_edges.h
-- [[face_6]] - code - include/fieldgeom/prim/formula_edges.h
+- [[face_7]] - code - include/fieldgeom/prim/formula_edges.h
 - [[formula_edges.h]] - code - include/fieldgeom/prim/formula_edges.h
 - [[from_afar()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[from_edge()]] - code - include/fieldgeom/prim/formula_edges.h
@@ -54,13 +54,13 @@ SORT file.name ASC
 - 22 edges to [[_COMMUNITY_Community 147]]
 - 18 edges to [[_COMMUNITY_Community 163]]
 - 6 edges to [[_COMMUNITY_Community 214]]
-- 3 edges to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 372]]
 
 ## Top bridge nodes
 - [[close_look()]] - degree 31, connects to 5 communities
-- [[in_space()]] - degree 15, connects to 4 communities
+- [[in_space()]] - degree 15, connects to 5 communities
 - [[formula_edges.h]] - degree 12, connects to 3 communities
 - [[from_afar()]] - degree 11, connects to 1 community
 - [[FG_HOT]] - degree 9, connects to 1 community

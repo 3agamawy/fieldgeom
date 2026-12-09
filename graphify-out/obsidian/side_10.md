@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 170"
-location: "L83"
+community: "Community 158"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_170
+  - community/Community_158
 ---
 
 # side
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:83)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:95)
 
 ```cpp
-  std::uint32_t first;  // where its list starts, in words
-  std::uint32_t count;  // how many entries it has
-  std::uint32_t side;
+  int side = 0;      // +1: the ray goes to the side the surface's normal points to. -1: it comes
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Cell]] - `defines` [EXTRACTED]
+- [[PatchCrossing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_170
+#graphify/code #graphify/EXTRACTED #community/Community_158

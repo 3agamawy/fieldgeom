@@ -16,15 +16,15 @@ Where its members come from:
 ## Members
 - [[dot-place()_2]] - code - bench/freeform_trial.cpp
 - [[Spot]] - code - bench/freeform_trial.cu
-- [[at_19]] - code - bench/freeform_trial.cu
+- [[at_21]] - code - bench/freeform_trial.cu
 - [[cross()_2]] - code - bench/freeform_trial.cu
 - [[float3]] - code
-- [[operator-()_1]] - code - bench/freeform_trial.cu
-- [[u_4]] - code - bench/freeform_trial.cu
-- [[uu_1]] - code - bench/freeform_trial.cu
-- [[uv_1]] - code - bench/freeform_trial.cu
-- [[v_8]] - code - bench/freeform_trial.cu
-- [[vv_1]] - code - bench/freeform_trial.cu
+- [[operator-()]] - code - bench/freeform_trial.cu
+- [[u_5]] - code - bench/freeform_trial.cu
+- [[uu_2]] - code - bench/freeform_trial.cu
+- [[uv_2]] - code - bench/freeform_trial.cu
+- [[v_10]] - code - bench/freeform_trial.cu
+- [[vv_2]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +34,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 146]]
 - 2 edges to [[_COMMUNITY_Community 140]]
 - 2 edges to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 286]]
 
@@ -47,4 +47,4 @@ SORT file.name ASC
 - [[cross()_2]] - degree 5, connects to 3 communities
 - [[float3]] - degree 5, connects to 2 communities
 - [[Spot]] - degree 8, connects to 1 community
-- [[operator-()_1]] - degree 2, connects to 1 community
+- [[operator-()]] - degree 2, connects to 1 community

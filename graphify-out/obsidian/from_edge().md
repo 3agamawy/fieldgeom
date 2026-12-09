@@ -27,7 +27,7 @@ FG_HOT V from_edge(const Edge& e, const Point& p) {
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
 - [[FG_HOT]] - `references` [EXTRACTED]
-- [[Point_3]] - `references` [EXTRACTED]
+- [[Point_4]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [INFERRED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[in_space()]] - `calls` [INFERRED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 241
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_8]] - code - tools/express_attrs.py
-- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
-- [[Entity]] - code - tools/express_attrs.py
-- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
-- [[cmd_check()]] - code - tools/express_attrs.py
-- [[cmd_show()]] - code - tools/express_attrs.py
-- [[describe()_1]] - code - tools/express_attrs.py
-- [[express_attrs.py]] - code - tools/express_attrs.py
-- [[full_order()]] - code - tools/express_attrs.py
-- [[main()_3]] - code - tools/express_attrs.py
-- [[parse_schema()]] - code - tools/express_attrs.py
-- [[re]] - concept
-- [[strip_comments()]] - code - tools/express_attrs.py
-- [[table_full()]] - code - tools/express_attrs.py
+- [[Profile]] - code - tests/shell_test.cpp
+- [[Side_3]] - code - tests/shell_test.cpp
+- [[along()_1]] - code - tests/shell_test.cpp
+- [[arc_frame()]] - code - tests/shell_test.cpp
+- [[centre]] - code - tests/shell_test.cpp
+- [[corners_2]] - code - tests/shell_test.cpp
+- [[draw_out()]] - code - tests/shell_test.cpp
+- [[drawn_out()]] - code - tests/shell_test.cpp
+- [[from_1]] - code - tests/shell_test.cpp
+- [[in_plane()_1]] - code - tests/shell_test.cpp
+- [[inside_1]] - code - tests/shell_test.cpp
+- [[left_2]] - code - tests/shell_test.cpp
+- [[radius_3]] - code - tests/shell_test.cpp
+- [[regions]] - code - tests/shell_test.cpp
+- [[sides]] - code - tests/shell_test.cpp
+- [[sweep_of()]] - code - tests/shell_test.cpp
+- [[to_2]] - code - tests/shell_test.cpp
+- [[uint32_t_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,9 +41,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 177]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[express_attrs.py]] - degree 14, connects to 3 communities
+- [[Profile]] - degree 16, connects to 3 communities
+- [[drawn_out()]] - degree 5, connects to 3 communities
+- [[Side_3]] - degree 11, connects to 2 communities
+- [[arc_frame()]] - degree 8, connects to 2 communities
+- [[draw_out()]] - degree 8, connects to 2 communities

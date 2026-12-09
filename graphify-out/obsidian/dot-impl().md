@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 189"
+community: "Community 356"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_356
 ---
 
 # .impl()
@@ -22,8 +22,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Impl]] - `references` [EXTRACTED]
+- [[Impl_3]] - `references` [EXTRACTED]
 - [[Memory]] - `method` [EXTRACTED]
-- [[build()]] - `calls` [INFERRED]
+- [[build()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_356

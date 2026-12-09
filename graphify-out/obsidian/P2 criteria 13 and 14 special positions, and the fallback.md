@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 204"
+community: "Community 16"
 location: "L153"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_16
 ---
 
 # P2 criteria 13 and 14: special positions, and the fallback
@@ -29,4 +29,4 @@ Groups it belongs to:
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_16

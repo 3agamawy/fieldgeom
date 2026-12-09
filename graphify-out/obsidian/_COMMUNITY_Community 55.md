@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - rationale - docs/DECISIONS.md
-- [[Face_34]] - code
+- [[Face_36]] - code
 - [[Model_30]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
 - [[Solid_12]] - code
@@ -34,11 +34,11 @@ Where its members come from:
 - [[max_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()_1]] - code - src/brep/tessellate.cpp
 - [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_18]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_17]] - code - include/fieldgeom/brep/tessellate.h
 - [[reach_of()_1]] - code - src/brep/tessellate.cpp
 - [[uint32_t_71]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_100]] - code
+- [[vector_103]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,13 +49,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 173]]
-- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 313]]
 - 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 371]]
 - 1 edge to [[_COMMUNITY_Community 153]]
 - 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 17]]

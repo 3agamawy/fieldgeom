@@ -44,7 +44,7 @@ Named name(const api::Scene& scene, const eval::Sample& s) {
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [INFERRED]
 - [[Named]] - `references` [EXTRACTED]
-- [[Sample_8]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
 - [[Scene_4]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[sample_json()]] - `calls` [EXTRACTED]

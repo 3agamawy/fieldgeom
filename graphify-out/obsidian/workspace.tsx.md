@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_4
 ---
 
 # workspace.tsx
@@ -501,13 +501,13 @@ Opening comment:
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
 - [[BOUND_2]] - `imports` [EXTRACTED]
-- [[CLOSED_6]] - `imports` [EXTRACTED]
+- [[CLOSED_5]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
 - [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
-- [[INSIDE_1]] - `imports` [EXTRACTED]
+- [[INSIDE_2]] - `imports` [EXTRACTED]
 - [[JobStatus]] - `imports` [EXTRACTED]
 - [[Kept_2]] - `contains` [EXTRACTED]
 - [[LAYER_NAMES]] - `contains` [EXTRACTED]
@@ -521,7 +521,7 @@ Opening comment:
 - [[RIGHT]] - `imports` [EXTRACTED]
 - [[Readout()_1]] - `contains` [EXTRACTED]
 - [[Report()]] - `imports` [EXTRACTED]
-- [[STATUS_8]] - `imports` [EXTRACTED]
+- [[STATUS_9]] - `imports` [EXTRACTED]
 - [[Sample_3]] - `imports` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]
 - [[Spot_1]] - `contains` [EXTRACTED]
@@ -536,7 +536,7 @@ Opening comment:
 - [[api]] - `imports` [EXTRACTED]
 - [[app.tsx]] - `imports_from` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
-- [[closed_7]] - `contains` [EXTRACTED]
+- [[closed_6]] - `contains` [EXTRACTED]
 - [[css()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[drawingOf()]] - `contains` [EXTRACTED]
@@ -561,4 +561,4 @@ Opening comment:
 - [[timings_1]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_4

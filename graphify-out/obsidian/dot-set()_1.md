@@ -28,6 +28,6 @@ tags:
 ## Connections
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[Sink]] - `method` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

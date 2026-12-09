@@ -40,10 +40,10 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
 - [[Evaluator]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[Surface_10]] - `references` [EXTRACTED]
+- [[Surface_5]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[cut_at_faces()]] - `calls` [INFERRED]
-- [[since()_1]] - `calls` [EXTRACTED]
+- [[since()]] - `calls` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

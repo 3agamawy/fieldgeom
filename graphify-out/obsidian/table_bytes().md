@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 337"
+community: "Community 310"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/Community_310
 ---
 
 # table_bytes()
@@ -35,6 +35,6 @@ std::size_t table_bytes(const brep::brick::Tables& t) {
 - [[dot-in_parts()]] - `calls` [EXTRACTED]
 - [[Tables_6]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[size_t_43]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/Community_310

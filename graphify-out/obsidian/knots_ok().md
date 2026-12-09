@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 136"
+community: "Community 243"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_243
 ---
 
 # knots_ok()
@@ -27,6 +27,6 @@ bool knots_ok(const std::vector<double>& k) {
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_bspline()]] - `calls` [EXTRACTED]
 - [[read_spline()]] - `calls` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_243

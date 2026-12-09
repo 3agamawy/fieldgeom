@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 34"
-location: "L122"
+community: "Community 320"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_320
 ---
 
 # box
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:122)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:46)
 
 ```cpp
   Box3 box;
@@ -22,6 +22,6 @@ in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:122](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_320

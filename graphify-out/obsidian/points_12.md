@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 268"
-location: "L346"
+community: "Community 326"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_326
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:346)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:104)
 
 ```cpp
-  std::size_t points = 16'000'000;
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[BSplineSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_326

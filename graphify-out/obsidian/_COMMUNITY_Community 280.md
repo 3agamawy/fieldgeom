@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 15
 ---
 
 # Community 280
 
-**Members:** 7 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
-- [[at_23]] - code - include/fieldgeom/brep/patch.h
-- [[u_5]] - code - include/fieldgeom/brep/patch.h
-- [[uu_2]] - code - include/fieldgeom/brep/patch.h
-- [[uv_2]] - code - include/fieldgeom/brep/patch.h
-- [[v_9]] - code - include/fieldgeom/brep/patch.h
-- [[vv_2]] - code - include/fieldgeom/brep/patch.h
+- [[Viewed]] - code - apps/fg/cli.cpp
+- [[edges_5]] - code - apps/fg/cli.cpp
+- [[errors]] - code - apps/fg/cli.cpp
+- [[faces_8]] - code - apps/fg/cli.cpp
+- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
+- [[file_1]] - code - apps/fg/cli.cpp
+- [[not_drawn]] - code - apps/fg/cli.cpp
+- [[note_2]] - code - apps/fg/cli.cpp
+- [[page]] - code - apps/fg/cli.cpp
+- [[parts_4]] - code - apps/fg/cli.cpp
+- [[solids_7]] - code - apps/fg/cli.cpp
+- [[spline_edges]] - code - apps/fg/cli.cpp
+- [[status_6]] - code - apps/fg/cli.cpp
+- [[uint64_t_25]] - code
+- [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[SurfacePoint]] - degree 10, connects to 4 communities
+- [[Viewed]] - degree 17, connects to 2 communities

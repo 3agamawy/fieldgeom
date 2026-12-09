@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 74"
 location: "L910"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_74
 ---
 
 # devices()
@@ -28,4 +28,4 @@ int devices() {
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_74

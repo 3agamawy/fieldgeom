@@ -50,8 +50,8 @@ std::string edge_text(const Model& m, const Edge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Edge_6]] - `references` [EXTRACTED]
-- [[Model_10]] - `references` [EXTRACTED]
+- [[Edge_12]] - `references` [EXTRACTED]
+- [[Model_18]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]
@@ -59,7 +59,7 @@ std::string edge_text(const Model& m, const Edge& e) {
 - [[place()_1]] - `calls` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
 - [[spline_numbers()]] - `calls` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_52]] - `references` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

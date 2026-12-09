@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 234
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Filler()]] - code - src/brep/bricks_build.cpp
 - [[dot-data()_1]] - code - include/fieldgeom/brep/face_set.h
 - [[BrickOptions]] - code - include/fieldgeom/brep/bricks.h
-- [[FaceSet_12]] - code
+- [[FaceSet_13]] - code
+- [[Tables_5]] - code
 - [[allow_1]] - code - include/fieldgeom/brep/bricks.h
 - [[brick_tables()]] - code - src/brep/bricks_build.cpp
 - [[build_bricks()]] - code - src/brep/bricks_build.cpp
@@ -27,9 +29,10 @@ Where its members come from:
 - [[margin]] - code - include/fieldgeom/brep/bricks.h
 - [[most_error]] - code - include/fieldgeom/brep/bricks.h
 - [[motion_options()]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_24]] - code
-- [[threads_2]] - code - include/fieldgeom/brep/bricks.h
-- [[uint32_t_44]] - code
+- [[patches_of()_1]] - code - src/brep/bricks_build.cpp
+- [[shared_ptr_21]] - code
+- [[threads_3]] - code - include/fieldgeom/brep/bricks.h
+- [[uint32_t_42]] - code
 - [[worth]] - code - include/fieldgeom/brep/bricks.h
 
 ## Live Query (requires Dataview plugin)
@@ -40,23 +43,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 217]]
 - 4 edges to [[_COMMUNITY_Community 162]]
 - 3 edges to [[_COMMUNITY_Community 157]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 217]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 268]]
-- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 323]]
 
 ## Top bridge nodes
-- [[build_bricks()]] - degree 13, connects to 6 communities
+- [[build_bricks()]] - degree 13, connects to 5 communities
 - [[BrickOptions]] - degree 17, connects to 4 communities
 - [[brick_tables()]] - degree 11, connects to 4 communities
+- [[dot-Filler()]] - degree 5, connects to 3 communities
 - [[dot-data()_1]] - degree 4, connects to 3 communities
-- [[motion_options()]] - degree 2, connects to 1 community

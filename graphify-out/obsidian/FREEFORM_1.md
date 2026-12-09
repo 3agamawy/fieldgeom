@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 9"
+community: "Community 332"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_332
 ---
 
 # FREEFORM.md
@@ -146,4 +146,4 @@ surface, outlines that do not close, offset surfaces.
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_332

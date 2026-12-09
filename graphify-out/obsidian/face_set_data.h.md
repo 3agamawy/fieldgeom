@@ -257,7 +257,7 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]

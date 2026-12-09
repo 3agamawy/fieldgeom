@@ -38,14 +38,14 @@ struct Header {
 - [[authorization]] - `defines` [EXTRACTED]
 - [[description]] - `defines` [EXTRACTED]
 - [[implementation_level]] - `defines` [EXTRACTED]
-- [[name_23]] - `defines` [EXTRACTED]
+- [[name_25]] - `defines` [EXTRACTED]
 - [[organization]] - `defines` [EXTRACTED]
 - [[originating_system_1]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[preprocessor_version]] - `defines` [EXTRACTED]
 - [[schemas_1]] - `defines` [EXTRACTED]
-- [[string_54]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 - [[time_stamp_1]] - `defines` [EXTRACTED]
-- [[vector_57]] - `references` [EXTRACTED]
+- [[vector_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

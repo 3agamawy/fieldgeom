@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 4"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_4
 ---
 
 # Kept
@@ -30,4 +30,4 @@ interface Kept {
 - [[Layer]] - `references` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_4

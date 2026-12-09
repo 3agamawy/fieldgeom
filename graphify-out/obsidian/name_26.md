@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 251"
-location: "L21"
+community: "Community 242"
+location: "L1379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_242
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:21)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1379](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1379)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Metric]] - `defines` [EXTRACTED]
+- [[Frustum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_242

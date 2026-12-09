@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 168"
+community: "Community 47"
 location: "L42"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_47
 ---
 
 # T8: tools/build.ps1 is the entry point on Windows
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:56](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Tooling decisions (T1 to T12)]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_168
+#graphify/rationale #graphify/EXTRACTED #community/Community_47

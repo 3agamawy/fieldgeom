@@ -800,7 +800,7 @@ Opening comment:
 - [[aim()]] - `contains` [EXTRACTED]
 - [[aim_radial()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box_of()]] - `contains` [EXTRACTED]
+- [[box_of()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[end_of()]] - `contains` [EXTRACTED]
 - [[ends_of()]] - `contains` [EXTRACTED]

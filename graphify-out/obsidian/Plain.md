@@ -31,12 +31,12 @@ struct Plain {
 - [[active_in()]] - `references` [EXTRACTED]
 - [[greatest()]] - `references` [EXTRACTED]
 - [[grown()_1]] - `references` [EXTRACTED]
-- [[hi_4]] - `defines` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
 - [[least()_2]] - `references` [EXTRACTED]
-- [[lo_4]] - `defines` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `references` [EXTRACTED]
 - [[step_2]] - `defines` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

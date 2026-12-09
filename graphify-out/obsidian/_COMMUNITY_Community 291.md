@@ -32,13 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
-- [[one_spline_edge()]] - degree 5, connects to 3 communities
 - [[Found_1]] - degree 8, connects to 2 communities
 - [[one_edge()]] - degree 5, connects to 2 communities
+- [[one_spline_edge()]] - degree 5, connects to 2 communities
 - [[Curve_16]] - degree 3, connects to 1 community

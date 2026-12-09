@@ -28,10 +28,10 @@ std::string read_file(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[import()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[with_spline_surface()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_128

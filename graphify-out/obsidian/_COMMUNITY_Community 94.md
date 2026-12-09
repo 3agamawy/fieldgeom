@@ -17,19 +17,19 @@ Where its members come from:
 - [[BSpline]] - code - include/fieldgeom/brep/model.h
 - [[BSpline_1]] - code - include/fieldgeom/brep/model.h
 - [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone_2]] - code - include/fieldgeom/brep/model.h
+- [[Cone_3]] - code - include/fieldgeom/brep/model.h
 - [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
+- [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
 - [[Extrusion]] - code - include/fieldgeom/brep/model.h
 - [[Hyperbola]] - code - include/fieldgeom/brep/model.h
 - [[Line_7]] - code - include/fieldgeom/brep/model.h
 - [[Parabola]] - code - include/fieldgeom/brep/model.h
-- [[Plane_5]] - code - include/fieldgeom/brep/model.h
+- [[Plane_6]] - code - include/fieldgeom/brep/model.h
 - [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
+- [[Sphere_3]] - code - include/fieldgeom/brep/model.h
 - [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus_2]] - code - include/fieldgeom/brep/model.h
+- [[Torus_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
 - [[has_frame()]] - code - tests/reader_test.cpp
@@ -44,22 +44,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 30]]
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 272]]
 - 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 368]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 19, connects to 8 communities
-- [[SurfaceKind]] - degree 18, connects to 5 communities
+- [[CurveKind]] - degree 19, connects to 9 communities
+- [[SurfaceKind]] - degree 18, connects to 6 communities
 - [[to_string()_5]] - degree 4, connects to 2 communities
 - [[has_frame()]] - degree 4, connects to 2 communities
 - [[is_exact()_1]] - degree 3, connects to 1 community

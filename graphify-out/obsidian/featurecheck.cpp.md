@@ -535,7 +535,7 @@ Opening comment:
 - [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[finite()_1]] - `contains` [EXTRACTED]
 - [[has_axis()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[node_text()]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `contains` [EXTRACTED]

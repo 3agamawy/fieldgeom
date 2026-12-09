@@ -44,12 +44,12 @@ BSplineSurface sheet(std::mt19937_64& rng, std::uint32_t du, std::uint32_t dv, s
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_10]] - `references` [EXTRACTED]
+- [[mt19937_64_9]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
+- [[size_t_42]] - `references` [EXTRACTED]
 - [[some_knots()]] - `calls` [EXTRACTED]
-- [[uint32_t_67]] - `references` [EXTRACTED]
+- [[uint32_t_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

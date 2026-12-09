@@ -66,7 +66,7 @@ void join_vertices(Model& m, Diagnostics& diags) {
 
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]

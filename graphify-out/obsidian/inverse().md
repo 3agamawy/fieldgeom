@@ -30,7 +30,7 @@ constexpr Frame3 inverse(const Frame3& f) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `calls` [INFERRED]
 - [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
-- [[dot()_6]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

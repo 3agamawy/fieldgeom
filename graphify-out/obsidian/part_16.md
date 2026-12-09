@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 45"
-location: "L101"
+community: "Community 39"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_39
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:101)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:183](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:183)
 
 ```cpp
-  const io::Part* part = nullptr;
+  VoteSum* part;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Batch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 74"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_74
 ---
 
 # brick_engine.cu
@@ -1037,7 +1037,7 @@ Opening comment:
 - [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
 - [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
-- [[Clock_9]] - `contains` [EXTRACTED]
+- [[Clock_8]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
 - [[Formula_16]] - `contains` [EXTRACTED]
@@ -1056,7 +1056,7 @@ Opening comment:
 - [[cuda_runtime]] - `imports` [EXTRACTED]
 - [[devices()_1]] - `contains` [EXTRACTED]
 - [[follow()]] - `contains` [EXTRACTED]
-- [[free_memory()_1]] - `contains` [EXTRACTED]
+- [[free_memory()]] - `contains` [EXTRACTED]
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
 - [[look_at_designs()]] - `contains` [EXTRACTED]
@@ -1064,15 +1064,15 @@ Opening comment:
 - [[map_designs()]] - `contains` [EXTRACTED]
 - [[only()_1]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
-- [[pinned()_1]] - `contains` [EXTRACTED]
+- [[pinned()]] - `contains` [EXTRACTED]
 - [[post()_2]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[short_of_memory()_1]] - `contains` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
+- [[since()_1]] - `contains` [EXTRACTED]
 - [[step()_1]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
 - [[unpin()_1]] - `contains` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_74

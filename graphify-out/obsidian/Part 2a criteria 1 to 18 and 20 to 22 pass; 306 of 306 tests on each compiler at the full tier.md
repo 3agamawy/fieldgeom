@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 204"
+community: "Community 16"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_16
 ---
 
 # Part 2a: criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier
@@ -49,4 +49,4 @@ Open in VS Code: [docs/reports/P2.md:27](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_16

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 329
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-asked()]] - code - include/fieldgeom/api/scene.h
 - [[dot-exact()_1]] - code - include/fieldgeom/api/scene.h
 - [[dot-failed()]] - code - include/fieldgeom/api/scene.h
+- [[dot-field()_1]] - code - include/fieldgeom/api/scene.h
 - [[dot-get()_2]] - code - include/fieldgeom/api/scene.h
 - [[dot-memory()]] - code - include/fieldgeom/api/scene.h
 - [[dot-whole()]] - code - include/fieldgeom/api/scene.h
@@ -31,19 +32,19 @@ Where its members come from:
 - [[Sceneno_faces()]] - code - src/api/scene.cpp
 - [[components_1]] - code - include/fieldgeom/api/scene.h
 - [[design__1]] - code - include/fieldgeom/api/scene.h
-- [[diagnostics_4]] - code - include/fieldgeom/api/scene.h
-- [[faces_9]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_3]] - code - include/fieldgeom/api/scene.h
+- [[faces_10]] - code - include/fieldgeom/api/scene.h
 - [[features_6]] - code - include/fieldgeom/api/scene.h
-- [[graph_3]] - code - include/fieldgeom/api/scene.h
+- [[graph_4]] - code - include/fieldgeom/api/scene.h
 - [[import]] - code - include/fieldgeom/api/scene.h
 - [[made_]] - code - include/fieldgeom/api/scene.h
 - [[mutex_7]] - code
 - [[mutex__5]] - code - include/fieldgeom/api/scene.h
 - [[occurrences_1]] - code - include/fieldgeom/api/scene.h
 - [[program_7]] - code - include/fieldgeom/api/scene.h
-- [[root_5]] - code - include/fieldgeom/api/scene.h
+- [[root_6]] - code - include/fieldgeom/api/scene.h
 - [[shared_ptr_28]] - code
-- [[solids_7]] - code - include/fieldgeom/api/scene.h
+- [[solids_8]] - code - include/fieldgeom/api/scene.h
 - [[tried__1]] - code - include/fieldgeom/api/scene.h
 - [[why__1]] - code - include/fieldgeom/api/scene.h
 
@@ -55,28 +56,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 114]]
 - 3 edges to [[_COMMUNITY_Community 270]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 200]]
-- 3 edges to [[_COMMUNITY_Community 150]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 219]]
 - 2 edges to [[_COMMUNITY_Community 212]]
 - 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 355]]
 - 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 196]]
 
 ## Top bridge nodes
-- [[Scene]] - degree 30, connects to 11 communities
-- [[DesignFaces]] - degree 26, connects to 8 communities
-- [[dot-exact()_1]] - degree 7, connects to 4 communities
-- [[shared_ptr_28]] - degree 6, connects to 2 communities
+- [[Scene]] - degree 30, connects to 10 communities
+- [[DesignFaces]] - degree 26, connects to 7 communities
+- [[dot-field()_1]] - degree 10, connects to 5 communities
+- [[dot-exact()_1]] - degree 7, connects to 3 communities
 - [[Sceneno_faces()]] - degree 4, connects to 2 communities

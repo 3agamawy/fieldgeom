@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 30
 ---
 
 # Community 89
 
-**Members:** 21 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Array()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[dot-all()]] - code - src/brep/bricks_build.cpp
+- [[dot-copy()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
+- [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-ok()]] - code - src/brep/bricks_build.cpp
+- [[dot-put()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-read()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-resize()]] - code - src/brep/bricks_build.cpp
 - [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
 - [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
+- [[Array_1]] - code - src/brep/bricks_build.cpp
 - [[OnThreads]] - code - src/brep/bricks_build.cpp
 - [[busy_]] - code - src/brep/bricks_build.cpp
 - [[condition_variable]] - code
@@ -31,9 +38,11 @@ Where its members come from:
 - [[round__1]] - code - src/brep/bricks_build.cpp
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_106]] - code
+- [[string_105]] - code
 - [[thread_2]] - code
-- [[uint64_t_44]] - code
+- [[uint64_t_45]] - code
+- [[v_]] - code - src/brep/bricks_build.cpp
+- [[vector_117]] - code
 - [[why__2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -44,9 +53,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 9 edges to [[_COMMUNITY_Community 217]]
+- 6 edges to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 364]]
+- 1 edge to [[_COMMUNITY_Community 349]]
 
 ## Top bridge nodes
 - [[OnThreads]] - degree 29, connects to 3 communities
+- [[vector_117]] - degree 13, connects to 3 communities
+- [[dot-resize()]] - degree 4, connects to 2 communities
+- [[Array_1]] - degree 9, connects to 1 community
+- [[dot-grow()_2]] - degree 3, connects to 1 community

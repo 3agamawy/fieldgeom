@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 337"
+community: "Community 310"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/Community_310
 ---
 
 # .create()
@@ -117,8 +117,8 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[room_on_card()]] - `calls` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
-- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/Community_310

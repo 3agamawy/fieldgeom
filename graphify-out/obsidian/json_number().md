@@ -30,8 +30,8 @@ std::string json_number(double v) {
 
 ## Connections
 - [[JsonWriter]] - `references` [INFERRED]
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

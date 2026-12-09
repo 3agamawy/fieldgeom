@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 47
 ---
 
 # Community 109
 
-**Members:** 46 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,52 +14,53 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-__init__()]] - code - tools/express_attrs.py
+- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - concept - docs/OPEN_QUESTIONS.md
+- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
+- [[Ask before copying third-party code or adopting a constraining licence; prefer permissive ones]] - rationale - docs/PROJECT_BRIEF.md
+- [[Ask the user for three real files prismatic, with fillets and chamfers, with freeform surfaces]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
 - [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
-- [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - rationale - docs/specs/P2.md
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[F15 the test on real files prints one line per folder under samples, never a line per file]] - rationale - docs/DECISIONS.md
 - [[Koch et al. 2019 ABC, a big CAD model dataset]] - paper - docs/refs/READING_LIST.md
-- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
 - [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
 - [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
 - [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
 - [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
-- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - concept - docs/ARCHITECTURE.md
-- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
 - [[Not in P1 distance, sign, B-spline evaluation, display, face matching, writing STEP]] - concept - docs/specs/P1.md
 - [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
-- [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - concept - docs/specs/P1.md
-- [[P2 criterion 7 the sign equals the Boolean twin's at 100,000 points per model]] - concept - docs/specs/P2.md
 - [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
-- [[Process P1 reference papers only from the brief's links and legitimate open copies]] - rationale - docs/DECISIONS.md
 - [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
 - [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
 - [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - rationale - docs/DECISIONS.md
-- [[Process P5 each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends]] - rationale - docs/DECISIONS.md
 - [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
 - [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
 - [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
 - [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
-- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
-- [[Rule 1 tests before implementation]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 2 every tolerance is derived, not chosen]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 3 references are independent, never the same code path]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
 - [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - rationale - docs/specs/TEST_PLAN.md
-- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
 - [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - rationale - docs/DECISIONS.md
 - [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
-- [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
-- [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
 - [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
-- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
-- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
 - [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
+- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
 - [[Verify the licence of sample STEP files and keep them out of git]] - rationale - docs/PROJECT_BRIEF.md
-- [[What an item's report contains]] - concept - docs/specs/TEST_PLAN.md
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()]] - code - tools/express_attrs.py
+- [[docsDECISIONS]] - document - docs/DECISIONS.md
 - [[entity_table.inc]] - code - src/step/entity_table.inc
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
 - [[specsP1]] - document - docs/specs/P1.md
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,32 +70,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 169]]
-- 6 edges to [[_COMMUNITY_Community 133]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 204]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 168]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 204]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 - 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 81]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 184]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[specsP1]] - degree 13, connects to 5 communities
-- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - degree 4, connects to 3 communities
+- [[specsP1]] - degree 13, connects to 7 communities
+- [[docsDECISIONS]] - degree 8, connects to 6 communities
+- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - degree 7, connects to 4 communities
+- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - degree 6, connects to 3 communities
 - [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - degree 4, connects to 3 communities
-- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - degree 8, connects to 2 communities
-- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_math.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 116"
-location: "L45"
+community: "Community 144"
+location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_144
 ---
 
 # b
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_math.h]] · [src/brep/patch_math.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:45)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:446)
 
 ```cpp
-  double b[3][kMaxSurfaceDegree + 1];
+  std::uint64_t curve = 0;  // the id of that curve
+  std::string a, b;         // the ids of the points at the edge's two ends
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Basis]] - `defines` [EXTRACTED]
+- [[Box]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_144

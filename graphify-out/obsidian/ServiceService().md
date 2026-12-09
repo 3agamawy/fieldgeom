@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 236"
+community: "Community 230"
 location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_230
 ---
 
 # Service::Service()
@@ -26,4 +26,4 @@ Service::Service(const Config& config) : impl_(std::make_unique<Impl>(config)) {
 - [[Config]] - `references` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_230

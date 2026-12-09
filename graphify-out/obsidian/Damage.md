@@ -37,7 +37,7 @@ struct Damage {
 - [[part21_test.cpp]] - `contains` [EXTRACTED]
 - [[remain]] - `defines` [EXTRACTED]
 - [[uint32_t_23]] - `references` [EXTRACTED]
-- [[uint64_t_13]] - `references` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[vector_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_161

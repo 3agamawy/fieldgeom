@@ -1,11 +1,11 @@
 ---
 type: community
-members: 71
+members: 88
 ---
 
 # Community 219
 
-**Members:** 71 nodes
+**Members:** 88 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,9 +16,12 @@ Where its members come from:
 ## Members
 - [[dot-Classifier()]] - code - src/graph/graph.cpp
 - [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
 - [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
+- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
@@ -28,63 +31,77 @@ Where its members come from:
 - [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
-- [[ACycleIsFoundAndNotFollowedForever]] - code
-- [[ASharedInputIsCheckedOnce]] - code
-- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
-- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
-- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[ClassesFollowTheTable]] - code
 - [[Features_2]] - code
 - [[Graph]] - code - include/fieldgeom/graph/graph.h
+- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
+- [[Graphadd()]] - code - src/graph/graph.cpp
+- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
+- [[Graphadd_param()]] - code - src/graph/graph.cpp
 - [[Graphclassify()]] - code - src/graph/graph.cpp
+- [[Graphfind()]] - code - src/graph/graph.cpp
+- [[Graphfind_param()]] - code - src/graph/graph.cpp
+- [[Graphrestore()]] - code - src/graph/graph.cpp
+- [[Graphvalidate()]] - code - src/graph/graph.cpp
+- [[Graphvalue()]] - code - src/graph/graph.cpp
+- [[Graphwith_node()]] - code - src/graph/graph.cpp
+- [[Graphwith_param()]] - code - src/graph/graph.cpp
 - [[Graphwithout_node()]] - code - src/graph/graph.cpp
-- [[IdsGoUpAndAreNeverReused]] - code
-- [[Kind_13]] - code
+- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
+- [[Kind_11]] - code
+- [[Kind_12]] - code
+- [[KindInfo]] - code - src/graph/graph.cpp
+- [[Node_7]] - code
 - [[NodeId]] - code - include/fieldgeom/graph/graph.h
-- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
+- [[Param]] - code - include/fieldgeom/graph/graph.h
+- [[ParamId]] - code - include/fieldgeom/graph/graph.h
 - [[Shape]] - code - include/fieldgeom/graph/shape.h
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_13]] - code - tests/graph_test.cpp
-- [[ValidateNamesWhatCannotBeBuilt]] - code
-- [[block_2]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[box()]] - code - tests/graph_test.cpp
+- [[args_1]] - code - src/graph/graph.cpp
 - [[box()_1]] - code - tests/oracle_test.cpp
 - [[box_between()]] - code - tests/brep_support.h
-- [[build()_1]] - code - tests/eval_test.cpp
-- [[codes()_1]] - code - tests/graph_test.cpp
+- [[build()]] - code - tests/eval_test.cpp
+- [[check_node()]] - code - src/graph/graph.cpp
 - [[combine()]] - code - tests/oracle_test.cpp
+- [[compile()]] - code - src/compile/compile.cpp
 - [[cone()]] - code - tests/oracle_test.cpp
 - [[cylinder()]] - code - tests/oracle_test.cpp
 - [[cylinder_at()]] - code - tests/brep_support.h
+- [[describe()_1]] - code - src/graph/graph.cpp
+- [[error()]] - code - src/graph/graph.cpp
 - [[features_3]] - code - include/fieldgeom/graph/shape.h
-- [[g_3]] - code - tests/eval_test.cpp
-- [[graph_1]] - code - include/fieldgeom/graph/shape.h
+- [[graph_2]] - code - include/fieldgeom/graph/shape.h
+- [[graph.cpp]] - code - src/graph/graph.cpp
 - [[half_space()]] - code - tests/brep_support.h
-- [[has()_1]] - code - tests/graph_test.cpp
-- [[hole_1]] - code - tests/eval_test.cpp
-- [[kinds()]] - code - tests/graph_test.cpp
+- [[id_11]] - code - include/fieldgeom/graph/graph.h
+- [[info()]] - code - src/graph/graph.cpp
+- [[initializer_list_1]] - code
+- [[is_boolean()]] - code - src/graph/graph.cpp
+- [[kind_name()]] - code - src/graph/graph.cpp
+- [[max_inputs]] - code - src/graph/graph.cpp
+- [[min_inputs]] - code - src/graph/graph.cpp
 - [[moved()_2]] - code - tests/brep_support.h
-- [[mt19937_64_5]] - code
+- [[mt19937_64_3]] - code
+- [[name_22]] - code - include/fieldgeom/graph/graph.h
+- [[name_23]] - code - src/graph/graph.cpp
 - [[next_node_]] - code - include/fieldgeom/graph/graph.h
 - [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[pair_5]] - code
-- [[part_11]] - code - tests/eval_test.cpp
 - [[part_twin()]] - code - tests/assembly_test.cpp
 - [[random_design()]] - code - tests/boundary_test.cpp
-- [[root_3]] - code - include/fieldgeom/graph/shape.h
-- [[shared_ptr_23]] - code
-- [[sides()]] - code - tests/graph_test.cpp
-- [[span_15]] - code
-- [[sphere()]] - code - tests/graph_test.cpp
-- [[string_48]] - code
+- [[root_4]] - code - include/fieldgeom/graph/shape.h
+- [[shared_ptr_20]] - code
+- [[span_13]] - code
+- [[span_14]] - code
+- [[string_44]] - code
+- [[string_45]] - code
+- [[string_view_13]] - code
+- [[supported]] - code - src/graph/graph.cpp
 - [[to_json()]] - code - src/graph/shape.cpp
 - [[twin_of()]] - code - tests/brep_support.h
-- [[uint64_t_23]] - code
-- [[v_7]] - code - include/fieldgeom/graph/graph.h
-- [[vector_53]] - code
+- [[uint64_t_21]] - code
+- [[v_8]] - code - include/fieldgeom/graph/graph.h
+- [[v_9]] - code - include/fieldgeom/graph/graph.h
+- [[value_3]] - code - include/fieldgeom/graph/graph.h
 - [[vector_54]] - code
+- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,34 +111,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 33]]
-- 23 edges to [[_COMMUNITY_Community 35]]
-- 11 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 9 edges to [[_COMMUNITY_Community 87]]
-- 8 edges to [[_COMMUNITY_Community 53]]
+- 16 edges to [[_COMMUNITY_Community 35]]
+- 14 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Community 79]]
+- 9 edges to [[_COMMUNITY_Community 53]]
+- 9 edges to [[_COMMUNITY_Community 141]]
 - 8 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 101]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 5 edges to [[_COMMUNITY_Community 169]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 58]]
+- 7 edges to [[_COMMUNITY_Community 101]]
+- 7 edges to [[_COMMUNITY_Community 115]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Community 169]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 75]]
 - 4 edges to [[_COMMUNITY_Community 175]]
+- 4 edges to [[_COMMUNITY_Community 57]]
 - 4 edges to [[_COMMUNITY_Community 254]]
 - 4 edges to [[_COMMUNITY_Community 334]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 272]]
-- 3 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 345]]
 - 2 edges to [[_COMMUNITY_Community 99]]
 - 2 edges to [[_COMMUNITY_Community 270]]
 - 2 edges to [[_COMMUNITY_Community 329]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 186]]
@@ -129,14 +147,17 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 250]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
 - [[Graph]] - degree 99, connects to 23 communities
-- [[NodeId]] - degree 67, connects to 21 communities
-- [[to_json()]] - degree 13, connects to 8 communities
+- [[NodeId]] - degree 67, connects to 22 communities
+- [[to_json()]] - degree 13, connects to 7 communities
+- [[graph.cpp]] - degree 27, connects to 5 communities
 - [[twin_of()]] - degree 14, connects to 5 communities
-- [[moved()_2]] - degree 9, connects to 4 communities

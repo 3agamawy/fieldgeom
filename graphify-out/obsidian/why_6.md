@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 375"
+community: "Community 87"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_375
+  - community/Community_87
 ---
 
 # why
@@ -24,4 +24,4 @@ in [[curves.h]] · [src/boundary/curves.h:25](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Refused]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_375
+#graphify/code #graphify/EXTRACTED #community/Community_87

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 136"
+community: "Community 243"
 location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_243
 ---
 
 # read_equation()
@@ -73,12 +73,12 @@ bool read_equation(std::string_view text, Model& out, std::string& why) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_10]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[Model_18]] - `references` [EXTRACTED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 - [[read_face()]] - `calls` [EXTRACTED]
-- [[string_56]] - `references` [EXTRACTED]
+- [[string_52]] - `references` [EXTRACTED]
 - [[string_view_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_243

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 207"
+community: "Community 236"
 location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_236
 ---
 
 # query_point()
@@ -41,8 +41,8 @@ Vec3 query_point(const Ref& r, std::mt19937_64& rng, int j) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
+- [[mt19937_64_4]] - `references` [EXTRACTED]
 - [[random_direction()]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_236

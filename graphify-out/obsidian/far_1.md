@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 324"
+community: "Community 357"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_357
 ---
 
 # far
@@ -26,4 +26,4 @@ in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:89](vscode://file/
 ## Connections
 - [[PatchFootF]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_357

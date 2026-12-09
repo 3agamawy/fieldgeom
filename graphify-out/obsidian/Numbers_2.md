@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_28]] - `references` [EXTRACTED]
+- [[TEST()_27]] - `references` [EXTRACTED]
 - [[face.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]

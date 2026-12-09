@@ -31,7 +31,7 @@ struct Seam {
 - [[SolidCheck]] - `references` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[edge_21]] - `defines` [EXTRACTED]
-- [[faces_12]] - `defines` [EXTRACTED]
+- [[faces_13]] - `defines` [EXTRACTED]
 - [[gap]] - `defines` [EXTRACTED]
 - [[uint32_t_75]] - `references` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 141"
+community: "Community 322"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_322
 ---
 
 # .Interval()
@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[Interval]] - `method` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_322

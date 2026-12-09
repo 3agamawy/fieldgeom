@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 222"
+community: "Community 140"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_140
 ---
 
 # Query
@@ -27,13 +27,13 @@ struct Query {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_29]] - `references` [EXTRACTED]
+- [[TEST()_28]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_17]] - `defines` [EXTRACTED]
-- [[edge_12]] - `defines` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
+- [[edge_6]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
 - [[nearest()_1]] - `references` [EXTRACTED]
 - [[search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.cpp"
+source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 44"
-location: "L15"
+community: "Community 4"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # unit()
@@ -14,19 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.cpp]] · [src/mesh/elements.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:15)
+in [[look.ts]] · [apps/web/src/look.ts:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:134)
 
-```cpp
-Vec3 unit(const Vec3& v, const Vec3& otherwise) {
-  const double l = norm(v);
-  return l > 0.0 && std::isfinite(l) ? v / l : otherwise;
-}
+```text
+  const unit = (k: number): Vec => [0, 1, 2].map((i) => (i === k ? 1 : 0)) as Vec;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `calls` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[elements.cpp]] - `contains` [EXTRACTED]
+- [[plane()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

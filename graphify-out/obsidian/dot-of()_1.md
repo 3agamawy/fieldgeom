@@ -105,7 +105,7 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:214](vscode://file/C:/Users/3a
 - [[dot-face()_2]] - `calls` [EXTRACTED]
 - [[Checker]] - `method` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[Status_7]] - `references` [EXTRACTED]
+- [[Status_8]] - `references` [EXTRACTED]
 - [[check()_3]] - `calls` [EXTRACTED]
 - [[face_text()]] - `calls` [EXTRACTED]
 - [[node_text()]] - `calls` [EXTRACTED]

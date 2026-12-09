@@ -46,7 +46,7 @@ Truth truth(const std::vector<RefPart>& parts, Vec3 p) {
 
 ## Connections
 - [[RefPart]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
+- [[TEST()_32]] - `calls` [EXTRACTED]
 - [[Truth]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]

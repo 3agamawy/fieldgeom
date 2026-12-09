@@ -68,7 +68,7 @@ Where its members come from:
 - [[solids_read_]] - code - src/step/reader_impl.h
 - [[stamp_]] - code - src/step/reader_impl.h
 - [[stated_2]] - code - src/step/reader_impl.h
-- [[uint64_t_41]] - code
+- [[uint64_t_43]] - code
 - [[units_4]] - code - src/step/reader_impl.h
 - [[unordered_map_4]] - code
 - [[unordered_set]] - code
@@ -94,13 +94,13 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 296]]
-- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes

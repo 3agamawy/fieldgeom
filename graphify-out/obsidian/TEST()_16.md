@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_fuzz_test.cpp"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 259"
-location: "L72"
+community: "Community 315"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_315
 ---
 
 # TEST()
@@ -14,19 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_fuzz_test.cpp]] · [tests/reader_fuzz_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ReaderFuzz.TenThousandCorruptedCopiesNeitherCrashNorHang`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_fuzz_test.cpp:72)
+- [`Ray.AClickLandsOnTheSurfaceAndNeverGoesThroughAWall`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
+- [`Ray.StartsInsideAndInAHollow`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:136)
+- [`Ray.AlongAFaceAndNonsense`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:152)
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ReaderFuzz]] - `references` [EXTRACTED]
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - `references` [EXTRACTED]
-- [[corrupt()]] - `calls` [EXTRACTED]
-- [[read_file()_3]] - `calls` [EXTRACTED]
-- [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
+- [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - `references` [EXTRACTED]
+- [[AlongAFaceAndNonsense]] - `references` [EXTRACTED]
+- [[Ray_1]] - `references` [EXTRACTED]
+- [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
+- [[box()_2]] - `calls` [EXTRACTED]
+- [[formula_12]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[normal_5]] - `calls` [INFERRED]
+- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[walk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_315

@@ -113,8 +113,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[read_points()]] - `calls` [EXTRACTED]
 - [[run()_8]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

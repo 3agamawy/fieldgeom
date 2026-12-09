@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 255"
+community: "Community 211"
 location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_211
 ---
 
 # Foot
@@ -29,10 +29,10 @@ struct Foot {
 
 ## Connections
 - [[V]] - `references` [EXTRACTED]
-- [[at_21]] - `defines` [EXTRACTED]
-- [[face_19]] - `defines` [EXTRACTED]
-- [[out_6]] - `defines` [EXTRACTED]
+- [[at_17]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
+- [[out_5]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_211

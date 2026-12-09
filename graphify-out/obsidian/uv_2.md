@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 280"
-location: "L70"
+community: "Community 240"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_240
 ---
 
 # uv
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:70)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:42](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:42)
 
-```cpp
-  Vec3 uv;
+```text
+  float3 at, u, v, uu, uv, vv;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfacePoint]] - `defines` [EXTRACTED]
+- [[Spot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_240

@@ -39,7 +39,7 @@ bool History::apply(std::span<const Command> commands, std::string_view label, D
 - [[History]] - `method` [EXTRACTED]
 - [[apply()]] - `calls` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
 - [[string_view_15]] - `references` [EXTRACTED]
 - [[type_of()]] - `calls` [EXTRACTED]
 

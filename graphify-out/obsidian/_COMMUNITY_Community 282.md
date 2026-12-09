@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[SideNode]] - code - bench/freeform_trial.h
-- [[band_3]] - code - bench/freeform_trial.h
-- [[child_5]] - code - bench/freeform_trial.h
-- [[count_9]] - code - bench/freeform_trial.h
-- [[first_8]] - code - bench/freeform_trial.h
-- [[hi_16]] - code - bench/freeform_trial.h
-- [[lo_17]] - code - bench/freeform_trial.h
+- [[band_4]] - code - bench/freeform_trial.h
+- [[child_6]] - code - bench/freeform_trial.h
+- [[count_10]] - code - bench/freeform_trial.h
+- [[first_9]] - code - bench/freeform_trial.h
+- [[hi_17]] - code - bench/freeform_trial.h
+- [[lo_18]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 

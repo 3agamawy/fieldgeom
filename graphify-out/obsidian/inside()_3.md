@@ -85,6 +85,6 @@ __device__ int inside(const View& v, std::uint32_t root, const float (&p)[2]) {
 - [[cross2()]] - `calls` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[look()]] - `calls` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

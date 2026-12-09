@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 3"
+community: "Community 108"
 location: "L90"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_108
 ---
 
 # Module brep (fg::brep): neutral B-rep data, topology validation, the face-set kernel
@@ -33,4 +33,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:90](vscode://file/C:/Users/3agamawy/field
 - [[brepcheck.h]] - `implements` [INFERRED]
 - [[brepmodel.h]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_108

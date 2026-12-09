@@ -23,6 +23,6 @@ in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldg
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[Kind]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

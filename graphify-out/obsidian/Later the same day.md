@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 9"
+community: "Community 332"
 location: "L30"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_332
 ---
 
 # Later the same day
@@ -53,4 +53,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:30](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_332

@@ -21,14 +21,14 @@ Where its members come from:
 - [[JsonValueget()]] - code - src/core/json_value.cpp
 - [[column]] - code - include/fieldgeom/core/json_value.h
 - [[line_5]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes_1]] - code - include/fieldgeom/core/json_value.h
+- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
 - [[max_depth]] - code - include/fieldgeom/core/json_value.h
 - [[message]] - code - include/fieldgeom/core/json_value.h
 - [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_39]] - code
-- [[string_67]] - code
+- [[size_t_37]] - code
+- [[string_66]] - code
 - [[string_view_22]] - code
-- [[uint32_t_59]] - code
+- [[uint32_t_57]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +40,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 110]]
 - 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 

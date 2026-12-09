@@ -23,10 +23,10 @@ Where its members come from:
 - [[make_version()]] - code - src/api/simulator.cpp
 - [[name_19]] - code - include/fieldgeom/api/scene.h
 - [[program_5]] - code - src/api/simulator.cpp
-- [[shared_ptr_19]] - code
-- [[size_t_20]] - code
-- [[span_11]] - code
-- [[string_40]] - code
+- [[shared_ptr_16]] - code
+- [[size_t_17]] - code
+- [[span_9]] - code
+- [[string_36]] - code
 - [[value_2]] - code - include/fieldgeom/api/scene.h
 - [[why_5]] - code - src/api/simulator.cpp
 
@@ -39,18 +39,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 329]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 218]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
 - [[changed()]] - degree 13, connects to 8 communities

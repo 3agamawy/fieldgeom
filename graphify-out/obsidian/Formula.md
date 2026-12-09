@@ -81,8 +81,8 @@ struct Formula {
 - [[shapes]] - `defines` [EXTRACTED]
 - [[spaces]] - `defines` [EXTRACTED]
 - [[steps_2]] - `defines` [EXTRACTED]
-- [[uint32_t_47]] - `references` [EXTRACTED]
-- [[vector_61]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[vector_63]] - `references` [EXTRACTED]
 - [[with_edges_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

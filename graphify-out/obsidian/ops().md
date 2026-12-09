@@ -30,7 +30,7 @@ std::vector<Op> ops(const Program& p) {
 ## Connections
 - [[Op_3]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[compile_test.cpp]] - `contains` [EXTRACTED]
 - [[vector_8]] - `references` [EXTRACTED]
 

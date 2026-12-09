@@ -45,7 +45,7 @@ tags:
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Request]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

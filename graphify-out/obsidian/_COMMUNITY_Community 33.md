@@ -1,11 +1,11 @@
 ---
 type: community
-members: 43
+members: 31
 ---
 
 # Community 33
 
-**Members:** 43 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,49 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_3]] - code - include/fieldgeom/graph/graph.h
-- [[dot-find()_2]] - code - include/fieldgeom/graph/graph.h
-- [[Graphactive_inputs()]] - code - src/graph/graph.cpp
-- [[Graphadd()]] - code - src/graph/graph.cpp
-- [[Graphadd_face_set()]] - code - src/graph/graph.cpp
-- [[Graphadd_param()]] - code - src/graph/graph.cpp
-- [[Graphfind()]] - code - src/graph/graph.cpp
-- [[Graphfind_param()]] - code - src/graph/graph.cpp
-- [[Graphrestore()]] - code - src/graph/graph.cpp
-- [[Graphvalidate()]] - code - src/graph/graph.cpp
-- [[Graphwith_node()]] - code - src/graph/graph.cpp
-- [[Graphwith_param()]] - code - src/graph/graph.cpp
-- [[H6 ids are never given out twice, across a save and a load (next_ids)]] - rationale - docs/DECISIONS.md
-- [[Kind_22]] - code
-- [[KindInfo]] - code - src/graph/graph.cpp
-- [[Node_12]] - code
-- [[Param]] - code - include/fieldgeom/graph/graph.h
-- [[ParamId]] - code - include/fieldgeom/graph/graph.h
-- [[SetParam]] - code - include/fieldgeom/graph/history.h
-- [[args_1]] - code - src/graph/graph.cpp
-- [[check_node()]] - code - src/graph/graph.cpp
-- [[describe()_3]] - code - src/graph/graph.cpp
-- [[error()]] - code - src/graph/graph.cpp
-- [[graph.cpp]] - code - src/graph/graph.cpp
-- [[id_14]] - code - include/fieldgeom/graph/graph.h
-- [[id_15]] - code - include/fieldgeom/graph/history.h
-- [[info()]] - code - src/graph/graph.cpp
-- [[initializer_list_2]] - code
-- [[is_boolean()]] - code - src/graph/graph.cpp
-- [[kind_name()]] - code - src/graph/graph.cpp
-- [[max_inputs]] - code - src/graph/graph.cpp
-- [[min_inputs]] - code - src/graph/graph.cpp
-- [[name_30]] - code - include/fieldgeom/graph/graph.h
-- [[name_31]] - code - src/graph/graph.cpp
-- [[span_24]] - code
-- [[string_74]] - code
-- [[string_75]] - code
-- [[string_view_25]] - code
-- [[supported]] - code - src/graph/graph.cpp
-- [[v_10]] - code - include/fieldgeom/graph/graph.h
-- [[value_7]] - code - include/fieldgeom/graph/graph.h
-- [[value_8]] - code - include/fieldgeom/graph/history.h
-- [[vector_82]] - code
+- [[B1 CUDA Toolkit install, before P3]] - concept - docs/OPEN_QUESTIONS.md
+- [[Barbier et al. 2025 Lipschitz Pruning of primitive-based SDFs]] - paper - docs/refs/READING_LIST.md
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - concept - docs/PROJECT_BRIEF.md
+- [[CUDA must be a 12.x release 12.6 Update 1 or 2 fits the installed driver 560.94]] - rationale - docs/ENVIRONMENT.md
+- [[Decisions made by the user (U1 to U17)]] - concept - docs/DECISIONS.md
+- [[Development machine Windows 10, i7-8700K (6 cores), 16 GB RAM, GTX 1080 with 8 GB]] - concept - docs/ENVIRONMENT.md
+- [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - concept - docs/ARCHITECTURE.md
+- [[Faces grouped into nested boxes, split at the median along the longer side, at most four faces per box]] - concept - docs/interactives/w04-bvh.html
+- [[GPU bricks and local frames (P3) data is re-expressed relative to the brick origin in float64, then rounded to FP32]] - concept - docs/ARCHITECTURE.md
+- [[Hook C1 and C2 a sweep is a leaf with the move index as its instance; cells record the first move that cut them]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Karras 2012 Maximizing Parallelism in the Construction of BVHs]] - paper - docs/refs/READING_LIST.md
+- [[Local coordinate frame per brick for FP32 precision on the GPU]] - rationale - docs/PROJECT_BRIEF.md
+- [[Mass properties as enclosures computed from ranges]] - concept - docs/ARCHITECTURE.md
+- [[N14 on the GPU, ranges may come from the value at the cell centre and the rate bound alone]] - rationale - docs/DECISIONS.md
+- [[N7 culling is value-preserving a primitive is dropped only when ranges prove it cannot win]] - rationale - docs/DECISIONS.md
+- [[Not adopted for values replacing far-away parts of the tree by a constant]] - rationale - docs/ARCHITECTURE.md
+- [[P2 criterion 17 the hierarchy changes nothing, bit for bit]] - concept - docs/specs/P2.md
+- [[P3 GPU evaluation]] - concept - docs/PROJECT_BRIEF.md
+- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - rationale - docs/ARCHITECTURE.md
+- [[Question for the user parametric feature history, API-first, or both]] - concept - docs/archive/PROJECT_BRIEF_v1.md
+- [[Ranges (section 6.3) the leaf's own range intersected with the centre value plus or minus the rate bound]] - concept - docs/ARCHITECTURE.md
+- [[The CUDA Toolkit is not installed; it needs approval, asked when P3 is next]] - concept - docs/ENVIRONMENT.md
+- [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - rationale - docs/DECISIONS.md
+- [[U13 the project's own code has no licence yet]] - rationale - docs/DECISIONS.md
+- [[U1 the CAD user model is API-first first; feature history comes later as a view over the same graph]] - rationale - docs/DECISIONS.md
+- [[U2 the names fieldgeom and fg are kept]] - rationale - docs/DECISIONS.md
+- [[U4 identical for culling means value, gradient, patch id and status, bit for bit]] - rationale - docs/DECISIONS.md
+- [[U5 the 500,000-move workload is a ball-end raster finishing pattern on a 100 mm block, designed for 16 GB of RAM]] - rationale - docs/DECISIONS.md
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[U8 named parameters only; expressions in M7; angles in radians]] - rationale - docs/DECISIONS.md
+- [[float64 runs at 132 of the float32 rate on the GTX 1080]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,21 +54,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 219]]
-- 8 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 22 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 204]]
+- 10 edges to [[_COMMUNITY_Community 168]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[graph.cpp]] - degree 27, connects to 6 communities
-- [[Param]] - degree 11, connects to 4 communities
-- [[check_node()]] - degree 10, connects to 3 communities
-- [[Graphrestore()]] - degree 8, connects to 3 communities
-- [[Graphvalidate()]] - degree 12, connects to 2 communities
+- [[Decisions made by the user (U1 to U17)]] - degree 18, connects to 6 communities
+- [[P3 GPU evaluation]] - degree 18, connects to 6 communities
+- [[C2 guaranteed interval culling for tool sweeps (500,000 cutter locations)]] - degree 12, connects to 5 communities
+- [[Pruning rule a child is dropped only when its lower bound exceeds the smallest upper bound]] - degree 11, connects to 3 communities
+- [[Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box]] - degree 8, connects to 3 communities

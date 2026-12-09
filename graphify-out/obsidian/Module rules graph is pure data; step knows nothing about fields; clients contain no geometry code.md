@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 3"
+community: "Community 67"
 location: "L108"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_3
+  - community/Community_67
 ---
 
 # Module rules: graph is pure data; step knows nothing about fields; clients contain no geometry code
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:109](vscode://file/C:/Users/3agamawy/fiel
 - [[Test layering which module may include which]] - `references` [INFERRED]
 - [[The browser draws and does not compute geometry picking and probing are ray casts in the engine]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_3
+#graphify/rationale #graphify/INFERRED #community/Community_67

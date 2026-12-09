@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 176"
-location: "L961"
+community: "Community 222"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_222
 ---
 
 # .__init__()
@@ -14,30 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:961](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:961)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:260](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:260)
 
 ```python
-    def __init__(self, title, ap='AP214'):
-        self.title, self.ap = title, ap
-        self.items = []
-        self.next = 10
-        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
-                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
-                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
-                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
-        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
-        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
-        if ap == 'AP203':
-            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
-        else:
-            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
+    def __init__(self, threads: int | None = None, gpu: bool = True):
+        why = c.create_string_buffer(_ROOM)
+        self._handle = _lib.fg_engine(threads or min(8, os.cpu_count() or 1), gpu, why, _ROOM)
+        if not self._handle:
+            raise Error(_said(why))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[Engine_2]] - `method` [EXTRACTED]
+- [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_222

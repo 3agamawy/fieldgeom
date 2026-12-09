@@ -1,12 +1,12 @@
 ---
-source_file: "tests/service_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 304"
-location: "L535"
+community: "Community 317"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_304
+  - community/Community_317
 ---
 
 # TEST()
@@ -14,29 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:535](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:535)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ServiceTest.AProbeGivesTheEnginesOwnNumbersBitForBit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:149): Mark 43.
-- [`ServiceTest.AClickFindsTheFaceAndRespectsTheCut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:187)
-- [`ServiceTest.ACutAndTheSolidComeAsPacks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:226)
-- [`ServiceTest.TheMapFindsAStepOfATenthOfAMillimetre`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:288): Mark 47.
-- [`ServiceTest.WhatWasNotReadIsSaid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:312): Mark 48: what the reader did not convert is in what the page is given, with the reason.
-- [`ServiceTest.APickedFaceGivesTheNumbersOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:340): plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its edge, its faces and its gap, loosest first. The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision (plans/VIEWER_FIXES.md, item 10).
-- [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:427)
-- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:455): Mark 45.
-- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:477): Mark 46.
-- [`ServiceTest.WithoutAnAddressOnlyThisComputerIsServed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:518): Item 11 of docs/plans/VIEWER_FIXES.md. Without --listen: this computer only, as before (mark 46). 127.0.0.2 stands for an address on the network: Windows answers on all of 127.x.x.x.
-- [`ServiceListen.AnAddressToListenOnIsServedWithTheKeyOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:535): With --listen: that address, with the key, from a page of that address; nothing else.
-- [`ServiceListen.EveryAddressAtOnceIsNotTaken`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:581): Every address at once would answer on every network, and no Host could be checked.
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
+- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
+- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
+- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
+- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:824): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1113): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[AnAddressToListenOnIsServedWithTheKeyOnly]] - `references` [EXTRACTED]
-- [[EveryAddressAtOnceIsNotTaken]] - `references` [EXTRACTED]
-- [[ServiceListen]] - `references` [EXTRACTED]
-- [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[status_6]] - `calls` [INFERRED]
+- [[dot-total()]] - `calls` [INFERRED]
+- [[ASmallFaceGetsFewPiecesHoweverItsParameterRuns]] - `references` [EXTRACTED]
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - `references` [EXTRACTED]
+- [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - `references` [EXTRACTED]
+- [[Patch_8]] - `references` [EXTRACTED]
+- [[PiecesThatOverlapAreOneBody]] - `references` [EXTRACTED]
+- [[TheCrossingsOfARayAreCountedAndCertain]] - `references` [EXTRACTED]
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[TheTopOfADomeDoesNotGuessASide]] - `references` [EXTRACTED]
+- [[above()]] - `calls` [INFERRED]
+- [[alone()]] - `calls` [EXTRACTED]
+- [[area()]] - `calls` [INFERRED]
+- [[brute()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
+- [[expect_body()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[height_1]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[sheet()]] - `calls` [EXTRACTED]
+- [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_304
+#graphify/code #graphify/EXTRACTED #community/Community_317

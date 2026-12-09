@@ -158,13 +158,13 @@ class PatchExport {
 - [[raise_v_]] - `defines` [EXTRACTED]
 - [[root_]] - `defines` [EXTRACTED]
 - [[sense__1]] - `defines` [EXTRACTED]
-- [[size__3]] - `defines` [EXTRACTED]
+- [[size__2]] - `defines` [EXTRACTED]
 - [[size_of_face_]] - `defines` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
 - [[solid_]] - `defines` [EXTRACTED]
 - [[steepest_]] - `defines` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 - [[uneven_]] - `defines` [EXTRACTED]
-- [[vector_64]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

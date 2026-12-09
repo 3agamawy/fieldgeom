@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 360"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_360
 ---
 
 # kBall
@@ -22,6 +22,6 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:29](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_360

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 141"
+community: "Community 322"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_322
 ---
 
 # up()
@@ -23,8 +23,8 @@ inline double up(double x) { return std::nextafter(x, std::numeric_limits<double
 
 ## Connections
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_322

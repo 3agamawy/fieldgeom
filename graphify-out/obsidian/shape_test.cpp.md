@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_40
 ---
 
 # shape_test.cpp
@@ -510,7 +510,7 @@ Opening comment:
 - [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - `references` [INFERRED]
 - [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - `references` [INFERRED]
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
-- [[TEST()_27]] - `contains` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[bits()_1]] - `contains` [EXTRACTED]
 - [[block_with_hole()_2]] - `contains` [EXTRACTED]
@@ -535,4 +535,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_40

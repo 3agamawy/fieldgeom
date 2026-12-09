@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Sheet]] - code - src/mesh/surface.cpp
-- [[count_10]] - code - src/mesh/surface.cpp
+- [[count_11]] - code - src/mesh/surface.cpp
 - [[flat_2]] - code - src/mesh/surface.cpp
 - [[n_4]] - code - src/mesh/surface.cpp
-- [[p_3]] - code - src/mesh/surface.cpp
+- [[p_4]] - code - src/mesh/surface.cpp
 - [[patch_6]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -29,10 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 179]]
+- 2 edges to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Sheet]] - degree 11, connects to 4 communities
+- [[Sheet]] - degree 11, connects to 5 communities

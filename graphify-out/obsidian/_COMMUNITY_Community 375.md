@@ -14,9 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Refused]] - code - src/boundary/curves.h
-- [[string_80]] - code
-- [[why_6]] - code - src/boundary/curves.h
+- [[As]] - code - tests/patch_test.cpp
+- [[Splines_1]] - code - tests/patch_test.cpp
+- [[Swept]] - code - tests/patch_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Refused]] - degree 3, connects to 1 community
+- [[As]] - degree 4, connects to 2 communities

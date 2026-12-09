@@ -2,7 +2,7 @@
 source_file: "docs/reports/VIEWER_FIXES.md"
 type: "document"
 community: "Community 348"
-location: "L51"
+location: "L84"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -28,6 +28,12 @@ tags:
 > |---|---|---|---|---|
 > | Exact | 563,079 | 0 | | 0 s |
 > | Freeform | 848,343 | 832 (0.098%) | no side 823, a box is near 9 | 0.122 s of the field's 0.234 s |
+> | Test assembly (`tests/data/step/assembly_nauo.stp`) | 866,714 | 68,155 (7.9%) | outside the bricks' cube, all of them | 1.81 s of the field's 1.96 s; time to the solid 5.47 s |
+>
+> The assembly's left points lie outside the cube its bricks were built over, and they take 92% of the
+> field's time. Why the drawing asks there for this file was not found tonight. The plan names no fix
+> for this reason, so it stays with the processor; whether the bricks should cover more is a question
+> for the owner.
 >
 > The largest reason is "no side", which is neither of the two the plan names for a fix on the GPU
 > (a freeform piece not proven, near a seam). So the rule "otherwise batch them and answer them on
@@ -37,7 +43,7 @@ tags:
 > reasons are "a box is near" and, on the twisted drill, "a trim cannot be told"; marks F1 to F5 and
 > F7 pass there, F6 was not measured.
 
-Open in VS Code: [docs/reports/VIEWER_FIXES.md:51](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:51)
+Open in VS Code: [docs/reports/VIEWER_FIXES.md:84](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:84)
 <!-- context:end -->
 
 ## Connections

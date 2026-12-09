@@ -2,7 +2,7 @@
 source_file: "docs/specs/P4.md"
 type: "document"
 community: "Community 307"
-location: "L29"
+location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -22,7 +22,7 @@ tags:
 > | 43 | A probe through the service gives the same numbers as the engine, bit for bit, at 10,000 points on the test models |
 > | 44 | A click on a surface lands on it: at 2,000 rays on models with a known formula the place found is within 1e-5 mm of the true one, and no ray goes through a wall |
 > | 45 | Loading shows progress and can be cancelled. A cancelled load leaves nothing behind |
-> | 46 | A request without the key, or sent by another web page, is refused |
+> | 46 | A request without the key, or sent by another web page, is refused. With `--listen`, the same at that address, and a request to any other name is refused |
 > | 47 | The map against an STL finds an error put there on purpose: a 0.1 mm step shows as 0.1 mm within 0.001 mm |
 > | 48 | What the reader did not convert is listed on the page, with the reason |
 > | 49 | Every function above works in a real browser on the test models, shown with pictures |
@@ -31,7 +31,7 @@ tags:
 > | 52 | `docs/RUNBOOK.md` says how to start it and what to try, and its steps were followed here |
 >
 
-Open in VS Code: [docs/specs/P4.md:29](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P4.md:29)
+Open in VS Code: [docs/specs/P4.md:40](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P4.md:40)
 <!-- context:end -->
 
 ## Connections

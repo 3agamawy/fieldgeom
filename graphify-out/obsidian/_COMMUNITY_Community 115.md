@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 24
 ---
 
 # Community 115
 
-**Members:** 29 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Star()]] - code - tests/face_set_test.cpp
-- [[dot-distance()]] - code - tests/face_set_test.cpp
-- [[dot-model()]] - code - tests/face_set_test.cpp
-- [[FaceSet_3]] - code
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[Model_5]] - code
-- [[Star]] - code - tests/face_set_test.cpp
-- [[at()]] - code - tests/face_set_test.cpp
-- [[box_4]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[corner_2]] - code - tests/face_set_test.cpp
-- [[diagnostics_2]] - code - tests/face_set_test.cpp
-- [[expect_honest()]] - code - tests/face_set_test.cpp
-- [[file]] - code - tests/face_set_test.cpp
-- [[hole]] - code - tests/face_set_test.cpp
-- [[kHalf]] - code - tests/face_set_test.cpp
-- [[kSides]] - code - tests/face_set_test.cpp
-- [[magnitude()]] - code - tests/face_set_test.cpp
-- [[model_6]] - code - tests/face_set_test.cpp
-- [[program_2]] - code - tests/face_set_test.cpp
-- [[refit_edges()]] - code - tests/face_set_test.cpp
-- [[result_2]] - code - tests/face_set_test.cpp
-- [[set_1]] - code - tests/face_set_test.cpp
-- [[shared_ptr_2]] - code
-- [[string_5]] - code
-- [[tolerance]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
-- [[uint64_t_4]] - code
-- [[vector_9]] - code
+- [[AMovedSphereAnswersInWorldCoordinates]] - code
+- [[AScaleAboveAnOffsetScalesItsDistance]] - code
+- [[Compile]] - code
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
+- [[RefusesAFrameThatIsNotRigid]] - code
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
+- [[Scene_1]] - code - tests/scene_support.h
+- [[SceneOptions]] - code - tests/scene_support.h
+- [[SuppressedInputsOfABooleanAreLeftOut]] - code
+- [[TEST()]] - code - tests/compile_test.cpp
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
+- [[complements]] - code - tests/scene_support.h
+- [[graph_1]] - code - tests/scene_support.h
+- [[mt19937_64]] - code
+- [[offsets]] - code - tests/scene_support.h
+- [[planes]] - code - tests/scene_support.h
+- [[random_frame()]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_tree()]] - code - tests/scene_support.h
+- [[root_1]] - code - tests/scene_support.h
+- [[scales]] - code - tests/scene_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,20 +47,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 175]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 219]]
+- 7 edges to [[_COMMUNITY_Community 236]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 7 communities
-- [[expect_honest()]] - degree 11, connects to 4 communities
-- [[at()]] - degree 5, connects to 3 communities
-- [[magnitude()]] - degree 4, connects to 3 communities
-- [[Star]] - degree 10, connects to 2 communities
+- [[TEST()]] - degree 19, connects to 6 communities
+- [[random_part()]] - degree 10, connects to 3 communities
+- [[random_tree()]] - degree 10, connects to 3 communities
+- [[random_frame()]] - degree 6, connects to 3 communities
+- [[Scene_1]] - degree 6, connects to 2 communities

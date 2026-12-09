@@ -82,7 +82,7 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]
 

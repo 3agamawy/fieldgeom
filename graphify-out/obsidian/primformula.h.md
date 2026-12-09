@@ -1146,7 +1146,7 @@ Opening comment:
 - [[point()_1]] - `contains` [EXTRACTED]
 - [[read()_1]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `contains` [EXTRACTED]
-- [[run()_2]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_of()_1]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_on()]] - `contains` [EXTRACTED]
 - [[stduint32_t first_bit()]] - `contains` [EXTRACTED]

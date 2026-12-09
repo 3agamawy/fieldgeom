@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 276"
-location: "L59"
+community: "Community 24"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_24
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:59)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:46)
 
 ```cpp
-  std::vector<Piece> pieces;
+  std::size_t pieces = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part_1]] - `defines` [EXTRACTED]
+- [[Builder_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/Community_24

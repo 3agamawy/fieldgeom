@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 222"
+community: "Community 140"
 location: "L415"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_140
 ---
 
 # nearest()
@@ -57,6 +57,6 @@ Foot nearest(const std::vector<const PatchFace*>& faces, const fg::trial::Query&
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[measure()]] - `calls` [EXTRACTED]
 - [[nearest()_1]] - `calls` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_140

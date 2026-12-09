@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 141
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
-- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
-- [[abs()]] - code - include/fieldgeom/core/interval.h
-- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[down()]] - code - include/fieldgeom/core/interval.h
-- [[interval.h]] - code - include/fieldgeom/core/interval.h
-- [[is()]] - code - include/fieldgeom/core/interval.h
-- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
-- [[max()]] - code - include/fieldgeom/core/interval.h
-- [[min()]] - code - include/fieldgeom/core/interval.h
-- [[operator-()]] - code - include/fieldgeom/core/interval.h
-- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[product()]] - code - include/fieldgeom/core/interval.h
-- [[rad()]] - code - include/fieldgeom/core/ivec.h
-- [[range()]] - code - src/prim/primitive.cpp
-- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[sqr()]] - code - include/fieldgeom/core/interval.h
-- [[sqrt()]] - code - include/fieldgeom/core/interval.h
-- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
-- [[up()]] - code - include/fieldgeom/core/interval.h
+- [[ACycleIsFoundAndNotFollowedForever]] - code
+- [[ASharedInputIsCheckedOnce]] - code
+- [[AnEditGivesANewGraphAndLeavesTheOldOneAlone]] - code
+- [[AnImportedSolidWithFacesKnownOnlyByABoxIsIncomplete]] - code
+- [[AnOffsetOfASideThatIsOnlyABoundIsRejected]] - code
+- [[ClassesFollowTheTable]] - code
+- [[IdsGoUpAndAreNeverReused]] - code
+- [[PrimitivesAndExactImportedSolidsAreExactOnBothSides]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
+- [[TEST()_3]] - code - tests/graph_test.cpp
+- [[ValidateNamesWhatCannotBeBuilt]] - code
+- [[box()]] - code - tests/graph_test.cpp
+- [[codes()_1]] - code - tests/graph_test.cpp
+- [[has()_1]] - code - tests/graph_test.cpp
+- [[kinds()]] - code - tests/graph_test.cpp
+- [[pair_2]] - code
+- [[sides()]] - code - tests/graph_test.cpp
+- [[sphere()]] - code - tests/graph_test.cpp
+- [[string_13]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,21 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 6]]
-- 18 edges to [[_COMMUNITY_Community 322]]
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_B-spline Forms]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 9 edges to [[_COMMUNITY_Community 219]]
+- 7 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[sqr()]] - degree 41, connects to 6 communities
-- [[sqrt()]] - degree 34, connects to 6 communities
-- [[interval.h]] - degree 27, connects to 5 communities
-- [[kernels.h]] - degree 12, connects to 4 communities
-- [[rad()]] - degree 6, connects to 3 communities
+- [[TEST()_3]] - degree 19, connects to 3 communities
+- [[sides()]] - degree 6, connects to 3 communities
+- [[codes()_1]] - degree 6, connects to 2 communities
+- [[box()]] - degree 4, connects to 2 communities
+- [[kinds()]] - degree 4, connects to 2 communities

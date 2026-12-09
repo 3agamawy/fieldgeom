@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_trim.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 155"
-location: "L119"
+community: "Community 153"
+location: "L672"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_153
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:119)
+in [[patch.cpp]] · [src/brep/patch.cpp:672](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:672)
 
 ```cpp
-    double at[2] = {0.0, 0.0};
+    Vec3 at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_2]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
+- [[extent_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_153

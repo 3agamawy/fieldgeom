@@ -34,7 +34,7 @@ struct Answer {
 ## Connections
 - [[bound_1]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[face_25]] - `defines` [EXTRACTED]
+- [[face_26]] - `defines` [EXTRACTED]
 - [[gx_1]] - `defines` [EXTRACTED]
 - [[gy_1]] - `defines` [EXTRACTED]
 - [[gz_1]] - `defines` [EXTRACTED]
@@ -43,6 +43,6 @@ struct Answer {
 - [[solid_9]] - `defines` [EXTRACTED]
 - [[state_7]] - `defines` [EXTRACTED]
 - [[uint32_t_81]] - `references` [EXTRACTED]
-- [[value_5]] - `defines` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

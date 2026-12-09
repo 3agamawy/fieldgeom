@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[cross2()_2]] - `references` [EXTRACTED]
+- [[cross2()_1]] - `references` [EXTRACTED]
 - [[each_piece()]] - `references` [EXTRACTED]
 - [[in_piece()]] - `references` [EXTRACTED]
 - [[inside_trim()]] - `references` [EXTRACTED]

@@ -54,8 +54,8 @@ Model mirrored(Model m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_15]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[Model_13]] - `references` [EXTRACTED]
+- [[TEST()_9]] - `calls` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

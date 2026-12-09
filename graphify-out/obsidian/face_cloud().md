@@ -103,13 +103,13 @@ inline FaceCloud face_cloud(const brep::Model& m, std::uint32_t solid, const Twi
 
 ## Connections
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[Model_12]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [INFERRED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[Model_9]] - `references` [EXTRACTED]
+- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[load()_2]] - `calls` [INFERRED]
-- [[loaded()]] - `calls` [INFERRED]
+- [[loaded()_1]] - `calls` [INFERRED]
 - [[loop_points()]] - `calls` [EXTRACTED]
 - [[make_case()]] - `calls` [INFERRED]
 - [[on_twin_surface()]] - `calls` [EXTRACTED]

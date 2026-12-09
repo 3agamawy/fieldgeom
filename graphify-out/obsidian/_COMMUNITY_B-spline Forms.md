@@ -26,7 +26,7 @@ Where its members come from:
 - [[OperationsThatAreExactByNatureAddNoWidth]] - code
 - [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
 - [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_30]] - code - tests/interval_test.cpp
+- [[TEST()_29]] - code - tests/interval_test.cpp
 - [[ZeroAndInfinity]] - code
 - [[cfenv]] - concept
 - [[encloses()]] - code - tests/interval_test.cpp
@@ -36,7 +36,7 @@ Where its members come from:
 - [[exact_sqrt()]] - code - tests/interval_test.cpp
 - [[exact_sum()_1]] - code - tests/interval_test.cpp
 - [[interval_test.cpp]] - code - tests/interval_test.cpp
-- [[mt19937_64_12]] - code
+- [[mt19937_64_11]] - code
 - [[one_step_wide()]] - code - tests/interval_test.cpp
 - [[pick()]] - code - tests/interval_test.cpp
 - [[random_interval()]] - code - tests/interval_test.cpp
@@ -53,14 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 141]]
+- 9 edges to [[_COMMUNITY_Community 322]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 3 communities
-- [[TEST()_30]] - degree 24, connects to 2 communities
+- [[interval_test.cpp]] - degree 20, connects to 2 communities
+- [[TEST()_29]] - degree 24, connects to 1 community
 - [[pick()]] - degree 5, connects to 1 community
 - [[random_interval()]] - degree 5, connects to 1 community
 - [[encloses()]] - degree 4, connects to 1 community

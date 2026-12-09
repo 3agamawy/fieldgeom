@@ -51,8 +51,8 @@ struct Ball {
 - [[tool()]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
-- [[x_15]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
-- [[z_14]] - `defines` [EXTRACTED]
+- [[x_16]] - `defines` [EXTRACTED]
+- [[y_12]] - `defines` [EXTRACTED]
+- [[z_15]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

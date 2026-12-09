@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 320"
+community: "Community 371"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_320
+  - community/Community_371
 ---
 
 # compose()
@@ -35,4 +35,4 @@ constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
 - [[vec.h]] - `contains` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_320
+#graphify/code #graphify/INFERRED #community/Community_371

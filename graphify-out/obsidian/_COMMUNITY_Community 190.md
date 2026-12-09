@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[dot-add()_6]] - code - src/brep/patch.cpp
-- [[Curve_10]] - code
-- [[Face_11]] - code
-- [[Model_19]] - code
+- [[Curve_9]] - code
+- [[Face_12]] - code
+- [[Model_17]] - code
 - [[PatchFacemiddle()]] - code - src/brep/patch.cpp
 - [[Profile_1]] - code - src/brep/patch.cpp
 - [[Range_1]] - code - src/brep/patch.cpp
-- [[Surface_11]] - code
+- [[Surface_9]] - code
 - [[boundary_corners()]] - code - src/brep/patch.cpp
 - [[boundary_points()]] - code - src/brep/patch.cpp
 - [[cuts]] - code - src/brep/patch.cpp
@@ -31,19 +31,19 @@ Where its members come from:
 - [[from_extrusion()]] - code - src/brep/patch.cpp
 - [[from_revolution()]] - code - src/brep/patch.cpp
 - [[from_spline()]] - code - src/brep/patch.cpp
-- [[hi_8]] - code - src/brep/patch.cpp
+- [[hi_9]] - code - src/brep/patch.cpp
 - [[keep_one_stretch()]] - code - src/brep/patch.cpp
-- [[lo_8]] - code - src/brep/patch.cpp
+- [[lo_9]] - code - src/brep/patch.cpp
 - [[mix()]] - code - src/brep/patch.cpp
 - [[patch.cpp]] - code - src/brep/patch.cpp
-- [[patches_of()_1]] - code - src/brep/patch.cpp
+- [[patches_of()]] - code - src/brep/patch.cpp
 - [[point_at()_2]] - code - src/brep/patch.cpp
-- [[points_6]] - code - src/brep/patch.cpp
+- [[points_7]] - code - src/brep/patch.cpp
 - [[profile_of()]] - code - src/brep/patch.cpp
-- [[size_t_17]] - code
+- [[size_t_15]] - code
 - [[sound()]] - code - src/brep/patch.cpp
 - [[to_pieces()]] - code - src/brep/patch.cpp
-- [[vector_43]] - code
+- [[vector_44]] - code
 - [[weighted()]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -54,24 +54,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 56]]
+- 12 edges to [[_COMMUNITY_Community 56]]
 - 7 edges to [[_COMMUNITY_Community 116]]
-- 5 edges to [[_COMMUNITY_Community 153]]
-- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 153]]
 - 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 326]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 150]]
 
 ## Top bridge nodes
-- [[patch.cpp]] - degree 29, connects to 7 communities
-- [[patches_of()_1]] - degree 9, connects to 3 communities
+- [[patch.cpp]] - degree 29, connects to 6 communities
+- [[patches_of()]] - degree 9, connects to 3 communities
 - [[boundary_points()]] - degree 9, connects to 2 communities
 - [[from_extrusion()]] - degree 9, connects to 2 communities
 - [[from_spline()]] - degree 8, connects to 2 communities

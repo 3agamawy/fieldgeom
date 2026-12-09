@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 175"
+community: "Community 28"
 location: "L472"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_28
 ---
 
 # solid_points()
@@ -53,17 +53,17 @@ inline std::vector<Vec3> solid_points(const brep::Model& m, const FaceCloud& clo
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceCloud]] - `references` [EXTRACTED]
-- [[Model_12]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [INFERRED]
-- [[TEST()_21]] - `calls` [INFERRED]
-- [[TEST()_8]] - `calls` [INFERRED]
-- [[TEST()_24]] - `calls` [INFERRED]
+- [[Model_9]] - `references` [EXTRACTED]
+- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_19]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[expect_honest()]] - `calls` [INFERRED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_6]] - `references` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_28

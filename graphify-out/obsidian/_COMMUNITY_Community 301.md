@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Answer]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[bound_1]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[face_25]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[face_26]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gx_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gy_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gz_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[solid_9]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[state_7]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[value_5]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[value_6]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

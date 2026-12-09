@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 3"
+community: "Community 108"
 location: "L97"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_108
 ---
 
 # Module mesh (fg::mesh, first version in P4): feature-preserving extraction
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:97](vscode://file/C:/Users/3agamawy/field
 - [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - `references` [EXTRACTED]
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_108

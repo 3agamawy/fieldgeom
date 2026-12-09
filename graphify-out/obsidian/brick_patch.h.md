@@ -467,7 +467,7 @@ Opening comment:
 - [[TrimSide]] - `contains` [EXTRACTED]
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
 - [[brick_math.h]] - `imports` [EXTRACTED]
-- [[cross2()_2]] - `contains` [EXTRACTED]
+- [[cross2()_1]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[each_piece()]] - `contains` [EXTRACTED]
 - [[in_piece()]] - `contains` [EXTRACTED]

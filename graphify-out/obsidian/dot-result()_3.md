@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 122"
+community: "Community 171"
 location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_171
 ---
 
 # .result()
@@ -39,7 +39,7 @@ tags:
 - [[impl_]] - `method` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_171

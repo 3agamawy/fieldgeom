@@ -18,13 +18,13 @@ Where its members come from:
 - [[Side]] - code - bench/freeform_trial.h
 - [[a_3]] - code - bench/freeform_trial.h
 - [[after_1]] - code - bench/freeform_trial.h
-- [[b_3]] - code - bench/freeform_trial.h
+- [[b_2]] - code - bench/freeform_trial.h
 - [[band_2]] - code - bench/freeform_trial.h
-- [[before_1]] - code - bench/freeform_trial.h
+- [[before_2]] - code - bench/freeform_trial.h
 - [[child_2]] - code - bench/freeform_trial.h
 - [[hi_13]] - code - bench/freeform_trial.h
 - [[lo_13]] - code - bench/freeform_trial.h
-- [[uint32_t_46]] - code
+- [[uint32_t_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,4 +42,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Side]] - degree 8, connects to 2 communities
 - [[Node_2]] - degree 6, connects to 2 communities
-- [[uint32_t_46]] - degree 4, connects to 2 communities
+- [[uint32_t_44]] - degree 4, connects to 2 communities

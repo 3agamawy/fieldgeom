@@ -85,11 +85,11 @@ Walk follow(const Carrier& a, const Carrier& b, const Vec3& start, double sense,
 - [[followed()]] - `calls` [EXTRACTED]
 - [[holds()_1]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
-- [[place()_3]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[touching_point()]] - `calls` [EXTRACTED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[unit()_5]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

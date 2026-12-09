@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 20
 ---
 
 # Community 193
 
-**Members:** 27 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-Engine()]] - code - src/gpu/brick_engine.cu
-- [[dot-OnCard()]] - code - src/gpu/brick_engine.cu
-- [[dot-bytes()_2]] - code - src/gpu/brick_engine.cu
-- [[dot-empty()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-give_back()]] - code - src/gpu/brick_engine.cu
-- [[dot-grow()_5]] - code - src/gpu/brick_engine.cu
-- [[dot-limit()]] - code - src/gpu/brick_engine.cu
-- [[dot-live()]] - code - src/gpu/brick_engine.cu
-- [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-~Array()]] - code - src/gpu/brick_engine.cu
-- [[dot-~OnCard()]] - code - src/gpu/brick_engine.cu
-- [[Array]] - code - src/gpu/brick_engine.cu
-- [[OnCard]] - code - src/gpu/brick_engine.cu
-- [[in_portions]] - code - src/gpu/brick_engine.cu
-- [[kKept]] - code - src/gpu/brick_engine.cu
-- [[kUsedUp]] - code - src/gpu/brick_engine.cu
-- [[kept__1]] - code - src/gpu/brick_engine.cu
-- [[multimap]] - code
-- [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_18]] - code
+- [[dot-__init__()_4]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_3]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_parts()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,13 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 3 edges to [[_COMMUNITY_Community 82]]
+- 15 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 176]]
+- 5 edges to [[_COMMUNITY_Community 256]]
 
 ## Top bridge nodes
-- [[OnCard]] - degree 28, connects to 3 communities
-- [[size_t_18]] - degree 22, connects to 3 communities
-- [[Array]] - degree 13, connects to 2 communities
-- [[dot-Engine()]] - degree 3, connects to 2 communities
-- [[dot-take()_4]] - degree 9, connects to 1 community
+- [[write_parts()]] - degree 46, connects to 5 communities
+- [[single()]] - degree 9, connects to 3 communities
+- [[Shape_3]] - degree 8, connects to 1 community
+- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[Units_1]] - degree 6, connects to 1 community

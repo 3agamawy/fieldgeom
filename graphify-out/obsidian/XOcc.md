@@ -27,7 +27,7 @@ struct XOcc {
 
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
-- [[array_5]] - `references` [EXTRACTED]
+- [[array_4]] - `references` [EXTRACTED]
 - [[frame]] - `defines` [EXTRACTED]
 - [[part_7]] - `defines` [EXTRACTED]
 - [[path_4]] - `defines` [EXTRACTED]

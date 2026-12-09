@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 217"
 location: "L847"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_217
 ---
 
 # can_split()
@@ -32,4 +32,4 @@ bool can_split(const Bricks& whole, int level) {
 - [[part_bytes()]] - `calls` [EXTRACTED]
 - [[split_bricks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_217

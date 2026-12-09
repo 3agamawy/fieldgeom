@@ -38,7 +38,7 @@ def main(argv):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[os]] - `calls` [EXTRACTED]
 - [[sys]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[write_assembly()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_81

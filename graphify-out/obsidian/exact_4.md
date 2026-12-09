@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 197"
-location: "L60"
+community: "Community 247"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_247
 ---
 
 # exact
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:60)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:54)
 
 ```cpp
-    std::uint64_t exact = 0;    // exact answers were asked for, which only the processor gives
+  std::size_t exact = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeftBy]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_247

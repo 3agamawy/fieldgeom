@@ -30,8 +30,8 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `defines` [EXTRACTED]
-- [[box_20]] - `defines` [EXTRACTED]
-- [[face_37]] - `defines` [EXTRACTED]
+- [[box_22]] - `defines` [EXTRACTED]
+- [[face_39]] - `defines` [EXTRACTED]
 - [[gap_1]] - `defines` [EXTRACTED]
 - [[uint32_t_82]] - `references` [EXTRACTED]
 

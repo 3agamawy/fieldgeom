@@ -29,9 +29,9 @@ std::vector<std::string> codes(const Compiled& c) {
 
 ## Connections
 - [[Compiled]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_3]] - `references` [EXTRACTED]
 - [[vector_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

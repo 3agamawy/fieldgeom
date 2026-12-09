@@ -58,6 +58,6 @@ bool make_formula(const Program& program, Formula& out, std::string& why) {
 - [[Formula_9]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
+- [[string_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 24"
-location: "L293"
+community: "Community 211"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_211
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:293)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:285](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:285)
 
 ```cpp
-  std::string out;
+  V out;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Writer]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_211

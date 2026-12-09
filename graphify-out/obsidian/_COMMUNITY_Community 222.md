@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 222
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_11]] - code
-- [[Foot_3]] - code - bench/freeform_trial.cpp
-- [[Query]] - code - bench/freeform_trial.h
-- [[Settings_1]] - code - bench/freeform_trial.cpp
-- [[at_17]] - code - bench/freeform_trial.h
-- [[check_2]] - code - bench/freeform_trial.cpp
-- [[edge_12]] - code - bench/freeform_trial.h
-- [[edge()]] - code - bench/freeform_trial.cpp
-- [[hi_10]] - code - bench/freeform_trial.cpp
-- [[lo_10]] - code - bench/freeform_trial.cpp
-- [[main()_1]] - code - bench/freeform_trial.cpp
-- [[measure()]] - code - bench/freeform_trial.cpp
-- [[nearest()_1]] - code - bench/freeform_trial.cpp
-- [[points_9]] - code - bench/freeform_trial.cpp
-- [[run()_3]] - code - bench/freeform_trial.cpp
-- [[side_13]] - code - bench/freeform_trial.cpp
-- [[size_t_24]] - code
-- [[string_50]] - code
-- [[timed()_1]] - code - bench/freeform_trial.cpp
+- [[dot-__del__()]] - code - python/fieldgeom/__init__.py
+- [[dot-__del__()_1]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_6]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_7]] - code - python/fieldgeom/__init__.py
+- [[dot-changed()]] - code - python/fieldgeom/__init__.py
+- [[dot-distances()]] - code - python/fieldgeom/__init__.py
+- [[dot-load()_4]] - code - python/fieldgeom/__init__.py
+- [[dot-load_bytes()]] - code - python/fieldgeom/__init__.py
+- [[dot-simulate()_2]] - code - python/fieldgeom/__init__.py
+- [[A STEP file or a shape file.]] - rationale - python/fieldgeom/__init__.py
+- [[A part, a fixture or anything else that was loaded.]] - rationale - python/fieldgeom/__init__.py
+- [[Engine_2]] - code - python/fieldgeom/__init__.py
+- [[Scene_2]] - code - python/fieldgeom/__init__.py
+- [[Scores every motion against every version of the part. around (scene, place)…]] - rationale - python/fieldgeom/__init__.py
+- [[Stays loaded, with what it has prepared, for as long as it is kept.]] - rationale - python/fieldgeom/__init__.py
+- [[The distances at points (n, 3), how far off each can be, and which are exact.…]] - rationale - python/fieldgeom/__init__.py
+- [[The same design with other sizes.]] - rationale - python/fieldgeom/__init__.py
+- [[_said()]] - code - python/fieldgeom/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,20 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 6 edges to [[_COMMUNITY_Community 143]]
+- 3 edges to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[edge()]] - degree 6, connects to 5 communities
-- [[measure()]] - degree 11, connects to 4 communities
-- [[Query]] - degree 8, connects to 4 communities
-- [[run()_3]] - degree 9, connects to 3 communities
-- [[nearest()_1]] - degree 8, connects to 3 communities
+- [[_said()]] - degree 9, connects to 2 communities
+- [[dot-simulate()_2]] - degree 7, connects to 2 communities
+- [[Scene_2]] - degree 9, connects to 1 community
+- [[Engine_2]] - degree 8, connects to 1 community
+- [[dot-distances()]] - degree 5, connects to 1 community

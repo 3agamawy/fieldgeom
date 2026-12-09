@@ -20,7 +20,7 @@ Where its members come from:
 - [[ends_3]] - code - bench/freeform_trial.h
 - [[err_4]] - code - bench/freeform_trial.h
 - [[loss]] - code - bench/freeform_trial.h
-- [[root_6]] - code - bench/freeform_trial.h
+- [[root_7]] - code - bench/freeform_trial.h
 - [[uv_3]] - code - bench/freeform_trial.h
 - [[vary]] - code - bench/freeform_trial.h
 

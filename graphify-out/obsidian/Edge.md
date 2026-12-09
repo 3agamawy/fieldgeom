@@ -39,12 +39,12 @@ struct alignas(16) Edge {
 <!-- context:end -->
 
 ## Connections
-- [[at_11]] - `defines` [EXTRACTED]
+- [[at_13]] - `defines` [EXTRACTED]
 - [[axis_1]] - `defines` [EXTRACTED]
 - [[cos]] - `defines` [EXTRACTED]
 - [[edge_at()]] - `references` [EXTRACTED]
 - [[edge_off()]] - `references` [EXTRACTED]
-- [[face_6]] - `defines` [EXTRACTED]
+- [[face_7]] - `defines` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[from_afar()]] - `references` [EXTRACTED]
 - [[from_edge()]] - `references` [EXTRACTED]

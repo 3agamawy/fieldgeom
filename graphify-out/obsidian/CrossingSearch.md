@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 340"
 location: "L1332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_340
 ---
 
 # CrossingSearch
@@ -109,13 +109,13 @@ class CrossingSearch {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSet_5]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
-- [[box_]] - `defines` [EXTRACTED]
+- [[box__1]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[faces__2]] - `defines` [EXTRACTED]
-- [[leaves_]] - `defines` [EXTRACTED]
+- [[faces__3]] - `defines` [EXTRACTED]
+- [[leaves__1]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[size__4]] - `defines` [EXTRACTED]
+- [[size_t_41]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_340

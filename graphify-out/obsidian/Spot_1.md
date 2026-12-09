@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 4"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_4
 ---
 
 # Spot
@@ -28,4 +28,4 @@ interface Spot { sample: Sample; what: string; from?: Vec; certain: boolean; wit
 - [[Vec]] - `references` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_4

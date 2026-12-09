@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 225 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 230 lines
 
 Recent commits:
 
+- 2026-12-09 · `85b5dd79b` · Docs: the viewer fixes' report, task list, runbook and P4 spec
 - 2026-12-08 · `bfaa854ab` · docs: P4 web viewer, what it must do and its pass marks
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
 - 2026-12-07 · `fa6715c34` · Race again with designs answered by their formulas
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
-- 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
-- and 32 earlier
+- and 33 earlier
 
 ### Full text
 
@@ -228,6 +228,11 @@ None of these blocks P1 or P2.
 - [x] P3. GPU evaluation: bricks, whole scenes, designs by their formula, simulations
   (`reports/STEP5.md`, `reports/SIMULATE.md`). Open: several GPUs, and memory for the largest parts
 - [~] P4. The web viewer (`specs/P4.md`), started 2026-12-08
+  - [x] The eleven fixes from your test of the viewer (`plans/VIEWER_FIXES.md`), run unattended on
+    the night of 2026-12-08 to 2026-12-09: committed on this computer, nothing pushed. Results and
+    what was not verified: `reports/VIEWER_FIXES.md`
+  - [ ] Your questions from that night (top of `reports/VIEWER_FIXES.md`): your two parts, the bar
+    without the card, the test assembly's points outside the bricks, F6
 - [ ] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
   that measures the gain, then the search itself, then solids that run through themselves. Guess: $20
   to $45 together

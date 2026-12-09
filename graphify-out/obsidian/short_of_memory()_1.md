@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 74"
 location: "L933"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_74
 ---
 
 # short_of_memory()
@@ -25,6 +25,6 @@ bool short_of_memory(const std::string& why) {
 
 ## Connections
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_98]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_74

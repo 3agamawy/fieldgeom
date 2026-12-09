@@ -29,10 +29,10 @@ std::string number(double v, double per = 1e9) {
 
 ## Connections
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
-- [[along()_1]] - `calls` [EXTRACTED]
+- [[along()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[place_text()]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
-- [[string_55]] - `references` [EXTRACTED]
+- [[string_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

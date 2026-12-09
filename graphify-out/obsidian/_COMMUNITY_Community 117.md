@@ -18,7 +18,7 @@ Where its members come from:
 - [[Curve_3]] - code
 - [[E10 brep.gap says between which two entities the widest gap of a solid is]] - rationale - docs/DECISIONS.md
 - [[Face_3]] - code
-- [[Model_7]] - code
+- [[Model_3]] - code
 - [[Scratch_2]] - code - src/brep/check.cpp
 - [[Surface_3]] - code
 - [[any_same_way()]] - code - src/brep/check.cpp
@@ -35,15 +35,15 @@ Where its members come from:
 - [[planar_area()]] - code - src/brep/check.cpp
 - [[point_at()]] - code - src/brep/check.cpp
 - [[ref()]] - code - src/brep/check.cpp
-- [[string_6]] - code
+- [[string_4]] - code
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
 - [[turn_loops()]] - code - src/brep/check.cpp
-- [[uint32_t_8]] - code
+- [[uint32_t_7]] - code
 - [[uint8_t_1]] - code
 - [[uses_1]] - code - src/brep/check.cpp
 - [[valid()]] - code - src/brep/check.cpp
-- [[vector_11]] - code
+- [[vector_9]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -57,7 +57,7 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 32]]
 - 4 edges to [[_COMMUNITY_Community 173]]
-- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 300]]
@@ -67,10 +67,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 

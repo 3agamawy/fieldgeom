@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 67"
+community: "Community 3"
 location: "L17"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_67
+  - community/Community_3
 ---
 
 # ADF / brick cache (sparse adaptive structure, derived)
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:17](vscode://file/C:/Users/3agamawy/fiel
 - [[Spatial cache behind an interface (uniform octree or hash grid first)]] - `conceptually_related_to` [INFERRED]
 - [[fieldgeom column STEP read-only and STL, faces become field leaves, an analytic field graph, batch f(p) with distance, face id and bound, Booleans are min and max, a GPU brick cache with a ce_f3cefd06]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_67
+#graphify/concept #graphify/INFERRED #community/Community_3

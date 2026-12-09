@@ -50,10 +50,10 @@ class Service {
 - [[dot-stop()]] - `method` [EXTRACTED]
 - [[dot-url()]] - `method` [EXTRACTED]
 - [[dot-wait()_1]] - `method` [EXTRACTED]
-- [[Impl_2]] - `references` [EXTRACTED]
+- [[Impl_1]] - `references` [EXTRACTED]
 - [[ServiceTest]] - `references` [EXTRACTED]
 - [[impl_]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_10]] - `references` [EXTRACTED]
+- [[unique_ptr_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

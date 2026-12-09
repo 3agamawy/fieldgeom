@@ -36,6 +36,6 @@ Vec3 left_of(const PFace& f, bool along, const Vec3& x, const Vec3& grows) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
 - [[normal_at()]] - `calls` [INFERRED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

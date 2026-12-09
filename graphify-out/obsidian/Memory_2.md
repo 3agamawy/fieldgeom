@@ -53,6 +53,6 @@ struct Memory {
 - [[all_2]] - `defines` [EXTRACTED]
 - [[bad]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[vector_78]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_308

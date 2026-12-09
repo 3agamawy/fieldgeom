@@ -20,10 +20,10 @@ Where its members come from:
 - [[dot-way()]] - code - apps/service/face.cpp
 - [[Curve_15]] - code
 - [[Edge_16]] - code
-- [[Face_22]] - code
+- [[Face_24]] - code
 - [[Model_20]] - code
-- [[Scene_22]] - code
-- [[Surface_17]] - code
+- [[Scene_20]] - code
+- [[Surface_16]] - code
 - [[ToModel]] - code - apps/service/face.cpp
 - [[a_5]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
@@ -49,17 +49,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 199]]
-- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[face.cpp]] - degree 20, connects to 5 communities
+- [[face.cpp]] - degree 20, connects to 4 communities
 - [[face_json()]] - degree 8, connects to 3 communities
 - [[put()_2]] - degree 5, connects to 2 communities
 - [[ToModel]] - degree 14, connects to 1 community

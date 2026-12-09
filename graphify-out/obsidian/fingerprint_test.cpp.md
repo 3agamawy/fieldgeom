@@ -627,15 +627,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_4]] - `imports` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()_1]] - `contains` [EXTRACTED]
-- [[any_place()_2]] - `contains` [EXTRACTED]
+- [[any()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[code_of()_1]] - `contains` [EXTRACTED]
+- [[code_of()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]

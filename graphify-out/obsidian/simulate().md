@@ -95,11 +95,11 @@ bool simulate(const std::shared_ptr<const FaceSet>& set, fg::brep::BrickOptions 
 - [[FaceSet_6]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[make_runs()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
-- [[since()_4]] - `calls` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[since()_3]] - `calls` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[timed()]] - `calls` [EXTRACTED]
+- [[timed()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

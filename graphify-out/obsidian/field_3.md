@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 121"
-location: "L52"
+community: "Community 51"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_51
 ---
 
 # field
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:52)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:90)
 
 ```cpp
-  double check = 0.0;      // probing them
-  double write = 0.0;      // writing them out and cutting them where faces meet
-  double field = 0.0;      // of all the above, waiting for the field
+  Interval field;  // contains the value of the min/max expression at the point
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceTimes]] - `defines` [EXTRACTED]
+- [[Detail]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_51

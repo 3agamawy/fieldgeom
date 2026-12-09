@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 44"
-location: "L123"
+community: "Community 278"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_278
 ---
 
 # slope
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:123](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:123)
+in [[curves.h]] · [src/boundary/curves.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:74)
 
 ```cpp
-  double slope = -2.0;
+  double slope = 0.0;  // how steeply the curve passes through, 0 to 1
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Corner]] - `defines` [EXTRACTED]
+- [[Split]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_278

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 129"
-location: "L93"
+community: "Community 12"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_12
 ---
 
 # face
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:93)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:60)
 
 ```cpp
-  Array<u32> block;        // where the entries of its eight children are, in eights
-  Array<u32> face0, use0;  // where its lists start, with one more at the end
-  Array<u32> face;         // index, with kInBit
+  std::uint32_t v0 = kNoIndex;                   // the vertex where the stretch starts
+  std::uint32_t v1 = kNoIndex;                   // and where it ends
+  std::uint32_t face[2] = {kNoIndex, kNoIndex};  // the faces that use it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Level]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 337"
+community: "Community 310"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_337
+  - community/Community_310
 ---
 
 # .in_parts()
@@ -83,9 +83,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
-- [[size_t_43]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[string_68]] - `references` [EXTRACTED]
 - [[table_bytes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_337
+#graphify/code #graphify/EXTRACTED #community/Community_310

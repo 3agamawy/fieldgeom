@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Node_11]] - code
+- [[Node_12]] - code
 - [[Piece_8]] - code
 - [[Side_15]] - code
 - [[View_2]] - code - bench/freeform_trial.cu
@@ -27,10 +27,10 @@ Where its members come from:
 - [[inside()_3]] - code - bench/freeform_trial.cu
 - [[look()]] - code - bench/freeform_trial.cu
 - [[nodes_5]] - code - bench/freeform_trial.cu
-- [[pieces_4]] - code - bench/freeform_trial.cu
+- [[pieces_5]] - code - bench/freeform_trial.cu
 - [[side_nodes_1]] - code - bench/freeform_trial.cu
 - [[sides_3]] - code - bench/freeform_trial.cu
-- [[uint32_t_58]] - code
+- [[uint32_t_56]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 282]]
 - 1 edge to [[_COMMUNITY_Community 335]]
 - 1 edge to [[_COMMUNITY_Community 140]]

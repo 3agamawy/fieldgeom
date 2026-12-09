@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 348
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,6 +18,7 @@ Where its members come from:
 - [[The eleven fixes from the test of the web viewer]] - document - docs/reports/VIEWER_FIXES.md
 - [[The table after each item]] - document - docs/reports/VIEWER_FIXES.md
 - [[Where a drawing's time goes (item 8)]] - document - docs/reports/VIEWER_FIXES.md
+- [[Why `testsdatadeterminismfield.txt` changed (items 1 and 5)]] - document - docs/reports/VIEWER_FIXES.md
 - [[reportsVIEWER_FIXES]] - document - docs/reports/VIEWER_FIXES.md
 
 ## Live Query (requires Dataview plugin)

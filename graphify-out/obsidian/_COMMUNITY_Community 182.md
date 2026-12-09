@@ -22,8 +22,8 @@ Where its members come from:
 - [[mid]] - code - include/fieldgeom/brep/brick_fine.h
 - [[names_1]] - code - include/fieldgeom/brep/brick_fine.h
 - [[p_2]] - code - include/fieldgeom/brep/brick_fine.h
-- [[parts_3]] - code - include/fieldgeom/brep/brick_fine.h
-- [[uint32_t_31]] - code
+- [[parts_2]] - code - include/fieldgeom/brep/brick_fine.h
+- [[uint32_t_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,4 +40,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Fine]] - degree 10, connects to 3 communities
 - [[FineVote]] - degree 6, connects to 2 communities
-- [[uint32_t_31]] - degree 2, connects to 1 community
+- [[uint32_t_28]] - degree 2, connects to 1 community

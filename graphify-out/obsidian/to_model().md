@@ -56,7 +56,7 @@ ToModel to_model(const api::Scene& scene, const eval::PatchId& p) {
 
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_22]] - `references` [EXTRACTED]
+- [[Scene_20]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[face_json()]] - `calls` [EXTRACTED]

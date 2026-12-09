@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 272"
-location: "L46"
+community: "Community 207"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_207
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:46)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:108)
 
 ```cpp
-  std::size_t pieces = 0;
+  PieceCurve pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_207

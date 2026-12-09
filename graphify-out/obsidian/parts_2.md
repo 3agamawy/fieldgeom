@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 128"
-location: "L117"
+community: "Community 182"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_182
 ---
 
 # parts
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:117)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:23)
 
 ```cpp
-  std::vector<Part> parts;
+  PartsT<double> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportResult]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_182

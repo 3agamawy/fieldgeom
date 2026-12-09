@@ -33,17 +33,17 @@ struct PatchInfo {
 ## Connections
 - [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - `rationale_for` [INFERRED]
 - [[Named]] - `references` [EXTRACTED]
-- [[describe()]] - `references` [EXTRACTED]
-- [[face_15]] - `defines` [EXTRACTED]
+- [[describe()_3]] - `references` [EXTRACTED]
+- [[face_18]] - `defines` [EXTRACTED]
 - [[has_face]] - `defines` [EXTRACTED]
 - [[known_4]] - `defines` [EXTRACTED]
 - [[part_9]] - `defines` [EXTRACTED]
 - [[path_7]] - `defines` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
-- [[root_2]] - `defines` [EXTRACTED]
+- [[root_3]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[solid_6]] - `defines` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

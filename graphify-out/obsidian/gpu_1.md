@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 236"
+community: "Community 230"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_230
 ---
 
 # gpu
@@ -26,4 +26,4 @@ in [[service.h]] · [apps/service/service.h:40](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Config]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_230

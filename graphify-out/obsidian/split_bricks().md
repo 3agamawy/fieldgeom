@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 217"
 location: "L938"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_217
 ---
 
 # split_bricks()
@@ -35,7 +35,7 @@ std::vector<Bricks> split_bricks(const Bricks& whole, int level) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[part_bricks()]] - `calls` [EXTRACTED]
-- [[vector_14]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_217

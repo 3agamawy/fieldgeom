@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 24
 ---
 
 # Community 258
 
-**Members:** 10 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[AShortArcStaysWithinItsBound]] - code
+- [[AnEllipseInPiecesIsTheEllipse]] - code
+- [[Bezier]] - code
+- [[CrossingsOfAPlaneAreTheSignChanges]] - code
+- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - code
+- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - code
+- [[PointsWhereEveryPlaceIsAsNear]] - code
 - [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
+- [[TEST()_12]] - code - tests/bezier_test.cpp
+- [[TheDistanceIntervalContainsTheSlowSearch]] - code
+- [[ThePiecesAreTheCurve]] - code
 - [[axis_4]] - code - include/fieldgeom/brep/bezier.h
 - [[box_12]] - code - include/fieldgeom/brep/bezier.h
 - [[centre_3]] - code - include/fieldgeom/brep/bezier.h
+- [[circle_spline()]] - code - tests/bezier_test.cpp
 - [[from_2]] - code - include/fieldgeom/brep/bezier.h
 - [[off_5]] - code - include/fieldgeom/brep/bezier.h
 - [[on_stand_in()]] - code - tests/bezier_test.cpp
 - [[radius_4]] - code - include/fieldgeom/brep/bezier.h
-- [[to_3]] - code - include/fieldgeom/brep/bezier.h
+- [[size_6]] - code - tests/bezier_test.cpp
+- [[to_4]] - code - include/fieldgeom/brep/bezier.h
+- [[to_segment()]] - code - tests/bezier_test.cpp
+- [[to_stand_in()]] - code - tests/bezier_test.cpp
 - [[turn_6]] - code - include/fieldgeom/brep/bezier.h
 
 ## Live Query (requires Dataview plugin)
@@ -33,12 +47,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 44]]
+- 12 edges to [[_COMMUNITY_Community 236]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 6]]
 - 3 edges to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 349]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 323]]
 
 ## Top bridge nodes
+- [[TEST()_12]] - degree 28, connects to 5 communities
 - [[ShortArc]] - degree 15, connects to 5 communities
+- [[to_stand_in()]] - degree 5, connects to 2 communities
 - [[on_stand_in()]] - degree 4, connects to 2 communities
+- [[to_segment()]] - degree 4, connects to 2 communities

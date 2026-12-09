@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "tests/stl_test.cpp"
 type: "code"
-community: "Community 316"
-location: "L202"
+community: "Community 343"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/Community_343
 ---
 
 # TEST()
@@ -14,20 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202)
+in [[stl_test.cpp]] · [tests/stl_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`OutsideCheck.TheStoredShapeFilesAreThePartsBuiltHere`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:202): The stored shape files are the ones built above. To write them again run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`OutsideCheck.VolumesAgreeWithSolidCraftsWithinFourStandardErrors`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:228)
+- [`Stl.ReadsTextAndBinaryTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
+- [`Stl.RefusesWhatItIsNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:70)
+- [`Stl.CuttingTrianglesKeepsTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:91)
 <!-- context:end -->
 
 ## Connections
-- [[OutsideCheck]] - `references` [EXTRACTED]
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - `references` [EXTRACTED]
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - `references` [EXTRACTED]
-- [[file_of()]] - `calls` [EXTRACTED]
-- [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[read_file()_4]] - `calls` [EXTRACTED]
+- [[CuttingTrianglesKeepsTheSurface]] - `references` [EXTRACTED]
+- [[ReadsTextAndBinaryTheSame]] - `references` [EXTRACTED]
+- [[RefusesWhatItIsNot]] - `references` [EXTRACTED]
+- [[Stl]] - `references` [EXTRACTED]
+- [[area()]] - `calls` [EXTRACTED]
+- [[binary()]] - `calls` [EXTRACTED]
+- [[stl_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_316
+#graphify/code #graphify/EXTRACTED #community/Community_343

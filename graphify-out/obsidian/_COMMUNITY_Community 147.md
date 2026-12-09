@@ -41,16 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 45 edges to [[_COMMUNITY_Community 163]]
+- 47 edges to [[_COMMUNITY_Community 163]]
 - 22 edges to [[_COMMUNITY_Community 159]]
 - 16 edges to [[_COMMUNITY_Community 214]]
-- 7 edges to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 295]]
+- 6 edges to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 253]]
 
 ## Top bridge nodes
-- [[V]] - degree 29, connects to 6 communities
-- [[abs_of()]] - degree 15, connects to 4 communities
+- [[V]] - degree 29, connects to 5 communities
 - [[length()_1]] - degree 20, connects to 3 communities
+- [[abs_of()]] - degree 15, connects to 3 communities
 - [[distance()]] - degree 15, connects to 3 communities
-- [[max_of()]] - degree 15, connects to 3 communities
+- [[beside()]] - degree 11, connects to 3 communities

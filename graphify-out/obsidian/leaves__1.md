@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 334"
-location: "L408"
+community: "Community 340"
+location: "L1447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_334
+  - community/Community_340
 ---
 
 # leaves_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:408)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1447](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1447)
 
 ```cpp
-  std::map<std::uint64_t, std::vector<std::uint32_t>> leaves_;  // node -> its leaves
+  std::size_t leaves_ = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `defines` [EXTRACTED]
+- [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_334
+#graphify/code #graphify/EXTRACTED #community/Community_340

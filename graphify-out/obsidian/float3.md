@@ -21,6 +21,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[cross()_2]] - `references` [EXTRACTED]
 - [[dot()_1]] - `references` [EXTRACTED]
 - [[evaluate()_1]] - `references` [EXTRACTED]
-- [[operator-()_1]] - `references` [EXTRACTED]
+- [[operator-()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_240

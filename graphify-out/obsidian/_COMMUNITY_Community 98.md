@@ -55,14 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 107]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[Viewport]] - degree 32, connects to 3 communities
-- [[Vec]] - degree 11, connects to 3 communities
-- [[Unpacked_1]] - degree 7, connects to 3 communities
+- [[Viewport]] - degree 32, connects to 2 communities
+- [[Vec]] - degree 11, connects to 2 communities
+- [[Unpacked_1]] - degree 7, connects to 2 communities
 - [[dot-setOutline()]] - degree 7, connects to 2 communities
 - [[dot-paint()]] - degree 8, connects to 1 community

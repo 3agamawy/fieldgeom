@@ -20,8 +20,8 @@ Where its members come from:
 - [[FormulaCard]] - code - src/api/gpu_evaluator.h
 - [[GpuKeeper]] - code - src/api/gpu_evaluator.h
 - [[Kept_1]] - code - src/api/gpu_evaluator.h
-- [[Scene_6]] - code
-- [[array_6]] - code
+- [[Scene_5]] - code
+- [[array_5]] - code
 - [[bricks_]] - code - src/api/gpu_evaluator.h
 - [[card_]] - code - src/api/gpu_evaluator.h
 - [[engine_5]] - code - src/api/gpu_evaluator.h
@@ -34,14 +34,14 @@ Where its members come from:
 - [[mutex__1]] - code - src/api/gpu_evaluator.h
 - [[mutex__2]] - code - src/api/gpu_evaluator.h
 - [[next_1]] - code - src/api/gpu_evaluator.h
-- [[program__1]] - code - src/api/gpu_evaluator.h
+- [[program_]] - code - src/api/gpu_evaluator.h
 - [[scene_]] - code - src/api/gpu_evaluator.h
-- [[shared_ptr_8]] - code
-- [[string_16]] - code
-- [[threads__1]] - code - src/api/gpu_evaluator.h
+- [[shared_ptr_5]] - code
+- [[string_14]] - code
+- [[threads_]] - code - src/api/gpu_evaluator.h
 - [[tried]] - code - src/api/gpu_evaluator.h
 - [[tried_]] - code - src/api/gpu_evaluator.h
-- [[uint64_t_8]] - code
+- [[uint64_t_7]] - code
 - [[why_1]] - code - src/api/gpu_evaluator.h
 - [[why_]] - code - src/api/gpu_evaluator.h
 
@@ -53,14 +53,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 337]]
-- 4 edges to [[_COMMUNITY_Community 148]]
 - 3 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 327]]
+- 2 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Community 292]]
 
 ## Top bridge nodes
-- [[DesignBricks]] - degree 19, connects to 3 communities
+- [[DesignBricks]] - degree 19, connects to 5 communities
+- [[FormulaCard]] - degree 12, connects to 4 communities
 - [[GpuKeeper]] - degree 16, connects to 3 communities
-- [[FormulaCard]] - degree 12, connects to 3 communities
 - [[Kept_1]] - degree 7, connects to 1 community

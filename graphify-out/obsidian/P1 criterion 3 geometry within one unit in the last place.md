@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 169"
+community: "Community 92"
 location: "L163"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_92
 ---
 
 # P1 criterion 3: geometry within one unit in the last place
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:163](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_169
+#graphify/concept #graphify/EXTRACTED #community/Community_92

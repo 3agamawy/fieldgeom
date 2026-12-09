@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 44"
+community: "Community 38"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_38
 ---
 
 # Box3
@@ -90,8 +90,8 @@ struct Box3 {
 - [[bounds()]] - `references` [EXTRACTED]
 - [[box_distance()]] - `references` [EXTRACTED]
 - [[box_lower()]] - `references` [EXTRACTED]
-- [[box_of()]] - `references` [EXTRACTED]
 - [[box_of()_1]] - `references` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
 - [[box_of()_2]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[expect_honest()]] - `references` [EXTRACTED]
@@ -115,7 +115,7 @@ struct Box3 {
 - [[near_points()]] - `references` [EXTRACTED]
 - [[overlap()]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
-- [[placed()_1]] - `references` [EXTRACTED]
+- [[placed()]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
 - [[points_around()_1]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
@@ -123,4 +123,4 @@ struct Box3 {
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_38

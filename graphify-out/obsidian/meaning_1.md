@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 295"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_295
 ---
 
 # meaning
@@ -25,4 +25,4 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:126](vscode://file/C:/Use
 ## Connections
 - [[RoleRule]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_295

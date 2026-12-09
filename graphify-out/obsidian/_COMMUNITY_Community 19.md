@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 50
 ---
 
 # Community 19
 
-**Members:** 52 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -58,14 +58,12 @@ Where its members come from:
 - [[levels_]] - code - include/fieldgeom/core/json.h
 - [[one_line]] - code - include/fieldgeom/core/json.h
 - [[out__1]] - code - include/fieldgeom/core/json.h
-- [[put()]] - code - apps/service/service.cpp
-- [[size_t_16]] - code
-- [[string_35]] - code
-- [[string_36]] - code
-- [[string_view_12]] - code
+- [[size_t_14]] - code
+- [[string_32]] - code
+- [[string_33]] - code
+- [[string_view_11]] - code
 - [[utf8_length()]] - code - src/core/json.cpp
-- [[vector_42]] - code
-- [[view_json()]] - code - apps/service/service.cpp
+- [[vector_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,25 +75,22 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 50]]
 - 9 edges to [[_COMMUNITY_Community 171]]
-- 9 edges to [[_COMMUNITY_Community 122]]
+- 7 edges to [[_COMMUNITY_Community 122]]
 - 5 edges to [[_COMMUNITY_Community 290]]
-- 5 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 130]]
 - 3 edges to [[_COMMUNITY_Community 199]]
 - 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 85]]
 - 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[JsonWriter]] - degree 87, connects to 13 communities
-- [[json.cpp]] - degree 24, connects to 3 communities
-- [[view_json()]] - degree 7, connects to 3 communities
-- [[put()]] - degree 5, connects to 3 communities
+- [[json.cpp]] - degree 24, connects to 4 communities
 - [[json_string()]] - degree 5, connects to 1 community

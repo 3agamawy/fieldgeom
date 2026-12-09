@@ -32,6 +32,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1156](vscode://file/C:
 - [[dot-surface()_3]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

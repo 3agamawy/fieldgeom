@@ -17,10 +17,10 @@ Where its members come from:
 - [[Part_1]] - code - bench/freeform_trial.h
 - [[centre_4]] - code - bench/freeform_trial.h
 - [[nodes_4]] - code - bench/freeform_trial.h
-- [[pieces_3]] - code - bench/freeform_trial.h
+- [[pieces_4]] - code - bench/freeform_trial.h
 - [[side_nodes]] - code - bench/freeform_trial.h
 - [[sides_2]] - code - bench/freeform_trial.h
-- [[vector_70]] - code
+- [[vector_73]] - code
 
 ## Live Query (requires Dataview plugin)
 

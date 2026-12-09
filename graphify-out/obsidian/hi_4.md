@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 163"
-location: "L633"
+community: "Community 153"
+location: "L671"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_153
 ---
 
 # hi
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:633](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:633)
+in [[patch.cpp]] · [src/brep/patch.cpp:671](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:671)
 
 ```cpp
-  float lo, hi;
+    double hi;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plain]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_153

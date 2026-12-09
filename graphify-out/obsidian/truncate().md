@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
+community: "Community 193"
 location: "L1539"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_176
+  - community/Community_193
 ---
 
 # truncate()
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1539](vscode://file/C
 ## Connections
 - [[write_parts()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_176
+#graphify/code #graphify/INFERRED #community/Community_193

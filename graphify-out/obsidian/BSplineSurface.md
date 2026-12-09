@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 354"
+community: "Community 326"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_326
 ---
 
 # BSplineSurface
@@ -37,17 +37,17 @@ struct BSplineSurface {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[alone()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[by_definition()_1]] - `references` [EXTRACTED]
+- [[by_definition()]] - `references` [EXTRACTED]
 - [[degree_u]] - `defines` [EXTRACTED]
 - [[degree_v]] - `defines` [EXTRACTED]
 - [[from_spline()]] - `references` [EXTRACTED]
 - [[knots_u]] - `defines` [EXTRACTED]
 - [[knots_v]] - `defines` [EXTRACTED]
-- [[points_14]] - `defines` [EXTRACTED]
+- [[points_12]] - `defines` [EXTRACTED]
 - [[rows]] - `defines` [EXTRACTED]
 - [[sheet()]] - `references` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
-- [[weights_2]] - `defines` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
+- [[weights_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_326

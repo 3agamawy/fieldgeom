@@ -31,6 +31,6 @@ inline float reach_of(std::span<const Ball> body) {
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[span_21]] - `references` [EXTRACTED]
+- [[span_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

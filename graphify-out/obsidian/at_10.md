@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 158"
-location: "L94"
+community: "Community 155"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_155
 ---
 
 # at
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:94)
+in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:119)
 
 ```cpp
-  double t = 0.0;  // how far along the ray
-  Vec3 at;
+    double at[2] = {0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchCrossing]] - `defines` [EXTRACTED]
+- [[Sample_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_155

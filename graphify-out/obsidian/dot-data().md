@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 124"
+community: "Community 217"
 location: "L642"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_217
 ---
 
 # .data()
@@ -25,4 +25,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:642](vscode://file/C:/User
 - [[Array_1]] - `method` [EXTRACTED]
 - [[Bricksview()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_217

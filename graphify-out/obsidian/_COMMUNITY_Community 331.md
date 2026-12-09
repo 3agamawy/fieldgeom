@@ -21,13 +21,13 @@ Where its members come from:
 - [[int8_t]] - code
 - [[lo_20]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
+- [[major]] - code - include/fieldgeom/api/engine.h
+- [[minor]] - code - include/fieldgeom/api/engine.h
 - [[open_5]] - code - bench/freeform_trial.h
-- [[patch_8]] - code - include/fieldgeom/api/engine.h
+- [[patch_9]] - code - include/fieldgeom/api/engine.h
 - [[side_17]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_4]] - code
+- [[uint8_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 

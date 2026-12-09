@@ -38,12 +38,12 @@ Where its members come from:
 - [[products]] - code - src/step/reader_impl.h
 - [[rep]] - code - src/step/reader_impl.h
 - [[reps]] - code - src/step/reader_impl.h
-- [[solids_10]] - code - src/step/reader_impl.h
+- [[solids_11]] - code - src/step/reader_impl.h
 - [[uint32_t_70]] - code
 - [[usage_1]] - code - src/step/reader_impl.h
 - [[usage_only]] - code - src/step/reader_impl.h
 - [[valid_1]] - code - src/step/reader_impl.h
-- [[vector_97]] - code
+- [[vector_101]] - code
 
 ## Live Query (requires Dataview plugin)
 

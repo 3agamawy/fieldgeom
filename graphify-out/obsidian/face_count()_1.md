@@ -37,9 +37,9 @@ std::uint32_t face_count(const compile::Program& program, const compile::Leaf& l
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[face_count()_1]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `calls` [EXTRACTED]
+- [[is_primitive()_1]] - `calls` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
 - [[shape_of()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

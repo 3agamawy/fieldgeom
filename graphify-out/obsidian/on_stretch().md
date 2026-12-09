@@ -47,7 +47,7 @@ Tri on_stretch(const Stretch& st, const Interval& c, const Interval& s) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]

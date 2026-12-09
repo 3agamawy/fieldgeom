@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 255"
+community: "Community 163"
 location: "L657"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_163
 ---
 
 # std::uint32_t first_bit()
@@ -35,4 +35,4 @@ FG_HOT std::uint32_t first_bit(std::uint64_t bits) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[uint64_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_163

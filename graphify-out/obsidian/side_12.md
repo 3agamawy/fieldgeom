@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 20"
-location: "L141"
+community: "Community 197"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_197
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:141)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:74)
 
 ```cpp
-  std::uint32_t side = 0;
+    std::uint64_t side = 0;  // the nearest things do not agree on the side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Half]] - `defines` [EXTRACTED]
+- [[LeftBy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_197

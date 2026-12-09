@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 143"
+community: "Community 222"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_222
 ---
 
 # Scene
@@ -51,8 +51,8 @@ class Scene:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__del__()_2]] - `method` [EXTRACTED]
-- [[dot-__init__()_3]] - `method` [EXTRACTED]
+- [[dot-__del__()_1]] - `method` [EXTRACTED]
+- [[dot-__init__()_7]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `references` [EXTRACTED]
 - [[dot-load()_4]] - `references` [EXTRACTED]
@@ -61,4 +61,4 @@ class Scene:
 - [[A part, a fixture or anything else that was loaded.]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_222

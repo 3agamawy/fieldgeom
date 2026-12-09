@@ -1,11 +1,11 @@
 ---
 type: community
-members: 49
+members: 48
 ---
 
 # Community 132
 
-**Members:** 49 nodes
+**Members:** 48 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,6 @@ Where its members come from:
 
 ## Members
 - [[dot-card()]] - code - src/gpu/brick_engine.cu
-- [[dot-device()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-~Engine()]] - code - src/gpu/brick_engine.cu
 - [[Edge_5]] - code
 - [[Engine]] - code - src/gpu/brick_engine.cu
@@ -37,7 +36,7 @@ Where its members come from:
 - [[freeform_]] - code - src/gpu/brick_engine.cu
 - [[kBatch]] - code - src/gpu/brick_engine.cu
 - [[kOpenRoom]] - code - src/gpu/brick_engine.cu
-- [[kept_]] - code - src/gpu/brick_engine.cu
+- [[kept__1]] - code - src/gpu/brick_engine.cu
 - [[kept_poses_]] - code - src/gpu/brick_engine.cu
 - [[map_]] - code - src/gpu/brick_engine.cu
 - [[most_steps_]] - code - src/gpu/brick_engine.cu
@@ -53,7 +52,7 @@ Where its members come from:
 - [[poses_]] - code - src/gpu/brick_engine.cu
 - [[poses_at_once_]] - code - src/gpu/brick_engine.cu
 - [[rims_]] - code - src/gpu/brick_engine.cu
-- [[run_]] - code - src/gpu/brick_engine.cu
+- [[run__1]] - code - src/gpu/brick_engine.cu
 - [[said_]] - code - src/gpu/brick_engine.cu
 - [[said_design_]] - code - src/gpu/brick_engine.cu
 - [[saved_]] - code - src/gpu/brick_engine.cu
@@ -73,20 +72,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 23 edges to [[_COMMUNITY_Community 131]]
-- 8 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 193]]
+- 9 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 260]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 269]]
 
 ## Top bridge nodes
-- [[Engine]] - degree 95, connects to 13 communities
-- [[dot-device()_1]] - degree 2, connects to 1 community
+- [[Engine]] - degree 95, connects to 12 communities
 - [[dot-~Engine()]] - degree 2, connects to 1 community

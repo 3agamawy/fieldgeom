@@ -116,6 +116,6 @@ void crossings(const Curve& k, double lo, double hi, const Carrier& c, std::vect
 - [[normal()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[value()]] - `calls` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

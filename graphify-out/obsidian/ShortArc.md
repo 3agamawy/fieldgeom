@@ -46,7 +46,7 @@ struct ShortArc {
 - [[on_stand_in()]] - `references` [EXTRACTED]
 - [[radius_4]] - `defines` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
-- [[to_3]] - `defines` [EXTRACTED]
+- [[to_4]] - `defines` [EXTRACTED]
 - [[to_stand_in()]] - `references` [EXTRACTED]
 - [[turn_6]] - `defines` [EXTRACTED]
 

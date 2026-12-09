@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 57
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -25,12 +25,14 @@ Where its members come from:
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
 - [[SetFeature]] - code - include/fieldgeom/graph/history.h
 - [[SetNode]] - code - include/fieldgeom/graph/history.h
+- [[SetParam]] - code - include/fieldgeom/graph/history.h
 - [[SetRoot]] - code - include/fieldgeom/graph/history.h
 - [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
 - [[TypeOf]] - code - src/graph/history.cpp
 - [[datum_1]] - code - include/fieldgeom/graph/history.h
 - [[feature_4]] - code - include/fieldgeom/graph/history.h
 - [[feature_5]] - code - include/fieldgeom/graph/history.h
+- [[id_16]] - code - include/fieldgeom/graph/history.h
 - [[id_17]] - code - include/fieldgeom/graph/history.h
 - [[id_18]] - code - include/fieldgeom/graph/history.h
 - [[node_18]] - code - include/fieldgeom/graph/history.h
@@ -38,8 +40,9 @@ Where its members come from:
 - [[node_21]] - code - include/fieldgeom/graph/history.h
 - [[node_22]] - code - include/fieldgeom/graph/history.h
 - [[root_8]] - code - include/fieldgeom/graph/history.h
-- [[string_95]] - code
+- [[string_93]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
+- [[value_11]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,16 +52,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 87]]
+- 11 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 219]]
 - 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 219]]
 - 3 edges to [[_COMMUNITY_Community 250]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[dot-operator()()]] - degree 13, connects to 2 communities
-- [[dot-operator()()_2]] - degree 13, connects to 2 communities
+- [[SetParam]] - degree 6, connects to 2 communities
 - [[SetSuppressed]] - degree 6, connects to 2 communities
 - [[AddDatum]] - degree 5, connects to 2 communities
 - [[DeclareFeature]] - degree 5, connects to 2 communities
+- [[SetFeature]] - degree 5, connects to 2 communities

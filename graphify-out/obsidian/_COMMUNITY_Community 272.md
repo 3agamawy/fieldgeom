@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 16
 ---
 
 # Community 272
 
-**Members:** 10 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-build()_3]] - code - src/graph/fingerprint.cpp
-- [[Builder_3]] - code - src/graph/fingerprint.cpp
-- [[Node_10]] - code
-- [[frame_of()_2]] - code - src/graph/fingerprint.cpp
-- [[inside()_2]] - code - src/graph/fingerprint.cpp
-- [[pieces_2]] - code - src/graph/fingerprint.cpp
-- [[size_t_34]] - code
-- [[solids_6]] - code - src/graph/fingerprint.cpp
-- [[too_many]] - code - src/graph/fingerprint.cpp
-- [[turned()_1]] - code - src/graph/fingerprint.cpp
+- [[Curve_1]] - code - include/fieldgeom/brep/model.h
+- [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[array_8]] - code
+- [[box_15]] - code - include/fieldgeom/brep/model.h
+- [[boxed_1]] - code - include/fieldgeom/brep/model.h
+- [[curve_13]] - code - include/fieldgeom/brep/model.h
+- [[frame_2]] - code - include/fieldgeom/brep/model.h
+- [[frame_3]] - code - include/fieldgeom/brep/model.h
+- [[kind_18]] - code - include/fieldgeom/brep/model.h
+- [[kind_19]] - code - include/fieldgeom/brep/model.h
+- [[params_2]] - code - include/fieldgeom/brep/model.h
+- [[params_3]] - code - include/fieldgeom/brep/model.h
+- [[source_8]] - code - include/fieldgeom/brep/model.h
+- [[source_9]] - code - include/fieldgeom/brep/model.h
+- [[spline]] - code - include/fieldgeom/brep/model.h
+- [[spline_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[frame_of()_2]] - degree 6, connects to 4 communities
-- [[inside()_2]] - degree 6, connects to 4 communities
-- [[dot-build()_3]] - degree 9, connects to 3 communities
-- [[turned()_1]] - degree 5, connects to 3 communities
-- [[Builder_3]] - degree 7, connects to 2 communities
+- [[Surface]] - degree 16, connects to 5 communities
+- [[Curve_1]] - degree 12, connects to 4 communities

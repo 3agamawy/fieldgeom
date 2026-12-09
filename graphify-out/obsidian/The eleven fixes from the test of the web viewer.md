@@ -18,7 +18,22 @@ tags:
 > **The eleven fixes from the test of the web viewer**
 >
 > Plan: `docs/plans/VIEWER_FIXES.md`. Run unattended on the night of 2026-12-08 to 2026-12-09.
-> (Summary to come at the end of the run.)
+>
+> - **Done:** all eleven items, each with its test, committed on this computer; nothing pushed.
+> - **Checkpoints, full suites:** after item 2, 470 of 470 with both compilers. After item 5 (run
+>   before its commit): MSVC 476 of 477, the one failure an `fg view` test that expected the old
+>   processor line, fixed in its own commit and passed alone, the full MSVC run not repeated then;
+>   clang-cl 477 of 477. After item 11: MSVC 488 of 488, clang-cl 488 of 488.
+> - **Not met:** the bar on private part A drawn without the card still stands still up to 7.7 s
+>   inside one step (mark: 5 s). The public parts meet it.
+> - **Not verified:** F6 of `specs/FREEFORM_GPU.md` (needs an old build); item 1's "bit for bit" after
+>   the change to where an apex is decided (section below); `--listen` from a second computer through
+>   the firewall rule; private part B (does not fit under the memory cap, 3 GB tonight).
+> - **Questions:** (1) private part A: the card refuses it ("a solid is not closed, or has a face
+>   without a box") and the processor is slow: look into its model?
+>   (2) More memory for the night runs, so that part B and the loose-corner box (over 3 GB) can be
+>   drawn? (3) The test assembly leaves 7.9% of its points outside its bricks: should the bricks
+>   cover more (item 9 section)? (4) Build the old version once to measure F6?
 >
 > **The table after each item**
 >
@@ -44,39 +59,24 @@ tags:
 > | 10 | What a click says about a face: its entity and kind → its numbers in the model's frame (new request `GET models/:id/face?patch=N`, shown under "The face" in the panel). On the generated test models, against `tools/gen_step_fixtures.py`: cylinder radius 7.5 and diameter 15 mm, axis through (5, -3, 2) along (0, 0, 1), both circles 7.5 mm, the seam 22 mm, 2 plane neighbours; frustum end radii  …
 > | 11 | Sharing on the network: a separate bridge program → `--listen ADDRESS`. Unit tests with 127.0.0.2 standing for the network address: with the key 200 (key, cookie, start link 303); without the key, with another Host (3 kinds) or from another Origin (3 kinds) 403; nothing answers at 127.0.0.1 on that port. Without the option: the link still names 127.0.0.1, Host 127.0.0.2 is refused, nothing  …
 >
-> **Where a drawing's time goes (item 8)**
+> **Why `tests/data/determinism/field.txt` changed (items 1 and 5)**
 >
-> Seconds, final build, one run each, through the service under `tools/gentle.ps1` (8 processors).
-> Each step's time holds the time it waited for the field's answers; "field" is the sum of those
-> waits. "Write" is turning the cells into the result, and pictures on the way.
+> The plan asks for answers to stay bit for bit the same. The determinism file is not a list of
+> answers: it is a digest of the face set's identity, of samples at 1,500 points drawn from the solid's
+> box plus 20%, and of closest points. So it changes when the box or the identity changes, even where
+> every answer at a fixed point is the same.
 >
-> | Part, evaluator | Rounds | Grow | Crossings | Corners | Triangles | Check | Write | Field | Time to the solid |
-> |---|---|---|---|---|---|---|---|---|---|
-> | Exact, card | 6 | 0.062 | 0.640 | 0.303 | 0.125 | 0.437 | 0.105 | 0.146 | 1.968 |
-> | Freeform, card | 5 | 0.073 | 0.625 | 0.357 | 0.173 | 0.396 | 0.269 | 0.251 | 3.135 |
-> | Exact, processor | 6 | 0.758 | 1.503 | 0.615 | 0.244 | 1.963 | 0.231 | 3.646 | 5.518 |
-> | Freeform, processor | 5 | 9.109 | 15.227 | 8.603 | 8.117 | 21.714 | 0.461 | 61.419 | 63.902 |
+> - Item 1 made the faces' boxes tight. The solid's box shrank, so the 1,500 points moved, and the
+>   face set's identity holds the boxes. Answers at fixed points, old code against new, 2,000 points
+>   on each of the six frustum test solids: identical on the three upright ones; on the two tilted
+>   ones and the one up to its apex, the middles, the gradient, the face and the side identical, the
+>   ends of the stated bound moved by at most 3.98e-13 mm (the rounding allowance follows the reach,
+>   which comes from the boxes). The change to where an apex is decided came after this comparison,
+>   and the comparison was not repeated: "bit for bit" is only partly checked for item 1.
+> - Item 5 made the bound local on purpose (decision G50): the identity now holds each face's gap,
+>   and the bounds near tight faces are narrower. What the plan asks to stay the same there is the
 >
-> With the card, no step is large: the field's answers take 7 to 8% of the time. The steps add up to
-> 1.67 s of the exact part's 1.968 s and 1.89 s of the freeform part's 3.135 s; the rest is reading
-> the file, building the bricks and fetching the result. Without the card the field's
-> answers take 96% of the freeform part's time. So the only change to the work itself was to
-> share the processor's points over the threads a few at a time (before, each thread took one
-> stretch and the others waited for the slowest). A picture is sent after a round once 1 s has gone
-> by since the start (then every 3 s), so that a part drawn in under a second is not slowed by it.
->
-> **Item 9: why points go to the processor**
->
-> Before, the service said how many points the card left to the processor, not why. Now each is
-> counted under one reason (`GpuUse::left_by`, `left_by` and `asking` in the service's answer): the
-> bricks' own seven (outside their cube, no list, nothing answers, a face that is not evaluated is
-> near, a box float32 cannot answer is near, a trim cannot be told, no side), and "unknown",
-> "answered with a bound wider than allowed", "exact answers asked for" and "the card failed or its
-> part of space did not go there". Drawings of the public parts, final build, card:
->
-> | Part | Points asked | Left to the processor | Why | Processor's time for them |
->
-> *… 11 more lines in the source.*
+> *… 50 more lines in the source.*
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->
@@ -85,6 +85,7 @@ Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamaw
 - [[Item 9 why points go to the processor]] - `contains` [EXTRACTED]
 - [[The table after each item]] - `contains` [EXTRACTED]
 - [[Where a drawing's time goes (item 8)]] - `contains` [EXTRACTED]
+- [[Why `testsdatadeterminismfield.txt` changed (items 1 and 5)]] - `contains` [EXTRACTED]
 - [[reportsVIEWER_FIXES]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_348

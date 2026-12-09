@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 25
 ---
 
 # Community 263
 
-**Members:** 21 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,10 +21,14 @@ Where its members come from:
 - [[dot-upper()]] - code - src/mesh/surface.cpp
 - [[dot-waited()]] - code - src/mesh/surface.cpp
 - [[dot-within()]] - code - src/mesh/surface.cpp
+- [[Certify]] - code - include/fieldgeom/eval/evaluator.h
+- [[Exact_5]] - code - include/fieldgeom/eval/evaluator.h
 - [[Field]] - code - src/mesh/surface.cpp
 - [[Hash]] - code - src/mesh/surface.cpp
 - [[Memory_3]] - code - src/mesh/surface.cpp
-- [[Sample_18]] - code
+- [[None_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[Sample_16]] - code
+- [[Witness]] - code - include/fieldgeom/eval/evaluator.h
 - [[certified_]] - code - src/mesh/surface.cpp
 - [[function_7]] - code
 - [[index]] - code - src/mesh/surface.cpp
@@ -32,8 +36,8 @@ Where its members come from:
 - [[piece_]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
 - [[samples_4]] - code - src/mesh/surface.cpp
-- [[size_t_33]] - code
-- [[span_19]] - code
+- [[size_t_30]] - code
+- [[span_18]] - code
 - [[unordered_map_2]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -44,18 +48,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 179]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 123]]
+- 6 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 2 edges to [[_COMMUNITY_Community 292]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 249]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
 - [[Field]] - degree 18, connects to 4 communities
-- [[dot-ask()]] - degree 10, connects to 4 communities
+- [[dot-ask()]] - degree 10, connects to 3 communities
 - [[unordered_map_2]] - degree 4, connects to 3 communities
 - [[Memory_3]] - degree 9, connects to 2 communities
-- [[dot-upper()]] - degree 5, connects to 2 communities
+- [[Certify]] - degree 6, connects to 2 communities

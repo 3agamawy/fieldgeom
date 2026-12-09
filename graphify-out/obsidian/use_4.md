@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 249"
-location: "L346"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:346)
+in [[engine.cpp]] · [src/api/engine.cpp:298](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:298)
 
 ```cpp
   GpuUse use;
@@ -22,8 +22,6 @@ in [[engine.cpp]] · [src/api/engine.cpp:346](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[dot-Chosen()]] - `calls` [EXTRACTED]
-- [[dot-report()_1]] - `calls` [EXTRACTED]
-- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
+- [[EvalJobImpl]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

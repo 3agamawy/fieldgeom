@@ -36,10 +36,10 @@ struct PatchCrossing {
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_10]] - `defines` [EXTRACTED]
+- [[at_12]] - `defines` [EXTRACTED]
 - [[in_3]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_9]] - `defines` [EXTRACTED]
+- [[side_10]] - `defines` [EXTRACTED]
 - [[t_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

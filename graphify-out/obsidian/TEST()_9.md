@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 177"
-location: "L303"
+community: "Community 178"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_178
 ---
 
 # TEST()
@@ -14,37 +14,53 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Shell.ASolidThatTouchesItselfAlongAnEdgeIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
-- [`Shell.ASlitInsideAFaceBoundsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:335): The line where the two touch may end inside a face. That face then has it as a loop of its own, there and back, which bounds nothing.
-- [`Shell.ACornerWrittenTwiceIsOneCorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:371): Where a solid touches itself a file may write one corner twice, as two vertices at one place. The loops then go from the one to the other. It is the same solid.
-- [`Shell.AnEdgeWhoseUsesDoNotPairUpIsStillRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:422): Four uses that do not pair up, or three, are no touching surface: something is wrong there.
-- [`Shell.ALoopThatRunsAgainstAllItsNeighboursIsTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:467): A loop on a ring or a ball bounds two pieces of it, and only its direction says which of them is the face. When every face around it says the other direction, they are believed.
-- [`Shell.ALoopOnAPlaneOrACylinderIsNeverTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:506): On a plane, a cylinder or a cone only one side of a loop is a face. A loop there that disagrees with its neighbours says that something else is wrong, and nothing is changed.
-- [`Shell.ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:530): Where the faces on both sides of the disagreement could be the wrong one, nobody can tell.
+- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
+- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
+- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
+- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
+- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
+- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
+- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
+- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
+- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:373): Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not there.
+- [`Fingerprint.APartWithFreeformFacesHasAFullOneThatMovesWithIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:394)
+- [`Fingerprint.EveryControlPointOfAFreeformFaceCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:410): One control point of a freeform surface or of the curve it sweeps, 0.001 mm away.
+- [`Fingerprint.WhereASweptCurveIsWrittenDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:471): Where round its axis the curve of a revolution lies, and where along its way the curve of an extrusion lies, says nothing about the shape.
+- [`Fingerprint.TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:506): Mark 3 for freeform faces. The text gives every place to 0.000001 mm, so the solid it describes lies that close to the engine's: the two answers, each with its stated bound and that much more, must overlap.
+- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:551): A damaged text is refused or gives some other solid. It never does anything worse.
 <!-- context:end -->
 
 ## Connections
-- [[ACornerWrittenTwiceIsOneCorner]] - `references` [EXTRACTED]
-- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - `references` [EXTRACTED]
-- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - `references` [EXTRACTED]
-- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - `references` [EXTRACTED]
-- [[ASlitInsideAFaceBoundsNothing]] - `references` [EXTRACTED]
-- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - `references` [EXTRACTED]
-- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[draw_out()]] - `calls` [EXTRACTED]
-- [[drawn_out()]] - `calls` [EXTRACTED]
-- [[expect_distance()]] - `calls` [EXTRACTED]
+- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
+- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
+- [[APartWithFreeformFacesHasAFullOneThatMovesWithIt]] - `references` [EXTRACTED]
+- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
+- [[EveryControlPointOfAFreeformFaceCounts]] - `references` [EXTRACTED]
+- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
+- [[Fingerprint_3]] - `references` [EXTRACTED]
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
+- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[WhereASweptCurveIsWrittenDoesNotMatter]] - `references` [EXTRACTED]
+- [[any_place()_1]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[in_box()]] - `calls` [EXTRACTED]
-- [[in_disc()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
-- [[shell_test.cpp]] - `contains` [EXTRACTED]
-- [[touching()]] - `calls` [EXTRACTED]
-- [[turn()]] - `calls` [EXTRACTED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[mirrored()]] - `calls` [EXTRACTED]
+- [[model_of()]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [INFERRED]
+- [[read_equation()]] - `calls` [INFERRED]
+- [[stretched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_178

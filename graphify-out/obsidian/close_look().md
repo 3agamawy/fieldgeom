@@ -128,7 +128,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[out_of()]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[scaled_sum()]] - `calls` [INFERRED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 137"
-location: "L42"
+community: "Community 175"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_175
 ---
 
 # set
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[src/api/simulator.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:42)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:55)
 
 ```cpp
-    const brep::FaceSet* set = nullptr;
+  std::shared_ptr<const FaceSet> set;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stands]] - `defines` [EXTRACTED]
+- [[Loaded]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_175

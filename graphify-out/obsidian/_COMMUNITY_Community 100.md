@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 100
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Checker()]] - code - src/feature/check.cpp
 - [[CheckOptions]] - code - include/fieldgeom/feature/check.h
 - [[FaceCheck]] - code - include/fieldgeom/feature/check.h
 - [[bound_only]] - code - include/fieldgeom/feature/check.h
@@ -42,13 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 334]]
+- 6 edges to [[_COMMUNITY_Community 334]]
 - 2 edges to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
 - [[FaceCheck]] - degree 18, connects to 6 communities
 - [[CheckOptions]] - degree 11, connects to 2 communities
+- [[dot-Checker()]] - degree 4, connects to 2 communities

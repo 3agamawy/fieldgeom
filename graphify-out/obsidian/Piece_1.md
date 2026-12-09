@@ -42,8 +42,8 @@ struct Piece {
 - [[err_4]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[loss]] - `defines` [EXTRACTED]
-- [[root_6]] - `defines` [EXTRACTED]
-- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[root_7]] - `defines` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 - [[uv_3]] - `defines` [EXTRACTED]
 - [[vary]] - `defines` [EXTRACTED]
 

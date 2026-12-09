@@ -29,23 +29,23 @@ Where its members come from:
 - [[Formula_1]] - code - tests/shape_fingerprint_test.cpp
 - [[Part_4]] - code - tests/shape_fingerprint_test.cpp
 - [[ShapeFingerprint]] - code
-- [[TEST()_15]] - code - tests/shape_fingerprint_test.cpp
+- [[TEST()_11]] - code - tests/shape_fingerprint_test.cpp
 - [[TheFormulaHasTheSurfaceOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter_1]] - code
 - [[WhatHasNoFormulaSaysSo]] - code
 - [[everything()]] - code - tests/shape_fingerprint_test.cpp
-- [[graph_2]] - code - tests/shape_fingerprint_test.cpp
+- [[graph_3]] - code - tests/shape_fingerprint_test.cpp
 - [[i_]] - code - tests/shape_fingerprint_test.cpp
 - [[p__3]] - code - tests/shape_fingerprint_test.cpp
-- [[pair_6]] - code
+- [[pair_5]] - code
 - [[part_of()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[parts()]] - code - tests/shape_fingerprint_test.cpp
-- [[placed()]] - code - tests/shape_fingerprint_test.cpp
-- [[root_4]] - code - tests/shape_fingerprint_test.cpp
-- [[size_t_29]] - code
-- [[string_59]] - code
+- [[placed()_1]] - code - tests/shape_fingerprint_test.cpp
+- [[root_5]] - code - tests/shape_fingerprint_test.cpp
+- [[size_t_27]] - code
+- [[string_56]] - code
 - [[text__1]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_63]] - code
+- [[vector_65]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,12 +58,12 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Community 40]]
 - 4 edges to [[_COMMUNITY_Community 219]]
 - 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_15]] - degree 14, connects to 3 communities
-- [[placed()]] - degree 5, connects to 3 communities
+- [[TEST()_11]] - degree 14, connects to 3 communities
+- [[placed()_1]] - degree 5, connects to 3 communities
 - [[Formula_1]] - degree 16, connects to 2 communities
 - [[Part_4]] - degree 8, connects to 2 communities
 - [[parts()]] - degree 8, connects to 1 community

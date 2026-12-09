@@ -37,10 +37,10 @@ Where its members come from:
 - [[score_1]] - code - include/fieldgeom/api/simulate.h
 - [[scores_1]] - code - include/fieldgeom/api/simulate.h
 - [[scoring]] - code - include/fieldgeom/api/simulate.h
-- [[size_t_19]] - code
+- [[size_t_16]] - code
 - [[solids_4]] - code - include/fieldgeom/api/simulate.h
-- [[uint32_t_35]] - code
-- [[vector_44]] - code
+- [[uint32_t_32]] - code
+- [[vector_45]] - code
 - [[versions]] - code - include/fieldgeom/api/simulate.h
 - [[what_1]] - code - include/fieldgeom/api/simulate.h
 - [[why_3]] - code - include/fieldgeom/api/simulate.h
@@ -55,13 +55,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 218]]
-- 3 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 152]]
 - 2 edges to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 287]]
-- 1 edge to [[_COMMUNITY_Community 249]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
@@ -69,4 +69,4 @@ SORT file.name ASC
 - [[Motions]] - degree 9, connects to 4 communities
 - [[ToolBalls]] - degree 9, connects to 3 communities
 - [[MotionScore]] - degree 8, connects to 3 communities
-- [[vector_44]] - degree 4, connects to 1 community
+- [[vector_45]] - degree 4, connects to 1 community

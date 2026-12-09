@@ -34,7 +34,7 @@ IVec3 point_at(const Stretch& st, const Interval& t) {
 - [[Interval]] - `references` [EXTRACTED]
 - [[PatchFacebuild()]] - `calls` [INFERRED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [EXTRACTED]
+- [[box_of()_1]] - `calls` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]
 - [[end_of()]] - `calls` [EXTRACTED]

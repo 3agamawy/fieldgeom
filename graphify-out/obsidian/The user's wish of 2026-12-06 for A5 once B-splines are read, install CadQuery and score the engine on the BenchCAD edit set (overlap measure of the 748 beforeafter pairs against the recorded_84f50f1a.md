@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 133"
+community: "Community 9"
 location: "L67"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_9
 ---
 
 # The user's wish of 2026-12-06 for A5: once B-splines are read, install CadQuery and score the engine on the BenchCAD edit set (overlap measure of the 748 before/after pairs against the recorded values); the install still waits for the user's yes
@@ -27,4 +27,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:67](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[A5 an independent check against Open CASCADE, in tests only Recommendation yes]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_9

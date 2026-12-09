@@ -638,9 +638,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_10]] - `contains` [EXTRACTED]
+- [[Clock_9]] - `contains` [EXTRACTED]
 - [[Foot_3]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
 - [[Settings_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -661,12 +661,12 @@ Opening comment:
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_1]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[span_33]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[timed()_1]] - `contains` [EXTRACTED]
+- [[timed()]] - `contains` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87
