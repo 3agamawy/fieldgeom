@@ -33,6 +33,6 @@ tags:
 - [[dot-give_back()_1]] - `calls` [INFERRED]
 - [[dot-take()_4]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

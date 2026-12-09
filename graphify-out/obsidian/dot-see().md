@@ -114,7 +114,7 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at()_2]] - `calls` [EXTRACTED]
 - [[elements.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_40]] - `references` [EXTRACTED]
-- [[unit()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

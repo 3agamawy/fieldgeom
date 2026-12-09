@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 310"
+community: "Community 275"
 location: "L427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_275
 ---
 
 # GpuEvaluator::use()
@@ -26,7 +26,7 @@ GpuUse GpuEvaluator::use() const {
 
 ## Connections
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
+- [[GpuUse_5]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_275

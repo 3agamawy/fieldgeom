@@ -88,9 +88,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:743](vscode://file/C:/Users/3agamawy
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
-- [[crossings()]] - `calls` [INFERRED]
+- [[crossings()_1]] - `calls` [INFERRED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

@@ -17,7 +17,7 @@ Where its members come from:
 - [[Arc_2]] - code - src/mesh/elements.h
 - [[Blob]] - code - src/mesh/elements.h
 - [[BoxPart]] - code - src/mesh/elements.h
-- [[Kind_4]] - code - src/mesh/elements.h
+- [[Kind_5]] - code - src/mesh/elements.h
 - [[Plane_4]] - code - src/mesh/elements.h
 - [[Segment]] - code - src/mesh/elements.h
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[Kind_4]] - degree 6, connects to 1 community
+- [[Kind_5]] - degree 6, connects to 1 community

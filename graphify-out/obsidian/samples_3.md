@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 263"
-location: "L160"
+community: "Community 266"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_263
+  - community/Community_266
 ---
 
 # samples
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:160)
+in [[view.h]] · [apps/fg/view.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:45)
 
 ```cpp
-    std::vector<eval::Sample> samples;
+  double at = 0.0;                    // where it cuts that axis, mm
+  query::SliceRequest request;        // the plane and its points
+  std::vector<eval::Sample> samples;  // one per point, row by row. Empty until evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Memory_3]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_263
+#graphify/code #graphify/EXTRACTED #community/Community_266

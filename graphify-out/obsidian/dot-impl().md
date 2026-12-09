@@ -24,6 +24,6 @@ tags:
 ## Connections
 - [[Impl]] - `references` [EXTRACTED]
 - [[Memory]] - `method` [EXTRACTED]
-- [[build()]] - `calls` [INFERRED]
+- [[build()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

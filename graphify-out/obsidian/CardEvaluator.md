@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 310"
+community: "Community 275"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_275
 ---
 
 # CardEvaluator
@@ -35,4 +35,4 @@ class CardEvaluator : public eval::Evaluator {
 - [[Kept_1]] - `references` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_275

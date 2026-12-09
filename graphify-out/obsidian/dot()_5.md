@@ -28,7 +28,7 @@ def dot(a, b):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[inverse()_1]] - `calls` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[surf_project()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]

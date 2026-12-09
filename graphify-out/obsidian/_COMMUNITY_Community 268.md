@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Settings]] - code - bench/speed_check.cpp
-- [[bricks_3]] - code - bench/speed_check.cpp
-- [[check_2]] - code - bench/speed_check.cpp
-- [[near_7]] - code - bench/speed_check.cpp
-- [[only_build]] - code - bench/speed_check.cpp
-- [[points_11]] - code - bench/speed_check.cpp
-- [[raster]] - code - bench/speed_check.cpp
-- [[reference_1]] - code - bench/speed_check.cpp
-- [[runs_3]] - code - bench/speed_check.cpp
-- [[show_gaps]] - code - bench/speed_check.cpp
-- [[threads_5]] - code - bench/speed_check.cpp
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
+- [[Smoke]] - code
+- [[TEST()_17]] - code - tests/smoke_test.cpp
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
+- [[Version]] - code - include/fieldgeom/version.h
+- [[VersionMatchesBuild]] - code
+- [[major_version]] - code - include/fieldgeom/version.h
+- [[minor_version]] - code - include/fieldgeom/version.h
+- [[patch_version]] - code - include/fieldgeom/version.h
+- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
+- [[version.h]] - code - include/fieldgeom/version.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 234]]
+- 3 edges to [[_COMMUNITY_Community 267]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[Settings]] - degree 14, connects to 3 communities
+- [[smoke_test.cpp]] - degree 6, connects to 3 communities
+- [[version.h]] - degree 6, connects to 3 communities
+- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - degree 4, connects to 2 communities
+- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - degree 3, connects to 2 communities

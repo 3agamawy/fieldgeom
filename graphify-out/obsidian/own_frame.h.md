@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/own_frame.h"
 type: "code"
-community: "Community 38"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_87
 ---
 
 # own_frame.h
@@ -94,9 +94,9 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[own_frame.cpp]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[span_33]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_87

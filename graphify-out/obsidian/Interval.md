@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 44"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_44
 ---
 
 # Interval
@@ -88,7 +88,7 @@ class Interval {
 - [[Sample]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Slot_2]] - `references` [EXTRACTED]
-- [[TEST()_31]] - `references` [EXTRACTED]
+- [[TEST()_32]] - `references` [EXTRACTED]
 - [[above()]] - `references` [EXTRACTED]
 - [[abs()]] - `references` [EXTRACTED]
 - [[add_conic()]] - `references` [EXTRACTED]
@@ -96,7 +96,7 @@ class Interval {
 - [[certainly_less()]] - `references` [EXTRACTED]
 - [[clamp()]] - `references` [EXTRACTED]
 - [[divide()]] - `references` [EXTRACTED]
-- [[dot()_4]] - `references` [EXTRACTED]
+- [[dot()_6]] - `references` [EXTRACTED]
 - [[encloses()]] - `references` [EXTRACTED]
 - [[field_range()]] - `references` [EXTRACTED]
 - [[half_width()_1]] - `references` [EXTRACTED]
@@ -113,7 +113,7 @@ class Interval {
 - [[max()]] - `references` [EXTRACTED]
 - [[min()]] - `references` [EXTRACTED]
 - [[multiply()]] - `references` [EXTRACTED]
-- [[norm()_3]] - `references` [EXTRACTED]
+- [[norm()_4]] - `references` [EXTRACTED]
 - [[offer_cap()]] - `references` [EXTRACTED]
 - [[offset_of()]] - `references` [EXTRACTED]
 - [[on_stretch()]] - `references` [EXTRACTED]
@@ -142,4 +142,4 @@ class Interval {
 - [[width()]] - `references` [EXTRACTED]
 - [[with_sign_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_44

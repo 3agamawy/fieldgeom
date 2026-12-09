@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/RACE.md"
 type: "document"
-community: "Community 9"
+community: "Community 84"
 location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_84
 ---
 
 # Again, with designs answered by their formulas
@@ -45,4 +45,4 @@ Open in VS Code: [docs/reports/RACE.md:26](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[fieldgeom against Open CASCADE and CadQuery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_84

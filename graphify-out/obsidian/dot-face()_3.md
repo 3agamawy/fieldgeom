@@ -114,7 +114,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/User
 - [[flat()]] - `calls` [EXTRACTED]
 - [[grows_at()]] - `calls` [EXTRACTED]
 - [[left_of()]] - `calls` [EXTRACTED]
-- [[plain()_1]] - `calls` [EXTRACTED]
-- [[unit()_3]] - `calls` [EXTRACTED]
+- [[plain()]] - `calls` [EXTRACTED]
+- [[unit()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

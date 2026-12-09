@@ -32,7 +32,7 @@ struct XGeo {
 - [[array_3]] - `references` [EXTRACTED]
 - [[expect_geometry()]] - `references` [EXTRACTED]
 - [[id_5]] - `defines` [EXTRACTED]
-- [[kind_8]] - `defines` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
 - [[o_3]] - `defines` [EXTRACTED]
 - [[params]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]

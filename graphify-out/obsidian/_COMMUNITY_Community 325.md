@@ -17,9 +17,9 @@ Where its members come from:
 - [[FaceSet_16]] - code
 - [[alone]] - code - src/api/gpu_evaluator.cpp
 - [[alone_at]] - code - src/api/gpu_evaluator.cpp
-- [[card_1]] - code - src/api/gpu_evaluator.cpp
+- [[card]] - code - src/api/gpu_evaluator.cpp
 - [[impl__1]] - code - src/api/gpu_evaluator.h
-- [[leaf_14]] - code - src/api/gpu_evaluator.cpp
+- [[leaf_15]] - code - src/api/gpu_evaluator.cpp
 - [[level_4]] - code - src/api/gpu_evaluator.cpp
 - [[limit_1]] - code - src/api/gpu_evaluator.cpp
 - [[mutex_6]] - code
@@ -27,12 +27,12 @@ Where its members come from:
 - [[parts_5]] - code - src/api/gpu_evaluator.cpp
 - [[program_7]] - code - src/api/gpu_evaluator.cpp
 - [[reference_2]] - code - src/api/gpu_evaluator.cpp
-- [[shown_1]] - code - src/api/gpu_evaluator.cpp
+- [[shown_2]] - code - src/api/gpu_evaluator.cpp
 - [[slack_4]] - code - src/api/gpu_evaluator.cpp
-- [[threads_7]] - code - src/api/gpu_evaluator.cpp
+- [[threads_4]] - code - src/api/gpu_evaluator.cpp
 - [[uint32_t_63]] - code
-- [[unique_ptr_13]] - code
-- [[vector_86]] - code
+- [[unique_ptr_12]] - code
+- [[vector_83]] - code
 - [[whole]] - code - src/api/gpu_evaluator.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -43,14 +43,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 310]]
+- 4 edges to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 275]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 275]]
 
 ## Top bridge nodes
 - [[impl__1]] - degree 30, connects to 8 communities

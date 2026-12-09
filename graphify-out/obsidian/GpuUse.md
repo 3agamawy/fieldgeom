@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 197"
+community: "Community 249"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_249
 ---
 
 # GpuUse
@@ -66,16 +66,16 @@ struct GpuUse {
 - [[device_1]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[groups]] - `defines` [EXTRACTED]
-- [[left_1]] - `defines` [EXTRACTED]
+- [[left_2]] - `defines` [EXTRACTED]
 - [[left_by]] - `defines` [EXTRACTED]
-- [[memory_5]] - `defines` [EXTRACTED]
+- [[memory_6]] - `defines` [EXTRACTED]
 - [[needed]] - `defines` [EXTRACTED]
 - [[points_8]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
-- [[used]] - `defines` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
+- [[used_1]] - `defines` [EXTRACTED]
 - [[why_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_249

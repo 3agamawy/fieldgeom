@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 44"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_44
 ---
 
 # .lo()
@@ -39,7 +39,7 @@ tags:
 - [[certainly_less()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[cross_pieces()]] - `calls` [INFERRED]
-- [[crossings()_1]] - `calls` [INFERRED]
+- [[crossings()]] - `calls` [INFERRED]
 - [[direction()]] - `calls` [INFERRED]
 - [[expect_bricks()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
@@ -53,7 +53,7 @@ tags:
 - [[is()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[make_stretch()]] - `calls` [INFERRED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -78,4 +78,4 @@ tags:
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_44

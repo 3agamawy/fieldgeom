@@ -37,10 +37,10 @@ struct Face {
 - [[loops_2]] - `defines` [EXTRACTED]
 - [[name_18]] - `defines` [EXTRACTED]
 - [[same_sense_2]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
+- [[source_4]] - `defines` [EXTRACTED]
 - [[string_41]] - `references` [EXTRACTED]
 - [[surface_13]] - `defines` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

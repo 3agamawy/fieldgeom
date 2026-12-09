@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Simulator]] - `references` [EXTRACTED]
-- [[Solid_1]] - `references` [EXTRACTED]
-- [[Stands]] - `references` [EXTRACTED]
+- [[Version_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 22"
-location: "L94"
+community: "Community 242"
+location: "L1376"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_242
 ---
 
 # apex
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:94)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1376](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1376)
 
 ```cpp
-  bool apex = false;  // the point is the apex of a cone. There the normal is minus the axis
+  Vec3 axis;      // unit, from the base to the top
+  double angle;   // half angle, radians
+  double apex;    // from the apex to the base, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `defines` [EXTRACTED]
+- [[Frustum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_242

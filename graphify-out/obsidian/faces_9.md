@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 280"
-location: "L104"
+community: "Community 334"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_334
 ---
 
 # faces
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:104)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:72)
 
 ```cpp
-  std::string note;    // what was left out, or why it failed
-  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
+  bool sampled = false;  // false: the leaf has no box to take points from
+  std::vector<Tally> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Viewed]] - `defines` [EXTRACTED]
+- [[LeafTally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_334

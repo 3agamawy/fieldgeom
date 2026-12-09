@@ -1,11 +1,11 @@
 ---
 source_file: "bench/CMakeLists.txt"
 type: "document"
-community: "Community 251"
+community: "Community 267"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_267
 ---
 
 # bench/CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 62 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 67 lines
 
 Recent commits:
 
+- 2026-12-09 · `2bbc8dd9c` · bench: fg_draw_check, a drawing as the viewer makes it and where its points went
 - 2026-12-08 · `2e9e35cc4` · bench: the freeform trial as it passed, and its result
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -31,7 +32,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (62 lines)
+> [!abstract]- Full source (67 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -52,6 +53,11 @@ Opening comment:
 > add_executable(fg_speed_check speed_check.cpp)
 > target_link_libraries(fg_speed_check PRIVATE fieldgeom::fieldgeom)
 > fg_set_compiler_flags(fg_speed_check)
+>
+> # A drawing as the viewer makes it: where its points were answered, and its time (plans/P6.md).
+> add_executable(fg_draw_check draw_check.cpp)
+> target_link_libraries(fg_draw_check PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_draw_check)
 >
 > # Our half of the comparison with Open CASCADE (tools/race.py).
 > add_executable(fg_engine_race engine_race.cpp)
@@ -104,4 +110,4 @@ Opening comment:
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 - [[The harness records the compiler and the build type with every run]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_251
+#graphify/document #graphify/EXTRACTED #community/Community_267

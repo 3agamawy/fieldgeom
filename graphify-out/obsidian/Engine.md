@@ -185,8 +185,8 @@ class Engine final : public BrickEngine {
 - [[said_]] - `defines` [EXTRACTED]
 - [[said_design_]] - `defines` [EXTRACTED]
 - [[saved_]] - `defines` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[size_t_7]] - `references` [EXTRACTED]
 - [[span_3]] - `references` [EXTRACTED]
 - [[step()_1]] - `references` [EXTRACTED]
 - [[steps_]] - `defines` [EXTRACTED]
@@ -195,7 +195,7 @@ class Engine final : public BrickEngine {
 - [[trim_nodes_]] - `defines` [EXTRACTED]
 - [[trim_sides_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

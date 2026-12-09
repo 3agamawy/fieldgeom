@@ -24,8 +24,8 @@ Where its members come from:
 - [[band]] - code - include/fieldgeom/brep/patch.h
 - [[band_1]] - code - include/fieldgeom/brep/patch.h
 - [[before]] - code - include/fieldgeom/brep/patch.h
-- [[box_7]] - code - include/fieldgeom/brep/patch.h
 - [[box_8]] - code - include/fieldgeom/brep/patch.h
+- [[box_9]] - code - include/fieldgeom/brep/patch.h
 - [[child]] - code - include/fieldgeom/brep/patch.h
 - [[child_1]] - code - include/fieldgeom/brep/patch.h
 - [[count_5]] - code - include/fieldgeom/brep/patch.h
@@ -34,13 +34,13 @@ Where its members come from:
 - [[first_3]] - code - include/fieldgeom/brep/patch.h
 - [[first_4]] - code - include/fieldgeom/brep/patch.h
 - [[first_5]] - code - include/fieldgeom/brep/patch.h
-- [[hi_4]] - code - include/fieldgeom/brep/patch.h
-- [[lo_4]] - code - include/fieldgeom/brep/patch.h
+- [[hi_5]] - code - include/fieldgeom/brep/patch.h
+- [[lo_5]] - code - include/fieldgeom/brep/patch.h
 - [[u0_1]] - code - include/fieldgeom/brep/patch.h
 - [[u1_1]] - code - include/fieldgeom/brep/patch.h
-- [[uint32_t_34]] - code
-- [[v0_3]] - code - include/fieldgeom/brep/patch.h
-- [[v1_3]] - code - include/fieldgeom/brep/patch.h
+- [[uint32_t_30]] - code
+- [[v0_4]] - code - include/fieldgeom/brep/patch.h
+- [[v1_4]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,4 +58,4 @@ SORT file.name ASC
 - [[Node_3]] - degree 7, connects to 2 communities
 - [[Node2]] - degree 8, connects to 1 community
 - [[Side_1]] - degree 7, connects to 1 community
-- [[uint32_t_34]] - degree 5, connects to 1 community
+- [[uint32_t_30]] - degree 5, connects to 1 community

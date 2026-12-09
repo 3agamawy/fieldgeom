@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
+community: "Community 236"
 location: "L832"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_236
 ---
 
 # .patches()
@@ -36,6 +36,6 @@ tags:
 - [[dot-put()_4]] - `calls` [INFERRED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
-- [[Tables_2]] - `references` [EXTRACTED]
+- [[Tables_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_236

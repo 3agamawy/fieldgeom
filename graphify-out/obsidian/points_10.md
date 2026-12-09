@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 24"
-location: "L308"
+community: "Community 292"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_292
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:308](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:308)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:104)
 
 ```cpp
-  std::vector<FacePoint> points;
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceCloud]] - `defines` [EXTRACTED]
+- [[BSplineSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_292

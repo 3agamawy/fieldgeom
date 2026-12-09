@@ -15,21 +15,21 @@ Where its members come from:
 
 ## Members
 - [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
-- [[FaceSet_9]] - code
+- [[FaceSet_7]] - code
 - [[Impl]] - code
 - [[Memory]] - code - include/fieldgeom/boundary/table.h
-- [[Memory_4]] - code
-- [[Model_16]] - code
+- [[Memory_5]] - code
+- [[Model_14]] - code
 - [[Table]] - code - include/fieldgeom/boundary/table.h
-- [[build()]] - code - src/boundary/table.cpp
-- [[model_17]] - code - include/fieldgeom/boundary/table.h
-- [[program_6]] - code - include/fieldgeom/boundary/table.h
+- [[build()_1]] - code - src/boundary/table.cpp
+- [[model_15]] - code - include/fieldgeom/boundary/table.h
+- [[program_5]] - code - include/fieldgeom/boundary/table.h
 - [[seconds]] - code - include/fieldgeom/boundary/table.h
-- [[shared_ptr_16]] - code
-- [[solid_5]] - code - include/fieldgeom/boundary/table.h
-- [[string_34]] - code
+- [[shared_ptr_14]] - code
+- [[solid_4]] - code - include/fieldgeom/boundary/table.h
+- [[string_33]] - code
 - [[unique_ptr_7]] - code
-- [[why_3]] - code - include/fieldgeom/boundary/table.h
+- [[why_2]] - code - include/fieldgeom/boundary/table.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,9 +44,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 195]]
 
 ## Top bridge nodes
 - [[Table]] - degree 18, connects to 6 communities
-- [[build()]] - degree 6, connects to 3 communities
+- [[build()_1]] - degree 6, connects to 3 communities
 - [[Memory]] - degree 4, connects to 1 community

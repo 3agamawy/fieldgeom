@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 279"
+community: "Community 270"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_270
 ---
 
 # ask()
@@ -32,4 +32,4 @@ __global__ void ask(View v, const double4* points, Answer* out, int n) {
 - [[double4]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_270

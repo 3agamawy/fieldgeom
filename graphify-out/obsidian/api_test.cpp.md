@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_169
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,129 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,130 lines
 
 Recent commits:
 
+- 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
-- 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
-- and 5 earlier
+- and 6 earlier
 
 Opening comment:
 
@@ -37,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (1,129 lines)
+> [!abstract]- Full source (1,130 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -488,8 +488,9 @@ Opening comment:
 >   EXPECT_EQ(all->gpu().groups, 1U);
 >   const std::uint64_t need = all->gpu().memory;
 >   ASSERT_GT(need, 0U);
->   // A scene takes half of what all may take (plans/P6.md, item 1): a quarter of what it needs.
->   with.gpu_memory = need / 2;
+>   // A scene alone takes three quarters of what all may take (plans/P6.md, item 1): a quarter of
+>   // what it needs.
+>   with.gpu_memory = need / 3;
 >   const auto some = fg::api::Engine::create(with)->evaluate(scene, points, quick);
 >   ASSERT_EQ(some->wait(), JobState::Succeeded);
 >   ASSERT_TRUE(some->gpu().used) << some->gpu().why;
@@ -546,7 +547,7 @@ Opening comment:
 >     ASSERT_TRUE(b->gpu().used) << b->gpu().why;
 >     need_small = b->gpu().memory;
 >   }
->   // The large one does not fit whole; after it, a quarter is left for the next one.
+>   // The large one does not fit whole in its three quarters; the quarter after it is for the next.
 >   with.gpu_memory = need_large;
 >   ASSERT_LT(4 * need_small, with.gpu_memory) << "the small part is not small enough for the test";
 >   const auto engine = fg::api::Engine::create(with);
@@ -1173,10 +1174,10 @@ Opening comment:
 
 ## Connections
 - [[Array_12]] - `imports` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_30]] - `contains` [EXTRACTED]
+- [[TEST()_31]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -1200,10 +1201,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_33]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_169

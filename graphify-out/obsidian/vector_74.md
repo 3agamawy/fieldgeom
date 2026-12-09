@@ -19,7 +19,7 @@ tags:
 ## Connections
 - [[index_page()]] - `references` [EXTRACTED]
 - [[inspect()]] - `references` [EXTRACTED]
-- [[run()_5]] - `references` [EXTRACTED]
+- [[run()_6]] - `references` [EXTRACTED]
 - [[view()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_280

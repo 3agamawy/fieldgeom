@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Place]] - `references` [EXTRACTED]
+- [[dot-place()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_320

@@ -24,12 +24,12 @@ Where its members come from:
 - [[inside()_1]] - code - include/fieldgeom/prim/formula.h
 - [[lo_3]] - code - include/fieldgeom/prim/formula.h
 - [[most_of()]] - code - include/fieldgeom/prim/formula.h
-- [[moved()]] - code - include/fieldgeom/prim/formula.h
+- [[moved()_1]] - code - include/fieldgeom/prim/formula.h
 - [[off_surface()]] - code - include/fieldgeom/prim/formula.h
 - [[outside()]] - code - include/fieldgeom/prim/formula.h
 - [[primformula.h]] - code - include/fieldgeom/prim/formula.h
 - [[rim_look()]] - code - include/fieldgeom/prim/formula.h
-- [[run()_2]] - code - include/fieldgeom/prim/formula.h
+- [[run()_3]] - code - include/fieldgeom/prim/formula.h
 - [[stduint32_t cell_of()_1]] - code - include/fieldgeom/prim/formula.h
 - [[step_at()]] - code - include/fieldgeom/prim/formula.h
 - [[times()_3]] - code - include/fieldgeom/prim/formula.h
@@ -49,18 +49,19 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Community 159]]
 - 3 edges to [[_COMMUNITY_Community 222]]
 - 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 358]]
 - 1 edge to [[_COMMUNITY_Community 302]]
 - 1 edge to [[_COMMUNITY_Community 273]]
 - 1 edge to [[_COMMUNITY_Community 285]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[primformula.h]] - degree 69, connects to 15 communities
+- [[primformula.h]] - degree 69, connects to 16 communities
 - [[close_look()]] - degree 31, connects to 6 communities
 - [[rim_look()]] - degree 18, connects to 5 communities
-- [[run()_2]] - degree 17, connects to 5 communities
+- [[run()_3]] - degree 17, connects to 5 communities
 - [[finish()]] - degree 18, connects to 4 communities

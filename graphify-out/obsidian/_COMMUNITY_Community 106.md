@@ -31,7 +31,7 @@ Where its members come from:
 - [[fat]] - code - include/fieldgeom/brep/brick_parts.h
 - [[flags]] - code - include/fieldgeom/brep/brick_parts.h
 - [[hi]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_6]] - code - include/fieldgeom/brep/brick_parts.h
 - [[len]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lo]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
@@ -43,7 +43,7 @@ Where its members come from:
 - [[radius]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
-- [[uint32_t_3]] - code
+- [[uint32_t_4]] - code
 - [[uses]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v1]] - code - include/fieldgeom/brep/brick_parts.h
@@ -70,5 +70,5 @@ SORT file.name ASC
 - [[PartsT]] - degree 15, connects to 6 communities
 - [[CurveT]] - degree 25, connects to 4 communities
 - [[UseT]] - degree 16, connects to 4 communities
-- [[uint32_t_3]] - degree 9, connects to 2 communities
+- [[uint32_t_4]] - degree 9, connects to 2 communities
 - [[Sink]] - degree 7, connects to 1 community

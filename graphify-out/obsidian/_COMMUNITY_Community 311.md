@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 311
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_28]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_12]] - code
-- [[Part_11]] - code
-- [[face_29]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info]] - code - apps/fg/probe.cpp
-- [[node_13]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
-- [[part_12]] - code - apps/fg/probe.cpp
-- [[surface_22]] - code - apps/fg/probe.cpp
+- [[dot-look()]] - code - src/brep/face_set_build.cpp
+- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
+- [[box__1]] - code - src/brep/face_set_build.cpp
+- [[faces__3]] - code - src/brep/face_set_build.cpp
+- [[leaves_]] - code - src/brep/face_set_build.cpp
+- [[on_faces_]] - code - src/brep/face_set_build.cpp
+- [[size__4]] - code - src/brep/face_set_build.cpp
+- [[size_t_40]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 240]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 158]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 4 communities
+- [[CrossingSearch]] - degree 15, connects to 7 communities
+- [[dot-look()]] - degree 7, connects to 5 communities

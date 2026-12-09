@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 21
 ---
 
 # Community 210
 
-**Members:** 17 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_7]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_14]] - code
-- [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_8]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_7]] - code
-- [[read_file()_3]] - code - tests/cli_test.cpp
-- [[scene_15]] - code - tests/cli_test.cpp
-- [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_19]] - code
-- [[string_42]] - code
-- [[unique_ptr_9]] - code
-- [[without_a_box()]] - code - tests/cli_test.cpp
+- [[dot-across()_1]] - code - bench/freeform_trial.cpp
+- [[dot-cut()]] - code - bench/freeform_trial.cpp
+- [[dot-derived()_1]] - code - bench/freeform_trial.cpp
+- [[dot-down()_1]] - code - bench/freeform_trial.cpp
+- [[dot-fit()]] - code - bench/freeform_trial.cpp
+- [[dot-product()_1]] - code - bench/freeform_trial.cpp
+- [[dot-spread()]] - code - bench/freeform_trial.cpp
+- [[dot-up()_1]] - code - bench/freeform_trial.cpp
+- [[Cubic]] - code - bench/freeform_trial.cpp
+- [[Leaf_7]] - code
+- [[PatchExport_1]] - code - bench/freeform_trial.cpp
+- [[Range_2]] - code - bench/freeform_trial.cpp
+- [[c_1]] - code - bench/freeform_trial.cpp
+- [[dot()_3]] - code - bench/freeform_trial.cu
+- [[kDeepest_2]] - code - bench/freeform_trial.cpp
+- [[kFit]] - code - bench/freeform_trial.cpp
+- [[kMost_2]] - code - bench/freeform_trial.cpp
+- [[kUneven]] - code - bench/freeform_trial.cpp
+- [[middle]] - code - bench/freeform_trial.cpp
+- [[off_2]] - code - bench/freeform_trial.cpp
+- [[with]] - code - bench/freeform_trial.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +44,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 169]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 13 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 270]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[without_a_box()]] - degree 6, connects to 2 communities
-- [[data()_1]] - degree 5, connects to 2 communities
+- [[PatchExport_1]] - degree 22, connects to 3 communities
+- [[dot-cut()]] - degree 18, connects to 3 communities
+- [[dot-fit()]] - degree 5, connects to 2 communities
+- [[Cubic]] - degree 8, connects to 1 community
+- [[dot()_3]] - degree 5, connects to 1 community

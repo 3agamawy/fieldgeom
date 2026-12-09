@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_5]] - code - include/fieldgeom/prim/primitive.h
+- [[Box_6]] - code - include/fieldgeom/prim/primitive.h
 - [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h

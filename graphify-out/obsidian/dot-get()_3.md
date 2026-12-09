@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 310"
-location: "L128"
+community: "Community 275"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_275
 ---
 
 # .get()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:128)
+`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:129)
 
 ```cpp
   // Null with `use.why`, and `use.needed` when it was for lack of memory.
@@ -22,7 +22,7 @@ tags:
                                      unsigned threads, GpuUse& use);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:560](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:560):
+Defined at [src/api/gpu_evaluator.cpp:562](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:562):
 
 ```cpp
 std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
@@ -61,10 +61,10 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[dot-create()_1]] - `calls` [EXTRACTED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
-- [[Scene_22]] - `references` [EXTRACTED]
+- [[GpuUse_5]] - `references` [EXTRACTED]
+- [[Scene_16]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_275

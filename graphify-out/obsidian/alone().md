@@ -35,7 +35,7 @@ Model alone(const BSplineSurface& s) {
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[TEST()_18]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 

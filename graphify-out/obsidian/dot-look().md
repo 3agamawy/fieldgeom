@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 311"
 location: "L1378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_311
 ---
 
 # .look()
@@ -58,6 +58,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1378](vscode://file/C:
 - [[dot-walk()]] - `calls` [EXTRACTED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
+- [[size_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_311

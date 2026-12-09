@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 184
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,13 +28,12 @@ Where its members come from:
 - [[dot-split()]] - code - src/mesh/surface.cpp
 - [[dot-step()]] - code - src/mesh/surface.cpp
 - [[dot-write()_2]] - code - src/mesh/surface.cpp
-- [[Surface_10]] - code
+- [[Surface_11]] - code
 - [[int64_t_3]] - code
-- [[meet()]] - code - src/mesh/surface.cpp
 - [[part_of()]] - code - src/brep/bricks_build.cpp
 - [[size_3]] - code - src/mesh/surface.cpp
-- [[uint32_t_32]] - code
-- [[unit()]] - code - src/mesh/surface.cpp
+- [[uint32_t_28]] - code
+- [[unit()_1]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,21 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 179]]
-- 7 edges to [[_COMMUNITY_Community 263]]
-- 5 edges to [[_COMMUNITY_Community 28]]
+- 17 edges to [[_COMMUNITY_Community 179]]
+- 6 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 298]]
-- 3 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 217]]
 - 2 edges to [[_COMMUNITY_Community 246]]
 - 2 edges to [[_COMMUNITY_Community 326]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 349]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[uint32_t_32]] - degree 12, connects to 5 communities
-- [[meet()]] - degree 5, connects to 4 communities
+- [[uint32_t_28]] - degree 12, connects to 5 communities
+- [[dot-place_corners()]] - degree 7, connects to 3 communities
 - [[dot-write()_2]] - degree 6, connects to 3 communities
-- [[part_of()]] - degree 4, connects to 3 communities
 - [[dot-run()_5]] - degree 12, connects to 2 communities
+- [[dot-grow()_1]] - degree 8, connects to 2 communities

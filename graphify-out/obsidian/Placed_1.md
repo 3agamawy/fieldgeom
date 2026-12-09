@@ -31,7 +31,7 @@ struct Placed {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
 - [[Shape_4]] - `references` [EXTRACTED]
 - [[collect()]] - `references` [EXTRACTED]
 - [[frame]] - `defines` [EXTRACTED]

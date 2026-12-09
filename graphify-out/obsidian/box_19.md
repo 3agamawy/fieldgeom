@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 6"
-location: "L37"
+community: "Community 350"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_350
 ---
 
 # box
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:37)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:46)
 
 ```cpp
-  Box3 box;  // contains all of it
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PieceCurve]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_350

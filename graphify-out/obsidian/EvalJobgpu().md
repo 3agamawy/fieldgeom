@@ -23,7 +23,7 @@ const GpuUse& EvalJob::gpu() const { return static_cast<const Impl&>(*core_).use
 
 ## Connections
 - [[EvalJob]] - `method` [EXTRACTED]
-- [[GpuUse_5]] - `references` [EXTRACTED]
+- [[GpuUse_6]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

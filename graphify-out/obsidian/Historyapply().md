@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 272"
+community: "Community 255"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_255
 ---
 
 # History::apply()
@@ -39,8 +39,8 @@ bool History::apply(std::span<const Command> commands, std::string_view label, D
 - [[History]] - `method` [EXTRACTED]
 - [[apply()]] - `calls` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
-- [[span_19]] - `references` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[span_17]] - `references` [EXTRACTED]
+- [[string_view_18]] - `references` [EXTRACTED]
 - [[type_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_255

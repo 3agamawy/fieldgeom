@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 294"
+community: "Community 280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_280
 ---
 
 # string
@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[corrupt()]] - `references` [EXTRACTED]
-- [[read_file()_4]] - `references` [EXTRACTED]
+- [[Viewed]] - `references` [EXTRACTED]
+- [[html_text()]] - `references` [EXTRACTED]
+- [[index_page()]] - `references` [EXTRACTED]
+- [[inspect()]] - `references` [EXTRACTED]
+- [[run()_6]] - `references` [EXTRACTED]
+- [[view()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_280

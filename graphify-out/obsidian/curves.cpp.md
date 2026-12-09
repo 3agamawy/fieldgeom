@@ -881,7 +881,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[common_point()]] - `contains` [EXTRACTED]
-- [[crossings()]] - `contains` [EXTRACTED]
+- [[crossings()_1]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[fit()]] - `contains` [EXTRACTED]

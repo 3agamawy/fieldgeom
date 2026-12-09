@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 79"
+community: "Community 334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_334
 ---
 
 # map
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Classifier]] - `references` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_334

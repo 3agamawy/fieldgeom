@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 36"
+community: "Community 204"
 location: "L95"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_204
 ---
 
 # P2 test models: the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:95](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_204

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 258"
-location: "L264"
+community: "Community 327"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_327
 ---
 
 # distance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:264)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:71)
 
 ```cpp
-  double distance = 0.0;
+  Interval distance;       // contains the distance from p to the stretch
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Brute_1]] - `defines` [EXTRACTED]
+- [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_327

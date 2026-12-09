@@ -22,7 +22,7 @@ Where its members come from:
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[FaceNumbers]] - code - apps/web/src/data.ts
 - [[HUE_GLSL]] - code - apps/web/src/look.ts
-- [[INSIDE_1]] - code - apps/web/src/look.ts
+- [[INSIDE_2]] - code - apps/web/src/look.ts
 - [[Instance_1]] - code - apps/web/src/data.ts
 - [[Kept_2]] - code - apps/web/src/workspace.tsx
 - [[LAYERS]] - code - apps/web/src/viewport.ts

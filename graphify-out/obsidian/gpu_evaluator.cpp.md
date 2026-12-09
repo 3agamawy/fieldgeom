@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 200"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_200
 ---
 
 # gpu_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 604 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 606 lines
 
 Recent commits:
 
+- 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `c1bba184b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -34,7 +35,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (604 lines)
+> [!abstract]- Full source (606 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -540,7 +541,9 @@ Opening comment:
 >
 > std::uint64_t CardBudget::share() const {
 >   const MemoryUse u = use();
->   return u.used < u.allowed ? (u.allowed - u.used) / 2 : 0;
+>   const std::uint64_t left = u.used < u.allowed ? u.allowed - u.used : 0;
+>   const std::uint64_t kept = u.allowed / 4;
+>   return left > kept ? left - kept : left;
 > }
 >
 > void CardBudget::take(const void* who, std::uint64_t bytes) {
@@ -660,7 +663,7 @@ Opening comment:
 - [[dot-take()_1]] - `contains` [EXTRACTED]
 - [[dot-use()]] - `contains` [EXTRACTED]
 - [[CardBudgetCardBudget()]] - `contains` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[DesignBricks~DesignBricks()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
@@ -688,4 +691,4 @@ Opening comment:
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[windows]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_200

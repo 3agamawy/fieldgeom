@@ -95,7 +95,7 @@ std::string view_json(const api::Scene& scene) {
 - [[dot-view()_2]] - `calls` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Scene_3]] - `references` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[string_8]] - `references` [EXTRACTED]
 - [[to_string()_3]] - `calls` [INFERRED]

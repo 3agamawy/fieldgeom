@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Part_6]] - code
+- [[Part_9]] - code
 - [[XV3]] - code - tests/reader_test.cpp
 - [[by_entity()]] - code - tests/reader_test.cpp
 - [[expect_geometry()]] - code - tests/reader_test.cpp
 - [[expect_part()]] - code - tests/reader_test.cpp
 - [[expect_vec()]] - code - tests/reader_test.cpp
 - [[is_zero()]] - code - tests/reader_test.cpp
-- [[map_2]] - code
+- [[map_3]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_17]] - code
+- [[uint32_t_16]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
 - [[x_7]] - code - tests/reader_test.cpp
 - [[y_6]] - code - tests/reader_test.cpp

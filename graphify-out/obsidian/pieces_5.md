@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 6"
-location: "L466"
+community: "Community 270"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_270
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:466](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:466)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:23](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:23)
 
-```cpp
-  std::size_t pieces;
+```text
+  const Piece* pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Undo]] - `defines` [EXTRACTED]
+- [[View_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_270

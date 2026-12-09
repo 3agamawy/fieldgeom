@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 43
 ---
 
 # Community 68
 
-**Members:** 38 nodes
+**Members:** 43 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[One share of the points. The file is opened before the clock starts.]] - rationale - tools/race.py
 - [[The same pieces and the same cuts as in the design's formula.]] - rationale - tools/race.py
 - [[Times Open CASCADE and CadQuery on the jobs that benchengine_race.cpp times…]] - rationale - tools/race.py
+- [[ask()_4]] - code - tools/race.py
 - [[build()_2]] - code - tools/race.py
 - [[cadquery]] - concept
 - [[cq_ask()]] - code - tools/race.py
@@ -24,6 +26,7 @@ Where its members come from:
 - [[document()]] - code - tools/race.py
 - [[draw()_3]] - code - tools/race.py
 - [[glob]] - concept
+- [[middle()]] - code - tools/race.py
 - [[multiprocessing]] - concept
 - [[occt_ask()]] - code - tools/race.py
 - [[occt_join()]] - code - tools/race.py
@@ -49,9 +52,11 @@ Where its members come from:
 - [[parts_of()]] - code - tools/race.py
 - [[prep()]] - code - tools/race.py
 - [[race.py]] - code - tools/race.py
-- [[run()_7]] - code - tools/race.py
+- [[run()_8]] - code - tools/race.py
 - [[struct]] - concept
+- [[time]] - concept
 - [[walk()_2]] - code - tools/race.py
+- [[worker()]] - code - tools/race.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,13 +66,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 282]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 282]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 64]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
 - [[race.py]] - degree 42, connects to 4 communities
+- [[time]] - degree 9, connects to 3 communities
 - [[prep()]] - degree 12, connects to 2 communities
-- [[run()_7]] - degree 14, connects to 1 community
-- [[occt_open()]] - degree 4, connects to 1 community
+- [[worker()]] - degree 6, connects to 1 community

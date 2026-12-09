@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L83"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:83)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:84)
 
 ```cpp
   std::uint64_t allowed_ = 0;

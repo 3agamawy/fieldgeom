@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 16
 ---
 
 # Community 241
 
-**Members:** 6 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
-- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
-- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
-- [[StoredReport]] - code - tests/report_test.cpp
-- [[TestWithParamstdstring]] - code
-- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
+- [[Curve_1]] - code - include/fieldgeom/brep/model.h
+- [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[array_8]] - code
+- [[box_12]] - code - include/fieldgeom/brep/model.h
+- [[boxed_1]] - code - include/fieldgeom/brep/model.h
+- [[curve_12]] - code - include/fieldgeom/brep/model.h
+- [[frame_3]] - code - include/fieldgeom/brep/model.h
+- [[frame_4]] - code - include/fieldgeom/brep/model.h
+- [[kind_17]] - code - include/fieldgeom/brep/model.h
+- [[kind_18]] - code - include/fieldgeom/brep/model.h
+- [[params_2]] - code - include/fieldgeom/brep/model.h
+- [[params_3]] - code - include/fieldgeom/brep/model.h
+- [[source_8]] - code - include/fieldgeom/brep/model.h
+- [[source_9]] - code - include/fieldgeom/brep/model.h
+- [[spline]] - code - include/fieldgeom/brep/model.h
+- [[spline_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,18 +39,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - degree 6, connects to 3 communities
-- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 3 communities
-- [[StoredReport]] - degree 5, connects to 2 communities
-- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - degree 5, connects to 2 communities
-- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - degree 4, connects to 2 communities
+- [[Surface]] - degree 16, connects to 5 communities
+- [[Curve_1]] - degree 12, connects to 4 communities

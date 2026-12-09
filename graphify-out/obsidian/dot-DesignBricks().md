@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
-location: "L93"
+community: "Community 218"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_218
 ---
 
 # .DesignBricks()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks::DesignBricks` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:93)
+`fg::api::DesignBricks::DesignBricks` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:94)
 
 ```cpp
   DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads,
@@ -26,7 +26,7 @@ tags:
 ## Connections
 - [[CardBudget]] - `references` [EXTRACTED]
 - [[DesignBricks]] - `method` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[Scene_14]] - `references` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_218

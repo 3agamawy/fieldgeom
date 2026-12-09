@@ -44,7 +44,7 @@ void read_swept(Line& line, Model& m, Surface& s, bool turned) {
 
 ## Connections
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Model_19]] - `references` [EXTRACTED]
 - [[Surface_15]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]

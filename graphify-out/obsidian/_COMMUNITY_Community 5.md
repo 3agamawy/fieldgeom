@@ -1,11 +1,11 @@
 ---
 type: community
-members: 65
+members: 61
 ---
 
 # Community 5
 
-**Members:** 65 nodes
+**Members:** 61 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -51,14 +51,11 @@ Where its members come from:
 - [[Too little work leaves most warp slots of a big chip idle]] - concept - docs/interactives/w10-two-chip-race.html
 - [[Translated stack design B-rep, display triangles, CAM mesh, inspection mesh; three conversions, ids lost, errors add up]] - concept - docs/interactives/w11-whole-stack.html
 - [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - concept - docs/interactives/w06-cpu-gpu-fields.html
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - concept - README.md
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - concept - README.md
-- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
 - [[imgbrep-pipeline.png]] - image - docs/interactives/img/brep-pipeline.png
 - [[imgbrep-vs-field.png]] - image - docs/interactives/img/brep-vs-field.png
 - [[imgbvh.png]] - image - docs/interactives/img/bvh.png
 - [[imgcpu-gpu.png]] - image - docs/interactives/img/cpu-gpu.png
-- [[imgface-set.png]] - image - docs/interactives/img/face-set.png
 - [[imgplate-2d.png]] - image - docs/interactives/img/plate-2d.png
 - [[imgplate-3d.png]] - image - docs/interactives/img/plate-3d.png
 - [[imgtwo-chip-race.png]] - image - docs/interactives/img/two-chip-race.png
@@ -67,7 +64,6 @@ Where its members come from:
 - [[interactivesindex.html]] - document - docs/interactives/index.html
 - [[interactivesw01-stack.html]] - document - docs/interactives/w01-stack.html
 - [[interactivesw02-plate-2d.html]] - document - docs/interactives/w02-plate-2d.html
-- [[interactivesw03-face-set.html]] - document - docs/interactives/w03-face-set.html
 - [[interactivesw04-bvh.html]] - document - docs/interactives/w04-bvh.html
 - [[interactivesw05-plate-3d.html]] - document - docs/interactives/w05-plate-3d.html
 - [[interactivesw06-cpu-gpu-fields.html]] - document - docs/interactives/w06-cpu-gpu-fields.html
@@ -88,20 +84,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 204]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 183]]
+- 8 edges to [[_COMMUNITY_Community 150]]
+- 8 edges to [[_COMMUNITY_Community 204]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 183]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
+- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 3 communities
 - [[interactivesw09-gpu-generations.html]] - degree 7, connects to 2 communities
-- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 2 communities
 - [[interactivesREADME]] - degree 5, connects to 2 communities
 - [[A box farther away than the closest face found so far is skipped, and the answer equals measuring every face]] - degree 5, connects to 2 communities
+- [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - degree 4, connects to 2 communities

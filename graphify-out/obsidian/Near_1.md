@@ -30,10 +30,10 @@ struct Near {
 ## Connections
 - [[V]] - `references` [EXTRACTED]
 - [[e_2]] - `defines` [EXTRACTED]
-- [[face_13]] - `defines` [EXTRACTED]
+- [[face_14]] - `defines` [EXTRACTED]
 - [[hair]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[to_2]] - `defines` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

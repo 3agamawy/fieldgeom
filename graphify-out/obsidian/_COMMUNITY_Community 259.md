@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 12
 ---
 
 # Community 259
 
-**Members:** 15 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers_1]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim_1]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[TEST()_17]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
+- [[dot-all()_2]] - code - bench/harness.h
+- [[dot-metrics()]] - code - bench/harness.h
+- [[Benchmark]] - code - bench/harness.h
+- [[Registry]] - code - bench/harness.h
+- [[benchmarks_]] - code - bench/harness.h
+- [[body_3]] - code - bench/harness.h
+- [[function_6]] - code
+- [[is_selected()]] - code - bench/harness.cpp
+- [[name_28]] - code - bench/harness.h
+- [[run()_5]] - code - bench/harness.cpp
+- [[run_benchmarks()]] - code - bench/harness.cpp
+- [[vector_66]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 258]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 7 edges to [[_COMMUNITY_Community 251]]
+- 4 edges to [[_COMMUNITY_Community 276]]
+- 3 edges to [[_COMMUNITY_Community 272]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 267]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 303]]
 
 ## Top bridge nodes
-- [[TEST()_17]] - degree 22, connects to 5 communities
+- [[run_benchmarks()]] - degree 13, connects to 5 communities
+- [[run()_5]] - degree 8, connects to 4 communities
+- [[Registry]] - degree 8, connects to 2 communities
+- [[Benchmark]] - degree 8, connects to 2 communities
+- [[is_selected()]] - degree 4, connects to 2 communities

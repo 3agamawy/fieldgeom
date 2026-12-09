@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/formula_evaluator.cpp"
+source_file: "bench/census.cpp"
 type: "code"
-community: "Community 310"
-location: "L19"
+community: "Community 225"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_225
 ---
 
 # since()
@@ -14,19 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_evaluator.cpp]] · [src/api/formula_evaluator.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:19)
-
-```cpp
-double since(Clock::time_point from) {
-  return std::chrono::duration<double>(Clock::now() - from).count();
-}
-```
+`bench/census.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_1]] - `calls` [EXTRACTED]
-- [[dot-eval()]] - `calls` [EXTRACTED]
-- [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[time_point]] - `references` [EXTRACTED]
+- [[census.cpp]] - `contains` [EXTRACTED]
+- [[main()_4]] - `calls` [EXTRACTED]
+- [[time_point_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_225

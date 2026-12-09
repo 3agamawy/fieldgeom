@@ -37,8 +37,8 @@ std::string base64(const std::vector<unsigned char>& bytes) {
 <!-- context:end -->
 
 ## Connections
-- [[string_19]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

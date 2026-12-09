@@ -65,7 +65,7 @@ tags:
 ## Connections
 - [[dot-cut()_1]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
-- [[Cubic]] - `references` [EXTRACTED]
+- [[Cubic_1]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[vector_67]] - `references` [EXTRACTED]

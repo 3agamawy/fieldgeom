@@ -39,7 +39,7 @@ double timed(std::size_t n, const Work& work) {
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[measure()_1]] - `calls` [EXTRACTED]
-- [[run()_8]] - `calls` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
 - [[size_t_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

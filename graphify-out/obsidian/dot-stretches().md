@@ -102,7 +102,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:399](vscode://file/C:/Users/3agamawy
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[add()_1]] - `calls` [EXTRACTED]
 - [[common_point()]] - `calls` [INFERRED]
-- [[crossings()]] - `calls` [INFERRED]
+- [[crossings()_1]] - `calls` [INFERRED]
 - [[grown()_1]] - `calls` [EXTRACTED]
 - [[key_of()]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]

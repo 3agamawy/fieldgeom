@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 155"
-location: "L102"
+community: "Community 157"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_157
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:102)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:305](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:305)
 
 ```cpp
-  std::function<bool(double, Vec3&)> at;  // the point at t, from 0 at the start to 1 at the end
+    std::unordered_map<std::uint32_t, std::vector<std::size_t>> at;  // by vertex
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BoundaryRun]] - `defines` [EXTRACTED]
+- [[Points]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_157

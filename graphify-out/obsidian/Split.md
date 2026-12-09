@@ -26,7 +26,7 @@ struct Split {
 
 ## Connections
 - [[MemoryImpl]] - `references` [EXTRACTED]
-- [[crossings()]] - `references` [EXTRACTED]
+- [[crossings()_1]] - `references` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
 - [[slope_1]] - `defines` [EXTRACTED]
 - [[t_4]] - `defines` [EXTRACTED]

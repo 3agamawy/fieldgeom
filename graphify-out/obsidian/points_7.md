@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 196"
-location: "L293"
+community: "Community 216"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_196
+  - community/Community_216
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:293)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:36)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::size_t points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Tally_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_196
+#graphify/code #graphify/EXTRACTED #community/Community_216

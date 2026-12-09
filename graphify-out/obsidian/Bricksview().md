@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 234"
+community: "Community 217"
 location: "L977"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_217
 ---
 
 # Bricks::view()
@@ -33,8 +33,8 @@ brick::View Bricks::view() const {
 ## Connections
 - [[dot-data()]] - `calls` [EXTRACTED]
 - [[Bricks]] - `method` [EXTRACTED]
-- [[View_12]] - `references` [EXTRACTED]
+- [[View_10]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[patches_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_217

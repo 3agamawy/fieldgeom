@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Community 219"
+community: "Fixture Part Writers"
 location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Fixture_Part_Writers
 ---
 
 # owner_of()
@@ -39,10 +39,10 @@ Owner owner_of(const Features& features, const Graph& graph, const FaceOrigin& f
 
 ## Connections
 - [[FaceOrigin]] - `references` [EXTRACTED]
-- [[Features_2]] - `references` [EXTRACTED]
+- [[Features_7]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[reaches()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

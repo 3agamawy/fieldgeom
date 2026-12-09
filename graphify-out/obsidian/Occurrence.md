@@ -33,7 +33,7 @@ struct Occurrence {
 - [[Placed]] - `references` [EXTRACTED]
 - [[RefPart]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[Transform_3]] - `references` [EXTRACTED]
+- [[Transform_2]] - `references` [EXTRACTED]
 - [[component_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[name_13]] - `defines` [EXTRACTED]
@@ -41,6 +41,6 @@ struct Occurrence {
 - [[source_1]] - `defines` [EXTRACTED]
 - [[string_14]] - `references` [EXTRACTED]
 - [[to_parent]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/main.cpp"
+source_file: "tools/extract_ref_text.py"
 type: "code"
-community: "Community 92"
-location: "L45"
+community: "Community 64"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_64
 ---
 
 # main()
@@ -14,78 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[servicemain.cpp]] · [apps/service/main.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:45)
+in [[extract_ref_text.py]] · [tools/extract_ref_text.py:22](vscode://file/C:/Users/3agamawy/fieldgeom/tools/extract_ref_text.py:22)
 
-```cpp
-int main(int argc, char** argv) {
-  fg::service::Config config;
-  // Some processors stay free for everything else.
-  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
-  config.threads = std::clamp(all > 4 ? all - 4 : 1U, 1U, 8U);
-  config.gpu = true;
-  bool open = true;
-  for (int i = 1; i < argc; ++i) {
-    const std::string arg = argv[i];
-    const bool more = i + 1 < argc;
-    if (arg == "--port" && more) {
-      config.port = std::atoi(argv[++i]);
-    } else if (arg == "--listen" && more) {
-      config.listen = argv[++i];
-    } else if (arg == "--threads" && more) {
-      config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
-    } else if (arg == "--web" && more) {
-      config.web = argv[++i];
-    } else if (arg == "--gpu-memory" && more) {
-      const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
-      config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
-    } else if (arg == "--no-gpu") {
-      config.gpu = false;
-    } else if (arg == "--no-open") {
-      open = false;
-    } else {
-      std::fputs(kUsage, arg == "--help" ? stdout : stderr);
-      return arg == "--help" ? 0 : 1;
-    }
-  }
-  if (config.web.empty()) {
-    std::error_code none;
-    config.web = (std::filesystem::absolute(argv[0], none).parent_path() / "web").string();
-  }
-  if (!std::filesystem::exists(std::filesystem::path(config.web) / "index.html")) {
-    std::fprintf(stderr, "fg_service: the page is not in \"%s\" (docs/RUNBOOK.md)\n",
-                 config.web.c_str());
-    return 1;
-  }
-  if (!config.listen.empty()) {
-    const std::string problem = fg::service::listen_problem(config.listen);
-    if (!problem.empty()) {
-      std::fprintf(stderr, "fg_service: --listen %s: %s\n", config.listen.c_str(), problem.c_str());
-      return 1;
-    }
-  }
-  fg::service::Service service(config);
-  if (!service.start()) {
-    if (config.listen.empty()) {
-      std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
-    } else {
-      std::fprintf(stderr,
-                   "fg_service: cannot listen at %s port %d: the port is taken, or the address is "
-                   "not one of this computer's\n",
-                   config.listen.c_str(), config.port);
-    }
-    return 1;
-  }
-  std::fputs(service.banner().c_str(), stdout);
-  std::fflush(stdout);
-  if (open) open_browser(service.url());
-  service.wait();
-  return 0;
-}
+```python
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="")
+    args = ap.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    for pdf in sorted(REFS.glob("*.pdf")):
+        if args.only and args.only.lower() not in pdf.name.lower():
+            continue
+        dest = OUT / (pdf.stem + ".txt")
+        if dest.exists() and dest.stat().st_mtime >= pdf.stat().st_mtime:
+            continue
+        try:
+            reader = PdfReader(str(pdf))
+            parts = []
+            for i, page in enumerate(reader.pages, start=1):
+                try:
+                    text = page.extract_text() or ""
+                except Exception as e:  # noqa: BLE001
+                    text = f"[page {i}: extraction failed: {e}]"
+                parts.append(f"\n===== page {i} =====\n{text}")
+            body = "".join(parts)
+            dest.write_text(body, encoding="utf-8", errors="replace")
+            title = (reader.metadata.title if reader.metadata else None) or ""
+            print(f"{pdf.name}: {len(reader.pages)} pages, {len(body)} chars, title={title!r}")
+        except Exception as e:  # noqa: BLE001
+            print(f"{pdf.name}: FAILED {type(e).__name__}: {e}")
+    return 0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[open_browser()]] - `calls` [EXTRACTED]
-- [[servicemain.cpp]] - `contains` [EXTRACTED]
+- [[dot-e()]] - `indirect_call` [INFERRED]
+- [[argparse]] - `calls` [EXTRACTED]
+- [[extract_ref_text.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_64

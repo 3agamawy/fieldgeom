@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Slices]] - `references` [EXTRACTED]
+- [[base64()]] - `references` [EXTRACTED]
+- [[evaluate_slices()]] - `references` [EXTRACTED]
+- [[view_slices_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

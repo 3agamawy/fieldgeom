@@ -34,10 +34,10 @@ def make_frame(o, axis, ref):
 - [[cross()_5]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[dot()_5]] - `calls` [EXTRACTED]
-- [[frame_of()_2]] - `calls` [EXTRACTED]
+- [[frame_of()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 - [[place()_4]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 

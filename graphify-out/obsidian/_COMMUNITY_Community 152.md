@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 36
 ---
 
 # Community 152
 
-**Members:** 26 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,42 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Builder()_2]] - code - src/mesh/surface.cpp
+- [[dot-Cutter()]] - code - src/mesh/faces.cpp
+- [[dot-Field()]] - code - src/mesh/surface.cpp
 - [[dot-Share()_1]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
+- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-cancelled()_2]] - code - src/api/engine.cpp
 - [[dot-cancelled()_4]] - code - src/core/job.cpp
-- [[dot-lose()]] - code - src/api/simulator.h
-- [[dot-prepare()]] - code - src/api/simulator.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
+- [[dot-eval()_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-report()_3]] - code - src/api/engine.cpp
 - [[dot-report()_5]] - code - src/core/job.cpp
-- [[dot-run()_1]] - code - src/api/simulator.h
-- [[dot-simulate()_1]] - code - src/api/simulator.h
+- [[dot-report()_6]] - code - src/api/engine.cpp
+- [[dot-run()_9]] - code - src/api/engine.cpp
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[DesignFacesget()]] - code - src/api/scene.cpp
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
 - [[JobContext]] - code - include/fieldgeom/core/job.h
 - [[NullJobContext]] - code - src/core/job.cpp
 - [[Share]] - code - src/api/engine.cpp
-- [[build_scene()]] - code - src/api/scene.cpp
+- [[Surface_9]] - code
+- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
+- [[cut_at_faces()]] - code - src/mesh/faces.cpp
+- [[extract()]] - code - src/mesh/surface.cpp
+- [[first_picture]] - code - include/fieldgeom/mesh/surface.h
 - [[from__1]] - code - src/api/engine.cpp
+- [[function_1]] - code
 - [[job.cpp]] - code - src/core/job.cpp
+- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
 - [[null_job_context()]] - code - src/core/job.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_12]] - code
-- [[string_23]] - code
+- [[on_round]] - code - include/fieldgeom/mesh/surface.h
+- [[picture_every]] - code - include/fieldgeom/mesh/surface.h
+- [[size_t_12]] - code
 - [[string_view_8]] - code
 - [[string_view_9]] - code
 - [[to_]] - code - src/api/engine.cpp
+- [[tolerance_1]] - code - include/fieldgeom/mesh/surface.h
+- [[uint32_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,39 +59,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 146]]
-- 7 edges to [[_COMMUNITY_Community 185]]
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 5 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 137]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 145]]
 - 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 329]]
+- 3 edges to [[_COMMUNITY_Community 263]]
 - 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 275]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 218]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 275]]
+- 1 edge to [[_COMMUNITY_Community 201]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 235]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 39, connects to 17 communities
-- [[dot-simulate()_1]] - degree 14, connects to 4 communities
-- [[dot-prepare()]] - degree 12, connects to 4 communities
-- [[shape_scene()]] - degree 10, connects to 4 communities
-- [[dot-run()_1]] - degree 7, connects to 4 communities
+- [[JobContext]] - degree 39, connects to 18 communities
+- [[Evaluator]] - degree 19, connects to 9 communities
+- [[extract()]] - degree 10, connects to 5 communities
+- [[SurfaceOptions]] - degree 13, connects to 4 communities
+- [[dot-Builder()_2]] - degree 7, connects to 2 communities

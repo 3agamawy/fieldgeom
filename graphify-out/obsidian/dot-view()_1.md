@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 236"
+community: "Community 195"
 location: "L42"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_236
+  - community/Community_195
 ---
 
 # .view()
@@ -36,8 +36,8 @@ tags:
 - [[dot-Quick()]] - `calls` [INFERRED]
 - [[dot-ask()_1]] - `calls` [INFERRED]
 - [[Formula]] - `method` [EXTRACTED]
-- [[View_13]] - `references` [EXTRACTED]
+- [[View_8]] - `references` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]
-- [[look()_1]] - `calls` [INFERRED]
+- [[look()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_236
+#graphify/code #graphify/INFERRED #community/Community_195

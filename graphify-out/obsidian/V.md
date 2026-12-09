@@ -39,7 +39,7 @@ struct V {
 - [[length()_1]] - `references` [EXTRACTED]
 - [[longest()]] - `references` [EXTRACTED]
 - [[most_of()]] - `references` [EXTRACTED]
-- [[moved()]] - `references` [EXTRACTED]
+- [[moved()_1]] - `references` [EXTRACTED]
 - [[off_at()]] - `references` [EXTRACTED]
 - [[out_of()]] - `references` [EXTRACTED]
 - [[outline()]] - `references` [EXTRACTED]

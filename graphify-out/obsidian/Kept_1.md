@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
-location: "L134"
+community: "Community 218"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_218
 ---
 
 # Kept
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::Kept` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:134](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:134)
+`fg::api::GpuKeeper::Kept` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:135)
 
 ```cpp
   struct Kept {
@@ -30,9 +30,9 @@ tags:
 - [[GpuKeeper]] - `contains` [EXTRACTED]
 - [[Held]] - `references` [EXTRACTED]
 - [[evaluator_1]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 - [[tried]] - `defines` [EXTRACTED]
-- [[why_1]] - `defines` [EXTRACTED]
+- [[why_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_218

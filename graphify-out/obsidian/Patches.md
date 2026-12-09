@@ -45,7 +45,7 @@ struct Patches {
 - [[nodes_6]] - `defines` [EXTRACTED]
 - [[patch_foot()]] - `references` [EXTRACTED]
 - [[patches_of()_1]] - `references` [EXTRACTED]
-- [[pieces_6]] - `defines` [EXTRACTED]
+- [[pieces_8]] - `defines` [EXTRACTED]
 - [[rough]] - `defines` [EXTRACTED]
 - [[sides_4]] - `defines` [EXTRACTED]
 - [[tree_3]] - `defines` [EXTRACTED]

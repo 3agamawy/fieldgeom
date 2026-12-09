@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 240"
 location: "L1492"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_240
 ---
 
 # FaceSet::build_with()
@@ -101,14 +101,14 @@ std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[FaceSet_4]] - `references` [EXTRACTED]
+- [[FaceSet_11]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_6]] - `references` [EXTRACTED]
+- [[Model_18]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_gap()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_11]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_240

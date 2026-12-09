@@ -18,7 +18,7 @@ Where its members come from:
 - [[dot-add()_5]] - code - src/io/stl.cpp
 - [[Corners_1]] - code - src/io/stl.cpp
 - [[array_10]] - code
-- [[map_6]] - code
+- [[map_7]] - code
 - [[seen__1]] - code - src/io/stl.cpp
 - [[uint32_t_59]] - code
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Corners_1]] - degree 9, connects to 2 communities

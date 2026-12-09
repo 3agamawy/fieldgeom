@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/kernel.h"
+source_file: "src/prim/primitive.cpp"
 type: "code"
 community: "Community 22"
-location: "L93"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:93)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:19)
 
 ```cpp
-  Interval side;      // > 0: p lies on the side the surface normal points to. < 0: the other side
-  IVec3 normal;       // the surface normal at the point (model.h says which way it points)
+  Vec3 normal;  // outward unit normal of the face there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot]] - `defines` [EXTRACTED]
+- [[Foot_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

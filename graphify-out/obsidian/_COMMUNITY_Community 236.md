@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 18
 ---
 
 # Community 236
 
-**Members:** 8 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Quick()]] - code - tests/boundary_test.cpp
-- [[dot-ask()_1]] - code - tests/boundary_test.cpp
-- [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
-- [[Sample_16]] - code
-- [[View_13]] - code
-- [[design()]] - code - tests/boundary_test.cpp
-- [[shared_ptr_23]] - code
-- [[string_52]] - code
+- [[dot-load()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-make()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-no_solids()]] - code - src/gpu/brick_engine.cu
+- [[dot-patches()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-ready()]] - code - src/gpu/brick_engine.cu
+- [[dot-stand()]] - code - src/gpu/brick_engine.cu
+- [[dot-why()]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginebuild()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginecreate()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEngineempty()_1]] - code - src/gpu/brick_engine.cu
+- [[BrickEnginejoin()_1]] - code - src/gpu/brick_engine.cu
+- [[Place_8]] - code
+- [[Tables_6]] - code
+- [[card_there()]] - code - src/gpu/brick_engine.cu
+- [[devices()_1]] - code - src/gpu/brick_engine.cu
+- [[shared_ptr_22]] - code
+- [[unique_ptr_10]] - code
+- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,20 +41,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 338]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 26 edges to [[_COMMUNITY_Community 131]]
+- 9 edges to [[_COMMUNITY_Community 132]]
+- 7 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[dot-view()_1]] - degree 6, connects to 3 communities
-- [[design()]] - degree 5, connects to 3 communities
-- [[dot-Quick()]] - degree 4, connects to 3 communities
-- [[dot-ask()_1]] - degree 5, connects to 2 communities
-- [[string_52]] - degree 3, connects to 1 community
+- [[BrickEnginecreate()_1]] - degree 9, connects to 4 communities
+- [[dot-ready()]] - degree 12, connects to 3 communities
+- [[BrickEnginejoin()_1]] - degree 10, connects to 3 communities
+- [[dot-make()_1]] - degree 10, connects to 3 communities
+- [[BrickEnginebuild()_1]] - degree 9, connects to 3 communities

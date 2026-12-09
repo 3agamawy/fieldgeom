@@ -27,14 +27,14 @@ struct XEdge {
 
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
-- [[curve_7]] - `defines` [EXTRACTED]
+- [[curve_6]] - `defines` [EXTRACTED]
 - [[id_7]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_1]] - `defines` [EXTRACTED]
 - [[t0_2]] - `defines` [EXTRACTED]
 - [[t1_2]] - `defines` [EXTRACTED]
 - [[uint64_t_8]] - `references` [EXTRACTED]
-- [[v0_2]] - `defines` [EXTRACTED]
-- [[v1_2]] - `defines` [EXTRACTED]
+- [[v0_3]] - `defines` [EXTRACTED]
+- [[v1_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_165

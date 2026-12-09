@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 279"
-location: "L22"
+community: "Community 25"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_25
 ---
 
 # centre
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:22](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:22)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:37)
 
-```text
-  double centre[3];
+```cpp
+  std::vector<std::uint32_t> from;        // per step: its leaf, or kPlateFrom + where in `plates`
+  std::vector<std::vector<From>> plates;  // per plate: for each of its 18 faces
+  double centre[3] = {0.0, 0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_2]] - `defines` [EXTRACTED]
+- [[Formula]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_25

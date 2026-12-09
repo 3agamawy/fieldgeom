@@ -47,7 +47,7 @@ double value(const Carrier& c, const Vec3& p) {
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[common_point()]] - `calls` [EXTRACTED]
-- [[crossings()]] - `calls` [EXTRACTED]
+- [[crossings()_1]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [EXTRACTED]
 - [[meet()_1]] - `calls` [EXTRACTED]

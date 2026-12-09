@@ -34,8 +34,8 @@ Unpacked unpack(const std::string& bytes) {
 ## Connections
 - [[dot-result()_2]] - `calls` [EXTRACTED]
 - [[Unpacked]] - `references` [EXTRACTED]
-- [[parse()_1]] - `calls` [EXTRACTED]
+- [[parse()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[string_84]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

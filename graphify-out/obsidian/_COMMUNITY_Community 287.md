@@ -15,15 +15,15 @@ Where its members come from:
 
 ## Members
 - [[Face_24]] - code
-- [[Model_21]] - code
+- [[Model_20]] - code
 - [[basis()_1]] - code - tests/patch_test.cpp
 - [[draw()_1]] - code - tests/patch_test.cpp
-- [[mt19937_64_5]] - code
+- [[mt19937_64_6]] - code
 - [[rewrite()]] - code - tests/patch_test.cpp
 - [[sheet()]] - code - tests/patch_test.cpp
 - [[size_t_35]] - code
 - [[some_knots()]] - code - tests/patch_test.cpp
-- [[uint32_t_56]] - code
+- [[uint32_t_54]] - code
 - [[wavy_block()]] - code - tests/patch_test.cpp
 
 ## Live Query (requires Dataview plugin)

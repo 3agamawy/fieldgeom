@@ -27,7 +27,7 @@ struct Query {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_30]] - `references` [EXTRACTED]
+- [[TEST()_31]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_30]] - `defines` [EXTRACTED]
 - [[edge_21]] - `defines` [EXTRACTED]

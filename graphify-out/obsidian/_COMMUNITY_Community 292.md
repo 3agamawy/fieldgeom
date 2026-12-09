@@ -21,7 +21,7 @@ Where its members come from:
 - [[degree_v]] - code - include/fieldgeom/brep/model.h
 - [[knots_u]] - code - include/fieldgeom/brep/model.h
 - [[knots_v]] - code - include/fieldgeom/brep/model.h
-- [[points_12]] - code - include/fieldgeom/brep/model.h
+- [[points_10]] - code - include/fieldgeom/brep/model.h
 - [[rows]] - code - include/fieldgeom/brep/model.h
 - [[weights_1]] - code - include/fieldgeom/brep/model.h
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 38"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_169
 ---
 
 # scene.h
@@ -206,7 +206,7 @@ Opening comment:
 
 ## Connections
 - [[DesignFaces]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Memory_1]] - `contains` [EXTRACTED]
 - [[NewSize]] - `contains` [EXTRACTED]
 - [[PatchInfo]] - `contains` [EXTRACTED]
@@ -217,6 +217,7 @@ Opening comment:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
+- [[census.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -241,11 +242,11 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_33]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_169

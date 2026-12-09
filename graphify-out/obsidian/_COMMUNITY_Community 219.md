@@ -1,11 +1,11 @@
 ---
 type: community
-members: 83
+members: 78
 ---
 
 # Community 219
 
-**Members:** 83 nodes
+**Members:** 78 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -31,7 +31,6 @@ Where its members come from:
 - [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
 - [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
-- [[Features_2]] - code
 - [[Graph]] - code - include/fieldgeom/graph/graph.h
 - [[Graphactive_inputs()]] - code - src/graph/graph.cpp
 - [[Graphadd()]] - code - src/graph/graph.cpp
@@ -49,16 +48,15 @@ Where its members come from:
 - [[Kind_14]] - code
 - [[KindInfo]] - code - src/graph/graph.cpp
 - [[Node]] - code - include/fieldgeom/graph/graph.h
-- [[Node_9]] - code
+- [[Node_10]] - code
 - [[Param]] - code - include/fieldgeom/graph/graph.h
 - [[ParamId]] - code - include/fieldgeom/graph/graph.h
 - [[ResourceId]] - code - include/fieldgeom/graph/graph.h
 - [[Scalar]] - code - include/fieldgeom/graph/graph.h
 - [[args]] - code - include/fieldgeom/graph/graph.h
 - [[args_1]] - code - src/graph/graph.cpp
-- [[array_7]] - code
+- [[array_6]] - code
 - [[check_node()]] - code - src/graph/graph.cpp
-- [[count_references()]] - code - src/graph/feature.cpp
 - [[describe()_1]] - code - src/graph/graph.cpp
 - [[error()]] - code - src/graph/graph.cpp
 - [[graph.cpp]] - code - src/graph/graph.cpp
@@ -79,24 +77,21 @@ Where its members come from:
 - [[name_22]] - code - src/graph/graph.cpp
 - [[next_node_]] - code - include/fieldgeom/graph/graph.h
 - [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[owner_of()]] - code - src/graph/feature.cpp
-- [[reaches()]] - code - src/graph/feature.cpp
-- [[resolve()]] - code - src/graph/feature.cpp
 - [[resources]] - code - include/fieldgeom/graph/graph.h
-- [[span_11]] - code
-- [[span_12]] - code
+- [[span_14]] - code
+- [[span_15]] - code
+- [[string_45]] - code
 - [[string_46]] - code
-- [[string_47]] - code
-- [[string_view_14]] - code
+- [[string_view_15]] - code
 - [[supported]] - code - src/graph/graph.cpp
 - [[suppressed]] - code - include/fieldgeom/graph/graph.h
 - [[to_json()]] - code - src/graph/shape.cpp
-- [[uint64_t_22]] - code
-- [[uint8_t_2]] - code
-- [[v_7]] - code - include/fieldgeom/graph/graph.h
+- [[uint64_t_19]] - code
+- [[uint8_t_3]] - code
+- [[v_8]] - code - include/fieldgeom/graph/graph.h
 - [[value_2]] - code - include/fieldgeom/graph/graph.h
-- [[vector_50]] - code
 - [[vector_51]] - code
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -106,43 +101,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 35]]
+- 27 edges to [[_COMMUNITY_Community 115]]
 - 11 edges to [[_COMMUNITY_Community 79]]
 - 10 edges to [[_COMMUNITY_Community 18]]
 - 8 edges to [[_COMMUNITY_Community 53]]
-- 8 edges to [[_COMMUNITY_Community 115]]
 - 7 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 6 edges to [[_COMMUNITY_Community 141]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 224]]
 - 4 edges to [[_COMMUNITY_Community 58]]
 - 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 84]]
 - 3 edges to [[_COMMUNITY_Community 254]]
-- 3 edges to [[_COMMUNITY_Community 258]]
 - 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 334]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Graph]] - degree 99, connects to 23 communities
+- [[Graph]] - degree 99, connects to 21 communities
 - [[Scalar]] - degree 13, connects to 8 communities
 - [[graph.cpp]] - degree 27, connects to 6 communities
 - [[to_json()]] - degree 13, connects to 6 communities

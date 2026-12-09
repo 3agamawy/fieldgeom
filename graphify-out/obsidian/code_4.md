@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/diagnostic.h"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 32"
-location: "L29"
+community: "Community 300"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_300
 ---
 
 # code
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:29)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:450)
 
 ```cpp
-  std::string code;             // stable identifier, e.g. "step.syntax"
+  const char* data;                   // goes between the standard head and tail
+  const char* code;                   // the diagnostic expected
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Diagnostic]] - `defines` [EXTRACTED]
+- [[Damage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_300

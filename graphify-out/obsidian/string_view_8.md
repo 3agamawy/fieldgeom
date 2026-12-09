@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[shape_scene()]] - `references` [EXTRACTED]
+- [[dot-report()_6]] - `references` [EXTRACTED]
+- [[dot-report()_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

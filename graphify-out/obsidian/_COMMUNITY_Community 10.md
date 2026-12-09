@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 53
 ---
 
 # Community 10
 
-**Members:** 52 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -31,6 +31,7 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -75,17 +76,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 149]]
-- 7 edges to [[_COMMUNITY_Community 284]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 201]]
+- 7 edges to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 149]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[Schema]] - degree 19, connects to 4 communities
-- [[schema.cpp]] - degree 16, connects to 4 communities
 - [[Ent]] - degree 14, connects to 4 communities
+- [[Readeris()]] - degree 7, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 3 communities
 - [[Role]] - degree 10, connects to 2 communities
-- [[dot-principal()]] - degree 3, connects to 2 communities

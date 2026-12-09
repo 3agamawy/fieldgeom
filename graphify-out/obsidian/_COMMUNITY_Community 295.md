@@ -14,15 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Piece_1]] - code - bench/freeform_trial.h
-- [[c_4]] - code - bench/freeform_trial.h
-- [[centre_6]] - code - bench/freeform_trial.h
-- [[ends_3]] - code - bench/freeform_trial.h
-- [[err_4]] - code - bench/freeform_trial.h
-- [[loss]] - code - bench/freeform_trial.h
-- [[root_4]] - code - bench/freeform_trial.h
-- [[uv_2]] - code - bench/freeform_trial.h
-- [[vary]] - code - bench/freeform_trial.h
+- [[Tally]] - code - src/feature/check.cpp
+- [[bound_only_2]] - code - src/feature/check.cpp
+- [[covered_1]] - code - src/feature/check.cpp
+- [[has_1]] - code - src/feature/check.cpp
+- [[samples_4]] - code - src/feature/check.cpp
+- [[shown_1]] - code - src/feature/check.cpp
+- [[shows_1]] - code - src/feature/check.cpp
+- [[uint8_t_4]] - code
+- [[unknown_5]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 334]]
 
 ## Top bridge nodes
-- [[Piece_1]] - degree 11, connects to 2 communities
+- [[Tally]] - degree 12, connects to 1 community

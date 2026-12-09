@@ -1006,7 +1006,7 @@ Opening comment:
 - [[from_spline()]] - `contains` [EXTRACTED]
 - [[keep_one_stretch()]] - `contains` [EXTRACTED]
 - [[mix()]] - `contains` [EXTRACTED]
-- [[moved()_1]] - `contains` [EXTRACTED]
+- [[moved()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[patches_of()]] - `contains` [EXTRACTED]

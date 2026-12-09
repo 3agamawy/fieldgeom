@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_5]] - code - include/fieldgeom/brep/kernel.h
-- [[point_9]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_3]] - code
+- [[distance_3]] - code - include/fieldgeom/brep/kernel.h
+- [[point_8]] - code - include/fieldgeom/brep/kernel.h
+- [[uint8_t_5]] - code
 - [[where]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
@@ -28,7 +28,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 

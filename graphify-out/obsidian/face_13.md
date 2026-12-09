@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
 community: "Community 211"
-location: "L484"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:484](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:484)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:286](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:286)
 
 ```cpp
   std::uint32_t face;
@@ -22,6 +22,6 @@ in [[primformula.h]] · [include/fieldgeom/prim/formula.h:484](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[Near_1]] - `defines` [EXTRACTED]
+- [[Foot_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 271"
-location: "L129"
+community: "Community 25"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_25
 ---
 
 # kind
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:129](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:129)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:28)
 
 ```cpp
-  std::string_view kind;
+    double round = 0.0;  // of a plate
+    std::uint32_t kind = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[KindRule]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_25

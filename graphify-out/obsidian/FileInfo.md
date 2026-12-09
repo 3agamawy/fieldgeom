@@ -46,8 +46,8 @@ struct FileInfo {
 - [[schemas]] - `defines` [EXTRACTED]
 - [[string_14]] - `references` [EXTRACTED]
 - [[time_stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
+- [[uint32_t_13]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 - [[vector_19]] - `references` [EXTRACTED]
 - [[write_file()]] - `references` [EXTRACTED]
 

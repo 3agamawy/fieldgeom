@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_225
 ---
 
 # faces.cpp
@@ -284,8 +284,8 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cut_at_faces()]] - `contains` [EXTRACTED]
 - [[faces.h]] - `imports` [EXTRACTED]
-- [[map_13]] - `imports` [EXTRACTED]
+- [[map_14]] - `imports` [EXTRACTED]
 - [[tuple_2]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_225

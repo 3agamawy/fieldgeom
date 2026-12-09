@@ -19,26 +19,26 @@ Where its members come from:
 - [[Near_1]] - code - include/fieldgeom/prim/formula.h
 - [[View_1]] - code - include/fieldgeom/prim/formula.h
 - [[all_steps()]] - code - include/fieldgeom/prim/formula.h
-- [[at_15]] - code - include/fieldgeom/prim/formula.h
+- [[at_14]] - code - include/fieldgeom/prim/formula.h
 - [[cell_2]] - code - include/fieldgeom/prim/formula.h
 - [[centre_1]] - code - include/fieldgeom/prim/formula.h
 - [[count_7]] - code - include/fieldgeom/prim/formula.h
 - [[e_2]] - code - include/fieldgeom/prim/formula.h
 - [[edge_count]] - code - include/fieldgeom/prim/formula.h
 - [[edges_3]] - code - include/fieldgeom/prim/formula.h
-- [[face_12]] - code - include/fieldgeom/prim/formula.h
 - [[face_13]] - code - include/fieldgeom/prim/formula.h
+- [[face_14]] - code - include/fieldgeom/prim/formula.h
 - [[grown_1]] - code - include/fieldgeom/prim/formula.h
 - [[hair]] - code - include/fieldgeom/prim/formula.h
-- [[map_11]] - code - include/fieldgeom/prim/formula.h
+- [[map_12]] - code - include/fieldgeom/prim/formula.h
 - [[map_cell()]] - code - include/fieldgeom/prim/formula.h
 - [[map_end()]] - code - include/fieldgeom/prim/formula.h
-- [[out_5]] - code - include/fieldgeom/prim/formula.h
+- [[out_6]] - code - include/fieldgeom/prim/formula.h
 - [[point()]] - code - include/fieldgeom/prim/formula.h
 - [[spaces]] - code - include/fieldgeom/prim/formula.h
 - [[steps_2]] - code - include/fieldgeom/prim/formula.h
 - [[to_2]] - code - include/fieldgeom/prim/formula.h
-- [[uint32_t_39]] - code
+- [[uint32_t_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,12 +54,12 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 214]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 195]]
 - 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
 - [[View_1]] - degree 26, connects to 5 communities
-- [[uint32_t_39]] - degree 15, connects to 5 communities
+- [[uint32_t_35]] - degree 15, connects to 5 communities
 - [[map_cell()]] - degree 10, connects to 5 communities
 - [[Near_1]] - degree 7, connects to 2 communities
 - [[Foot_1]] - degree 6, connects to 2 communities

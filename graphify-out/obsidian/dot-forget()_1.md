@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L130"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::forget` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:130)
+`fg::api::GpuKeeper::forget` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:131)
 
 ```cpp
   void forget(const compile::Program* program);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:589](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:589):
+Defined at [src/api/gpu_evaluator.cpp:591](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:591):
 
 ```cpp
 void GpuKeeper::forget(const compile::Program* program) {

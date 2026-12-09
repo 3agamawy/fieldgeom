@@ -70,7 +70,7 @@ struct Model {
 - [[string_8]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
 - [[table_1]] - `defines` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
 - [[unique_ptr_1]] - `references` [EXTRACTED]
 - [[view_5]] - `defines` [EXTRACTED]
 

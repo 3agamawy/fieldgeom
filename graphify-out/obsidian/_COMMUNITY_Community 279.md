@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 279
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Node_11]] - code
-- [[Side_15]] - code
-- [[View_2]] - code - bench/freeform_trial.cu
-- [[answer()]] - code - bench/freeform_trial.cu
-- [[ask()_2]] - code - bench/freeform_trial.cu
-- [[centre_4]] - code - bench/freeform_trial.cu
-- [[double4]] - code
-- [[nodes_5]] - code - bench/freeform_trial.cu
-- [[pieces_3]] - code - bench/freeform_trial.cu
-- [[side_nodes_1]] - code - bench/freeform_trial.cu
-- [[sides_3]] - code - bench/freeform_trial.cu
+- [[Kind]] - code - bench/census.cpp
+- [[count_11]] - code - bench/census.cpp
+- [[files]] - code - bench/census.cpp
+- [[ignored_1]] - code - bench/census.cpp
+- [[reported]] - code - bench/census.cpp
+- [[string_68]] - code
+- [[treatment_1]] - code - bench/census.cpp
+- [[uint64_t_24]] - code
+- [[used_3]] - code - bench/census.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,11 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 303]]
-- 1 edge to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[View_2]] - degree 14, connects to 2 communities
-- [[answer()]] - degree 6, connects to 2 communities
-- [[ask()_2]] - degree 4, connects to 1 community
+- [[Kind]] - degree 9, connects to 1 community

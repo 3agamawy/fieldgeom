@@ -100,7 +100,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Memory]] - `contains` [EXTRACTED]
 - [[Table]] - `contains` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
@@ -110,7 +110,7 @@ Opening comment:
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

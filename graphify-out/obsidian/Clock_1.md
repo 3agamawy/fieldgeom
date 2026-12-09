@@ -1,8 +1,8 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "bench/census.cpp"
 type: "code"
 community: "Community 225"
-location: "L36"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:36)
-
-```cpp
-using Clock = std::chrono::steady_clock;
-```
+`bench/census.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[census.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

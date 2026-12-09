@@ -1,12 +1,12 @@
 ---
-source_file: "tests/smoke_test.cpp"
+source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 251"
-location: "L8"
+community: "Community 238"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_238
 ---
 
 # TEST()
@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[smoke_test.cpp]] · [tests/smoke_test.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
+in [[determinism_test.cpp]] · [tests/determinism_test.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Smoke.VersionMatchesBuild`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/smoke_test.cpp:8)
+- [`Determinism.TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
 <!-- context:end -->
 
 ## Connections
-- [[Smoke]] - `references` [EXTRACTED]
-- [[VersionMatchesBuild]] - `references` [EXTRACTED]
-- [[smoke_test.cpp]] - `contains` [EXTRACTED]
+- [[Determinism]] - `references` [EXTRACTED]
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - `references` [EXTRACTED]
+- [[determinism_test.cpp]] - `contains` [EXTRACTED]
+- [[digest_of()]] - `calls` [EXTRACTED]
+- [[update_wanted()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_238

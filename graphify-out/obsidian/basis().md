@@ -33,9 +33,9 @@ double basis(const std::vector<double>& u, std::size_t i, std::uint32_t p, doubl
 ## Connections
 - [[basis()]] - `calls` [EXTRACTED]
 - [[by_definition()_1]] - `calls` [EXTRACTED]
-- [[size_t_6]] - `references` [EXTRACTED]
+- [[size_t_5]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_12]] - `references` [EXTRACTED]
-- [[vector_15]] - `references` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[vector_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_127

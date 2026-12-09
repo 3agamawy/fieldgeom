@@ -56,7 +56,7 @@ std::string index_page(const std::vector<Viewed>& rows) {
 - [[Viewed]] - `references` [EXTRACTED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[html_text()]] - `calls` [EXTRACTED]
-- [[string_63]] - `references` [EXTRACTED]
+- [[string_69]] - `references` [EXTRACTED]
 - [[vector_74]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [EXTRACTED]
 

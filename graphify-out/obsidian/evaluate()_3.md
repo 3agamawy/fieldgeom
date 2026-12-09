@@ -41,8 +41,8 @@ __device__ Spot evaluate(const float3 (&c)[4][4], float s, float t) {
 ## Connections
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()]] - `calls` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 - [[near_points()]] - `calls` [INFERRED]
-- [[run()_1]] - `calls` [INFERRED]
+- [[run()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_270

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 102
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,7 +24,6 @@ Where its members come from:
 - [[exact_codes]] - code - tests/reader_test.cpp
 - [[expect_accounting()]] - code - tests/reader_test.cpp
 - [[expect_assembly()]] - code - tests/reader_test.cpp
-- [[expect_diagnostics()]] - code - tests/reader_test.cpp
 - [[expected_files()]] - code - tests/reader_test.cpp
 - [[group_3]] - code - tests/reader_test.cpp
 - [[instances]] - code - tests/reader_test.cpp
@@ -42,11 +41,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 76]]
+- 8 edges to [[_COMMUNITY_Community 92]]
 - 3 edges to [[_COMMUNITY_Community 125]]
 - 3 edges to [[_COMMUNITY_Community 128]]
 - 3 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 134]]
@@ -55,8 +54,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[XFile]] - degree 18, connects to 5 communities
+- [[XFile]] - degree 18, connects to 6 communities
 - [[vector_3]] - degree 10, connects to 5 communities
-- [[TEST_P()]] - degree 9, connects to 3 communities
-- [[expect_diagnostics()]] - degree 6, connects to 3 communities
+- [[TEST_P()]] - degree 9, connects to 4 communities
 - [[expect_accounting()]] - degree 4, connects to 3 communities
+- [[expected_files()]] - degree 6, connects to 2 communities

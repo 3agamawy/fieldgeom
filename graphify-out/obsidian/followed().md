@@ -108,7 +108,7 @@ void followed(const Carrier& a, const Carrier& b, const Box3& box, std::vector<C
 - [[Curve_19]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
-- [[crossings()]] - `calls` [EXTRACTED]
+- [[crossings()_1]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `calls` [EXTRACTED]
 - [[follow()_1]] - `calls` [EXTRACTED]
@@ -120,6 +120,6 @@ void followed(const Carrier& a, const Carrier& b, const Box3& box, std::vector<C
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[size_of()]] - `calls` [EXTRACTED]
 - [[to_chord()]] - `calls` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[vector_108]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

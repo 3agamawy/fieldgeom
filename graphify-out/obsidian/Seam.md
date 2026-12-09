@@ -30,7 +30,7 @@ struct Seam {
 ## Connections
 - [[SolidCheck]] - `references` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
-- [[edge_20]] - `defines` [EXTRACTED]
+- [[edge_19]] - `defines` [EXTRACTED]
 - [[faces_13]] - `defines` [EXTRACTED]
 - [[gap]] - `defines` [EXTRACTED]
 - [[uint32_t_75]] - `references` [EXTRACTED]

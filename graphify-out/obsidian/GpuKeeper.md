@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L125"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:125](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:125)
+`fg::api::GpuKeeper` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:126)
 
 ```cpp
 // The evaluators of every scene that was asked about and not forgotten, so that the next job on
@@ -55,12 +55,12 @@ struct GpuKeeper {
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[Held]] - `defines` [EXTRACTED]
 - [[Kept_1]] - `contains` [EXTRACTED]
-- [[budget__1]] - `defines` [EXTRACTED]
+- [[budget_]] - `defines` [EXTRACTED]
 - [[card_]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[mutex_2]] - `references` [EXTRACTED]
-- [[mutex__3]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
+- [[mutex__2]] - `defines` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
 - [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

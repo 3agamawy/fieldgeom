@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 116
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,16 +29,17 @@ Where its members come from:
 - [[longer()]] - code - src/brep/patch_math.h
 - [[low_point()]] - code - src/brep/patch_math.h
 - [[minus()]] - code - src/brep/patch_math.h
+- [[moved()]] - code - src/brep/patch.cpp
 - [[one_low_point()]] - code - src/brep/patch_math.h
 - [[patch_math.h]] - code - src/brep/patch_math.h
 - [[place()]] - code - src/brep/patch_math.h
-- [[size_t_5]] - code
+- [[size_t_4]] - code
 - [[times()_2]] - code - src/brep/patch_math.h
 - [[u]] - code - src/brep/patch_math.h
 - [[uu]] - code - src/brep/patch_math.h
 - [[uv]] - code - src/brep/patch_math.h
-- [[v_2]] - code - src/brep/patch_math.h
-- [[vector_9]] - code
+- [[v_3]] - code - src/brep/patch_math.h
+- [[vector_11]] - code
 - [[vv]] - code - src/brep/patch_math.h
 - [[w]] - code - include/fieldgeom/brep/patch.h
 - [[x_2]] - code - include/fieldgeom/brep/patch.h
@@ -53,21 +54,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 190]]
+- 7 edges to [[_COMMUNITY_Community 190]]
+- 6 edges to [[_COMMUNITY_Community 87]]
 - 5 edges to [[_COMMUNITY_Community 56]]
 - 4 edges to [[_COMMUNITY_Community 153]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 312]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 210]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Control]] - degree 34, connects to 7 communities
 - [[patch_math.h]] - degree 24, connects to 5 communities
+- [[moved()]] - degree 4, connects to 2 communities
 - [[low_point()]] - degree 6, connects to 1 community
 - [[one_low_point()]] - degree 5, connects to 1 community
-- [[divided()]] - degree 4, connects to 1 community

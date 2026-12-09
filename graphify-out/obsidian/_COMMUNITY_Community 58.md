@@ -28,7 +28,7 @@ Where its members come from:
 - [[Sample_21]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
 - [[Shape_24]] - code
-- [[TEST()_28]] - code - tests/shape_test.cpp
+- [[TEST()_29]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
@@ -42,9 +42,9 @@ Where its members come from:
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_93]] - code
+- [[string_97]] - code
 - [[uint64_t_38]] - code
-- [[vector_104]] - code
+- [[vector_99]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,7 +61,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
-- [[TEST()_28]] - degree 22, connects to 2 communities
+- [[TEST()_29]] - degree 22, connects to 2 communities
 - [[block_with_hole()_2]] - degree 6, connects to 2 communities
 - [[one_of_everything()]] - degree 6, connects to 2 communities
 - [[points()]] - degree 5, connects to 2 communities

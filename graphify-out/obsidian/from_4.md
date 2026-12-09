@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 291"
-location: "L91"
+community: "Community 344"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_344
 ---
 
 # from
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:91)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:58)
 
 ```cpp
-  Vec3 from;  // the ends of the part, and of what stands in for it
+  std::uint64_t allowed = 0;  // bytes, for all scenes together
+  std::uint64_t used = 0;     // what their bricks take now
+  std::string from;           // where `allowed` came from
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[MemoryUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_291
+#graphify/code #graphify/EXTRACTED #community/Community_344

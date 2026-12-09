@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 38"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_87
 ---
 
 # freeform_trial.h
@@ -136,8 +136,8 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.cu]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_87

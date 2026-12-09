@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 353"
 location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_353
 ---
 
 # ApexSide
@@ -38,8 +38,8 @@ struct ApexSide {
 ## Connections
 - [[Tri]] - `references` [EXTRACTED]
 - [[apex_side()]] - `references` [EXTRACTED]
-- [[clear]] - `defines` [EXTRACTED]
+- [[clear_1]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[in_2]] - `defines` [EXTRACTED]
+- [[in_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_353

@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 200"
-location: "L99"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:99)
+`fg::api::DesignBricks::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:100)
 
 ```cpp
   std::shared_ptr<GpuEvaluator> get(std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:520](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:520):
+Defined at [src/api/gpu_evaluator.cpp:522](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:522):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
@@ -69,6 +69,6 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 - [[megabytes()]] - `calls` [EXTRACTED]
 - [[shared_ptr_17]] - `references` [EXTRACTED]
 - [[string_38]] - `references` [EXTRACTED]
-- [[use_5]] - `calls` [EXTRACTED]
+- [[use_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_200

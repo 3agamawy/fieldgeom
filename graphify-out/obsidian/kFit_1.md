@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 95"
-location: "L88"
+community: "Community 26"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_26
 ---
 
 # kFit
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:88)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:146)
 
 ```cpp
-  static constexpr std::size_t kMost = 400000;  // pieces: beyond that they are not cut any more
-  static constexpr double kFit = 1e-5;
+  static constexpr std::size_t kMostParts = 32;        // unless that makes more parts than this
+  static constexpr double kFit = 5e-5;    // cut until a piece is this near to the face,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchExport_1]] - `defines` [EXTRACTED]
+- [[PatchExport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_26

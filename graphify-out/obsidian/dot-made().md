@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 310"
-location: "L100"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks::made` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:100)
+`fg::api::DesignBricks::made` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:101)
 
 ```cpp
   std::shared_ptr<GpuEvaluator> made() const;  // null: not yet
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:551](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:551):
+Defined at [src/api/gpu_evaluator.cpp:553](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:553):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> DesignBricks::made() const {

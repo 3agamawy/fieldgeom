@@ -19,7 +19,7 @@ Where its members come from:
 - [[SolidCheck]] - code - include/fieldgeom/brep/check.h
 - [[boundary_edges]] - code - include/fieldgeom/brep/check.h
 - [[closed_6]] - code - include/fieldgeom/brep/check.h
-- [[edge_20]] - code - include/fieldgeom/brep/check.h
+- [[edge_19]] - code - include/fieldgeom/brep/check.h
 - [[edges_6]] - code - include/fieldgeom/brep/check.h
 - [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
 - [[faces_13]] - code - include/fieldgeom/brep/check.h
@@ -35,13 +35,13 @@ Where its members come from:
 - [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
 - [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces_7]] - code - include/fieldgeom/brep/check.h
+- [[pieces_9]] - code - include/fieldgeom/brep/check.h
 - [[shared_edges]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[turned_loops]] - code - include/fieldgeom/brep/check.h
 - [[uint32_t_75]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_108]] - code
+- [[vector_103]] - code
 - [[vertices_3]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -53,14 +53,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
 - [[SolidCheck]] - degree 14, connects to 4 communities
 - [[ShellCheck]] - degree 20, connects to 3 communities
 - [[Seam]] - degree 6, connects to 1 community
-- [[vector_108]] - degree 2, connects to 1 community
+- [[vector_103]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 276
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ran]] - code - tests/cli_test.cpp
-- [[code_3]] - code - tests/cli_test.cpp
-- [[count()]] - code - tests/cli_test.cpp
-- [[err_3]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[out_6]] - code - tests/cli_test.cpp
-- [[run()_4]] - code - tests/cli_test.cpp
-- [[size_t_32]] - code
-- [[string_view_20]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_71]] - code
+- [[Result_3]] - code
+- [[append_key()]] - code - bench/harness.cpp
+- [[append_number()]] - code - bench/harness.cpp
+- [[append_string()_1]] - code - bench/harness.cpp
+- [[int64_t_6]] - code
+- [[peak_memory_bytes()]] - code - bench/harness.cpp
+- [[string_66]] - code
+- [[to_json()_1]] - code - bench/harness.cpp
+- [[uint64_t_23]] - code
+- [[vector_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 169]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 210]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 259]]
+- 3 edges to [[_COMMUNITY_Community 303]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 356]]
 
 ## Top bridge nodes
-- [[count()]] - degree 5, connects to 3 communities
-- [[run()_4]] - degree 5, connects to 3 communities
-- [[Ran]] - degree 6, connects to 2 communities
-- [[next_text()]] - degree 4, connects to 2 communities
-- [[number_at()]] - degree 4, connects to 2 communities
+- [[to_json()_1]] - degree 12, connects to 4 communities
+- [[string_66]] - degree 6, connects to 2 communities
+- [[append_key()]] - degree 5, connects to 2 communities
+- [[append_string()_1]] - degree 5, connects to 2 communities
+- [[peak_memory_bytes()]] - degree 3, connects to 2 communities

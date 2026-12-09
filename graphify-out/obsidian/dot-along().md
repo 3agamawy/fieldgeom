@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 278"
+community: "Community 74"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_74
 ---
 
 # .along()
@@ -41,7 +41,7 @@ Vec3 Curve::along(double t) const {
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[Curve]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[crossings()]] - `calls` [INFERRED]
+- [[crossings()_1]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_74

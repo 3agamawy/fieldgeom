@@ -26,10 +26,10 @@ struct NearEdges {
 <!-- context:end -->
 
 ## Connections
-- [[Nearest_3]] - `references` [EXTRACTED]
+- [[Nearest_4]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[near_4]] - `defines` [EXTRACTED]
+- [[near_5]] - `defines` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
 - [[vector_28]] - `references` [EXTRACTED]
 - [[ways]] - `defines` [EXTRACTED]

@@ -46,7 +46,7 @@ class ImporterRegistry {
 - [[P1.10 engine facade, importer registry, import as a job]] - `implements` [INFERRED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[importers_]] - `defines` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[unique_ptr_18]] - `references` [EXTRACTED]
+- [[vector_115]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

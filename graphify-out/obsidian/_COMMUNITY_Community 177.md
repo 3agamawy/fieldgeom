@@ -1,11 +1,11 @@
 ---
 type: community
-members: 42
+members: 39
 ---
 
 # Community 177
 
-**Members:** 42 nodes
+**Members:** 39 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,40 +21,37 @@ Where its members come from:
 - [[ASlitInsideAFaceBoundsNothing]] - code
 - [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - code
 - [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - code
-- [[FaceSet_7]] - code
 - [[Loop_3]] - code
-- [[Model_13]] - code
+- [[Model_11]] - code
 - [[Profile]] - code - tests/shell_test.cpp
 - [[Side_3]] - code - tests/shell_test.cpp
-- [[TEST()_8]] - code - tests/shell_test.cpp
+- [[TEST()_10]] - code - tests/shell_test.cpp
 - [[Touching]] - code - tests/shell_test.cpp
 - [[along()]] - code - tests/shell_test.cpp
 - [[arc_frame()]] - code - tests/shell_test.cpp
-- [[at_14]] - code - tests/shell_test.cpp
+- [[at_12]] - code - tests/shell_test.cpp
 - [[centre]] - code - tests/shell_test.cpp
-- [[corners_3]] - code - tests/shell_test.cpp
+- [[corners_2]] - code - tests/shell_test.cpp
 - [[draw_out()]] - code - tests/shell_test.cpp
 - [[drawn_out()]] - code - tests/shell_test.cpp
-- [[expect_distance()]] - code - tests/shell_test.cpp
 - [[from_1]] - code - tests/shell_test.cpp
-- [[function_4]] - code
 - [[in_box()]] - code - tests/shell_test.cpp
 - [[in_disc()]] - code - tests/shell_test.cpp
 - [[in_plane()_1]] - code - tests/shell_test.cpp
-- [[inside]] - code - tests/shell_test.cpp
+- [[inside_1]] - code - tests/shell_test.cpp
 - [[left]] - code - tests/shell_test.cpp
-- [[mt19937_64]] - code
 - [[name_17]] - code - tests/shell_test.cpp
 - [[profile_3]] - code - tests/shell_test.cpp
 - [[radius_3]] - code - tests/shell_test.cpp
 - [[regions]] - code - tests/shell_test.cpp
 - [[same()]] - code - tests/shell_test.cpp
+- [[shell_test.cpp]] - code - tests/shell_test.cpp
 - [[sides]] - code - tests/shell_test.cpp
 - [[sweep_of()]] - code - tests/shell_test.cpp
 - [[to_1]] - code - tests/shell_test.cpp
 - [[touching()]] - code - tests/shell_test.cpp
 - [[turn()]] - code - tests/shell_test.cpp
-- [[uint32_t_28]] - code
+- [[uint32_t_24]] - code
 - [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -65,17 +62,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 258]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 258]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[expect_distance()]] - degree 9, connects to 4 communities
-- [[TEST()_8]] - degree 18, connects to 3 communities
+- [[shell_test.cpp]] - degree 29, connects to 5 communities
+- [[TEST()_10]] - degree 18, connects to 3 communities
 - [[Profile]] - degree 16, connects to 2 communities
-- [[Side_3]] - degree 11, connects to 2 communities
-- [[arc_frame()]] - degree 8, connects to 2 communities
+- [[Side_3]] - degree 11, connects to 1 community
+- [[arc_frame()]] - degree 8, connects to 1 community

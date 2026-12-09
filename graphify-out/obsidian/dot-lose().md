@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 152"
+community: "Community 137"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_152
+  - community/Community_137
 ---
 
 # .lose()
@@ -29,4 +29,4 @@ tags:
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[Simulator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_152
+#graphify/code #graphify/INFERRED #community/Community_137

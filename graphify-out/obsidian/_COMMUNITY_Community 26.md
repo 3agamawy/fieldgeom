@@ -32,8 +32,8 @@ Where its members come from:
 - [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
 - [[dot-up()]] - code - src/brep/patch_pieces.cpp
 - [[dot-values()]] - code - src/brep/patch_pieces.cpp
-- [[Cubic]] - code - src/brep/patch_pieces.cpp
-- [[Leaf_12]] - code
+- [[Cubic_1]] - code - src/brep/patch_pieces.cpp
+- [[Leaf_13]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
 - [[Range_3]] - code - src/brep/patch_pieces.cpp
 - [[Stretch2]] - code - src/brep/patch_pieces.cpp
@@ -42,15 +42,15 @@ Where its members come from:
 - [[at_v_]] - code - src/brep/patch_pieces.cpp
 - [[boxes__1]] - code - src/brep/patch_pieces.cpp
 - [[budget__4]] - code - src/brep/patch_pieces.cpp
-- [[c_2]] - code - src/brep/patch_pieces.cpp
+- [[c_4]] - code - src/brep/patch_pieces.cpp
 - [[control_]] - code - src/brep/patch_pieces.cpp
 - [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
 - [[errors_]] - code - src/brep/patch_pieces.cpp
 - [[first__1]] - code - src/brep/patch_pieces.cpp
 - [[kAt]] - code - src/brep/patch_pieces.cpp
-- [[kDeepest_2]] - code - src/brep/patch_pieces.cpp
+- [[kDeepest_3]] - code - src/brep/patch_pieces.cpp
 - [[kFewest]] - code - src/brep/patch_pieces.cpp
-- [[kFit]] - code - src/brep/patch_pieces.cpp
+- [[kFit_1]] - code - src/brep/patch_pieces.cpp
 - [[kInPart]] - code - src/brep/patch_pieces.cpp
 - [[kInf]] - code - src/brep/patch_pieces.cpp
 - [[kLooseUneven]] - code - src/brep/patch_pieces.cpp
@@ -58,11 +58,11 @@ Where its members come from:
 - [[kMostPieces]] - code - src/brep/patch_pieces.cpp
 - [[kMostUneven]] - code - src/brep/patch_pieces.cpp
 - [[kStill]] - code - src/brep/patch_pieces.cpp
-- [[kUneven]] - code - src/brep/patch_pieces.cpp
+- [[kUneven_1]] - code - src/brep/patch_pieces.cpp
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
-- [[middle]] - code - src/brep/patch_pieces.cpp
-- [[off_3]] - code - src/brep/patch_pieces.cpp
+- [[middle_1]] - code - src/brep/patch_pieces.cpp
+- [[off_5]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
 - [[power_]] - code - src/brep/patch_pieces.cpp
@@ -70,20 +70,20 @@ Where its members come from:
 - [[raise_v_]] - code - src/brep/patch_pieces.cpp
 - [[root_]] - code - src/brep/patch_pieces.cpp
 - [[sense__1]] - code - src/brep/patch_pieces.cpp
-- [[size__3]] - code - src/brep/patch_pieces.cpp
+- [[size__2]] - code - src/brep/patch_pieces.cpp
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
-- [[size_t_28]] - code
+- [[size_t_31]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
-- [[span_14]] - code
+- [[span_18]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
 - [[u0_3]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
-- [[uint32_t_48]] - code
+- [[uint32_t_46]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
-- [[v0_5]] - code - src/brep/patch_pieces.cpp
-- [[v1_5]] - code - src/brep/patch_pieces.cpp
+- [[v0_6]] - code - src/brep/patch_pieces.cpp
+- [[v1_6]] - code - src/brep/patch_pieces.cpp
 - [[vector_67]] - code
-- [[with]] - code - src/brep/patch_pieces.cpp
+- [[with_1]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
 

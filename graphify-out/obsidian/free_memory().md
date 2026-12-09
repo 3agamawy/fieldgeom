@@ -23,6 +23,6 @@ std::size_t free_memory(int) { return 0; }
 
 ## Connections
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

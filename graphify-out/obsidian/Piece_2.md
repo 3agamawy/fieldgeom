@@ -40,7 +40,7 @@ struct Piece {
 - [[Patches]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
-- [[c_9]] - `defines` [EXTRACTED]
+- [[c_10]] - `defines` [EXTRACTED]
 - [[ends_4]] - `defines` [EXTRACTED]
 - [[loss_1]] - `defines` [EXTRACTED]
 - [[patch_foot()]] - `references` [EXTRACTED]

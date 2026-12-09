@@ -58,8 +58,8 @@ class History {
 - [[history.h]] - `contains` [EXTRACTED]
 - [[labels__1]] - `defines` [EXTRACTED]
 - [[revisions_]] - `defines` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

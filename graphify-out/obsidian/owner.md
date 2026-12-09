@@ -36,7 +36,7 @@ struct Owner {
 - [[number_3]] - `defines` [EXTRACTED]
 - [[owner_of()]] - `references` [EXTRACTED]
 - [[role_7]] - `defines` [EXTRACTED]
-- [[string_86]] - `references` [EXTRACTED]
-- [[uint32_t_68]] - `references` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
+- [[uint32_t_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

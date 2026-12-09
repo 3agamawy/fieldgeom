@@ -130,7 +130,7 @@ Opening comment:
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cross()_4]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
-- [[dot()_3]] - `contains` [EXTRACTED]
+- [[dot()_4]] - `contains` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]

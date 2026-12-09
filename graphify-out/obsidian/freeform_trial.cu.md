@@ -493,7 +493,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_5]] - `contains` [EXTRACTED]
+- [[Clock_10]] - `contains` [EXTRACTED]
 - [[In]] - `contains` [EXTRACTED]
 - [[Memory_2]] - `contains` [EXTRACTED]
 - [[Spot]] - `contains` [EXTRACTED]
@@ -507,13 +507,13 @@ Opening comment:
 - [[cross()_3]] - `contains` [EXTRACTED]
 - [[cross2()]] - `contains` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
-- [[dot()_6]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
 - [[evaluate()_3]] - `contains` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
-- [[inside()_2]] - `contains` [EXTRACTED]
-- [[look()]] - `contains` [EXTRACTED]
+- [[inside()_3]] - `contains` [EXTRACTED]
+- [[look()_1]] - `contains` [EXTRACTED]
 - [[operator-()]] - `contains` [EXTRACTED]
 - [[search()]] - `contains` [EXTRACTED]
-- [[since()_4]] - `contains` [EXTRACTED]
+- [[since()_7]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_270

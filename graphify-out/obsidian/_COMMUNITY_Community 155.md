@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-PatchTracer()]] - code - src/brep/patch_trim.cpp
 - [[dot-add()_14]] - code - src/brep/patch_trim.cpp
 - [[dot-at_side()]] - code - src/brep/patch_trim.cpp
 - [[dot-follow()_1]] - code - src/brep/patch_trim.cpp
@@ -30,13 +29,13 @@ Where its members come from:
 - [[BoundaryRun]] - code - include/fieldgeom/brep/patch.h
 - [[PatchTracer]] - code - src/brep/patch_trim.cpp
 - [[Sample_2]] - code - src/brep/patch_trim.cpp
-- [[at_9]] - code - include/fieldgeom/brep/patch.h
-- [[at_10]] - code - src/brep/patch_trim.cpp
+- [[at_7]] - code - include/fieldgeom/brep/patch.h
+- [[at_8]] - code - src/brep/patch_trim.cpp
 - [[closed_]] - code - src/brep/patch_trim.cpp
 - [[e_1]] - code - src/brep/patch_trim.cpp
 - [[f_1]] - code - src/brep/patch_trim.cpp
 - [[function_3]] - code
-- [[g_1]] - code - src/brep/patch_trim.cpp
+- [[g_2]] - code - src/brep/patch_trim.cpp
 - [[hi_]] - code - src/brep/patch_trim.cpp
 - [[lo_]] - code - src/brep/patch_trim.cpp
 - [[near_]] - code - src/brep/patch_trim.cpp
@@ -45,6 +44,7 @@ Where its members come from:
 - [[point_]] - code - src/brep/patch_trim.cpp
 - [[samples_]] - code - src/brep/patch_trim.cpp
 - [[sense_]] - code - src/brep/patch_trim.cpp
+- [[span_8]] - code
 - [[steps]] - code - include/fieldgeom/brep/patch.h
 - [[t]] - code - src/brep/patch_trim.cpp
 - [[vector_31]] - code
@@ -65,7 +65,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[dot-settle()_2]] - degree 8, connects to 3 communities
+- [[dot-at_side()]] - degree 6, connects to 3 communities
 - [[dot-walk()_2]] - degree 11, connects to 2 communities
 - [[BoundaryRun]] - degree 8, connects to 2 communities
-- [[dot-at_side()]] - degree 6, connects to 2 communities
 - [[PatchTracer]] - degree 27, connects to 1 community

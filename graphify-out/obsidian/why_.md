@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
-location: "L111"
+community: "Community 218"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_218
 ---
 
 # why_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:111)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:112)
 
 ```cpp
   std::string why_;
@@ -24,4 +24,4 @@ in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:111](vscode://file/C:/Users/3
 ## Connections
 - [[DesignBricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_218

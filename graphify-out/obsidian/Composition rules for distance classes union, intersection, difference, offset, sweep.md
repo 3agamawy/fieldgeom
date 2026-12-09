@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 2"
+community: "Community 168"
 location: "L194"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_168
 ---
 
 # Composition rules for distance classes: union, intersection, difference, offset, sweep
@@ -30,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:195](vscode://file/C:/Users/3agamawy/fiel
 - [[Stock = base minus the union of sweeps exact inside, lower bound outside]] - `references` [EXTRACTED]
 - [[Wang et al. 2024 Implicit Swept Volume SDF]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_168

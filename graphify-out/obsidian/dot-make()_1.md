@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
+community: "Community 236"
 location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_236
 ---
 
 # .make()
@@ -40,8 +40,8 @@ tags:
 - [[dot-ready()]] - `calls` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[Tables_2]] - `references` [EXTRACTED]
+- [[Tables_6]] - `references` [EXTRACTED]
 - [[build_all()]] - `calls` [INFERRED]
-- [[since()_1]] - `calls` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_236

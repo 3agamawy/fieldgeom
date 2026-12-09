@@ -52,7 +52,7 @@ Shape plate_with_two_holes() {
 ## Connections
 - [[Shape_6]] - `references` [EXTRACTED]
 - [[TEST()_3]] - `calls` [EXTRACTED]
-- [[block_with_hole()]] - `calls` [EXTRACTED]
+- [[block_with_hole()_1]] - `calls` [EXTRACTED]
 - [[feature_test.cpp]] - `contains` [EXTRACTED]
 - [[must()]] - `calls` [EXTRACTED]
 

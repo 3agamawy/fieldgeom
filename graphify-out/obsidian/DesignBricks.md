@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
-location: "L91"
+community: "Community 218"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_218
 ---
 
 # DesignBricks
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:91)
+`fg::api::DesignBricks` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:92)
 
 ```cpp
 // The faces of a design on the card, made the first time somebody needs them, within what the
@@ -56,17 +56,17 @@ class DesignBricks {
 - [[FormulaEvaluator]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[Held]] - `references` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
-- [[budget_]] - `defines` [EXTRACTED]
+- [[Scene_14]] - `references` [EXTRACTED]
+- [[budget__3]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[mutex_2]] - `references` [EXTRACTED]
-- [[mutex__2]] - `defines` [EXTRACTED]
-- [[scene_]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[string_17]] - `references` [EXTRACTED]
-- [[threads__1]] - `defines` [EXTRACTED]
+- [[mutex__4]] - `defines` [EXTRACTED]
+- [[scene__1]] - `defines` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
+- [[threads__3]] - `defines` [EXTRACTED]
 - [[tried_]] - `defines` [EXTRACTED]
 - [[uint64_t_9]] - `references` [EXTRACTED]
 - [[why_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_218

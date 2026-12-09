@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 278"
+community: "Community 261"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_261
 ---
 
 # bezier
@@ -26,4 +26,4 @@ in [[curves.h]] · [src/boundary/curves.h:57](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_261

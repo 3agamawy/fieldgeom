@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 272"
+community: "Community 255"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_255
 ---
 
 # Apply
@@ -103,7 +103,7 @@ struct Apply {
 
 ## Connections
 - [[dot-operator()()_2]] - `method` [EXTRACTED]
-- [[Shape_18]] - `references` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_255

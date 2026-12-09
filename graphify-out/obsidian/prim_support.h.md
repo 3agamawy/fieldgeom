@@ -259,9 +259,9 @@ Opening comment:
 - [[rect()]] - `contains` [EXTRACTED]
 - [[sample_surface()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[turned()]] - `contains` [EXTRACTED]
-- [[unit()_1]] - `contains` [EXTRACTED]
+- [[unit()_2]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 - [[width()]] - `contains` [EXTRACTED]
 

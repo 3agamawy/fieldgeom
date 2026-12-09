@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 338
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[look()_1]] - code - bench/formula_gaps.cpp
-- [[main()_6]] - code - bench/formula_gaps.cpp
-- [[size_t_42]] - code
-- [[string_80]] - code
+- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
+- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
+- [[Rules for the run_1]] - document - docs/plans/VIEWER_FIXES.md
+- [[The table after each item]] - document - docs/plans/VIEWER_FIXES.md
+- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
+- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[look()_1]] - degree 5, connects to 2 communities
-- [[main()_6]] - degree 2, connects to 1 community
+- [[Plan the eleven fixes from the test of the web viewer]] - degree 4, connects to 1 community

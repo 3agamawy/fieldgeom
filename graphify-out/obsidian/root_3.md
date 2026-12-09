@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 254"
-location: "L38"
+community: "Community 245"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_245
 ---
 
 # root
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:38)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:34)
 
 ```cpp
-  NodeId root;
+  std::uint32_t root;  // the nodes over the sides of its face. kNone: the boundary is not near
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part_4]] - `defines` [EXTRACTED]
+- [[Piece_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_245

@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "bench/census.cpp"
 type: "code"
-community: "Community 25"
-location: "L79"
+community: "Community 279"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_279
 ---
 
 # used
@@ -14,14 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:79)
-
-```cpp
-  bool used = false;
-```
+`bench/census.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[Group_1]] - `defines` [EXTRACTED]
+- [[Kind]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_279

@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 142"
-location: "L131"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::memory` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:131)
+`fg::api::GpuKeeper::memory` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:132)
 
 ```cpp
   MemoryUse memory() const { return budget_->use(); }

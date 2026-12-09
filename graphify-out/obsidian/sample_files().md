@@ -46,8 +46,8 @@ std::vector<fs::path> sample_files() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
-- [[path_6]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[path_7]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
 - [[top_folder()]] - `calls` [EXTRACTED]
 - [[vector_32]] - `references` [EXTRACTED]

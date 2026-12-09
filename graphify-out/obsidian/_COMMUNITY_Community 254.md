@@ -24,13 +24,13 @@ Where its members come from:
 - [[TheWayOfWritingDoesNotMatter_1]] - code
 - [[WhatHasNoFormulaSaysSo]] - code
 - [[everything()]] - code - tests/shape_fingerprint_test.cpp
-- [[graph_1]] - code - tests/shape_fingerprint_test.cpp
+- [[graph_2]] - code - tests/shape_fingerprint_test.cpp
 - [[pair_5]] - code
 - [[part_of()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[parts()]] - code - tests/shape_fingerprint_test.cpp
 - [[placed()_1]] - code - tests/shape_fingerprint_test.cpp
-- [[root_3]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_64]] - code
+- [[root_4]] - code - tests/shape_fingerprint_test.cpp
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,7 +42,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 322"
-location: "L69"
+community: "Community 37"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_37
 ---
 
 # norm()
@@ -14,19 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:69)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:54](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:54)
 
-```cpp
-inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
+```python
+def norm(a):
+    return math.sqrt(dot(a, a))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[direction()]] - `calls` [EXTRACTED]
-- [[ivec.h]] - `contains` [EXTRACTED]
-- [[sqr_norm()]] - `calls` [EXTRACTED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[check_solid()]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [EXTRACTED]
+- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[math]] - `calls` [EXTRACTED]
+- [[point_line_distance()]] - `calls` [EXTRACTED]
+- [[surf_project()]] - `calls` [EXTRACTED]
+- [[tw()]] - `calls` [EXTRACTED]
+- [[unit()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_37

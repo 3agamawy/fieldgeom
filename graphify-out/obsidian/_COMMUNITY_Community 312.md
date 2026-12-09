@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
-- [[at_25]] - code - include/fieldgeom/brep/patch.h
+- [[at_24]] - code - include/fieldgeom/brep/patch.h
 - [[u_5]] - code - include/fieldgeom/brep/patch.h
 - [[uu_2]] - code - include/fieldgeom/brep/patch.h
 - [[uv_3]] - code - include/fieldgeom/brep/patch.h
-- [[v_9]] - code - include/fieldgeom/brep/patch.h
+- [[v_10]] - code - include/fieldgeom/brep/patch.h
 - [[vv_2]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)

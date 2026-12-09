@@ -48,7 +48,7 @@ struct FaceSetSample {
 - [[Interval]] - `references` [EXTRACTED]
 - [[SignBy]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[clear_1]] - `defines` [EXTRACTED]
+- [[clear]] - `defines` [EXTRACTED]
 - [[closest_1]] - `defines` [EXTRACTED]
 - [[face_22]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
@@ -57,7 +57,7 @@ struct FaceSetSample {
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
 - [[value_4]] - `defines` [EXTRACTED]
 

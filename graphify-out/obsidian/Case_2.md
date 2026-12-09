@@ -41,9 +41,9 @@ struct Case {
 - [[prepare()_1]] - `references` [EXTRACTED]
 - [[shape_25]] - `defines` [EXTRACTED]
 - [[steady()]] - `references` [EXTRACTED]
-- [[string_96]] - `references` [EXTRACTED]
+- [[string_100]] - `references` [EXTRACTED]
 - [[table_2]] - `defines` [EXTRACTED]
-- [[vector_111]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 - [[versions()]] - `references` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
 

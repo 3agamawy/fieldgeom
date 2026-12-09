@@ -47,15 +47,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 86]]
 - 9 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 341]]
 - 1 edge to [[_COMMUNITY_Community 319]]
 - 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[V3]] - degree 24, connects to 5 communities
-- [[brick_math.h]] - degree 15, connects to 4 communities
+- [[brick_math.h]] - degree 15, connects to 5 communities
 - [[FG_HD_2]] - degree 10, connects to 2 communities
 - [[Radial]] - degree 7, connects to 1 community
 - [[Near]] - degree 6, connects to 1 community

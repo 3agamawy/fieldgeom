@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.cpp"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 26"
-location: "L152"
+community: "Community 210"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_210
 ---
 
 # kUneven
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:152)
+in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:89)
 
 ```cpp
-  static constexpr double kLooseUneven = 5.0;   // cut once more past that, only to fit the face
-  static constexpr std::size_t kFewest = 1024;  // pieces that any face may have
-  static constexpr double kUneven = 0.15;       // cut until the second derivatives change by less
+  static constexpr double kUneven = 0.1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchExport]] - `defines` [EXTRACTED]
+- [[PatchExport_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_210

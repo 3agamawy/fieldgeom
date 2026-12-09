@@ -29,11 +29,11 @@ struct ResourceId {
 - [[Graphadd_face_set()]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[array_7]] - `references` [EXTRACTED]
+- [[array_6]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[hash_1]] - `defines` [EXTRACTED]
 - [[hex_of()]] - `references` [EXTRACTED]
 - [[hex_to()]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

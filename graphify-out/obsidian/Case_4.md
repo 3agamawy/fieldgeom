@@ -30,8 +30,8 @@ struct Case {
 - [[expect_nearest()]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
-- [[span_33]] - `defines` [EXTRACTED]
-- [[st_1]] - `defines` [EXTRACTED]
+- [[span_32]] - `defines` [EXTRACTED]
+- [[st_2]] - `defines` [EXTRACTED]
 - [[t0_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

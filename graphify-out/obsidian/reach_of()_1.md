@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 83"
+community: "Community 55"
 location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_55
 ---
 
 # reach_of()
@@ -74,7 +74,7 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_31]] - `references` [EXTRACTED]
+- [[Model_29]] - `references` [EXTRACTED]
 - [[Reach]] - `references` [EXTRACTED]
 - [[Solid_14]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
@@ -82,4 +82,4 @@ Reach reach_of(const Model& m, const Solid& s, double chord_tolerance) {
 - [[holds_apex()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_55

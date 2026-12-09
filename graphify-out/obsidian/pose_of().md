@@ -35,6 +35,6 @@ brick::Pose pose_of(const Vec3& at, const Vec3& axis, std::uint32_t run) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_motion()]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_6]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

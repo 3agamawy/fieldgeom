@@ -102,7 +102,7 @@ OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()]] - `calls` [EXTRACTED]
@@ -110,6 +110,6 @@ OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
 - [[set_origin()]] - `calls` [INFERRED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[vector_87]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

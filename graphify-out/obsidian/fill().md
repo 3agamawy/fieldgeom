@@ -58,6 +58,6 @@ double fill(double radius, double from, double to, double miss, bool foot,
 - [[Ball]] - `references` [EXTRACTED]
 - [[balls()]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_146

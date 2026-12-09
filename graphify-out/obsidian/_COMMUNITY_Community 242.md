@@ -23,8 +23,8 @@ Where its members come from:
 - [[dot-r1()]] - code - tests/face_set_test.cpp
 - [[Frustum]] - code - tests/face_set_test.cpp
 - [[angle_1]] - code - tests/face_set_test.cpp
-- [[apex_2]] - code - tests/face_set_test.cpp
-- [[axis_3]] - code - tests/face_set_test.cpp
+- [[apex_1]] - code - tests/face_set_test.cpp
+- [[axis_2]] - code - tests/face_set_test.cpp
 - [[base]] - code - tests/face_set_test.cpp
 - [[halves_1]] - code - tests/face_set_test.cpp
 - [[height_1]] - code - tests/face_set_test.cpp

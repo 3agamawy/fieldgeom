@@ -30,10 +30,10 @@ Where its members come from:
 - [[full_tier()]] - code - tests/brep_support.h
 - [[function_9]] - code
 - [[inner]] - code - tests/patch_test.cpp
-- [[shared_ptr_31]] - code
-- [[string_82]] - code
+- [[shared_ptr_28]] - code
+- [[string_85]] - code
 - [[to_points()]] - code - tests/patch_test.cpp
-- [[vector_90]] - code
+- [[vector_86]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,26 +47,24 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 287]]
 - 4 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 289]]
-- 2 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 89]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 177]]
 - 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 258]]
 - 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[full_tier()]] - degree 13, connects to 11 communities
+- [[full_tier()]] - degree 13, connects to 9 communities
 - [[expect_bricks()]] - degree 12, connects to 5 communities
 - [[brute()]] - degree 6, connects to 5 communities
 - [[TEST_P()_2]] - degree 9, connects to 4 communities

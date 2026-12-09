@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 291
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
-- [[axis_4]] - code - include/fieldgeom/brep/bezier.h
-- [[box_15]] - code - include/fieldgeom/brep/bezier.h
-- [[centre_5]] - code - include/fieldgeom/brep/bezier.h
-- [[from_4]] - code - include/fieldgeom/brep/bezier.h
-- [[off_4]] - code - include/fieldgeom/brep/bezier.h
-- [[on_stand_in()]] - code - tests/bezier_test.cpp
-- [[radius_6]] - code - include/fieldgeom/brep/bezier.h
-- [[to_5]] - code - include/fieldgeom/brep/bezier.h
-- [[turn_6]] - code - include/fieldgeom/brep/bezier.h
+- [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
+- [[check_2]] - code - include/fieldgeom/mesh/surface.h
+- [[corners_3]] - code - include/fieldgeom/mesh/surface.h
+- [[crossings]] - code - include/fieldgeom/mesh/surface.h
+- [[field_2]] - code - include/fieldgeom/mesh/surface.h
+- [[grow_1]] - code - include/fieldgeom/mesh/surface.h
+- [[rounds]] - code - include/fieldgeom/mesh/surface.h
+- [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
+- [[write]] - code - include/fieldgeom/mesh/surface.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 258]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 349]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[ShortArc]] - degree 15, connects to 6 communities
-- [[on_stand_in()]] - degree 4, connects to 2 communities
+- [[SurfaceTimes]] - degree 10, connects to 2 communities

@@ -37,7 +37,7 @@ Where its members come from:
 - [[string_2]] - code
 - [[text_1]] - code - tests/spline_test.cpp
 - [[text_2]] - code - tests/spline_test.cpp
-- [[uint64_t_2]] - code
+- [[uint64_t_3]] - code
 - [[vertex_1]] - code - tests/spline_test.cpp
 - [[was]] - code - tests/spline_test.cpp
 - [[written]] - code - tests/spline_test.cpp
@@ -51,16 +51,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 76]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 297]]
 - 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
 - [[count_at()]] - degree 6, connects to 4 communities
 - [[all_diagnostics()]] - degree 5, connects to 4 communities
-- [[circle()]] - degree 5, connects to 4 communities
 - [[find_curve()]] - degree 5, connects to 4 communities
 - [[Ring]] - degree 10, connects to 3 communities
+- [[circle()]] - degree 5, connects to 3 communities

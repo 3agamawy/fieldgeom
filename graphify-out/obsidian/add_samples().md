@@ -44,10 +44,10 @@ void add_samples(Pack& pack, std::span<const eval::Sample> samples, Model& model
 - [[dot-add()_16]] - `calls` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Pack]] - `references` [EXTRACTED]
-- [[Sample_11]] - `references` [EXTRACTED]
+- [[Sample_10]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

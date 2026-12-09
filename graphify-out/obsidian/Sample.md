@@ -30,11 +30,11 @@ struct Sample {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[closest_3]] - `defines` [EXTRACTED]
-- [[face_30]] - `defines` [EXTRACTED]
-- [[gradient_4]] - `defines` [EXTRACTED]
+- [[closest_2]] - `defines` [EXTRACTED]
+- [[face_27]] - `defines` [EXTRACTED]
+- [[gradient_3]] - `defines` [EXTRACTED]
 - [[primitive.h]] - `contains` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
-- [[value_7]] - `defines` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
+- [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_314

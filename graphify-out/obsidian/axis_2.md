@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula_edges.h"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 159"
-location: "L25"
+community: "Community 242"
+location: "L1374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_242
 ---
 
 # axis
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:25)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1374](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1374)
 
 ```cpp
-  float axis[3];  // the direction of a line, the axis of a circle
+  Vec3 base;      // the centre of the base
+  Vec3 axis;      // unit, from the base to the top
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[Frustum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_242

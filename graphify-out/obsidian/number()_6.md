@@ -1,12 +1,12 @@
 ---
-source_file: "tests/service_test.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 43"
-location: "L147"
+community: "Community 27"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_27
 ---
 
 # number()
@@ -14,19 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:147)
+in [[compile.cpp]] · [src/compile/compile.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:30)
 
 ```cpp
-// Over HTTP an endless bound is null.
-double number(const JsonValue& v) {
-  return v.type == JsonValue::Type::Null ? std::numeric_limits<double>::infinity() : v.number;
+std::string number(double x) {
+  char buffer[40];
+  std::snprintf(buffer, sizeof buffer, "%.17g", x);
+  return buffer;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `references` [EXTRACTED]
-- [[TEST_F()]] - `calls` [EXTRACTED]
-- [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-sizes()]] - `calls` [EXTRACTED]
+- [[dot-transform_of()]] - `calls` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[string_64]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_27

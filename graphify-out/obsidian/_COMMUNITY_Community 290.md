@@ -21,9 +21,9 @@ Where its members come from:
 - [[Curve_14]] - code
 - [[Edge_13]] - code
 - [[Face_25]] - code
-- [[Model_22]] - code
-- [[Scene_20]] - code
-- [[Surface_19]] - code
+- [[Model_21]] - code
+- [[Scene_17]] - code
+- [[Surface_17]] - code
 - [[ToModel]] - code - apps/service/face.cpp
 - [[a_5]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
@@ -50,7 +50,7 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 19]]
 - 5 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes

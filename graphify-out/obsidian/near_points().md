@@ -42,7 +42,7 @@ std::vector<Vec3> near_points(const fg::brep::Bricks& bricks, const fg::Box3& bo
 - [[Vec3]] - `references` [EXTRACTED]
 - [[evaluate()_3]] - `calls` [INFERRED]
 - [[make_points()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[size_t_14]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 - [[vector_34]] - `references` [EXTRACTED]

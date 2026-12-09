@@ -22,9 +22,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Ignored_1]] - `case_of` [EXTRACTED]
+- [[Ignored_2]] - `case_of` [EXTRACTED]
 - [[Reader]] - `defines` [EXTRACTED]
-- [[Reported]] - `case_of` [EXTRACTED]
+- [[Reported_1]] - `case_of` [EXTRACTED]
 - [[Unseen]] - `case_of` [EXTRACTED]
 - [[Used_4]] - `case_of` [EXTRACTED]
 

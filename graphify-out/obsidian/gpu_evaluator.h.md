@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 225"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_169
 ---
 
 # gpu_evaluator.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h) · 150 lines
+File [src/api/gpu_evaluator.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h) · 151 lines
 
 Recent commits:
 
+- 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
 - 2026-12-09 · `56949f3df` · engine, service, page: open files share the memory for bricks, and say how much
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -31,7 +32,7 @@ Opening comment:
 // The field of a scene on the graphics card (docs/reports/STEP5.md, stage 3).
 ```
 
-> [!abstract]- Full source (150 lines)
+> [!abstract]- Full source (151 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -107,7 +108,8 @@ Opening comment:
 >   // `given`: EngineConfig::gpu_memory. 0: learnt now.
 >   explicit CardBudget(std::uint64_t given);
 >   MemoryUse use() const;
->   // What the next scene may take: half of what is left, so that the one after it finds room too.
+>   // What the next scene may take: what is left less a quarter of the whole, kept for smaller
+>   // files, or all that is left once no more than that quarter is.
 >   std::uint64_t share() const;
 >   void take(const void* who, std::uint64_t bytes);
 >   void give_back(const void* who);
@@ -194,7 +196,7 @@ Opening comment:
 - [[FormulaCard]] - `contains` [EXTRACTED]
 - [[GpuEvaluator]] - `contains` [EXTRACTED]
 - [[GpuKeeper]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Way]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -206,8 +208,8 @@ Opening comment:
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_114]] - `imports` [EXTRACTED]
+- [[string_115]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_169

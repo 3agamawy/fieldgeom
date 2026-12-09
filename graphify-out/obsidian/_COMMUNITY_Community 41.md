@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Community 41
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -33,17 +33,16 @@ Where its members come from:
 - [[Counter]] - code - src/brep/fingerprint.cpp
 - [[Curve_17]] - code
 - [[Edge_16]] - code
-- [[Face_32]] - code
+- [[Face_31]] - code
 - [[Numbers_3]] - code - src/brep/fingerprint.cpp
-- [[Surface_23]] - code
+- [[Surface_20]] - code
 - [[edges__2]] - code - src/brep/fingerprint.cpp
 - [[frame_]] - code - src/brep/fingerprint.cpp
 - [[has_data()]] - code - src/brep/fingerprint.cpp
 - [[is_conic()]] - code - include/fieldgeom/brep/model.h
 - [[reach_]] - code - src/brep/fingerprint.cpp
 - [[to__1]] - code - src/brep/fingerprint.cpp
-- [[upper_half()]] - code - src/brep/fingerprint.cpp
-- [[vector_91]] - code
+- [[vector_87]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,14 +52,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 154]]
-- 7 edges to [[_COMMUNITY_Community 28]]
+- 13 edges to [[_COMMUNITY_Community 154]]
+- 6 edges to [[_COMMUNITY_Community 28]]
 - 6 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 94]]
 - 3 edges to [[_COMMUNITY_Community 243]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 27]]
@@ -69,6 +67,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[dot-direction()]] - degree 15, connects to 4 communities
 - [[is_conic()]] - degree 10, connects to 4 communities
-- [[Counter]] - degree 27, connects to 3 communities
-- [[has_data()]] - degree 10, connects to 3 communities
+- [[Counter]] - degree 27, connects to 2 communities
 - [[dot-surface()_4]] - degree 17, connects to 2 communities
+- [[has_data()]] - degree 10, connects to 2 communities

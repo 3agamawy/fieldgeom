@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 200"
+community: "Community 219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_219
 ---
 
 # uint64_t
@@ -17,15 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-create()_2]] - `references` [EXTRACTED]
-- [[dot-in_parts()]] - `references` [EXTRACTED]
-- [[dot-make()]] - `references` [EXTRACTED]
-- [[dot-needed()]] - `references` [EXTRACTED]
-- [[dot-share()]] - `references` [EXTRACTED]
-- [[dot-take()_1]] - `references` [EXTRACTED]
-- [[CardBudgetCardBudget()]] - `references` [EXTRACTED]
-- [[megabytes()]] - `references` [EXTRACTED]
-- [[room_in_process()]] - `references` [EXTRACTED]
-- [[room_on_card()]] - `references` [EXTRACTED]
+- [[dot-next_node_id()]] - `references` [EXTRACTED]
+- [[dot-next_param_id()]] - `references` [EXTRACTED]
+- [[Graph]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[ParamId]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_219

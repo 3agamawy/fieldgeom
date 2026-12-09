@@ -36,7 +36,7 @@ struct TrimSide {
 - [[after_2]] - `defines` [EXTRACTED]
 - [[b_7]] - `defines` [EXTRACTED]
 - [[band_5]] - `defines` [EXTRACTED]
-- [[before_4]] - `defines` [EXTRACTED]
+- [[before_3]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
 - [[uint32_t_74]] - `references` [EXTRACTED]
 

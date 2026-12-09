@@ -1,12 +1,12 @@
 ---
-source_file: "tools/samples_census.py"
+source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 282"
-location: "L18"
+community: "Community 225"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_225
 ---
 
 # main()
@@ -14,70 +14,88 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[samples_census.py]] · [tools/samples_census.py:18](vscode://file/C:/Users/3agamawy/fieldgeom/tools/samples_census.py:18)
+in [[draw_check.cpp]] · [bench/draw_check.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/bench/draw_check.cpp:30)
 
-```python
-def main(argv):
-    if len(argv) < 3:
-        print(__doc__)
-        return 1
-    fg, files = os.path.abspath(argv[1]), argv[2:]
-    faces, edges = collections.Counter(), collections.Counter()
-    types = collections.Counter()      # type -> instances reported
-    in_files = collections.Counter()   # type -> files it was reported in
-    codes = collections.Counter()
-    code_files = collections.Counter()
-    totals = collections.Counter()
-    slowest = (0.0, '')
-    for path in files:
-        start = time.perf_counter()
-        run = subprocess.run([fg, 'inspect', path, '--json'], capture_output=True)
-        took = time.perf_counter() - start
-        slowest = max(slowest, (took, path))
-        if run.returncode not in (0, 2):
-            print('FAILED (exit %d): %s: %s' % (run.returncode, path,
-                                               run.stderr.decode('utf-8', 'replace').strip()))
-            totals['files that could not be read'] += 1
-            continue
-        report = json.loads(run.stdout.decode('utf-8'))
-        s = report['summary']
-        totals['files'] += 1
-        for key in ('parts', 'solids', 'solids_closed', 'faces', 'edges', 'faces_not_exact',
-                    'errors', 'warnings'):
-            totals[key] += s[key]
-        totals['files without a solid'] += 1 if s['solids'] == 0 else 0
-        totals['edges not measured'] += s['box']['edges_not_measured']
-        faces.update(s['faces_by_kind'])
-        edges.update(s['edges_by_kind'])
-        for c in report['census']:
-            if c['treatment'] in ('unsupported', 'unknown', 'deferred') and c['reported']:
-                name = '%s (%s)' % (c['type'], c['treatment'])
-                types[name] += c['reported']
-                in_files[name] += 1
-        for c in report['diagnostics']['by_code']:
-            codes[c['code']] += c['count']
-            code_files[c['code']] += 1
-
-    print('totals: ' + ', '.join('%d %s' % (v, k) for k, v in totals.items()))
-    for title, kinds in (('faces', faces), ('edges', edges)):
-        n = sum(kinds.values()) or 1
-        print('%s by kind: ' % title + ', '.join(
-            '%s %d (%.1f%%)' % (k, v, 100.0 * v / n) for k, v in kinds.most_common() if v))
-    print('slowest file: %.2f s for %s (the whole tool run, starting the program included)' % slowest)
-    print('reported instead of converted (instances, files):')
-    for name, n in types.most_common():
-        print('  %7d  %3d  %s' % (n, in_files[name], name))
-    print('diagnostics (count, files):')
-    for code, n in codes.most_common():
-        print('  %7d  %3d  %s' % (n, code_files[code], code))
-    return 0
+```cpp
+int main(int argc, char** argv) {
+  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
+  fg::api::EngineConfig config;
+  config.threads = std::min(8U, all > 4 ? all - 4 : 1U);
+  config.gpu = true;
+  std::vector<std::string> files;
+  for (int i = 1; i < argc; ++i) {
+    const std::string arg = argv[i];
+    if (arg == "--threads" && i + 1 < argc) {
+      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
+    } else if (arg == "--no-gpu") {
+      config.gpu = false;
+    } else if (arg == "--gpu-memory" && i + 1 < argc) {
+      config.gpu_memory = static_cast<std::uint64_t>(std::max(1, std::atoi(argv[++i]))) << 20;
+    } else if (!arg.empty() && arg[0] == '-') {
+      std::fputs("fg_draw_check [--threads n] [--no-gpu] [--gpu-memory MB] <file> ...\n", stderr);
+      return 1;
+    } else {
+      files.push_back(arg);
+    }
+  }
+  int code = 0;
+  const auto engine = fg::api::Engine::create(config);
+  for (std::size_t k = 0; k < files.size(); ++k) {
+    const Clock::time_point start = Clock::now();
+    const auto load = engine->load_file(files[k]);
+    if (load->wait() != fg::api::JobState::Succeeded || load->scene()->program == nullptr) {
+      std::printf("file %zu: not loaded\n", k + 1);
+      code = 1;
+      continue;
+    }
+    const double loaded = since(start);
+    const auto drawing = engine->surface(load->scene());
+    // Where it is, every ten seconds: the stage and the share done, nothing about the part.
+    for (Clock::time_point said = Clock::now();;) {
+      const fg::api::JobProgress p = drawing->progress();
+      if (p.state != fg::api::JobState::Queued && p.state != fg::api::JobState::Running) break;
+      if (since(said) >= 10.0) {
+        std::printf("file %zu: at %.0f s: %s, %.3f\n", k + 1, since(start), p.stage.c_str(),
+                    p.fraction);
+        std::fflush(stdout);
+        said = Clock::now();
+      }
+      std::this_thread::sleep_for(std::chrono::milliseconds(50));
+    }
+    if (drawing->wait() != fg::api::JobState::Succeeded) {
+      std::printf("file %zu: not drawn: %s\n", k + 1, drawing->failure().c_str());
+      code = 1;
+      continue;
+    }
+    const double solid = since(start);
+    const fg::api::GpuUse& u = drawing->gpu();
+    const fg::api::GpuUse::LeftBy& b = u.left_by;
+    std::printf(
+        "file %zu: load %.3f s, solid %.3f s, triangles %zu, gpu %s, points %llu, left %llu "
+        "(%.4f%%), processor %.3f s, preparing %.3f s, groups %u, bricks %llu bytes, needed %llu, "
+        "by exact %llu failed %llu outside %llu no_list %llu nothing %llu dark %llu unknown %llu "
+        "box %llu trim %llu side %llu wide %llu%s%s\n",
+        k + 1, loaded, solid, drawing->surface().triangles.size(), u.used ? "yes" : "no",
+        static_cast<unsigned long long>(u.points), static_cast<unsigned long long>(u.left),
+        u.points != 0 ? 100.0 * static_cast<double>(u.left) / static_cast<double>(u.points) : 0.0,
+        u.asking, u.preparing, u.groups, static_cast<unsigned long long>(u.memory),
+        static_cast<unsigned long long>(u.needed), static_cast<unsigned long long>(b.exact),
+        static_cast<unsigned long long>(b.failed), static_cast<unsigned long long>(b.outside),
+        static_cast<unsigned long long>(b.no_list), static_cast<unsigned long long>(b.nothing),
+        static_cast<unsigned long long>(b.dark), static_cast<unsigned long long>(b.unknown),
+        static_cast<unsigned long long>(b.box), static_cast<unsigned long long>(b.trim),
+        static_cast<unsigned long long>(b.side), static_cast<unsigned long long>(b.wide),
+        u.why.empty() ? "" : ", why: ", u.why.c_str());
+    std::fflush(stdout);
+    engine->forget(load->scene());
+  }
+  return code;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[collections]] - `calls` [EXTRACTED]
-- [[samples_census.py]] - `contains` [EXTRACTED]
-- [[subprocess]] - `calls` [EXTRACTED]
-- [[time]] - `calls` [EXTRACTED]
+- [[draw_check.cpp]] - `contains` [EXTRACTED]
+- [[since()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_225

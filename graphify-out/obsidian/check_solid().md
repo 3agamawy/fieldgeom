@@ -88,7 +88,7 @@ def check_solid(s, genus):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[norm()_4]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 - [[shell_stats()]] - `calls` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]

@@ -1,12 +1,11 @@
 ---
-source_file: "tests/boundary_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 195"
-location: "L52"
+community: "Community 79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_195
+  - community/Community_79
 ---
 
 # map
@@ -14,14 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:52)
-
-```cpp
-  std::vector<fg::prim::formula::Active> map;
-```
+`std::map` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[Quick]] - `defines` [EXTRACTED]
+- [[Classifier]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_79

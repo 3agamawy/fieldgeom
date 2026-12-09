@@ -19,21 +19,21 @@ Where its members come from:
 - [[Pieces]] - code - src/brep/patch_pieces.h
 - [[TrimNode]] - code - include/fieldgeom/brep/brick_patch.h
 - [[all_1]] - code - src/brep/patch_pieces.h
-- [[band_3]] - code - include/fieldgeom/brep/brick_patch.h
-- [[box_12]] - code - src/brep/patch_pieces.h
-- [[child_4]] - code - include/fieldgeom/brep/brick_patch.h
-- [[count_8]] - code - include/fieldgeom/brep/brick_patch.h
-- [[error_4]] - code - src/brep/patch_pieces.h
-- [[first_7]] - code - include/fieldgeom/brep/brick_patch.h
-- [[hi_11]] - code - include/fieldgeom/brep/brick_patch.h
-- [[lo_12]] - code - include/fieldgeom/brep/brick_patch.h
+- [[band_4]] - code - include/fieldgeom/brep/brick_patch.h
+- [[box_14]] - code - src/brep/patch_pieces.h
+- [[child_5]] - code - include/fieldgeom/brep/brick_patch.h
+- [[count_9]] - code - include/fieldgeom/brep/brick_patch.h
+- [[error_3]] - code - src/brep/patch_pieces.h
+- [[first_8]] - code - include/fieldgeom/brep/brick_patch.h
+- [[hi_14]] - code - include/fieldgeom/brep/brick_patch.h
+- [[lo_15]] - code - include/fieldgeom/brep/brick_patch.h
 - [[nodes_4]] - code - src/brep/patch_pieces.h
 - [[parts_3]] - code - src/brep/patch_pieces.h
 - [[rest_3]] - code - src/brep/patch_pieces.h
 - [[sides_2]] - code - src/brep/patch_pieces.h
 - [[tree_1]] - code - src/brep/patch_pieces.h
 - [[tree_2]] - code - src/brep/patch_pieces.h
-- [[uint32_t_49]] - code
+- [[uint32_t_47]] - code
 - [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)

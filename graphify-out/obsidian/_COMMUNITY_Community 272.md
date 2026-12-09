@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 272
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Apply]] - code - src/graph/history.cpp
-- [[Command]] - code - include/fieldgeom/graph/history.h
-- [[HistoryHistory()]] - code - src/graph/history.cpp
-- [[Historyapply()]] - code - src/graph/history.cpp
-- [[L10 a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state missing, not a file error]] - rationale - docs/DECISIONS.md
-- [[L9 undo and redo move along a list of whole shapes; an edit after an undo drops what was undone]] - rationale - docs/DECISIONS.md
-- [[Shape_18]] - code
-- [[apply()]] - code - src/graph/history.cpp
-- [[history.cpp]] - code - src/graph/history.cpp
-- [[span_19]] - code
-- [[string_view_19]] - code
-- [[type_of()]] - code - src/graph/history.cpp
+- [[Options]] - code - bench/harness.h
+- [[ParseOutcome]] - code - bench/harness.cpp
+- [[commit]] - code - bench/harness.h
+- [[error_4]] - code - bench/harness.cpp
+- [[filter]] - code - bench/harness.h
+- [[help]] - code - bench/harness.cpp
+- [[list_2]] - code - bench/harness.h
+- [[options_1]] - code - bench/harness.cpp
+- [[out_path]] - code - bench/harness.h
+- [[parse_arguments()]] - code - bench/harness.cpp
+- [[repetitions_1]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,20 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 255]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 3 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 276]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 251]]
 - 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[history.cpp]] - degree 15, connects to 6 communities
-- [[apply()]] - degree 9, connects to 3 communities
-- [[Historyapply()]] - degree 9, connects to 2 communities
-- [[Command]] - degree 5, connects to 2 communities
-- [[Apply]] - degree 3, connects to 1 community
+- [[Options]] - degree 11, connects to 4 communities
+- [[ParseOutcome]] - degree 7, connects to 2 communities
+- [[parse_arguments()]] - degree 3, connects to 2 communities

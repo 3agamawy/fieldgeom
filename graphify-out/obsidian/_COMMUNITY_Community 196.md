@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 24
 ---
 
 # Community 196
 
-**Members:** 36 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,42 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Chosen()]] - code - src/api/engine.cpp
-- [[dot-cancelled()_5]] - code - src/api/engine.cpp
-- [[dot-draw()]] - code - src/api/engine.cpp
-- [[dot-end()]] - code - src/api/engine.cpp
-- [[dot-report()_1]] - code - src/api/engine.cpp
-- [[dot-run()_11]] - code - src/api/engine.cpp
-- [[dot-simple()]] - code - src/api/engine.cpp
-- [[Chosen]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[Exact_3]] - code - src/api/gpu_evaluator.h
-- [[Faces_4]] - code - src/api/gpu_evaluator.h
-- [[Formula_7]] - code - src/api/gpu_evaluator.h
-- [[GpuKeeper_2]] - code
-- [[GpuUse_5]] - code
-- [[SurfaceJobImpl]] - code - src/api/engine.cpp
-- [[SurfaceJobgpu()]] - code - src/api/engine.cpp
-- [[Way]] - code - src/api/gpu_evaluator.h
-- [[before_1]] - code - src/api/engine.cpp
-- [[card]] - code - src/api/engine.cpp
-- [[evaluator_2]] - code - src/api/engine.cpp
-- [[keeper]] - code - src/api/engine.cpp
-- [[keeper_1]] - code - src/api/engine.cpp
-- [[options_1]] - code - src/api/engine.cpp
-- [[options_2]] - code - src/api/engine.cpp
-- [[picture]] - code - src/api/engine.cpp
-- [[picture_mutex]] - code - src/api/engine.cpp
-- [[pictures]] - code - src/api/engine.cpp
-- [[points_7]] - code - src/api/engine.cpp
-- [[samples_2]] - code - src/api/engine.cpp
-- [[scene_12]] - code - src/api/engine.cpp
-- [[scene_13]] - code - src/api/engine.cpp
-- [[surface_12]] - code - src/api/engine.cpp
-- [[threads]] - code - src/api/engine.cpp
-- [[threads_1]] - code - src/api/engine.cpp
-- [[use_3]] - code - src/api/engine.cpp
-- [[use_4]] - code - src/api/engine.cpp
+- [[dot-curve()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_3]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Curve_9]] - code
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_5]] - code
+- [[bytes_]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[uint32_t_32]] - code
+- [[uint8_t_2]] - code
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,23 +47,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 249]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 310]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 9 edges to [[_COMMUNITY_Community 151]]
+- 8 edges to [[_COMMUNITY_Community 240]]
+- 3 edges to [[_COMMUNITY_Community 353]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 275]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 329]]
 
 ## Top bridge nodes
-- [[EvalJobImpl]] - degree 18, connects to 5 communities
-- [[SurfaceJobImpl]] - degree 23, connects to 3 communities
-- [[Chosen]] - degree 10, connects to 3 communities
-- [[dot-Chosen()]] - degree 8, connects to 2 communities
-- [[Way]] - degree 7, connects to 2 communities
+- [[Dump]] - degree 28, connects to 5 communities
+- [[uint32_t_32]] - degree 16, connects to 2 communities
+- [[dot-u8()]] - degree 9, connects to 2 communities
+- [[dot-surface()_3]] - degree 13, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community

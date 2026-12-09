@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/SIMULATE.md"
 type: "document"
-community: "Community 9"
+community: "Community 84"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_84
 ---
 
 # A changed design without starting over
@@ -34,4 +34,4 @@ Open in VS Code: [docs/reports/SIMULATE.md:40](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_84

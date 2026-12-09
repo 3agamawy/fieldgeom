@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 183"
+community: "Community 168"
 location: "L1349"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_168
 ---
 
 # Mass properties as enclosures computed from ranges
@@ -28,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1102](vscode://file/C:/Users/3agamawy/fie
 - [[Ranges (section 6.3) the leaf's own range intersected with the centre value plus or minus the rate bound]] - `references` [EXTRACTED]
 - [[Saye 2015 High-Order Quadrature for Implicitly Defined Surfaces and Volumes]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_183
+#graphify/concept #graphify/EXTRACTED #community/Community_168

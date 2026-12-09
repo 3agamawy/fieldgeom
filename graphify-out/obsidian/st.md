@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 258"
-location: "L750"
+community: "Community 12"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_12
 ---
 
 # st
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:750](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:750)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:54)
 
 ```cpp
-  fg::brep::Stretch st;
+  Stretch st;  // of a line, a circle or an ellipse
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Turn]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_12

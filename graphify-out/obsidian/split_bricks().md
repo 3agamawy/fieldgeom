@@ -35,7 +35,7 @@ std::vector<Bricks> split_bricks(const Bricks& whole, int level) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[part_bricks()]] - `calls` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_217

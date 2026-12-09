@@ -31,7 +31,7 @@ struct Patch {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_5]] - `defines` [EXTRACTED]
 - [[ball()]] - `references` [EXTRACTED]
-- [[function_1]] - `references` [EXTRACTED]
+- [[function]] - `references` [EXTRACTED]
 - [[lu]] - `defines` [EXTRACTED]
 - [[lv]] - `defines` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]

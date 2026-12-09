@@ -42,7 +42,7 @@ Sample eval(Shape s, const Params& k, const IVec3& p) {
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Params_3]] - `references` [EXTRACTED]
+- [[Params_1]] - `references` [EXTRACTED]
 - [[Sample_14]] - `references` [EXTRACTED]
 - [[Shape_12]] - `references` [EXTRACTED]
 - [[foot()_2]] - `calls` [EXTRACTED]

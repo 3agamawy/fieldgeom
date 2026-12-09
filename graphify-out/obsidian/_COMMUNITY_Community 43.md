@@ -42,21 +42,21 @@ Where its members come from:
 - [[WithoutAnAddressOnlyThisComputerIsServed]] - code
 - [[bits()]] - code - tests/service_test.cpp
 - [[bricks_of()]] - code - tests/service_test.cpp
-- [[data_2]] - code - tests/service_test.cpp
+- [[data_3]] - code - tests/service_test.cpp
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
-- [[number()_6]] - code - tests/service_test.cpp
-- [[parse()_1]] - code - tests/service_test.cpp
+- [[number()_7]] - code - tests/service_test.cpp
+- [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_84]] - code
+- [[string_90]] - code
 - [[testingTest]] - code
-- [[uint64_t_32]] - code
-- [[unique_ptr_16]] - code
+- [[uint64_t_33]] - code
+- [[unique_ptr_15]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_93]] - code
+- [[vector_89]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,15 +66,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Community 92]]
 - 4 edges to [[_COMMUNITY_Community 97]]
 - 4 edges to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 304]]
 
 ## Top bridge nodes
 - [[TEST_F()]] - degree 28, connects to 2 communities
 - [[ServiceTest]] - degree 18, connects to 2 communities
 - [[Unpacked]] - degree 9, connects to 2 communities
-- [[parse()_1]] - degree 7, connects to 2 communities
-- [[number()_6]] - degree 3, connects to 2 communities
+- [[parse()]] - degree 7, connects to 2 communities
+- [[number()_7]] - degree 3, connects to 2 communities

@@ -65,8 +65,8 @@ const char* patches_of(const Model& m, const Face& face, PatchSurface& out) {
 
 ## Connections
 - [[dot-freeform()_1]] - `calls` [INFERRED]
-- [[Face_10]] - `references` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Face_11]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[from_extrusion()]] - `calls` [EXTRACTED]

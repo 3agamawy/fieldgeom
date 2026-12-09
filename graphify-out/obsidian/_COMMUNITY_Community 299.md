@@ -21,7 +21,7 @@ Where its members come from:
 - [[TEST()_20]] - code - tests/stl_test.cpp
 - [[area()]] - code - tests/stl_test.cpp
 - [[binary()]] - code - tests/stl_test.cpp
-- [[string_70]] - code
+- [[string_76]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 289]]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 249"
+community: "Community 88"
 location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_88
 ---
 
 # Engine::forget()
@@ -26,8 +26,8 @@ void Engine::forget(const std::shared_ptr<const Scene>& scene) {
 ## Connections
 - [[dot-forget()_1]] - `calls` [INFERRED]
 - [[Engine_1]] - `method` [EXTRACTED]
-- [[Scene_18]] - `references` [EXTRACTED]
+- [[Scene_27]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[shared_ptr_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -28,11 +28,11 @@ Where its members come from:
 - [[PatchFacecrossings()]] - code - src/brep/patch_ray.cpp
 - [[PatchRay]] - code - src/brep/patch_ray.cpp
 - [[Unsure]] - code - src/brep/patch_ray.cpp
-- [[at_12]] - code - include/fieldgeom/brep/patch.h
-- [[budget__3]] - code - src/brep/patch_ray.cpp
+- [[at_10]] - code - include/fieldgeom/brep/patch.h
+- [[budget__2]] - code - src/brep/patch_ray.cpp
 - [[depth_1]] - code - src/brep/patch_ray.cpp
 - [[err__1]] - code - src/brep/patch_ray.cpp
-- [[in_3]] - code - include/fieldgeom/brep/patch.h
+- [[in_2]] - code - include/fieldgeom/brep/patch.h
 - [[kDeepest_1]] - code - src/brep/patch_ray.cpp
 - [[kMostParts_1]] - code - src/brep/patch_ray.cpp
 - [[margin_]] - code - src/brep/patch_ray.cpp
@@ -42,7 +42,7 @@ Where its members come from:
 - [[s0]] - code - src/brep/patch_ray.cpp
 - [[s1]] - code - src/brep/patch_ray.cpp
 - [[side_10]] - code - include/fieldgeom/brep/patch.h
-- [[size__2]] - code - src/brep/patch_ray.cpp
+- [[size__1]] - code - src/brep/patch_ray.cpp
 - [[size_t_13]] - code
 - [[t_1]] - code - include/fieldgeom/brep/patch.h
 - [[t0_1]] - code - src/brep/patch_ray.cpp
@@ -61,13 +61,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 311]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes

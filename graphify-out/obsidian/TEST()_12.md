@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 247"
+community: "Community 195"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_195
 ---
 
 # TEST()
@@ -49,4 +49,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[put()_3]] - `calls` [INFERRED]
 - [[random_design()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_195

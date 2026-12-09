@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 37
 ---
 
 # Community 14
 
-**Members:** 26 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,41 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[BoundsContainTheSurface]] - code
 - [[Case]] - code - tests/prim_support.h
-- [[Cloud]] - code - tests/prim_support.h
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
+- [[ConeTipAgainstBruteForce]] - code
+- [[FaceNumbers_1]] - code
+- [[GradientMatchesCentralDifferences]] - code
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
+- [[HandComputedValues]] - code
 - [[Patch]] - code - tests/prim_support.h
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
+- [[Prim_1]] - code
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
 - [[Sample_8]] - code
 - [[Shape_8]] - code
+- [[SignAgreesWithTheDefinitionOfEachShape]] - code
+- [[SizesAreChecked]] - code
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
+- [[TEST()_4]] - code - tests/prim_test.cpp
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
 - [[at_5]] - code - tests/prim_support.h
 - [[at()]] - code - tests/prim_support.h
 - [[ball()]] - code - tests/prim_support.h
 - [[cases()]] - code - tests/prim_support.h
-- [[cover_1]] - code - tests/prim_support.h
-- [[function_1]] - code
+- [[function]] - code
 - [[inside()]] - code - tests/prim_support.h
 - [[k_1]] - code - tests/prim_support.h
 - [[label()]] - code - tests/prim_support.h
 - [[lu]] - code - tests/prim_support.h
 - [[lv]] - code - tests/prim_support.h
-- [[nearest()_1]] - code - tests/prim_support.h
 - [[patches()]] - code - tests/prim_support.h
-- [[points_5]] - code - tests/prim_support.h
 - [[rect()]] - code - tests/prim_support.h
 - [[sample_surface()]] - code - tests/prim_support.h
 - [[shape_7]] - code - tests/prim_support.h
 - [[size_2]] - code - tests/prim_support.h
-- [[string_15]] - code
+- [[string_16]] - code
 - [[turned()]] - code - tests/prim_support.h
 - [[vector_21]] - code
 
@@ -49,16 +60,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 40]]
+- 12 edges to [[_COMMUNITY_Community 40]]
 - 6 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 258]]
+- 6 edges to [[_COMMUNITY_Community 258]]
 - 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
+- [[TEST()_4]] - degree 22, connects to 4 communities
 - [[Case]] - degree 13, connects to 3 communities
 - [[rect()]] - degree 5, connects to 3 communities
 - [[Patch]] - degree 10, connects to 2 communities
 - [[patches()]] - degree 9, connects to 2 communities
-- [[Cloud]] - degree 7, connects to 2 communities

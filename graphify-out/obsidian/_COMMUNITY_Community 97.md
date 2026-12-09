@@ -22,7 +22,7 @@ Where its members come from:
 - [[add_motion()]] - code - apps/fg/simulate.cpp
 - [[at_31]] - code - apps/fg/simulate.cpp
 - [[axis_6]] - code - apps/fg/simulate.cpp
-- [[count_19]] - code - include/fieldgeom/core/json_value.h
+- [[count_20]] - code - include/fieldgeom/core/json_value.h
 - [[flag_1]] - code - include/fieldgeom/core/json_value.h
 - [[is_count]] - code - include/fieldgeom/core/json_value.h
 - [[items]] - code - include/fieldgeom/core/json_value.h
@@ -36,10 +36,10 @@ Where its members come from:
 - [[pair_7]] - code
 - [[place_of()]] - code - apps/fg/simulate.cpp
 - [[simulate()_1]] - code - apps/fg/simulate.cpp
-- [[string_111]] - code
+- [[string_112]] - code
 - [[text_4]] - code - include/fieldgeom/core/json_value.h
 - [[text_of()_4]] - code - apps/fg/simulate.cpp
-- [[uint64_t_49]] - code
+- [[uint64_t_50]] - code
 - [[vector_122]] - code
 - [[vector_123]] - code
 - [[why_7]] - code - apps/fg/simulate.cpp
@@ -52,15 +52,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 92]]
 - 10 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 92]]
 - 7 edges to [[_COMMUNITY_Community 122]]
 - 5 edges to [[_COMMUNITY_Community 293]]
 - 5 edges to [[_COMMUNITY_Community 110]]
 - 4 edges to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 352]]
-- 1 edge to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 111]]

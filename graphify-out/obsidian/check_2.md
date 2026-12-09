@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 268"
-location: "L347"
+community: "Community 291"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_268
+  - community/Community_291
 ---
 
 # check
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:347)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:50)
 
 ```cpp
-  std::size_t check = 1'000'000;
+  double corners = 0.0;    // a corner in each cell
+  double triangles = 0.0;  // making the triangles
+  double check = 0.0;      // probing them
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[SurfaceTimes]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_268
+#graphify/code #graphify/EXTRACTED #community/Community_291

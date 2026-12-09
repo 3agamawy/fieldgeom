@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 279"
+community: "Community 270"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_270
 ---
 
 # sides
@@ -24,4 +24,4 @@ in [[freeform_trial.cu]] · [bench/freeform_trial.cu:25](vscode://file/C:/Users/
 ## Connections
 - [[View_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_270
