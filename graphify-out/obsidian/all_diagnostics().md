@@ -31,7 +31,7 @@ std::string all_diagnostics(const fg::io::ImportResult& r) {
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
+- [[TEST()_32]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[string_2]] - `references` [EXTRACTED]
 

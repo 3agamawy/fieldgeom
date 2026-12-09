@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_units.cpp"
 type: "code"
-community: "Community 284"
+community: "Community 7"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_7
 ---
 
 # Reader::context_of()
@@ -96,8 +96,8 @@ const Reader::Context& Reader::context_of(Inst representation) {
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[dot-unit_factor()]] - `calls` [EXTRACTED]
 - [[dot-use()_7]] - `calls` [EXTRACTED]
-- [[Context_3]] - `references` [EXTRACTED]
+- [[Context_7]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_7

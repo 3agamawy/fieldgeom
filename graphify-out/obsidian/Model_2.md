@@ -67,10 +67,10 @@ struct Model {
 - [[name_6]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
 - [[table_1]] - `defines` [EXTRACTED]
-- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 - [[unique_ptr_1]] - `references` [EXTRACTED]
 - [[view_5]] - `defines` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula_edges.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 159"
-location: "L35"
+community: "Community 175"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_175
 ---
 
 # face
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:35)
+in [[brep_support.h]] · [tests/brep_support.h:304](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:304)
 
 ```cpp
-  std::uint32_t step;  // whose face is meant when the edge is nearest, and its number
-  std::uint32_t face;
+  Vec3 normal;         // of the surface there
+  std::uint32_t face;  // index into Model::faces
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_175

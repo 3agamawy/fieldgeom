@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-u8()]] - `references` [EXTRACTED]
-- [[Dump]] - `references` [EXTRACTED]
+- [[Sha256]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

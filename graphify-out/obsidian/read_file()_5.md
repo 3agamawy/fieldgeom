@@ -29,6 +29,6 @@ std::string read_file(const std::string& name) {
 ## Connections
 - [[TEST()_19]] - `calls` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
-- [[string_75]] - `references` [EXTRACTED]
+- [[string_74]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

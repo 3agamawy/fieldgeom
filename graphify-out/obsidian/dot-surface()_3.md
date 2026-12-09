@@ -68,8 +68,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1227](vscode://file/C:
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[dot-vec()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[is_exact()_1]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

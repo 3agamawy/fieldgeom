@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 179
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Builder()_2]] - code - src/mesh/surface.cpp
 - [[dot-begin()]] - code - src/mesh/surface.cpp
 - [[dot-say()_1]] - code - src/mesh/surface.cpp
+- [[dot-size_of()_1]] - code - src/mesh/surface.cpp
 - [[Builder]] - code - src/mesh/surface.cpp
 - [[asks_]] - code - src/mesh/surface.cpp
 - [[cell_of_]] - code - src/mesh/surface.cpp
@@ -36,8 +38,9 @@ Where its members come from:
 - [[origin_]] - code - src/mesh/surface.cpp
 - [[out_]] - code - src/mesh/surface.cpp
 - [[pictured_]] - code - src/mesh/surface.cpp
-- [[round_]] - code - src/mesh/surface.cpp
+- [[round__1]] - code - src/mesh/surface.cpp
 - [[sheets_]] - code - src/mesh/surface.cpp
+- [[size_t_15]] - code
 - [[started_]] - code - src/mesh/surface.cpp
 - [[sub_]] - code - src/mesh/surface.cpp
 - [[triangles_]] - code - src/mesh/surface.cpp
@@ -52,18 +55,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 184]]
-- 5 edges to [[_COMMUNITY_Community 263]]
-- 4 edges to [[_COMMUNITY_Community 152]]
+- 18 edges to [[_COMMUNITY_Community 184]]
+- 6 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 152]]
 - 2 edges to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 326]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Builder]] - degree 59, connects to 10 communities
-- [[dot-say()_1]] - degree 4, connects to 2 communities
+- [[dot-Builder()_2]] - degree 7, connects to 4 communities
+- [[size_t_15]] - degree 4, connects to 1 community
+- [[dot-size_of()_1]] - degree 3, connects to 1 community
 - [[dot-begin()]] - degree 3, connects to 1 community

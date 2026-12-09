@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ask()_3]] - `references` [EXTRACTED]
+- [[ask()_4]] - `references` [EXTRACTED]
 - [[check_poses()]] - `references` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]

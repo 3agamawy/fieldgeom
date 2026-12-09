@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L145"
+location: "L146"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::ok` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:145](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:145)
+`fg::gpu::OnCard::ok` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:146](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:146)
 
 ```text
   bool ok() const { return why_.empty(); }

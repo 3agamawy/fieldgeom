@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 87"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_12
 ---
 
 # face_set_data.h
@@ -283,8 +283,8 @@ Opening comment:
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]
 - [[trim.cpp]] - `imports` [EXTRACTED]
-- [[turn()_1]] - `contains` [EXTRACTED]
+- [[turn()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_12

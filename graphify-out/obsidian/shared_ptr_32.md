@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Standing]] - `references` [EXTRACTED]
-- [[bricks_of()_1]] - `references` [EXTRACTED]
+- [[Bricks]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

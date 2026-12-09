@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/timing.ts"
 type: "code"
-community: "Community 277"
+community: "Community 248"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_248
 ---
 
 # Times
@@ -28,4 +28,4 @@ export interface Times { outline?: number; picture?: number; solid?: number }
 ## Connections
 - [[timing.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_248

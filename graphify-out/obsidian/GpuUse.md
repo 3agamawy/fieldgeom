@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 249"
+community: "Community 197"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_197
 ---
 
 # GpuUse
@@ -70,12 +70,12 @@ struct GpuUse {
 - [[left_by]] - `defines` [EXTRACTED]
 - [[memory_6]] - `defines` [EXTRACTED]
 - [[needed]] - `defines` [EXTRACTED]
-- [[points_8]] - `defines` [EXTRACTED]
+- [[points_10]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[string_84]] - `references` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
-- [[uint64_t_32]] - `references` [EXTRACTED]
-- [[used_1]] - `defines` [EXTRACTED]
-- [[why_5]] - `defines` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint64_t_17]] - `references` [EXTRACTED]
+- [[used]] - `defines` [EXTRACTED]
+- [[why_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_197

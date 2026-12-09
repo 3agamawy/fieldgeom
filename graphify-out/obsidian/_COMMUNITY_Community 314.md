@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 314
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Sample]] - code - include/fieldgeom/prim/primitive.h
-- [[closest_2]] - code - include/fieldgeom/prim/primitive.h
-- [[face_27]] - code - include/fieldgeom/prim/primitive.h
-- [[gradient_3]] - code - include/fieldgeom/prim/primitive.h
-- [[uint32_t_57]] - code
-- [[value_6]] - code - include/fieldgeom/prim/primitive.h
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
+- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
+- [[StoredReport]] - code - tests/report_test.cpp
+- [[TestWithParamstdstring]] - code
+- [[The inspection tool fg inspect file --json]] - concept - docs/specs/P1.md
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,10 +30,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 329]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[Sample]] - degree 9, connects to 4 communities
+- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - degree 6, connects to 3 communities
+- [[The inspection tool fg inspect file --json]] - degree 5, connects to 3 communities
+- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 3 communities
+- [[StoredReport]] - degree 5, connects to 2 communities
+- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - degree 5, connects to 2 communities

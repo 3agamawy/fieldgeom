@@ -43,7 +43,7 @@ struct Tables {
 ## Connections
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
-- [[Piece_10]] - `references` [EXTRACTED]
+- [[Piece_9]] - `references` [EXTRACTED]
 - [[PieceNode]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[TrimNode]] - `references` [EXTRACTED]
@@ -68,7 +68,7 @@ struct Tables {
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_105]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 - [[view_17]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

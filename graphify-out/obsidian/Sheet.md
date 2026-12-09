@@ -36,9 +36,9 @@ struct Sheet {
 - [[flat_1]] - `defines` [EXTRACTED]
 - [[meet()]] - `references` [EXTRACTED]
 - [[n_6]] - `defines` [EXTRACTED]
-- [[p_5]] - `defines` [EXTRACTED]
-- [[patch_8]] - `defines` [EXTRACTED]
+- [[p_6]] - `defines` [EXTRACTED]
+- [[patch_7]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_326

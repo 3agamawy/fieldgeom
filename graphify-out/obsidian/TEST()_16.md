@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 258"
-location: "L326"
+community: "Community 254"
+location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_254
 ---
 
 # TEST()
@@ -14,48 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Bezier.ThePiecesAreTheCurve`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:326): --------------------------------------------------------------------------------- the pieces
-- [`Bezier.TheDistanceIntervalContainsTheSlowSearch`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:384): --------------------------------------------------------------- criterion 30, nearest point
-- [`Bezier.CrossingsOfAPlaneAreTheSignChanges`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:443): ------------------------------------------------------------ criterion 30, crossing a plane
-- [`Bezier.PointsWhereEveryPlaceIsAsNear`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:586)
-- [`Bezier.PointsOnTheCurveAtItsEndsAndAtACorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:620)
-- [`Bezier.CurvesThatCannotBeReadAreRefusedWithAReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:681): --------------------------------------------------------------------------- what is refused
-- [`Bezier.AnEllipseInPiecesIsTheEllipse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:790)
-- [`Bezier.AShortArcStaysWithinItsBound`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:871): Every point of a part of a curve is within the stated distance of the segment or arc that stands in for it, and every point of that is as near to the part.
+- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
+- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
+- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
+- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
+- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
 <!-- context:end -->
 
 ## Connections
-- [[AShortArcStaysWithinItsBound]] - `references` [EXTRACTED]
-- [[AnEllipseInPiecesIsTheEllipse]] - `references` [EXTRACTED]
-- [[Bezier]] - `references` [EXTRACTED]
-- [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
-- [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
-- [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
-- [[PointsWhereEveryPlaceIsAsNear]] - `references` [EXTRACTED]
-- [[TheDistanceIntervalContainsTheSlowSearch]] - `references` [EXTRACTED]
-- [[ThePiecesAreTheCurve]] - `references` [EXTRACTED]
-- [[at_18]] - `calls` [EXTRACTED]
-- [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[brute_nearest()]] - `calls` [EXTRACTED]
-- [[circle_spline()]] - `calls` [EXTRACTED]
-- [[curve()_1]] - `calls` [EXTRACTED]
-- [[full_tier()]] - `calls` [INFERRED]
-- [[inflate()]] - `calls` [INFERRED]
-- [[on_stand_in()]] - `calls` [EXTRACTED]
-- [[query_point()]] - `calls` [EXTRACTED]
-- [[random_direction()]] - `calls` [EXTRACTED]
-- [[random_frame()]] - `calls` [EXTRACTED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[random_spline()]] - `calls` [EXTRACTED]
-- [[random_turn()]] - `calls` [EXTRACTED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[size_6]] - `calls` [EXTRACTED]
-- [[to_segment()]] - `calls` [EXTRACTED]
-- [[to_stand_in()]] - `calls` [EXTRACTED]
-- [[travel_at()]] - `calls` [INFERRED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
+- [[EveryNumberCounts]] - `references` [EXTRACTED]
+- [[Scalar]] - `calls` [INFERRED]
+- [[ShapeFingerprint]] - `references` [EXTRACTED]
+- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
+- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
+- [[any_place()_1]] - `calls` [EXTRACTED]
+- [[everything()]] - `calls` [EXTRACTED]
+- [[part_of()_1]] - `calls` [EXTRACTED]
+- [[parts()]] - `calls` [EXTRACTED]
+- [[placed()_1]] - `calls` [EXTRACTED]
+- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_254

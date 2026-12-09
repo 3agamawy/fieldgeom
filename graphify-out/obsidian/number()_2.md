@@ -31,6 +31,6 @@ bool number(std::string_view text, double& out) {
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
-- [[string_view_4]] - `references` [EXTRACTED]
+- [[string_view_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

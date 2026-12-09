@@ -54,10 +54,10 @@ struct Memory::Impl {
 - [[cuts_1]] - `defines` [EXTRACTED]
 - [[meets]] - `defines` [EXTRACTED]
 - [[mutex_13]] - `defines` [EXTRACTED]
-- [[mutex_5]] - `references` [EXTRACTED]
+- [[mutex_7]] - `references` [EXTRACTED]
 - [[string_67]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[unordered_map_2]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_278

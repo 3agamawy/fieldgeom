@@ -888,7 +888,7 @@ Opening comment:
 - [[follow()_1]] - `contains` [EXTRACTED]
 - [[followed()]] - `contains` [EXTRACTED]
 - [[frame_about()]] - `contains` [EXTRACTED]
-- [[grown()_3]] - `contains` [EXTRACTED]
+- [[grown()_2]] - `contains` [EXTRACTED]
 - [[holds()_1]] - `contains` [EXTRACTED]
 - [[meet()_1]] - `contains` [EXTRACTED]
 - [[meet_flat()]] - `contains` [EXTRACTED]

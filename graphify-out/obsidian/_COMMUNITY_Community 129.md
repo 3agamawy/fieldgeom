@@ -17,7 +17,7 @@ Where its members come from:
 - [[dot-Level()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[Level]] - code - include/fieldgeom/brep/brick_tree.h
 - [[Place_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[block_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[block_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h

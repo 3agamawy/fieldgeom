@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 29"
-location: "L40"
+community: "Community 30"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_30
 ---
 
 # radius
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:40)
+in [[elements.h]] · [src/mesh/elements.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:42)
 
 ```cpp
-  float x, y, z;  // in the body's own frame
-  float radius;
+  Vec3 toward;            // unit vector from the seeing point to it
+  Vec3 normal;            // unit vector out of the material there
+  double radius = 0.0;    // the smallest radius of curvature there. Infinite for a flat piece
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ball]] - `defines` [EXTRACTED]
+- [[Seen]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_30

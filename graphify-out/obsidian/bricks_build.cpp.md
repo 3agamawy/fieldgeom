@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
+community: "Community 157"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # bricks_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 1,019 lines
+File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 1,024 lines
 
 Recent commits:
 
+- 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
@@ -62,7 +63,7 @@ Opening comment:
 // line for D. tests/bricks_test.cpp measures how much of that is used.
 ```
 
-> [!abstract]- Full source (1,019 lines)
+> [!abstract]- Full source (1,024 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -708,8 +709,13 @@ Opening comment:
 >     T* data() { return v_.data(); }
 >     const T* data() const { return v_.data(); }
 >     T* resize(std::size_t n) { return grow(n); }
+>     // The old and the new are held at once while it moves, so it grows by an eighth more than it
+>     // needs, not by what the library would take (plans/P6.md, item 3).
 >     T* grow(std::size_t n) {
 >       if (n > v_.size()) {
+>         if (n > v_.capacity()) {
+>           v_.reserve(std::max(n, v_.capacity() + v_.capacity() / 8));
+>         }
 >         v_.resize(n);
 >       }
 >       return v_.data();
@@ -1107,7 +1113,7 @@ Opening comment:
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
 - [[entry_of()]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `contains` [EXTRACTED]
+- [[evaluate()_3]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -1118,7 +1124,7 @@ Opening comment:
 - [[part_bytes()]] - `contains` [EXTRACTED]
 - [[part_of()]] - `contains` [EXTRACTED]
 - [[patch_pieces.h]] - `imports` [EXTRACTED]
-- [[patches_of()_1]] - `contains` [EXTRACTED]
+- [[patches_of()]] - `contains` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
 - [[split_bricks()]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
@@ -1127,4 +1133,4 @@ Opening comment:
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[word_ends()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

@@ -46,7 +46,7 @@ struct IAffine {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
-- [[c_2]] - `defines` [EXTRACTED]
+- [[c_3]] - `defines` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[m_3]] - `defines` [EXTRACTED]
 - [[then()]] - `references` [EXTRACTED]

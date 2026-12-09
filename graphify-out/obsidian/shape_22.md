@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 365"
-location: "L32"
+community: "Community 48"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_365
+  - community/Community_48
 ---
 
 # shape
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:32)
+in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:54)
 
 ```cpp
-  Shape shape;
+  brick::View shape{};  // all but the four arrays
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hand]] - `defines` [EXTRACTED]
+- [[Bricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_365
+#graphify/code #graphify/EXTRACTED #community/Community_48

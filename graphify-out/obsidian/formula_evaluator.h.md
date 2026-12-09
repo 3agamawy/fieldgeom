@@ -87,7 +87,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Formula_5]] - `imports` [EXTRACTED]
+- [[Formula_3]] - `imports` [EXTRACTED]
 - [[FormulaEvaluator]] - `contains` [EXTRACTED]
 - [[Memory_4]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]

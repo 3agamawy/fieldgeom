@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 236"
-location: "L485"
+community: "Community 131"
+location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_131
 ---
 
 # .make()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::make` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:485)
+`fg::gpu::Engine::make` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:486](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:486)
 
 ```text
   bool make(const brep::brick::Tables& tables, double& seconds) {
@@ -40,8 +40,8 @@ tags:
 - [[dot-ready()]] - `calls` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
-- [[Tables_6]] - `references` [EXTRACTED]
+- [[Tables_2]] - `references` [EXTRACTED]
 - [[build_all()]] - `calls` [INFERRED]
-- [[since()_2]] - `calls` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_131

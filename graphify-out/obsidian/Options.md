@@ -38,6 +38,6 @@ struct Options {
 - [[repetitions_1]] - `defines` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
 - [[string_58]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_272

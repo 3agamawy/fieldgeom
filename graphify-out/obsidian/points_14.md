@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 56"
-location: "L49"
+community: "Community 48"
+location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_48
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:49)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:444](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:444)
 
 ```cpp
-  std::vector<Control> points;  // patch by patch, each one row after row: [a * (dv + 1) + b]
+  std::vector<Vec3> points;  // near the solids, and near where they meet
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_48

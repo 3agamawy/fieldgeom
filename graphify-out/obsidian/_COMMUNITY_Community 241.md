@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 241
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_1]] - code - include/fieldgeom/brep/model.h
-- [[Surface]] - code - include/fieldgeom/brep/model.h
-- [[array_8]] - code
-- [[box_12]] - code - include/fieldgeom/brep/model.h
-- [[boxed_1]] - code - include/fieldgeom/brep/model.h
-- [[curve_12]] - code - include/fieldgeom/brep/model.h
-- [[frame_3]] - code - include/fieldgeom/brep/model.h
-- [[frame_4]] - code - include/fieldgeom/brep/model.h
-- [[kind_17]] - code - include/fieldgeom/brep/model.h
-- [[kind_18]] - code - include/fieldgeom/brep/model.h
-- [[params_2]] - code - include/fieldgeom/brep/model.h
-- [[params_3]] - code - include/fieldgeom/brep/model.h
-- [[source_8]] - code - include/fieldgeom/brep/model.h
-- [[source_9]] - code - include/fieldgeom/brep/model.h
-- [[spline]] - code - include/fieldgeom/brep/model.h
-- [[spline_1]] - code - include/fieldgeom/brep/model.h
+- [[dot-threads()]] - code - include/fieldgeom/api/scene.h
+- [[Formula_7]] - code
+- [[NewSize]] - code - include/fieldgeom/api/scene.h
+- [[Version_1]] - code - src/api/simulator.cpp
+- [[changed()]] - code - src/api/scene.cpp
+- [[formula_8]] - code - src/api/simulator.cpp
+- [[make_version()]] - code - src/api/simulator.cpp
+- [[name_26]] - code - include/fieldgeom/api/scene.h
+- [[program_5]] - code - src/api/simulator.cpp
+- [[shared_ptr_22]] - code
+- [[size_t_26]] - code
+- [[span_16]] - code
+- [[string_54]] - code
+- [[value_3]] - code - include/fieldgeom/api/scene.h
+- [[why_4]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,12 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 183]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 212]]
 
 ## Top bridge nodes
-- [[Surface]] - degree 16, connects to 5 communities
-- [[Curve_1]] - degree 12, connects to 4 communities
+- [[changed()]] - degree 13, connects to 9 communities
+- [[Version_1]] - degree 9, connects to 3 communities
+- [[make_version()]] - degree 6, connects to 3 communities
+- [[NewSize]] - degree 5, connects to 1 community
+- [[dot-threads()]] - degree 2, connects to 1 community

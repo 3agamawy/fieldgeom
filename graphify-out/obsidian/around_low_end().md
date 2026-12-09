@@ -28,7 +28,7 @@ FG_HOT float around_low_end(const Step& l, float o, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[beside()]] - `calls` [EXTRACTED]

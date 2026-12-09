@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 240
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-CrossingSearch()]] - code - src/brep/face_set_build.cpp
-- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
-- [[dot-build_with()]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSet_11]] - code
-- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
-- [[FaceSetbuild_with()]] - code - src/brep/face_set_build.cpp
-- [[Model_18]] - code
-- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
-- [[edge_gap]] - code - include/fieldgeom/brep/check.h
-- [[extent_max]] - code - include/fieldgeom/brep/check.h
-- [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[face_gap()]] - code - src/brep/face_set_build.cpp
-- [[has_extent]] - code - include/fieldgeom/brep/check.h
-- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
-- [[shared_ptr_23]] - code
-- [[solids_6]] - code - include/fieldgeom/brep/check.h
-- [[vertex_gap]] - code - include/fieldgeom/brep/check.h
+- [[dot-active()]] - code - src/compile/formula_edges.cpp
+- [[dot-add()_10]] - code - src/compile/formula_edges.cpp
+- [[dot-both()]] - code - src/compile/formula_edges.cpp
+- [[dot-clear_around()]] - code - src/compile/formula_edges.cpp
+- [[dot-clear_of()]] - code - src/compile/formula_edges.cpp
+- [[dot-find_pairs()]] - code - src/compile/formula_edges.cpp
+- [[dot-plate()]] - code - src/compile/formula_edges.cpp
+- [[dot-point()_1]] - code - src/compile/formula_edges.cpp
+- [[dot-walk()_1]] - code - src/compile/formula_edges.cpp
+- [[Active]] - code - include/fieldgeom/prim/formula.h
+- [[Shape_12]] - code
+- [[load_1]] - code - include/fieldgeom/prim/formula.h
+- [[run_1]] - code - include/fieldgeom/prim/formula.h
+- [[uint32_t_45]] - code
+- [[uint64_t_23]] - code
+- [[vector_55]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,23 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 196]]
-- 7 edges to [[_COMMUNITY_Community 151]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 311]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 23 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 214]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 195]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 364]]
+- 1 edge to [[_COMMUNITY_Community 249]]
 
 ## Top bridge nodes
-- [[FaceSetbuild_with()]] - degree 16, connects to 7 communities
-- [[ModelCheck]] - degree 16, connects to 5 communities
-- [[FaceSetbuild()]] - degree 8, connects to 3 communities
-- [[Model_18]] - degree 10, connects to 2 communities
-- [[face_gap()]] - degree 5, connects to 2 communities
+- [[Active]] - degree 16, connects to 6 communities
+- [[dot-plate()]] - degree 7, connects to 4 communities
+- [[dot-find_pairs()]] - degree 10, connects to 2 communities
+- [[dot-walk()_1]] - degree 10, connects to 2 communities
+- [[dot-clear_around()]] - degree 9, connects to 2 communities

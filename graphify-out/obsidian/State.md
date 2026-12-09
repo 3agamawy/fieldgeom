@@ -60,9 +60,9 @@ struct State {
 - [[best]] - `defines` [EXTRACTED]
 - [[count_14]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[hi_18]] - `defines` [EXTRACTED]
-- [[lo_19]] - `defines` [EXTRACTED]
-- [[look()_1]] - `references` [EXTRACTED]
+- [[hi_19]] - `defines` [EXTRACTED]
+- [[lo_20]] - `defines` [EXTRACTED]
+- [[look()]] - `references` [EXTRACTED]
 - [[open_6]] - `defines` [EXTRACTED]
 - [[side_17]] - `defines` [EXTRACTED]
 

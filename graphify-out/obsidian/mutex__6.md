@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 355"
-location: "L75"
+community: "Community 218"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_218
 ---
 
 # mutex_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:75)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:109)
 
 ```cpp
   mutable std::mutex mutex_;
@@ -22,6 +22,6 @@ in [[scene.h]] · [include/fieldgeom/api/scene.h:75](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[DesignFaces]] - `defines` [EXTRACTED]
+- [[DesignBricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/Community_218

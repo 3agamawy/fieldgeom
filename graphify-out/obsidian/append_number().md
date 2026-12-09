@@ -33,6 +33,6 @@ void append_number(std::string& out, double value) {
 ## Connections
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[string_66]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `calls` [EXTRACTED]
+- [[to_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_276

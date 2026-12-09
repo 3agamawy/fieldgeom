@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 230"
+community: "Community 150"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_150
 ---
 
 # Service
@@ -50,10 +50,10 @@ class Service {
 - [[dot-stop()]] - `method` [EXTRACTED]
 - [[dot-url()]] - `method` [EXTRACTED]
 - [[dot-wait()_1]] - `method` [EXTRACTED]
-- [[Impl_2]] - `references` [EXTRACTED]
+- [[Impl]] - `references` [EXTRACTED]
 - [[ServiceTest]] - `references` [EXTRACTED]
 - [[impl_]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_9]] - `references` [EXTRACTED]
+- [[unique_ptr_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_150

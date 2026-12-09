@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 48
 ---
 
 # Community 153
 
-**Members:** 47 nodes
+**Members:** 48 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -34,6 +34,7 @@ Where its members come from:
 - [[PatchFoot]] - code - include/fieldgeom/brep/patch.h
 - [[PatchSolver]] - code - src/brep/patch.cpp
 - [[at_6]] - code - include/fieldgeom/brep/patch.h
+- [[at_7]] - code - src/brep/patch.cpp
 - [[best__1]] - code - src/brep/patch.cpp
 - [[budget__1]] - code - src/brep/patch.cpp
 - [[cut_1]] - code - src/brep/patch.cpp
@@ -48,17 +49,17 @@ Where its members come from:
 - [[lo_2]] - code - src/brep/patch.cpp
 - [[normal]] - code - include/fieldgeom/brep/patch.h
 - [[normal_1]] - code - src/brep/patch.cpp
-- [[p__1]] - code - src/brep/patch.cpp
+- [[p_]] - code - src/brep/patch.cpp
 - [[side_8]] - code - include/fieldgeom/brep/patch.h
 - [[side_9]] - code - src/brep/patch.cpp
-- [[size_]] - code - src/brep/patch.cpp
+- [[size__1]] - code - src/brep/patch.cpp
 - [[trimmed_]] - code - src/brep/patch.cpp
 - [[u_2]] - code - include/fieldgeom/brep/patch.h
 - [[u_3]] - code - src/brep/patch.cpp
 - [[u0]] - code - src/brep/patch.cpp
 - [[u1]] - code - src/brep/patch.cpp
-- [[v_5]] - code - include/fieldgeom/brep/patch.h
-- [[v_6]] - code - src/brep/patch.cpp
+- [[v_4]] - code - include/fieldgeom/brep/patch.h
+- [[v_5]] - code - src/brep/patch.cpp
 - [[v0_2]] - code - src/brep/patch.cpp
 - [[v1_2]] - code - src/brep/patch.cpp
 
@@ -70,18 +71,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 30]]
 - 6 edges to [[_COMMUNITY_Community 56]]
 - 5 edges to [[_COMMUNITY_Community 190]]
 - 4 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
 - [[PatchSolver]] - degree 26, connects to 3 communities
-- [[Found]] - degree 11, connects to 3 communities
 - [[PatchFacenearest()]] - degree 5, connects to 3 communities
 - [[PatchFacenearest_untrimmed()]] - degree 5, connects to 3 communities
 - [[PatchFoot]] - degree 13, connects to 2 communities
+- [[Found]] - degree 11, connects to 2 communities

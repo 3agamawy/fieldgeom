@@ -34,11 +34,11 @@ struct Component {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
+- [[int32_t]] - `references` [EXTRACTED]
 - [[name_10]] - `defines` [EXTRACTED]
-- [[part_8]] - `defines` [EXTRACTED]
+- [[part_5]] - `defines` [EXTRACTED]
 - [[source]] - `defines` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 - [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

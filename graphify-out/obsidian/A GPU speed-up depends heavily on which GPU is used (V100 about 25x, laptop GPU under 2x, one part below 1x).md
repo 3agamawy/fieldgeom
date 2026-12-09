@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 2"
+community: "Community 33"
 location: "L197"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_2
+  - community/Community_33
 ---
 
 # A GPU speed-up depends heavily on which GPU is used (V100 about 25x, laptop GPU under 2x, one part below 1x)
@@ -31,4 +31,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:197](vscode://file/C:/Users/3agamawy
 - [[Schnös et al. 2021 GPU accelerated voxel-based machining simulation]] - `references` [EXTRACTED]
 - [[Step 4 GPU speed check at equal error bound]] - `references` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_2
+#graphify/concept #graphify/INFERRED #community/Community_33

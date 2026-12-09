@@ -39,11 +39,11 @@ Where its members come from:
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
 - [[turn_loops()]] - code - src/brep/check.cpp
-- [[uint32_t_9]] - code
+- [[uint32_t_8]] - code
 - [[uint8_t]] - code
 - [[uses_1]] - code - src/brep/check.cpp
 - [[valid()]] - code - src/brep/check.cpp
-- [[vector_12]] - code
+- [[vector_9]] - code
 - [[vertex_seen]] - code - src/brep/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -55,28 +55,25 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 4 edges to [[_COMMUNITY_Community 32]]
 - 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
 - [[check()]] - degree 21, connects to 9 communities
-- [[brepcheck.cpp]] - degree 25, connects to 6 communities
+- [[brepcheck.cpp]] - degree 25, connects to 5 communities
 - [[check_shell()]] - degree 9, connects to 3 communities
 - [[turn_loops()]] - degree 11, connects to 2 communities
-- [[distance_to()]] - degree 5, connects to 2 communities
+- [[valid()]] - degree 9, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "paper"
-community: "Community 150"
+community: "Community 204"
 location: "L1168"
 tags:
   - graphify/paper
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_204
 ---
 
 # Bærentzen, Aanæs 2005: Signed Distance Computation Using the Angle Weighted Pseudonormal
@@ -55,4 +55,4 @@ Groups it belongs to:
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `cites` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `cites` [EXTRACTED]
 
-#graphify/paper #graphify/EXTRACTED #community/Community_150
+#graphify/paper #graphify/EXTRACTED #community/Community_204

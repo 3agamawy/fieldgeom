@@ -689,7 +689,7 @@ Opening comment:
 - [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - `rationale_for` [INFERRED]
 - [[F15 the test on real files prints one line per folder under samples, never a line per file]] - `rationale_for` [INFERRED]
 - [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - `rationale_for` [INFERRED]
-- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[Fingerprint_6]] - `imports` [EXTRACTED]
 - [[Memory_4]] - `imports` [EXTRACTED]
 - [[P1 criterion 12 every real file under samples loads]] - `implements` [INFERRED]
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]

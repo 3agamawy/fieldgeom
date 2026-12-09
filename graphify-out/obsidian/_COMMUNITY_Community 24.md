@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 24
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_18]] - code
+- [[Face_17]] - code
 - [[Loop_4]] - code
 - [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_17]] - code
-- [[Surface_14]] - code
+- [[Model_14]] - code
+- [[Surface_13]] - code
+- [[brep_support.h]] - code - tests/brep_support.h
 - [[chart()]] - code - tests/brep_support.h
 - [[face_loops()]] - code - tests/brep_support.h
 - [[loop_points()]] - code - tests/brep_support.h
 - [[surface_point()]] - code - tests/brep_support.h
 - [[to_boundary()]] - code - tests/brep_support.h
-- [[vector_57]] - code
+- [[vector_54]] - code
 - [[winding()]] - code - tests/brep_support.h
+- [[with_unevaluated_splines()]] - code - tests/brep_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,19 +37,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 258]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 18 edges to [[_COMMUNITY_Community 175]]
+- 15 edges to [[_COMMUNITY_Community 225]]
+- 8 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 258]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 177]]
 
 ## Top bridge nodes
-- [[Model_17]] - degree 12, connects to 7 communities
-- [[winding()]] - degree 13, connects to 4 communities
-- [[to_boundary()]] - degree 10, connects to 4 communities
-- [[loop_points()]] - degree 8, connects to 4 communities
-- [[surface_point()]] - degree 6, connects to 3 communities
+- [[brep_support.h]] - degree 52, connects to 10 communities
+- [[Model_14]] - degree 12, connects to 6 communities
+- [[winding()]] - degree 13, connects to 3 communities
+- [[to_boundary()]] - degree 10, connects to 3 communities
+- [[with_unevaluated_splines()]] - degree 5, connects to 3 communities

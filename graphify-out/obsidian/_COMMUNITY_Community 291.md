@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
-- [[check_2]] - code - include/fieldgeom/mesh/surface.h
+- [[check_3]] - code - include/fieldgeom/mesh/surface.h
 - [[corners_3]] - code - include/fieldgeom/mesh/surface.h
 - [[crossings]] - code - include/fieldgeom/mesh/surface.h
 - [[field_2]] - code - include/fieldgeom/mesh/surface.h
-- [[grow_1]] - code - include/fieldgeom/mesh/surface.h
+- [[grow]] - code - include/fieldgeom/mesh/surface.h
 - [[rounds]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
 - [[write]] - code - include/fieldgeom/mesh/surface.h
@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[SurfaceTimes]] - degree 10, connects to 2 communities

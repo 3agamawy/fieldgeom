@@ -32,7 +32,7 @@ struct ImporterInfo {
 - [[extensions]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[name_12]] - `defines` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 - [[vector_19]] - `references` [EXTRACTED]
 - [[version_2]] - `defines` [EXTRACTED]
 

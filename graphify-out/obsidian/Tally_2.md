@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 216"
-location: "L35"
+community: "Community 48"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_48
 ---
 
 # Tally
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:35)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:39)
 
 ```cpp
 struct Tally {
@@ -32,16 +32,16 @@ struct Tally {
 
 ## Connections
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
 - [[in_gaps]] - `defines` [EXTRACTED]
-- [[points_7]] - `defines` [EXTRACTED]
+- [[points_15]] - `defines` [EXTRACTED]
 - [[redone]] - `defines` [EXTRACTED]
 - [[report()_1]] - `references` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
-- [[unknown_4]] - `defines` [EXTRACTED]
-- [[used]] - `defines` [EXTRACTED]
+- [[size_t_46]] - `references` [EXTRACTED]
+- [[unknown_5]] - `defines` [EXTRACTED]
+- [[used_5]] - `defines` [EXTRACTED]
 - [[worst_bound]] - `defines` [EXTRACTED]
 - [[worst_error]] - `defines` [EXTRACTED]
-- [[wrong_2]] - `defines` [EXTRACTED]
+- [[wrong_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_48

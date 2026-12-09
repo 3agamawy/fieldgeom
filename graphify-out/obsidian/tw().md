@@ -49,11 +49,11 @@ def tw(t, p):
 ## Connections
 - [[An implicit function of the solid negative inside. Not a distance.]] - `rationale_for` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
-- [[dot()_5]] - `calls` [EXTRACTED]
+- [[dot()_6]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 - [[tw()]] - `calls` [EXTRACTED]
 

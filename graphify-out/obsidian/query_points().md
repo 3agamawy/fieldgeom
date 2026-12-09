@@ -34,7 +34,7 @@ inline std::vector<Vec3> query_points(const Case& c, std::mt19937_64& rng, int c
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_14]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_5]] - `calls` [EXTRACTED]
 - [[mt19937_64_4]] - `references` [EXTRACTED]

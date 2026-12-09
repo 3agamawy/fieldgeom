@@ -62,7 +62,7 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
 - [[GpuUse_5]] - `references` [EXTRACTED]
-- [[Scene_16]] - `references` [EXTRACTED]
+- [[Scene_17]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_17]] - `references` [EXTRACTED]

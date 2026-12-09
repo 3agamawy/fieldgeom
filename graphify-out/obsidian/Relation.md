@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 45"
+community: "Community 238"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_238
 ---
 
 # Relation
@@ -30,7 +30,7 @@ struct Relation {
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[RelationKind]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[kind_27]] - `defines` [EXTRACTED]
-- [[to_6]] - `defines` [EXTRACTED]
+- [[kind_19]] - `defines` [EXTRACTED]
+- [[to_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_238

@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L332"
+location: "L373"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:332](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:332)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:373](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:373)
 
 ```cpp
 struct Motion {
@@ -31,9 +31,9 @@ struct Motion {
 - [[body_4]] - `defines` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[motion_of()]] - `references` [EXTRACTED]
-- [[poses_3]] - `defines` [EXTRACTED]
+- [[poses_4]] - `defines` [EXTRACTED]
 - [[runs_4]] - `defines` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[size_t_46]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

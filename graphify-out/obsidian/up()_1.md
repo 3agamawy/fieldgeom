@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/pack.h"
 type: "code"
-community: "Community 87"
+community: "Community 38"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_38
 ---
 
 # up()
@@ -28,4 +28,4 @@ inline float up(double v) {
 ## Connections
 - [[pack.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_38

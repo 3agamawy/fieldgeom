@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 159"
 location: "L849"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_159
 ---
 
 # close_look()
@@ -103,7 +103,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -122,16 +122,16 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
-- [[moved()_1]] - `calls` [EXTRACTED]
+- [[moved()]] - `calls` [EXTRACTED]
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[off_surface()]] - `calls` [EXTRACTED]
 - [[out_of()]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[scaled_sum()]] - `calls` [INFERRED]
 - [[step_at()]] - `calls` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]
 - [[to_edge()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_159

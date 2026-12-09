@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Model_1]] - code - apps/fg/model.h
-- [[Scene_9]] - code
+- [[Scene_7]] - code
 - [[edits]] - code - apps/fg/model.h
-- [[scene_10]] - code - apps/fg/model.h
-- [[shared_ptr_12]] - code
+- [[scene_8]] - code - apps/fg/model.h
+- [[shared_ptr_14]] - code
 - [[string_26]] - code
 - [[vector_35]] - code
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
 - [[Model_1]] - degree 7, connects to 1 community

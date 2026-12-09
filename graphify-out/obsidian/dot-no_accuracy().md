@@ -31,6 +31,6 @@ void Context::no_accuracy(std::string_view reason) { no_accuracy_reason_ = std::
 - [[Context]] - `method` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[probe_model()]] - `calls` [INFERRED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_303

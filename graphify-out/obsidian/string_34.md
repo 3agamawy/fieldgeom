@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `references` [EXTRACTED]
+- [[JsonWritertake()]] - `references` [EXTRACTED]
+- [[append_string()]] - `references` [EXTRACTED]
+- [[json_string()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
-- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
-- [[Rules for the run_1]] - document - docs/plans/VIEWER_FIXES.md
-- [[The table after each item]] - document - docs/plans/VIEWER_FIXES.md
-- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
-- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
+- [[Features_2]] - code - include/fieldgeom/brep/face_set.h
+- [[None_2]] - code - include/fieldgeom/brep/face_set.h
+- [[Rays]] - code - include/fieldgeom/brep/face_set.h
+- [[SignBy]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_18]] - code - include/fieldgeom/brep/face_set.h
+- [[Walk_2]] - code - include/fieldgeom/brep/face_set.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Plan the eleven fixes from the test of the web viewer]] - degree 4, connects to 1 community
+- [[SignBy]] - degree 7, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 365
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Hand]] - code - tests/prim_test.cpp
-- [[Shape_21]] - code
-- [[k_5]] - code - tests/prim_test.cpp
-- [[p_7]] - code - tests/prim_test.cpp
-- [[shape_22]] - code - tests/prim_test.cpp
-- [[value_9]] - code - tests/prim_test.cpp
+- [[data()_2]] - code - tests/api_test.cpp
+- [[report_of()]] - code - tests/api_test.cpp
+- [[string_87]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Diagnostic Severity]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[Hand]] - degree 8, connects to 3 communities
+- [[report_of()]] - degree 4, connects to 3 communities
+- [[data()_2]] - degree 3, connects to 2 communities

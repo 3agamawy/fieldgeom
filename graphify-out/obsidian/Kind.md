@@ -19,13 +19,13 @@ tags:
 
 ## Connections
 - [[census.cpp]] - `contains` [EXTRACTED]
-- [[count_11]] - `defines` [EXTRACTED]
+- [[count_9]] - `defines` [EXTRACTED]
 - [[files]] - `defines` [EXTRACTED]
 - [[ignored_1]] - `defines` [EXTRACTED]
 - [[reported]] - `defines` [EXTRACTED]
 - [[string_68]] - `references` [EXTRACTED]
 - [[treatment_1]] - `defines` [EXTRACTED]
-- [[uint64_t_24]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
 - [[used_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_279

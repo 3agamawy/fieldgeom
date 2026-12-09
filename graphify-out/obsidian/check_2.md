@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 291"
-location: "L50"
+community: "Community 170"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_170
 ---
 
 # check
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:50)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:40)
 
 ```cpp
-  double corners = 0.0;    // a corner in each cell
-  double triangles = 0.0;  // making the triangles
-  double check = 0.0;      // probing them
+  double stated_tolerance = -1.0;  // millimetres. Negative: the file states none
+  brep::ModelCheck check;          // topology and measured tolerance of each solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceTimes]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_291
+#graphify/code #graphify/EXTRACTED #community/Community_170

@@ -35,13 +35,13 @@ Where its members come from:
 - [[curve_point()]] - code - tools/gen_step_fixtures.py
 - [[curve_tangent()]] - code - tools/gen_step_fixtures.py
 - [[div()]] - code - tools/gen_step_fixtures.py
-- [[dot()_5]] - code - tools/gen_step_fixtures.py
+- [[dot()_6]] - code - tools/gen_step_fixtures.py
 - [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
 - [[frame_of()_3]] - code - tools/gen_step_fixtures.py
 - [[make_frame()_1]] - code - tools/gen_step_fixtures.py
 - [[math]] - concept
 - [[mul()]] - code - tools/gen_step_fixtures.py
-- [[norm()_3]] - code - tools/gen_step_fixtures.py
+- [[norm()_4]] - code - tools/gen_step_fixtures.py
 - [[point_line_distance()]] - code - tools/gen_step_fixtures.py
 - [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
 - [[spline_point()]] - code - tools/gen_step_fixtures.py

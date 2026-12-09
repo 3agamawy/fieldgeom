@@ -38,7 +38,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:297](vscode://file/C:/User
 - [[name_14]] - `defines` [EXTRACTED]
 - [[normal_2]] - `defines` [EXTRACTED]
 - [[uint32_t_21]] - `references` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[x_11]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

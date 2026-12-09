@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 153"
-location: "L889"
+community: "Community 151"
+location: "L1445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_151
 ---
 
 # size_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:889](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:889)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1445](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1445)
 
 ```cpp
-  std::size_t size_;
+  double size_ = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSolver]] - `defines` [EXTRACTED]
+- [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_151

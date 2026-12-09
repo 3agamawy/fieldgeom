@@ -1,12 +1,12 @@
 ---
-source_file: "tests/cli_test.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 15"
-location: "L62"
+community: "Community 193"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_193
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:62)
+in [[table.cpp]] · [src/boundary/table.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:129)
 
 ```cpp
-  std::string out, err;
+  bool out = true;      // the surface's normal points out of the material
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ran]] - `defines` [EXTRACTED]
+- [[Use]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_193

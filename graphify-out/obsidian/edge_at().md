@@ -35,7 +35,7 @@ FG_HOT Edge edge_at(const Edge* edges, std::uint32_t i) {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [INFERRED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[in_space()]] - `calls` [INFERRED]

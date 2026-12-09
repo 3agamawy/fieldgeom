@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 240"
+community: "Community 249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_249
 ---
 
 # shared_ptr
@@ -17,7 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetbuild()]] - `references` [EXTRACTED]
-- [[FaceSetbuild_with()]] - `references` [EXTRACTED]
+- [[design()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_249

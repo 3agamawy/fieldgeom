@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[PatchSpot]] - code - include/fieldgeom/brep/brick_patch.h
-- [[at_25]] - code - include/fieldgeom/brep/brick_patch.h
+- [[at_27]] - code - include/fieldgeom/brep/brick_patch.h
 - [[u_6]] - code - include/fieldgeom/brep/brick_patch.h
 - [[uu_3]] - code - include/fieldgeom/brep/brick_patch.h
 - [[uv_4]] - code - include/fieldgeom/brep/brick_patch.h

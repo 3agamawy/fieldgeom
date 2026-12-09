@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 175"
+community: "Community 242"
 location: "L1088"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_242
 ---
 
 # .model()
@@ -102,7 +102,7 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1088](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[Star]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_242

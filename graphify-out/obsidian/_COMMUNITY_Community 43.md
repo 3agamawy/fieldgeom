@@ -43,7 +43,7 @@ Where its members come from:
 - [[bits()]] - code - tests/service_test.cpp
 - [[bricks_of()]] - code - tests/service_test.cpp
 - [[data_3]] - code - tests/service_test.cpp
-- [[header_3]] - code - tests/service_test.cpp
+- [[header_2]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
 - [[number()_7]] - code - tests/service_test.cpp
 - [[parse()]] - code - tests/service_test.cpp
@@ -53,10 +53,10 @@ Where its members come from:
 - [[stl()]] - code - tests/service_test.cpp
 - [[string_90]] - code
 - [[testingTest]] - code
-- [[uint64_t_33]] - code
-- [[unique_ptr_15]] - code
+- [[uint64_t_39]] - code
+- [[unique_ptr_16]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_89]] - code
+- [[vector_94]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,9 +66,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 92]]
+- 12 edges to [[_COMMUNITY_Community 225]]
 - 4 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 230]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 230]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 304]]
 

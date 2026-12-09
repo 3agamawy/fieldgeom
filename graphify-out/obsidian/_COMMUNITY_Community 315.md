@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 315
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,29 +16,28 @@ Where its members come from:
 ## Members
 - [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - code
 - [[AlongAFaceAndNonsense]] - code
-- [[Arc_1]] - code - src/brep/trim.cpp
+- [[Arc_3]] - code - src/brep/trim.cpp
 - [[Formula_10]] - code - tests/ray_test.cpp
 - [[Kind_1]] - code - src/brep/trim.cpp
 - [[Known]] - code - tests/ray_test.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Scene_18]] - code
+- [[Scene_19]] - code
 - [[StartsInsideAndInAHollow]] - code
-- [[TEST()_23]] - code - tests/ray_test.cpp
+- [[TEST()_22]] - code - tests/ray_test.cpp
 - [[Tube_2]] - code - src/brep/trim.cpp
-- [[box()_2]] - code - tests/ray_test.cpp
+- [[box()_1]] - code - tests/ray_test.cpp
 - [[centre_7]] - code - tests/ray_test.cpp
 - [[file_2]] - code - tests/ray_test.cpp
 - [[formula_11]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
-- [[normal_4]] - code - tests/brep_support.h
 - [[reach_4]] - code - tests/ray_test.cpp
 - [[shared_ptr_26]] - code
 - [[string_78]] - code
-- [[vector_80]] - code
-- [[walk()]] - code - tests/ray_test.cpp
+- [[vector_83]] - code
+- [[walk()_1]] - code - tests/ray_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,14 +47,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
+- [[TEST()_22]] - degree 11, connects to 2 communities
 - [[Known]] - degree 8, connects to 2 communities
-- [[box()_2]] - degree 4, connects to 2 communities
-- [[walk()]] - degree 4, connects to 2 communities
-- [[TEST()_23]] - degree 11, connects to 1 community
+- [[box()_1]] - degree 4, connects to 2 communities
+- [[walk()_1]] - degree 4, connects to 2 communities
 - [[Kind_1]] - degree 6, connects to 1 community

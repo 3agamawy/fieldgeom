@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 219"
+community: "Community 349"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_349
 ---
 
 # hex_of()
@@ -32,6 +32,6 @@ std::string hex_of(const ResourceId& id) {
 - [[ResourceId]] - `references` [EXTRACTED]
 - [[shape.cpp]] - `contains` [EXTRACTED]
 - [[string_31]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [EXTRACTED]
+- [[to_json()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_349

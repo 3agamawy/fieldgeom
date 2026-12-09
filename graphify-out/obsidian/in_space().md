@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 147"
+community: "Community 159"
 location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_159
 ---
 
 # in_space()
@@ -35,7 +35,7 @@ FG_HOT float in_space(const View& v, std::uint32_t i, const Point& p, float most
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
@@ -49,6 +49,6 @@ FG_HOT float in_space(const View& v, std::uint32_t i, const Point& p, float most
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_159

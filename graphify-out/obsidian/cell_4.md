@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 25"
-location: "L39"
+community: "Community 39"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_39
 ---
 
 # cell
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:39)
+in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:167](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:167)
 
 ```cpp
-  bool grown = false;                  // something in it is grown or shrunk
-  float cell[3] = {0.0F, 0.0F, 0.0F};  // prim::formula::View
+  CellSum* cell;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[Batch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_39

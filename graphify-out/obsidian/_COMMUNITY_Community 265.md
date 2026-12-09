@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 265
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Formula()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-at()_2]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-atom()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-now()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-power()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-product()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-sum()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-take()_2]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-word()]] - code - tests/shape_fingerprint_test.cpp
-- [[Formula_1]] - code - tests/shape_fingerprint_test.cpp
-- [[i_]] - code - tests/shape_fingerprint_test.cpp
-- [[p__3]] - code - tests/shape_fingerprint_test.cpp
-- [[size_t_33]] - code
-- [[string_62]] - code
-- [[text__1]] - code - tests/shape_fingerprint_test.cpp
+- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-find()]] - code - include/fieldgeom/api/engine.h
+- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
+- [[dot-list()]] - code - include/fieldgeom/api/engine.h
+- [[dot-result()]] - code - include/fieldgeom/api/engine.h
+- [[ImportJob]] - code - include/fieldgeom/api/engine.h
+- [[ImportJobresult()]] - code - src/api/engine.cpp
+- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
+- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
+- [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
+- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[unique_ptr_11]] - code
+- [[vector_70]] - code
+- [[vector_71]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 254]]
+- 9 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 185]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[Formula_1]] - degree 16, connects to 2 communities
-- [[string_62]] - degree 5, connects to 1 community
-- [[dot-at()_2]] - degree 2, connects to 1 community
+- [[ImportJob]] - degree 9, connects to 5 communities
+- [[ImporterRegistry]] - degree 16, connects to 3 communities
+- [[ImporterRegistrylist()]] - degree 4, connects to 2 communities
+- [[P1.10 engine facade, importer registry, import as a job]] - degree 4, connects to 2 communities
+- [[ImportJobresult()]] - degree 3, connects to 2 communities

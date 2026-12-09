@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L698"
+location: "L699"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:698](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:698)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:699](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:699)
 
 ```text
   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -98,7 +98,7 @@ tags:
                                                  again, looks, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
 ```
-*… 28 more lines: [src/gpu/brick_engine.cu:698-805](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:698)*
+*… 28 more lines: [src/gpu/brick_engine.cu:699-806](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:699)*
 <!-- context:end -->
 
 ## Connections
@@ -115,16 +115,17 @@ tags:
 - [[Ball]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Poses_5]] - `references` [EXTRACTED]
+- [[Poses_2]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
+- [[TEST()_27]] - `calls` [INFERRED]
 - [[TakePoses]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
-- [[since()_2]] - `calls` [EXTRACTED]
+- [[since()_1]] - `calls` [EXTRACTED]
 - [[span_3]] - `references` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

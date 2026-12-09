@@ -56,8 +56,8 @@ void expect_distance(const char* name, const FaceSet& set, Vec3 a, Vec3 b,
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_12]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[FaceSet_11]] - `references` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]

@@ -65,6 +65,6 @@ void PatchFace::grow(std::uint32_t first, std::uint32_t count) {
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[box_of()_1]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_72]] - `references` [EXTRACTED]
+- [[uint32_t_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

@@ -67,6 +67,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:303](vscode://file/C:/
 - [[number()_4]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

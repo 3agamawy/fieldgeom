@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/timing.ts"
 type: "code"
-community: "Community 277"
+community: "Community 248"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_248
 ---
 
 # .opened()
@@ -27,4 +27,4 @@ in [[timing.ts]] · [apps/web/src/timing.ts:11](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Timings]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_248

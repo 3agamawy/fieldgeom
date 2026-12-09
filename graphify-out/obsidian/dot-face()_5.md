@@ -47,6 +47,6 @@ tags:
 - [[Request]] - `references` [EXTRACTED]
 - [[face_json()]] - `calls` [INFERRED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

@@ -333,7 +333,7 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[StoredReport]] - `contains` [EXTRACTED]
-- [[TEST()_1]] - `contains` [EXTRACTED]
+- [[TEST()_2]] - `contains` [EXTRACTED]
 - [[TEST_P()_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
@@ -357,6 +357,6 @@ Opening comment:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[update_wanted()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
-- [[walk()_1]] - `contains` [EXTRACTED]
+- [[walk()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

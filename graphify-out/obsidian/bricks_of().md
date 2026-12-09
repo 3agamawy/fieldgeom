@@ -37,6 +37,6 @@ std::uint64_t bricks_of(const std::string& name) {
 - [[dot-configure()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[string_90]] - `references` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

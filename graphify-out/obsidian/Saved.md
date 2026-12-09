@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 111"
-location: "L336"
+location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Saved` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:336](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:336)
+`fg::gpu::Saved` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:337](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:337)
 
 ```text
 // A pose that needs closer looks at its design.

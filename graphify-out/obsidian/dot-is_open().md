@@ -49,8 +49,6 @@ tags:
 - [[FG_HD_7]] - `references` [EXTRACTED]
 - [[grow()_2]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[post()_2]] - `calls` [INFERRED]
-- [[score_poses()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

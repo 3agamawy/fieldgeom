@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 289
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ASmallFaceGetsFewPiecesHoweverItsParameterRuns]] - code
-- [[ASolidWithAWavyTopAgreesWithBruteForce]] - code
-- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - code
-- [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - code
-- [[Patch_6]] - code
-- [[PiecesThatOverlapAreOneBody]] - code
-- [[TEST()_18]] - code - tests/patch_test.cpp
-- [[TheCrossingsOfARayAreCountedAndCertain]] - code
-- [[TheNearestPointOfASheetAgreesWithBruteForce]] - code
-- [[TheTopOfADomeDoesNotGuessASide]] - code
+- [[Ran]] - code - tests/cli_test.cpp
+- [[code_3]] - code - tests/cli_test.cpp
+- [[count()]] - code - tests/cli_test.cpp
+- [[err_3]] - code - tests/cli_test.cpp
+- [[next_text()]] - code - tests/cli_test.cpp
+- [[number_at()]] - code - tests/cli_test.cpp
+- [[out_7]] - code - tests/cli_test.cpp
+- [[run()_5]] - code - tests/cli_test.cpp
+- [[size_t_34]] - code
+- [[string_view_20]] - code
+- [[unbase64()]] - code - tests/cli_test.cpp
+- [[vector_75]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 287]]
-- 3 edges to [[_COMMUNITY_Community 354]]
-- 2 edges to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 299]]
-- 1 edge to [[_COMMUNITY_Community 242]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[TEST()_18]] - degree 22, connects to 8 communities
+- [[count()]] - degree 5, connects to 3 communities
+- [[run()_5]] - degree 5, connects to 3 communities
+- [[Ran]] - degree 6, connects to 2 communities
+- [[next_text()]] - degree 4, connects to 2 communities
+- [[number_at()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 222"
+community: "Community 211"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_211
 ---
 
 # Answer
@@ -30,16 +30,16 @@ struct Answer {
 
 ## Connections
 - [[close_look()]] - `references` [EXTRACTED]
-- [[face_17]] - `defines` [EXTRACTED]
+- [[face_12]] - `defines` [EXTRACTED]
 - [[gx]] - `defines` [EXTRACTED]
 - [[gy]] - `defines` [EXTRACTED]
 - [[gz]] - `defines` [EXTRACTED]
-- [[hi_7]] - `defines` [EXTRACTED]
-- [[lo_7]] - `defines` [EXTRACTED]
+- [[hi_9]] - `defines` [EXTRACTED]
+- [[lo_9]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
 - [[state_6]] - `defines` [EXTRACTED]
-- [[step_2]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[step_4]] - `defines` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_211

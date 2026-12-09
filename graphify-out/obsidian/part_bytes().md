@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L949"
+community: "Community 157"
+location: "L954"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # part_bytes()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:949](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:949)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:954](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:954)
 
 ```cpp
 std::vector<std::size_t> part_bytes(const Bricks& whole, int level) {
@@ -52,8 +52,8 @@ std::vector<std::size_t> part_bytes(const Bricks& whole, int level) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[entry_of()]] - `calls` [EXTRACTED]
-- [[size_t_23]] - `references` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

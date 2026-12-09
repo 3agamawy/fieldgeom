@@ -31,11 +31,11 @@ Where its members come from:
 - [[index_]] - code - src/mesh/faces.cpp
 - [[kNone]] - code - src/mesh/faces.cpp
 - [[labels_]] - code - src/mesh/faces.cpp
-- [[map_4]] - code
+- [[map_5]] - code
 - [[place_of_]] - code - src/mesh/faces.cpp
 - [[places__2]] - code - src/mesh/faces.cpp
 - [[split_]] - code - src/mesh/faces.cpp
-- [[uint32_t_17]] - code
+- [[uint32_t_18]] - code
 - [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -46,13 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 152]]
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 4 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[Cutter]] - degree 27, connects to 3 communities
+- [[Cutter]] - degree 27, connects to 5 communities
 - [[dot-key()_2]] - degree 5, connects to 1 community
 - [[dot-inwards()]] - degree 5, connects to 1 community
 - [[dot-eval()_4]] - degree 5, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L420"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:420](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:420)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:421](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:421)
 
 ```text
 // Keeps what the nearest pose of each run says, if it is one of these.
@@ -32,7 +32,7 @@ __global__ void keep_nearest(Poses poses, unsigned base, unsigned n, Board board
 
 ## Connections
 - [[Board]] - `references` [EXTRACTED]
-- [[Poses_5]] - `references` [EXTRACTED]
+- [[Poses_2]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]

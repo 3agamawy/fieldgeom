@@ -34,8 +34,8 @@ class Memory {
 
 ## Connections
 - [[dot-impl()]] - `method` [EXTRACTED]
-- [[Impl]] - `references` [EXTRACTED]
+- [[Impl_1]] - `references` [EXTRACTED]
 - [[table.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[unique_ptr_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[KindRule]] - `references` [EXTRACTED]
+- [[catalogue()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_271

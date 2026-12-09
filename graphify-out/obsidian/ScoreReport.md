@@ -31,8 +31,8 @@ struct ScoreReport {
 - [[brick_engine.h]] - `contains` [EXTRACTED]
 - [[open_4]] - `defines` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
-- [[seconds_1]] - `defines` [EXTRACTED]
+- [[seconds]] - `defines` [EXTRACTED]
 - [[settling]] - `defines` [EXTRACTED]
-- [[size_t_36]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

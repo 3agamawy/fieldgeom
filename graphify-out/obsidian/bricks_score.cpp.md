@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_29
 ---
 
 # bricks_score.cpp
@@ -245,7 +245,7 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_3]] - `contains` [EXTRACTED]
+- [[ask()_4]] - `contains` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[check_poses()]] - `contains` [EXTRACTED]
@@ -255,4 +255,4 @@ Opening comment:
 - [[settle()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_29

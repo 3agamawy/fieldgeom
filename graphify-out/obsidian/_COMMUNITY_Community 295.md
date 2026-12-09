@@ -14,15 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_2]] - code - src/feature/check.cpp
-- [[covered_1]] - code - src/feature/check.cpp
-- [[has_1]] - code - src/feature/check.cpp
-- [[samples_4]] - code - src/feature/check.cpp
-- [[shown_1]] - code - src/feature/check.cpp
-- [[shows_1]] - code - src/feature/check.cpp
-- [[uint8_t_4]] - code
-- [[unknown_5]] - code - src/feature/check.cpp
+- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
+- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[html_text()]] - code - apps/fg/cli.cpp
+- [[index_page()]] - code - apps/fg/cli.cpp
+- [[run()_6]] - code - apps/fg/cli.cpp
+- [[string_75]] - code
+- [[string_view_22]] - code
+- [[vector_78]] - code
+- [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +32,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 334]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 280]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 267]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[Tally]] - degree 12, connects to 1 community
+- [[view()]] - degree 17, connects to 8 communities
+- [[run()_6]] - degree 10, connects to 7 communities
+- [[index_page()]] - degree 7, connects to 3 communities
+- [[string_75]] - degree 6, connects to 2 communities
+- [[html_text()]] - degree 4, connects to 1 community

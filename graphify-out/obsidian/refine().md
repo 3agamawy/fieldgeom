@@ -53,7 +53,7 @@ void refine(TriangleMesh& mesh, double longest, std::size_t most) {
 
 ## Connections
 - [[TriangleMesh]] - `references` [EXTRACTED]
-- [[size_t_2]] - `references` [EXTRACTED]
+- [[size_t_1]] - `references` [EXTRACTED]
 - [[stl.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

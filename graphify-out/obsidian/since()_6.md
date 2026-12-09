@@ -1,12 +1,12 @@
 ---
 source_file: "bench/draw_check.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 347"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_347
 ---
 
 # since()
@@ -25,7 +25,7 @@ double since(Clock::time_point from) {
 
 ## Connections
 - [[draw_check.cpp]] - `contains` [EXTRACTED]
-- [[main()_5]] - `calls` [EXTRACTED]
+- [[main()_8]] - `calls` [EXTRACTED]
 - [[time_point_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_347

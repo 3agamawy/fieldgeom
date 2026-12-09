@@ -42,7 +42,7 @@ tags:
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 - [[number()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

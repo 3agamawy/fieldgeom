@@ -60,7 +60,6 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 129]]
 - 4 edges to [[_COMMUNITY_Community 60]]
 - 4 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 323]]
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 269]]
@@ -68,6 +67,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[grow()_2]] - degree 35, connects to 5 communities
 - [[u32]] - degree 33, connects to 5 communities
-- [[dot-is_open()]] - degree 13, connects to 3 communities
 - [[dot-feet()]] - degree 10, connects to 3 communities
 - [[dot-pieces_of()]] - degree 9, connects to 3 communities
+- [[dot-use_stays()]] - degree 12, connects to 2 communities

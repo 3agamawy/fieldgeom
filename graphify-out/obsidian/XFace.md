@@ -32,8 +32,8 @@ struct XFace {
 - [[loops]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same]] - `defines` [EXTRACTED]
-- [[surface_5]] - `defines` [EXTRACTED]
+- [[surface_6]] - `defines` [EXTRACTED]
 - [[uint64_t_8]] - `references` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_125

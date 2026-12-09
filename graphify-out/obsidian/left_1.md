@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_build.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 217"
-location: "L53"
+community: "Community 177"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_177
 ---
 
 # left
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:53)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:44)
 
 ```cpp
-  Vec3 left[2];  // at the start and the end of the stretch: the way into the face, or zero when
+  bool left = true;  // an arc turns left, around the solid, or right, around a hollow
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Corner_1]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_177

@@ -29,10 +29,10 @@ struct XGeo {
 ## Connections
 - [[XPart]] - `references` [EXTRACTED]
 - [[XV3]] - `references` [EXTRACTED]
-- [[array_3]] - `references` [EXTRACTED]
+- [[array_4]] - `references` [EXTRACTED]
 - [[expect_geometry()]] - `references` [EXTRACTED]
 - [[id_5]] - `defines` [EXTRACTED]
-- [[kind_10]] - `defines` [EXTRACTED]
+- [[kind_9]] - `defines` [EXTRACTED]
 - [[o_3]] - `defines` [EXTRACTED]
 - [[params]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]

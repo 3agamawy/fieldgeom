@@ -40,7 +40,7 @@ Where its members come from:
 - [[node_21]] - code - include/fieldgeom/graph/history.h
 - [[node_22]] - code - include/fieldgeom/graph/history.h
 - [[root_8]] - code - include/fieldgeom/graph/history.h
-- [[string_96]] - code
+- [[string_97]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
 - [[value_10]] - code - include/fieldgeom/graph/history.h
 
@@ -52,12 +52,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 255]]
+- 11 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 238]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 287]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 234]]
 
 ## Top bridge nodes
 - [[SetParam]] - degree 6, connects to 2 communities

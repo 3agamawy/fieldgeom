@@ -34,7 +34,7 @@ tags:
 - [[first_3]] - `defines` [EXTRACTED]
 - [[u0_1]] - `defines` [EXTRACTED]
 - [[u1_1]] - `defines` [EXTRACTED]
-- [[uint32_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_33]] - `references` [EXTRACTED]
 - [[v0_4]] - `defines` [EXTRACTED]
 - [[v1_4]] - `defines` [EXTRACTED]
 

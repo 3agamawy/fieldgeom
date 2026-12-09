@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 286"
-location: "L378"
+community: "Community 69"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_69
 ---
 
 # since()
@@ -14,9 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:378](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:378)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:43)
 
-```text
+```cpp
 double since(Clock::time_point from) {
   return std::chrono::duration<double>(Clock::now() - from).count();
 }
@@ -24,8 +24,10 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[search()]] - `calls` [EXTRACTED]
+- [[check()_4]] - `calls` [EXTRACTED]
+- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[steady()]] - `calls` [EXTRACTED]
 - [[time_point_5]] - `references` [EXTRACTED]
+- [[versions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_69

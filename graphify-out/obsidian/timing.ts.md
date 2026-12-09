@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/timing.ts"
 type: "code"
-community: "Community 277"
+community: "Community 248"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_248
 ---
 
 # timing.ts
@@ -75,4 +75,4 @@ Opening comment:
 - [[timing.test.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_248

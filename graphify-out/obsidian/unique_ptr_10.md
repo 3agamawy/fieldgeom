@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
-- [[BrickEngineempty()_1]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()_1]] - `references` [EXTRACTED]
+- [[Loaded_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_236

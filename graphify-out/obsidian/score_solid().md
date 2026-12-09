@@ -105,6 +105,6 @@ FG_HD void score_solid(const Placed& solid, std::uint32_t number, const Ball* bo
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [INFERRED]
 - [[turn_out()]] - `calls` [INFERRED]
-- [[uint32_t_8]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

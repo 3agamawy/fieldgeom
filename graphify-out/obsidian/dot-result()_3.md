@@ -39,7 +39,7 @@ tags:
 - [[impl_]] - `method` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

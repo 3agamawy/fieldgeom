@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 317"
+community: "Community 104"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_104
 ---
 
 # Corners
@@ -38,11 +38,11 @@ class Corners {
 - [[dot-Corners()_1]] - `method` [EXTRACTED]
 - [[dot-add()_5]] - `method` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
-- [[array_10]] - `references` [EXTRACTED]
-- [[map_7]] - `references` [EXTRACTED]
-- [[seen__1]] - `defines` [EXTRACTED]
+- [[array_3]] - `references` [EXTRACTED]
+- [[map]] - `references` [EXTRACTED]
+- [[seen_]] - `defines` [EXTRACTED]
 - [[stl.cpp]] - `contains` [EXTRACTED]
 - [[triangle()]] - `references` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_104

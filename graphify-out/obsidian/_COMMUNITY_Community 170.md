@@ -19,7 +19,7 @@ Where its members come from:
 - [[Units]] - code - include/fieldgeom/io/importer.h
 - [[angle_name]] - code - include/fieldgeom/io/importer.h
 - [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
-- [[check_1]] - code - include/fieldgeom/io/importer.h
+- [[check_2]] - code - include/fieldgeom/io/importer.h
 - [[length_name]] - code - include/fieldgeom/io/importer.h
 - [[length_to_mm]] - code - include/fieldgeom/io/importer.h
 - [[model_8]] - code - include/fieldgeom/io/importer.h
@@ -40,7 +40,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes

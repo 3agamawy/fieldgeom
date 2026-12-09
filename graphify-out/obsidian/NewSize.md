@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 355"
+community: "Community 241"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_241
 ---
 
 # NewSize
@@ -28,9 +28,9 @@ struct NewSize {
 
 ## Connections
 - [[changed()]] - `references` [EXTRACTED]
-- [[name_33]] - `defines` [EXTRACTED]
+- [[name_26]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[string_86]] - `references` [EXTRACTED]
-- [[value_8]] - `defines` [EXTRACTED]
+- [[string_54]] - `references` [EXTRACTED]
+- [[value_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/Community_241

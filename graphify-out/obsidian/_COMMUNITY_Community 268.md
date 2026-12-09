@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 268
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - concept - docs/specs/M0.md
-- [[Smoke]] - code
-- [[TEST()_17]] - code - tests/smoke_test.cpp
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - concept - bench/CMakeLists.txt
-- [[Version]] - code - include/fieldgeom/version.h
-- [[VersionMatchesBuild]] - code
-- [[major_version]] - code - include/fieldgeom/version.h
-- [[minor_version]] - code - include/fieldgeom/version.h
-- [[patch_version]] - code - include/fieldgeom/version.h
-- [[smoke_test.cpp]] - code - tests/smoke_test.cpp
-- [[version.h]] - code - include/fieldgeom/version.h
+- [[Face_22]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_11]] - code
+- [[Part_12]] - code
+- [[face_23]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info]] - code - apps/fg/probe.cpp
+- [[node_12]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_13]] - code - apps/fg/probe.cpp
+- [[surface_15]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 267]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 238]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[smoke_test.cpp]] - degree 6, connects to 3 communities
-- [[version.h]] - degree 6, connects to 3 communities
-- [[M0 pass criteria a clean build and passing tests on both presets, an empty benchmark document, the format check]] - degree 4, connects to 2 communities
-- [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - degree 3, connects to 2 communities
+- [[Named]] - degree 17, connects to 5 communities

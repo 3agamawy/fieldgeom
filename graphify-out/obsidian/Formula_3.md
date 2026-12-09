@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 137"
+community: "Community 169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_169
 ---
 
 # Formula
@@ -17,6 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Version_1]] - `references` [EXTRACTED]
+- [[FormulaEvaluator]] - `references` [EXTRACTED]
+- [[brick_engine.h]] - `imports` [EXTRACTED]
+- [[engine.cpp]] - `imports` [EXTRACTED]
+- [[formula_evaluator.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_169

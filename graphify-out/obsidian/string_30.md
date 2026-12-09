@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[code_of()_1]] - `references` [EXTRACTED]
+- [[code_of()]] - `references` [EXTRACTED]
 - [[model_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

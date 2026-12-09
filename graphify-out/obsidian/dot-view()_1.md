@@ -36,8 +36,8 @@ tags:
 - [[dot-Quick()]] - `calls` [INFERRED]
 - [[dot-ask()_1]] - `calls` [INFERRED]
 - [[Formula]] - `method` [EXTRACTED]
-- [[View_8]] - `references` [EXTRACTED]
+- [[View_9]] - `references` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]
-- [[look()]] - `calls` [INFERRED]
+- [[look()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_195

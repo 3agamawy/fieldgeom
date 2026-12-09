@@ -25,7 +25,7 @@ Where its members come from:
 - [[Expect]] - code - include/fieldgeom/graph/feature.h
 - [[Features_7]] - code
 - [[Found_5]] - code
-- [[Frame_8]] - code - include/fieldgeom/graph/feature.h
+- [[Frame_9]] - code - include/fieldgeom/graph/feature.h
 - [[None_3]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
@@ -47,11 +47,11 @@ Where its members come from:
 - [[reaches()]] - code - src/graph/feature.cpp
 - [[relation_name()]] - code - src/graph/feature.cpp
 - [[resolve()]] - code - src/graph/feature.cpp
-- [[string_93]] - code
+- [[string_94]] - code
 - [[string_view_29]] - code
-- [[uint64_t_35]] - code
+- [[uint64_t_41]] - code
 - [[validate()]] - code - src/graph/feature.cpp
-- [[vector_93]] - code
+- [[vector_99]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,25 +61,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 219]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 80]]
 - 3 edges to [[_COMMUNITY_Community 271]]
+- 3 edges to [[_COMMUNITY_Community 45]]
 - 3 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 238]]
 - 2 edges to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 324]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 287]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[feature.cpp]] - degree 24, connects to 9 communities
+- [[feature.cpp]] - degree 24, connects to 6 communities
 - [[validate()]] - degree 13, connects to 5 communities
 - [[Expect]] - degree 9, connects to 4 communities
 - [[resolve()]] - degree 7, connects to 3 communities

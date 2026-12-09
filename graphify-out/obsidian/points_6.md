@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 190"
-location: "L174"
+community: "Community 162"
+location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_162
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:174](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:174)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:346)
 
 ```cpp
-  std::vector<Control> points;  // degree + 1 for each piece
+  std::size_t points = 16'000'000;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Profile_1]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_162

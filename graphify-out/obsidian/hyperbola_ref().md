@@ -44,7 +44,7 @@ Ref hyperbola_ref(std::mt19937_64& rng) {
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[curve()_1]] - `calls` [EXTRACTED]
 - [[mt19937_64_2]] - `references` [EXTRACTED]
-- [[random_frame()]] - `calls` [EXTRACTED]
+- [[random_frame()_1]] - `calls` [EXTRACTED]
 - [[sample()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_258

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L819"
+location: "L820"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::in_pieces` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:819](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:819)
+`fg::gpu::Engine::in_pieces` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:820](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:820)
 
 ```text
   // Runs `go` over the list, in pieces that are short enough for Windows.

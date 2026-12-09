@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 177"
-location: "L443"
+community: "Community 12"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_12
 ---
 
 # turn()
@@ -14,21 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:443](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:443)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:30)
 
 ```cpp
-void turn(Loop& loop) {
-  std::reverse(loop.coedges.begin(), loop.coedges.end());
-  for (CoEdge& ce : loop.coedges) {
-    ce.reversed = !ce.reversed;
-  }
+inline IVec3 turn(const Frame3& f, const IVec3& l) {
+  return l.x * IVec3(f.x) + l.y * IVec3(f.y) + l.z * IVec3(f.z);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loop_3]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [EXTRACTED]
-- [[shell_test.cpp]] - `contains` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
+- [[IVec3]] - `references` [EXTRACTED]
+- [[face_set_data.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_12

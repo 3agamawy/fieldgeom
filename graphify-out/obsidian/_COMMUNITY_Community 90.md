@@ -28,9 +28,9 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_10]] - code - include/fieldgeom/feature/check.h
-- [[string_110]] - code
+- [[string_111]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_118]] - code
+- [[vector_121]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -42,10 +42,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
 - [[Status]] - degree 12, connects to 3 communities

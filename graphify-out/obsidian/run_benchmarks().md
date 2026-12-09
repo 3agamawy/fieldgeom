@@ -67,7 +67,7 @@ std::vector<Result> run_benchmarks(const Registry& registry, const Options& opti
 - [[T5 benchmarks use an in-house harness with JSON output]] - `rationale_for` [INFERRED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `calls` [EXTRACTED]
-- [[run()_5]] - `calls` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[run()_4]] - `calls` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_259

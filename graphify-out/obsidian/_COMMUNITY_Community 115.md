@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 50
 ---
 
 # Community 115
 
-**Members:** 62 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,68 +14,56 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[Features_1]] - code
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
+- [[AMovedSphereAnswersInWorldCoordinates]] - code
+- [[AScaleAboveAnOffsetScalesItsDistance]] - code
+- [[Compile]] - code
 - [[Kind_7]] - code
-- [[Kind_8]] - code
+- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
+- [[LeavesUnderTheSameTransformsShareAnInstance]] - code
 - [[Node_4]] - code
-- [[NodeId]] - code - include/fieldgeom/graph/graph.h
-- [[OffsetsScaleAndComplement]] - code
 - [[Placed_1]] - code - tests/scene_support.h
-- [[RangesContainTheFieldOverABox]] - code
-- [[Shape]] - code - include/fieldgeom/graph/shape.h
+- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
+- [[RefusesAFrameThatIsNotRigid]] - code
+- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
+- [[Scene_1]] - code - tests/scene_support.h
+- [[SceneOptions]] - code - tests/scene_support.h
 - [[Shape_4]] - code
+- [[SuppressedInputsOfABooleanAreLeftOut]] - code
 - [[SurfaceCloud]] - code - tests/scene_support.h
-- [[TEST()]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_1]] - code - tests/eval_test.cpp
-- [[block_with_hole()]] - code - tests/eval_test.cpp
-- [[box()]] - code - tests/oracle_test.cpp
-- [[build()]] - code - tests/eval_test.cpp
+- [[TEST()_1]] - code - tests/compile_test.cpp
+- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
 - [[changes_sign_near()]] - code - tests/scene_support.h
 - [[collect()]] - code - tests/scene_support.h
-- [[combine()]] - code - tests/oracle_test.cpp
-- [[compile()]] - code - src/compile/compile.cpp
-- [[cone()]] - code - tests/oracle_test.cpp
+- [[complements]] - code - tests/scene_support.h
 - [[cover]] - code - tests/scene_support.h
-- [[cylinder()]] - code - tests/oracle_test.cpp
-- [[features_2]] - code - include/fieldgeom/graph/shape.h
 - [[frame]] - code - tests/scene_support.h
 - [[frame_of()]] - code - tests/scene_support.h
-- [[g]] - code - tests/eval_test.cpp
-- [[graph_1]] - code - include/fieldgeom/graph/shape.h
+- [[graph_1]] - code - tests/scene_support.h
 - [[grown]] - code - tests/scene_support.h
 - [[has_kind()]] - code - tests/scene_support.h
-- [[hole]] - code - tests/eval_test.cpp
 - [[is_primitive()]] - code - tests/scene_support.h
 - [[k]] - code - tests/scene_support.h
 - [[kernel_sizes()]] - code - tests/scene_support.h
 - [[mt19937_64]] - code
 - [[nearest()]] - code - tests/scene_support.h
 - [[node_5]] - code - tests/scene_support.h
-- [[part_5]] - code - tests/eval_test.cpp
+- [[offsets]] - code - tests/scene_support.h
 - [[placed_primitives()]] - code - tests/scene_support.h
 - [[plain_field()]] - code - tests/scene_support.h
 - [[plain_value()]] - code - tests/scene_support.h
+- [[planes]] - code - tests/scene_support.h
 - [[points_2]] - code - tests/scene_support.h
-- [[random_design()]] - code - tests/boundary_test.cpp
-- [[root_1]] - code - include/fieldgeom/graph/shape.h
+- [[random_frame()]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_tree()]] - code - tests/scene_support.h
+- [[root_1]] - code - tests/scene_support.h
 - [[scale_1]] - code - tests/scene_support.h
+- [[scales]] - code - tests/scene_support.h
+- [[scene_support.h]] - code - tests/scene_support.h
 - [[shape_5]] - code - tests/scene_support.h
-- [[shared_ptr_2]] - code
 - [[surface_cloud()]] - code - tests/scene_support.h
-- [[v_2]] - code - include/fieldgeom/graph/graph.h
-- [[vector_9]] - code
-- [[vector_10]] - code
+- [[vector_7]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,41 +73,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 219]]
-- 21 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 141]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 355]]
+- 22 edges to [[_COMMUNITY_Community 35]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 258]]
+- 6 edges to [[_COMMUNITY_Community 320]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 222]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 224]]
-- 2 edges to [[_COMMUNITY_Community 258]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 34]]
 - 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 347]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 195]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
-- [[NodeId]] - degree 67, connects to 19 communities
-- [[plain_field()]] - degree 18, connects to 6 communities
+- [[TEST()_1]] - degree 19, connects to 5 communities
+- [[plain_field()]] - degree 18, connects to 5 communities
 - [[surface_cloud()]] - degree 13, connects to 5 communities
-- [[Shape]] - degree 9, connects to 4 communities
-- [[compile()]] - degree 7, connects to 4 communities
+- [[scene_support.h]] - degree 31, connects to 4 communities
+- [[Placed_1]] - degree 12, connects to 3 communities

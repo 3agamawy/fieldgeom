@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L938"
+community: "Community 157"
+location: "L943"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # split_bricks()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:938](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:938)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:943](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:943)
 
 ```cpp
 std::vector<Bricks> split_bricks(const Bricks& whole, int level) {
@@ -35,7 +35,7 @@ std::vector<Bricks> split_bricks(const Bricks& whole, int level) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[can_split()]] - `calls` [EXTRACTED]
 - [[part_bricks()]] - `calls` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 - [[word_ends()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

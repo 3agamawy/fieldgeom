@@ -18,6 +18,7 @@ tags:
 
 ## Connections
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
-location: "L721"
+community: "Community 157"
+location: "L726"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_157
 ---
 
 # .wait_for_work()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:721](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:721)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:726](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:726)
 
 ```cpp
   void wait_for_work() {
@@ -42,4 +42,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:721](vscode://file/C:/User
 - [[dot-OnThreads()]] - `calls` [EXTRACTED]
 - [[OnThreads]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_157

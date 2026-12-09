@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 240"
 location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_240
 ---
 
 # .walk()
@@ -80,6 +80,6 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:308](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Piece_4]] - `references` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]
-- [[vector_73]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_240

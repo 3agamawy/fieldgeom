@@ -34,11 +34,11 @@ struct Side {
 - [[arc_frame()]] - `references` [EXTRACTED]
 - [[centre]] - `defines` [EXTRACTED]
 - [[from_1]] - `defines` [EXTRACTED]
-- [[left]] - `defines` [EXTRACTED]
+- [[left_1]] - `defines` [EXTRACTED]
 - [[radius_3]] - `defines` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `references` [EXTRACTED]
 - [[to_1]] - `defines` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

@@ -1,19 +1,19 @@
 ---
 type: community
-members: 39
+members: 33
 ---
 
 # Diagnostic Severity
 
-**Members:** 39 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 35
-- [[api_test.cpp|tests/api_test.cpp]]: 4
+- names from outside the repository: 32
+- [[api_test.cpp|tests/api_test.cpp]]: 1
 <!-- context:end -->
 
 ## Members
@@ -45,17 +45,11 @@ Where its members come from:
 - [[ReadsFromMemoryAsFromAFile]] - code
 - [[SimulationsKeepTheFixtureAndTryManyVersions]] - code
 - [[StatesHaveNames]] - code
-- [[TEST()_31]] - code - tests/api_test.cpp
+- [[TEST()_30]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - code
 - [[ThePointsLeftToTheProcessorAreCountedByReason]] - code
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - code
-- [[data()_2]] - code - tests/api_test.cpp
-- [[report_of()]] - code - tests/api_test.cpp
-- [[some_points()]] - code - tests/api_test.cpp
-- [[string_99]] - code
-- [[uint64_t_40]] - code
-- [[vector_104]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,16 +59,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 365]]
 - 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 262]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 366]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[TEST()_31]] - degree 40, connects to 5 communities
-- [[some_points()]] - degree 5, connects to 2 communities
-- [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_2]] - degree 3, connects to 1 community
+- [[TEST()_30]] - degree 40, connects to 7 communities

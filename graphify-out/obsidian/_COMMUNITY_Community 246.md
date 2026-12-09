@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Cell_1]] - code - src/mesh/surface.cpp
-- [[child_4]] - code - src/mesh/surface.cpp
+- [[child_3]] - code - src/mesh/surface.cpp
 - [[live]] - code - src/mesh/surface.cpp
 - [[near_7]] - code - src/mesh/surface.cpp
 - [[near_count]] - code - src/mesh/surface.cpp

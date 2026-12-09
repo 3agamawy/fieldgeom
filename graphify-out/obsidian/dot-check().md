@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L152"
+location: "L153"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:152)
+`fg::gpu::OnCard::check` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:153)
 
 ```text
   void check(cudaError_t e) {

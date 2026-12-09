@@ -29,10 +29,10 @@ struct Slices {
 - [[TEST()_6]] - `references` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [EXTRACTED]
 - [[list_1]] - `defines` [EXTRACTED]
-- [[note_1]] - `defines` [EXTRACTED]
+- [[note_2]] - `defines` [EXTRACTED]
 - [[plan_slices()]] - `references` [EXTRACTED]
 - [[string_63]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [EXTRACTED]
 

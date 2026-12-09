@@ -1,12 +1,12 @@
 ---
 source_file: "docs/interactives/w08-brep-vs-field.html"
 type: "rationale"
-community: "Community 5"
+community: "Community 78"
 location: "L93"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_78
 ---
 
 # Every scan point is an independent query, the kind of work a GPU is built for
@@ -26,4 +26,4 @@ const WHY={make:'Booleans in a B-rep are a chain of topology edits; in a field e
 - [[The API is batch-first arrays in, arrays out]] - `semantically_similar_to` [INFERRED]
 - [[interactivesw08-brep-vs-field.html]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_5
+#graphify/rationale #graphify/INFERRED #community/Community_78

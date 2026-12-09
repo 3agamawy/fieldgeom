@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 224"
-location: "L28"
+community: "Community 296"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_296
 ---
 
 # solid
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:28)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:109)
 
 ```cpp
-  std::array<double, 3> size{};  // radii and half lengths
-  double by = 0.0;               // Grow: the field minus this
-  ResourceId solid;
+  std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_296

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 40"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_24
 ---
 
 # brep_support.h
@@ -543,7 +543,7 @@ Opening comment:
 - [[FaceCloud]] - `contains` [EXTRACTED]
 - [[FacePoint]] - `contains` [EXTRACTED]
 - [[LoopPoints]] - `contains` [EXTRACTED]
-- [[Model_17]] - `imports` [EXTRACTED]
+- [[Model_14]] - `imports` [EXTRACTED]
 - [[NearestFace]] - `contains` [EXTRACTED]
 - [[Twin]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -593,4 +593,4 @@ Opening comment:
 - [[winding()]] - `contains` [EXTRACTED]
 - [[with_unevaluated_splines()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_24

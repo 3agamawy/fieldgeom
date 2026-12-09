@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 219"
+community: "Community 35"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_35
 ---
 
 # Graph
@@ -120,12 +120,12 @@ class Graph {
 - [[TEST()_5]] - `references` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [INFERRED]
-- [[block_with_hole()_1]] - `references` [INFERRED]
+- [[block_with_hole()]] - `references` [INFERRED]
 - [[block_with_hole()_2]] - `references` [INFERRED]
-- [[box()_1]] - `references` [EXTRACTED]
 - [[box()]] - `references` [EXTRACTED]
+- [[box()_2]] - `references` [EXTRACTED]
 - [[box_between()]] - `references` [EXTRACTED]
-- [[build()]] - `references` [EXTRACTED]
+- [[build()_1]] - `references` [EXTRACTED]
 - [[changes_sign_near()]] - `references` [EXTRACTED]
 - [[check_node()]] - `references` [EXTRACTED]
 - [[codes()_1]] - `references` [EXTRACTED]
@@ -137,8 +137,8 @@ class Graph {
 - [[cylinder()]] - `references` [EXTRACTED]
 - [[cylinder_at()]] - `references` [EXTRACTED]
 - [[face_text()_1]] - `references` [EXTRACTED]
-- [[fingerprint()_2]] - `references` [EXTRACTED]
-- [[frame_of()_1]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `references` [EXTRACTED]
+- [[frame_of()_2]] - `references` [EXTRACTED]
 - [[frame_of()]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[half_space()]] - `references` [EXTRACTED]
@@ -164,14 +164,14 @@ class Graph {
 - [[random_tree()]] - `references` [EXTRACTED]
 - [[reaches()]] - `references` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]
-- [[shape()_1]] - `references` [INFERRED]
+- [[shape()]] - `references` [INFERRED]
 - [[sides()]] - `references` [EXTRACTED]
 - [[sphere()]] - `references` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[vector_52]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [INFERRED]
 - [[write_text()_1]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -25,11 +25,11 @@ struct Model {
 <!-- context:end -->
 
 ## Connections
-- [[Scene_9]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[edits]] - `defines` [EXTRACTED]
 - [[fgmodel.h]] - `contains` [EXTRACTED]
-- [[scene_10]] - `defines` [EXTRACTED]
-- [[shared_ptr_12]] - `references` [EXTRACTED]
+- [[scene_8]] - `defines` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
 - [[string_26]] - `references` [EXTRACTED]
 - [[vector_35]] - `references` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_225
 ---
 
 # bricks_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 760 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 801 lines
 
 Recent commits:
 
+- 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
@@ -35,7 +36,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (760 lines)
+> [!abstract]- Full source (801 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -44,11 +45,14 @@ Opening comment:
 >
 > #include <algorithm>
 > #include <cmath>
+> #include <cstdlib>
 > #include <cstring>
+> #include <fstream>
 > #include <iostream>
 > #include <iterator>
 > #include <memory>
 > #include <random>
+> #include <sstream>
 > #include <string>
 > #include <thread>
 > #include <vector>
@@ -58,6 +62,7 @@ Opening comment:
 > #include "fieldgeom/brep/bricks.h"
 > #include "fieldgeom/brep/check.h"
 > #include "fieldgeom/brep/face_set.h"
+> #include "fieldgeom/core/sha256.h"
 > #include "fieldgeom/gpu/brick_engine.h"
 >
 > namespace {
@@ -354,6 +359,43 @@ Opening comment:
 >   }
 >   std::cout << "[ measured ] the graphics card and the processor build the same bits: " << cells
 >             << " cells of " << std::size(kModels) << " parts\n";
+> }
+>
+> // The bricks of the test parts stay the same bits when the way they are built changes (plans/P6.md,
+> // item 3): their digests are kept in tests/data/bricks/digests.txt. FG_UPDATE_BRICKS=1 writes
+> // them anew; the diff must then be read and explained.
+> TEST(Bricks, TheBricksOfTheTestPartsAreTheBitsKept) {
+>   const std::string path = std::string(FG_TEST_DATA_DIR) + "/bricks/digests.txt";
+>   std::ostringstream now;
+>   for (const char* file : kModels) {
+>     const auto b = bricks_of(file);
+>     ASSERT_NE(b, nullptr) << file;
+>     fg::Sha256 hash;
+>     const auto add = [&hash](const auto& v) {
+>       hash.update({reinterpret_cast<const std::uint8_t*>(v.data()), v.size() * sizeof(v[0])});
+>     };
+>     add(b->grid);
+>     add(b->nodes);
+>     add(b->cells);
+>     add(b->words);
+>     now << file << " " << fg::to_hex(hash.finish()) << "\n";
+>   }
+> #ifdef _MSC_VER
+> #pragma warning(push)
+> #pragma warning(disable : 4996)  // getenv: read here only, never written
+> #endif
+>   const char* update = std::getenv("FG_UPDATE_BRICKS");
+> #ifdef _MSC_VER
+> #pragma warning(pop)
+> #endif
+>   if (update != nullptr && std::string(update) == "1") {
+>     std::ofstream(path, std::ios::binary) << now.str();
+>     GTEST_SKIP() << "written anew: " << path;
+>   }
+>   std::ifstream in(path, std::ios::binary);
+>   ASSERT_TRUE(in) << "no " << path << ": run once with FG_UPDATE_BRICKS=1";
+>   const std::string kept{std::istreambuf_iterator<char>(in), {}};
+>   EXPECT_EQ(now.str(), kept);
 > }
 >
 > // A tool with a holder: a ball-nosed tip, a shank and a thick part above it.
@@ -805,7 +847,7 @@ Opening comment:
 - [[Memory_4]] - `imports` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_28]] - `contains` [EXTRACTED]
+- [[TEST()_27]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -815,10 +857,12 @@ Opening comment:
 - [[bricks_of()_1]] - `contains` [EXTRACTED]
 - [[check_4]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()]] - `contains` [EXTRACTED]
+- [[compare()_1]] - `contains` [EXTRACTED]
+- [[cstdlib]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[frame()]] - `contains` [EXTRACTED]
+- [[fstream]] - `imports` [EXTRACTED]
 - [[groups()]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
@@ -827,10 +871,12 @@ Opening comment:
 - [[points_of()_1]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report()_1]] - `contains` [EXTRACTED]
+- [[sha256.h]] - `imports` [EXTRACTED]
+- [[sstream]] - `imports` [EXTRACTED]
 - [[stand()]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_225

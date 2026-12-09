@@ -23,17 +23,17 @@ Where its members come from:
 - [[Engine_10]] - code
 - [[Mesh_1]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
-- [[Scene_20]] - code
-- [[Surface_21]] - code
-- [[TEST()_27]] - code - tests/mesh_test.cpp
+- [[Scene_22]] - code
+- [[Surface_23]] - code
+- [[TEST()_26]] - code - tests/mesh_test.cpp
 - [[TheBarNeverGoesBackAndPicturesChangeNothing]] - code
 - [[TheDemoBlockEnclosesItsVolume]] - code
 - [[TheDrawnSurfaceIsWithinItsToleranceOfTheTrueOneAndNothingIsMissing]] - code
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
 - [[Watched]] - code - tests/mesh_test.cpp
-- [[a_7]] - code - tests/mesh_test.cpp
-- [[b_6]] - code - tests/mesh_test.cpp
+- [[a_8]] - code - tests/mesh_test.cpp
+- [[b_7]] - code - tests/mesh_test.cpp
 - [[c_8]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
@@ -44,16 +44,16 @@ Where its members come from:
 - [[open_sides()]] - code - tests/mesh_test.cpp
 - [[print()_1]] - code - tests/mesh_test.cpp
 - [[said_1]] - code - tests/mesh_test.cpp
-- [[scene_21]] - code - tests/mesh_test.cpp
+- [[scene_23]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
 - [[shared_ptr_31]] - code
-- [[size_t_43]] - code
+- [[size_t_45]] - code
 - [[string_92]] - code
 - [[string_view_28]] - code
-- [[surface_22]] - code - tests/mesh_test.cpp
+- [[surface_24]] - code - tests/mesh_test.cpp
 - [[triangle()_1]] - code - tests/mesh_test.cpp
-- [[unique_ptr_16]] - code
-- [[vector_91]] - code
+- [[unique_ptr_17]] - code
+- [[vector_96]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -64,8 +64,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 14 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 17]]
@@ -75,4 +75,4 @@ SORT file.name ASC
 - [[distance_to_true()]] - degree 4, connects to 3 communities
 - [[Triangle]] - degree 6, connects to 2 communities
 - [[distance_to_triangle()]] - degree 3, connects to 2 communities
-- [[TEST()_27]] - degree 18, connects to 1 community
+- [[TEST()_26]] - degree 18, connects to 1 community

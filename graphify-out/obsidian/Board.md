@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L306"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Board` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:306](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:306)
+`fg::gpu::Board` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:307](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:307)
 
 ```text
 // The scores of all runs while they are being worked out.

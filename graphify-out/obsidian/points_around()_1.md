@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 96"
+community: "Community 30"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_30
 ---
 
 # points_around()
@@ -41,7 +41,7 @@ std::vector<fg::Vec3> points_around(const fg::Box3& box, int count, std::uint64_
 - [[Vec3]] - `references` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
 - [[digest_of()]] - `calls` [EXTRACTED]
-- [[uint64_t_49]] - `references` [EXTRACTED]
-- [[vector_121]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[vector_80]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 0"
-location: "L224"
+community: "Community 153"
+location: "L886"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_153
 ---
 
 # p_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:224](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:224)
+in [[patch.cpp]] · [src/brep/patch.cpp:886](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:886)
 
 ```cpp
-  const char* p_;
+  Vec3 p_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Parser_1]] - `defines` [EXTRACTED]
+- [[PatchSolver]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_153

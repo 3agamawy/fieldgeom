@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 240"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_240
 ---
 
 # .plate()
@@ -65,10 +65,10 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:135](vscode://file/C:
 ## Connections
 - [[dot-add()_10]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
-- [[Shape_19]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
-- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_240

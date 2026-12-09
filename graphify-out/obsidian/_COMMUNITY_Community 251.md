@@ -25,8 +25,8 @@ Where its members come from:
 - [[bound_mm]] - code - bench/harness.h
 - [[error_mm]] - code - bench/harness.h
 - [[metrics]] - code - bench/harness.h
-- [[name_26]] - code - bench/harness.h
-- [[name_27]] - code - bench/harness.h
+- [[name_28]] - code - bench/harness.h
+- [[name_29]] - code - bench/harness.h
 - [[no_accuracy_reason]] - code - bench/harness.h
 - [[optional_1]] - code
 - [[repetitions]] - code - bench/harness.h
@@ -34,7 +34,7 @@ Where its members come from:
 - [[seconds_min]] - code - bench/harness.h
 - [[string_58]] - code
 - [[unit]] - code - bench/harness.h
-- [[value_3]] - code - bench/harness.h
+- [[value_4]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,12 +45,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 259]]
-- 4 edges to [[_COMMUNITY_Community 169]]
+- 5 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 303]]
 - 1 edge to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 356]]
 - 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Context]] - degree 12, connects to 3 communities

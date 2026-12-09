@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Corners()_1]] - code - src/io/stl.cpp
-- [[dot-add()_5]] - code - src/io/stl.cpp
-- [[Corners_1]] - code - src/io/stl.cpp
-- [[array_10]] - code
-- [[map_7]] - code
-- [[seen__1]] - code - src/io/stl.cpp
-- [[uint32_t_59]] - code
+- [[Spot]] - code - bench/freeform_trial.cu
+- [[at_25]] - code - bench/freeform_trial.cu
+- [[u_5]] - code - bench/freeform_trial.cu
+- [[uu_2]] - code - bench/freeform_trial.cu
+- [[uv_3]] - code - bench/freeform_trial.cu
+- [[v_10]] - code - bench/freeform_trial.cu
+- [[vv_2]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 270]]
 
 ## Top bridge nodes
-- [[Corners_1]] - degree 9, connects to 2 communities
-- [[dot-add()_5]] - degree 3, connects to 1 community
-- [[dot-Corners()_1]] - degree 2, connects to 1 community
+- [[Spot]] - degree 8, connects to 1 community

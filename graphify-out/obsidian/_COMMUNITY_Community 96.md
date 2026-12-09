@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 96
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,33 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-finish()]] - code - include/fieldgeom/core/sha256.h
-- [[dot-update()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[Status_11]] - code
-- [[array_11]] - code
-- [[buffer_]] - code - include/fieldgeom/core/sha256.h
-- [[bytes__2]] - code - include/fieldgeom/core/sha256.h
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[filled_]] - code - include/fieldgeom/core/sha256.h
-- [[points_around()_1]] - code - tests/determinism_test.cpp
-- [[put()_3]] - code - tests/determinism_test.cpp
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[size_t_54]] - code
-- [[span_31]] - code
-- [[state_]] - code - include/fieldgeom/core/sha256.h
-- [[string_111]] - code
-- [[uint32_t_85]] - code
-- [[uint64_t_48]] - code
-- [[uint64_t_49]] - code
-- [[uint8_t_10]] - code
-- [[uint8_t_11]] - code
-- [[vector_121]] - code
+- [[dot-bound()]] - code - src/step/reader_impl.h
+- [[dot-curve()]] - code - src/step/reader_impl.h
+- [[dot-edge()]] - code - src/step/reader_impl.h
+- [[dot-face()]] - code - src/step/reader_impl.h
+- [[dot-flag()_1]] - code - src/step/reader_impl.h
+- [[dot-missing_face()]] - code - src/step/reader_impl.h
+- [[dot-set_range()]] - code - src/step/reader_impl.h
+- [[dot-shell()]] - code - src/step/reader_impl.h
+- [[dot-stopped()]] - code - src/step/reader_impl.h
+- [[dot-surface()_2]] - code - src/step/reader_impl.h
+- [[dot-vertex()]] - code - src/step/reader_impl.h
+- [[Edge_21]] - code
+- [[Face_38]] - code
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - rationale - CMakeLists.txt
+- [[P1.6 geometry and topology into brepModel]] - concept - docs/TASKS.md
+- [[Readerbound()]] - code - src/step/reader_topology.cpp
+- [[Readeredge()]] - code - src/step/reader_topology.cpp
+- [[Readerface()]] - code - src/step/reader_topology.cpp
+- [[Readerset_range()]] - code - src/step/reader_topology.cpp
+- [[Readershell()]] - code - src/step/reader_topology.cpp
+- [[Readersolid()]] - code - src/step/reader_topology.cpp
+- [[Solid_14]] - code
+- [[reader_topology.cpp]] - code - src/step/reader_topology.cpp
+- [[uint32_t_84]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,23 +47,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 238]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 195]]
+- 38 edges to [[_COMMUNITY_Community 7]]
+- 18 edges to [[_COMMUNITY_Community 8]]
+- 16 edges to [[_COMMUNITY_Community 109]]
+- 9 edges to [[_COMMUNITY_Community 201]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 267]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 361]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 287]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[Sha256]] - degree 22, connects to 4 communities
-- [[put()_3]] - degree 10, connects to 4 communities
-- [[Digest]] - degree 6, connects to 4 communities
-- [[points_around()_1]] - degree 6, connects to 3 communities
-- [[digest_of()]] - degree 7, connects to 2 communities
+- [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - degree 26, connects to 20 communities
+- [[Readerface()]] - degree 19, connects to 5 communities
+- [[Readeredge()]] - degree 18, connects to 5 communities
+- [[reader_topology.cpp]] - degree 15, connects to 5 communities
+- [[dot-stopped()]] - degree 10, connects to 5 communities

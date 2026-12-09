@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 230"
+community: "Community 150"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_150
 ---
 
 # .configure()
@@ -26,4 +26,4 @@ in [[service_test.cpp]] · [tests/service_test.cpp:89](vscode://file/C:/Users/3a
 - [[Config]] - `references` [EXTRACTED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_150

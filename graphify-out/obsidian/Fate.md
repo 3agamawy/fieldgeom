@@ -33,6 +33,6 @@ struct Fate {
 - [[side_15]] - `defines` [EXTRACTED]
 - [[split_1]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[words_2]] - `defines` [EXTRACTED]
+- [[words_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_323

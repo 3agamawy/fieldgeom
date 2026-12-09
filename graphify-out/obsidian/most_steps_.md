@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L907"
+location: "L908"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:907](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:907)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:908](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:908)
 
 ```text
   std::size_t most_steps_ = 0;  // of any design

@@ -30,9 +30,9 @@ Where its members come from:
 - [[dot-word()_1]] - code - src/core/json_value.cpp
 - [[Parser]] - code - src/core/json_value.cpp
 - [[at_]] - code - src/core/json_value.cpp
-- [[line__1]] - code - src/core/json_value.cpp
-- [[line_start__1]] - code - src/core/json_value.cpp
-- [[size_t_3]] - code
+- [[line_]] - code - src/core/json_value.cpp
+- [[line_start_]] - code - src/core/json_value.cpp
+- [[size_t_2]] - code
 - [[string_4]] - code
 - [[text_]] - code - src/core/json_value.cpp
 - [[uint32_t_6]] - code
@@ -48,7 +48,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 293]]
 - 5 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
 - [[Parser]] - degree 25, connects to 2 communities

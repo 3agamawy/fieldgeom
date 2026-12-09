@@ -54,7 +54,7 @@ Where its members come from:
 - [[cylinder_solid()]] - code - tools/gen_step_fixtures.py
 - [[frustum_solid()]] - code - tools/gen_step_fixtures.py
 - [[neg()]] - code - tools/gen_step_fixtures.py
-- [[point()_1]] - code - tools/gen_step_fixtures.py
+- [[point()]] - code - tools/gen_step_fixtures.py
 - [[rounded_cylinder_solid()]] - code - tools/gen_step_fixtures.py
 - [[slope()]] - code - tools/gen_step_fixtures.py
 - [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py

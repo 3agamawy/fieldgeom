@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 355"
-location: "L89"
+community: "Community 48"
+location: "L416"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_355
+  - community/Community_48
 ---
 
 # solids
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:89)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:416](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:416)
 
 ```cpp
-  std::vector<graph::NodeId> components;  // per component of the assembly. v == 0: holds no solid
-  std::vector<SceneSolid> solids;         // in the order of the parts, then of their solids
+  std::vector<One> solids;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scene]] - `defines` [EXTRACTED]
+- [[Group_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_355
+#graphify/code #graphify/EXTRACTED #community/Community_48

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 353"
+community: "Community 196"
 location: "L1313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/Community_196
 ---
 
 # .flush()
@@ -28,6 +28,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1313](vscode://file/C:
 - [[dot-finish()_3]] - `calls` [EXTRACTED]
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[clear_1]] - `calls` [EXTRACTED]
+- [[clear]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_353
+#graphify/code #graphify/EXTRACTED #community/Community_196

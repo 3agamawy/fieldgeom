@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L924"
+location: "L925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:924](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:924)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:925](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:925)
 
 ```text
 std::size_t free_memory(int device) {

@@ -19,7 +19,7 @@ Where its members come from:
 - [[error_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[side_15]] - code - include/fieldgeom/brep/brick_tree.h
 - [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[words_1]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 

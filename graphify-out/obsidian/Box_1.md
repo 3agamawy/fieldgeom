@@ -1,12 +1,12 @@
 ---
 source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 316"
+community: "Community 124"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/Community_124
 ---
 
 # Box
@@ -30,11 +30,11 @@ struct Box {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[max_1]] - `defines` [EXTRACTED]
-- [[min_1]] - `defines` [EXTRACTED]
-- [[placed_6]] - `defines` [EXTRACTED]
+- [[max]] - `defines` [EXTRACTED]
+- [[min]] - `defines` [EXTRACTED]
+- [[placed_4]] - `defines` [EXTRACTED]
 - [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_28]] - `references` [EXTRACTED]
-- [[walk()_1]] - `references` [EXTRACTED]
+- [[uint64_t_7]] - `references` [EXTRACTED]
+- [[walk()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_316
+#graphify/code #graphify/EXTRACTED #community/Community_124

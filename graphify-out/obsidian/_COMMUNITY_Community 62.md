@@ -32,7 +32,7 @@ Where its members come from:
 - [[reported_3]] - code - include/fieldgeom/io/importer.h
 - [[treatment_2]] - code - include/fieldgeom/io/importer.h
 - [[type_2]] - code - include/fieldgeom/io/importer.h
-- [[uint64_t_39]] - code
+- [[uint64_t_44]] - code
 - [[used_6]] - code - include/fieldgeom/io/importer.h
 - [[used_7]] - code - include/fieldgeom/io/importer.h
 
@@ -47,14 +47,14 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 50]]
 - 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 235]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
 - [[CensusEntry]] - degree 14, connects to 4 communities
 - [[Accounting]] - degree 9, connects to 3 communities
 - [[Treatment]] - degree 8, connects to 2 communities
-- [[uint64_t_39]] - degree 4, connects to 2 communities
+- [[uint64_t_44]] - degree 4, connects to 2 communities
 - [[P1.9 census, accounting, diagnostics]] - degree 4, connects to 2 communities

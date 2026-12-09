@@ -22,13 +22,13 @@ Where its members come from:
 - [[hit_1]] - code - include/fieldgeom/query/query.h
 - [[nx]] - code - include/fieldgeom/query/query.h
 - [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_2]] - code - include/fieldgeom/query/query.h
-- [[point_5]] - code - include/fieldgeom/query/query.h
+- [[plane_3]] - code - include/fieldgeom/query/query.h
+- [[point_6]] - code - include/fieldgeom/query/query.h
 - [[sample_12]] - code - include/fieldgeom/query/query.h
 - [[started_inside]] - code - include/fieldgeom/query/query.h
 - [[steps_1]] - code - include/fieldgeom/query/query.h
 - [[t_2]] - code - include/fieldgeom/query/query.h
-- [[uint32_t_26]] - code
+- [[uint32_t_28]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 - [[within]] - code - include/fieldgeom/query/query.h
 
@@ -40,9 +40,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes

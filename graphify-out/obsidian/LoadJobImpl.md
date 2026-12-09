@@ -28,10 +28,10 @@ struct LoadJob::Impl final : Job::Core {
 ## Connections
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[Core_1]] - `inherits` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[scene_29]] - `defines` [EXTRACTED]
-- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 - [[source_11]] - `defines` [EXTRACTED]
 - [[unique_ptr_19]] - `references` [EXTRACTED]
 

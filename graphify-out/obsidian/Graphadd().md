@@ -39,7 +39,7 @@ NodeId Graph::add(Kind kind, std::span<const NodeId> inputs, std::span<const Sca
 - [[Scalar]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[initializer_list_1]] - `references` [EXTRACTED]
-- [[span_15]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
+- [[string_view_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

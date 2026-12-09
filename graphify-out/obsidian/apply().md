@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/history.cpp"
 type: "code"
-community: "Community 255"
+community: "Community 287"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_287
 ---
 
 # apply()
@@ -59,8 +59,8 @@ bool apply(Shape& shape, std::span<const Command> commands, Diagnostics& found) 
 - [[Historyapply()]] - `calls` [EXTRACTED]
 - [[Shape_17]] - `references` [EXTRACTED]
 - [[history.cpp]] - `contains` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_22]] - `references` [EXTRACTED]
 - [[type_of()]] - `calls` [EXTRACTED]
 - [[validate()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_287

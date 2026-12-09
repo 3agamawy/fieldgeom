@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 175"
+community: "Community 242"
 location: "L1075"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_242
 ---
 
 # .Star()
@@ -35,4 +35,4 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1075](vscode://file/C:/User
 ## Connections
 - [[Star]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_242

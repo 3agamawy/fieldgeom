@@ -42,7 +42,7 @@ struct Profile {
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sides]] - `defines` [EXTRACTED]
 - [[sweep_of()]] - `references` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

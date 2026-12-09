@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 299
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CuttingTrianglesKeepsTheSurface]] - code
-- [[ReadsTextAndBinaryTheSame]] - code
-- [[RefusesWhatItIsNot]] - code
-- [[Stl]] - code
-- [[TEST()_20]] - code - tests/stl_test.cpp
-- [[area()]] - code - tests/stl_test.cpp
-- [[binary()]] - code - tests/stl_test.cpp
-- [[string_76]] - code
+- [[Piece_1]] - code - bench/freeform_trial.h
+- [[c_7]] - code - bench/freeform_trial.h
+- [[centre_6]] - code - bench/freeform_trial.h
+- [[ends_3]] - code - bench/freeform_trial.h
+- [[err_4]] - code - bench/freeform_trial.h
+- [[loss]] - code - bench/freeform_trial.h
+- [[root_5]] - code - bench/freeform_trial.h
+- [[uv_1]] - code - bench/freeform_trial.h
+- [[vary]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 289]]
+- 2 edges to [[_COMMUNITY_Community 245]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[area()]] - degree 4, connects to 3 communities
-- [[binary()]] - degree 4, connects to 2 communities
-- [[TEST()_20]] - degree 7, connects to 1 community
+- [[Piece_1]] - degree 11, connects to 2 communities

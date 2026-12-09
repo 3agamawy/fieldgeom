@@ -48,7 +48,7 @@ struct XPart {
 - [[solids_2]] - `defines` [EXTRACTED]
 - [[stated]] - `defines` [EXTRACTED]
 - [[surfaces]] - `defines` [EXTRACTED]
-- [[vector_3]] - `references` [EXTRACTED]
+- [[vector_2]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_126

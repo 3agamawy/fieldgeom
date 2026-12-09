@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_225
 ---
 
 # graph_test.cpp
@@ -311,7 +311,7 @@ Opening comment:
 ## Connections
 - [[TEST()_5]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box()_1]] - `contains` [EXTRACTED]
+- [[box()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[codes()_1]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
@@ -324,4 +324,4 @@ Opening comment:
 - [[string_115]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_225

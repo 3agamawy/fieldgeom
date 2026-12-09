@@ -821,7 +821,7 @@ Opening comment:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `implements` [INFERRED]
 - [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
-- [[TEST()_2]] - `contains` [EXTRACTED]
+- [[TEST()_3]] - `contains` [EXTRACTED]
 - [[TEST_P()]] - `contains` [EXTRACTED]
 - [[XCoEdge]] - `contains` [EXTRACTED]
 - [[XDiag]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 347"
+community: "Community 3"
 location: "L177"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/Community_3
 ---
 
 # Added to step 2 on 2026-12-05: part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)
@@ -59,4 +59,4 @@ Open in VS Code: [docs/specs/P2.md:177](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Part 2c, the feature layer records over the graph that say what a piece of geometry is; field-native, no B-rep]] - `references` [EXTRACTED]
 - [[U19 step 2 also gets fields without STEP and a feature layer]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_347
+#graphify/concept #graphify/EXTRACTED #community/Community_3

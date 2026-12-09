@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 258"
-location: "L113"
+community: "Community 260"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_260
 ---
 
 # first
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:113)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:51)
 
 ```cpp
-  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
+  float band;              // the widest of the sides below it
+  std::uint32_t child[2];  // kNoTrim: a leaf
+  std::uint32_t first, count;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
+- [[TrimNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_260

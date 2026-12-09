@@ -1,12 +1,12 @@
 ---
 source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 338"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_338
+  - community/Community_72
 ---
 
 # plans/VIEWER_FIXES.md
@@ -255,4 +255,4 @@ questions), then the table. Update `docs/TASKS.md`, and `docs/DECISIONS.md` for 
 ## Connections
 - [[Plan the eleven fixes from the test of the web viewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_338
+#graphify/document #graphify/EXTRACTED #community/Community_72

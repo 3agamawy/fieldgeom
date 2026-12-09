@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 987 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 988 lines
 
 Recent commits:
 
+- 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `c74b6f08b` · gpu: scores of simulated motions, worked out on one or several cards
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- and 1 earlier
 
 Opening comment:
 
@@ -38,7 +39,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (987 lines)
+> [!abstract]- Full source (988 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -117,12 +118,13 @@ Opening comment:
 >       }
 >       return data_;
 >     }
->     // Keeps what is there.
+>     // Keeps what is there. The old and the new are held at once while it is copied, so it grows
+>     // by an eighth more than it needs, not by half again (plans/P6.md, item 3).
 >     T* grow(std::size_t n) {
 >       if (n > room_) {
 >         T* old = data_;
 >         const std::size_t had = room_;
->         take(had == 0 ? n : std::max(n, had + had / 2), n);
+>         take(had == 0 ? n : std::max(n, had + had / 8), n);
 >         if (old != nullptr && run_->ok()) {
 >           run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
 >         }
@@ -1037,7 +1039,7 @@ Opening comment:
 - [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
 - [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
-- [[Clock_11]] - `contains` [EXTRACTED]
+- [[Clock_10]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
 - [[Formula_16]] - `contains` [EXTRACTED]
@@ -1068,7 +1070,7 @@ Opening comment:
 - [[post()_2]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[short_of_memory()_1]] - `contains` [EXTRACTED]
-- [[since()_2]] - `contains` [EXTRACTED]
+- [[since()_1]] - `contains` [EXTRACTED]
 - [[step()_1]] - `contains` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]

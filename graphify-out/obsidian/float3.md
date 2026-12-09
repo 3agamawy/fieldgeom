@@ -19,8 +19,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[Spot]] - `references` [EXTRACTED]
 - [[cross()_3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `references` [EXTRACTED]
-- [[evaluate()_3]] - `references` [EXTRACTED]
+- [[dot()_4]] - `references` [EXTRACTED]
+- [[evaluate()_2]] - `references` [EXTRACTED]
 - [[operator-()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_270

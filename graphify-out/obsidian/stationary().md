@@ -56,7 +56,7 @@ int stationary(const Piece& piece, const IVec3* xyz, const Interval* w, const IV
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[Piece_9]] - `references` [EXTRACTED]
+- [[Piece_8]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[multiply()]] - `calls` [EXTRACTED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]

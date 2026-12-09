@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 249
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[GpuUse]] - code - include/fieldgeom/api/engine.h
-- [[asking]] - code - include/fieldgeom/api/engine.h
-- [[device_1]] - code - include/fieldgeom/api/engine.h
-- [[groups]] - code - include/fieldgeom/api/engine.h
-- [[left_2]] - code - include/fieldgeom/api/engine.h
-- [[left_by]] - code - include/fieldgeom/api/engine.h
-- [[memory_6]] - code - include/fieldgeom/api/engine.h
-- [[needed]] - code - include/fieldgeom/api/engine.h
-- [[points_8]] - code - include/fieldgeom/api/engine.h
-- [[preparing_1]] - code - include/fieldgeom/api/engine.h
-- [[uint32_t_43]] - code
-- [[used_1]] - code - include/fieldgeom/api/engine.h
-- [[why_5]] - code - include/fieldgeom/api/engine.h
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - code
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - code
+- [[ADesignWithoutATableSaysWhy]] - code
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - code
+- [[APocketDrawnInPiecesBecomesOneShape]] - code
+- [[ATableOfARandomDesignIsRight]] - code
+- [[Boundary_1]] - code
+- [[EdgesWithoutAClosedFormAreFitted]] - code
+- [[EveryDesignAgreesWithItsFormula]] - code
+- [[ManyDesignsAreScoredByTheirFormulas]] - code
+- [[TEST()_15]] - code - tests/boundary_test.cpp
+- [[design()]] - code - tests/boundary_test.cpp
+- [[shared_ptr_23]] - code
+- [[string_56]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 195]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 258]]
 
 ## Top bridge nodes
-- [[GpuUse]] - degree 17, connects to 4 communities
+- [[TEST()_15]] - degree 18, connects to 6 communities
+- [[design()]] - degree 5, connects to 2 communities
+- [[string_56]] - degree 3, connects to 2 communities

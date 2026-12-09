@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 34"
-location: "L441"
+community: "Community 253"
+location: "L501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_253
 ---
 
 # other
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:441](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:441)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:501](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:501)
 
 ```cpp
-  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
-  std::uint32_t face = brep::kNoIndex;                        // the face it is on
-  double other = std::numeric_limits<double>::infinity();     // nearest sample of any other face
+  float other;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NearestFace]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_253

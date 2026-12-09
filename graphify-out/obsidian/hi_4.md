@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 169"
-location: "L59"
+community: "Community 163"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_163
 ---
 
 # hi
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:59)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:140)
 
 ```cpp
-  double lo = 0.0;  // lo <= f(x) <= hi for every x in the box
-  double hi = 0.0;
+struct Point {  // the sum of the two, from the centre
+  V hi, lo;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range]] - `defines` [EXTRACTED]
+- [[Point]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_163

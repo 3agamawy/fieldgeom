@@ -584,7 +584,7 @@ Opening comment:
 ## Connections
 - [[Profile]] - `contains` [EXTRACTED]
 - [[Side_3]] - `contains` [EXTRACTED]
-- [[TEST()_10]] - `contains` [EXTRACTED]
+- [[TEST()_11]] - `contains` [EXTRACTED]
 - [[Touching]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[along()]] - `contains` [EXTRACTED]
@@ -608,7 +608,7 @@ Opening comment:
 - [[string_115]] - `imports` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
 - [[touching()]] - `contains` [EXTRACTED]
-- [[turn()]] - `contains` [EXTRACTED]
+- [[turn()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_124]] - `imports` [EXTRACTED]
 

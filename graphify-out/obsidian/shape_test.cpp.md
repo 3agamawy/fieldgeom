@@ -510,7 +510,7 @@ Opening comment:
 - [[Criterion 23 passes the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused]] - `references` [INFERRED]
 - [[Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one]] - `references` [INFERRED]
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
-- [[TEST()_29]] - `contains` [EXTRACTED]
+- [[TEST()_28]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[bits()_1]] - `contains` [EXTRACTED]
 - [[block_with_hole()_2]] - `contains` [EXTRACTED]

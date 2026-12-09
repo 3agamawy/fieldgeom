@@ -123,9 +123,9 @@ class PatchSolver {
 - [[kBudget]] - `defines` [EXTRACTED]
 - [[kDeepest]] - `defines` [EXTRACTED]
 - [[kMostParts]] - `defines` [EXTRACTED]
-- [[p__1]] - `defines` [EXTRACTED]
+- [[p_]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
+- [[size__1]] - `defines` [EXTRACTED]
 - [[size_t_17]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 

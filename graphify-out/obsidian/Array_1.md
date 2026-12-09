@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 157"
 location: "L639"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_157
 ---
 
 # Array
@@ -24,8 +24,13 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:639](vscode://file/C:/User
     T* data() { return v_.data(); }
     const T* data() const { return v_.data(); }
     T* resize(std::size_t n) { return grow(n); }
+    // The old and the new are held at once while it moves, so it grows by an eighth more than it
+    // needs, not by what the library would take (plans/P6.md, item 3).
     T* grow(std::size_t n) {
       if (n > v_.size()) {
+        if (n > v_.capacity()) {
+          v_.reserve(std::max(n, v_.capacity() + v_.capacity() / 8));
+        }
         v_.resize(n);
       }
       return v_.data();
@@ -47,6 +52,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:639](vscode://file/C:/User
 - [[dot-resize()]] - `method` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[v_]] - `defines` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_157

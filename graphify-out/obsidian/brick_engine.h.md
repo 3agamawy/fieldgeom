@@ -160,7 +160,7 @@ Opening comment:
 ## Connections
 - [[BrickEngine]] - `contains` [EXTRACTED]
 - [[BrickTimes]] - `contains` [EXTRACTED]
-- [[Formula_5]] - `imports` [EXTRACTED]
+- [[Formula_3]] - `imports` [EXTRACTED]
 - [[Memory_4]] - `imports` [EXTRACTED]
 - [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]

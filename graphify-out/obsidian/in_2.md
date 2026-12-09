@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 158"
-location: "L97"
+community: "Community 151"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_151
 ---
 
 # in
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:97)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:287)
 
 ```cpp
-                     // from there
-  Tri in = Tri::No;  // is the place inside the face
+  Tri in = Tri::Maybe;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchCrossing]] - `defines` [EXTRACTED]
+- [[ApexSide]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_151

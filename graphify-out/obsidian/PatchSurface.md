@@ -58,11 +58,11 @@ struct PatchSurface {
 - [[kv]] - `defines` [EXTRACTED]
 - [[open_7]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[patches_of()]] - `references` [EXTRACTED]
+- [[patches_of()_1]] - `references` [EXTRACTED]
 - [[point_at()_1]] - `references` [EXTRACTED]
-- [[points_14]] - `defines` [EXTRACTED]
+- [[points_16]] - `defines` [EXTRACTED]
 - [[rational_1]] - `defines` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[uint8_t_9]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

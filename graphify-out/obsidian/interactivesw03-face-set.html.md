@@ -1,11 +1,11 @@
 ---
 source_file: "docs/interactives/w03-face-set.html"
 type: "document"
-community: "Community 150"
+community: "Community 5"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_5
 ---
 
 # interactives/w03-face-set.html
@@ -118,4 +118,4 @@ Groups it belongs to:
 - [[imgface-set.png]] - `references` [EXTRACTED]
 - [[shim.js]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_150
+#graphify/document #graphify/EXTRACTED #community/Community_5

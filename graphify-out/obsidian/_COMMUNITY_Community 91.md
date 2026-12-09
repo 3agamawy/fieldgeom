@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 91
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -41,7 +41,6 @@ Where its members come from:
 - [[reach_5]] - code - src/brep/face_set_data.h
 - [[slack_7]] - code - src/brep/face_set_data.h
 - [[uint32_t_83]] - code
-- [[vector_119]] - code
 - [[vertices_4]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
@@ -52,19 +51,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 264]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[FaceSetData]] - degree 23, connects to 4 communities
-- [[Node_1]] - degree 9, connects to 3 communities
+- [[FaceSetData]] - degree 23, connects to 3 communities
 - [[PVertex]] - degree 7, connects to 3 communities
+- [[Node_1]] - degree 9, connects to 2 communities
 - [[uint32_t_83]] - degree 6, connects to 2 communities
-- [[vector_119]] - degree 3, connects to 2 communities
+- [[Loose]] - degree 6, connects to 1 community

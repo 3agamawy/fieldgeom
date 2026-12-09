@@ -40,7 +40,7 @@ tags:
 - [[map_pack()]] - `calls` [INFERRED]
 - [[slice_pack()]] - `calls` [INFERRED]
 - [[string_28]] - `references` [EXTRACTED]
-- [[string_view_10]] - `references` [EXTRACTED]
+- [[string_view_8]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_171

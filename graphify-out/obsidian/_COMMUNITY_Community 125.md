@@ -26,7 +26,7 @@ Where its members come from:
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
-- [[surface_5]] - code - tests/reader_test.cpp
+- [[surface_6]] - code - tests/reader_test.cpp
 - [[uint64_t_8]] - code
 - [[vertex_2]] - code - tests/reader_test.cpp
 

@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L431"
+location: "L472"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:431](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:431)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:472](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:472)
 
 ```cpp
 std::vector<Group> groups() {
@@ -45,9 +45,9 @@ std::vector<Group> groups() {
 
 ## Connections
 - [[Group_2]] - `references` [EXTRACTED]
-- [[TEST()_28]] - `calls` [EXTRACTED]
+- [[TEST()_27]] - `calls` [EXTRACTED]
 - [[bricks_of()_1]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

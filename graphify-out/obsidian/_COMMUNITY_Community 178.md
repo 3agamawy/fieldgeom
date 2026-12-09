@@ -23,15 +23,15 @@ Where its members come from:
 - [[DifferentPartsHaveDifferentOnes]] - code
 - [[EveryControlPointOfAFreeformFaceCounts]] - code
 - [[EveryNumberOfThePartCounts]] - code
-- [[Fingerprint_4]] - code
+- [[Fingerprint_3]] - code
 - [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
-- [[Model_12]] - code
-- [[TEST()_11]] - code - tests/fingerprint_test.cpp
+- [[Model_11]] - code
+- [[TEST()_12]] - code - tests/fingerprint_test.cpp
 - [[TheEquationGivesTheDistancesOfTheEngine]] - code
 - [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter]] - code
 - [[WhereASweptCurveIsWrittenDoesNotMatter]] - code
-- [[code_of()_1]] - code - tests/fingerprint_test.cpp
+- [[code_of()]] - code - tests/fingerprint_test.cpp
 - [[mirrored()]] - code - tests/fingerprint_test.cpp
 - [[model_of()]] - code - tests/fingerprint_test.cpp
 - [[stretched()]] - code - tests/fingerprint_test.cpp
@@ -45,17 +45,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[TEST()_11]] - degree 27, connects to 6 communities
-- [[code_of()_1]] - degree 6, connects to 3 communities
+- [[TEST()_12]] - degree 27, connects to 7 communities
+- [[code_of()]] - degree 6, connects to 3 communities
 - [[model_of()]] - degree 6, connects to 2 communities
 - [[stretched()]] - degree 4, connects to 2 communities
 - [[mirrored()]] - degree 3, connects to 1 community

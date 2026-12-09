@@ -17,6 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[is_freeform()]] - `references` [EXTRACTED]
+- [[expect_foot()]] - `references` [EXTRACTED]
+- [[random_surface()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

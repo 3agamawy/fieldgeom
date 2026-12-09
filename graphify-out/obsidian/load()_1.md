@@ -27,8 +27,8 @@ std::shared_ptr<const fg::api::Scene> load(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
-- [[Scene_18]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[Scene_19]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `calls` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_26]] - `references` [EXTRACTED]
 - [[string_78]] - `references` [EXTRACTED]

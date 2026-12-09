@@ -76,13 +76,13 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[DesignFaces]] - `references` [EXTRACTED]
 - [[Evaluator]] - `inherits` [EXTRACTED]
 - [[boxes_]] - `defines` [EXTRACTED]
-- [[design_]] - `defines` [EXTRACTED]
+- [[design__1]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[faces__2]] - `defines` [EXTRACTED]
+- [[faces__3]] - `defines` [EXTRACTED]
 - [[formula__1]] - `defines` [EXTRACTED]
-- [[mutex_4]] - `references` [EXTRACTED]
-- [[mutex__5]] - `defines` [EXTRACTED]
-- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[mutex_6]] - `references` [EXTRACTED]
+- [[mutex__7]] - `defines` [EXTRACTED]
+- [[shared_ptr_29]] - `references` [EXTRACTED]
 - [[threads__4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

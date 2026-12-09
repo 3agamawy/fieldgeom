@@ -345,8 +345,8 @@ Opening comment:
 ## Connections
 - [[dot-for_each_ref()]] - `contains` [EXTRACTED]
 - [[Attrs]] - `contains` [EXTRACTED]
-- [[Inst_1]] - `contains` [EXTRACTED]
-- [[Model_17]] - `imports` [EXTRACTED]
+- [[Inst]] - `contains` [EXTRACTED]
+- [[Model_14]] - `imports` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]

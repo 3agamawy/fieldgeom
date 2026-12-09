@@ -75,7 +75,7 @@ def run(folder):
 <!-- context:end -->
 
 ## Connections
-- [[ask()_4]] - `calls` [EXTRACTED]
+- [[ask()_3]] - `calls` [EXTRACTED]
 - [[cq_join()]] - `indirect_call` [INFERRED]
 - [[cq_make()]] - `indirect_call` [INFERRED]
 - [[document()]] - `calls` [EXTRACTED]

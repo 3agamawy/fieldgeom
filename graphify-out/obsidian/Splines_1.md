@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 342"
+community: "Community 354"
 location: "L932"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_354
 ---
 
 # Splines
@@ -24,4 +24,4 @@ enum class As { Swept, Splines };
 ## Connections
 - [[As]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_354

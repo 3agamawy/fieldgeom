@@ -960,7 +960,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[Fingerprint_6]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
 - [[Memory_4]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
@@ -991,8 +991,8 @@ Opening comment:
 - [[read_file()_3]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
-- [[shape()]] - `contains` [EXTRACTED]
+- [[run()_5]] - `contains` [EXTRACTED]
+- [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_115]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L79"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::grow` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:79)
+`fg::gpu::OnCard::Array::grow` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:80)
 
 ```text
-    // Keeps what is there.
+    // Keeps what is there. The old and the new are held at once while it is copied, so it grows
+    // by an eighth more than it needs, not by half again (plans/P6.md, item 3).
     T* grow(std::size_t n) {
       if (n > room_) {
         T* old = data_;
         const std::size_t had = room_;
-        take(had == 0 ? n : std::max(n, had + had / 2), n);
+        take(had == 0 ? n : std::max(n, had + had / 8), n);
         if (old != nullptr && run_->ok()) {
           run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
         }

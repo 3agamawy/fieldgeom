@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 89
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,36 +14,33 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-OnThreads()]] - code - src/brep/bricks_build.cpp
-- [[dot-all()]] - code - src/brep/bricks_build.cpp
-- [[dot-copy()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
-- [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
-- [[dot-ok()]] - code - src/brep/bricks_build.cpp
-- [[dot-put()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-read()_1]] - code - src/brep/bricks_build.cpp
-- [[dot-resize()]] - code - src/brep/bricks_build.cpp
-- [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
-- [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
-- [[Array_1]] - code - src/brep/bricks_build.cpp
-- [[OnThreads]] - code - src/brep/bricks_build.cpp
-- [[busy_]] - code - src/brep/bricks_build.cpp
-- [[condition_variable]] - code
-- [[done_]] - code - src/brep/bricks_build.cpp
-- [[job_]] - code - src/brep/bricks_build.cpp
-- [[mutex_8]] - code
-- [[mutex__7]] - code - src/brep/bricks_build.cpp
-- [[pool_]] - code - src/brep/bricks_build.cpp
-- [[round__1]] - code - src/brep/bricks_build.cpp
-- [[start_]] - code - src/brep/bricks_build.cpp
-- [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_109]] - code
-- [[thread_2]] - code
-- [[uint64_t_47]] - code
-- [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_117]] - code
-- [[why__2]] - code - src/brep/bricks_build.cpp
+- [[dot-along()]] - code - src/boundary/curves.h
+- [[dot-at()]] - code - src/boundary/curves.h
+- [[dot-faces()]] - code - src/boundary/table.cpp
+- [[dot-hold_against_the_formula()]] - code - src/boundary/table.cpp
+- [[dot-inside()_1]] - code - src/boundary/table.cpp
+- [[dot-matters()]] - code - src/boundary/table.cpp
+- [[dot-radius()]] - code - src/boundary/curves.h
+- [[dot-speed()]] - code - src/boundary/curves.h
+- [[dot-stretch()]] - code - src/boundary/table.cpp
+- [[dot-stretches()]] - code - src/boundary/table.cpp
+- [[Carrier]] - code - src/boundary/curves.h
+- [[FaceSet_21]] - code
+- [[big_3]] - code - src/boundary/curves.h
+- [[common_point()]] - code - src/boundary/curves.cpp
+- [[crossings()_1]] - code - src/boundary/curves.cpp
+- [[f_4]] - code - src/boundary/curves.h
+- [[grown()_3]] - code - src/boundary/table.cpp
+- [[k_6]] - code - src/boundary/curves.h
+- [[kind_30]] - code - src/boundary/curves.h
+- [[normal()]] - code - src/boundary/curves.cpp
+- [[overlap()]] - code - src/boundary/table.cpp
+- [[r_6]] - code - src/boundary/curves.h
+- [[roundness()]] - code - src/boundary/curves.cpp
+- [[settle()_2]] - code - src/boundary/curves.cpp
+- [[solve()]] - code - src/boundary/curves.cpp
+- [[touching_point()]] - code - src/boundary/curves.cpp
+- [[value()_1]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,14 +50,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 217]]
-- 6 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 349]]
+- 46 edges to [[_COMMUNITY_Community 74]]
+- 29 edges to [[_COMMUNITY_Community 20]]
+- 14 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 278]]
+- 4 edges to [[_COMMUNITY_Community 261]]
+- 4 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[OnThreads]] - degree 29, connects to 3 communities
-- [[vector_117]] - degree 13, connects to 3 communities
-- [[dot-resize()]] - degree 4, connects to 2 communities
-- [[Array_1]] - degree 9, connects to 1 community
-- [[dot-grow()_2]] - degree 3, connects to 1 community
+- [[Carrier]] - degree 27, connects to 6 communities
+- [[dot-hold_against_the_formula()]] - degree 15, connects to 4 communities
+- [[dot-at()]] - degree 10, connects to 4 communities
+- [[value()_1]] - degree 17, connects to 3 communities
+- [[crossings()_1]] - degree 15, connects to 3 communities

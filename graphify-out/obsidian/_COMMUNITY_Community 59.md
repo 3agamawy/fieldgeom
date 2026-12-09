@@ -1,11 +1,11 @@
 ---
 type: community
-members: 48
+members: 50
 ---
 
 # Community 59
 
-**Members:** 48 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-RecordingJob()]] - code - tests/part21_test.cpp
 - [[dot-cancelled()_3]] - code - tests/part21_test.cpp
+- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
 - [[dot-report()_4]] - code - tests/part21_test.cpp
 - [[ByteOrderMark]] - code
 - [[CommentsAnywhereBetweenTokens]] - code
@@ -41,7 +42,7 @@ Where its members come from:
 - [[SeveralDataSectionsAndTheParameterForm]] - code
 - [[SignatureSections]] - code
 - [[Strings]] - code
-- [[TEST()_30]] - code - tests/part21_test.cpp
+- [[TEST()_29]] - code - tests/part21_test.cpp
 - [[TextFormIsAFixedPoint]] - code
 - [[TheEffectNamesTheLinesThatWereSkipped]] - code
 - [[TruncatedFiles]] - code
@@ -58,9 +59,10 @@ Where its members come from:
 - [[parse()_1]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_98]] - code
-- [[string_view_32]] - code
-- [[vector_100]] - code
+- [[string_99]] - code
+- [[string_view_33]] - code
+- [[vector_106]] - code
+- [[vector_107]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -72,15 +74,30 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 92]]
-- 9 edges to [[_COMMUNITY_Community 32]]
+- 8 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 300]]
+- 1 edge to [[_COMMUNITY_Community 295]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 301]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[TEST()_30]] - degree 36, connects to 3 communities
+- [[dot-items()]] - degree 24, connects to 16 communities
 - [[Parsed]] - degree 6, connects to 3 communities
+- [[TEST()_29]] - degree 36, connects to 2 communities
 - [[RecordingJob]] - degree 11, connects to 2 communities
 - [[codes()_2]] - degree 6, connects to 2 communities
-- [[first()]] - degree 6, connects to 2 communities

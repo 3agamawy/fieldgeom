@@ -31,8 +31,8 @@ Where its members come from:
 - [[times_1]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_1]] - code - include/fieldgeom/mesh/surface.h
-- [[uint64_t_6]] - code
-- [[vector_14]] - code
+- [[uint64_t_5]] - code
+- [[vector_12]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,9 +44,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 291]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
 - [[Surface_2]] - degree 23, connects to 5 communities

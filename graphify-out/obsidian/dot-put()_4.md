@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L137"
+location: "L138"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::put` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:137)
+`fg::gpu::OnCard::put` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:138)
 
 ```text
   template <class T>
@@ -41,6 +41,6 @@ tags:
 - [[dot-swap()_1]] - `calls` [INFERRED]
 - [[Array]] - `references` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_131

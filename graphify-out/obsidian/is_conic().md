@@ -31,7 +31,7 @@ constexpr bool is_conic(CurveKind k) noexcept {
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]
-- [[is_exact()_1]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]

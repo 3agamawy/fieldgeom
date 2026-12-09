@@ -64,7 +64,7 @@ class FormulaEvaluator final : public CardEvaluator {
 - [[CardEvaluator]] - `inherits` [EXTRACTED]
 - [[DesignBricks]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[Formula_5]] - `references` [EXTRACTED]
+- [[Formula_3]] - `references` [EXTRACTED]
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `method` [EXTRACTED]
 - [[GpuUse_3]] - `references` [EXTRACTED]
@@ -79,11 +79,11 @@ class FormulaEvaluator final : public CardEvaluator {
 - [[mutex__3]] - `defines` [EXTRACTED]
 - [[reference_]] - `defines` [EXTRACTED]
 - [[scene_]] - `defines` [EXTRACTED]
-- [[shared_ptr_9]] - `references` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[size_t_9]] - `references` [EXTRACTED]
 - [[threads__1]] - `defines` [EXTRACTED]
 - [[uint64_t_10]] - `references` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
 - [[waited_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_148

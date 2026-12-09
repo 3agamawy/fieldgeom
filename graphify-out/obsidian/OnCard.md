@@ -40,12 +40,13 @@ class OnCard {
       }
       return data_;
     }
-    // Keeps what is there.
+    // Keeps what is there. The old and the new are held at once while it is copied, so it grows
+    // by an eighth more than it needs, not by half again (plans/P6.md, item 3).
     T* grow(std::size_t n) {
       if (n > room_) {
         T* old = data_;
         const std::size_t had = room_;
-        take(had == 0 ? n : std::max(n, had + had / 2), n);
+        take(had == 0 ? n : std::max(n, had + had / 8), n);
         if (old != nullptr && run_->ok()) {
           run_->check(cudaMemcpy(data_, old, had * sizeof(T), cudaMemcpyDeviceToDevice));
         }
@@ -96,9 +97,8 @@ class OnCard {
   }
   template <class T>
   T read(const T* at) {
-    return copy(at, 1)[0];
 ```
-*… 99 more lines: [src/gpu/brick_engine.cu:55-233](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:55)*
+*… 100 more lines: [src/gpu/brick_engine.cu:55-234](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:55)*
 <!-- context:end -->
 
 ## Connections
@@ -129,6 +129,6 @@ class OnCard {
 - [[kept_]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
 - [[size_t_7]] - `references` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

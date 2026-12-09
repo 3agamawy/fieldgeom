@@ -14,16 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSplineSurface]] - code - include/fieldgeom/brep/model.h
-- [[alone()]] - code - tests/patch_test.cpp
-- [[by_definition()]] - code - tests/patch_test.cpp
-- [[degree_u]] - code - include/fieldgeom/brep/model.h
-- [[degree_v]] - code - include/fieldgeom/brep/model.h
-- [[knots_u]] - code - include/fieldgeom/brep/model.h
-- [[knots_v]] - code - include/fieldgeom/brep/model.h
-- [[points_10]] - code - include/fieldgeom/brep/model.h
-- [[rows]] - code - include/fieldgeom/brep/model.h
-- [[weights_1]] - code - include/fieldgeom/brep/model.h
+- [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
+- [[axis_4]] - code - include/fieldgeom/brep/bezier.h
+- [[box_15]] - code - include/fieldgeom/brep/bezier.h
+- [[centre_5]] - code - include/fieldgeom/brep/bezier.h
+- [[from_3]] - code - include/fieldgeom/brep/bezier.h
+- [[off_5]] - code - include/fieldgeom/brep/bezier.h
+- [[on_stand_in()]] - code - tests/bezier_test.cpp
+- [[radius_5]] - code - include/fieldgeom/brep/bezier.h
+- [[to_5]] - code - include/fieldgeom/brep/bezier.h
+- [[turn_6]] - code - include/fieldgeom/brep/bezier.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 287]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 289]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 190]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 258]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[BSplineSurface]] - degree 17, connects to 6 communities
-- [[by_definition()]] - degree 5, connects to 4 communities
-- [[alone()]] - degree 4, connects to 3 communities
+- [[ShortArc]] - degree 15, connects to 6 communities
+- [[on_stand_in()]] - degree 4, connects to 2 communities

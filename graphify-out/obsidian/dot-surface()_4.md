@@ -111,11 +111,11 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:93](vscode://file/C:/Use
 - [[dot-two_way()]] - `calls` [EXTRACTED]
 - [[dot-weights()]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Surface_20]] - `references` [EXTRACTED]
+- [[Surface_22]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
-- [[is_exact()_1]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

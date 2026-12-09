@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[MemoryUse]] - code - include/fieldgeom/api/engine.h
-- [[allowed]] - code - include/fieldgeom/api/engine.h
-- [[from_4]] - code - include/fieldgeom/api/engine.h
-- [[string_84]] - code
-- [[uint64_t_32]] - code
-- [[used_5]] - code - include/fieldgeom/api/engine.h
+- [[Grow_1]] - code - src/graph/fingerprint.cpp
+- [[Leaf_16]] - code - src/graph/fingerprint.cpp
+- [[Max_1]] - code - src/graph/fingerprint.cpp
+- [[Min_1]] - code - src/graph/fingerprint.cpp
+- [[Negate]] - code - src/graph/fingerprint.cpp
+- [[Op]] - code - src/graph/fingerprint.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,13 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 2 edges to [[_COMMUNITY_Community 224]]
 
 ## Top bridge nodes
-- [[uint64_t_32]] - degree 4, connects to 3 communities
-- [[string_84]] - degree 3, connects to 2 communities
-- [[MemoryUse]] - degree 6, connects to 1 community
+- [[Op]] - degree 7, connects to 1 community

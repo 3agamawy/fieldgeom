@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 234
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BrickOptions]] - code - include/fieldgeom/brep/bricks.h
-- [[FaceSet_10]] - code
-- [[allow_1]] - code - include/fieldgeom/brep/bricks.h
-- [[brick_tables()]] - code - src/brep/bricks_build.cpp
-- [[build_bricks()]] - code - src/brep/bricks_build.cpp
-- [[cells_3]] - code - include/fieldgeom/brep/bricks.h
-- [[deepest]] - code - include/fieldgeom/brep/bricks.h
-- [[entries]] - code - include/fieldgeom/brep/bricks.h
-- [[far_error]] - code - include/fieldgeom/brep/bricks.h
-- [[margin]] - code - include/fieldgeom/brep/bricks.h
-- [[most_error]] - code - include/fieldgeom/brep/bricks.h
-- [[motion_options()]] - code - include/fieldgeom/brep/bricks.h
-- [[shared_ptr_21]] - code
-- [[threads_2]] - code - include/fieldgeom/brep/bricks.h
-- [[uint32_t_39]] - code
-- [[worth]] - code - include/fieldgeom/brep/bricks.h
+- [[Graphfind_param()]] - code - src/graph/graph.cpp
+- [[Graphwith_param()]] - code - src/graph/graph.cpp
+- [[Node]] - code - include/fieldgeom/graph/graph.h
+- [[Param]] - code - include/fieldgeom/graph/graph.h
+- [[ParamId]] - code - include/fieldgeom/graph/graph.h
+- [[args_1]] - code - include/fieldgeom/graph/graph.h
+- [[id_9]] - code - include/fieldgeom/graph/graph.h
+- [[id_10]] - code - include/fieldgeom/graph/graph.h
+- [[inputs]] - code - include/fieldgeom/graph/graph.h
+- [[kind_17]] - code - include/fieldgeom/graph/graph.h
+- [[name_22]] - code - include/fieldgeom/graph/graph.h
+- [[name_23]] - code - include/fieldgeom/graph/graph.h
+- [[resources]] - code - include/fieldgeom/graph/graph.h
+- [[string_50]] - code
+- [[suppressed]] - code - include/fieldgeom/graph/graph.h
+- [[v_7]] - code - include/fieldgeom/graph/graph.h
+- [[value_2]] - code - include/fieldgeom/graph/graph.h
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,19 +41,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 162]]
-- 5 edges to [[_COMMUNITY_Community 217]]
-- 3 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 354]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 219]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 349]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[build_bricks()]] - degree 13, connects to 5 communities
-- [[brick_tables()]] - degree 11, connects to 5 communities
-- [[BrickOptions]] - degree 17, connects to 3 communities
-- [[motion_options()]] - degree 2, connects to 1 community
-- [[uint32_t_39]] - degree 2, connects to 1 community
+- [[Node]] - degree 16, connects to 5 communities
+- [[Param]] - degree 11, connects to 5 communities
+- [[ParamId]] - degree 8, connects to 4 communities
+- [[Graphfind_param()]] - degree 4, connects to 2 communities
+- [[Graphwith_param()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 225"
-location: "L25"
+community: "Community 169"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_169
 ---
 
 # Clock
@@ -14,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`bench/census.cpp` is not tracked by git, so nothing is copied from it.
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:36)
+
+```cpp
+using Clock = std::chrono::steady_clock;
+```
 <!-- context:end -->
 
 ## Connections
-- [[census.cpp]] - `contains` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_169

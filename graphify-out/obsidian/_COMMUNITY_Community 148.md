@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 22
 ---
 
 # Community 148
 
-**Members:** 26 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,14 +15,11 @@ Where its members come from:
 
 ## Members
 - [[dot-batch()_1]] - code - src/api/formula_evaluator.h
-- [[dot-range()]] - code - src/api/formula_evaluator.h
-- [[dot-range()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-use()_2]] - code - src/api/formula_evaluator.h
 - [[FormulaEvaluator]] - code - src/api/formula_evaluator.h
 - [[FormulaEvaluatoruse()]] - code - src/api/formula_evaluator.cpp
 - [[GpuUse_2]] - code
 - [[GpuUse_3]] - code
-- [[Range_4]] - code
 - [[Scene_6]] - code
 - [[card__1]] - code - src/api/formula_evaluator.h
 - [[exact_]] - code - src/api/formula_evaluator.h
@@ -33,12 +30,11 @@ Where its members come from:
 - [[mutex__3]] - code - src/api/formula_evaluator.h
 - [[reference_]] - code - src/api/formula_evaluator.h
 - [[scene_]] - code - src/api/formula_evaluator.h
-- [[shared_ptr_9]] - code
-- [[size_t_10]] - code
-- [[span_4]] - code
+- [[shared_ptr_8]] - code
+- [[size_t_9]] - code
 - [[threads__1]] - code - src/api/formula_evaluator.h
 - [[uint64_t_10]] - code
-- [[unique_ptr_3]] - code
+- [[unique_ptr_4]] - code
 - [[waited_]] - code - src/api/formula_evaluator.h
 
 ## Live Query (requires Dataview plugin)
@@ -50,17 +46,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 275]]
-- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 263]]
 - 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 310]]
-- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 218]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[FormulaEvaluator]] - degree 30, connects to 6 communities
-- [[dot-range()]] - degree 6, connects to 2 communities
 - [[FormulaEvaluatoruse()]] - degree 3, connects to 1 community
-- [[dot-range()_2]] - degree 2, connects to 1 community
-- [[span_4]] - degree 2, connects to 1 community

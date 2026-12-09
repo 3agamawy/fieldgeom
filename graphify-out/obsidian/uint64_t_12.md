@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[seen_from()]] - `references` [EXTRACTED]
+- [[mixed()]] - `references` [EXTRACTED]
+- [[own_frame()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

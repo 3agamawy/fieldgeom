@@ -35,7 +35,7 @@ struct Jet {
 - [[u]] - `defines` [EXTRACTED]
 - [[uu]] - `defines` [EXTRACTED]
 - [[uv]] - `defines` [EXTRACTED]
-- [[v_3]] - `defines` [EXTRACTED]
+- [[v_2]] - `defines` [EXTRACTED]
 - [[vv]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

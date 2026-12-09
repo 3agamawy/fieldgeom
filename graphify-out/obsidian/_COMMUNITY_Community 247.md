@@ -19,16 +19,16 @@ Where its members come from:
 - [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
 - [[PatchTable]] - code - apps/fg/view.h
 - [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
-- [[face_20]] - code - include/fieldgeom/eval/evaluator.h
+- [[face_19]] - code - include/fieldgeom/eval/evaluator.h
 - [[instance_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[map_6]] - code
-- [[node_12]] - code - include/fieldgeom/eval/evaluator.h
+- [[map_7]] - code
+- [[node_10]] - code - include/fieldgeom/eval/evaluator.h
 - [[tuple_1]] - code
-- [[uint32_t_41]] - code
-- [[uint32_t_42]] - code
-- [[uint64_t_21]] - code
-- [[uint64_t_22]] - code
-- [[vector_60]] - code
+- [[uint32_t_47]] - code
+- [[uint32_t_48]] - code
+- [[uint64_t_24]] - code
+- [[uint64_t_25]] - code
+- [[vector_59]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,6 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 144]]
 - 2 edges to [[_COMMUNITY_Community 266]]
 - 2 edges to [[_COMMUNITY_Community 290]]
-- 2 edges to [[_COMMUNITY_Community 169]]
 - 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 118]]
@@ -52,12 +51,14 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 121]]
 - 1 edge to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
 - [[PatchId]] - degree 21, connects to 13 communities
 - [[PatchTable]] - degree 12, connects to 3 communities
 - [[PatchTableindex()]] - degree 4, connects to 1 community
 - [[dot-list()_3]] - degree 4, connects to 1 community
-- [[vector_60]] - degree 4, connects to 1 community
+- [[vector_59]] - degree 4, connects to 1 community

@@ -18,10 +18,10 @@ Where its members come from:
 - [[Slice]] - code - apps/fg/view.h
 - [[SliceRequest_3]] - code
 - [[Slices]] - code - apps/fg/view.h
-- [[at_19]] - code - apps/fg/view.h
-- [[axis_4]] - code - apps/fg/view.h
+- [[at_20]] - code - apps/fg/view.h
+- [[axis_3]] - code - apps/fg/view.h
 - [[list_1]] - code - apps/fg/view.h
-- [[note_1]] - code - apps/fg/view.h
+- [[note_2]] - code - apps/fg/view.h
 - [[request_1]] - code - apps/fg/view.h
 - [[samples_3]] - code - apps/fg/view.h
 - [[string_63]] - code
@@ -35,7 +35,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 247]]
-- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 144]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 250]]

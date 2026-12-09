@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L430"
+location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:430](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:430)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:431](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:431)
 
 ```text
 class Engine final : public BrickEngine {
@@ -98,7 +98,7 @@ class Engine final : public BrickEngine {
       all.push_back(brep::brick::placed(from->view_, p.at, p.box));
     }
 ```
-*… 320 more lines: [src/gpu/brick_engine.cu:430-829](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:430)*
+*… 320 more lines: [src/gpu/brick_engine.cu:431-830](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:431)*
 <!-- context:end -->
 
 ## Connections
@@ -136,7 +136,7 @@ class Engine final : public BrickEngine {
 - [[Formula_16]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Piece_5]] - `references` [EXTRACTED]
+- [[Piece_8]] - `references` [EXTRACTED]
 - [[PieceNode]] - `references` [EXTRACTED]
 - [[Placed_10]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
@@ -185,17 +185,17 @@ class Engine final : public BrickEngine {
 - [[said_]] - `defines` [EXTRACTED]
 - [[said_design_]] - `defines` [EXTRACTED]
 - [[saved_]] - `defines` [EXTRACTED]
-- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[shared_ptr_5]] - `references` [EXTRACTED]
 - [[size_t_7]] - `references` [EXTRACTED]
 - [[span_3]] - `references` [EXTRACTED]
 - [[step()_1]] - `references` [EXTRACTED]
 - [[steps_]] - `defines` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
 - [[trim_nodes_]] - `defines` [EXTRACTED]
 - [[trim_sides_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

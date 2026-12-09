@@ -18,9 +18,9 @@ Where its members come from:
 - [[EveryAddressAtOnceIsNotTaken]] - code
 - [[Refused_2]] - code - apps/service/service.cpp
 - [[ServiceListen]] - code
-- [[TEST()_22]] - code - tests/service_test.cpp
+- [[TEST()_21]] - code - tests/service_test.cpp
 - [[runtime_error]] - code
-- [[status_7]] - code - apps/service/service.cpp
+- [[status_8]] - code - apps/service/service.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +30,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
 - [[Refused_2]] - degree 4, connects to 2 communities
-- [[TEST()_22]] - degree 5, connects to 1 community
-- [[status_7]] - degree 3, connects to 1 community
+- [[TEST()_21]] - degree 5, connects to 1 community
+- [[status_8]] - degree 3, connects to 1 community

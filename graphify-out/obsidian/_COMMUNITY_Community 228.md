@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Clock_9]] - code - bench/engine_race.cpp
+- [[Clock_7]] - code - bench/engine_race.cpp
 - [[engine_race.cpp]] - code - bench/engine_race.cpp
-- [[main()_7]] - code - bench/engine_race.cpp
+- [[main()_3]] - code - bench/engine_race.cpp
 - [[make_points()_1]] - code - bench/engine_race.cpp
 - [[middle_of_three()]] - code - bench/engine_race.cpp
 - [[once()]] - code - bench/engine_race.cpp
 - [[processor()]] - code - bench/engine_race.cpp
 - [[read_points()_1]] - code - bench/engine_race.cpp
-- [[size_t_26]] - code
-- [[string_52]] - code
-- [[vector_54]] - code
+- [[size_t_24]] - code
+- [[string_47]] - code
+- [[vector_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +35,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 355]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[engine_race.cpp]] - degree 19, connects to 4 communities
+- [[engine_race.cpp]] - degree 19, connects to 5 communities
 - [[make_points()_1]] - degree 7, connects to 2 communities
-- [[main()_7]] - degree 7, connects to 1 community
+- [[main()_3]] - degree 7, connects to 1 community
 - [[read_points()_1]] - degree 5, connects to 1 community

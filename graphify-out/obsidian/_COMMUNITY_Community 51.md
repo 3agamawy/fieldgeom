@@ -37,11 +37,11 @@ Where its members come from:
 - [[reference.cpp]] - code - src/eval/reference.cpp
 - [[run()_7]] - code - src/eval/reference.cpp
 - [[sample_20]] - code - include/fieldgeom/eval/evaluator.h
-- [[samples_5]] - code - src/eval/reference.cpp
+- [[samples_6]] - code - src/eval/reference.cpp
 - [[took_b]] - code - src/eval/reference.cpp
-- [[uint32_t_70]] - code
+- [[uint32_t_71]] - code
 - [[upper_ok_2]] - code - src/eval/reference.cpp
-- [[vector_94]] - code
+- [[vector_100]] - code
 - [[winner]] - code - src/eval/reference.cpp
 - [[witness()]] - code - src/eval/reference.cpp
 
@@ -53,23 +53,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 114]]
-- 8 edges to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 322]]
+- 7 edges to [[_COMMUNITY_Community 114]]
+- 6 edges to [[_COMMUNITY_Community 225]]
 - 5 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 330]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[reference.cpp]] - degree 20, connects to 5 communities
 - [[evaluate_with()]] - degree 13, connects to 4 communities
 - [[Detail]] - degree 11, connects to 4 communities
+- [[reference.cpp]] - degree 20, connects to 3 communities
 - [[dot-entire()]] - degree 8, connects to 3 communities
 - [[field_range()]] - degree 7, connects to 3 communities

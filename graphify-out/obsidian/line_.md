@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 0"
-location: "L231"
+community: "Community 110"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_110
 ---
 
 # line_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:231)
+in [[json_value.cpp]] · [src/core/json_value.cpp:421](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/json_value.cpp:421)
 
 ```cpp
   std::uint32_t line_ = 1;
@@ -22,6 +22,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:231](vscode://file/C:/Users/3agamawy/f
 <!-- context:end -->
 
 ## Connections
-- [[Parser_1]] - `defines` [EXTRACTED]
+- [[Parser]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_110

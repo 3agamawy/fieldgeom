@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 277"
+community: "Community 248"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_248
 ---
 
 # ref_node_test
@@ -21,4 +21,4 @@ tags:
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
 - [[timing.test.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_277
+#graphify/concept #graphify/EXTRACTED #community/Community_248

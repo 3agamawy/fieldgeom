@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 234"
-location: "L36"
+community: "Community 298"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_298
 ---
 
 # cells
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:36)
+in [[surface.cpp]] · [src/mesh/surface.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:194)
 
 ```cpp
-  double worth = 3e-5;        // if its share of the cube times its work is more than this
-  int deepest = 12;           // how often the cube may be halved, at most brick::kLevels
-  std::uint32_t cells = 16'000'000;  // a last limit: past it nothing is split
+  std::array<std::uint32_t, 4> cells{};  // around the edge, counter-clockwise seen from outside
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickOptions]] - `defines` [EXTRACTED]
+- [[Crossing_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_298

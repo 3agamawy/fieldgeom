@@ -2,7 +2,7 @@
 source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L380"
+location: "L421"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:380](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:380)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:421](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:421)
 
 ```cpp
 fg::Frame3 frame(const Group::One& o) {

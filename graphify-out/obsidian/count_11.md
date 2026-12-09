@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 279"
-location: "L33"
+community: "Community 316"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_279
+  - community/Community_316
 ---
 
 # count
@@ -14,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`bench/census.cpp` is not tracked by git, so nothing is copied from it.
+in [[freeform_trial.h]] · [bench/freeform_trial.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:54)
+
+```cpp
+  std::uint32_t first, count;
+```
 <!-- context:end -->
 
 ## Connections
-- [[Kind]] - `defines` [EXTRACTED]
+- [[SideNode]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_279
+#graphify/code #graphify/EXTRACTED #community/Community_316

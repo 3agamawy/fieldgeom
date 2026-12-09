@@ -38,7 +38,7 @@ BSplineCurve circle(Vec3 centre, Vec3 x, Vec3 y, double r, int start) {
 ## Connections
 - [[dot-Ring()]] - `calls` [EXTRACTED]
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
+- [[TEST()_32]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 

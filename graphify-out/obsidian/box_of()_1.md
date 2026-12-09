@@ -36,6 +36,6 @@ Box3 box_of(const Control* c, std::size_t size, double grow) {
 - [[PatchFacebuild()]] - `calls` [EXTRACTED]
 - [[PatchFacegrow()]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_47]] - `references` [EXTRACTED]
+- [[size_t_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

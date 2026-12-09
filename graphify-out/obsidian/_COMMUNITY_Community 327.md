@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 327
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_3]] - code - include/fieldgeom/brep/kernel.h
-- [[point_8]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_5]] - code
-- [[where]] - code - include/fieldgeom/brep/kernel.h
+- [[Trace]] - code - src/compile/formula_edges.cpp
+- [[dr]] - code - src/compile/formula_edges.cpp
+- [[dz]] - code - src/compile/formula_edges.cpp
+- [[r_4]] - code - src/compile/formula_edges.cpp
+- [[radius_7]] - code - src/compile/formula_edges.cpp
+- [[round_2]] - code - src/compile/formula_edges.cpp
+- [[z_17]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[Nearest]] - degree 7, connects to 3 communities
+- [[Trace]] - degree 9, connects to 2 communities

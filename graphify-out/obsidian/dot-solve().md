@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 44"
+community: "Community 322"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_322
 ---
 
 # .solve()
@@ -80,4 +80,4 @@ in [[bezier.cpp]] · [src/brep/bezier.cpp:139](vscode://file/C:/Users/3agamawy/f
 - [[sign_of()_1]] - `calls` [EXTRACTED]
 - [[split()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_322

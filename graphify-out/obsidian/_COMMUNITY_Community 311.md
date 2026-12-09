@@ -14,14 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-look()]] - code - src/brep/face_set_build.cpp
-- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
-- [[box__1]] - code - src/brep/face_set_build.cpp
-- [[faces__3]] - code - src/brep/face_set_build.cpp
-- [[leaves_]] - code - src/brep/face_set_build.cpp
-- [[on_faces_]] - code - src/brep/face_set_build.cpp
-- [[size__4]] - code - src/brep/face_set_build.cpp
-- [[size_t_40]] - code
+- [[Piece_3]] - code - src/boundary/table.cpp
+- [[Side_2]] - code - src/boundary/table.cpp
+- [[any]] - code - src/boundary/table.cpp
+- [[box_16]] - code - src/boundary/table.cpp
+- [[carrier_3]] - code - src/boundary/table.cpp
+- [[face_28]] - code - src/boundary/table.cpp
+- [[shows]] - code - src/boundary/table.cpp
+- [[sign]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,17 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 240]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[CrossingSearch]] - degree 15, connects to 7 communities
-- [[dot-look()]] - degree 7, connects to 5 communities
+- [[Piece_3]] - degree 8, connects to 4 communities
+- [[Side_2]] - degree 9, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
-location: "L830"
+community: "Community 157"
+location: "L835"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_157
 ---
 
 # word_ends()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:830](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:830)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:835](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:835)
 
 ```cpp
 // Where the words of each brick end. They are laid out in the order of the bricks, which
@@ -45,6 +45,6 @@ std::vector<std::uint32_t> word_ends(const Bricks& whole) {
 - [[part_bytes()]] - `calls` [EXTRACTED]
 - [[split_bricks()]] - `calls` [EXTRACTED]
 - [[uint32_t_21]] - `references` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_157

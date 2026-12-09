@@ -31,7 +31,7 @@ void add_box(PieceCurve& out, Piece& piece) {
 
 ## Connections
 - [[dot-box()_3]] - `calls` [INFERRED]
-- [[Piece_9]] - `references` [EXTRACTED]
+- [[Piece_8]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[add_conic()]] - `calls` [EXTRACTED]
 - [[append()]] - `calls` [EXTRACTED]

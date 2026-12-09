@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 265"
+community: "Community 254"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_254
 ---
 
 # .take()
@@ -29,4 +29,4 @@ in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:125](vsco
 - [[dot-sum()]] - `calls` [EXTRACTED]
 - [[Formula_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_254
