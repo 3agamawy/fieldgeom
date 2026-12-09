@@ -166,17 +166,19 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 }
 
 void vector(JsonWriter& w, const Vec3& v) {
-  w.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
+  w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
 }
 
-void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
-                const std::optional<query::Closest>& closest, JsonWriter& w) {
+}  // namespace
+
+void sample_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
+                 const std::optional<query::Closest>& closest, JsonWriter& w) {
   const Named n = name(scene, s);
   w.begin_object();
   w.key("point");
   vector(w, p);
-  w.key("value").number(s.value);
-  w.key("error_bound").number(s.error_bound);
+  w.key("value").exact(s.value);
+  w.key("error_bound").exact(s.error_bound);
   w.key("status").text(eval::to_string(s.status));
   w.key("side").text(side_of(s));
   w.key("gradient");
@@ -219,8 +221,6 @@ void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
   }
   w.end_object();
 }
-
-}  // namespace
 
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
   const auto usage = [&](const std::string& why) {
@@ -323,7 +323,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     w.key("sign").text("negative inside");
     w.key("points").begin_array();
     for (std::size_t i = 0; i < points.size(); ++i) {
-      write_json(*scene, points[i], samples[i], closest, w);
+      sample_json(*scene, points[i], samples[i], closest, w);
     }
     w.end_array();
     w.end_object();

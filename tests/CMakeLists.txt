@@ -39,6 +39,7 @@ add_executable(
   determinism_test.cpp
   ray_test.cpp
   report_test.cpp
+  service_test.cpp
   shape_fingerprint_test.cpp
   shape_test.cpp
   shell_test.cpp
@@ -47,7 +48,7 @@ add_executable(
   mesh_test.cpp
   oracle_test.cpp
   cli_test.cpp)
-target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
+target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
 target_compile_definitions(
   fg_tests

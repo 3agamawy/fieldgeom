@@ -7,12 +7,15 @@
 #pragma once
 
 #include <cstdint>
+#include <map>
 #include <memory>
 #include <string>
+#include <tuple>
 #include <vector>
 
 #include "fieldgeom/api/engine.h"
 #include "fieldgeom/api/scene.h"
+#include "fieldgeom/core/json.h"
 #include "fieldgeom/eval/evaluator.h"
 #include "fieldgeom/io/importer.h"
 #include "fieldgeom/io/report.h"
@@ -51,6 +54,19 @@ Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points);
 // Evaluates all the planes as one job of the engine. False, with `why`, when it did not succeed.
 bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene>& scene,
                      Slices& slices, std::string& why);
+// Every face that results name, once. Number 0 stands for "none".
+class PatchTable {
+ public:
+  std::uint32_t index(const eval::PatchId& p);
+  const std::vector<eval::PatchId>& list() const { return list_; }  // number 1 comes first
+
+ private:
+  std::map<std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>, std::uint32_t> index_;
+  std::vector<eval::PatchId> list_;
+};
+// A face in the words of the file, as an object. null: the scene does not know it.
+void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j);
+
 // The slices as the page holds them. Every value is stored with all its bits (little-endian
 // float64 in base64), the error bounds as float32 rounded up, and each sample's surface as an
 // index into a table that names the part, the face and the occurrence. With `surface`, also the

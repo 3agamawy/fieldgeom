@@ -3,8 +3,6 @@
 #include <cmath>
 #include <cstring>
 #include <limits>
-#include <map>
-#include <tuple>
 
 #include "fieldgeom/brep/model.h"
 #include "fieldgeom/core/json.h"
@@ -147,21 +145,67 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
   return true;
 }
 
+std::uint32_t PatchTable::index(const eval::PatchId& p) {
+  const auto [it, fresh] = index_.try_emplace({p.node, p.face, p.instance}, 0U);
+  if (fresh) {
+    list_.push_back(p);
+    it->second = static_cast<std::uint32_t>(list_.size());
+  }
+  return it->second;
+}
+
+void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j) {
+  const api::PatchInfo info = api::describe(scene, p);
+  if (!info.known) {
+    // Not an imported solid: a primitive of the graph, named by its node.
+    const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+    if (node == nullptr) {
+      j.null();
+      return;
+    }
+    j.begin_object(true);
+    j.key("node").count(node->id.v);
+    j.key("kind").text(graph::kind_name(node->kind));
+    j.key("name").text(node->name);
+    j.key("face").count(p.face);
+    // The side as a person calls it, and the node that puts it there.
+    const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
+    j.key("side").text(
+        primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
+                  : "face " + std::to_string(p.face));
+    std::string path;
+    if (p.instance < scene.program->instances.size()) {
+      for (const graph::NodeId id : scene.program->instances[p.instance].path) {
+        const graph::Node* placing = scene.graph.find(id);
+        if (placing == nullptr) continue;
+        path += (path.empty() ? "" : " / ") +
+                (placing->name.empty() ? "node " + std::to_string(id.v) : placing->name);
+      }
+    }
+    j.key("path").text(path);
+    j.end_object();
+    return;
+  }
+  const io::Part& part = scene.import.parts[info.part];
+  j.begin_object(true);
+  j.key("part").text(part.name);
+  j.key("part_index").count(info.part);
+  j.key("path").text(api::path_text(scene, info));
+  if (info.has_face) {
+    const brep::Face& face = part.model.faces[info.face];
+    j.key("face").count(info.face);
+    j.key("id").count(face.source.entity_id);
+    j.key("type").text(face.source.entity_type);
+    j.key("surface").text(face.surface < part.model.surfaces.size()
+                              ? brep::to_string(part.model.surfaces[face.surface].kind)
+                              : "");
+  }
+  j.end_object();
+}
+
 std::string view_slices_json(const api::Scene& scene, const Slices& slices,
                              const mesh::Surface* surface) {
-  // Every surface a sample names, once. Entry 0 stands for "none".
-  using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
-  std::map<Key, std::uint32_t> index;
-  std::vector<eval::PatchId> patches;
-  const auto index_of = [&](const eval::PatchId& p) {
-    const auto [it, fresh] = index.try_emplace(Key{p.node, p.face, p.instance}, 0U);
-    if (fresh) {
-      patches.push_back(p);
-      it->second = static_cast<std::uint32_t>(patches.size());
-    }
-    return it->second;
-  };
-
+  PatchTable table;
   JsonWriter j;
   j.begin_object();
   j.key("note").text(slices.note);
@@ -199,7 +243,7 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
     for (const eval::Sample& sample : s.samples) {
       put_f64(value, sample.value);
       put_f32_up(bound, sample.error_bound);
-      put(patch, index_of(sample.patch));
+      put(patch, table.index(sample.patch));
       status.push_back(static_cast<unsigned char>(sample.status));
     }
     j.begin_object();
@@ -241,7 +285,7 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
       for (const double v : {n.x, n.y, n.z, 0.0}) {
         normal.push_back(static_cast<unsigned char>(std::lround(127.0 * v) & 0xff));
       }
-      put(patch, index_of(surface->patches[surface->patch[i]]));
+      put(patch, table.index(surface->patches[surface->patch[i]]));
     }
     for (const std::uint32_t t : surface->triangles) put(triangle, t);
     j.begin_object();
@@ -263,53 +307,7 @@ std::string view_slices_json(const api::Scene& scene, const Slices& slices,
 
   j.key("patches").begin_array();
   j.null();
-  for (const eval::PatchId& p : patches) {
-    const api::PatchInfo info = api::describe(scene, p);
-    if (!info.known) {
-      // Not an imported solid: a primitive of the graph, named by its node.
-      const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
-      if (node == nullptr) {
-        j.null();
-        continue;
-      }
-      j.begin_object(true);
-      j.key("node").count(node->id.v);
-      j.key("kind").text(graph::kind_name(node->kind));
-      j.key("name").text(node->name);
-      j.key("face").count(p.face);
-      // The side as a person calls it, and the node that puts it there.
-      const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
-      j.key("side").text(
-          primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
-                    : "face " + std::to_string(p.face));
-      std::string path;
-      if (p.instance < scene.program->instances.size()) {
-        for (const graph::NodeId id : scene.program->instances[p.instance].path) {
-          const graph::Node* placing = scene.graph.find(id);
-          if (placing == nullptr) continue;
-          path += (path.empty() ? "" : " / ") +
-                  (placing->name.empty() ? "node " + std::to_string(id.v) : placing->name);
-        }
-      }
-      j.key("path").text(path);
-      j.end_object();
-      continue;
-    }
-    const io::Part& part = scene.import.parts[info.part];
-    j.begin_object(true);
-    j.key("part").text(part.name);
-    j.key("path").text(api::path_text(scene, info));
-    if (info.has_face) {
-      const brep::Face& face = part.model.faces[info.face];
-      j.key("face").count(info.face);
-      j.key("id").count(face.source.entity_id);
-      j.key("type").text(face.source.entity_type);
-      j.key("surface").text(face.surface < part.model.surfaces.size()
-                                ? brep::to_string(part.model.surfaces[face.surface].kind)
-                                : "");
-    }
-    j.end_object();
-  }
+  for (const eval::PatchId& p : table.list()) patch_json(scene, p, j);
   j.end_array();
   j.end_object();
   return j.take();

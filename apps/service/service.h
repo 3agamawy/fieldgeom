@@ -1,0 +1,61 @@
+// Sign convention: NEGATIVE inside (union = min). Units: millimetres.
+//
+// The engine behind the web viewer (docs/specs/P4.md, docs/ARCHITECTURE.md section 12.6): a small
+// HTTP server around one engine, on this computer only. Models are kept in memory. Nothing is
+// written to disk and nothing is sent anywhere.
+//
+// Who may ask: whoever holds the key made at this start, from a page this server gave out.
+//
+//   GET    /?key=K                        hands the key to the browser, then shows the page
+//   GET    /api/v1/info
+//   GET    /api/v1/state                  every model and job, with its progress
+//   POST   /api/v1/models?name=N          the file is the body. Starts loading: {"id"}
+//   DELETE /api/v1/models/ID              stops loading, and forgets the model and its jobs
+//   GET    /api/v1/models/ID/view         the report, the outline, and what the field leaves open
+//   GET    /api/v1/models/ID/patches?from=I   the faces that results number, from number I on
+//   POST   /api/v1/models/ID/probe        {"points": [[x, y, z], ...]}. Always the reference
+//   POST   /api/v1/models/ID/pick         {"origin", "direction", "keep": {"point", "normal"}}
+//   POST   /api/v1/models/ID/surface      {"tolerance"}. Starts a job: {"id"}
+//   POST   /api/v1/models/ID/slice        {"origin", "u", "v", "width", "height", "nx", "ny"}. Job
+//   POST   /api/v1/models/ID/deviation?name=N   an STL file is the body. Starts a job
+//   GET    /api/v1/jobs/ID/result         what a finished job found, as a pack (pack.h)
+//   DELETE /api/v1/jobs/ID                stops it and forgets it
+//
+// A request that cannot be done gets a 4xx answer with {"error": "why"}.
+#pragma once
+
+#include <cstddef>
+#include <memory>
+#include <string>
+
+namespace fg::service {
+
+struct Config {
+  std::string web;       // folder with the page. Empty: none
+  int port = 0;          // 0: any free one
+  unsigned threads = 1;  // for the engine's jobs
+  bool gpu = false;
+  std::size_t most_bytes = std::size_t{512} << 20;  // of one file
+};
+
+class Service {
+ public:
+  explicit Service(const Config& config);
+  ~Service();  // stops
+  Service(const Service&) = delete;
+  Service& operator=(const Service&) = delete;
+
+  bool start();  // false: the port is taken. Answers come from threads of its own
+  void wait();   // until somebody calls stop()
+  void stop();
+
+  int port() const;
+  const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
+  std::string url() const;         // for the browser, with the key
+
+ private:
+  struct Impl;
+  std::unique_ptr<Impl> impl_;
+};
+
+}  // namespace fg::service
