@@ -42,6 +42,9 @@ struct EngineConfig {
   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
   bool gpu = false;
+  // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
+  // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+  std::uint64_t gpu_memory = 0;
 };
 
 // What the graphics card did for a job.
@@ -51,8 +54,12 @@ struct GpuUse {
   std::string device;        // its name
   double preparing = 0.0;    // seconds to bring the solids there, when this job had to
   std::uint64_t points = 0;  // points it was asked about
-  std::uint64_t left = 0;    // those the reference answered, because the card could not
+  std::uint64_t left = 0;    // those the processor answered, because the card could not
   double asking = 0.0;       // seconds that took
+  // The parts of space the bricks were cut into, because the card could not hold them all at
+  // once: 1 when it could. They go to the card one after the other.
+  std::uint32_t groups = 0;
+  std::uint64_t memory = 0;  // bytes the bricks and their tables take there, all parts together
 };
 
 enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };

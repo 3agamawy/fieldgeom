@@ -3,12 +3,13 @@
 
 namespace fg::gpu {
 
-std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::string& why, int) {
+std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::string& why, int,
+                                                 std::size_t) {
   why = "built without the CUDA toolkit";
   return nullptr;
 }
 std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables&, double&,
-                                                std::string& why, int) {
+                                                std::string& why, int, std::size_t) {
   why = "built without the CUDA toolkit";
   return nullptr;
 }
@@ -22,6 +23,8 @@ std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<Brick
   return nullptr;
 }
 int devices() { return 0; }
+std::size_t free_memory(int) { return 0; }
+bool short_of_memory(const std::string&) { return false; }
 void* pinned(std::size_t) { return nullptr; }
 void unpin(void*) {}
 

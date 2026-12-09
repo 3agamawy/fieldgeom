@@ -144,6 +144,7 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
   w.key("why").text(use.why);
   w.key("points").count(use.points);
   w.key("left").count(use.left);
+  w.key("groups").count(use.groups);
   w.end_object();
 }
 

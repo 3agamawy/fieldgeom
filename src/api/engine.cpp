@@ -148,7 +148,7 @@ struct Chosen {
 
 Engine::Engine(const EngineConfig& config)
     : config_(config),
-      keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr),
+      keeper_(config.gpu ? std::make_shared<GpuKeeper>(config.gpu_memory) : nullptr),
       simulator_(std::make_shared<Simulator>(config.gpu)) {}
 
 // What every job has: its progress, its cancel flag, its failure and its thread.

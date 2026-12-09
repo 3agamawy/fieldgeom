@@ -29,8 +29,10 @@ class CardEvaluator : public eval::Evaluator {
 class GpuEvaluator final : public CardEvaluator {
  public:
   // Null, with `why`: there is no card, or the field is not made of closed solids in their places.
+  // `memory`: the bytes the card may take (EngineConfig::gpu_memory), 0 for what it has free.
   static std::shared_ptr<GpuEvaluator> create(std::shared_ptr<const compile::Program> program,
-                                              unsigned threads, std::string& why);
+                                              unsigned threads, std::string& why,
+                                              std::uint64_t memory = 0);
   ~GpuEvaluator() override;
 
   void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -41,6 +43,10 @@ class GpuEvaluator final : public CardEvaluator {
   GpuUse use() const override;
 
  private:
+  static std::shared_ptr<GpuEvaluator> in_parts(std::shared_ptr<const compile::Program> program,
+                                                const brep::BrickOptions& options,
+                                                std::size_t limit, std::string& why);
+  void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
   GpuEvaluator();
   struct Impl;
   std::unique_ptr<Impl> impl_;
@@ -56,14 +62,15 @@ enum class Way {
 // The faces of a design on the card, made the first time somebody needs them.
 class DesignBricks {
  public:
-  DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads)
-      : scene_(std::move(scene)), threads_(threads) {}
+  DesignBricks(std::shared_ptr<const Scene> scene, unsigned threads, std::uint64_t memory = 0)
+      : scene_(std::move(scene)), threads_(threads), memory_(memory) {}
   std::shared_ptr<GpuEvaluator> get(std::string& why);
   std::shared_ptr<GpuEvaluator> made() const;  // null: not yet
 
  private:
   std::shared_ptr<const Scene> scene_;
   unsigned threads_;
+  std::uint64_t memory_;
   mutable std::mutex mutex_;
   bool tried_ = false;
   std::shared_ptr<GpuEvaluator> made_;
@@ -81,10 +88,12 @@ struct FormulaCard {
 // The evaluators of the scene that was asked about last, so that the next job on it need not
 // prepare it again.
 struct GpuKeeper {
+  explicit GpuKeeper(std::uint64_t memory = 0) : memory_(memory) {}
   std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
                                      unsigned threads, std::string& why);
 
  private:
+  std::uint64_t memory_;  // EngineConfig::gpu_memory
   struct Kept {
     bool tried = false;
     std::shared_ptr<CardEvaluator> evaluator;

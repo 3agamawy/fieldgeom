@@ -420,6 +420,59 @@ TEST(Engine, AJobWithoutTheGraphicsCardSaysWhy) {
   EXPECT_NE(exact->gpu().why.find("exact"), std::string::npos) << exact->gpu().why;
 }
 
+// A card with too little memory for the bricks of a part takes them a part of the space at a time.
+// The answers stay the same, bit for bit, and the card still gives most of them
+// (plans/VIEWER_FIXES.md, item 4).
+TEST(Engine, ACardWithLittleMemoryAnswersInGroupsWithTheSameBits) {
+  const auto plain = fg::api::Engine::create();
+  const auto load = plain->load_file(data("bracket.stp"));
+  ASSERT_EQ(load->wait(), JobState::Succeeded);
+  const auto scene = load->scene();
+  const fg::Box3 box = scene->program->bounds;
+  std::mt19937_64 rng(0x5eed'9a0b);
+  const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+  std::vector<fg::Vec3> points(20000);
+  for (fg::Vec3& p : points) {
+    const fg::Vec3 size = box.hi - box.lo;
+    p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+  }
+  fg::eval::EvalOptions quick;
+  quick.within_mm = 1e-3;
+  fg::api::EngineConfig with;
+  with.threads = 4;
+  with.gpu = true;
+  const auto all = fg::api::Engine::create(with)->evaluate(scene, points, quick);
+  ASSERT_EQ(all->wait(), JobState::Succeeded);
+  if (!all->gpu().used) GTEST_SKIP() << all->gpu().why;
+  EXPECT_EQ(all->gpu().groups, 1U);
+  const std::uint64_t need = all->gpu().memory;
+  ASSERT_GT(need, 0U);
+  with.gpu_memory = need / 4;
+  const auto some = fg::api::Engine::create(with)->evaluate(scene, points, quick);
+  ASSERT_EQ(some->wait(), JobState::Succeeded);
+  ASSERT_TRUE(some->gpu().used) << some->gpu().why;
+  EXPECT_GE(some->gpu().groups, 4U);
+  EXPECT_EQ(some->gpu().points, points.size());
+  EXPECT_GE(10 * (some->gpu().points - some->gpu().left), 9 * some->gpu().points);
+  std::size_t different = 0;
+  for (std::size_t i = 0; i < points.size(); ++i) {
+    const fg::eval::Sample& a = all->samples()[i];
+    const fg::eval::Sample& b = some->samples()[i];
+    const bool same = std::memcmp(&a.value, &b.value, sizeof a.value) == 0 &&
+                      std::memcmp(&a.error_bound, &b.error_bound, sizeof a.error_bound) == 0 &&
+                      std::memcmp(&a.gradient, &b.gradient, sizeof a.gradient) == 0 &&
+                      a.patch == b.patch && a.status == b.status;
+    different += same ? 0 : 1;
+  }
+  EXPECT_EQ(different, 0U);
+  std::cout << "[ measured ] the bricks take " << need << " bytes on the card; with " << need / 4
+            << " allowed they went in " << some->gpu().groups << " groups, the card answered "
+            << some->gpu().points - some->gpu().left << " of " << some->gpu().points
+            << " points (all of them " << all->gpu().points - all->gpu().left
+            << " with no limit), and " << different << " answers differ. " << some->gpu().why
+            << "\n";
+}
+
 // With a graphics card the answers are the reference's within the bound that was allowed, and name
 // the same faces. Without `within_mm` they are the reference's, bit for bit.
 TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {

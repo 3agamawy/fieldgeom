@@ -69,6 +69,21 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
 std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
                                            const BrickOptions& options = {});
 
+// The bricks cut into the 8^level parts of the cube, for a graphics card that cannot hold them all
+// at once (plans/VIEWER_FIXES.md, item 4). `level` is from 1 to the level of the grid. A point of a
+// part reaches the same brick, with the same list, as in the whole, and so gets the same bits.
+// Where the whole would walk from it into another part to learn its side, the part has a brick
+// without a list there, and the point is left with kAskReference: the whole answers it. Each part
+// shares the tables of the whole. Empty when `whole` is not laid out as build_bricks() lays it out.
+std::vector<Bricks> split_bricks(const Bricks& whole, int level);
+// One of those parts, numbered as part_of() numbers them.
+Bricks part_bricks(const Bricks& whole, int level, std::size_t part);
+// Which of those parts a point is in. -1: outside the cube.
+std::int64_t part_of(const Bricks& whole, int level, const Vec3& p);
+// The bytes of each part, as Bricks::bytes() counts them but without the tables, at most. Empty as
+// for split_bricks().
+std::vector<std::size_t> part_bytes(const Bricks& whole, int level);
+
 // Every point through the bricks, in float32 on the processor. Points the bricks cannot answer
 // are left with the state kAskReference.
 void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,

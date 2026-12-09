@@ -32,23 +32,109 @@ constexpr std::size_t kMostCells = 500'000;
 struct GpuEvaluator::Impl {
   std::shared_ptr<const compile::Program> program;
   std::unique_ptr<eval::Evaluator> reference;
-  std::unique_ptr<gpu::BrickEngine> card;
+  mutable std::unique_ptr<gpu::BrickEngine> card;
   std::vector<std::uint32_t> leaf;  // of each place
   double slack = 0.0;               // what the gaps of the files add to every bound
   mutable std::mutex mutex;
   mutable GpuUse use;
+  // When the card cannot hold the bricks of the one solid at once (plans/VIEWER_FIXES.md, item 4):
+  // the whole of them here, and the parts of space that go to the card one after the other.
+  std::shared_ptr<const brep::Bricks> whole;
+  int level = 0;
+  std::size_t parts = 0;
+  mutable std::size_t shown = 0;  // the part on the card. `parts`: none
+  std::size_t limit = gpu::kNoLimit;
+  unsigned threads = 1;
 };
+
+namespace {
+
+// What the card may take: what was given, or what it has free less a margin for everything else.
+std::size_t room_on_card(std::uint64_t given) {
+  if (given != 0) {
+    return static_cast<std::size_t>(given);
+  }
+  const std::size_t free = gpu::free_memory(0);
+  constexpr std::size_t kMargin = std::size_t{256} << 20;
+  return free > 2 * kMargin ? free - std::max(kMargin, free / 10) : free / 2;
+}
+
+// The bytes the tables of the bricks take on the card, at most.
+std::size_t table_bytes(const brep::brick::Tables& t) {
+  return sizeof(brep::brick::FaceT<double>) * t.faces.size() +
+         sizeof(brep::brick::CurveT<double>) * t.curves.size() +
+         sizeof(brep::brick::UseT<double>) * t.uses.size() + 4 * t.face_at.size() +
+         sizeof(brep::brick::Piece) * t.pieces.size() +
+         sizeof(brep::brick::PieceNode) * t.piece_tree.size() +
+         sizeof(brep::brick::TrimSide) * t.trim_sides.size() +
+         sizeof(brep::brick::TrimNode) * t.trim_nodes.size() + sizeof(brep::brick::Fine) +
+         (std::size_t{64} << 10);
+}
+
+}  // namespace
 
 GpuEvaluator::GpuEvaluator() : impl_(std::make_unique<Impl>()) {}
 GpuEvaluator::~GpuEvaluator() = default;
 
+// The bricks of one solid where it was read, built here and taken to the card a part of space at a
+// time. A part answers its points with the bits the whole would give, and the whole answers here
+// what a part leaves (brep::split_bricks()), so nothing depends on the parts.
+std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
+    std::shared_ptr<const compile::Program> program, const brep::BrickOptions& options,
+    std::size_t limit, std::string& why) {
+  const auto whole = brep::build_bricks(program->face_sets[0], options);
+  if (whole == nullptr || whole->tables == nullptr) {
+    why = "a solid is not closed, or has a face without a box";
+    return nullptr;
+  }
+  // The smallest number of parts whose largest fits beside the tables, with room for the points.
+  // Twice over: the card's memory is taken in pieces of whole powers of two.
+  const std::size_t tables = table_bytes(*whole->tables);
+  const std::size_t points = std::max<std::size_t>(std::size_t{1} << 20, limit / 8);
+  int level = 0;
+  std::size_t largest = 0;
+  std::size_t all = 0;
+  for (int l = 1; l <= std::min(4, whole->shape.grid_level) && level == 0; ++l) {
+    const std::vector<std::size_t> bytes = brep::part_bytes(*whole, l);
+    if (bytes.empty()) {
+      why = "the bricks could not be cut into parts of space";
+      return nullptr;
+    }
+    largest = *std::max_element(bytes.begin(), bytes.end());
+    if (2 * (tables + largest) + points <= limit) {
+      level = l;
+      for (const std::size_t b : bytes) all += b;
+    }
+  }
+  if (level == 0) {
+    why = "not even a part of the bricks fits in the memory of the graphics card";
+    return nullptr;
+  }
+  std::shared_ptr<GpuEvaluator> out(new GpuEvaluator());
+  Impl& o = *out->impl_;
+  o.card = gpu::BrickEngine::create(brep::part_bricks(*whole, level, 0), why, 0, limit);
+  if (o.card == nullptr) {
+    return nullptr;
+  }
+  o.whole = whole;
+  o.level = level;
+  o.parts = std::size_t{1} << (3 * level);
+  o.shown = 0;
+  o.limit = limit;
+  o.use.groups = static_cast<std::uint32_t>(o.parts);
+  o.use.memory = tables + all;
+  return out;
+}
+
 std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile::Program> program,
-                                                   unsigned threads, std::string& why) {
+                                                   unsigned threads, std::string& why,
+                                                   std::uint64_t memory) {
   if (gpu::devices() == 0) {
     why = "there is no graphics card to use";
     return nullptr;
   }
   const Clock::time_point start = Clock::now();
+  const std::size_t limit = room_on_card(memory);
   std::vector<gpu::Place> places;
   for (const compile::Instr& i : program->tape) {
     if (i.op != compile::Op::Leaf && i.op != compile::Op::Min) {
@@ -78,22 +164,43 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
   options.threads = threads;
   options.cells =
       static_cast<std::uint32_t>(kMostCells / std::max<std::size_t>(1, program->face_sets.size()));
+  // One solid where it was read can go to the card a part of space at a time.
+  const bool one = program->face_sets.size() == 1 && places.size() == 1 && places[0].at == Frame3{};
   std::vector<std::shared_ptr<gpu::BrickEngine>> solids;
+  std::uint64_t held = 0;
   for (const std::shared_ptr<const brep::FaceSet>& set : program->face_sets) {
     const std::shared_ptr<const brep::brick::Tables> tables = brep::brick_tables(*set, options);
     if (tables == nullptr) {
       why = "a solid is not closed, or has a face without a box";
       return nullptr;
     }
-    double seconds = 0.0;
-    solids.push_back(gpu::BrickEngine::build(*tables, seconds, why));
-    if (solids.back() == nullptr) return nullptr;
     // The allowance the bricks were proven with, which is also the reference's: about twice the
     // largest gap of the file. One gap alone would state too little.
     out->impl_->slack = std::max(out->impl_->slack, tables->plan.slack);
+    double seconds = 0.0;
+    solids.push_back(gpu::BrickEngine::build(*tables, seconds, why, 0, limit));
+    if (solids.back() == nullptr && one && gpu::short_of_memory(why)) {
+      const std::string first = why;
+      const double slack = out->impl_->slack;
+      out = in_parts(program, options, limit, why);
+      if (out == nullptr) {
+        why = first + "; " + why;
+        return nullptr;
+      }
+      out->impl_->slack = slack;
+      out->impl_->leaf.push_back(0);
+      break;
+    }
+    if (solids.back() == nullptr) return nullptr;
+    held += solids.back()->bytes();
   }
-  out->impl_->card = gpu::BrickEngine::join(std::move(solids), places, why);
-  if (out->impl_->card == nullptr) return nullptr;
+  if (out->impl_->whole == nullptr) {
+    out->impl_->card = gpu::BrickEngine::join(std::move(solids), places, why);
+    if (out->impl_->card == nullptr) return nullptr;
+    out->impl_->use.groups = 1;
+    out->impl_->use.memory = held;
+  }
+  out->impl_->threads = std::max(1U, threads);
   out->impl_->reference = eval::make_reference_evaluator(program, threads);
   out->impl_->program = std::move(program);
   out->impl_->use.used = true;
@@ -108,34 +215,58 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   const std::size_t n = std::min(points.size(), out.size());
   if (n == 0) return;
   std::vector<brep::brick::Answer> answers(n);
-  gpu::BrickTimes times;
   std::string why;
-  if (!(options.within_mm > 0.0) || !impl_->card->evaluate(points.first(n), answers, times, why)) {
+  if (!(options.within_mm > 0.0)) {
+    // the reference answers them all
+  } else if (impl_->whole != nullptr) {
+    by_parts(points.first(n), answers);
+  } else if (gpu::BrickTimes times; !impl_->card->evaluate(points.first(n), answers, times, why)) {
     std::fill(answers.begin(), answers.end(), brep::brick::Answer{});
     if (!why.empty()) impl_->use.why = why;  // the reference answers them all
   }
-  std::vector<std::size_t> left;
-  for (std::size_t i = 0; i < n; ++i) {
-    const brep::brick::Answer& a = answers[i];
-    // What the caller allows is on top of the gaps of the file, which the reference's own bound
-    // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
-    const double bound = static_cast<double>(a.bound) + impl_->slack;
-    if (a.state != brep::brick::kCertified || static_cast<double>(a.bound) > options.within_mm) {
-      left.push_back(i);
-      continue;
-    }
+  // What the caller allows is on top of the gaps of the file, which the reference's own bound
+  // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
+  const auto good = [&](const brep::brick::Answer& a) {
+    return a.state == brep::brick::kCertified && static_cast<double>(a.bound) <= options.within_mm;
+  };
+  const auto take = [&](std::size_t i, const brep::brick::Answer& a) {
     const compile::FaceFrom face =
         compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     eval::Sample& s = out[i];
     s.value = a.value;
-    s.error_bound = bound;
+    s.error_bound = static_cast<double>(a.bound) + impl_->slack;
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
     s.patch = {face.source.v, face.face, face.instance};
     s.status = eval::Status::Certified;
+  };
+  std::vector<std::size_t> left;
+  for (std::size_t i = 0; i < n; ++i) {
+    if (good(answers[i])) {
+      take(i, answers[i]);
+    } else {
+      left.push_back(i);
+    }
   }
   impl_->use.points += n;
   impl_->use.left += left.size();
   if (left.empty()) return;
+  if (impl_->whole != nullptr && options.within_mm > 0.0) {
+    // What a part left, the whole bricks answer here with the bits the card would have given.
+    std::vector<Vec3> ask(left.size());
+    std::vector<brep::brick::Answer> said(left.size());
+    for (std::size_t k = 0; k < left.size(); ++k) ask[k] = points[left[k]];
+    brep::evaluate(*impl_->whole, ask, said, impl_->threads);
+    std::size_t still = 0;
+    for (std::size_t k = 0; k < left.size(); ++k) {
+      if (good(said[k])) {
+        take(left[k], said[k]);
+      } else {
+        left[still++] = left[k];
+      }
+    }
+    left.resize(still);
+    if (left.empty()) return;
+  }
   const Clock::time_point start = Clock::now();
   std::vector<Vec3> ask(left.size());
   std::vector<eval::Sample> said(left.size());
@@ -143,6 +274,49 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   impl_->reference->eval(ask, options, said);
   for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
   impl_->use.asking += std::chrono::duration<double>(Clock::now() - start).count();
+}
+
+// The points of each part through the card, the part on the card first. A part that does not go
+// there, or fails there, leaves its points as they are: the whole answers them.
+void GpuEvaluator::by_parts(std::span<const Vec3> points,
+                            std::span<brep::brick::Answer> out) const {
+  Impl& o = *impl_;
+  std::vector<std::vector<std::size_t>> of(o.parts);
+  for (std::size_t i = 0; i < points.size(); ++i) {
+    const std::int64_t k = brep::part_of(*o.whole, o.level, points[i]);
+    if (k >= 0) of[static_cast<std::size_t>(k)].push_back(i);
+  }
+  std::vector<Vec3> ask;
+  std::vector<brep::brick::Answer> said;
+  for (std::size_t step = 0; step < o.parts; ++step) {
+    const std::size_t k = (o.shown < o.parts ? o.shown + step : step) % o.parts;
+    if (of[k].empty()) continue;
+    std::string why;
+    const brep::Bricks part =
+        k != o.shown ? brep::part_bricks(*o.whole, o.level, k) : brep::Bricks{};
+    if (k != o.shown && o.card != nullptr && !o.card->swap(part, why)) {
+      o.card = nullptr;  // what failed on it stays failed
+    }
+    if (o.card == nullptr) {
+      o.card = gpu::BrickEngine::create(part, why, 0, o.limit);
+    }
+    o.shown = o.card != nullptr ? k : o.parts;
+    if (o.card == nullptr) {
+      o.use.why = why;
+      continue;
+    }
+    ask.resize(of[k].size());
+    said.assign(of[k].size(), brep::brick::Answer{});
+    for (std::size_t j = 0; j < of[k].size(); ++j) ask[j] = points[of[k][j]];
+    gpu::BrickTimes times;
+    if (!o.card->evaluate(ask, said, times, why)) {
+      o.use.why = why;
+      o.card = nullptr;
+      o.shown = o.parts;
+      continue;
+    }
+    for (std::size_t j = 0; j < of[k].size(); ++j) out[of[k][j]] = said[j];
+  }
 }
 
 void GpuEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out) const {
@@ -161,7 +335,7 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
   if (!tried_) {
     tried_ = true;
     try {
-      made_ = GpuEvaluator::create(scene_->field(), threads_, why_);
+      made_ = GpuEvaluator::create(scene_->field(), threads_, why_, memory_);
     } catch (const std::bad_alloc&) {
       why_ = "there is not enough memory for it";  // the reference needs far less
     }
@@ -179,7 +353,7 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
   const std::lock_guard<std::mutex> lock(mutex_);
   if (program_ != scene->program) {
     kept_ = {};  // the room on the card first
-    bricks_ = std::make_shared<DesignBricks>(scene, threads);
+    bricks_ = std::make_shared<DesignBricks>(scene, threads, memory_);
     program_ = scene->program;
   }
   const bool design = scene->faces != nullptr;

@@ -30,6 +30,13 @@ using TakePoses = std::function<bool(std::size_t& first, std::size_t& count)>;
 
 // How many graphics cards there are.
 int devices();
+// The bytes free on a card now. 0 when that cannot be told.
+std::size_t free_memory(int device = 0);
+// No limit on the bytes an engine may take on its card.
+inline constexpr std::size_t kNoLimit = ~std::size_t{0};
+// Did an engine fail because its card, or the bytes it was allowed, had no more room? Then a
+// smaller piece of work may still go.
+bool short_of_memory(const std::string& why);
 
 // Solid number `solid` of a list, in a place: `at` is its own frame in the world, `box` its box in
 // that frame. The same solid may stand in many places.
@@ -41,12 +48,14 @@ struct Place {
 
 class BrickEngine {
  public:
-  // Takes over bricks that the processor has built. `device` is below devices().
+  // Takes over bricks that the processor has built. `device` is below devices(). `limit`: the
+  // bytes the engine may take on the card, for everything it keeps there, or kNoLimit.
   static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why,
-                                             int device = 0);
+                                             int device = 0, std::size_t limit = kNoLimit);
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
-                                            std::string& why, int device = 0);
+                                            std::string& why, int device = 0,
+                                            std::size_t limit = kNoLimit);
   // Several solids on one card, answered as one (brep/brick_scene.h). Answer::solid and
   // Score::solid are then numbers of places.
   static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
@@ -55,6 +64,11 @@ class BrickEngine {
   static std::unique_ptr<BrickEngine> empty(std::string& why, int device = 0);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
+  // The bytes it takes on the card now.
+  virtual std::size_t bytes() const = 0;
+  // In place of its bricks, another part of the same bricks (brep::split_bricks()). The tables
+  // stay. Only for an engine of one solid where it was read, made by create().
+  virtual bool swap(const brep::Bricks& part, std::string& why) = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
