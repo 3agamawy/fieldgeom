@@ -52,6 +52,7 @@ add_library(
   src/query/query.cpp
   src/feature/check.cpp
   src/mesh/elements.cpp
+  src/mesh/faces.cpp
   src/mesh/surface.cpp
   src/boundary/curves.cpp
   src/boundary/table.cpp

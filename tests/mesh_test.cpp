@@ -242,6 +242,39 @@ TEST(Mesh, NormalsPointOutOfTheMaterial) {
   EXPECT_EQ(wrong, 0u);
 }
 
+// Where one face runs smoothly into the next there is no edge for the triangles to follow. They are
+// cut there, so that a face has its own colour up to its end and not beyond.
+TEST(Mesh, ATriangleCarriesTheFaceItLiesOn) {
+  for (const std::string& path :
+       {shape("milled_part.shape.json"), std::string(FG_TEST_DATA_DIR) + "/step/bracket.stp"}) {
+    const Drawn d = draw(path);
+    const Surface& s = d.surface;
+    ASSERT_FALSE(s.triangles.empty());
+    std::mt19937_64 rng(7);
+    std::uniform_real_distribution<double> u(0.05, 1.0);
+    double all = 0.0;
+    double wrong = 0.0;
+    const auto field = d.scene->field();
+    for (std::size_t i = 0; i < s.triangles.size(); i += 21) {
+      const std::uint32_t* c = &s.triangles[i];
+      const Vec3& a = s.points[c[0]];
+      const Vec3 n = cross(s.points[c[1]] - a, s.points[c[2]] - a);
+      const double w[3] = {u(rng), u(rng), u(rng)};
+      const Vec3 at =
+          (w[0] * a + w[1] * s.points[c[1]] + w[2] * s.points[c[2]]) / (w[0] + w[1] + w[2]);
+      const fg::eval::Sample there = fg::query::probe(*field, at);
+      all += 0.5 * norm(n);
+      if (there.patch != s.patches[s.patch[c[0]]]) wrong += 0.5 * norm(n);
+      ASSERT_EQ(s.patch[c[0]], s.patch[c[1]]);
+      ASSERT_EQ(s.patch[c[0]], s.patch[c[2]]);
+    }
+    std::cout << "[ measured ] " << path.substr(path.find_last_of('/') + 1) << ": "
+              << s.triangles.size() / 3 << " triangles, " << 100.0 * wrong / all
+              << "% of the area with a neighbour's face\n";
+    EXPECT_LT(wrong / all, 0.0005);
+  }
+}
+
 TEST(Mesh, TheSameWhateverTheNumberOfThreads) {
   const Surface a = draw(shape("demo_block.shape.json"), 1).surface;
   const Surface b = draw(shape("demo_block.shape.json"), 7).surface;

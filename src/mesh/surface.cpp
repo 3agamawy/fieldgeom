@@ -14,6 +14,7 @@
 #include <utility>
 
 #include "elements.h"
+#include "faces.h"
 
 namespace fg::mesh {
 namespace {
@@ -256,6 +257,7 @@ class Builder {
     root.near_count = static_cast<std::uint32_t>(elements_.size());
     for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
     cells_.push_back(root);
+    job_.report("looking for the surface", 0.0);
     grow({0});
     constexpr int kRounds = 10;
     for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
@@ -824,7 +826,9 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
     none.note = "the shape has no end: there is no box to draw it in";
     return none;
   }
-  return Builder(program, evaluator, options, job).run();
+  Surface out = Builder(program, evaluator, options, job).run();
+  cut_at_faces(out, evaluator, job);
+  return out;
 }
 
 }  // namespace fg::mesh
