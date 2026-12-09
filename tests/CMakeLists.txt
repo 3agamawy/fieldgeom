@@ -34,6 +34,7 @@ add_executable(
   reader_fuzz_test.cpp
   real_files_test.cpp
   spline_test.cpp
+  stl_test.cpp
   api_test.cpp
   determinism_test.cpp
   ray_test.cpp

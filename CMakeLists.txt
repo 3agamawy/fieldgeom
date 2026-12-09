@@ -56,6 +56,7 @@ add_library(
   src/boundary/curves.cpp
   src/boundary/table.cpp
   src/io/source.cpp
+  src/io/stl.cpp
   src/io/importer.cpp
   src/io/report.cpp
   src/step/part21.cpp
