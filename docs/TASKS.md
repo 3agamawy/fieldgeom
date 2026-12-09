@@ -112,7 +112,6 @@ Proposed in the review, not agreed:
 - [ ] An engine without a GPU answers from the bricks on the processor (B16). No date
 - [ ] Speed: what the measurements point to (`reports/STEP5.md`, "Where the time goes")
 - [ ] A time limit for the second look on the GPU
-- [ ] Freeform faces computed on the GPU itself. Today the processor answers near them
 
 Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 
@@ -140,7 +139,7 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
 - [x] CUDA (B1): approved and unpacked on 2026-12-06
-- [!] Node.js install, needed before P4 (B2)
+- [x] Node.js (B2): approved and unpacked to `D:\node-v26.14.0` on 2026-12-08
 
 None of these blocks P1 or P2.
 
@@ -195,7 +194,10 @@ None of these blocks P1 or P2.
   - [ ] Python bindings (criterion 19): deferred until you say go
 - [x] P3. GPU evaluation: bricks, whole scenes, designs by their formula, simulations
   (`reports/STEP5.md`, `reports/SIMULATE.md`). Open: several GPUs, and memory for the largest parts
-- [!] P4. Upload and viewer. Needs the Node.js install approved first
+- [~] P4. The web viewer (`specs/P4.md`), started 2026-12-08
+- [ ] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
+  that measures the gain, then the search itself, then solids that run through themselves. Guess: $20
+  to $45 together
 - [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
 - [ ] P6. Hardening on real files
 - [ ] GATE 1. Stop for your review of Phase 1
