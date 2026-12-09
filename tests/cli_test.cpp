@@ -759,7 +759,11 @@ TEST(Cli, ViewDrawsTheSurfaceOfAShapeFile) {
   EXPECT_EQ(r.out.find("triangles"), std::string::npos) << r.out;
   r = run(
       {"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface", "--no-gpu"});
-  EXPECT_NE(r.out.find(" triangles on the processor, "), std::string::npos) << r.out;
+  // Asked not to use the graphics card, the line says so (viewer fixes, item 3).
+  EXPECT_NE(r.out.find(" triangles on the processor (GPU: the engine was started without the "
+                       "graphics card), "),
+            std::string::npos)
+      << r.out;
   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface"});
   EXPECT_NE(r.out.find(" triangles on the "), std::string::npos) << r.out;
   EXPECT_NE(r.out.find("triangles"), std::string::npos) << r.out;
