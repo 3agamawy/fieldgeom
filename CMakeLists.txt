@@ -36,6 +36,7 @@ add_library(
   src/brep/kernel.cpp
   src/brep/patch.cpp
   src/brep/patch_ray.cpp
+  src/brep/patch_pieces.cpp
   src/brep/patch_trim.cpp
   src/brep/bezier.cpp
   src/brep/trim.cpp

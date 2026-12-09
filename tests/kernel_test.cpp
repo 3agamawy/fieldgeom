@@ -222,6 +222,26 @@ TEST(Kernel, NearestPointAtSpecialPositions) {
   }
 }
 
+TEST(Kernel, TheBoxOfAStretchHoldsItAndIsNoBoxOfTheWholeCurve) {
+  std::mt19937_64 rng(12);
+  for (const CurveKind kind : {CurveKind::Line, CurveKind::Circle, CurveKind::Ellipse}) {
+    for (int i = 0; i < 500; ++i) {
+      const Case c = random_case(rng, kind);
+      const fg::Box3 box = fg::brep::stretch_box(c.st);
+      for (int j = 0; j <= 200; ++j) {
+        const Vec3 p = at(c.st, c.t0 + c.span * j / 200);
+        const double out = std::max({box.lo.x - p.x, p.x - box.hi.x, box.lo.y - p.y, p.y - box.hi.y,
+                                     box.lo.z - p.z, p.z - box.hi.z});
+        ASSERT_LE(out, 1e-12) << to_string(kind) << " case " << i;
+      }
+    }
+  }
+  // A wall with a little draft cuts a round post: 40 mm of an ellipse 3.5 m long.
+  const Stretch st = make_stretch(CurveKind::Ellipse, Frame3{}, 1756.0, 34.0, 2.43, 0.03);
+  const fg::Box3 box = fg::brep::stretch_box(st);
+  EXPECT_LT(norm(box.hi - box.lo), 1.1 * norm(at(st, 2.46) - at(st, 2.43)));
+}
+
 TEST(Kernel, ADirectionIsOnAStretchOrNot) {
   std::mt19937_64 rng(11);
   int yes = 0;

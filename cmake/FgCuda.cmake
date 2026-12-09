@@ -31,7 +31,8 @@ function(fg_add_gpu target)
       -prec-sqrt=true --extended-lambda -Xcompiler "${runtime},/EHsc,/O2,/fp:precise,/utf-8,/DNOMINMAX" -I
       "${PROJECT_SOURCE_DIR}/include" -o "${object}" "${PROJECT_SOURCE_DIR}/src/gpu/brick_engine.cu"
     DEPENDS src/gpu/brick_engine.cu include/fieldgeom/gpu/brick_engine.h
-            include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_parts.h
+            include/fieldgeom/brep/brick_kernel.h include/fieldgeom/brep/brick_math.h
+            include/fieldgeom/brep/brick_parts.h include/fieldgeom/brep/brick_patch.h
             include/fieldgeom/brep/brick_score.h include/fieldgeom/brep/brick_tree.h
             include/fieldgeom/brep/bricks.h include/fieldgeom/prim/formula.h
             include/fieldgeom/prim/formula_edges.h

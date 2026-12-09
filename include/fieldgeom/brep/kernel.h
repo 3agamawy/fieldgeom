@@ -56,8 +56,11 @@ IVec3 point_at(const Stretch& st, const Interval& c, const Interval& s);
 // The two ends of the stretch. Of a full circle or ellipse: the point in the direction d0, twice.
 IVec3 start_of(const Stretch& st);
 IVec3 end_of(const Stretch& st);
-// A box that contains the whole stretch.
+// A box that contains the whole curve of a stretch.
 Box3 box_of(const Stretch& st);
+// A box that contains the stretch. Less than half a turn of a large circle or ellipse gets a much
+// smaller one than the whole curve.
+Box3 stretch_box(const Stretch& st);
 
 // Where on a stretch its nearest point may lie.
 inline constexpr std::uint8_t kInside = 1;  // strictly between the ends

@@ -102,7 +102,7 @@ struct UseT {
   P<R> n;               // Line, Point: the stored normal. Circle: NR NZ
   std::uint32_t curve;  // in PartsT::curves
   std::uint32_t name;   // the face a cell's entry names
-  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends
+  std::uint32_t by;     // a point: the curves that end there, in PartsT::ends. Patch: its tree
   std::uint32_t by_count;
 };
 template <class R>
@@ -648,6 +648,9 @@ struct Writer {
       out.put(k.o - from);
       out.put(n);
     } else {
+      if (k.kind == kPatch) {
+        out.put_word(u.by);
+      }
       out.put(k.lo - from);
       out.put(k.hi - from);
     }

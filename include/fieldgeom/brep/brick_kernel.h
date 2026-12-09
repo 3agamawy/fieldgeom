@@ -25,6 +25,7 @@
 //   Circle      face | a z R c height NR NZ | n0 V0 n1 V1 (only with a flag kArc...)
 //   Point       face | V N
 //   Redo, Dark  face | lo hi
+//   Patch       face tree | lo hi
 // An edge on any other curve is a chain of short Line and Circle entries that stay within a proven
 // distance of it (short_arc() in bezier.h). Where two of them meet, each also answers for points
 // past its end (kPastStart, kPastEnd), so that the chain has no gaps. In the list of a brick such
@@ -40,11 +41,7 @@
 #include <cstdint>
 #include <cstring>
 
-#ifdef __CUDACC__
-#define FG_HD __host__ __device__ inline
-#else
-#define FG_HD inline
-#endif
+#include "fieldgeom/brep/brick_patch.h"
 
 namespace fg::brep::brick {
 
@@ -58,7 +55,8 @@ enum Kind : std::uint32_t {
   kCircle,
   kPoint,
   kRedo,  // a box with something in it that float32 cannot answer: near it the point is redone
-  kDark   // a box around a face that nobody can evaluate: near it nothing is known
+  kDark,  // a box around a face that nobody can evaluate: near it nothing is known
+  kPatch  // a part of a freeform face (brick_patch.h)
 };
 enum Flag : std::uint32_t {
   kDirect = 1,    // the axis is close: subtract the radius directly
@@ -127,31 +125,8 @@ struct View {
   float allow;       // how much a decision beside a boundary may add to an error, in mm
   float slack;       // how far off the file's own gaps may make a distance, in mm
   const Fine* fine;  // for a second look in float64. Null: there is none
+  Patches patches;   // the pieces of the freeform faces
 };
-
-constexpr float kFar = 1e30F;
-
-struct V3 {
-  float x, y, z;
-};
-FG_HD V3 operator+(V3 a, V3 b) { return {a.x + b.x, a.y + b.y, a.z + b.z}; }
-FG_HD V3 operator-(V3 a, V3 b) { return {a.x - b.x, a.y - b.y, a.z - b.z}; }
-FG_HD V3 operator*(float s, V3 a) { return {s * a.x, s * a.y, s * a.z}; }
-FG_HD float dot(V3 a, V3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
-FG_HD V3 cross(V3 a, V3 b) {
-  return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
-}
-FG_HD float root(float x) { return sqrtf(x); }
-FG_HD float norm(V3 a) { return root(dot(a, a)); }
-FG_HD float size(float x) { return x < 0.0F ? -x : x; }
-FG_HD float smaller(float a, float b) { return a < b ? a : b; }
-FG_HD float larger(float a, float b) { return a < b ? b : a; }
-FG_HD V3 v3(const float* v) { return {v[0], v[1], v[2]}; }
-FG_HD std::uint32_t word(const float* v) {
-  std::uint32_t w;
-  std::memcpy(&w, v, 4);
-  return w;
-}
 
 // Where a point is in the frame of an axis: r points from the axis to it, rho is the length of r
 // and m is rho minus the radius. `a` is r at the centre of the brick.
@@ -400,8 +375,9 @@ struct NoVote {
 };
 
 template <class Ask = NoVote>
-FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, float slack,
-                      const Ask& ask = {}) {
+FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask = {}) {
+  const float allow = view.allow;
+  const float slack = view.slack;
   Answer o;
   if (cell.side == kAllRedo) {
     o.face = kNoList;
@@ -418,9 +394,10 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
   V3 off_open{0.0F, 0.0F, 0.0F};
   std::uint32_t nearest = 0;
   float extra = 0.0F;
+  int tries = kMostTries;
   V3 g{0.0F, 0.0F, 1.0F};
   V3 normal{0.0F, 0.0F, 1.0F};
-  const float* v = words + cell.first;
+  const float* v = view.words + cell.first;
   for (std::uint32_t i = 0; i < cell.count; ++i) {
     const std::uint32_t head = word(v);
     const std::uint32_t kind = head & 15U;
@@ -460,6 +437,51 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
       sure = error;
       y = f.off * f.n;
       up = f.sense * f.n;
+    } else if (kind == kPatch) {
+      const std::uint32_t tree = word(v + 2);
+      const V3 off{past(p.x, v[3], v[6]), past(p.y, v[4], v[7]), past(p.z, v[5], v[8])};
+      v += 9;
+      const auto limit = [&] { return best + 8.0F * error + allow; };
+      if (norm(off) > limit()) {
+        continue;
+      }
+      const auto see = [&](const PatchFootF& f) {
+        if (f.told == kNotHere) {
+          return;
+        }
+        if (f.told == kEdgeOpen || f.told == kOpenPiece) {
+          float& least = f.told == kEdgeOpen ? unsure : boxed;
+          least = smaller(least, f.low);
+          if (f.low < open) {
+            open = f.low;
+            off_open = f.y;
+          }
+          return;
+        }
+        extra = f.told == kAtEdge ? allow : extra;
+        const float along_n = dot(f.y, f.n);
+        const float sure_n = error + 0.001F * f.far;
+        if (!(along_n < -sure_n)) {
+          plus = smaller(plus, f.far);
+        }
+        if (!(along_n > sure_n)) {
+          minus = smaller(minus, f.far);
+        }
+        if (f.far < best) {
+          best = f.far;
+          nearest = face;
+          g = f.y;
+          normal = f.n;
+        }
+      };
+      if (!each_piece(view.patches, tree, cell.x, cell.y, cell.z, p, allow, tries, limit, see)) {
+        boxed = smaller(boxed, norm(off));
+        if (norm(off) < open) {
+          open = norm(off);
+          off_open = off;
+        }
+      }
+      continue;
     } else {
       const Near n = nearby(head, v + 2, p);
       v += 2 + size_of(head);
@@ -610,7 +632,7 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
     const Cell& cell = view.cells[index];
     const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
                static_cast<float>(pz - cell.z)};
-    at = evaluate(cell, view.words, p, view.allow, view.slack);
+    at = evaluate(view, cell, p);
     if (at.state == kCertified) {
       return !(size(at.value) > at.bound + view.slack) ? 0.0F : (at.value > 0.0F ? 1.0F : -1.0F);
     }
@@ -645,7 +667,7 @@ FG_HD Answer lookup(const View& view, double px, double py, double pz) {
   const Cell& cell = view.cells[at];
   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
              static_cast<float>(pz - cell.z)};
-  const Answer o = evaluate(cell, view.words, p, view.allow, view.slack);
+  const Answer o = evaluate(view, cell, p);
   return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
 }
 

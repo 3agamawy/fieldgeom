@@ -41,6 +41,7 @@
 #include "face_set_data.h"
 #include "fieldgeom/brep/brick_tree.h"
 #include "fieldgeom/brep/bricks.h"
+#include "patch_pieces.h"
 
 namespace fg::brep {
 namespace {
@@ -271,12 +272,14 @@ class Filler {
       if (f.free == nullptr) {
         face(f);
       }
-      // A freeform face is a set of boxes: where one of them may be nearest, the reference is
-      // asked.
-      for (const Box3& part : f.parts) {
-        t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
+      if (f.free != nullptr) {
+        freeform(f);
       }
     }
+    t_.pieces = std::move(pieces_.all);
+    t_.piece_tree = std::move(pieces_.tree);
+    t_.trim_sides = std::move(pieces_.sides);
+    t_.trim_nodes = std::move(pieces_.nodes);
     for (const std::uint32_t index : d_.boxes) {
       t_.entries.push_back(
           use(box(brick::kDark, d_.faces[index].box), {}, d_.faces[index].model_face));
@@ -562,6 +565,23 @@ class Filler {
     }
   }
 
+  // A freeform face is a set of pieces. What no piece stands for is a box: where that may be
+  // nearest, the reference is asked.
+  void freeform(const PFace& f) {
+    cut_into_pieces(*f.free, d_.flip * f.sense, mid_, norm(d_.info.bounds.hi - d_.info.bounds.lo),
+                    pieces_);
+    for (const PartOfFace& p : pieces_.parts) {
+      const std::uint32_t k = box(brick::kPatch, p.box);
+      t_.curves[k].off = p.error + brick::kPatchSlope;
+      const std::uint32_t at = use(k, {}, f.model_face);
+      t_.uses[at].by = p.tree;
+      t_.entries.push_back(at);
+    }
+    for (const Box3& part : pieces_.rest) {
+      t_.entries.push_back(use(box(brick::kRedo, part), {}, f.model_face));
+    }
+  }
+
   // The tip of a cone, when it is a point of the face. When that cannot be told, points near it
   // are redone.
   void tip(const PFace& f, double sense) {
@@ -607,6 +627,7 @@ class Filler {
   const FaceSet::Data& d_;
   Vec3 mid_;
   brick::Tables& t_;
+  Pieces pieces_;
   std::vector<std::uint32_t> first_;       // by edge: its first curve
   std::vector<std::vector<Link>> chains_;  // by edge: empty for a line or a circle
 };
@@ -727,6 +748,15 @@ class OnThreads {
   std::string why_;
 };
 
+brick::Patches patches_of(const brick::Tables& t) {
+  brick::Patches o = t.view.patches;
+  o.pieces = t.pieces.data();
+  o.tree = t.piece_tree.data();
+  o.sides = t.trim_sides.data();
+  o.nodes = t.trim_nodes.data();
+  return o;
+}
+
 }  // namespace
 
 std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const BrickOptions& options) {
@@ -761,6 +791,8 @@ std::shared_ptr<const brick::Tables> brick_tables(const FaceSet& set, const Bric
   v.scale = static_cast<double>(1U << brick::kLevels) / side;
   v.allow = static_cast<float>(options.allow);
   v.slack = static_cast<float>(d.slack);
+  v.patches = {nullptr, nullptr, nullptr, nullptr,
+               mid.x,   mid.y,   mid.z,   static_cast<float>(1e-6 * side)};
   return out;
 }
 
@@ -773,7 +805,7 @@ std::shared_ptr<const Bricks> build_bricks(std::shared_ptr<const FaceSet> set,
   OnThreads run(std::max(1U, options.threads));
   brick::Tree<OnThreads> tree(run);
   auto out = std::make_shared<Bricks>();
-  build_all(run, *tables, tree, out->shape);
+  build_all(run, *tables, patches_of(*tables), tree, out->shape);
   if (!run.ok()) {
     return nullptr;
   }
@@ -798,11 +830,13 @@ brick::View Bricks::view() const {
   v.cells = cells.data();
   v.words = words.data();
   v.fine = fine.get();
+  v.patches = tables == nullptr ? brick::Patches{} : patches_of(*tables);
   return v;
 }
 
 std::size_t Bricks::bytes() const {
-  return 4 * (grid.size() + nodes.size() + words.size()) + sizeof(brick::Cell) * cells.size();
+  return 4 * (grid.size() + nodes.size() + words.size()) + sizeof(brick::Cell) * cells.size() +
+         (tables == nullptr ? 0 : sizeof(brick::Piece) * tables->pieces.size());
 }
 
 void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<brick::Answer> out,

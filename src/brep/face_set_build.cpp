@@ -146,24 +146,6 @@ bool edge_box(const Model& m, const Edge& e, const PieceCurve* pieces, Box3& out
   }
 }
 
-// A box around the stretch an edge covers. An arc of less than half a turn stays within its
-// height of the straight line between its ends, which is a much smaller box than its circle's.
-Box3 stretch_box(const Stretch& st) {
-  const Box3 whole = box_of(st);
-  if (st.kind != CurveKind::Circle || st.sweep != Sweep::Minor) {
-    return whole;
-  }
-  const IVec3 a = start_of(st);
-  const IVec3 b = end_of(st);
-  const Interval half = Interval(0.5) * norm(b - a);
-  const Interval rest = max(sqr(Interval(st.a)) - sqr(half), Interval(0.0));
-  const Box3 arc = inflate(hull(a, b), (Interval(st.a) - sqrt(rest)).hi()).box();
-  return {{std::max(whole.lo.x, arc.lo.x), std::max(whole.lo.y, arc.lo.y),
-           std::max(whole.lo.z, arc.lo.z)},
-          {std::min(whole.hi.x, arc.hi.x), std::min(whole.hi.y, arc.hi.y),
-           std::min(whole.hi.z, arc.hi.z)}};
-}
-
 // Builds the hierarchy over order[first .. first+count), halving at the longest side of each box.
 // `box` gives the box of an item. Returns the position of the node made.
 template <class BoxOf>

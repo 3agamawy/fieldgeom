@@ -164,6 +164,7 @@ class PatchFace {
     std::uint32_t first = 0;
     std::uint32_t count = 0;
   };
+  friend class PatchExport;
   friend class PatchRay;
   friend class PatchSolver;
   friend class PatchTracer;

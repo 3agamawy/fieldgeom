@@ -74,8 +74,7 @@ FG_HD Answer second_look(const View& view, double px, double py, double pz) {
   const Cell& cell = view.cells[at];
   const V3 p{static_cast<float>(px - cell.x), static_cast<float>(py - cell.y),
              static_cast<float>(pz - cell.z)};
-  const Answer o = evaluate(cell, view.words, p, view.allow, view.slack,
-                            FineVote{view.fine, P<double>{px, py, pz}});
+  const Answer o = evaluate(view, cell, p, FineVote{view.fine, P<double>{px, py, pz}});
   return o.state == kSideOpen ? settle_side(view, px, py, pz, o) : o;
 }
 
