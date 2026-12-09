@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 290"
-location: "L254"
+community: "Community 232"
+location: "L252"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_290
+  - community/Community_232
 ---
 
 # changed()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:254](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:254)
+in [[scene.cpp]] · [src/api/scene.cpp:252](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:252)
 
 ```cpp
 std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize> sizes,
@@ -77,11 +77,11 @@ std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize
 - [[Diagnostics]] - `references` [INFERRED]
 - [[NewSize]] - `references` [EXTRACTED]
 - [[Scene_27]] - `references` [EXTRACTED]
-- [[TEST()_31]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
 - [[make_version()]] - `calls` [INFERRED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[span_24]] - `references` [EXTRACTED]
-- [[string_67]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[span_17]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_290
+#graphify/code #graphify/INFERRED #community/Community_232

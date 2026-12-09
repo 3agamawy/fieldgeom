@@ -262,6 +262,6 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sqr()]] - `contains` [EXTRACTED]
 - [[sqrt()]] - `contains` [EXTRACTED]
-- [[up()]] - `contains` [EXTRACTED]
+- [[up()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

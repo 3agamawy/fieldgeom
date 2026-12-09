@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 261
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[EngineEngine()]] - code - src/api/engine.cpp
-- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[gpu_1]] - code - include/fieldgeom/api/engine.h
-- [[gpu_memory]] - code - include/fieldgeom/api/engine.h
-- [[threads_6]] - code - include/fieldgeom/api/engine.h
-- [[uint64_t_21]] - code
+- [[Settings]] - code - bench/speed_check.cpp
+- [[bricks_2]] - code - bench/speed_check.cpp
+- [[check_1]] - code - bench/speed_check.cpp
+- [[near_6]] - code - bench/speed_check.cpp
+- [[only_build]] - code - bench/speed_check.cpp
+- [[points_11]] - code - bench/speed_check.cpp
+- [[raster]] - code - bench/speed_check.cpp
+- [[reference_1]] - code - bench/speed_check.cpp
+- [[runs_3]] - code - bench/speed_check.cpp
+- [[show_gaps]] - code - bench/speed_check.cpp
+- [[threads_5]] - code - bench/speed_check.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[EngineConfig]] - degree 8, connects to 3 communities
-- [[EngineEngine()]] - degree 2, connects to 1 community
-- [[uint64_t_21]] - degree 2, connects to 1 community
+- [[Settings]] - degree 14, connects to 3 communities

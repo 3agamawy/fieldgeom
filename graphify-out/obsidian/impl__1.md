@@ -28,7 +28,11 @@ struct GpuEvaluator::Impl {
   std::unique_ptr<eval::Evaluator> reference;
   mutable std::unique_ptr<gpu::BrickEngine> card;
   std::vector<std::uint32_t> leaf;  // of each place
-  double slack = 0.0;               // what the gaps of the files add to every bound
+  double slack = 0.0;               // what the gaps of the files add to any bound: the largest
+  // One solid: what its gaps add at each place instead (docs/specs/P2.md, section 14). Null with
+  // several, which may be near each other's gaps.
+  std::shared_ptr<const brep::FaceSet> alone;
+  Frame3 alone_at;
   mutable std::mutex mutex;
   mutable GpuUse use;
   // When the card cannot hold the bricks of the one solid at once (plans/VIEWER_FIXES.md, item 4):
@@ -47,9 +51,13 @@ struct GpuEvaluator::Impl {
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
+- [[FaceSet_19]] - `references` [EXTRACTED]
+- [[Frame3]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `defines` [EXTRACTED]
-- [[GpuUse_4]] - `references` [EXTRACTED]
+- [[GpuUse_3]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
+- [[alone]] - `defines` [EXTRACTED]
+- [[alone_at]] - `defines` [EXTRACTED]
 - [[card_1]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[leaf_15]] - `defines` [EXTRACTED]
@@ -57,18 +65,18 @@ struct GpuEvaluator::Impl {
 - [[limit_1]] - `defines` [EXTRACTED]
 - [[mutex_14]] - `defines` [EXTRACTED]
 - [[mutex_7]] - `references` [EXTRACTED]
-- [[parts_4]] - `defines` [EXTRACTED]
+- [[parts_5]] - `defines` [EXTRACTED]
 - [[program_7]] - `defines` [EXTRACTED]
 - [[reference_2]] - `defines` [EXTRACTED]
 - [[shared_ptr_28]] - `references` [EXTRACTED]
 - [[shown_2]] - `defines` [EXTRACTED]
-- [[size_t_39]] - `references` [EXTRACTED]
+- [[size_t_41]] - `references` [EXTRACTED]
 - [[slack_4]] - `defines` [EXTRACTED]
-- [[threads_7]] - `defines` [EXTRACTED]
+- [[threads_6]] - `defines` [EXTRACTED]
 - [[uint32_t_58]] - `references` [EXTRACTED]
-- [[unique_ptr_13]] - `references` [EXTRACTED]
+- [[unique_ptr_14]] - `references` [EXTRACTED]
 - [[use_5]] - `defines` [EXTRACTED]
-- [[vector_79]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 - [[whole]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_325

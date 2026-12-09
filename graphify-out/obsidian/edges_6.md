@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
 community: "Community 61"
-location: "L32"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:32)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:33)
 
 ```cpp
   std::uint32_t edges = 0;

@@ -470,7 +470,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Builder_3]] - `contains` [EXTRACTED]
 - [[Counter_1]] - `contains` [EXTRACTED]
 - [[Numbers_1]] - `contains` [EXTRACTED]
@@ -486,7 +486,7 @@ Opening comment:
 - [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[from_axis()]] - `contains` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
-- [[inside()]] - `contains` [EXTRACTED]
+- [[inside()_2]] - `contains` [EXTRACTED]
 - [[most()_1]] - `contains` [EXTRACTED]
 - [[number()_3]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
@@ -495,7 +495,7 @@ Opening comment:
 - [[points_of()]] - `contains` [EXTRACTED]
 - [[squared()]] - `contains` [EXTRACTED]
 - [[steps()_1]] - `contains` [EXTRACTED]
-- [[turned()]] - `contains` [EXTRACTED]
+- [[turned()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 

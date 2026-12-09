@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fault]] - code - tests/spline_test.cpp
-- [[at_28]] - code - tests/spline_test.cpp
-- [[code_5]] - code - tests/spline_test.cpp
-- [[name_33]] - code - tests/spline_test.cpp
-- [[written_1]] - code - tests/spline_test.cpp
+- [[Stretch2]] - code - src/brep/patch_pieces.cpp
+- [[u0_2]] - code - src/brep/patch_pieces.cpp
+- [[u1_2]] - code - src/brep/patch_pieces.cpp
+- [[v0_5]] - code - src/brep/patch_pieces.cpp
+- [[v1_5]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,8 +28,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 296]]
 
 ## Top bridge nodes
-- [[Fault]] - degree 6, connects to 2 communities
+- [[Stretch2]] - degree 6, connects to 2 communities

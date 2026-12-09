@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 147"
+community: "Community 159"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_159
 ---
 
 # std::uint32_t face_count()
@@ -34,8 +34,8 @@ FG_HOT std::uint32_t face_count(const Step& l) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_159

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 61"
-location: "L69"
+community: "Community 151"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_151
 ---
 
 # measured_tolerance
@@ -14,10 +14,9 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:69)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:92)
 
 ```cpp
-  std::vector<SolidCheck> solids;  // in the order of Model::solids
   double measured_tolerance = 0.0;
 ```
 <!-- context:end -->
@@ -25,4 +24,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:69](vscode://file/C:/Users
 ## Connections
 - [[ModelCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_151

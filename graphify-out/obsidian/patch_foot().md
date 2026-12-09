@@ -112,7 +112,7 @@ FG_HD PatchFootF patch_foot(const Patches& all, const Piece& piece, V3 p, float 
 - [[inside_trim()]] - `calls` [EXTRACTED]
 - [[larger()]] - `calls` [INFERRED]
 - [[least_form()]] - `calls` [EXTRACTED]
-- [[root_8]] - `calls` [EXTRACTED]
+- [[root_7]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[spot_at()]] - `calls` [EXTRACTED]
 

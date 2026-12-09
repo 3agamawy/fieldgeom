@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 11"
-location: "L395"
+community: "Community 108"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_108
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:395](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:395)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:104)
 
 ```cpp
-  P<R> at[8];
+  std::function<Vec3(double)> at;                // the curve by its definition
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Corners]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
+- [[TEST()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_108

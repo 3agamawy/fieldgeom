@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L202"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:202](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:202)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:204](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:204)
 
 ```cpp
 // Twice the area enclosed by the loops of a planar face, seen from the side its normal points to.

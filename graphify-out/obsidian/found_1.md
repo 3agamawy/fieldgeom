@@ -28,11 +28,11 @@ struct Found {
 ## Connections
 - [[Curve_14]] - `references` [EXTRACTED]
 - [[Edge_13]] - `references` [EXTRACTED]
-- [[Model_16]] - `references` [EXTRACTED]
+- [[Model_18]] - `references` [EXTRACTED]
 - [[curve_15]] - `defines` [EXTRACTED]
 - [[edge_14]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
-- [[model_17]] - `defines` [EXTRACTED]
+- [[model_19]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_291

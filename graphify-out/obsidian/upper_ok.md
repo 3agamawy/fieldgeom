@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L60"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:60)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:63)
 
 ```cpp
   bool upper_ok = false;

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 214"
+community: "Community 147"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_147
 ---
 
 # foot()
@@ -102,7 +102,7 @@ FG_HOT Foot foot(const Step& l, V q) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
@@ -119,4 +119,4 @@ FG_HOT Foot foot(const Step& l, V q) {
 - [[read()_1]] - `calls` [EXTRACTED]
 - [[within()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_147

@@ -22,7 +22,7 @@ Where its members come from:
 - [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
 - [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Face_36]] - code
+- [[Face_37]] - code
 - [[Hyperbola]] - code - include/fieldgeom/brep/model.h
 - [[Line_7]] - code - include/fieldgeom/brep/model.h
 - [[Model_30]] - code
@@ -50,25 +50,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 4 edges to [[_COMMUNITY_Community 41]]
 - 4 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 278]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 138]]
 - 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 289]]
 
 ## Top bridge nodes
-- [[CurveKind]] - degree 19, connects to 9 communities
-- [[SurfaceKind]] - degree 18, connects to 6 communities
-- [[is_exact()_1]] - degree 10, connects to 2 communities
+- [[CurveKind]] - degree 19, connects to 8 communities
+- [[SurfaceKind]] - degree 18, connects to 5 communities
 - [[is_freeform()]] - degree 6, connects to 2 communities
 - [[brepmodel.cpp]] - degree 5, connects to 2 communities
+- [[has_frame()]] - degree 4, connects to 2 communities

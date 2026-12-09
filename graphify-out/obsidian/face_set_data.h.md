@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 207 lines
+File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 215 lines
 
 Recent commits:
 
@@ -33,7 +33,7 @@ Opening comment:
 // What a FaceSet holds after preparation. Internal to src/brep.
 ```
 
-> [!abstract]- Full source (207 lines)
+> [!abstract]- Full source (215 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -205,6 +205,14 @@ Opening comment:
 >   double flip = 1.0;   // -1: the solid is written inside out
 >   double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
 >   double reach = 0.0;  // the largest coordinate of the solid, for that rounding
+>   // The faces with a gap, largest first (docs/specs/P2.md, section 14). Decisions still use
+>   // `slack`; a stated bound adds only the gaps of the faces that could be the nearest.
+>   struct Loose {
+>     double gap;          // in mm, at most info.tolerance
+>     Box3 box;            // holds the face, or everything when it has no box
+>     std::uint32_t face;  // index into `faces`
+>   };
+>   std::vector<Loose> loose;
 > };
 >
 > // The point of an edge nearest to p, whatever the edge's curve.
@@ -248,6 +256,7 @@ Opening comment:
 ## Connections
 - [[FaceSetData]] - `contains` [EXTRACTED]
 - [[KnownPoint]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Node_1]] - `contains` [EXTRACTED]
 - [[PEdge]] - `contains` [EXTRACTED]
 - [[PFace]] - `contains` [EXTRACTED]
@@ -267,9 +276,8 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[model_31]] - `imports` [EXTRACTED]
-- [[nearest_on()_2]] - `contains` [EXTRACTED]
+- [[nearest_on()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
 - [[to_frame()]] - `contains` [EXTRACTED]

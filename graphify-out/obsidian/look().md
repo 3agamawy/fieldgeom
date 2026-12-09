@@ -109,7 +109,7 @@ __device__ void look(const View& v, const Piece& piece, const double3& at, State
 - [[cross()_1]] - `calls` [EXTRACTED]
 - [[dot()_1]] - `calls` [EXTRACTED]
 - [[double3]] - `references` [EXTRACTED]
-- [[evaluate()_3]] - `calls` [EXTRACTED]
+- [[evaluate()_1]] - `calls` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[inside()_3]] - `calls` [EXTRACTED]
 

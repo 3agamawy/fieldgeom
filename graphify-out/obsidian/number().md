@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L17"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:17)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:19)
 
 ```cpp
 std::string number(double v) {
@@ -28,6 +28,6 @@ std::string number(double v) {
 ## Connections
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
-- [[string_6]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

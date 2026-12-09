@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L194"
+location: "L195"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:194)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:195](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:195)
 
 ```cpp
 // A box that certainly contains the face. `geom`: the surface is one of the five kinds.
@@ -98,7 +98,7 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
   if (band.is_finite()) {
     out = {{std::max(out.lo.x, band.lo.x), std::max(out.lo.y, band.lo.y),
 ```
-*… 6 more lines: [src/brep/face_set_build.cpp:187-272](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:187)*
+*… 6 more lines: [src/brep/face_set_build.cpp:188-273](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:188)*
 <!-- context:end -->
 
 ## Connections
@@ -107,15 +107,14 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
-- [[Face_5]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
+- [[Face_7]] - `references` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

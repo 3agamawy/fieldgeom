@@ -21,17 +21,17 @@ Where its members come from:
 - [[Place_7]] - code
 - [[Tables_3]] - code
 - [[brick_engine_none.cpp]] - code - src/gpu/brick_engine_none.cpp
-- [[devices()_1]] - code - src/gpu/brick_engine_none.cpp
+- [[devices()]] - code - src/gpu/brick_engine_none.cpp
 - [[free_memory()]] - code - src/gpu/brick_engine_none.cpp
-- [[pinned()]] - code - src/gpu/brick_engine_none.cpp
-- [[shared_ptr_17]] - code
-- [[short_of_memory()_1]] - code - src/gpu/brick_engine_none.cpp
-- [[size_t_21]] - code
-- [[span_16]] - code
+- [[pinned()_1]] - code - src/gpu/brick_engine_none.cpp
+- [[shared_ptr_19]] - code
+- [[short_of_memory()]] - code - src/gpu/brick_engine_none.cpp
+- [[size_t_22]] - code
+- [[span_14]] - code
 - [[string_39]] - code
-- [[unique_ptr_7]] - code
+- [[unique_ptr_8]] - code
 - [[unpin()]] - code - src/gpu/brick_engine_none.cpp
-- [[vector_48]] - code
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 

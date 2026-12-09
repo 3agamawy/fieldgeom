@@ -26,8 +26,8 @@ Where its members come from:
 - [[Shape_17]] - code
 - [[labels__1]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_34]] - code
-- [[string_60]] - code
+- [[size_t_33]] - code
+- [[string_63]] - code
 - [[string_view_19]] - code
 - [[vector_70]] - code
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes

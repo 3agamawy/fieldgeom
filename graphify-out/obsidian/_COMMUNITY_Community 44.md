@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 20
 ---
 
 # Community 44
 
-**Members:** 12 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[face_27]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known_3]] - code - include/fieldgeom/api/scene.h
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_16]] - code - include/fieldgeom/api/scene.h
-- [[path_8]] - code - include/fieldgeom/api/scene.h
-- [[path_text()]] - code - src/api/scene.cpp
-- [[root_6]] - code - include/fieldgeom/api/scene.h
-- [[solid_11]] - code - include/fieldgeom/api/scene.h
-- [[vector_89]] - code
+- [[CAP]] - code - apps/web/src/look.ts
+- [[Chosen_1]] - code - apps/web/src/viewport.ts
+- [[Cut]] - code - apps/web/src/viewport.ts
+- [[HUE_GLSL]] - code - apps/web/src/look.ts
+- [[INSIDE_1]] - code - apps/web/src/look.ts
+- [[LAYERS]] - code - apps/web/src/viewport.ts
+- [[LESS_1]] - code - apps/web/src/look.ts
+- [[Layer]] - code - apps/web/src/viewport.ts
+- [[MORE_1]] - code - apps/web/src/look.ts
+- [[OUTSIDE]] - code - apps/web/src/look.ts
+- [[PICKED]] - code - apps/web/src/look.ts
+- [[PLAIN_1]] - code - apps/web/src/look.ts
+- [[RIGHT]] - code - apps/web/src/look.ts
+- [[Rgb]] - code - apps/web/src/look.ts
+- [[STATUS_10]] - code - apps/web/src/look.ts
+- [[f()]] - code - apps/web/src/look.ts
+- [[hex()]] - code - apps/web/src/look.ts
+- [[hue()]] - code - apps/web/src/look.ts
+- [[look.ts]] - code - apps/web/src/look.ts
+- [[viewport.ts]] - code - apps/web/src/viewport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,15 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 256]]
-- 1 edge to [[_COMMUNITY_Community 310]]
-- 1 edge to [[_COMMUNITY_Community 290]]
+- 22 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 98]]
+- 7 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 252]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 4 communities
-- [[path_text()]] - degree 5, connects to 3 communities
-- [[occurrence()]] - degree 2, connects to 1 community
-- [[vector_89]] - degree 2, connects to 1 community
+- [[look.ts]] - degree 33, connects to 4 communities
+- [[viewport.ts]] - degree 28, connects to 4 communities
+- [[hue()]] - degree 5, connects to 2 communities
+- [[INSIDE_1]] - degree 3, connects to 1 community
+- [[LESS_1]] - degree 3, connects to 1 community

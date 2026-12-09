@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 207"
-location: "L113"
+community: "Community 188"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_188
 ---
 
 # first
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:113)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:156](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:156)
 
 ```cpp
-  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
+    std::uint32_t first = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
+- [[Node_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_188

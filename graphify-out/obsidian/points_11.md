@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 216"
-location: "L36"
+community: "Community 261"
+location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_261
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:36)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:346)
 
 ```cpp
-  std::size_t points = 0;
+  std::size_t points = 16'000'000;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_2]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_261

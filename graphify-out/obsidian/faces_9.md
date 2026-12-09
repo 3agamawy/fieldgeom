@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 25"
-location: "L89"
+community: "Community 334"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_334
 ---
 
 # faces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:72)
 
 ```cpp
-    std::vector<Formula::From> faces;
+  bool sampled = false;  // false: the leaf has no box to take points from
+  std::vector<Tally> faces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plate]] - `defines` [EXTRACTED]
+- [[LeafTally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_334

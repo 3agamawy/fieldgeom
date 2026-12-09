@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 127"
-location: "L530"
+community: "Community 122"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_122
 ---
 
 # name
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:530](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:530)
+in [[service.cpp]] · [apps/service/service.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:133)
 
 ```cpp
-  const char* name;
+  std::unique_ptr<api::EvalJob> eval;  // a cut or a map
+  io::TriangleMesh mesh;               // of a map
+  std::string name;                    // of its file
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Form]] - `defines` [EXTRACTED]
+- [[Work]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_122

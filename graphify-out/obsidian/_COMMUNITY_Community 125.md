@@ -15,18 +15,18 @@ Where its members come from:
 
 ## Members
 - [[Loop_2]] - code
-- [[Model_6]] - code
+- [[Model_7]] - code
 - [[XCoEdge]] - code - tests/reader_test.cpp
 - [[XFace]] - code - tests/reader_test.cpp
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges]] - code - tests/reader_test.cpp
 - [[edge_4]] - code - tests/reader_test.cpp
-- [[id_1]] - code - tests/reader_test.cpp
+- [[id_3]] - code - tests/reader_test.cpp
 - [[loops]] - code - tests/reader_test.cpp
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
-- [[surface_5]] - code - tests/reader_test.cpp
+- [[surface_7]] - code - tests/reader_test.cpp
 - [[uint64_t_6]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 

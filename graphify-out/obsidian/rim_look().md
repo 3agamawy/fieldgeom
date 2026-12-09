@@ -57,7 +57,7 @@ FG_HOT void rim_look(const View& v, const Point& p, float e, Answer& a, V& to) {
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]

@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
-- [[Face_30]] - code
+- [[Face_29]] - code
 - [[Model_27]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
 - [[Solid_12]] - code
-- [[Surface_19]] - code
+- [[Surface_21]] - code
 - [[Transform_4]] - code
 - [[arcs]] - code - include/fieldgeom/brep/tessellate.h
 - [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
@@ -32,11 +32,11 @@ Where its members come from:
 - [[max_1]] - code - include/fieldgeom/brep/tessellate.h
 - [[merge()_1]] - code - src/brep/tessellate.cpp
 - [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_16]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_17]] - code - include/fieldgeom/brep/tessellate.h
 - [[reach_of()_1]] - code - src/brep/tessellate.cpp
 - [[uint32_t_67]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_97]] - code
+- [[vector_98]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,19 +48,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 173]]
 - 3 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 313]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 330]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[Extent]] - degree 15, connects to 4 communities
+- [[Extent]] - degree 15, connects to 5 communities
 - [[extent_of()]] - degree 13, connects to 4 communities
 - [[Reach]] - degree 11, connects to 3 communities
 - [[holds_apex()]] - degree 8, connects to 3 communities

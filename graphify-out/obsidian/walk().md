@@ -39,8 +39,8 @@ double walk(const Formula& f, const Vec3& o, const Vec3& d, double far, double& 
 <!-- context:end -->
 
 ## Connections
-- [[Formula_12]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[Formula_10]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
 

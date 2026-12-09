@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1377"
+community: "Community 293"
+location: "L1378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_293
 ---
 
 # .look()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1377](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1377)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1378](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1378)
 
 ```cpp
   // The first places lie on the freeform faces, spread evenly over their leaves. The others are
@@ -37,7 +37,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1377](vscode://file/C:
       const Vec3 d = box_.hi - box_.lo;
       const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
                                     part(0.5497004779019703) * d.z};
-      const FaceSetSample s = set_.eval(p, {true, false, false});
+      const FaceSetSample s = set_.eval(p, {true, false, false, false});
       at = s.closest.mid();
       const double length = norm(p - at);
       if (!s.has_closest || !(length > 0.0)) {
@@ -58,6 +58,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1377](vscode://file/C:
 - [[dot-walk()]] - `calls` [EXTRACTED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
+- [[size_t_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_293

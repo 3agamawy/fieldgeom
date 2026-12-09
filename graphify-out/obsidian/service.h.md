@@ -117,9 +117,9 @@ Opening comment:
 
 ## Connections
 - [[Config]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Service]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[servicemain.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]

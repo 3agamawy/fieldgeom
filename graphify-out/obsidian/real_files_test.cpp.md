@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp) · 383 lines
+File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp) · 495 lines
 
 Recent commits:
 
@@ -34,7 +34,7 @@ Opening comment:
 // names, so that a large set of files does not slow every run. FG_TEST_TIER=full reads them all.
 ```
 
-> [!abstract]- Full source (383 lines)
+> [!abstract]- Full source (495 lines)
 > ```cpp
 > // Real STEP files. Everything under samples/ is read, whatever it is. The folder is never
 > // committed (docs/DECISIONS.md, P9), so these tests skip themselves when it holds no STEP file.
@@ -60,6 +60,8 @@ Opening comment:
 >
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/api/scene.h"
+> #include "fieldgeom/brep/brick_kernel.h"
+> #include "fieldgeom/brep/bricks.h"
 > #include "fieldgeom/brep/check.h"
 > #include "fieldgeom/brep/face_set.h"
 > #include "fieldgeom/brep/tessellate.h"
@@ -418,6 +420,116 @@ Opening comment:
 >   EXPECT_EQ(disagreements, 0u);
 > }
 >
+> // plans/VIEWER_FIXES.md, item 5, mark E3 on public files: on the files of samples/benchcad (100
+> // of them in the quick tier), every exact solid of planes, cylinders and cones, which a brute-force
+> // search can sample without a twin, is asked by the reference and by the bricks (the bits the card
+> // gives). With the gaps that can matter at each point no answer may miss the brute-force distance
+> // where it does not miss it with the gaps of the whole solid too: those misses come from the
+> // samples, and are counted apart. One line of totals is printed, never a line per file.
+> TEST(RealFiles, ABoundForEachPlaceHoldsOnPublicParts) {
+>   std::vector<fs::path> files;
+>   for (const fs::path& path : sample_files()) {
+>     if (top_folder(path) == "benchcad") files.push_back(path);
+>   }
+>   if (files.empty()) GTEST_SKIP() << "no STEP files under samples/benchcad";
+>   constexpr std::uint64_t kSeed = 0x5eed'e3e3;
+>   const int per_solid = fg::test::full_tier() ? 2000 : 200;
+>   fg::api::EngineConfig config;
+>   config.threads = 4;
+>   const auto engine = fg::api::Engine::create(config);
+>   std::uint64_t solids = 0, points = 0, narrower = 0, missed = 0, missed_whole = 0;
+>   std::uint64_t bricks_points = 0, bricks_missed = 0, bricks_missed_whole = 0;
+>   double most_narrower = 0.0;
+>   for (const fs::path& path : files) {
+>     const auto job = engine->load_file(path.string());
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
+>     const std::shared_ptr<const fg::api::Scene> scene = job->scene();
+>     for (const fg::api::SceneSolid& solid : scene->solids) {
+>       const fg::brep::FaceSetInfo& info = solid.set->info();
+>       const fg::brep::Model& m = scene->import.parts[solid.part].model;
+>       if (!info.closed || info.unbounded != 0 || info.bound_only != 0 || info.crossing ||
+>           info.faces > 200) {
+>         continue;
+>       }
+>       bool plain = true;
+>       for (const fg::brep::Shell& shell : m.solids[solid.solid].shells) {
+>         for (const std::uint32_t f : shell.faces) {
+>           const fg::brep::SurfaceKind k = m.surfaces[m.faces[f].surface].kind;
+>           plain =
+>               plain && (k == fg::brep::SurfaceKind::Plane || k == fg::brep::SurfaceKind::Cylinder ||
+>                         k == fg::brep::SurfaceKind::Cone);
+>         }
+>       }
+>       if (!plain) continue;
+>       ++solids;
+>       const fg::test::FaceCloud cloud = fg::test::face_cloud(m, solid.solid, {}, 24);
+>       if (cloud.points.empty()) continue;
+>       const auto brute = [&](const fg::Vec3& p) {
+>         double least = 1e300;
+>         for (const fg::test::FacePoint& fp : cloud.points) {
+>           least = std::min(least, fg::dot(p - fp.point, p - fp.point));
+>         }
+>         return std::sqrt(least);
+>       };
+>       const auto misses = [&](double lo, double hi, double d) {
+>         return lo > d + 1e-9 || hi < d - cloud.cover - 1e-9;
+>       };
+>       std::mt19937_64 rng(kSeed + solids);
+>       const std::vector<fg::Vec3> asked =
+>           fg::test::solid_points(m, cloud, info.bounds, rng, per_solid);
+>       std::vector<double> truth(asked.size());
+>       for (std::size_t i = 0; i < asked.size(); ++i) {
+>         truth[i] = brute(asked[i]);
+>         const fg::brep::FaceSetSample s = solid.set->eval(asked[i]);
+>         const fg::brep::FaceSetSample w = solid.set->eval(asked[i], {true, false, true, false});
+>         if (!s.lower_ok || !s.upper_ok) continue;
+>         ++points;
+>         const fg::Interval size = fg::abs(s.value);
+>         const fg::Interval was = fg::abs(w.value);
+>         const bool miss = misses(size.lo(), size.hi(), truth[i]);
+>         const bool miss_whole = misses(was.lo(), was.hi(), truth[i]);
+>         missed += miss && !miss_whole ? 1 : 0;
+>         missed_whole += miss_whole ? 1 : 0;
+>         const double less = w.value.rad() - s.value.rad();
+>         narrower += less > 1e-12 ? 1 : 0;
+>         most_narrower = std::max(most_narrower, less);
+>       }
+>       fg::brep::BrickOptions options;
+>       options.threads = 4;
+>       const std::shared_ptr<const fg::brep::Bricks> bricks =
+>           fg::brep::build_bricks(solid.set, options);
+>       if (bricks == nullptr) continue;
+>       std::vector<fg::brep::brick::Answer> answers(asked.size());
+>       fg::brep::evaluate(*bricks, asked, answers, 4);
+>       for (std::size_t i = 0; i < asked.size(); ++i) {
+>         const fg::brep::brick::Answer& a = answers[i];
+>         if (a.state != fg::brep::brick::kCertified) continue;
+>         ++bricks_points;
+>         const double size = std::fabs(static_cast<double>(a.value));
+>         const double here = a.bound + solid.set->gaps_near(asked[i], size + a.bound);
+>         const double whole = a.bound + bricks->slack;
+>         const bool miss = misses(size - here, size + here, truth[i]);
+>         const bool miss_whole = misses(size - whole, size + whole, truth[i]);
+>         bricks_missed += miss && !miss_whole ? 1 : 0;
+>         bricks_missed_whole += miss_whole ? 1 : 0;
+>       }
+>     }
+>   }
+>   std::printf(
+>       "[ measured ] E3 on %zu public files: %llu solids of planes, cylinders and cones. Reference: "
+>       "%llu points, %llu missed with the gaps of the place only, %llu missed with the gaps of the "
+>       "whole solid too; %llu bounds narrower, by up to %.3g mm. Bricks: %llu points, %llu missed "
+>       "with the gaps of the place only, %llu with those of the whole solid too\n",
+>       files.size(), static_cast<unsigned long long>(solids),
+>       static_cast<unsigned long long>(points), static_cast<unsigned long long>(missed),
+>       static_cast<unsigned long long>(missed_whole), static_cast<unsigned long long>(narrower),
+>       most_narrower, static_cast<unsigned long long>(bricks_points),
+>       static_cast<unsigned long long>(bricks_missed),
+>       static_cast<unsigned long long>(bricks_missed_whole));
+>   EXPECT_EQ(missed, 0U);
+>   EXPECT_EQ(bricks_missed, 0U);
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
@@ -429,16 +541,19 @@ Opening comment:
 - [[E15 the test on real files counts why every face is not evaluated by preparing each solid once more with room for all the words]] - `rationale_for` [INFERRED]
 - [[F15 the test on real files prints one line per folder under samples, never a line per file]] - `rationale_for` [INFERRED]
 - [[F17 the test on real files reads at most 100 files of each top folder in the quick run and all of them in the full run; a file where the two signs disagree gives one failure with its count]] - `rationale_for` [INFERRED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 criterion 12 every real file under samples loads]] - `implements` [INFERRED]
 - [[P1.12 real files (37 public files and two of the user's)]] - `implements` [INFERRED]
 - [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - `references` [INFERRED]
 - [[Real files (criterion 22) 0 disagreements between the sign and the ray count]] - `references` [INFERRED]
-- [[TEST()_4]] - `contains` [EXTRACTED]
+- [[TEST()_5]] - `contains` [EXTRACTED]
 - [[The tests are told where samples and the test data live]] - `references` [INFERRED]
 - [[Why the remaining faces are not evaluated 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-_707224ab]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[brick_kernel.h]] - `imports` [EXTRACTED]
+- [[bricks.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -451,7 +566,6 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[part21.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L33"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:33)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:36)
 
 ```cpp
   // The surface was found to pass through itself, as that of a coil spring whose turns overlap. The

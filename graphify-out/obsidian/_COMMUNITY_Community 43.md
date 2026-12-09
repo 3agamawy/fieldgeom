@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 37
 ---
 
 # Community 43
 
-**Members:** 36 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -31,6 +31,7 @@ Where its members come from:
 - [[OnlyItsOwnPageMayAsk]] - code
 - [[ServiceTest]] - code - tests/service_test.cpp
 - [[TEST_F()]] - code - tests/service_test.cpp
+- [[TheLoosestSeamsAreListed]] - code
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - code
 - [[Unpacked]] - code - tests/service_test.cpp
 - [[WhatWasNotReadIsSaid]] - code
@@ -44,12 +45,12 @@ Where its members come from:
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_84]] - code
+- [[string_87]] - code
 - [[testingTest]] - code
-- [[uint64_t_30]] - code
-- [[unique_ptr_16]] - code
+- [[uint64_t_29]] - code
+- [[unique_ptr_17]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_88]] - code
+- [[vector_91]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,10 +63,10 @@ SORT file.name ASC
 - 10 edges to [[_COMMUNITY_Community 310]]
 - 4 edges to [[_COMMUNITY_Community 97]]
 - 3 edges to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[TEST_F()]] - degree 22, connects to 2 communities
+- [[TEST_F()]] - degree 23, connects to 2 communities
 - [[ServiceTest]] - degree 16, connects to 2 communities
 - [[Unpacked]] - degree 9, connects to 2 communities
 - [[parse()]] - degree 7, connects to 2 communities

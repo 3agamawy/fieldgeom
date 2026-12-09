@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Array_13]] - code - include/fieldgeom/core/json_value.h
-- [[Bool]] - code - include/fieldgeom/core/json_value.h
-- [[Null]] - code - include/fieldgeom/core/json_value.h
-- [[Number]] - code - include/fieldgeom/core/json_value.h
-- [[Object]] - code - include/fieldgeom/core/json_value.h
-- [[String_113]] - code - include/fieldgeom/core/json_value.h
-- [[Type]] - code - include/fieldgeom/core/json_value.h
+- [[NearEdges]] - code - src/brep/face_set_build.cpp
+- [[Nearest_5]] - code
+- [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
+- [[near_7]] - code - src/brep/face_set_build.cpp
+- [[only]] - code - include/fieldgeom/brep/bezier.h
+- [[way_2]] - code - include/fieldgeom/brep/bezier.h
+- [[ways]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[Type]] - degree 9, connects to 2 communities
+- [[NearEdges]] - degree 7, connects to 3 communities
+- [[PieceTangent]] - degree 6, connects to 3 communities

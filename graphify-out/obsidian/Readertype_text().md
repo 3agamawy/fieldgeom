@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 14"
+community: "Community 149"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_149
 ---
 
 # Reader::type_text()
@@ -36,9 +36,9 @@ std::string Reader::type_text(Inst i) const {
 ## Connections
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_149

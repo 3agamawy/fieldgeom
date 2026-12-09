@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L49"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:49)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:51)
 
 ```cpp
 ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
@@ -98,7 +98,7 @@ ShellCheck check_shell(Model& m, Shell& shell, Scratch& s, Diagnostics& diags) {
     } else if (n > 2 && 2 * f == n) {
       ++out.shared_edges;
 ```
-*… 70 more lines: [src/brep/check.cpp:49-198](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:49)*
+*… 70 more lines: [src/brep/check.cpp:51-200](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:51)*
 <!-- context:end -->
 
 ## Connections

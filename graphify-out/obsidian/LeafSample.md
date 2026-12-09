@@ -41,7 +41,7 @@ struct LeafSample {
 - [[Scratch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_4]] - `defines` [EXTRACTED]
-- [[face_38]] - `defines` [EXTRACTED]
+- [[face_39]] - `defines` [EXTRACTED]
 - [[gradient_4]] - `defines` [EXTRACTED]
 - [[has_closest_2]] - `defines` [EXTRACTED]
 - [[leaf_eval()]] - `references` [EXTRACTED]

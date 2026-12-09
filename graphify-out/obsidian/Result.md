@@ -35,7 +35,7 @@ struct Result {
 - [[accuracy_1]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[metrics]] - `defines` [EXTRACTED]
-- [[name_22]] - `defines` [EXTRACTED]
+- [[name_24]] - `defines` [EXTRACTED]
 - [[no_accuracy_reason]] - `defines` [EXTRACTED]
 - [[optional_1]] - `references` [EXTRACTED]
 - [[repetitions]] - `defines` [EXTRACTED]

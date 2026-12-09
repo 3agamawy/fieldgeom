@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 193"
-location: "L96"
+community: "Community 187"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_187
 ---
 
 # solid
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:96)
+in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:44)
 
 ```cpp
-  std::uint32_t solid = 0;                // and of which solid. Their count: of the design
+  std::uint32_t solid = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Score]] - `defines` [EXTRACTED]
+- [[Place]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_187

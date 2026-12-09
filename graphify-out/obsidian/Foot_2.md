@@ -38,14 +38,14 @@ struct Foot {
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
-- [[face_12]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
 - [[foot()_2]] - `references` [EXTRACTED]
 - [[normal_3]] - `defines` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
-- [[point_6]] - `defines` [EXTRACTED]
+- [[point_5]] - `defines` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[sphere_foot()]] - `references` [EXTRACTED]
 - [[torus_foot()]] - `references` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

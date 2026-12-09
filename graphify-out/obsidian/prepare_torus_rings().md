@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
-location: "L563"
+community: "Community 12"
+location: "L564"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_12
 ---
 
 # prepare_torus_rings()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:563](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:563)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:564](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:564)
 
 ```cpp
 // Torus, for a face that is no rectangle in the two angles: finds points on the rings of
@@ -98,16 +98,16 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
           f.known.push_back({next, inside, r});
           here = next;
 ```
-*… 10 more lines: [src/brep/face_set_build.cpp:559-648](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:559)*
+*… 10 more lines: [src/brep/face_set_build.cpp:560-649](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:560)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[foot()_3]] - `calls` [INFERRED]
+- [[foot_6]] - `calls` [INFERRED]
 - [[middle_of()]] - `calls` [EXTRACTED]
 - [[ring_point()]] - `calls` [INFERRED]
 - [[round_edges()]] - `calls` [EXTRACTED]
@@ -115,4 +115,4 @@ bool prepare_torus_rings(const FaceSet::Data& d, PFace& f) {
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_12

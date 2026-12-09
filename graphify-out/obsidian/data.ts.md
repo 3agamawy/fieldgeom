@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 182 lines
+File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 187 lines
 
 Recent commits:
 
@@ -26,7 +26,7 @@ Opening comment:
 // What the service answers (apps/service/service.h) and how it is asked.
 ```
 
-> [!abstract]- Full source (182 lines)
+> [!abstract]- Full source (187 lines)
 > ```text
 > // What the service answers (apps/service/service.h) and how it is asked.
 >
@@ -83,9 +83,14 @@ Opening comment:
 >   outline: { parts: OutlinePart[]; instances: Instance[]; instances_complete: boolean };
 >   field: {
 >     solid: boolean; design: boolean; box?: [Vec, Vec]; fingerprint?: Fingerprint;
+>     // The loosest seams of the file, loosest first: the edge and its faces as the file numbers
+>     // them, and the gap in mm.
+>     seams?: Seam[];
 >     diagnostics: Issue[];
 >   };
 > }
+>
+> export interface Seam { part: number; edge: number; faces: number[]; gap: number }
 >
 > // A face as results number it: of an imported part, or of a node of a design.
 > export interface Patch {
@@ -226,6 +231,7 @@ Opening comment:
 - [[Pick]] - `contains` [EXTRACTED]
 - [[Progress]] - `contains` [EXTRACTED]
 - [[Sample_3]] - `contains` [EXTRACTED]
+- [[Seam_1]] - `contains` [EXTRACTED]
 - [[SliceRequest_1]] - `contains` [EXTRACTED]
 - [[State_5]] - `contains` [EXTRACTED]
 - [[TYPES]] - `contains` [EXTRACTED]

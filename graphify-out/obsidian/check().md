@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L512"
+location: "L514"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:512](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:512)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:514](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:514)
 
 ```cpp
 ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
@@ -42,12 +42,20 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
   scratch.vertex_seen.assign(model.vertices.size(), 0);
   std::vector<std::uint32_t> edge_stamp(model.edges.size(), 0);
   std::uint32_t stamp = 0;
+  // The gap of each edge and each vertex. What could not be measured is infinite, and stays so.
+  out.edge_gap.assign(model.edges.size(), 0.0);
+  out.vertex_gap.assign(model.vertices.size(), 0.0);
+  constexpr double kUnmeasured = std::numeric_limits<double>::infinity();
+  const auto keep = [](double& at, double g) {
+    if (std::isfinite(g)) at = std::max(at, g);
+  };
 
   for (Solid& solid : model.solids) {
     SolidCheck sc;
     ++stamp;
     // Where the largest gap of this solid was measured, for the message.
     std::string worst;
+    std::vector<std::pair<std::uint32_t, std::uint32_t>> uses;  // (edge, face) of this solid
     for (Shell& shell : solid.shells) {
       const std::uint32_t turned = turn_loops(model, shell, area_noise, scratch, diags);
       sc.shells.push_back(check_shell(model, shell, scratch, diags));
@@ -81,24 +89,16 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
                   std::string("between ") + first + " " + ref(a) + " and " + second + " " + ref(b);
             }
           };
-          if (loop.coedges.empty() && loop.vertex < model.vertices.size() && exact_surface) {
+          if (loop.coedges.empty() && loop.vertex < model.vertices.size()) {
             const Vertex& alone = model.vertices[loop.vertex];
-            gap(off(alone.point), "vertex", alone.source, "the surface of face", face.source);
-          }
-          for (const CoEdge& ce : loop.coedges) {
-            if (!valid(model, ce)) continue;
-            const Edge& e = model.edges[ce.edge];
-            const bool has_curve = e.curve < model.curves.size();
-            const CurveKind ck = has_curve ? model.curves[e.curve].kind : CurveKind::Unsupported;
-            const int steps = steps_along(model, e);
-            if (edge_stamp[ce.edge] != stamp) {
-              edge_stamp[ce.edge] = stamp;
-              ++sc.edges_by_kind[static_cast<int>(ck)];
-              Vec3 start, end;
-              if (steps != 0 && e.v0 < model.vertices.size() && e.v1 < model.vertices.size() &&
-                  point_on(model, e, e.t0, start) && point_on(model, e, e.t1, end)) {
+            if (exact_surface) {
+              const double g = off(alone.point);
+              gap(g, "vertex", alone.source, "the surface of face", face.source);
+              keep(out.vertex_gap[loop.vertex], g);
+            } else {
+              out.vertex_gap[loop.vertex] = kUnmeasured;
 ```
-*… 41 more lines: [src/brep/check.cpp:512-632](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:512)*
+*… 88 more lines: [src/brep/check.cpp:514-681](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:514)*
 <!-- context:end -->
 
 ## Connections
@@ -112,11 +112,9 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[distance_to()]] - `calls` [EXTRACTED]
-- [[is_exact()_1]] - `calls` [INFERRED]
 - [[is_freeform()]] - `calls` [INFERRED]
 - [[join_vertices()]] - `calls` [EXTRACTED]
 - [[number()]] - `calls` [EXTRACTED]
-- [[patches_of()]] - `calls` [INFERRED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[ref()]] - `calls` [EXTRACTED]

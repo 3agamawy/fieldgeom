@@ -115,7 +115,7 @@ class Formula {
 - [[i_]] - `defines` [EXTRACTED]
 - [[p__3]] - `defines` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
 - [[string_57]] - `references` [EXTRACTED]
 - [[text__1]] - `defines` [EXTRACTED]
 

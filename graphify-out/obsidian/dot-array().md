@@ -59,6 +59,6 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:164](vscode://file/C:/Users/3a
 - [[dot-value()_1]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

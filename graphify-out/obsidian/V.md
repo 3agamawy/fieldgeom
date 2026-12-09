@@ -29,7 +29,7 @@ struct V {
 - [[Near_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `references` [EXTRACTED]
-- [[beside()_1]] - `references` [EXTRACTED]
+- [[beside()]] - `references` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
 - [[distance()]] - `references` [EXTRACTED]
 - [[dot()_2]] - `references` [EXTRACTED]

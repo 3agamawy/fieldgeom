@@ -25,7 +25,6 @@ in [[compile.cpp]] · [src/compile/compile.cpp:78](vscode://file/C:/Users/3agama
 - [[dot-leaf()]] - `calls` [INFERRED]
 - [[dot-point()_1]] - `calls` [INFERRED]
 - [[Context_1]] - `defines` [EXTRACTED]
-- [[ask()_3]] - `calls` [INFERRED]
 - [[holds_apex()]] - `calls` [INFERRED]
 - [[in_frame()]] - `calls` [INFERRED]
 - [[meet()_1]] - `calls` [INFERRED]

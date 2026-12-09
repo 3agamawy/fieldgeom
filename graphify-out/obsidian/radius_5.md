@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 249"
-location: "L611"
+community: "Community 29"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_29
 ---
 
 # radius
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:611](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:611)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:40)
 
 ```cpp
-    double r, z;    // a point of the line, or the centre
-    double dr, dz;  // the line's direction
-    double radius;
+  float x, y, z;  // in the body's own frame
+  float radius;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Trace]] - `defines` [EXTRACTED]
+- [[Ball]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_29

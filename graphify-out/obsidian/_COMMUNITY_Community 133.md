@@ -1,11 +1,11 @@
 ---
 type: community
-members: 69
+members: 85
 ---
 
 # Community 133
 
-**Members:** 69 nodes
+**Members:** 85 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,55 +15,69 @@ Where its members come from:
 
 ## Members
 - [[1,478 faces (18.5%) are not exact yet on a B-spline surface or bounded by a B-spline edge]] - concept - docs/reports/P1.md
-- [[A link can open the page on one colouring and one picked edge]] - concept - apps/fg/view_page.html
-- [[A link can open the page on one slice, one layer and one probed sample]] - concept - apps/fg/view_page.html
+- [[A changed design without starting over]] - document - docs/reports/SIMULATE.md
 - [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
-- [[Click an edge the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part]] - concept - apps/fg/view_page.html
-- [[Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind]] - concept - apps/fg/view_page.html
-- [[Every item keeps the id and type of its STEP entity (SourceRef)]] - rationale - docs/ARCHITECTURE.md
+- [[A stop report of at most 12 lines after each step]] - concept - docs/COST_PLAN.md
+- [[Again, with designs answered by their formulas]] - document - docs/reports/RACE.md
+- [[Changed on 2026-12-05 GATE S1 is open; step 2 is built in parts 2a, 2b and 2c with a cost line after each, and 2d (B-spline edge curves) follows behind its own gate]] - concept - docs/COST_PLAN.md
+- [[Cost habits short specs and reports, short build output, warn before an overrun]] - rationale - docs/COST_PLAN.md
+- [[Criterion 38 the numbers]] - document - docs/reports/STEP3.md
+- [[Criterion 39 the numbers]] - document - docs/reports/STEP3.md
+- [[Current state step 1 is done, stopped at GATE S1]] - concept - docs/TASKS.md
+- [[Deferred until the user says go P4, P5, P6 and the Python bindings]] - concept - docs/COST_PLAN.md
+- [[Doubtful spots]] - document - docs/reports/SIMULATE.md
+- [[Estimated total of the four steps 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)]] - concept - docs/COST_PLAN.md
 - [[Faces 46.8% cylinder, 30.3% plane, 11.6% cone, 4.6% torus, 3.9% sphere, 2.9% B-spline. Edges 50.9% line, 38.7% circle, 9.2% B-spline]] - concept - docs/reports/P1.md
+- [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - concept - docs/COST_PLAN.md
 - [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[How it was measured]] - document - docs/reports/RACE.md
 - [[Largest file (5.83 MB) fg inspect --json takes 129 ms and 24.1 MB of peak memory]] - concept - docs/reports/P1.md
+- [[Limits]] - document - docs/reports/STEP4.md
 - [[Measured in December 2026 184 tests pass on both compilers; 37 public files load with 0 errors and 2,606 warnings]] - concept - README.md
 - [[Measured on the 37 public files 9.2% of the edges are B-splines and 1,478 of 7,987 faces (18.5%) are not exact yet]] - concept - docs/OPEN_QUESTIONS.md
-- [[Neutral, read-only B-rep data (fgbrep) Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model]] - concept - docs/ARCHITECTURE.md
-- [[Never fail silently is enforced by construction an importer produces data or a Diagnostic for every entity]] - rationale - docs/ARCHITECTURE.md
-- [[Never fail silently unsupported or malformed STEP entities are reported in the API and UI]] - rationale - docs/PROJECT_BRIEF.md
-- [[Not converted deferred, unsupported and unknown entity types, each with its count]] - concept - apps/fg/view_page.html
-- [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - concept - docs/reports/P1.md
 - [[One reader fault was found on the real files and fixed a saved view was read as an assembly placement]] - concept - docs/reports/P1.md
-- [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - concept - docs/specs/P1.md
-- [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - concept - docs/specs/P1.md
 - [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - concept - docs/reports/P1.md
 - [[P1.13 fg view, a 3D edge outline beside the inspect report]] - concept - docs/TASKS.md
-- [[R1 a fault is reported at the instance where it is found; what depends on it reports step.unusable]] - rationale - docs/DECISIONS.md
-- [[R2 a part is one group of representations that describe the same shape]] - rationale - docs/DECISIONS.md
+- [[P4 as drafted orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - concept - README.md
 - [[R3 a saved view (draughting model) places nothing]] - rationale - docs/DECISIONS.md
-- [[R4 B-spline curves of edges are read as data, for drawing and measuring only]] - rationale - docs/DECISIONS.md
-- [[R5 bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed]] - rationale - docs/DECISIONS.md
-- [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - rationale - docs/DECISIONS.md
-- [[R8 fg view holds its data as JSON in inert script blocks and builds all text with textContent]] - rationale - docs/DECISIONS.md
-- [[Reader, report and view decisions as built in P1 (R1 to R9)]] - concept - docs/DECISIONS.md
-- [[Report and model are JSON in inert script blocks; the page needs no network and no libraries]] - rationale - apps/fg/view_page.html
-- [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - rationale - docs/DECISIONS.md
+- [[RACE]] - document - docs/reports/RACE.md
+- [[README]] - document - README.md
+- [[SIMULATE]] - document - docs/reports/SIMULATE.md
+- [[STEP3]] - document - docs/reports/STEP3.md
+- [[Small changes with a fixture, and simulations an AI can call]] - document - docs/reports/SIMULATE.md
+- [[Speed test your GPU against the GTX 1080, old method against new]] - document - speedtest/README.md
 - [[Step 1 done fg inspect, fg view and the engine API]] - concept - README.md
-- [[The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges]] - concept - apps/fg/view_page.html
-- [[The browser draws and does not compute geometry picking and probing are ray casts in the engine]] - rationale - docs/ARCHITECTURE.md
-- [[The page of fg view is embedded in the tool as bytes at build time]] - concept - apps/CMakeLists.txt
-- [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
+- [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - concept - docs/COST_PLAN.md
+- [[Step 2 started on 2026-12-05 (GATE S1 open) parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate]] - concept - docs/TASKS.md
+- [[Step 2 P2 slimmed, with slices (fg probe)]] - concept - docs/COST_PLAN.md
+- [[Step 3 finish the view]] - concept - docs/COST_PLAN.md
+- [[Step 3 the view, finished]] - document - docs/reports/STEP3.md
+- [[Step 4 the GPU speed check]] - document - docs/reports/STEP4.md
+- [[The cost plan decides the order of work where it conflicts with the brief]] - rationale - docs/COST_PLAN.md
+- [[The numbers]] - document - docs/reports/STEP4.md
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - concept - docs/reports/P1.md
 - [[The view (fg view) one self-contained offline HTML page per model under outview]] - concept - docs/COST_PLAN.md
-- [[Two layers of edge pieces drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends]] - concept - apps/fg/view_page.html
-- [[Unverified the rule for the implied knots of uniform, quasi-uniform and Bezier B-spline curves]] - concept - docs/OPEN_QUESTIONS.md
+- [[Three ways in]] - document - docs/reports/SIMULATE.md
+- [[U17 the view index calls a file without a solid no solid, not failed]] - rationale - docs/DECISIONS.md
+- [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - rationale - docs/DECISIONS.md
+- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
+- [[Versions and simulations a second]] - document - docs/reports/SIMULATE.md
 - [[Viewed]] - code - apps/fg/cli.cpp
 - [[Views of the public files 6 loaded fully, 30 partly, 1 has no solid (tessellated geometry only)]] - concept - docs/reports/P1.md
-- [[WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection]] - concept - apps/fg/view_page.html
+- [[Watching the GPU work]] - document - speedtest/README.md
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - concept - docs/reports/P1.md
+- [[What is measured]] - document - speedtest/README.md
+- [[What it does not do]] - document - docs/reports/SIMULATE.md
+- [[What it tells us]] - document - docs/reports/STEP4.md
+- [[What makes it fair]] - document - speedtest/README.md
+- [[docsCOST_PLAN]] - document - docs/COST_PLAN.md
 - [[edges_2]] - code - apps/fg/cli.cpp
 - [[errors]] - code - apps/fg/cli.cpp
-- [[faces_4]] - code - apps/fg/cli.cpp
+- [[faces_3]] - code - apps/fg/cli.cpp
 - [[faces_not_exact_1]] - code - apps/fg/cli.cpp
-- [[fgview_page.html]] - document - apps/fg/view_page.html
+- [[fieldgeom against Open CASCADE and CadQuery]] - document - docs/reports/RACE.md
+- [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - concept - README.md
 - [[file_1]] - code - apps/fg/cli.cpp
 - [[html_text()]] - code - apps/fg/cli.cpp
 - [[index_page()]] - code - apps/fg/cli.cpp
@@ -71,16 +85,18 @@ Where its members come from:
 - [[not_drawn]] - code - apps/fg/cli.cpp
 - [[note_1]] - code - apps/fg/cli.cpp
 - [[page]] - code - apps/fg/cli.cpp
-- [[parts_1]] - code - apps/fg/cli.cpp
+- [[parts_2]] - code - apps/fg/cli.cpp
 - [[reportsP1]] - document - docs/reports/P1.md
+- [[reportsSTEP4]] - document - docs/reports/STEP4.md
 - [[run()_1]] - code - apps/fg/cli.cpp
 - [[solids_3]] - code - apps/fg/cli.cpp
+- [[speedtestREADME]] - document - speedtest/README.md
 - [[spline_edges]] - code - apps/fg/cli.cpp
 - [[status_6]] - code - apps/fg/cli.cpp
-- [[string_13]] - code
+- [[string_14]] - code
 - [[string_view_7]] - code
 - [[uint64_t_7]] - code
-- [[vector_19]] - code
+- [[vector_20]] - code
 - [[view()]] - code - apps/fg/cli.cpp
 - [[warnings]] - code - apps/fg/cli.cpp
 
@@ -92,39 +108,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 78]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 310]]
-- 6 edges to [[_COMMUNITY_Community 200]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 199]]
-- 3 edges to [[_COMMUNITY_Community 204]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 280]]
-- 2 edges to [[_COMMUNITY_Community 47]]
+- 11 edges to [[_COMMUNITY_Community 78]]
+- 8 edges to [[_COMMUNITY_Community 200]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 289]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 311]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 204]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 168]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Real Files Tests]]
+- 1 edge to [[_COMMUNITY_Community 206]]
+- 1 edge to [[_COMMUNITY_Community 297]]
+- 1 edge to [[_COMMUNITY_Community 333]]
 - 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[view()]] - degree 17, connects to 6 communities
+- [[README]] - degree 28, connects to 14 communities
+- [[view()]] - degree 17, connects to 7 communities
 - [[run()_1]] - degree 10, connects to 6 communities
-- [[inspect()]] - degree 11, connects to 5 communities
-- [[reportsP1]] - degree 11, connects to 4 communities
-- [[The view (fg view) one self-contained offline HTML page per model under outview]] - degree 9, connects to 4 communities
+- [[The view (fg view) one self-contained offline HTML page per model under outview]] - degree 9, connects to 5 communities
+- [[inspect()]] - degree 11, connects to 3 communities

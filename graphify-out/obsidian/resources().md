@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L342"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:342](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:342)
+in [[scene.cpp]] · [src/api/scene.cpp:340](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:340)
 
 ```cpp
 compile::Resources resources(const Scene& scene) {

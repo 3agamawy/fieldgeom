@@ -36,7 +36,7 @@ Where its members come from:
 - [[entries_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[eps]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face_at_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[faces_14]] - code - include/fieldgeom/brep/brick_tree.h
+- [[faces_15]] - code - include/fieldgeom/brep/brick_tree.h
 - [[faces32]] - code - include/fieldgeom/brep/brick_tree.h
 - [[far_error_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fine_of()]] - code - include/fieldgeom/brep/brick_tree.h
@@ -47,7 +47,7 @@ Where its members come from:
 - [[mid_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[most_cells]] - code - include/fieldgeom/brep/brick_tree.h
 - [[most_error_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[nodes_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[nodes_7]] - code - include/fieldgeom/brep/brick_tree.h
 - [[open_8]] - code - include/fieldgeom/brep/brick_tree.h
 - [[piece_tree]] - code - include/fieldgeom/brep/brick_tree.h
 - [[pieces_9]] - code - include/fieldgeom/brep/brick_tree.h
@@ -57,12 +57,12 @@ Where its members come from:
 - [[scan()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[sides()_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[slack_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[tolerance_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[tolerance_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[trim_nodes]] - code - include/fieldgeom/brep/brick_tree.h
 - [[trim_sides]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vector_106]] - code
+- [[vector_107]] - code
 - [[view_17]] - code - include/fieldgeom/brep/brick_tree.h
 - [[word_count]] - code - include/fieldgeom/brep/brick_tree.h
 - [[words_3]] - code - include/fieldgeom/brep/brick_tree.h
@@ -77,17 +77,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 21 edges to [[_COMMUNITY_Community 95]]
-- 5 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 60]]
 - 4 edges to [[_COMMUNITY_Community 106]]
 - 4 edges to [[_COMMUNITY_Community 129]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 39]]
 - 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 131]]
 - 2 edges to [[_COMMUNITY_Community 234]]
 - 2 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 323]]
 - 1 edge to [[_COMMUNITY_Community 336]]
 - 1 edge to [[_COMMUNITY_Community 269]]
 - 1 edge to [[_COMMUNITY_Community 160]]
@@ -95,12 +96,12 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 86]]
 - 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
 - [[brick_tree.h]] - degree 36, connects to 14 communities
-- [[Tables]] - degree 29, connects to 4 communities
+- [[Tables]] - degree 29, connects to 5 communities
 - [[Tree]] - degree 22, connects to 4 communities
 - [[build_tree()]] - degree 9, connects to 4 communities
 - [[fine_of()]] - degree 7, connects to 4 communities

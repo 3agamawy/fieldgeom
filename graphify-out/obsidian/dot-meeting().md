@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 20"
+community: "Community 278"
 location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_278
 ---
 
 # .meeting()
@@ -42,9 +42,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:346](vscode://file/C:/Users/3agamawy
 - [[Box3]] - `references` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_9]] - `references` [EXTRACTED]
+- [[Curve_13]] - `references` [EXTRACTED]
 - [[add()_1]] - `calls` [EXTRACTED]
 - [[meet()_1]] - `calls` [INFERRED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_278

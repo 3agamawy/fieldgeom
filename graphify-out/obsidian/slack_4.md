@@ -18,7 +18,7 @@ in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:37](vscode://file/C:/User
 
 ```cpp
   std::vector<std::uint32_t> leaf;  // of each place
-  double slack = 0.0;               // what the gaps of the files add to every bound
+  double slack = 0.0;               // what the gaps of the files add to any bound: the largest
 ```
 <!-- context:end -->
 

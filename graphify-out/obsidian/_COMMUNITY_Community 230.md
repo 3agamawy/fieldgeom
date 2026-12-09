@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 18
 ---
 
 # Community 230
 
-**Members:** 15 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()]] - code - src/core/json_value.cpp
-- [[H4 the JSON reader is our own, limited to 64 MiB and 64 levels of nesting]] - rationale - docs/DECISIONS.md
-- [[JsonError]] - code - include/fieldgeom/core/json_value.h
-- [[JsonLimits]] - code - include/fieldgeom/core/json_value.h
-- [[JsonValueget()]] - code - src/core/json_value.cpp
-- [[column]] - code - include/fieldgeom/core/json_value.h
-- [[line_3]] - code - include/fieldgeom/core/json_value.h
-- [[max_bytes]] - code - include/fieldgeom/core/json_value.h
-- [[max_depth]] - code - include/fieldgeom/core/json_value.h
-- [[message]] - code - include/fieldgeom/core/json_value.h
-- [[parse_json()]] - code - src/core/json_value.cpp
-- [[size_t_26]] - code
-- [[string_49]] - code
-- [[string_view_16]] - code
-- [[uint32_t_43]] - code
+- [[Profile]] - code - tests/shell_test.cpp
+- [[Side_3]] - code - tests/shell_test.cpp
+- [[along()_1]] - code - tests/shell_test.cpp
+- [[arc_frame()]] - code - tests/shell_test.cpp
+- [[centre_2]] - code - tests/shell_test.cpp
+- [[corners_2]] - code - tests/shell_test.cpp
+- [[draw_out()]] - code - tests/shell_test.cpp
+- [[drawn_out()]] - code - tests/shell_test.cpp
+- [[from_1]] - code - tests/shell_test.cpp
+- [[in_plane()_1]] - code - tests/shell_test.cpp
+- [[inside]] - code - tests/shell_test.cpp
+- [[left_2]] - code - tests/shell_test.cpp
+- [[radius_3]] - code - tests/shell_test.cpp
+- [[regions]] - code - tests/shell_test.cpp
+- [[sides]] - code - tests/shell_test.cpp
+- [[sweep_of()]] - code - tests/shell_test.cpp
+- [[to_2]] - code - tests/shell_test.cpp
+- [[uint32_t_45]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,15 +41,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 310]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 177]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[parse_json()]] - degree 10, connects to 5 communities
-- [[JsonError]] - degree 9, connects to 2 communities
-- [[JsonLimits]] - degree 8, connects to 2 communities
-- [[JsonValueget()]] - degree 3, connects to 2 communities
-- [[string_view_16]] - degree 5, connects to 1 community
+- [[Profile]] - degree 16, connects to 3 communities
+- [[drawn_out()]] - degree 5, connects to 3 communities
+- [[Side_3]] - degree 11, connects to 2 communities
+- [[arc_frame()]] - degree 8, connects to 2 communities
+- [[draw_out()]] - degree 8, connects to 2 communities

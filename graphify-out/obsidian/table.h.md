@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 284"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_40
 ---
 
 # table.h
@@ -100,6 +100,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Memory]] - `contains` [EXTRACTED]
 - [[Table]] - `contains` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
@@ -107,10 +108,9 @@ Opening comment:
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_40

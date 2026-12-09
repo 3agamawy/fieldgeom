@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 20
 ---
 
 # Community 92
 
-**Members:** 28 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,6 @@ Where its members come from:
 
 ## Members
 - [[AModelWithoutSolidsHasNoBox]] - code
-- [[Box_1]] - code - tests/report_test.cpp
 - [[EveryModelHasAStoredReportAndNoReportIsLeftOver]] - code
 - [[IsWhatInspectPrints]] - code
 - [[NamesTheFileWithoutItsFolders]] - code
@@ -28,20 +27,13 @@ Where its members come from:
 - [[TheLayoutIsFixed]] - code
 - [[TheTextFormSaysTheSame]] - code
 - [[TheTotalBoxHoldsEveryPlacedPart]] - code
-- [[Transform_6]] - code
-- [[max_3]] - code - tests/report_test.cpp
-- [[min_3]] - code - tests/report_test.cpp
 - [[model_names()]] - code - tests/report_test.cpp
 - [[path_10]] - code
-- [[placed_10]] - code - tests/report_test.cpp
 - [[read_file()_5]] - code - tests/report_test.cpp
 - [[read_model()]] - code - tests/report_test.cpp
 - [[string_110]] - code
-- [[uint32_t_83]] - code
-- [[uint64_t_45]] - code
 - [[update_wanted()_1]] - code - tests/report_test.cpp
 - [[vector_119]] - code
-- [[walk()_2]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,16 +43,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 311]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[TEST()_34]] - degree 16, connects to 3 communities
+- [[TEST()_34]] - degree 16, connects to 4 communities
 - [[TEST_P()_2]] - degree 7, connects to 3 communities
-- [[walk()_2]] - degree 8, connects to 2 communities
-- [[Box_1]] - degree 7, connects to 2 communities
 - [[read_model()]] - degree 6, connects to 2 communities
+- [[read_file()_5]] - degree 5, connects to 1 community
+- [[model_names()]] - degree 4, connects to 1 community

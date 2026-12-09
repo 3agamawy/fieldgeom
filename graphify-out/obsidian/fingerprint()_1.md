@@ -109,7 +109,7 @@ int fingerprint(const std::vector<std::string>& args, std::string& out, std::str
 - [[run()_1]] - `calls` [INFERRED]
 - [[shape()]] - `calls` [EXTRACTED]
 - [[short_number()]] - `calls` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

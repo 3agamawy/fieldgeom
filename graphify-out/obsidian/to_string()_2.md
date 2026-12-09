@@ -39,6 +39,5 @@ const char* to_string(JobState s) noexcept {
 - [[dot-finish()_4]] - `calls` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[view_json()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 16
 ---
 
 # Community 271
 
-**Members:** 21 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,22 +19,17 @@ Where its members come from:
 - [[Compile]] - code
 - [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - code
 - [[LeavesUnderTheSameTransformsShareAnInstance]] - code
+- [[Op_7]] - code
 - [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - code
 - [[RefusesAFrameThatIsNotRigid]] - code
 - [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - code
-- [[SceneOptions]] - code - tests/scene_support.h
 - [[SuppressedInputsOfABooleanAreLeftOut_1]] - code
-- [[TEST()_14]] - code - tests/compile_test.cpp
+- [[TEST()_17]] - code - tests/compile_test.cpp
 - [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - code
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_8]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_2]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[codes()_1]] - code - tests/compile_test.cpp
+- [[ops()]] - code - tests/compile_test.cpp
+- [[string_61]] - code
+- [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +39,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 207]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 33]]
 - 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 267]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 19, connects to 5 communities
-- [[random_part()]] - degree 10, connects to 3 communities
-- [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_frame()_2]] - degree 6, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
+- [[TEST()_17]] - degree 19, connects to 6 communities
+- [[codes()_1]] - degree 5, connects to 2 communities
+- [[ops()]] - degree 5, connects to 2 communities

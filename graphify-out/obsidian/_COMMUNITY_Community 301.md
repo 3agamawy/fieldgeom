@@ -16,11 +16,11 @@ Where its members come from:
 ## Members
 - [[Answer]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[bound_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[face_22]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[face_23]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gx_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gy_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gz_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[solid_9]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[solid_10]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[state_7]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[value_6]] - code - include/fieldgeom/brep/brick_kernel.h
 

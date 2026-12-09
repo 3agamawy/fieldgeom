@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 260"
-location: "L19"
+community: "Community 235"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_235
 ---
 
 # box
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.h]] · [src/brep/patch_pieces.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:19)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:100)
 
 ```cpp
-  std::uint32_t tree = 0;  // as PieceNode::child
-  double error = 0.0;      // the face is within this of its pieces, float32 included
-  Box3 box;
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
+  Box3 box;   // contains the part
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PartOfFace]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_235

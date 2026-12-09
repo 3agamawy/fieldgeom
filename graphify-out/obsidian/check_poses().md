@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
 community: "Community 29"
-location: "L87"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:87)
+in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:89)
 
 ```cpp
 std::string check_poses(std::span<const Ball> body, const Poses& poses, std::size_t runs,
@@ -56,10 +56,10 @@ std::string check_poses(std::span<const Ball> body, const Poses& poses, std::siz
 
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
-- [[Poses_2]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
-- [[size_t_37]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
 - [[span_22]] - `references` [EXTRACTED]
-- [[string_64]] - `references` [EXTRACTED]
+- [[string_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

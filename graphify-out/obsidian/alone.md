@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 82"
-location: "L238"
+community: "Community 325"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_325
 ---
 
 # alone
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:238)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:40)
 
-```text
-  View alone;
+```cpp
+  // One solid: what its gaps add at each place instead (docs/specs/P2.md, section 14). Null with
+  // several, which may be near each other's gaps.
+  std::shared_ptr<const brep::FaceSet> alone;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solids]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_325

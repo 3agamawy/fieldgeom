@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view_slices.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 199"
-location: "L36"
+community: "Community 171"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_171
 ---
 
 # put()
@@ -14,25 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:36)
+in [[service.cpp]] · [apps/service/service.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:98)
 
 ```cpp
-// The bytes of a number, lowest first, whatever the machine.
-template <typename Bits>
-void put(std::vector<unsigned char>& out, Bits bits) {
-  for (std::size_t k = 0; k < sizeof(Bits); ++k) {
-    out.push_back(static_cast<unsigned char>((bits >> (8 * k)) & 0xff));
-  }
+void put(JsonWriter& w, const Vec3& v) {
+  w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[put_f32()]] - `calls` [EXTRACTED]
-- [[put_f32_up()]] - `calls` [EXTRACTED]
-- [[put_f64()]] - `calls` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
-- [[view_slices.cpp]] - `contains` [EXTRACTED]
-- [[view_slices_json()]] - `calls` [EXTRACTED]
+- [[JsonWriter]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[map_pack()]] - `calls` [EXTRACTED]
+- [[service.cpp]] - `contains` [EXTRACTED]
+- [[view_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_171

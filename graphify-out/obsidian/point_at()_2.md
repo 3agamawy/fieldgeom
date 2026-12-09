@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 190"
-location: "L610"
+community: "Community 320"
+location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_320
 ---
 
 # point_at()
@@ -14,29 +14,38 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:610](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:610)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:420](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:420)
 
 ```cpp
-SurfacePoint point_at(const PatchSurface& s, double u, double v) {
-  double a = 0.0;
-  double b = 0.0;
-  const std::size_t i = patch::cell(s.ku, u, a);
-  const std::size_t j = patch::cell(s.kv, v, b);
-  const std::size_t at = (i * (s.kv.size() - 1) + j) * static_cast<std::size_t>(s.size());
-  const SurfacePoint q = patch::divided(patch::evaluate(&s.points[at], s.du, s.dv, a, b));
-  const double pu = 1.0 / (s.ku[i + 1] - s.ku[i]);
-  const double pv = 1.0 / (s.kv[j + 1] - s.kv[j]);
-  return {q.at, pu * q.u, pv * q.v, (pu * pu) * q.uu, (pu * pv) * q.uv, (pv * pv) * q.vv};
+Vec3 point_at(const Curve& c, double t) noexcept {
+  switch (c.kind) {
+    case CurveKind::Line:
+      return c.frame.origin + t * c.frame.x;
+    case CurveKind::Circle:
+      return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
+             (c.params[0] * std::sin(t)) * c.frame.y;
+    case CurveKind::Ellipse:
+      return c.frame.origin + (c.params[0] * std::cos(t)) * c.frame.x +
+             (c.params[1] * std::sin(t)) * c.frame.y;
+    case CurveKind::Hyperbola: {
+      const double down = 1.0 - t * t;
+      return c.frame.origin + (c.params[0] * (1.0 + t * t) / down) * c.frame.x +
+             (2.0 * c.params[1] * t / down) * c.frame.y;
+    }
+    case CurveKind::Parabola:
+      return c.frame.origin + (c.params[0] * t * t) * c.frame.x +
+             (2.0 * c.params[0] * t) * c.frame.y;
+    default:
+      return c.frame.origin;
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `calls` [INFERRED]
-- [[PatchFacemiddle()]] - `calls` [EXTRACTED]
-- [[PatchFacenormal_near()]] - `calls` [EXTRACTED]
-- [[PatchSurface]] - `references` [EXTRACTED]
-- [[SurfacePoint]] - `references` [EXTRACTED]
-- [[patch.cpp]] - `contains` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[brepcheck.cpp]] - `contains` [EXTRACTED]
+- [[middle_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_320

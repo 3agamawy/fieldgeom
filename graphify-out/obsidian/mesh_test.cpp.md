@@ -339,9 +339,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[Drawn]] - `contains` [EXTRACTED]
-- [[TEST()_23]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
+- [[TEST()_25]] - `contains` [EXTRACTED]
 - [[Triangle]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -357,7 +358,6 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[open_sides()]] - `contains` [EXTRACTED]
 - [[print()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]

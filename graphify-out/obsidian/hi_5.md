@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 163"
-location: "L140"
+community: "Community 187"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_187
 ---
 
 # hi
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:140)
+in [[curves.h]] · [src/boundary/curves.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:53)
 
 ```cpp
-struct Point {  // the sum of the two, from the centre
-  V hi, lo;
+  double lo = 0.0;  // the stretch of the parameter that matters
+  double hi = kTurn;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Point]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_187

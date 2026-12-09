@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 32"
-location: "L425"
+community: "Community 122"
+location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_122
 ---
 
 # .view()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::view` · in [[service.cpp]] · [apps/service/service.cpp:425](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:425)
+`fg::service::Service::Impl::view` · in [[service.cpp]] · [apps/service/service.cpp:455](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:455)
 
 ```cpp
   // ------------------------------------------------------------------ questions
@@ -31,7 +31,7 @@ tags:
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 - [[view_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_122

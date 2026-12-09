@@ -17,10 +17,10 @@ Where its members come from:
 - [[Tally_2]] - code - tests/bricks_test.cpp
 - [[compare()]] - code - tests/bricks_test.cpp
 - [[in_gaps]] - code - tests/bricks_test.cpp
-- [[points_11]] - code - tests/bricks_test.cpp
+- [[points_9]] - code - tests/bricks_test.cpp
 - [[redone]] - code - tests/bricks_test.cpp
 - [[report()]] - code - tests/bricks_test.cpp
-- [[string_44]] - code
+- [[string_42]] - code
 - [[unknown_3]] - code - tests/bricks_test.cpp
 - [[used_2]] - code - tests/bricks_test.cpp
 - [[worst_bound]] - code - tests/bricks_test.cpp

@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_16]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_10]] - code
-- [[Part_11]] - code
-- [[face_17]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info]] - code - apps/fg/probe.cpp
-- [[node_11]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
-- [[part_12]] - code - apps/fg/probe.cpp
-- [[surface_12]] - code - apps/fg/probe.cpp
+- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
+- [[Digest]] - code - include/fieldgeom/core/sha256.h
+- [[Sha256Sha256()]] - code - src/core/sha256.cpp
+- [[Sha256block()]] - code - src/core/sha256.cpp
+- [[Sha256finish()]] - code - src/core/sha256.cpp
+- [[Sha256update()]] - code - src/core/sha256.cpp
+- [[sha256()]] - code - src/core/sha256.cpp
+- [[sha256.cpp]] - code - src/core/sha256.cpp
+- [[span_18]] - code
+- [[string_59]] - code
+- [[to_hex()]] - code - src/core/sha256.cpp
+- [[uint8_t_4]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 310]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 4 communities
+- [[sha256.cpp]] - degree 9, connects to 3 communities
+- [[Digest]] - degree 6, connects to 3 communities
+- [[to_hex()]] - degree 5, connects to 2 communities
+- [[Sha256update()]] - degree 5, connects to 1 community
+- [[sha256()]] - degree 5, connects to 1 community

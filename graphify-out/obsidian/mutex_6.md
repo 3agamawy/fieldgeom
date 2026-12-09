@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 32"
+community: "Community 278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_278
 ---
 
 # mutex
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Model_2]] - `references` [EXTRACTED]
-- [[Work]] - `references` [EXTRACTED]
-- [[impl_]] - `references` [EXTRACTED]
+- [[MemoryImpl]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_278

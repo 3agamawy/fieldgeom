@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 248"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_248
 ---
 
 # Edge
@@ -39,13 +39,13 @@ struct Edge {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[curve_10]] - `defines` [EXTRACTED]
+- [[curve_12]] - `defines` [EXTRACTED]
 - [[same_sense_1]] - `defines` [EXTRACTED]
-- [[source_5]] - `defines` [EXTRACTED]
-- [[t0_3]] - `defines` [EXTRACTED]
-- [[t1_3]] - `defines` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
+- [[t0_4]] - `defines` [EXTRACTED]
+- [[t1_4]] - `defines` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
 - [[v0_4]] - `defines` [EXTRACTED]
 - [[v1_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_248

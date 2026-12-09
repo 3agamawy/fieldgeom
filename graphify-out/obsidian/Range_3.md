@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 340"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_340
 ---
 
 # Range
@@ -30,8 +30,8 @@ tags:
 ## Connections
 - [[dot-product()_2]] - `references` [EXTRACTED]
 - [[PatchExport]] - `contains` [EXTRACTED]
-- [[middle_1]] - `defines` [EXTRACTED]
-- [[off_5]] - `defines` [EXTRACTED]
-- [[with]] - `defines` [EXTRACTED]
+- [[middle_2]] - `defines` [EXTRACTED]
+- [[off_6]] - `defines` [EXTRACTED]
+- [[with_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_340

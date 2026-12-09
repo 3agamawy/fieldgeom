@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 677 lines
+File [src/brep/face_set.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp) · 717 lines
 
 Recent commits:
 
@@ -42,7 +42,7 @@ Opening comment:
 // from the feature the nearest point lies on.
 ```
 
-> [!abstract]- Full source (677 lines)
+> [!abstract]- Full source (717 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -442,6 +442,35 @@ Opening comment:
 >   return least;
 > }
 >
+> double FaceSet::gaps_near(const Vec3& p, double upper) const {
+>   const Data& d = *data_;
+>   // A face can be the nearest of the solid the file means only if its stated distance is within
+>   // what the gaps of the whole solid add of the nearest one's (docs/specs/P2.md, section 14).
+>   const double reach = upper + d.slack + 64.0 * 2.3e-16 * (norm(p) + d.reach);
+>   if (!(reach < kInf)) {
+>     return d.slack;
+>   }
+>   // The faces are sorted by their gaps, largest first: the first within reach has the largest.
+>   // Past kMostLooks of them the next one's gap is taken, which is no smaller than what is left.
+>   constexpr std::size_t kMostLooks = 32;
+>   double gap = 0.0;
+>   for (std::size_t i = 0; i < d.loose.size(); ++i) {
+>     if (i == kMostLooks || box_distance(d.loose[i].box, p) <= reach) {
+>       gap = d.loose[i].gap;
+>       break;
+>     }
+>   }
+>   return std::min(d.slack, 2.0 * gap + 64.0 * 2.3e-16 * (1.0 + d.reach));
+> }
+>
+> std::vector<std::pair<std::uint32_t, double>> FaceSet::face_gaps() const {
+>   std::vector<std::pair<std::uint32_t, double>> out;
+>   for (const Data::Loose& l : data_->loose) {
+>     out.emplace_back(data_->faces[l.face].model_face, l.gap);
+>   }
+>   return out;
+> }
+>
 > // On a surface that passes through itself: is this piece of it the boundary of the solid, or does
 > // it lie inside? Places beside it know. The distance changes by no more than the way there, so what
 > // is known there holds here with that much added. Where some are inside and some outside, the
@@ -456,7 +485,7 @@ Opening comment:
 >   for (int k = 0; k < 14 && !(inside && outside); ++k) {
 >     const Vec3 to = (k % 2 == 0 ? 1.0 : -1.0) * (k < 2 ? out.gradient : kRays[k / 2 - 1]);
 >     const Vec3 x = q + beside(*data_) * to;
->     FaceSetSample there = eval(x, {query.hierarchy, false, false});
+>     FaceSetSample there = eval(x, {query.hierarchy, false, false, false});
 >     const double way = norm(x - p) * (1.0 + 1e-14);
 >     int around = 0;
 >     if (!there.lower_ok && !there.upper_ok &&
@@ -584,12 +613,19 @@ Opening comment:
 >   const double widen = d.slack + 64.0 * 2.3e-16 * norm(p);
 >   const double a = std::nextafter(lo - widen, -kInf);
 >   double b = std::nextafter(best + widen, kInf);
+>   // What is stated adds only the gaps that can matter here (docs/specs/P2.md, section 14). So does
+>   // the one decision that rests on it, whether the band holds the surface. Every other decision
+>   // keeps the gaps of the whole solid.
+>   out.gaps = query.gaps_here ? gaps_near(p, best) : d.slack;
+>   const double here = out.gaps + 64.0 * 2.3e-16 * norm(p);
+>   const double a_here = std::nextafter(lo - here, -kInf);
+>   double b_here = std::nextafter(best + here, kInf);
 >   const double dark = unevaluated(p);
 >   out.clear = std::max(0.0, std::min(a, dark));
 >
 >   int sign = 0;
 >   bool exact = true;  // the surface nearest to p is the boundary of the solid there
->   if (!(a > 0.0)) {
+>   if (!(a_here > 0.0)) {
 >     out.sign_by = SignBy::Surface;
 >     exact = !d.info.crossing;
 >   } else if (d.info.closed) {
@@ -658,7 +694,7 @@ Opening comment:
 >           double clear = out.clear;
 >           for (int step = 0; step < 48 && sign == 0 && clear > 1e-6; ++step) {
 >             q = q + (0.9 * clear) * kRays[k];
->             const FaceSetSample there = eval(q, {query.hierarchy, false, false});
+>             const FaceSetSample there = eval(q, {query.hierarchy, false, false, false});
 >             if (there.lower_ok && there.value.lo() > 0.0) {
 >               sign = 1;
 >             } else if (there.upper_ok && there.value.hi() < 0.0) {
@@ -675,12 +711,15 @@ Opening comment:
 >           boundary_at(d, s, p, out.closest.mid(), sign < 0, way)) {
 >         exact = true;
 >         b = std::max(b, way);
+>         b_here = std::max(b_here, way);
 >       }
 >     }
 >   }
->   out.value = sign > 0 ? Interval(a, b) : (sign < 0 ? Interval(-b, -a) : Interval(-b, b));
+>   out.value = sign > 0 ? Interval(a_here, b_here)
+>                        : (sign < 0 ? Interval(-b_here, -a_here) : Interval(-b_here, b_here));
 >   if (!d.info.closed) {
->     out.value = Interval(std::max(a, 0.0), b);  // no inside: the plain distance to the faces
+>     // No inside: the plain distance to the faces.
+>     out.value = Interval(std::max(a_here, 0.0), b_here);
 >   }
 >
 >   // A face that is not evaluated may be nearer than everything found. Then nothing is promised.
@@ -711,6 +750,7 @@ Opening comment:
 >   }
 >   if (d.info.crossing && out.sign_by == SignBy::Surface && query.walk && !shadowed) {
 >     on_crossing_surface(p, b, query, out);
+>     out.gaps = d.slack;  // the places beside it answered with the gaps of the whole solid
 >   }
 >   // The file's curves lie within the tolerance of its surfaces, so a point of the surface as
 >   // the file states it is that near to the point found.
@@ -727,6 +767,8 @@ Opening comment:
 ## Connections
 - [[FaceSetFaceSet()]] - `contains` [EXTRACTED]
 - [[FaceSeteval()]] - `contains` [EXTRACTED]
+- [[FaceSetface_gaps()]] - `contains` [EXTRACTED]
+- [[FaceSetgaps_near()]] - `contains` [EXTRACTED]
 - [[FaceSetin_trim()]] - `contains` [EXTRACTED]
 - [[FaceSetinfo()]] - `contains` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `contains` [EXTRACTED]
@@ -735,7 +777,7 @@ Opening comment:
 - [[Hit]] - `contains` [EXTRACTED]
 - [[Scratch_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[beside()]] - `contains` [EXTRACTED]
+- [[beside()_1]] - `contains` [EXTRACTED]
 - [[boundary_at()]] - `contains` [EXTRACTED]
 - [[box_distance()]] - `contains` [EXTRACTED]
 - [[by_rays()]] - `contains` [EXTRACTED]

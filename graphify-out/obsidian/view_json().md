@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 32"
+community: "Community 122"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_122
 ---
 
 # view_json()
@@ -43,6 +43,36 @@ std::string view_json(const api::Scene& scene) {
     w.key("equation").text(print.formula);
     w.end_object();
   }
+  // The loosest seams of the file, loosest first (plans/VIEWER_FIXES.md, item 5): the edge, the
+  // faces that meet there, and the gap. Each as the file numbers it.
+  struct Loose {
+    std::size_t part;
+    const brep::Seam* seam;
+  };
+  std::vector<Loose> loose;
+  for (std::size_t p = 0; p < scene.import.parts.size(); ++p) {
+    for (const brep::SolidCheck& solid : scene.import.parts[p].check.solids) {
+      for (const brep::Seam& seam : solid.loosest) loose.push_back({p, &seam});
+    }
+  }
+  std::stable_sort(loose.begin(), loose.end(),
+                   [](const Loose& a, const Loose& b) { return a.seam->gap > b.seam->gap; });
+  loose.resize(std::min(loose.size(), brep::kLoosestSeams));
+  w.key("seams").begin_array();
+  for (const Loose& l : loose) {
+    const brep::Model& model = scene.import.parts[l.part].model;
+    w.begin_object(true);
+    w.key("part").count(l.part);
+    w.key("edge").count(model.edges[l.seam->edge].source.entity_id);
+    w.key("faces").begin_array(true);
+    for (const std::uint32_t f : l.seam->faces) {
+      if (f < model.faces.size()) w.count(model.faces[f].source.entity_id);
+    }
+    w.end_array();
+    w.key("gap").number(l.seam->gap);
+    w.end_object();
+  }
+  w.end_array();
   w.key("diagnostics").begin_array();
   for (const Diagnostic& d : scene.diagnostics.items()) {
     w.begin_object();
@@ -64,10 +94,9 @@ std::string view_json(const api::Scene& scene) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[dot-view()_2]] - `calls` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Scene_20]] - `references` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[to_string()_2]] - `calls` [INFERRED]
+- [[string_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_122

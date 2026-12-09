@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L403"
+location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::on_crossing_surface` · in [[face_set.cpp]] · [src/brep/face_set.cpp:403](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:403)
+`fg::brep::FaceSet::on_crossing_surface` · in [[face_set.cpp]] · [src/brep/face_set.cpp:432](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:432)
 
 ```cpp
 // On a surface that passes through itself: is this piece of it the boundary of the solid, or does
@@ -31,7 +31,7 @@ void FaceSet::on_crossing_surface(const Vec3& p, double off, const FaceSetQuery&
   for (int k = 0; k < 14 && !(inside && outside); ++k) {
     const Vec3 to = (k % 2 == 0 ? 1.0 : -1.0) * (k < 2 ? out.gradient : kRays[k / 2 - 1]);
     const Vec3 x = q + beside(*data_) * to;
-    FaceSetSample there = eval(x, {query.hierarchy, false, false});
+    FaceSetSample there = eval(x, {query.hierarchy, false, false, false});
     const double way = norm(x - p) * (1.0 + 1e-14);
     int around = 0;
     if (!there.lower_ok && !there.upper_ok &&
@@ -77,7 +77,7 @@ void FaceSet::on_crossing_surface(const Vec3& p, double off, const FaceSetQuery&
 - [[FaceSetQuery]] - `references` [EXTRACTED]
 - [[FaceSetSample]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[beside()]] - `calls` [EXTRACTED]
+- [[beside()_1]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[follow_ray()]] - `calls` [EXTRACTED]
 - [[scratch_for()]] - `calls` [EXTRACTED]

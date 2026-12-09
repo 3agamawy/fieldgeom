@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 17"
-location: "L447"
+community: "Community 261"
+location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_261
 ---
 
 # check
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:447](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:447)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:347)
 
 ```cpp
-  std::size_t check = 20000;
+  std::size_t check = 1'000'000;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings_1]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_261

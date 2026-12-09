@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 225"
+community: "Community 40"
 location: "L194"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # L12: a datum holds fixed numbers or parameters: point, axis, plane or frame
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:202](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_225
+#graphify/rationale #graphify/INFERRED #community/Community_40

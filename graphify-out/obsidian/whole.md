@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 325"
-location: "L42"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:42)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:46)
 
 ```cpp
   // When the card cannot hold the bricks of the one solid at once (plans/VIEWER_FIXES.md, item 4):

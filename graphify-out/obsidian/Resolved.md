@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 80"
+community: "Community 45"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_45
 ---
 
 # Resolved
@@ -27,10 +27,10 @@ struct Resolved {
 ## Connections
 - [[FaceOrigin]] - `references` [EXTRACTED]
 - [[Found_2]] - `references` [EXTRACTED]
-- [[faces_15]] - `defines` [EXTRACTED]
+- [[faces_11]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[how]] - `defines` [EXTRACTED]
 - [[resolve()]] - `references` [EXTRACTED]
-- [[vector_112]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_45

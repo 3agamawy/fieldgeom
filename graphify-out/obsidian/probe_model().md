@@ -1,12 +1,12 @@
 ---
 source_file: "bench/main.cpp"
 type: "code"
-community: "Community 295"
+community: "Community 303"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_295
+  - community/Community_303
 ---
 
 # probe_model()
@@ -85,4 +85,4 @@ void probe_model(fg::bench::Context& ctx, const char* file) {
 - [[benchmain.cpp]] - `contains` [EXTRACTED]
 - [[main()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_295
+#graphify/code #graphify/EXTRACTED #community/Community_303

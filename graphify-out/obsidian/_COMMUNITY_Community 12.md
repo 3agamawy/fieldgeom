@@ -1,11 +1,11 @@
 ---
 type: community
-members: 71
+members: 69
 ---
 
 # Community 12
 
-**Members:** 71 nodes
+**Members:** 69 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,77 +14,75 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-hi()]] - code - include/fieldgeom/core/interval.h
-- [[dot-lo()]] - code - include/fieldgeom/core/interval.h
-- [[dot-offer()]] - code - src/prim/primitive.cpp
-- [[dot-one_root()]] - code - src/brep/bezier.cpp
-- [[dot-range()_3]] - code - src/eval/reference.cpp
-- [[dot-solve()]] - code - src/brep/bezier.cpp
+- [[Data_1]] - code - src/step/part21.cpp
 - [[Ends_1]] - code - src/brep/trim.cpp
-- [[Interval]] - code - include/fieldgeom/core/interval.h
 - [[Maybe]] - code - include/fieldgeom/brep/kernel.h
 - [[No]] - code - include/fieldgeom/brep/kernel.h
+- [[PFace]] - code - src/brep/face_set_data.h
 - [[Path]] - code - src/brep/trim.cpp
-- [[Range_4]] - code
-- [[Root]] - code - include/fieldgeom/brep/kernel.h
 - [[Tri]] - code - include/fieldgeom/brep/kernel.h
 - [[Yes]] - code - include/fieldgeom/brep/kernel.h
 - [[a]] - code - src/brep/trim.cpp
-- [[above()]] - code - src/brep/trim.cpp
-- [[arc_between()]] - code - src/brep/face_set_build.cpp
+- [[apex]] - code - src/brep/face_set_data.h
+- [[apex_clear]] - code - src/brep/face_set_data.h
+- [[around]] - code - src/brep/face_set_data.h
 - [[big]] - code - src/brep/trim.cpp
 - [[both()]] - code - src/brep/face_set_data.h
-- [[certainly_less()]] - code - include/fieldgeom/core/interval.h
+- [[box_5]] - code - src/brep/face_set_data.h
+- [[boxed]] - code - src/brep/face_set_data.h
 - [[cross_edge()]] - code - src/brep/trim.cpp
 - [[cross_pieces()]] - code - src/brep/trim.cpp
 - [[d]] - code - src/brep/trim.cpp
-- [[direction()]] - code - include/fieldgeom/core/ivec.h
+- [[edge()]] - code - bench/freeform_trial.cpp
+- [[exact_1]] - code - src/brep/face_set_data.h
+- [[for_edges()]] - code - src/brep/face_set_data.h
+- [[free]] - code - src/brep/face_set_data.h
+- [[g]] - code - src/brep/face_set_data.h
 - [[g0]] - code - src/brep/trim.cpp
 - [[g1]] - code - src/brep/trim.cpp
-- [[horner()]] - code - src/brep/kernel.cpp
-- [[horner_slope()]] - code - src/brep/kernel.cpp
-- [[hull()]] - code - include/fieldgeom/core/interval.h
 - [[in_plane()]] - code - src/brep/trim.cpp
 - [[in_ruled()]] - code - src/brep/trim.cpp
 - [[in_sphere()]] - code - src/brep/trim.cpp
 - [[in_torus()]] - code - src/brep/trim.cpp
 - [[in_trim()]] - code - src/brep/trim.cpp
-- [[intersect()]] - code - src/brep/kernel.cpp
+- [[known_3]] - code - src/brep/face_set_data.h
 - [[m_1]] - code - src/brep/trim.cpp
-- [[norm()_1]] - code - include/fieldgeom/core/ivec.h
+- [[middle_of()]] - code - src/brep/face_set_build.cpp
+- [[model_face]] - code - src/brep/face_set_data.h
+- [[nodes]] - code - src/brep/face_set_data.h
 - [[o_1]] - code - src/brep/trim.cpp
 - [[odd()]] - code - src/brep/trim.cpp
 - [[on_arc()]] - code - src/brep/trim.cpp
 - [[on_path()]] - code - src/brep/trim.cpp
 - [[on_stretch()]] - code - src/brep/kernel.cpp
+- [[order]] - code - src/brep/face_set_data.h
 - [[outer_1]] - code - src/brep/trim.cpp
 - [[p0]] - code - src/brep/trim.cpp
 - [[p1]] - code - src/brep/trim.cpp
 - [[parity]] - code - src/brep/trim.cpp
+- [[parts_1]] - code - src/brep/face_set_data.h
 - [[positive()]] - code - src/brep/face_set_data.h
-- [[possibly_less()]] - code - include/fieldgeom/core/interval.h
+- [[prepare_sphere()]] - code - src/brep/face_set_build.cpp
+- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
+- [[prepare_torus_rings()]] - code - src/brep/face_set_build.cpp
 - [[q]] - code - src/brep/trim.cpp
-- [[quadratic()]] - code - src/brep/kernel.cpp
-- [[ray_cast()]] - code - src/query/query.cpp
-- [[ray_hits()]] - code - src/brep/kernel.cpp
 - [[read_ends()]] - code - src/brep/trim.cpp
-- [[roots()]] - code - src/brep/kernel.cpp
+- [[ring_point()]] - code - src/brep/trim.cpp
+- [[round_edges()]] - code - src/brep/face_set_build.cpp
 - [[s]] - code - src/brep/trim.cpp
+- [[sense]] - code - src/brep/face_set_data.h
 - [[settle()]] - code - src/brep/trim.cpp
-- [[sign_of()]] - code - src/brep/bezier.cpp
-- [[simple]] - code - include/fieldgeom/brep/kernel.h
-- [[span_3]] - code
+- [[shared_ptr_4]] - code
+- [[side_by_nearest()]] - code - src/brep/face_set_build.cpp
 - [[sqr_norm()]] - code - include/fieldgeom/core/ivec.h
 - [[to_frame()]] - code - src/brep/face_set_data.h
 - [[torus_along_ring()]] - code - src/brep/trim.cpp
 - [[torus_to_ring()]] - code - src/brep/trim.cpp
+- [[trim]] - code - src/brep/face_set_data.h
 - [[trim.cpp]] - code - src/brep/trim.cpp
-- [[u_2]] - code - src/brep/trim.cpp
-- [[value()]] - code - src/brep/bezier.cpp
-- [[vector_13]] - code
-- [[width()]] - code - tests/prim_support.h
-- [[with_sign_of()]] - code - include/fieldgeom/prim/kernels.h
-- [[x_3]] - code - include/fieldgeom/brep/kernel.h
+- [[tube]] - code - src/brep/face_set_data.h
+- [[u_1]] - code - src/brep/trim.cpp
+- [[vector_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,48 +92,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 56 edges to [[_COMMUNITY_Community 322]]
-- 31 edges to [[_COMMUNITY_Community 141]]
-- 28 edges to [[_COMMUNITY_Community 17]]
-- 25 edges to [[_COMMUNITY_Community 6]]
-- 19 edges to [[_COMMUNITY_Community 91]]
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 10 edges to [[_COMMUNITY_Community 284]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 151]]
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 7 edges to [[_COMMUNITY_B-spline Forms]]
-- 6 edges to [[_COMMUNITY_Community 320]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 330]]
-- 3 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 236]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 312]]
+- 27 edges to [[_COMMUNITY_Community 141]]
+- 21 edges to [[_COMMUNITY_Community 17]]
+- 20 edges to [[_COMMUNITY_Community 322]]
+- 18 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 91]]
+- 10 edges to [[_COMMUNITY_Community 151]]
+- 9 edges to [[_COMMUNITY_Community 284]]
+- 8 edges to [[_COMMUNITY_Community 236]]
+- 6 edges to [[_COMMUNITY_Community 189]]
+- 5 edges to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 157]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 158]]
-- 1 edge to [[_COMMUNITY_Community 180]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 314]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 332]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 315]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 156]]
-- 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 318]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Interval]] - degree 84, connects to 21 communities
-- [[dot-hi()]] - degree 54, connects to 14 communities
-- [[dot-lo()]] - degree 55, connects to 13 communities
+- [[PFace]] - degree 53, connects to 10 communities
+- [[Data_1]] - degree 41, connects to 8 communities
+- [[side_by_nearest()]] - degree 11, connects to 6 communities
 - [[Tri]] - degree 25, connects to 5 communities
 - [[trim.cpp]] - degree 23, connects to 5 communities

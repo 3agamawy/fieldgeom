@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 34"
-location: "L115"
+community: "Community 300"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_300
 ---
 
 # model
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:115)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:37)
 
 ```cpp
-  fg::brep::Model model;
+  std::string name;   // the product's name. Empty when the file names none
+  brep::Model model;  // millimetres, in the part's own frame
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_1]] - `defines` [EXTRACTED]
+- [[Part]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_300

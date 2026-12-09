@@ -60,10 +60,10 @@ double brute(const PatchSurface& s, const std::vector<Vec3>& grid, int n, const 
 
 ## Connections
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[point_at()_3]] - `calls` [INFERRED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

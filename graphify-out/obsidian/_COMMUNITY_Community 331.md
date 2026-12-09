@@ -27,7 +27,7 @@ Where its members come from:
 - [[patch_9]] - code - include/fieldgeom/api/engine.h
 - [[side_16]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_3]] - code
+- [[uint8_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 

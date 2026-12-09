@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 207"
-location: "L103"
+community: "Community 194"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_194
 ---
 
 # what
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:103)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:56)
 
 ```cpp
-  std::string what;
+  std::uint32_t what = 0;  // what the tool is nearest to: 0 the part, 1 the first one of `around`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
+- [[MotionScore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_194

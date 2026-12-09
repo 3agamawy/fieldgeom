@@ -19,7 +19,7 @@ Where its members come from:
 - [[kCone]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kCylinder]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kDark]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[kLine]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[kLine_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kPatch]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kPlane]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[kPoint]] - code - include/fieldgeom/brep/brick_kernel.h

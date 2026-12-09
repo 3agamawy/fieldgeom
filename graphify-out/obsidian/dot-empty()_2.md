@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 80"
+community: "Community 45"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_45
 ---
 
 # .empty()
@@ -25,4 +25,4 @@ tags:
 - [[dot-empty()_2]] - `calls` [EXTRACTED]
 - [[Features]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_45

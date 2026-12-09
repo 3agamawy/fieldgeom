@@ -33,6 +33,6 @@ std::string number(double v, double per = 1e9) {
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[place_text()]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
-- [[string_27]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_169

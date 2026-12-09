@@ -50,6 +50,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:229](vscode://file/C:/Users/3agam
 - [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_30]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

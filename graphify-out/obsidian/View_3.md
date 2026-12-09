@@ -36,6 +36,9 @@ export interface View {
   outline: { parts: OutlinePart[]; instances: Instance[]; instances_complete: boolean };
   field: {
     solid: boolean; design: boolean; box?: [Vec, Vec]; fingerprint?: Fingerprint;
+    // The loosest seams of the file, loosest first: the edge and its faces as the file numbers
+    // them, and the gap in mm.
+    seams?: Seam[];
     diagnostics: Issue[];
   };
 }

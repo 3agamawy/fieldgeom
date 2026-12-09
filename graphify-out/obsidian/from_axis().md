@@ -39,6 +39,6 @@ std::string from_axis(const Frame3& f) {
 - [[along()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_27]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_169

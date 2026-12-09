@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 9
 ---
 
 # Community 296
 
-**Members:** 26 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,32 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-lose()]] - code - src/api/simulator.h
-- [[dot-prepare()]] - code - src/api/simulator.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-report()_4]] - code - src/core/job.cpp
-- [[dot-run()_1]] - code - src/api/simulator.h
-- [[dot-simulate()_1]] - code - src/api/simulator.h
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[Share]] - code - src/api/engine.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[since()_2]] - code - src/api/simulator.cpp
-- [[string_69]] - code
-- [[string_view_21]] - code
-- [[string_view_22]] - code
-- [[time_point_2]] - code
-- [[to_]] - code - src/api/engine.cpp
+- [[dot-across()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-cut()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-derived()]] - code - src/brep/patch_pieces.cpp
+- [[dot-fit()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-spread()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
+- [[Cubic_1]] - code - src/brep/patch_pieces.cpp
+- [[c_6]] - code - src/brep/patch_pieces.cpp
+- [[vector_76]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,39 +32,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 266]]
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 150]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 290]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 146]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 274]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 8 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 340]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 38, connects to 17 communities
-- [[dot-simulate()_1]] - degree 14, connects to 5 communities
-- [[dot-prepare()]] - degree 11, connects to 4 communities
-- [[shape_scene()]] - degree 10, connects to 4 communities
-- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[dot-cut()_1]] - degree 16, connects to 6 communities
+- [[Cubic_1]] - degree 8, connects to 3 communities
+- [[dot-fit()_1]] - degree 6, connects to 3 communities
+- [[dot-uneven_at()]] - degree 3, connects to 2 communities
+- [[dot-across()_2]] - degree 3, connects to 1 community

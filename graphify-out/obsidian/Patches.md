@@ -42,7 +42,7 @@ struct Patches {
 - [[each_piece()]] - `references` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[inside_trim()]] - `references` [EXTRACTED]
-- [[nodes_5]] - `defines` [EXTRACTED]
+- [[nodes_6]] - `defines` [EXTRACTED]
 - [[patch_foot()]] - `references` [EXTRACTED]
 - [[patches_of()_1]] - `references` [EXTRACTED]
 - [[pieces_7]] - `defines` [EXTRACTED]

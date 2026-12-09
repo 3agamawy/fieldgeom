@@ -35,6 +35,6 @@ struct Answer {
 - [[open_5]] - `defines` [EXTRACTED]
 - [[side_16]] - `defines` [EXTRACTED]
 - [[uint16_t_2]] - `references` [EXTRACTED]
-- [[uint8_t_3]] - `references` [EXTRACTED]
+- [[uint8_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_331

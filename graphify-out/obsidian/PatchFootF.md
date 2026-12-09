@@ -34,6 +34,6 @@ struct PatchFootF {
 - [[low]] - `defines` [EXTRACTED]
 - [[n_3]] - `defines` [EXTRACTED]
 - [[told_2]] - `defines` [EXTRACTED]
-- [[y_11]] - `defines` [EXTRACTED]
+- [[y_12]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_265

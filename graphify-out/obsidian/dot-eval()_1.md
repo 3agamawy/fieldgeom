@@ -21,7 +21,7 @@ tags:
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:212](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:212):
+Defined at [src/api/gpu_evaluator.cpp:220](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:220):
 
 ```cpp
 void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -40,16 +40,24 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
     if (!why.empty()) impl_->use.why = why;  // the reference answers them all
   }
   // What the caller allows is on top of the gaps of the file, which the reference's own bound
-  // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
+  // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both: of one solid,
+  // the gaps that can matter at the point; of several, the largest of them all.
   const auto good = [&](const brep::brick::Answer& a) {
     return a.state == brep::brick::kCertified && static_cast<double>(a.bound) <= options.within_mm;
+  };
+  const auto gaps = [&](std::size_t i, const brep::brick::Answer& a) {
+    if (impl_->alone == nullptr) return impl_->slack;
+    // No nearer than the reference's own upper end, which is within its rounding of the truth.
+    const double upper = std::fabs(static_cast<double>(a.value)) + static_cast<double>(a.bound) +
+                         1e-6 * (1.0 + std::fabs(static_cast<double>(a.value)));
+    return impl_->alone->gaps_near(to_local(impl_->alone_at, points[i]), upper);
   };
   const auto take = [&](std::size_t i, const brep::brick::Answer& a) {
     const compile::FaceFrom face =
         compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
     eval::Sample& s = out[i];
     s.value = a.value;
-    s.error_bound = static_cast<double>(a.bound) + impl_->slack;
+    s.error_bound = static_cast<double>(a.bound) + gaps(i, a);
     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
     s.patch = {face.source.v, face.face, face.instance};
     s.status = eval::Status::Certified;
@@ -98,9 +106,9 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_7]] - `references` [EXTRACTED]
+- [[Sample_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

@@ -30,11 +30,11 @@ struct Foot {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[apex_1]] - `defines` [EXTRACTED]
-- [[distance_4]] - `defines` [EXTRACTED]
+- [[apex_2]] - `defines` [EXTRACTED]
+- [[distance_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[normal_5]] - `defines` [EXTRACTED]
-- [[point_8]] - `defines` [EXTRACTED]
+- [[normal_4]] - `defines` [EXTRACTED]
+- [[point_7]] - `defines` [EXTRACTED]
 - [[side_15]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_312

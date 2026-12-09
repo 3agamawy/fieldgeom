@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 177"
-location: "L303"
+community: "Community 175"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_175
 ---
 
 # TEST()
@@ -14,37 +14,44 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Shell.ASolidThatTouchesItselfAlongAnEdgeIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
-- [`Shell.ASlitInsideAFaceBoundsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:335): The line where the two touch may end inside a face. That face then has it as a loop of its own, there and back, which bounds nothing.
-- [`Shell.ACornerWrittenTwiceIsOneCorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:371): Where a solid touches itself a file may write one corner twice, as two vertices at one place. The loops then go from the one to the other. It is the same solid.
-- [`Shell.AnEdgeWhoseUsesDoNotPairUpIsStillRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:422): Four uses that do not pair up, or three, are no touching surface: something is wrong there.
-- [`Shell.ALoopThatRunsAgainstAllItsNeighboursIsTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:467): A loop on a ring or a ball bounds two pieces of it, and only its direction says which of them is the face. When every face around it says the other direction, they are believed.
-- [`Shell.ALoopOnAPlaneOrACylinderIsNeverTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:506): On a plane, a cylinder or a cone only one side of a loop is a face. A loop there that disagrees with its neighbours says that something else is wrong, and nothing is changed.
-- [`Shell.ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:530): Where the faces on both sides of the disagreement could be the wrong one, nobody can tell.
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
+- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
+- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
+- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
+- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:824): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1113): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[ACornerWrittenTwiceIsOneCorner]] - `references` [EXTRACTED]
-- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - `references` [EXTRACTED]
-- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - `references` [EXTRACTED]
-- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - `references` [EXTRACTED]
-- [[ASlitInsideAFaceBoundsNothing]] - `references` [EXTRACTED]
-- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - `references` [EXTRACTED]
-- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[draw_out()]] - `calls` [EXTRACTED]
-- [[drawn_out()]] - `calls` [EXTRACTED]
-- [[expect_distance()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[in_box()]] - `calls` [EXTRACTED]
-- [[in_disc()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
-- [[shell_test.cpp]] - `contains` [EXTRACTED]
-- [[touching()]] - `calls` [EXTRACTED]
-- [[turn()]] - `calls` [EXTRACTED]
+- [[dot-total()]] - `calls` [INFERRED]
+- [[ASmallFaceGetsFewPiecesHoweverItsParameterRuns]] - `references` [EXTRACTED]
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - `references` [EXTRACTED]
+- [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - `references` [EXTRACTED]
+- [[Patch_5]] - `references` [EXTRACTED]
+- [[PiecesThatOverlapAreOneBody]] - `references` [EXTRACTED]
+- [[TheCrossingsOfARayAreCountedAndCertain]] - `references` [EXTRACTED]
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[TheTopOfADomeDoesNotGuessASide]] - `references` [EXTRACTED]
+- [[above()]] - `calls` [INFERRED]
+- [[alone()]] - `calls` [EXTRACTED]
+- [[area()]] - `calls` [INFERRED]
+- [[brute()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
+- [[expect_body()]] - `calls` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[height]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[point_at()_3]] - `calls` [INFERRED]
+- [[sheet()]] - `calls` [EXTRACTED]
+- [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_175

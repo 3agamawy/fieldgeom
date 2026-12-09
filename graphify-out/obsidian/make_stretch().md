@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L27"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:27)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:28)
 
 ```cpp
 // The stretch of its curve that an edge covers, from the vertex where the parameter is lowest.
@@ -81,7 +81,7 @@ bool make_stretch(const Model& m, const Edge& e, Stretch& st) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Edge_5]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 

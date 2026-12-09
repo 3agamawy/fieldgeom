@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 293"
-location: "L83"
+community: "Community 340"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_340
 ---
 
 # off
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:83)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:135)
 
 ```cpp
     double off = 0.0;
@@ -22,6 +22,6 @@ in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:83](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Range_2]] - `defines` [EXTRACTED]
+- [[Range_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_340

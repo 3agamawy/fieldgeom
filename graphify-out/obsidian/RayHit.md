@@ -44,8 +44,8 @@ struct RayHit {
 - [[sample_13]] - `defines` [EXTRACTED]
 - [[started_inside]] - `defines` [EXTRACTED]
 - [[steps_1]] - `defines` [EXTRACTED]
-- [[t_2]] - `defines` [EXTRACTED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[t_3]] - `defines` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[within]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_180

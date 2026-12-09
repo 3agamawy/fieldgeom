@@ -19,10 +19,12 @@ tags:
 ## Connections
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[bezier.cpp]] - `imports` [EXTRACTED]
+- [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[elements.cpp]] - `imports` [EXTRACTED]
+- [[face_set_build.cpp]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
 - [[graph.cpp]] - `imports` [EXTRACTED]

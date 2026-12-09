@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 375 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 391 lines
 
 Recent commits:
 
@@ -31,7 +31,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (375 lines)
+> [!abstract]- Full source (391 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -69,7 +69,11 @@ Opening comment:
 >   std::unique_ptr<eval::Evaluator> reference;
 >   mutable std::unique_ptr<gpu::BrickEngine> card;
 >   std::vector<std::uint32_t> leaf;  // of each place
->   double slack = 0.0;               // what the gaps of the files add to every bound
+>   double slack = 0.0;               // what the gaps of the files add to any bound: the largest
+>   // One solid: what its gaps add at each place instead (docs/specs/P2.md, section 14). Null with
+>   // several, which may be near each other's gaps.
+>   std::shared_ptr<const brep::FaceSet> alone;
+>   Frame3 alone_at;
 >   mutable std::mutex mutex;
 >   mutable GpuUse use;
 >   // When the card cannot hold the bricks of the one solid at once (plans/VIEWER_FIXES.md, item 4):
@@ -236,6 +240,10 @@ Opening comment:
 >     out->impl_->use.memory = held;
 >   }
 >   out->impl_->threads = std::max(1U, threads);
+>   if (places.size() == 1) {
+>     out->impl_->alone = program->face_sets[places[0].solid];
+>     out->impl_->alone_at = places[0].at;
+>   }
 >   out->impl_->reference = eval::make_reference_evaluator(program, threads);
 >   out->impl_->program = std::move(program);
 >   out->impl_->use.used = true;
@@ -260,16 +268,24 @@ Opening comment:
 >     if (!why.empty()) impl_->use.why = why;  // the reference answers them all
 >   }
 >   // What the caller allows is on top of the gaps of the file, which the reference's own bound
->   // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both.
+>   // holds too (mark 41 of specs/STEP4.md). The bound that is stated holds both: of one solid,
+>   // the gaps that can matter at the point; of several, the largest of them all.
 >   const auto good = [&](const brep::brick::Answer& a) {
 >     return a.state == brep::brick::kCertified && static_cast<double>(a.bound) <= options.within_mm;
+>   };
+>   const auto gaps = [&](std::size_t i, const brep::brick::Answer& a) {
+>     if (impl_->alone == nullptr) return impl_->slack;
+>     // No nearer than the reference's own upper end, which is within its rounding of the truth.
+>     const double upper = std::fabs(static_cast<double>(a.value)) + static_cast<double>(a.bound) +
+>                          1e-6 * (1.0 + std::fabs(static_cast<double>(a.value)));
+>     return impl_->alone->gaps_near(to_local(impl_->alone_at, points[i]), upper);
 >   };
 >   const auto take = [&](std::size_t i, const brep::brick::Answer& a) {
 >     const compile::FaceFrom face =
 >         compile::named(impl_->program->leaves[impl_->leaf[a.solid]], a.face);
 >     eval::Sample& s = out[i];
 >     s.value = a.value;
->     s.error_bound = static_cast<double>(a.bound) + impl_->slack;
+>     s.error_bound = static_cast<double>(a.bound) + gaps(i, a);
 >     s.gradient = options.gradient ? Vec3{a.gx, a.gy, a.gz} : Vec3{};
 >     s.patch = {face.source.v, face.face, face.instance};
 >     s.status = eval::Status::Certified;

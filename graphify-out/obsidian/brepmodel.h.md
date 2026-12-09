@@ -266,7 +266,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[BSplineCurve]] - `contains` [EXTRACTED]
 - [[BSplineSurface]] - `contains` [EXTRACTED]
 - [[CoEdge]] - `contains` [EXTRACTED]
@@ -283,7 +283,6 @@ Opening comment:
 - [[SurfaceKind]] - `contains` [EXTRACTED]
 - [[Vertex]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[brepmodel.cpp]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -291,7 +290,6 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
-- [[face_set.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[is_conic()]] - `contains` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]

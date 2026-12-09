@@ -29,6 +29,6 @@ Open in VS Code: [docs/specs/STEP4.md:27](vscode://file/C:/Users/3agamawy/fieldg
 <!-- context:end -->
 
 ## Connections
-- [[Step 4 the GPU speed check]] - `contains` [EXTRACTED]
+- [[Step 4 the GPU speed check_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_220

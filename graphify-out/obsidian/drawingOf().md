@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 259"
+community: "Community 4"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_4
 ---
 
 # drawingOf()
@@ -47,4 +47,4 @@ function drawingOf(model: number): Drawing {
 - [[job()]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -25,10 +25,10 @@ Where its members come from:
 - [[Places()]] - code - apps/web/src/panels.tsx
 - [[Print()]] - code - apps/web/src/panels.tsx
 - [[Report()_1]] - code - apps/web/src/panels.tsx
-- [[Tree()]] - code - apps/web/src/panels.tsx
 - [[View_3]] - code - apps/web/src/data.ts
 - [[panels.tsx]] - code - apps/web/src/panels.tsx
 - [[plural()]] - code - apps/web/src/panels.tsx
+- [[seamLine()]] - code - apps/web/src/look.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +38,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 4]]
 - 5 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 259]]
+- 3 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[panels.tsx]] - degree 20, connects to 3 communities
-- [[Report()_1]] - degree 8, connects to 2 communities
-- [[Tree()]] - degree 6, connects to 2 communities
+- [[panels.tsx]] - degree 21, connects to 4 communities
+- [[seamLine()]] - degree 4, connects to 2 communities
 - [[View_3]] - degree 3, connects to 2 communities
 - [[Patch_1]] - degree 3, connects to 2 communities
+- [[Report()_1]] - degree 9, connects to 1 community

@@ -726,7 +726,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Runs]] - `contains` [EXTRACTED]
 - [[Settings]] - `contains` [EXTRACTED]
 - [[VoteWhy]] - `contains` [EXTRACTED]
@@ -743,13 +744,12 @@ Opening comment:
 - [[main()]] - `contains` [EXTRACTED]
 - [[make_points()]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `contains` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[near_points()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[run()_2]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
-- [[since()_1]] - `contains` [EXTRACTED]
+- [[since()_2]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]

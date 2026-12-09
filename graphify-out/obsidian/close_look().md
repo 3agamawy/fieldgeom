@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 147"
+community: "Community 163"
 location: "L849"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_163
 ---
 
 # close_look()
@@ -103,7 +103,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -134,4 +134,4 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[times()_3]] - `calls` [EXTRACTED]
 - [[to_edge()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_163

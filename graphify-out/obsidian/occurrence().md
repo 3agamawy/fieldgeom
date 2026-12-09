@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 44"
-location: "L387"
+community: "Community 77"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_77
 ---
 
 # occurrence()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:387](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:387)
+in [[scene.cpp]] · [src/api/scene.cpp:385](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:385)
 
 ```cpp
 const io::Occurrence& occurrence(const Scene& scene, std::uint32_t index) {
@@ -28,4 +28,4 @@ const io::Occurrence& occurrence(const Scene& scene, std::uint32_t index) {
 - [[path_text()]] - `calls` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_77

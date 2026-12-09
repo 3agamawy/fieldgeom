@@ -37,7 +37,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:219](vscode://file/C:/Users/3agam
 - [[dot-transform_of()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[Node_12]] - `references` [EXTRACTED]
-- [[string_58]] - `references` [EXTRACTED]
-- [[string_view_25]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

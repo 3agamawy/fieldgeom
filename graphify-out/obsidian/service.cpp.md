@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 310"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_225
 ---
 
 # service.cpp
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 727 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 757 lines
 
 Recent commits:
 
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (727 lines)
+> [!abstract]- Full source (757 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -305,6 +305,36 @@ Recent commits:
 >     w.key("equation").text(print.formula);
 >     w.end_object();
 >   }
+>   // The loosest seams of the file, loosest first (plans/VIEWER_FIXES.md, item 5): the edge, the
+>   // faces that meet there, and the gap. Each as the file numbers it.
+>   struct Loose {
+>     std::size_t part;
+>     const brep::Seam* seam;
+>   };
+>   std::vector<Loose> loose;
+>   for (std::size_t p = 0; p < scene.import.parts.size(); ++p) {
+>     for (const brep::SolidCheck& solid : scene.import.parts[p].check.solids) {
+>       for (const brep::Seam& seam : solid.loosest) loose.push_back({p, &seam});
+>     }
+>   }
+>   std::stable_sort(loose.begin(), loose.end(),
+>                    [](const Loose& a, const Loose& b) { return a.seam->gap > b.seam->gap; });
+>   loose.resize(std::min(loose.size(), brep::kLoosestSeams));
+>   w.key("seams").begin_array();
+>   for (const Loose& l : loose) {
+>     const brep::Model& model = scene.import.parts[l.part].model;
+>     w.begin_object(true);
+>     w.key("part").count(l.part);
+>     w.key("edge").count(model.edges[l.seam->edge].source.entity_id);
+>     w.key("faces").begin_array(true);
+>     for (const std::uint32_t f : l.seam->faces) {
+>       if (f < model.faces.size()) w.count(model.faces[f].source.entity_id);
+>     }
+>     w.end_array();
+>     w.key("gap").number(l.seam->gap);
+>     w.end_object();
+>   }
+>   w.end_array();
 >   w.key("diagnostics").begin_array();
 >   for (const Diagnostic& d : scene.diagnostics.items()) {
 >     w.begin_object();
@@ -760,6 +790,7 @@ Recent commits:
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
+- [[Fingerprint_6]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]
@@ -772,7 +803,6 @@ Recent commits:
 - [[cookie()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[fingerprint_7]] - `imports` [EXTRACTED]
 - [[gpu_json()]] - `contains` [EXTRACTED]
 - [[http.h]] - `imports` [EXTRACTED]
 - [[id_json()]] - `contains` [EXTRACTED]
@@ -787,7 +817,7 @@ Recent commits:
 - [[optional_2]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
-- [[put()_1]] - `contains` [EXTRACTED]
+- [[put()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
@@ -806,4 +836,4 @@ Recent commits:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_225

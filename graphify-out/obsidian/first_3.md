@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 188"
-location: "L140"
+community: "Community 170"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_170
 ---
 
 # first
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:140)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:81)
 
 ```cpp
-    std::uint32_t first = 0;  // its control points, in points_
+  double x, y, z;       // the centre
+  std::uint32_t first;  // where its list starts, in words
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf_1]] - `defines` [EXTRACTED]
+- [[Cell]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_170

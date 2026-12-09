@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 9"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_9
 ---
 
 # Face
@@ -33,14 +33,14 @@ struct Face {
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[complete_2]] - `defines` [EXTRACTED]
-- [[loops_2]] - `defines` [EXTRACTED]
-- [[name_17]] - `defines` [EXTRACTED]
+- [[complete_6]] - `defines` [EXTRACTED]
+- [[loops_3]] - `defines` [EXTRACTED]
+- [[name_36]] - `defines` [EXTRACTED]
 - [[same_sense_2]] - `defines` [EXTRACTED]
-- [[source_6]] - `defines` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
-- [[surface_11]] - `defines` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
+- [[string_108]] - `references` [EXTRACTED]
+- [[surface_24]] - `defines` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_9

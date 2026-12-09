@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 322"
-location: "L294"
+community: "Community 56"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_56
 ---
 
 # box_of()
@@ -14,38 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:294](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:294)
+in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:34)
 
 ```cpp
-Box3 box_of(const Stretch& st) {
-  if (st.kind == CurveKind::Line) {
-    return hull(start_of(st), end_of(st)).box();
+Box3 box_of(const Control* c, std::size_t size, double grow) {
+  Box3 b{{kInf, kInf, kInf}, {-kInf, -kInf, -kInf}};
+  for (std::size_t i = 0; i < size; ++i) {
+    const Vec3 q = patch::place(c[i]);
+    b.lo = {std::min(b.lo.x, q.x), std::min(b.lo.y, q.y), std::min(b.lo.z, q.z)};
+    b.hi = {std::max(b.hi.x, q.x), std::max(b.hi.y, q.y), std::max(b.hi.z, q.z)};
   }
-  // The box of the whole curve: simple, and a stretch is seldom much smaller.
-  const Frame3& f = st.frame;
-  const Vec3 e{extent(st.a, st.b, f.x.x, f.y.x), extent(st.a, st.b, f.x.y, f.y.y),
-               extent(st.a, st.b, f.x.z, f.y.z)};
-  return (IVec3(f.origin) + IVec3(Interval(-e.x, e.x), Interval(-e.y, e.y), Interval(-e.z, e.z)))
-      .box();
+  const Vec3 by{grow, grow, grow};
+  return {b.lo - by, b.hi + by};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-everything()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Stretch]] - `references` [EXTRACTED]
-- [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[edge_box()]] - `calls` [INFERRED]
-- [[end_of()]] - `calls` [EXTRACTED]
-- [[extent()]] - `calls` [EXTRACTED]
-- [[face_box()]] - `calls` [INFERRED]
-- [[inflate()]] - `calls` [INFERRED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
-- [[start_of()]] - `calls` [EXTRACTED]
-- [[stretch_box()]] - `calls` [EXTRACTED]
+- [[Control]] - `references` [EXTRACTED]
+- [[PatchFacebuild()]] - `calls` [EXTRACTED]
+- [[PatchFacegrow()]] - `calls` [EXTRACTED]
+- [[patch_trim.cpp]] - `contains` [EXTRACTED]
+- [[size_t_47]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_56

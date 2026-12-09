@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 20
 ---
 
 # Community 80
 
-**Members:** 32 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()_2]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ByName]] - code - include/fieldgeom/graph/feature.h
-- [[Datum]] - code - include/fieldgeom/graph/feature.h
-- [[DatumId]] - code - include/fieldgeom/graph/feature.h
-- [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[Found_2]] - code - include/fieldgeom/graph/feature.h
-- [[Missing_2]] - code - include/fieldgeom/graph/feature.h
-- [[NotFound]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[Resolved]] - code - include/fieldgeom/graph/feature.h
-- [[Waiting_1]] - code - include/fieldgeom/graph/feature.h
-- [[args_2]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_15]] - code - include/fieldgeom/graph/feature.h
-- [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_19]] - code - include/fieldgeom/graph/feature.h
-- [[kind_29]] - code - include/fieldgeom/graph/feature.h
-- [[list_3]] - code - include/fieldgeom/graph/feature.h
-- [[missing_3]] - code - include/fieldgeom/graph/feature.h
-- [[name_37]] - code - include/fieldgeom/graph/feature.h
-- [[next_datum]] - code - include/fieldgeom/graph/feature.h
-- [[next_feature]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
+- [[Box_1]] - code - tests/report_test.cpp
+- [[ImportResult]] - code - include/fieldgeom/io/importer.h
+- [[Transform_6]] - code
+- [[accounting_1]] - code - include/fieldgeom/io/importer.h
+- [[assembly_1]] - code - include/fieldgeom/io/importer.h
+- [[cancelled_3]] - code - include/fieldgeom/io/importer.h
+- [[census]] - code - include/fieldgeom/io/importer.h
+- [[diagnostics_6]] - code - include/fieldgeom/io/importer.h
+- [[file_6]] - code - include/fieldgeom/io/importer.h
+- [[function_8]] - code
+- [[max_3]] - code - tests/report_test.cpp
+- [[measure()_1]] - code - src/io/report.cpp
+- [[min_3]] - code - tests/report_test.cpp
+- [[parts_7]] - code - include/fieldgeom/io/importer.h
+- [[placed_9]] - code - tests/report_test.cpp
+- [[uint32_t_77]] - code
 - [[uint64_t_40]] - code
-- [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_112]] - code
-- [[waiting_2]] - code - include/fieldgeom/graph/feature.h
+- [[uint64_t_41]] - code
+- [[visit()]] - code - src/io/importer.cpp
+- [[walk()_2]] - code - tests/report_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,19 +43,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 144]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 266]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 300]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 289]]
 
 ## Top bridge nodes
-- [[Datum]] - degree 14, connects to 6 communities
-- [[Features]] - degree 18, connects to 5 communities
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[Resolved]] - degree 7, connects to 3 communities
-- [[DatumId]] - degree 6, connects to 2 communities
+- [[ImportResult]] - degree 53, connects to 24 communities
+- [[visit()]] - degree 7, connects to 4 communities
+- [[walk()_2]] - degree 8, connects to 2 communities
+- [[Box_1]] - degree 7, connects to 2 communities
+- [[measure()_1]] - degree 4, connects to 2 communities

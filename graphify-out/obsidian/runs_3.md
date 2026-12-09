@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 194"
-location: "L62"
+community: "Community 261"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_261
 ---
 
 # runs
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:62)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:344](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:344)
 
 ```cpp
-  std::uint32_t runs = 0;
+  std::size_t runs = 0;  // more than none: only simulations
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SimulationResult]] - `defines` [EXTRACTED]
+- [[Settings]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_261

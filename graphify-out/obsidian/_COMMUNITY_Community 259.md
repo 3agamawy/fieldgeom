@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 12
 ---
 
 # Community 259
 
-**Members:** 15 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[7. Tabs keep their view, and finished solids survive a reload]] - document - docs/plans/VIEWER_FIXES.md
-- [[Scale()]] - code - apps/web/src/workspace.tsx
-- [[Swatch()]] - code - apps/web/src/workspace.tsx
-- [[Workspace()]] - code - apps/web/src/workspace.tsx
-- [[click()_1]] - code - apps/web/src/workspace.tsx
-- [[draw()_1]] - code - apps/web/src/workspace.tsx
-- [[drawingOf()]] - code - apps/web/src/workspace.tsx
-- [[drop()]] - code - apps/web/src/workspace.tsx
-- [[dropMap()]] - code - apps/web/src/workspace.tsx
-- [[job()]] - code - apps/web/src/workspace.tsx
-- [[learn()]] - code - apps/web/src/workspace.tsx
-- [[say()]] - code - apps/web/src/workspace.tsx
-- [[seconds()]] - code - apps/web/src/workspace.tsx
-- [[turnCut()]] - code - apps/web/src/workspace.tsx
-- [[wrong()]] - code - apps/web/src/workspace.tsx
+- [[dot-around()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-down()]] - code - src/brep/patch_pieces.cpp
+- [[dot-find_poles()]] - code - src/brep/patch_pieces.cpp
+- [[dot-flat()]] - code - src/brep/patch_pieces.cpp
+- [[dot-grow()_4]] - code - src/brep/patch_pieces.cpp
+- [[dot-run()_12]] - code - src/brep/patch_pieces.cpp
+- [[dot-trim()]] - code - src/brep/patch_pieces.cpp
+- [[dot-up()]] - code - src/brep/patch_pieces.cpp
+- [[Leaf_13]] - code
+- [[size_t_30]] - code
+- [[span_19]] - code
+- [[uint32_t_51]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,16 +35,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 252]]
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 10 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 296]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[Workspace()]] - degree 27, connects to 5 communities
-- [[drawingOf()]] - degree 6, connects to 2 communities
-- [[Scale()]] - degree 2, connects to 1 community
-- [[Swatch()]] - degree 2, connects to 1 community
-- [[7. Tabs keep their view, and finished solids survive a reload]] - degree 2, connects to 1 community
+- [[dot-around()_2]] - degree 5, connects to 2 communities
+- [[dot-run()_12]] - degree 5, connects to 2 communities
+- [[dot-up()]] - degree 4, connects to 2 communities
+- [[dot-flat()]] - degree 3, connects to 2 communities
+- [[dot-grow()_4]] - degree 10, connects to 1 community

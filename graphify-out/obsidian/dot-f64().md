@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 96"
-location: "L1160"
+community: "Community 151"
+location: "L1161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_151
 ---
 
 # .f64()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1160](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1160)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1161](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1161)
 
 ```cpp
   void f64(double v) {
@@ -33,6 +33,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1160](vscode://file/C:
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[dot-vec()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[FaceSetbuild()]] - `calls` [EXTRACTED]
+- [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_151

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_310
 ---
 
 # scene.cpp
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 402 lines
+File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp) · 400 lines
 
 Recent commits:
 
@@ -26,7 +26,7 @@ Recent commits:
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
 - 2026-12-05 · `83c345c0e` · api: a scene, an import as one field with its assembly (P2 step 9)
 
-> [!abstract]- Full source (402 lines)
+> [!abstract]- Full source (400 lines)
 > ```cpp
 > #include "fieldgeom/api/scene.h"
 >
@@ -105,13 +105,11 @@ Recent commits:
 >         if (job_.cancelled()) return false;
 >         job_.report("preparing the solids",
 >                     0.9 * static_cast<double>(done++) / static_cast<double>(total));
->         const double tolerance = k < part.check.solids.size()
->                                      ? part.check.solids[k].measured_tolerance
->                                      : part.check.measured_tolerance;
 >         SceneSolid solid;
 >         solid.part = static_cast<std::uint32_t>(p);
 >         solid.solid = static_cast<std::uint32_t>(k);
->         solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
+>         // With the gap of each edge, so that a bound holds only those that matter where it is.
+>         solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
 >         const brep::FaceSetInfo& info = solid.set->info();
 >         const bool exact =
 >             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
@@ -458,4 +456,4 @@ Recent commits:
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_310

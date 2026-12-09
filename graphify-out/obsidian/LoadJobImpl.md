@@ -28,9 +28,9 @@ struct LoadJob::Impl final : Job::Core {
 ## Connections
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[scene_6]] - `defines` [EXTRACTED]
+- [[scene_5]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[source_1]] - `defines` [EXTRACTED]
 - [[unique_ptr]] - `references` [EXTRACTED]

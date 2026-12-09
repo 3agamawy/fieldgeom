@@ -111,6 +111,7 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Test bench.empty_harness with a filter that matches nothing the harness still writes a valid document]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
@@ -118,7 +119,6 @@ Recent commits:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[harness.h]] - `imports` [EXTRACTED]
 - [[main()_5]] - `contains` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[probe_model()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]

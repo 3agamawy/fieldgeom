@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 60"
-location: "L65"
+community: "Community 316"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_316
 ---
 
 # nodes
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:65)
+in [[freeform_trial.h]] · [bench/freeform_trial.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:60)
 
 ```cpp
-  const TrimNode* nodes;
+  std::vector<Node> nodes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patches]] - `defines` [EXTRACTED]
+- [[Part_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_316

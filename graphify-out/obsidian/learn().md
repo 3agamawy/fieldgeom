@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 259"
+community: "Community 4"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_4
 ---
 
 # learn()
@@ -34,4 +34,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:131](vscode://file/C:/Users/
 - [[draw()_1]] - `calls` [EXTRACTED]
 - [[learn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_4

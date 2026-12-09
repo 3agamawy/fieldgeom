@@ -18,10 +18,10 @@ Where its members come from:
 - [[bound_only_1]] - code - src/feature/check.cpp
 - [[covered_1]] - code - src/feature/check.cpp
 - [[has]] - code - src/feature/check.cpp
-- [[samples_3]] - code - src/feature/check.cpp
+- [[samples_2]] - code - src/feature/check.cpp
 - [[shown_1]] - code - src/feature/check.cpp
 - [[shows_1]] - code - src/feature/check.cpp
-- [[uint8_t_2]] - code
+- [[uint8_t_3]] - code
 - [[unknown_4]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)

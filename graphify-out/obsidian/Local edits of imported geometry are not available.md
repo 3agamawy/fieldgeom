@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 78"
+community: "Community 200"
 location: "L45"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_200
 ---
 
 # Local edits of imported geometry are not available
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:45](vscode://file/C:/Users/3agamawy/fi
 - [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - `conceptually_related_to` [EXTRACTED]
 - [[Q1 CAD application]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_78
+#graphify/concept #graphify/EXTRACTED #community/Community_200

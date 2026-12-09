@@ -34,8 +34,8 @@ tags:
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
-- [[span_7]] - `references` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
-- [[vector_23]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

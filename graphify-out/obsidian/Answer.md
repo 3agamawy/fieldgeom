@@ -34,15 +34,15 @@ struct Answer {
 ## Connections
 - [[bound_2]] - `defines` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[face_22]] - `defines` [EXTRACTED]
+- [[face_23]] - `defines` [EXTRACTED]
 - [[gx_2]] - `defines` [EXTRACTED]
 - [[gy_2]] - `defines` [EXTRACTED]
 - [[gz_2]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[solid_9]] - `defines` [EXTRACTED]
+- [[solid_10]] - `defines` [EXTRACTED]
 - [[state_7]] - `defines` [EXTRACTED]
-- [[uint32_t_80]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[value_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

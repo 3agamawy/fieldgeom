@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L52"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSetSample` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:52)
+`fg::brep::FaceSetSample` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:55)
 
 ```cpp
 struct FaceSetSample {
@@ -34,6 +34,9 @@ struct FaceSetSample {
   Vec3 gradient;  // unit vector: the direction in which the distance grows
   std::uint32_t face = kNoIndex;  // the nearest face: an index into Model::faces
   SignBy sign_by = SignBy::None;
+  // What the file's gaps add to both ends of `value` here, in mm: twice the largest gap of the
+  // faces that could be the nearest, and the rounding of frames (docs/specs/P2.md, section 14).
+  double gaps = 0.0;
 };
 ```
 <!-- context:end -->
@@ -45,16 +48,17 @@ struct FaceSetSample {
 - [[Interval]] - `references` [EXTRACTED]
 - [[SignBy]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[clear]] - `defines` [EXTRACTED]
+- [[clear_1]] - `defines` [EXTRACTED]
 - [[closest_1]] - `defines` [EXTRACTED]
-- [[face_18]] - `defines` [EXTRACTED]
+- [[face_20]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
+- [[gaps]] - `defines` [EXTRACTED]
 - [[gradient_2]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
 - [[lower_ok]] - `defines` [EXTRACTED]
 - [[sign_by]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[uint32_t_53]] - `references` [EXTRACTED]
 - [[upper_ok]] - `defines` [EXTRACTED]
-- [[value_3]] - `defines` [EXTRACTED]
+- [[value_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_264

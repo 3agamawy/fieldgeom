@@ -72,7 +72,7 @@ struct Formula {
 - [[Shape_1]] - `contains` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[cell_4]] - `defines` [EXTRACTED]
-- [[centre_5]] - `defines` [EXTRACTED]
+- [[centre_4]] - `defines` [EXTRACTED]
 - [[compileformula.h]] - `contains` [EXTRACTED]
 - [[edges_5]] - `defines` [EXTRACTED]
 - [[grown_1]] - `defines` [EXTRACTED]
@@ -81,7 +81,7 @@ struct Formula {
 - [[shapes]] - `defines` [EXTRACTED]
 - [[spaces_1]] - `defines` [EXTRACTED]
 - [[steps_3]] - `defines` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_49]] - `references` [EXTRACTED]
 - [[vector_59]] - `references` [EXTRACTED]
 - [[with_edges_1]] - `defines` [EXTRACTED]
 

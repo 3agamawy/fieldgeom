@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 25
 ---
 
 # Community 9
 
-**Members:** 15 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()_1]] - code - src/mesh/surface.cpp
-- [[dot-Cutter()]] - code - src/mesh/faces.cpp
-- [[dot-Field()]] - code - src/mesh/surface.cpp
-- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Surface_23]] - code
-- [[Surface_24]] - code
-- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
-- [[cut_at_faces()]] - code - src/mesh/faces.cpp
-- [[extract()]] - code - src/mesh/surface.cpp
-- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
-- [[size_t_53]] - code
-- [[tolerance_6]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_81]] - code
+- [[CoEdge]] - code - include/fieldgeom/brep/model.h
+- [[Face]] - code - include/fieldgeom/brep/model.h
+- [[Loop]] - code - include/fieldgeom/brep/model.h
+- [[Shell]] - code - include/fieldgeom/brep/model.h
+- [[Solid]] - code - include/fieldgeom/brep/model.h
+- [[closed_5]] - code - include/fieldgeom/brep/model.h
+- [[coedges_1]] - code - include/fieldgeom/brep/model.h
+- [[complete_6]] - code - include/fieldgeom/brep/model.h
+- [[edge_19]] - code - include/fieldgeom/brep/model.h
+- [[faces_16]] - code - include/fieldgeom/brep/model.h
+- [[is_void_1]] - code - include/fieldgeom/brep/model.h
+- [[loops_3]] - code - include/fieldgeom/brep/model.h
+- [[name_36]] - code - include/fieldgeom/brep/model.h
+- [[name_37]] - code - include/fieldgeom/brep/model.h
+- [[reversed_1]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[shells_3]] - code - include/fieldgeom/brep/model.h
+- [[source_9]] - code - include/fieldgeom/brep/model.h
+- [[source_10]] - code - include/fieldgeom/brep/model.h
+- [[source_11]] - code - include/fieldgeom/brep/model.h
+- [[string_108]] - code
+- [[surface_24]] - code - include/fieldgeom/brep/model.h
+- [[uint32_t_82]] - code
+- [[vector_117]] - code
+- [[vertex_3]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,25 +48,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 296]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 310]]
-- 2 edges to [[_COMMUNITY_Community 263]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 337]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 284]]
+- 4 edges to [[_COMMUNITY_Community 248]]
+- 4 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 272]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[Evaluator]] - degree 19, connects to 9 communities
-- [[SurfaceOptions]] - degree 9, connects to 4 communities
-- [[extract()]] - degree 9, connects to 4 communities
-- [[dot-Builder()_1]] - degree 6, connects to 3 communities
-- [[cut_at_faces()]] - degree 6, connects to 2 communities
+- [[Shell]] - degree 16, connects to 7 communities
+- [[uint32_t_82]] - degree 9, connects to 4 communities
+- [[Face]] - degree 13, connects to 3 communities
+- [[Solid]] - degree 9, connects to 3 communities
+- [[vector_117]] - degree 7, connects to 3 communities

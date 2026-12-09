@@ -28,7 +28,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:40](vscode://file/C:/
 
 ## Connections
 - [[Finder]] - `method` [EXTRACTED]
-- [[Formula_3]] - `references` [EXTRACTED]
+- [[Formula_2]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[make_edges()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
 community: "Community 61"
-location: "L50"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:50)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:51)
 
 ```cpp
   // Number of handles (0 for a ball, 1 for a ring). -1: not defined, because the shell is not

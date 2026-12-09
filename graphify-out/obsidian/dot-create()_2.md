@@ -24,7 +24,7 @@ tags:
                                               std::uint64_t memory = 0);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:129):
+Defined at [src/api/gpu_evaluator.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:133):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile::Program> program,
@@ -102,11 +102,11 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
     out->impl_->use.memory = held;
   }
   out->impl_->threads = std::max(1U, threads);
+  if (places.size() == 1) {
+    out->impl_->alone = program->face_sets[places[0].solid];
+    out->impl_->alone_at = places[0].at;
+  }
   out->impl_->reference = eval::make_reference_evaluator(program, threads);
-  out->impl_->program = std::move(program);
-  out->impl_->use.used = true;
-  out->impl_->use.device = out->impl_->card->device();
-  out->impl_->use.preparing = std::chrono::duration<double>(Clock::now() - start).count();
 ```
 <!-- context:end -->
 
@@ -118,7 +118,7 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[room_on_card()]] - `calls` [EXTRACTED]
 - [[shared_ptr_28]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
-- [[uint64_t_28]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

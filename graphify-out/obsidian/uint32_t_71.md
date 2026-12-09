@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[Seam]] - `references` [EXTRACTED]
 - [[ShellCheck]] - `references` [EXTRACTED]
 - [[SolidCheck]] - `references` [EXTRACTED]
 

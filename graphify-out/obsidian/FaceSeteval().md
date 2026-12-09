@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set.cpp"
 type: "code"
 community: "Community 17"
-location: "L448"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:448](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:448)
+`fg::brep::FaceSet::eval` · in [[face_set.cpp]] · [src/brep/face_set.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:477)
 
 ```cpp
 FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
@@ -98,12 +98,13 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
   }
   if (winner == nullptr) {
 ```
-*… 148 more lines: [src/brep/face_set.cpp:448-675](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:448)*
+*… 159 more lines: [src/brep/face_set.cpp:477-715](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:477)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-entire()]] - `calls` [EXTRACTED]
 - [[dot-eval()_2]] - `calls` [EXTRACTED]
+- [[dot-gaps_near()]] - `calls` [EXTRACTED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]

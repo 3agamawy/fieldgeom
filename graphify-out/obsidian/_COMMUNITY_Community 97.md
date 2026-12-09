@@ -33,7 +33,7 @@ Where its members come from:
 - [[number()_8]] - code - apps/fg/simulate.cpp
 - [[number_or()]] - code - apps/fg/simulate.cpp
 - [[numbers()]] - code - apps/fg/simulate.cpp
-- [[pair_6]] - code
+- [[pair_7]] - code
 - [[place_of()]] - code - apps/fg/simulate.cpp
 - [[pose_of()]] - code - apps/fg/simulate.cpp
 - [[simulate()_1]] - code - apps/fg/simulate.cpp
@@ -54,22 +54,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 310]]
-- 10 edges to [[_COMMUNITY_Community 18]]
+- 12 edges to [[_COMMUNITY_Community 87]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 110]]
 - 7 edges to [[_COMMUNITY_Community 122]]
-- 5 edges to [[_COMMUNITY_Community 230]]
-- 5 edges to [[_COMMUNITY_Community 110]]
 - 4 edges to [[_COMMUNITY_Community 43]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 318]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 186]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 52, connects to 8 communities
+- [[JsonValue]] - degree 52, connects to 6 communities
 - [[simulate()_1]] - degree 15, connects to 5 communities
 - [[pose_of()]] - degree 5, connects to 3 communities
 - [[Place_2]] - degree 5, connects to 2 communities

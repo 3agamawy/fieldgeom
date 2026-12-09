@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 286"
+community: "Community 352"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_352
 ---
 
 # freeform_trial.cu
@@ -493,7 +493,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_2]] - `contains` [EXTRACTED]
+- [[Clock_6]] - `contains` [EXTRACTED]
 - [[In]] - `contains` [EXTRACTED]
 - [[Memory_2]] - `contains` [EXTRACTED]
 - [[Spot]] - `contains` [EXTRACTED]
@@ -505,10 +505,10 @@ Opening comment:
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cross()_1]] - `contains` [EXTRACTED]
-- [[cross2()_1]] - `contains` [EXTRACTED]
+- [[cross2()]] - `contains` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
 - [[dot()_1]] - `contains` [EXTRACTED]
-- [[evaluate()_3]] - `contains` [EXTRACTED]
+- [[evaluate()_1]] - `contains` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
 - [[inside()_3]] - `contains` [EXTRACTED]
 - [[look()]] - `contains` [EXTRACTED]
@@ -516,4 +516,4 @@ Opening comment:
 - [[search()]] - `contains` [EXTRACTED]
 - [[since()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_352

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 290"
+community: "Community 232"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_232
 ---
 
 # DesignFaces
@@ -69,9 +69,9 @@ class DesignFaces {
 - [[mutex_5]] - `references` [EXTRACTED]
 - [[mutex__5]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[string_66]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 - [[tried__1]] - `defines` [EXTRACTED]
 - [[why__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_232

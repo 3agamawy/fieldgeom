@@ -19,14 +19,14 @@ Where its members come from:
 - [[degree]] - code - tests/spline_test.cpp
 - [[knots]] - code - tests/spline_test.cpp
 - [[length_of()]] - code - tests/spline_test.cpp
-- [[name_7]] - code - tests/spline_test.cpp
+- [[name_9]] - code - tests/spline_test.cpp
 - [[points_4]] - code - tests/spline_test.cpp
 - [[same_sense]] - code - tests/spline_test.cpp
-- [[size_t_5]] - code
+- [[size_t_8]] - code
 - [[t0]] - code - tests/spline_test.cpp
 - [[t1]] - code - tests/spline_test.cpp
-- [[uint32_t_9]] - code
-- [[vector_15]] - code
+- [[uint32_t_10]] - code
+- [[vector_16]] - code
 - [[weights]] - code - tests/spline_test.cpp
 - [[written]] - code - tests/spline_test.cpp
 
@@ -38,12 +38,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 144]]
 - 2 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
 - [[length_of()]] - degree 4, connects to 3 communities
 - [[Form]] - degree 13, connects to 2 communities
 - [[basis()]] - degree 7, connects to 2 communities
-- [[vector_15]] - degree 4, connects to 1 community
+- [[vector_16]] - degree 4, connects to 1 community

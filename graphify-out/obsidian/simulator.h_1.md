@@ -101,13 +101,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Simulator]] - `contains` [EXTRACTED]
 - [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]

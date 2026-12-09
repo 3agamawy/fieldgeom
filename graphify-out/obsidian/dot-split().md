@@ -45,8 +45,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:287](vscode://file/C:/Users/3agamawy
 - [[dot-grow()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[size_2]] - `calls` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[size_4]] - `calls` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 - [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_179

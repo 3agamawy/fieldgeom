@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 393 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 422 lines
 
 Recent commits:
 
@@ -27,7 +27,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (393 lines)
+> [!abstract]- Full source (422 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -359,6 +359,35 @@ Opening comment:
 >   }
 > }
 >
+> // plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its
+> // edge, its faces and its gap, loosest first.
+> TEST_F(ServiceTest, TheLoosestSeamsAreListed) {
+>   const std::string id =
+>       id_of(post("/models?name=box_displaced_vertex.stp", step("box_displaced_vertex.stp")));
+>   ended("models", id);
+>   const JsonValue view = parse(get("/models/" + id + "/view"));
+>   const JsonValue* seams = view.get("field")->get("seams");
+>   ASSERT_NE(seams, nullptr);
+>   ASSERT_EQ(seams->items.size(), 3U);  // the three edges that end at the loose corner
+>   // The corner moved 0.01 mm: each edge's curve misses it by the part of that square to the edge.
+>   EXPECT_NEAR(seams->items[0].get("gap")->number, 0.01, 1e-9);
+>   double last = 1e300;
+>   for (const JsonValue& seam : seams->items) {
+>     EXPECT_GT(seam.get("edge")->number, 0.0);
+>     EXPECT_EQ(seam.get("faces")->items.size(), 2U);
+>     const double gap = seam.get("gap")->number;
+>     EXPECT_GT(gap, 0.001);
+>     EXPECT_LE(gap, last);
+>     last = gap;
+>   }
+>   // A file without gaps lists none.
+>   const std::string box = id_of(post("/models?name=box.stp", step("box.stp")));
+>   ended("models", box);
+>   const JsonValue* none = parse(get("/models/" + box + "/view")).get("field")->get("seams");
+>   ASSERT_NE(none, nullptr);
+>   EXPECT_TRUE(none->items.empty());
+> }
+>
 > // Mark 45.
 > TEST_F(ServiceTest, AClosedModelLeavesNothingBehind) {
 >   const std::string one = id_of(post("/models?name=bracket.stp", step("bracket.stp")));
@@ -426,6 +455,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
 - [[TEST_F()]] - `contains` [EXTRACTED]
 - [[Unpacked]] - `contains` [EXTRACTED]
@@ -446,7 +476,6 @@ Opening comment:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[number()_7]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]

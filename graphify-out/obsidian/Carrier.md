@@ -50,7 +50,7 @@ struct Carrier {
 - [[outline()_1]] - `references` [EXTRACTED]
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
-- [[r_5]] - `defines` [EXTRACTED]
+- [[r_6]] - `defines` [EXTRACTED]
 - [[roundness()]] - `references` [EXTRACTED]
 - [[same()_2]] - `references` [EXTRACTED]
 - [[settle()_2]] - `references` [EXTRACTED]

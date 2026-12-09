@@ -30,6 +30,6 @@ std::string short_number(double v) {
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_1]] - `calls` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

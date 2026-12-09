@@ -72,7 +72,7 @@ int why_unsure(const brick::View& view, const Vec3& at) {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[View_6]] - `references` [EXTRACTED]
+- [[View_7]] - `references` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
 

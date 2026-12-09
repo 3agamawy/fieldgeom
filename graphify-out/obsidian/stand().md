@@ -48,7 +48,7 @@ Standing stand(const Group& group, std::uint64_t seed, int count) {
 ## Connections
 - [[Group_2]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[bricks_of()]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[frame()]] - `calls` [EXTRACTED]

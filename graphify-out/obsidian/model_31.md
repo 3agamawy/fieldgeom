@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]

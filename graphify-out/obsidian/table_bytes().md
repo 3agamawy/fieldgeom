@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
 community: "Community 337"
-location: "L63"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:63)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:67)
 
 ```cpp
 // The bytes the tables of the bricks take on the card, at most.
@@ -35,6 +35,6 @@ std::size_t table_bytes(const brep::brick::Tables& t) {
 - [[dot-in_parts()]] - `calls` [EXTRACTED]
 - [[Tables_6]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[size_t_39]] - `references` [EXTRACTED]
+- [[size_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

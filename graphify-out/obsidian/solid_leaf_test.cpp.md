@@ -556,9 +556,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_2]] - `contains` [EXTRACTED]
-- [[TEST()_22]] - `contains` [EXTRACTED]
+- [[TEST()_24]] - `contains` [EXTRACTED]
 - [[Tally_1]] - `contains` [EXTRACTED]
 - [[Wrap]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -572,7 +573,6 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[load()_2]] - `contains` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
 - [[place()_4]] - `contains` [EXTRACTED]
 - [[placed()_2]] - `contains` [EXTRACTED]

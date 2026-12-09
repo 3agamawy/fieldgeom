@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 147"
+community: "Community 159"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_159
 ---
 
 # to_edge()
@@ -49,7 +49,7 @@ FG_HOT V to_edge(const Edge& e, V d, V& into) {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [INFERRED]
 - [[dot()_2]] - `calls` [EXTRACTED]
@@ -57,4 +57,4 @@ FG_HOT V to_edge(const Edge& e, V d, V& into) {
 - [[length()_1]] - `calls` [INFERRED]
 - [[scaled_sum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_159

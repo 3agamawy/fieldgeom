@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L68"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:68)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:71)
 
 ```cpp
   Vec3 gradient;  // unit vector: the direction in which the distance grows

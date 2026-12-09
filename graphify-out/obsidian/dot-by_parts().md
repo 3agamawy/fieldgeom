@@ -20,7 +20,7 @@ tags:
   void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:281](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:281):
+Defined at [src/api/gpu_evaluator.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:297):
 
 ```cpp
 // The points of each part through the card, the part on the card first. A part that does not go
@@ -74,6 +74,6 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

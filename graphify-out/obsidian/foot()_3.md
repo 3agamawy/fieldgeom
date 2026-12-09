@@ -107,9 +107,8 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
-- [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[turned()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 91"
-location: "L94"
+community: "Community 80"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_80
 ---
 
 # parts
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:94)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:117](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:117)
 
 ```cpp
-  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  std::vector<Part> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_80

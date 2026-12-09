@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 243"
+community: "Community 87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_87
 ---
 
 # Fingerprint
@@ -17,6 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[equation_text()]] - `references` [EXTRACTED]
+- [[TEST()_9]] - `references` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
+- [[service.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_87

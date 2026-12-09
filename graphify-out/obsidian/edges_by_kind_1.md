@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
 community: "Community 61"
-location: "L64"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:64)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:76)
 
 ```cpp
   std::uint32_t edges_by_kind[kCurveKindCount] = {};

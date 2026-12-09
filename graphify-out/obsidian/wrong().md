@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 259"
+community: "Community 4"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_4
 ---
 
 # wrong()
@@ -26,4 +26,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:138](vscode://file/C:/Users/
 - [[click()_1]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -16,28 +16,28 @@ Where its members come from:
 ## Members
 - [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - code
 - [[AlongAFaceAndNonsense]] - code
-- [[Arc_3]] - code - src/brep/trim.cpp
-- [[Formula_12]] - code - tests/ray_test.cpp
-- [[Kind_1]] - code - src/brep/trim.cpp
+- [[Arc_2]] - code - src/brep/trim.cpp
+- [[Formula_10]] - code - tests/ray_test.cpp
+- [[Kind]] - code - src/brep/trim.cpp
 - [[Known]] - code - tests/ray_test.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Scene_19]] - code
+- [[Scene_20]] - code
 - [[StartsInsideAndInAHollow]] - code
-- [[TEST()_19]] - code - tests/ray_test.cpp
-- [[Tube_1]] - code - src/brep/trim.cpp
+- [[TEST()_21]] - code - tests/ray_test.cpp
+- [[Tube_2]] - code - src/brep/trim.cpp
 - [[box()_1]] - code - tests/ray_test.cpp
-- [[centre_7]] - code - tests/ray_test.cpp
+- [[centre_6]] - code - tests/ray_test.cpp
 - [[file_2]] - code - tests/ray_test.cpp
-- [[formula_13]] - code - tests/ray_test.cpp
+- [[formula_11]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
-- [[normal_6]] - code - tests/brep_support.h
+- [[normal_5]] - code - tests/brep_support.h
 - [[reach_4]] - code - tests/ray_test.cpp
-- [[shared_ptr_26]] - code
+- [[shared_ptr_27]] - code
 - [[string_72]] - code
-- [[vector_77]] - code
+- [[vector_79]] - code
 - [[walk()]] - code - tests/ray_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -57,5 +57,5 @@ SORT file.name ASC
 - [[Known]] - degree 8, connects to 2 communities
 - [[box()_1]] - degree 4, connects to 2 communities
 - [[walk()]] - degree 4, connects to 2 communities
-- [[TEST()_19]] - degree 11, connects to 1 community
-- [[Kind_1]] - degree 6, connects to 1 community
+- [[TEST()_21]] - degree 11, connects to 1 community
+- [[Kind]] - degree 6, connects to 1 community

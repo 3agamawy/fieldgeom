@@ -34,13 +34,13 @@ struct View {
 - [[SideNode]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
 - [[ask()_2]] - `references` [EXTRACTED]
-- [[centre_6]] - `defines` [EXTRACTED]
+- [[centre_5]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[inside()_3]] - `references` [EXTRACTED]
 - [[look()]] - `references` [EXTRACTED]
 - [[nodes_4]] - `defines` [EXTRACTED]
-- [[pieces_4]] - `defines` [EXTRACTED]
-- [[side_nodes_1]] - `defines` [EXTRACTED]
-- [[sides_3]] - `defines` [EXTRACTED]
+- [[pieces_3]] - `defines` [EXTRACTED]
+- [[side_nodes]] - `defines` [EXTRACTED]
+- [[sides_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

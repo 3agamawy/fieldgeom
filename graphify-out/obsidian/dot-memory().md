@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 290"
+community: "Community 232"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_232
 ---
 
 # .memory()
@@ -25,6 +25,6 @@ tags:
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[Memory_1]] - `references` [EXTRACTED]
 - [[changed()]] - `calls` [INFERRED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_232

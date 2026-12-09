@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[XDiag]] - code - tests/reader_test.cpp
-- [[code_2]] - code - tests/reader_test.cpp
-- [[id_9]] - code - tests/reader_test.cpp
+- [[code_4]] - code - tests/reader_test.cpp
+- [[id_11]] - code - tests/reader_test.cpp
 - [[line_4]] - code - tests/reader_test.cpp
 - [[n_2]] - code - tests/reader_test.cpp
 

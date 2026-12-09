@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 18
 ---
 
 # Community 136
 
-**Members:** 25 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Array()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-Engine()]] - code - src/gpu/brick_engine.cu
-- [[dot-OnCard()]] - code - src/gpu/brick_engine.cu
-- [[dot-bytes()_2]] - code - src/gpu/brick_engine.cu
-- [[dot-give_back()]] - code - src/gpu/brick_engine.cu
-- [[dot-grow()_5]] - code - src/gpu/brick_engine.cu
-- [[dot-limit()]] - code - src/gpu/brick_engine.cu
-- [[dot-live()]] - code - src/gpu/brick_engine.cu
-- [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-room()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_3]] - code - src/gpu/brick_engine.cu
-- [[dot-take()_4]] - code - src/gpu/brick_engine.cu
-- [[dot-~Array()]] - code - src/gpu/brick_engine.cu
-- [[Array]] - code - src/gpu/brick_engine.cu
-- [[OnCard]] - code - src/gpu/brick_engine.cu
-- [[in_portions]] - code - src/gpu/brick_engine.cu
-- [[kKept]] - code - src/gpu/brick_engine.cu
-- [[kUsedUp]] - code - src/gpu/brick_engine.cu
-- [[kept__1]] - code - src/gpu/brick_engine.cu
-- [[multimap]] - code
-- [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_7]] - code
+- [[dot-Line()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-done()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-fail()_4]] - code - src/brep/fingerprint_text.cpp
+- [[dot-good()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-index()_1]] - code - src/brep/fingerprint_text.cpp
+- [[dot-list()_2]] - code - src/brep/fingerprint_text.cpp
+- [[dot-need()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-number()_2]] - code - src/brep/fingerprint_text.cpp
+- [[dot-read()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-skip()]] - code - src/brep/fingerprint_text.cpp
+- [[dot-take()_2]] - code - src/brep/fingerprint_text.cpp
+- [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
+- [[Line]] - code - src/brep/fingerprint_text.cpp
+- [[s_]] - code - src/brep/fingerprint_text.cpp
+- [[size_t_11]] - code
+- [[string_view_8]] - code
+- [[uint32_t_13]] - code
+- [[vector_22]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,13 +41,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 4 edges to [[_COMMUNITY_Community 82]]
+- 9 edges to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[OnCard]] - degree 28, connects to 3 communities
-- [[size_t_7]] - degree 22, connects to 3 communities
-- [[Array]] - degree 13, connects to 2 communities
-- [[dot-Engine()]] - degree 3, connects to 2 communities
-- [[dot-take()_4]] - degree 9, connects to 1 community
+- [[Line]] - degree 19, connects to 2 communities
+- [[string_view_8]] - degree 9, connects to 1 community
+- [[dot-number()_2]] - degree 8, connects to 1 community
+- [[dot-vector()]] - degree 3, connects to 1 community
+- [[vector_22]] - degree 2, connects to 1 community

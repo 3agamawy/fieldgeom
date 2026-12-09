@@ -20,7 +20,7 @@ tags:
   std::shared_ptr<GpuEvaluator> get(std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:333](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:333):
+Defined at [src/api/gpu_evaluator.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:349):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
@@ -48,6 +48,6 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_28]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/look.test.ts) · 72 lines
+File [apps/web/test/look.test.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/look.test.ts) · 78 lines
 
 Recent commits:
 
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
-> [!abstract]- Full source (72 lines)
+> [!abstract]- Full source (78 lines)
 > ```text
 > import assert from 'node:assert/strict';
 > import { test } from 'node:test';
 >
 > import { unpack } from '../src/data.ts';
-> import { bound, hue, mm, niceStep, plane, point, readPoint, tree } from '../src/look.ts';
+> import { bound, hue, mm, niceStep, plane, point, readPoint, seamLine, tree } from '../src/look.ts';
 >
 > test('a pack comes apart as apps/service/pack.h puts it together', () => {
 >   let header = JSON.stringify({
@@ -94,6 +94,12 @@ Recent commits:
 >     assert.ok(a.every((x) => x >= 0 && x <= 1));
 >   }
 > });
+>
+> test('a seam says its edge, its faces and its gap, never rounded to nothing', () => {
+>   assert.equal(seamLine({ part: 0, edge: 12, faces: [3, 4], gap: 0.01 }), 'edge #12 between faces #3 and #4: 0.01 mm');
+>   assert.equal(seamLine({ part: 0, edge: 7, faces: [9], gap: 2.5e-7 }), 'edge #7 of face #9: 0.00000025 mm');
+>   assert.equal(seamLine({ part: 1, edge: 7, faces: [], gap: 3e-12 }, 'pin'), 'pin: edge #7: 3.0e-12 mm');
+> });
 > ```
 <!-- context:end -->
 
@@ -110,7 +116,8 @@ Recent commits:
 - [[readPoint()]] - `imports` [EXTRACTED]
 - [[ref_node_assert]] - `imports_from` [EXTRACTED]
 - [[ref_node_test]] - `imports_from` [EXTRACTED]
-- [[tree()_1]] - `imports` [EXTRACTED]
+- [[seamLine()]] - `imports` [EXTRACTED]
+- [[tree()]] - `imports` [EXTRACTED]
 - [[unpack()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

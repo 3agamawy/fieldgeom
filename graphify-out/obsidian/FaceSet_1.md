@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L78"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:78)
+`fg::brep::FaceSet` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:87)
 
 ```cpp
 class FaceSet {
@@ -31,6 +31,13 @@ class FaceSet {
   // Never returns null.
   static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
                                               double tolerance, Diagnostics& diagnostics);
+  // The same, with the gap of each edge and vertex the reader measured, so that a bound holds
+  // only the gaps that can matter where it is asked (docs/specs/P2.md, section 14). `check` is
+  // what brep::check gave for this model. A face gets the largest gap of its edges and vertices,
+  // and the solid's largest gap where one of them could not be measured. With the other form
+  // every face has `tolerance`.
+  static std::shared_ptr<const FaceSet> build(const Model& model, std::uint32_t solid,
+                                              const ModelCheck& check, Diagnostics& diagnostics);
   ~FaceSet();
   FaceSet(const FaceSet&) = delete;
   FaceSet& operator=(const FaceSet&) = delete;
@@ -39,6 +46,12 @@ class FaceSet {
   FaceSetSample eval(const Vec3& p, const FaceSetQuery& query = {}) const;
   // No face that is not evaluated is nearer to p than this. Infinite when there is none.
   double unevaluated(const Vec3& p) const;
+  // What the file's gaps add to both ends of a distance at p whose upper end, gaps left out, is
+  // `upper`: twice the largest gap of the faces that could be the nearest there, and the rounding
+  // of frames. Never more than what they add anywhere on the solid. A sample's `gaps`.
+  double gaps_near(const Vec3& p, double upper) const;
+  // The faces with a gap, as (Model::faces index, gap in mm), largest first.
+  std::vector<std::pair<std::uint32_t, double>> face_gaps() const;
 
   // Is the surface point nearest to q inside the face? `face` is an index into Model::faces.
   // Maybe: too close to the face's boundary to tell, or the face is not evaluated.
@@ -53,6 +66,10 @@ class FaceSet {
 
  private:
   FaceSet();
+  // `check`: null for one gap on every face.
+  static std::shared_ptr<const FaceSet> build_with(const Model& model, std::uint32_t solid,
+                                                   double tolerance, const ModelCheck* check,
+                                                   Diagnostics& diagnostics);
   void on_crossing_surface(const Vec3& p, double off, const FaceSetQuery& query,
                            FaceSetSample& out) const;
   std::unique_ptr<Data> data_;
@@ -63,10 +80,13 @@ class FaceSet {
 ## Connections
 - [[dot-FaceSet()]] - `method` [EXTRACTED]
 - [[dot-build()]] - `method` [EXTRACTED]
+- [[dot-build_with()]] - `method` [EXTRACTED]
 - [[dot-data()_1]] - `method` [EXTRACTED]
 - [[dot-eval()_2]] - `method` [EXTRACTED]
+- [[dot-face_gaps()]] - `method` [EXTRACTED]
 - [[dot-face_set()]] - `references` [INFERRED]
 - [[dot-finish()_2]] - `references` [INFERRED]
+- [[dot-gaps_near()]] - `method` [EXTRACTED]
 - [[dot-hold_against_the_formula()]] - `references` [INFERRED]
 - [[dot-in_trim()]] - `method` [EXTRACTED]
 - [[dot-info()]] - `method` [EXTRACTED]
@@ -75,9 +95,11 @@ class FaceSet {
 - [[dot-operator=()_2]] - `method` [EXTRACTED]
 - [[dot-solids()]] - `references` [INFERRED]
 - [[dot-unevaluated()]] - `method` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
-- [[FaceSetbuild()]] - `references` [INFERRED]
+- [[Data_1]] - `references` [EXTRACTED]
+- [[FaceSetbuild_with()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
+- [[FaceSetface_gaps()]] - `method` [EXTRACTED]
+- [[FaceSetgaps_near()]] - `method` [EXTRACTED]
 - [[FaceSetin_trim()]] - `method` [EXTRACTED]
 - [[FaceSetinfo()]] - `method` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `method` [EXTRACTED]
@@ -89,8 +111,8 @@ class FaceSet {
 - [[make_runs()]] - `references` [INFERRED]
 - [[measure()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
-- [[points_around()]] - `references` [INFERRED]
+- [[points_around()_1]] - `references` [INFERRED]
 - [[run()_4]] - `references` [INFERRED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

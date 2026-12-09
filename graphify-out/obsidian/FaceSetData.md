@@ -31,12 +31,21 @@ struct FaceSet::Data {
   double flip = 1.0;   // -1: the solid is written inside out
   double slack = 0.0;  // added to both ends of every distance: tolerance and frame rounding
   double reach = 0.0;  // the largest coordinate of the solid, for that rounding
+  // The faces with a gap, largest first (docs/specs/P2.md, section 14). Decisions still use
+  // `slack`; a stated bound adds only the gaps of the faces that could be the nearest.
+  struct Loose {
+    double gap;          // in mm, at most info.tolerance
+    Box3 box;            // holds the face, or everything when it has no box
+    std::uint32_t face;  // index into `faces`
+  };
+  std::vector<Loose> loose;
 };
 ```
 <!-- context:end -->
 
 ## Connections
 - [[FaceSetInfo]] - `references` [EXTRACTED]
+- [[Loose]] - `defines` [EXTRACTED]
 - [[Node_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
@@ -45,18 +54,18 @@ struct FaceSet::Data {
 - [[boxes]] - `defines` [EXTRACTED]
 - [[curves_4]] - `defines` [EXTRACTED]
 - [[edges_8]] - `defines` [EXTRACTED]
-- [[exact_7]] - `defines` [EXTRACTED]
+- [[exact_8]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
-- [[faces_17]] - `defines` [EXTRACTED]
+- [[faces_18]] - `defines` [EXTRACTED]
 - [[flip_1]] - `defines` [EXTRACTED]
 - [[info_2]] - `defines` [EXTRACTED]
-- [[nodes_7]] - `defines` [EXTRACTED]
+- [[nodes_8]] - `defines` [EXTRACTED]
 - [[of_model]] - `defines` [EXTRACTED]
-- [[order]] - `defines` [EXTRACTED]
+- [[order_1]] - `defines` [EXTRACTED]
 - [[reach_5]] - `defines` [EXTRACTED]
 - [[slack_7]] - `defines` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 - [[vertices_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_91

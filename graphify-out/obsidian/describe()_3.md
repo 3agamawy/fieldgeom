@@ -2,7 +2,7 @@
 source_file: "src/api/scene.cpp"
 type: "code"
 community: "Community 77"
-location: "L351"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:351](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:351)
+in [[scene.cpp]] · [src/api/scene.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:349)
 
 ```cpp
 PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {

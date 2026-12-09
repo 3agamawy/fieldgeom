@@ -30,8 +30,8 @@ struct BoundaryRun {
 - [[dot-run()_15]] - `references` [EXTRACTED]
 - [[dot-walk()_2]] - `references` [EXTRACTED]
 - [[PatchFacebuild()]] - `references` [EXTRACTED]
-- [[at_8]] - `defines` [EXTRACTED]
-- [[function_1]] - `references` [EXTRACTED]
+- [[at_9]] - `defines` [EXTRACTED]
+- [[function_3]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[steps]] - `defines` [EXTRACTED]
 

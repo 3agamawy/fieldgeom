@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 259"
 location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_259
 ---
 
 # .grow()
@@ -67,8 +67,8 @@ tags:
 - [[dot-run()_12]] - `calls` [EXTRACTED]
 - [[dot-up()]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[size_t_32]] - `references` [EXTRACTED]
+- [[size_t_30]] - `references` [EXTRACTED]
 - [[span_19]] - `references` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_259

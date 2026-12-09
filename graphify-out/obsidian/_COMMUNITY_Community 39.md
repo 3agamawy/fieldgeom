@@ -40,7 +40,7 @@ Where its members come from:
 - [[part_15]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
-- [[parts_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[parts_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[patches_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h

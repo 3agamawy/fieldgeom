@@ -23,8 +23,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`ServiceTest.ACutAndTheSolidComeAsPacks`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:226)
 - [`ServiceTest.TheMapFindsAStepOfATenthOfAMillimetre`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:283): Mark 47.
 - [`ServiceTest.WhatWasNotReadIsSaid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:307): Mark 48: what the reader did not convert is in what the page is given, with the reason.
-- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:332): Mark 45.
-- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:354): Mark 46.
+- [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:333): plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its edge, its faces and its gap, loosest first.
+- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:361): Mark 45.
+- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:383): Mark 46.
 <!-- context:end -->
 
 ## Connections
@@ -42,6 +43,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[AProbeGivesTheEnginesOwnNumbersBitForBit]] - `references` [EXTRACTED]
 - [[OnlyItsOwnPageMayAsk]] - `references` [EXTRACTED]
 - [[ServiceTest]] - `references` [EXTRACTED]
+- [[TheLoosestSeamsAreListed]] - `references` [EXTRACTED]
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - `references` [EXTRACTED]
 - [[WhatWasNotReadIsSaid]] - `references` [EXTRACTED]
 - [[bits()]] - `calls` [EXTRACTED]

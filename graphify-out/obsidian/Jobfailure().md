@@ -24,6 +24,6 @@ const std::string& Job::failure() const { return core_->failure; }
 ## Connections
 - [[Job]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[string_106]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

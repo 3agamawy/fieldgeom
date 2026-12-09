@@ -60,6 +60,6 @@ void points_of(const Term& t, std::vector<Vec3>& out) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[vector_56]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

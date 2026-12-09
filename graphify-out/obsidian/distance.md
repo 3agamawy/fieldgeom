@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 130"
-location: "L32"
+community: "Community 108"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_108
 ---
 
 # distance
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:32)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:264)
 
 ```cpp
-  Vec3 point;                // within point_error of a nearest point of the surface
-  double point_error = 0.0;  // mm
-  double distance = 0.0;     // from p to the surface, mm, never negative
+  double distance = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Closest]] - `defines` [EXTRACTED]
+- [[Brute_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_108

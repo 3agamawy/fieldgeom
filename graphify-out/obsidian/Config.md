@@ -35,9 +35,9 @@ struct Config {
 - [[most_bytes]] - `defines` [EXTRACTED]
 - [[port_1]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[size_t_27]] - `references` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[threads_5]] - `defines` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
+- [[threads_4]] - `defines` [EXTRACTED]
 - [[web_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

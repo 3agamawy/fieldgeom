@@ -32,7 +32,7 @@ FG_HOT V into(const Step& l, const Point& p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]

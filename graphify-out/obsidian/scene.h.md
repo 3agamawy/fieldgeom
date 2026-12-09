@@ -206,6 +206,7 @@ Opening comment:
 
 ## Connections
 - [[DesignFaces]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Memory_1]] - `contains` [EXTRACTED]
 - [[NewSize]] - `contains` [EXTRACTED]
 - [[PatchInfo]] - `contains` [EXTRACTED]
@@ -233,7 +234,6 @@ Opening comment:
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]

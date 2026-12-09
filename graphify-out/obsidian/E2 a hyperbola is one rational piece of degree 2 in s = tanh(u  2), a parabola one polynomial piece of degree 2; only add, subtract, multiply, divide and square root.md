@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 204"
+community: "Community 6"
 location: "L204"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_6
 ---
 
 # E2: a hyperbola is one rational piece of degree 2 in s = tanh(u / 2), a parabola one polynomial piece of degree 2; only add, subtract, multiply, divide and square root
@@ -26,4 +26,4 @@ Open in VS Code: [docs/DECISIONS.md:212](vscode://file/C:/Users/3agamawy/fieldge
 - [[N5 kernels use only correctly rounded operations]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_204
+#graphify/rationale #graphify/EXTRACTED #community/Community_6

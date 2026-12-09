@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 322"
+community: "Community 22"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_22
 ---
 
 # IVec3
@@ -64,18 +64,18 @@ struct IVec3 {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[Sample]] - `references` [EXTRACTED]
-- [[TEST()_30]] - `references` [EXTRACTED]
+- [[TEST()_32]] - `references` [EXTRACTED]
 - [[aim()]] - `references` [EXTRACTED]
 - [[aim_radial()]] - `references` [EXTRACTED]
 - [[box_foot()]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `references` [EXTRACTED]
-- [[cross()_3]] - `references` [EXTRACTED]
+- [[cross()_2]] - `references` [EXTRACTED]
 - [[crossings()_1]] - `references` [EXTRACTED]
 - [[cylinder_foot()]] - `references` [EXTRACTED]
 - [[direction()]] - `references` [EXTRACTED]
 - [[divide()]] - `references` [EXTRACTED]
-- [[dot()_4]] - `references` [EXTRACTED]
+- [[dot()_3]] - `references` [EXTRACTED]
 - [[edge_sign()]] - `references` [EXTRACTED]
 - [[end_of()_1]] - `references` [EXTRACTED]
 - [[end_of()]] - `references` [EXTRACTED]
@@ -106,7 +106,7 @@ struct IVec3 {
 - [[offer_ends()]] - `references` [EXTRACTED]
 - [[on_arc()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]
-- [[operator+()_2]] - `references` [EXTRACTED]
+- [[operator+()_1]] - `references` [EXTRACTED]
 - [[plane_foot()]] - `references` [EXTRACTED]
 - [[point_at()_3]] - `references` [EXTRACTED]
 - [[point_at()_4]] - `references` [EXTRACTED]
@@ -128,11 +128,11 @@ struct IVec3 {
 - [[torus_foot()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[turn()_1]] - `references` [EXTRACTED]
-- [[turned()_1]] - `references` [EXTRACTED]
+- [[turned()_2]] - `references` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
-- [[x_18]] - `defines` [EXTRACTED]
-- [[y_14]] - `defines` [EXTRACTED]
-- [[z_16]] - `defines` [EXTRACTED]
+- [[x_15]] - `defines` [EXTRACTED]
+- [[y_10]] - `defines` [EXTRACTED]
+- [[z_11]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_22

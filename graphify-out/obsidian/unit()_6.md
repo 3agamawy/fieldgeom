@@ -2,7 +2,7 @@
 source_file: "apps/web/src/look.ts"
 type: "code"
 community: "Community 4"
-location: "L75"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:75](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:75)
+in [[look.ts]] · [apps/web/src/look.ts:84](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:84)
 
 ```text
   const unit = (k: number): Vec => [0, 1, 2].map((i) => (i === k ? 1 : 0)) as Vec;

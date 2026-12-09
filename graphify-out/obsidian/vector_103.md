@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-Isolator()]] - `references` [EXTRACTED]
-- [[Isolator]] - `references` [EXTRACTED]
-- [[crossings()_1]] - `references` [EXTRACTED]
-- [[isolate()]] - `references` [EXTRACTED]
+- [[PieceCurve]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

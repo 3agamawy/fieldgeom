@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 296"
-location: "L229"
+community: "Community 137"
+location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_137
 ---
 
 # shape_scene()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.cpp]] · [src/api/scene.cpp:229](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:229)
+in [[scene.cpp]] · [src/api/scene.cpp:227](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:227)
 
 ```cpp
 std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name, JobContext& job,
@@ -52,8 +52,8 @@ std::shared_ptr<const Scene> shape_scene(std::string_view text, std::string name
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Scene_27]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_67]] - `references` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_137

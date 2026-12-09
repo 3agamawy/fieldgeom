@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L68"
+community: "Community 301"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_301
 ---
 
 # solid
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:68](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:68)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:109)
 
 ```cpp
-  std::shared_ptr<const Program> solid;
+  std::uint32_t solid = 0;  // whose face it is, when there are several (brick_scene.h)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pair]] - `defines` [EXTRACTED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_301

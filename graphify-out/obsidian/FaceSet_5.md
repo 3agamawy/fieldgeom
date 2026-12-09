@@ -20,5 +20,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-CrossingSearch()]] - `references` [EXTRACTED]
 - [[CrossingSearch]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[FaceSetbuild_with()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

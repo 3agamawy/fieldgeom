@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 242"
-location: "L1362"
+location: "L1518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1362](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1362)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1518](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1518)
 
 ```cpp
   // The signed distance, from the trapezoid that the solid turns about its axis.

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 236"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_236
 ---
 
 # face_set_build.cpp
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,507 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,566 lines
 
 Recent commits:
 
@@ -38,7 +38,7 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (1,507 lines)
+> [!abstract]- Full source (1,566 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -49,6 +49,7 @@ Opening comment:
 > #include <cmath>
 > #include <cstdio>
 > #include <functional>
+> #include <limits>
 > #include <map>
 > #include <string>
 > #include <string_view>
@@ -1434,7 +1435,7 @@ Opening comment:
 >       const Vec3 d = box_.hi - box_.lo;
 >       const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
 >                                     part(0.5497004779019703) * d.z};
->       const FaceSetSample s = set_.eval(p, {true, false, false});
+>       const FaceSetSample s = set_.eval(p, {true, false, false, false});
 >       at = s.closest.mid();
 >       const double length = norm(p - at);
 >       if (!s.has_closest || !(length > 0.0)) {
@@ -1453,7 +1454,7 @@ Opening comment:
 >     for (int step = 0; step < 24 && past < 2; ++step) {
 >       const bool beyond = p.x < box_.lo.x || p.y < box_.lo.y || p.z < box_.lo.z ||
 >                           p.x > box_.hi.x || p.y > box_.hi.y || p.z > box_.hi.z;
->       const FaceSetSample s = set_.eval(p, {true, false, false});
+>       const FaceSetSample s = set_.eval(p, {true, false, false, false});
 >       int here = beyond ? 1 : 0;
 >       if (s.lower_ok && s.upper_ok && s.sign_by == SignBy::Features) {
 >         const int says = s.value.lo() > 0.0 ? 1 : (s.value.hi() < 0.0 ? -1 : 0);
@@ -1489,21 +1490,79 @@ Opening comment:
 >   std::size_t on_faces_ = 0;
 > };
 >
+> // The largest gap of a face's edges and vertices, as brep::check measured them. Infinite where
+> // one of them is not known.
+> double face_gap(const Model& m, const ModelCheck& c, std::uint32_t face) {
+>   constexpr double kUnknown = std::numeric_limits<double>::infinity();
+>   if (face >= m.faces.size()) {
+>     return kUnknown;
+>   }
+>   double gap = 0.0;
+>   const auto vertex = [&](std::uint32_t v) {
+>     gap = std::max(gap, v < c.vertex_gap.size() ? c.vertex_gap[v] : kUnknown);
+>   };
+>   for (const Loop& loop : m.faces[face].loops) {
+>     if (loop.coedges.empty()) {
+>       vertex(loop.vertex);
+>     }
+>     for (const CoEdge& ce : loop.coedges) {
+>       if (ce.edge >= m.edges.size() || ce.edge >= c.edge_gap.size()) {
+>         return kUnknown;
+>       }
+>       gap = std::max(gap, c.edge_gap[ce.edge]);
+>       vertex(m.edges[ce.edge].v0);
+>       vertex(m.edges[ce.edge].v1);
+>     }
+>   }
+>   return gap;
+> }
+>
 > }  // namespace
 >
 > std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
 >                                               double tolerance, Diagnostics& diagnostics) {
+>   return build_with(model, solid, tolerance, nullptr, diagnostics);
+> }
+>
+> std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
+>                                               const ModelCheck& check, Diagnostics& diagnostics) {
+>   const double tolerance = solid < check.solids.size() ? check.solids[solid].measured_tolerance
+>                                                        : check.measured_tolerance;
+>   return build_with(model, solid, tolerance, &check, diagnostics);
+> }
+>
+> std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint32_t solid,
+>                                                    double tolerance, const ModelCheck* check,
+>                                                    Diagnostics& diagnostics) {
 >   std::shared_ptr<FaceSet> set(new FaceSet());
 >   set->data_ = std::make_unique<Data>();
 >   Data& d = *set->data_;
 >   d.info.tolerance = std::isfinite(tolerance) && tolerance > 0.0 ? tolerance : 0.0;
 >   Builder builder{model, d, diagnostics, {}, {}, {}};
 >   builder.run(solid);
+>   // The gap of each face (docs/specs/P2.md, section 14): never more than the solid's largest,
+>   // and that where it is not known.
+>   std::vector<double> gaps(d.faces.size(), d.info.tolerance);
+>   for (std::uint32_t i = 0; i < d.faces.size(); ++i) {
+>     const PFace& f = d.faces[i];
+>     const double g = check != nullptr ? face_gap(model, *check, f.model_face) : d.info.tolerance;
+>     gaps[i] = g >= 0.0 && g < d.info.tolerance ? g : d.info.tolerance;
+>     if (gaps[i] > 0.0) {
+>       d.loose.push_back({gaps[i], f.boxed ? f.box : Box3::everything(), i});
+>     }
+>   }
+>   std::stable_sort(d.loose.begin(), d.loose.end(),
+>                    [](const Data::Loose& x, const Data::Loose& y) { return x.gap > y.gap; });
 >   {
 >     Dump dump(model);
 >     dump.f64(d.info.tolerance);
 >     if (solid < model.solids.size()) {
 >       dump.solid(model.solids[solid]);
+>     }
+>     if (check != nullptr) {
+>       for (const double g : gaps) {
+>         dump.f64(g);
+>       }
 >     }
 >     d.info.id = dump.finish();
 >   }
@@ -1516,7 +1575,7 @@ Opening comment:
 >     const Vec3 ways[4] = {
 >         {0.36, 0.48, 0.8}, {-0.8, 0.36, 0.48}, {0.48, -0.8, -0.36}, {-0.6, 0.0, -0.8}};
 >     for (const Vec3& way : ways) {
->       const FaceSetSample s = set->eval(centre + size * way);
+>       const FaceSetSample s = set->eval(centre + size * way, {true, false, true, false});
 >       if (s.sign_by != SignBy::Features || !s.lower_ok || !s.upper_ok) {
 >         continue;
 >       }
@@ -1560,6 +1619,7 @@ Opening comment:
 - [[E7 a refused curve with sound numbers is boxed by its control points and its faces answer bound-only; one without has no box, and on a plane, cylinder or cone the whole solid is left unanswered]] - `rationale_for` [INFERRED]
 - [[E8 an edge keeps its own reason and its face says an edge of it ...; the test on real files adds up the faces not evaluated by reason]] - `rationale_for` [INFERRED]
 - [[FaceSetbuild()]] - `contains` [EXTRACTED]
+- [[FaceSetbuild_with()]] - `contains` [EXTRACTED]
 - [[NearEdges]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[apex_side()]] - `contains` [EXTRACTED]
@@ -1570,10 +1630,12 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[edge_box()]] - `contains` [EXTRACTED]
 - [[face_box()]] - `contains` [EXTRACTED]
+- [[face_gap()]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
 - [[make_stretch()]] - `contains` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
@@ -1589,4 +1651,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_236

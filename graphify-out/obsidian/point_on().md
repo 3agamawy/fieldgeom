@@ -40,7 +40,7 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 
 ## Connections
 - [[dot-freeform()_1]] - `calls` [INFERRED]
-- [[Edge_6]] - `references` [EXTRACTED]
+- [[Edge_7]] - `references` [EXTRACTED]
 - [[Model_27]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [INFERRED]
@@ -49,7 +49,7 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 - [[is_conic()]] - `calls` [INFERRED]
 - [[low()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [INFERRED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()]] - `calls` [EXTRACTED]
 - [[rewrite()]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]

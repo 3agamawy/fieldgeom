@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 184"
-location: "L38"
+community: "Community 178"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_178
 ---
 
 # TEST()
@@ -14,47 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+in [[fingerprint_test.cpp]] · [tests/fingerprint_test.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
-- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
-- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
-- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
-- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
-- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
-- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
-- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
-- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
-- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
-- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
-- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
-- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
+- [`Fingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:75): Mark 1. The code never changes. The text has six digits after the point, and the last of them may change when a number lies right between two.
+- [`Fingerprint.ItHoldsForMostPartsWhoseNumbersWereRounded`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:98): A part that another program moved and saved again: its numbers are rounded. The code holds only while no number lies that close to the middle between two steps, so it is a share and no promise.
+- [`Fingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:128): The same part in another unit, in another order or with its seam elsewhere.
+- [`Fingerprint.DifferentPartsHaveDifferentOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:145)
+- [`Fingerprint.APartThatIsAThousandthLongerHasAnotherOne`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:165): Mark 2, as a whole: a dimension of the part is 0.001 mm larger or smaller.
+- [`Fingerprint.EveryNumberOfThePartCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:199): Mark 2, number by number: every radius, every distance, every direction, every corner.
+- [`Fingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:302)
+- [`Fingerprint.TheEquationGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:333): Mark 3. Nothing but the text goes into the second solid.
+- [`Fingerprint.APartThatIsNotAllThereSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:372): Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not there.
+- [`Fingerprint.APartWithFreeformFacesHasAFullOneThatMovesWithIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:393)
+- [`Fingerprint.EveryControlPointOfAFreeformFaceCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:409): One control point of a freeform surface or of the curve it sweeps, 0.001 mm away.
+- [`Fingerprint.TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:460): Mark 3 for freeform faces. The text gives every place to 0.000001 mm, so the solid it describes lies that close to the engine's: the two answers, each with its stated bound and that much more, must overlap.
+- [`Fingerprint.ADamagedTextDoesNoHarm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp:505): A damaged text is refused or gives some other solid. It never does anything worse.
 <!-- context:end -->
 
 ## Connections
-- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
-- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
-- [[FaceNumbers]] - `references` [EXTRACTED]
-- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
-- [[HandComputedValues]] - `references` [EXTRACTED]
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
-- [[Prim_1]] - `references` [EXTRACTED]
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
-- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
-- [[SizesAreChecked]] - `references` [EXTRACTED]
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[f]] - `calls` [INFERRED]
-- [[label()]] - `calls` [INFERRED]
-- [[prim_test.cpp]] - `contains` [EXTRACTED]
-- [[query_points()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[sample_surface()]] - `calls` [INFERRED]
-- [[width()]] - `calls` [INFERRED]
+- [[ADamagedTextDoesNoHarm]] - `references` [EXTRACTED]
+- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart]] - `references` [EXTRACTED]
+- [[AMovedOrTurnedPartKeepsIt]] - `references` [EXTRACTED]
+- [[APartThatIsAThousandthLongerHasAnotherOne]] - `references` [EXTRACTED]
+- [[APartThatIsNotAllThereSaysSo]] - `references` [EXTRACTED]
+- [[APartWithFreeformFacesHasAFullOneThatMovesWithIt]] - `references` [EXTRACTED]
+- [[DifferentPartsHaveDifferentOnes]] - `references` [EXTRACTED]
+- [[EveryControlPointOfAFreeformFaceCounts]] - `references` [EXTRACTED]
+- [[EveryNumberOfThePartCounts]] - `references` [EXTRACTED]
+- [[Fingerprint_6]] - `references` [EXTRACTED]
+- [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - `references` [EXTRACTED]
+- [[TheEquationGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - `references` [EXTRACTED]
+- [[TheWayOfWritingDoesNotMatter]] - `references` [EXTRACTED]
+- [[any_place()_2]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [INFERRED]
+- [[mirrored()]] - `calls` [EXTRACTED]
+- [[model_of()]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [INFERRED]
+- [[read_equation()]] - `calls` [INFERRED]
+- [[stretched()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_178

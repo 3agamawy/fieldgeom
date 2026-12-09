@@ -33,11 +33,11 @@ struct Body {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[around_1]] - `defines` [EXTRACTED]
 - [[boundary_1]] - `defines` [EXTRACTED]
-- [[cover]] - `defines` [EXTRACTED]
+- [[cover_1]] - `defines` [EXTRACTED]
 - [[expect_body()]] - `references` [EXTRACTED]
-- [[function_2]] - `references` [EXTRACTED]
+- [[function_4]] - `references` [EXTRACTED]
 - [[inner]] - `defines` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

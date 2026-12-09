@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 239"
-location: "L699"
+location: "L729"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:699](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:699)
+in [[service.cpp]] · [apps/service/service.cpp:729](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:729)
 
 ```cpp
   std::thread thread;

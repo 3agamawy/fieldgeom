@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 296"
+community: "Community 137"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_137
 ---
 
 # .prepare()
@@ -26,13 +26,14 @@ tags:
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-lose()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
+- [[dot-run()_4]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_69]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_137

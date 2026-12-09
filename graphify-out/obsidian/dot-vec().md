@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 96"
-location: "L1166"
+community: "Community 151"
+location: "L1167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_151
 ---
 
 # .vec()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1166](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1166)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1167](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1167)
 
 ```cpp
   void vec(const Vec3& v) {
@@ -34,4 +34,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1166](vscode://file/C:
 - [[Dump]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_151

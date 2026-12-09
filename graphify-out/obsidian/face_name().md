@@ -44,7 +44,7 @@ std::string_view face_name(Shape s, std::uint32_t face) {
 - [[Shape_11]] - `references` [EXTRACTED]
 - [[face_count()]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[string_view_16]] - `references` [EXTRACTED]
+- [[uint32_t_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

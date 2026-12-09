@@ -19,8 +19,8 @@ Where its members come from:
 - [[IAffine]] - code - include/fieldgeom/core/ivec.h
 - [[Placement]] - code - include/fieldgeom/compile/program.h
 - [[back]] - code - include/fieldgeom/compile/program.h
-- [[c_2]] - code - include/fieldgeom/core/ivec.h
-- [[g_1]] - code - include/fieldgeom/compile/program.h
+- [[c_3]] - code - include/fieldgeom/core/ivec.h
+- [[g_2]] - code - include/fieldgeom/compile/program.h
 - [[identity]] - code - include/fieldgeom/compile/program.h
 - [[m_2]] - code - include/fieldgeom/core/ivec.h
 - [[stretch_4]] - code - include/fieldgeom/compile/program.h
@@ -39,8 +39,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 27]]
 - 4 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 322]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 141]]
 - 2 edges to [[_COMMUNITY_Community 330]]
 - 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 40]]

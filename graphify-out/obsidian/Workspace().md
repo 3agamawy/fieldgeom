@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 259"
+community: "Community 4"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_4
 ---
 
 # Workspace()
@@ -109,7 +109,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[Report()_1]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
-- [[Tree()]] - `calls` [EXTRACTED]
+- [[Tree()_1]] - `calls` [EXTRACTED]
 - [[Viewport]] - `calls` [EXTRACTED]
 - [[app.tsx]] - `imports` [EXTRACTED]
 - [[click()_1]] - `contains` [EXTRACTED]
@@ -130,4 +130,4 @@ export function Workspace({ model, addMap, fail }: {
 - [[workspace.tsx]] - `contains` [EXTRACTED]
 - [[wrong()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_4

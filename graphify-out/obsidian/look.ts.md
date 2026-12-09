@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 4"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_44
 ---
 
 # look.ts
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 106 lines
+File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 115 lines
 
 Recent commits:
 
@@ -26,10 +26,10 @@ Opening comment:
 // Colours, numbers and the tree: everything that can be tested without a screen.
 ```
 
-> [!abstract]- Full source (106 lines)
+> [!abstract]- Full source (115 lines)
 > ```text
 > // Colours, numbers and the tree: everything that can be tested without a screen.
-> import type { Instance, Vec } from './data.ts';
+> import type { Instance, Seam, Vec } from './data.ts';
 >
 > export type Rgb = [number, number, number];  // each from 0 to 1
 >
@@ -93,6 +93,15 @@ Opening comment:
 > }
 > export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13 ? 0 : x, digits)).join(',  ');
 >
+> // A seam of the file (plans/VIEWER_FIXES.md, item 5): its edge, its faces and its gap, in mm to the
+> // nanometre, a smaller gap as a power of ten.
+> export function seamLine(s: Seam, part?: string): string {
+>   const [a, b] = s.faces;
+>   const faces = b !== undefined ? ` between faces #${a} and #${b}` : a !== undefined ? ` of face #${a}` : '';
+>   const gap = s.gap < 5e-10 ? s.gap.toExponential(1) : s.gap.toFixed(9).replace(/\.?0+$/, '');
+>   return `${part ? part + ': ' : ''}edge #${s.edge}${faces}: ${gap} mm`;
+> }
+>
 > // Three numbers typed by a person, or null.
 > export function readPoint(text: string): Vec | null {
 >   const parts = text.trim().split(/[\s,;]+/);
@@ -152,6 +161,7 @@ Opening comment:
 - [[RIGHT]] - `contains` [EXTRACTED]
 - [[Rgb]] - `contains` [EXTRACTED]
 - [[STATUS_10]] - `contains` [EXTRACTED]
+- [[Seam_1]] - `imports` [EXTRACTED]
 - [[Vec]] - `imports` [EXTRACTED]
 - [[bound()]] - `contains` [EXTRACTED]
 - [[css()]] - `contains` [EXTRACTED]
@@ -166,8 +176,9 @@ Opening comment:
 - [[plane()]] - `contains` [EXTRACTED]
 - [[point()_2]] - `contains` [EXTRACTED]
 - [[readPoint()]] - `contains` [EXTRACTED]
-- [[tree()_1]] - `contains` [EXTRACTED]
+- [[seamLine()]] - `contains` [EXTRACTED]
+- [[tree()]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_44

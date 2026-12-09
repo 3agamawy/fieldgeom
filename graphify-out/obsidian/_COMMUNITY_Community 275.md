@@ -15,17 +15,17 @@ Where its members come from:
 
 ## Members
 - [[Ran]] - code - tests/cli_test.cpp
-- [[code_4]] - code - tests/cli_test.cpp
+- [[code_5]] - code - tests/cli_test.cpp
 - [[count()]] - code - tests/cli_test.cpp
 - [[err_4]] - code - tests/cli_test.cpp
 - [[next_text()]] - code - tests/cli_test.cpp
 - [[number_at()]] - code - tests/cli_test.cpp
-- [[out_6]] - code - tests/cli_test.cpp
+- [[out_7]] - code - tests/cli_test.cpp
 - [[run()_6]] - code - tests/cli_test.cpp
-- [[size_t_33]] - code
+- [[size_t_32]] - code
 - [[string_view_18]] - code
 - [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_68]] - code
+- [[vector_69]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,7 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 310]]
+- 6 edges to [[_COMMUNITY_Community 87]]
 - 5 edges to [[_COMMUNITY_Community 15]]
 - 2 edges to [[_COMMUNITY_Community 212]]
 - 1 edge to [[_COMMUNITY_Community 13]]

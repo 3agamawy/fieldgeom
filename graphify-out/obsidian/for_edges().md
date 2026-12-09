@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 91"
+community: "Community 12"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_12
 ---
 
 # for_edges()
@@ -65,6 +65,6 @@ bool for_edges(const std::vector<PEdge>& edges, const PFace& f, const Skip& skip
 - [[finish_hit()]] - `calls` [INFERRED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [INFERRED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_12

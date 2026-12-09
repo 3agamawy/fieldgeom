@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 264"
-location: "L24"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSetInfo` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:24)
+`fg::brep::FaceSetInfo` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:27)
 
 ```cpp
 struct FaceSetInfo {
@@ -49,12 +49,12 @@ struct FaceSetInfo {
 - [[crossing_2]] - `defines` [EXTRACTED]
 - [[exact_4]] - `defines` [EXTRACTED]
 - [[face_set.h]] - `contains` [EXTRACTED]
-- [[faces_10]] - `defines` [EXTRACTED]
+- [[faces_8]] - `defines` [EXTRACTED]
 - [[freeform]] - `defines` [EXTRACTED]
-- [[id_10]] - `defines` [EXTRACTED]
+- [[id_13]] - `defines` [EXTRACTED]
 - [[inside_out]] - `defines` [EXTRACTED]
-- [[tolerance_3]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
+- [[tolerance_4]] - `defines` [EXTRACTED]
+- [[uint32_t_53]] - `references` [EXTRACTED]
 - [[unbounded]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_264

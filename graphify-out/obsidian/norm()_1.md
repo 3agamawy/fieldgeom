@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 12"
+community: "Community 141"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_141
 ---
 
 # norm()
@@ -29,4 +29,4 @@ inline Interval norm(const IVec3& a) { return sqrt(sqr_norm(a)); }
 - [[sqr_norm()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_141

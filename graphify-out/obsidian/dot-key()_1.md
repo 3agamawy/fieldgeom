@@ -20,7 +20,7 @@ tags:
   const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
 ```
 
-Defined at [apps/service/service.cpp:722](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:722):
+Defined at [apps/service/service.cpp:752](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:752):
 
 ```cpp
 const std::string& Service::key() const { return impl_->key; }
@@ -32,6 +32,6 @@ const std::string& Service::key() const { return impl_->key; }
 - [[Service]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [INFERRED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

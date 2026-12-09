@@ -1,12 +1,12 @@
 ---
-source_file: "bench/formula_gaps.cpp"
+source_file: "tools/extract_ref_text.py"
 type: "code"
-community: "Community 40"
-location: "L122"
+community: "Community 64"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_64
 ---
 
 # main()
@@ -14,25 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
+in [[extract_ref_text.py]] · [tools/extract_ref_text.py:22](vscode://file/C:/Users/3agamawy/fieldgeom/tools/extract_ref_text.py:22)
 
-```cpp
-int main(int argc, char** argv) {
-  std::size_t count = 20000;
-  for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
-      count = static_cast<std::size_t>(std::atoll(argv[++i]));
-    } else {
-      look(argv[i], count);
-    }
-  }
-  return 0;
-}
+```python
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="")
+    args = ap.parse_args()
+    OUT.mkdir(parents=True, exist_ok=True)
+    for pdf in sorted(REFS.glob("*.pdf")):
+        if args.only and args.only.lower() not in pdf.name.lower():
+            continue
+        dest = OUT / (pdf.stem + ".txt")
+        if dest.exists() and dest.stat().st_mtime >= pdf.stat().st_mtime:
+            continue
+        try:
+            reader = PdfReader(str(pdf))
+            parts = []
+            for i, page in enumerate(reader.pages, start=1):
+                try:
+                    text = page.extract_text() or ""
+                except Exception as e:  # noqa: BLE001
+                    text = f"[page {i}: extraction failed: {e}]"
+                parts.append(f"\n===== page {i} =====\n{text}")
+            body = "".join(parts)
+            dest.write_text(body, encoding="utf-8", errors="replace")
+            title = (reader.metadata.title if reader.metadata else None) or ""
+            print(f"{pdf.name}: {len(reader.pages)} pages, {len(body)} chars, title={title!r}")
+        except Exception as e:  # noqa: BLE001
+            print(f"{pdf.name}: FAILED {type(e).__name__}: {e}")
+    return 0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[dot-e()]] - `indirect_call` [INFERRED]
+- [[argparse]] - `calls` [EXTRACTED]
+- [[extract_ref_text.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_64

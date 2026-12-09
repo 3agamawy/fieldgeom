@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 225"
+community: "Community 284"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_284
 ---
 
 # utility
@@ -18,10 +18,12 @@ tags:
 
 ## Connections
 - [[bezier_test.cpp]] - `imports` [EXTRACTED]
+- [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[diagnostic.cpp]] - `imports` [EXTRACTED]
 - [[elements.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
+- [[face_set.h]] - `imports` [EXTRACTED]
 - [[faces.cpp]] - `imports` [EXTRACTED]
 - [[feature.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
@@ -51,4 +53,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/concept #graphify/EXTRACTED #community/Community_284

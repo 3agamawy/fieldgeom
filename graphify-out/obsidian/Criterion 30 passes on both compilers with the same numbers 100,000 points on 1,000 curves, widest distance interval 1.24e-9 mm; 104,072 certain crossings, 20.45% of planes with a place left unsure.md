@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 236"
+community: "Community 167"
 location: "L351"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_167
 ---
 
 # Criterion 30 passes on both compilers with the same numbers: 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure
@@ -31,4 +31,4 @@ Open in VS Code: [docs/reports/P2.md:351](vscode://file/C:/Users/3agamawy/fieldg
 - [[P2 criterion 30, the curve kernel the nearest point of such a curve and its crossings with a plane are enclosed, at 100,000 seeded points against a slow dense search]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_236
+#graphify/concept #graphify/EXTRACTED #community/Community_167

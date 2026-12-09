@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L484"
+location: "L486"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:484)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:486](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:486)
 
 ```cpp
 double distance_to(const Surface& s, Vec3 p) noexcept {
@@ -48,7 +48,7 @@ double distance_to(const Surface& s, Vec3 p) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_4]] - `references` [EXTRACTED]
+- [[Surface_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]

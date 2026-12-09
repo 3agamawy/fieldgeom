@@ -29,6 +29,6 @@ struct Corner {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
-- [[left_1]] - `defines` [EXTRACTED]
+- [[left]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

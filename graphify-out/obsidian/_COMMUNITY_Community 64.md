@@ -21,8 +21,8 @@ Where its members come from:
 - [[extract_ref_text.py]] - code - tools/extract_ref_text.py
 - [[fetch()]] - code - tools/fetch_refs.py
 - [[fetch_refs.py]] - code - tools/fetch_refs.py
-- [[main()_8]] - code - tools/extract_ref_text.py
-- [[main()_9]] - code - tools/fetch_refs.py
+- [[main()_7]] - code - tools/extract_ref_text.py
+- [[main()_8]] - code - tools/fetch_refs.py
 - [[pathlib]] - concept
 - [[pypdf]] - concept
 - [[read_manifest()]] - code - tools/fetch_refs.py
@@ -52,6 +52,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[sys]] - degree 9, connects to 5 communities
 - [[fetch_refs.py]] - degree 12, connects to 2 communities
-- [[main()_9]] - degree 6, connects to 2 communities
+- [[main()_8]] - degree 6, connects to 2 communities
 - [[test_fieldgeom.py]] - degree 6, connects to 2 communities
 - [[extract_ref_text.py]] - degree 7, connects to 1 community

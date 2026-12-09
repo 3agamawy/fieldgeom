@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 34
 ---
 
 # Community 157
 
-**Members:** 31 nodes
+**Members:** 34 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,27 +22,30 @@ Where its members come from:
 - [[dot-edge_entries()]] - code - src/brep/bricks_build.cpp
 - [[dot-end_point()]] - code - src/brep/bricks_build.cpp
 - [[dot-error()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-face()_3]] - code - src/brep/bricks_build.cpp
 - [[dot-for_float32()]] - code - src/brep/bricks_build.cpp
 - [[dot-freeform()]] - code - src/brep/bricks_build.cpp
 - [[dot-has_ends()]] - code - src/brep/bricks_build.cpp
 - [[dot-link()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-low()]] - code - src/brep/bricks_build.cpp
+- [[dot-normal_of()]] - code - src/brep/bricks_build.cpp
 - [[dot-tip()]] - code - src/brep/bricks_build.cpp
 - [[dot-use()_4]] - code - src/brep/bricks_build.cpp
 - [[Filler]] - code - src/brep/bricks_build.cpp
 - [[Point_1]] - code - src/brep/bricks_build.cpp
 - [[Points]] - code - src/brep/bricks_build.cpp
 - [[all]] - code - src/brep/bricks_build.cpp
-- [[at_10]] - code - src/brep/bricks_build.cpp
+- [[at_11]] - code - src/brep/bricks_build.cpp
 - [[by_1]] - code - src/brep/bricks_build.cpp
 - [[chains_]] - code - src/brep/bricks_build.cpp
 - [[first_]] - code - src/brep/bricks_build.cpp
 - [[flat()]] - code - src/brep/bricks_build.cpp
 - [[mid_]] - code - src/brep/bricks_build.cpp
-- [[name_13]] - code - src/brep/bricks_build.cpp
+- [[name_15]] - code - src/brep/bricks_build.cpp
 - [[normal_2]] - code - src/brep/bricks_build.cpp
 - [[pieces__2]] - code - src/brep/bricks_build.cpp
-- [[uint32_t_21]] - code
+- [[plain()]] - code - src/brep/bricks_build.cpp
+- [[uint32_t_23]] - code
 - [[unordered_map_2]] - code
 - [[x_9]] - code - src/brep/bricks_build.cpp
 
@@ -54,15 +57,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 189]]
-- 8 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 217]]
-- 3 edges to [[_COMMUNITY_Community 17]]
+- 15 edges to [[_COMMUNITY_Community 189]]
+- 7 edges to [[_COMMUNITY_Community 320]]
+- 6 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 91]]
 - 3 edges to [[_COMMUNITY_Community 234]]
 - 2 edges to [[_COMMUNITY_Community 260]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 217]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 
@@ -70,5 +76,5 @@ SORT file.name ASC
 - [[Filler]] - degree 31, connects to 6 communities
 - [[flat()]] - degree 10, connects to 4 communities
 - [[dot-edge_entries()]] - degree 12, connects to 3 communities
-- [[dot-tip()]] - degree 6, connects to 3 communities
-- [[dot-end_point()]] - degree 5, connects to 3 communities
+- [[dot-normal_of()]] - degree 6, connects to 3 communities
+- [[dot-face()_3]] - degree 14, connects to 2 communities

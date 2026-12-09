@@ -501,9 +501,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[RefPart]] - `contains` [EXTRACTED]
 - [[ScenePtr]] - `contains` [EXTRACTED]
-- [[TEST()_32]] - `contains` [EXTRACTED]
+- [[TEST()_33]] - `contains` [EXTRACTED]
 - [[Truth]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[assembly_points()]] - `contains` [EXTRACTED]
@@ -513,7 +514,6 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[names()]] - `contains` [EXTRACTED]
 - [[part_twin()]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]

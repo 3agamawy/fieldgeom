@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L285"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:285)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:286](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:286)
 
 ```cpp
 // Whether the apex of a cone belongs to the face, and how near the boundary comes to it.
@@ -38,7 +38,7 @@ struct ApexSide {
 ## Connections
 - [[Tri]] - `references` [EXTRACTED]
 - [[apex_side()]] - `references` [EXTRACTED]
-- [[clear_1]] - `defines` [EXTRACTED]
+- [[clear]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[in_2]] - `defines` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 24
 ---
 
 # Community 162
 
-**Members:** 30 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,33 +16,27 @@ Where its members come from:
 ## Members
 - [[dot-copy()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[dot-device()]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-place()_2]] - code - bench/freeform_trial.cpp
 - [[FaceSet_6]] - code
-- [[Settings]] - code - bench/speed_check.cpp
-- [[View_6]] - code
-- [[bricks_2]] - code - bench/speed_check.cpp
-- [[check]] - code - bench/speed_check.cpp
+- [[View_7]] - code
+- [[cross()_1]] - code - bench/freeform_trial.cu
 - [[dump()]] - code - bench/speed_check.cpp
+- [[evaluate()_1]] - code - bench/freeform_trial.cu
+- [[float3]] - code
 - [[main()]] - code - bench/speed_check.cpp
 - [[make_points()]] - code - bench/speed_check.cpp
 - [[make_runs()]] - code - bench/speed_check.cpp
-- [[near_4]] - code - bench/speed_check.cpp
 - [[near_points()]] - code - bench/speed_check.cpp
-- [[only_build]] - code - bench/speed_check.cpp
-- [[points_5]] - code - bench/speed_check.cpp
-- [[raster]] - code - bench/speed_check.cpp
-- [[reference_1]] - code - bench/speed_check.cpp
+- [[operator-()_1]] - code - bench/freeform_trial.cu
 - [[run()_2]] - code - bench/speed_check.cpp
-- [[runs_1]] - code - bench/speed_check.cpp
-- [[shared_ptr_13]] - code
-- [[show_gaps]] - code - bench/speed_check.cpp
+- [[shared_ptr_14]] - code
 - [[simulate()]] - code - bench/speed_check.cpp
-- [[since()_1]] - code - bench/speed_check.cpp
-- [[size_t_13]] - code
-- [[string_25]] - code
-- [[threads_3]] - code - bench/speed_check.cpp
-- [[time_point_1]] - code
+- [[since()_2]] - code - bench/speed_check.cpp
+- [[size_t_16]] - code
+- [[string_23]] - code
+- [[time_point_2]] - code
 - [[timed()]] - code - bench/speed_check.cpp
-- [[vector_33]] - code
+- [[vector_36]] - code
 - [[why_unsure()]] - code - bench/speed_check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -53,21 +47,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 310]]
-- 6 edges to [[_COMMUNITY_Community 320]]
-- 5 edges to [[_COMMUNITY_Community 234]]
+- 10 edges to [[_COMMUNITY_Community 310]]
+- 5 edges to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 234]]
 - 4 edges to [[_COMMUNITY_Community 217]]
-- 3 edges to [[_COMMUNITY_Community 286]]
+- 3 edges to [[_COMMUNITY_Community 352]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 140]]
 - 2 edges to [[_COMMUNITY_Community 69]]
 - 2 edges to [[_COMMUNITY_Community 193]]
+- 2 edges to [[_COMMUNITY_Community 261]]
+- 2 edges to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 155]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 
 ## Top bridge nodes
 - [[run()_2]] - degree 18, connects to 5 communities
-- [[make_runs()]] - degree 8, connects to 5 communities
 - [[simulate()]] - degree 12, connects to 4 communities
 - [[near_points()]] - degree 9, connects to 4 communities
-- [[dump()]] - degree 4, connects to 3 communities
+- [[make_runs()]] - degree 8, connects to 4 communities
+- [[dot-place()_2]] - degree 5, connects to 4 communities

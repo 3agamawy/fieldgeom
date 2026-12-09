@@ -21,7 +21,7 @@ Where its members come from:
 - [[body_1]] - code - bench/speed_check.cpp
 - [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[clearance]] - code - include/fieldgeom/brep/brick_score.h
-- [[face_10]] - code - include/fieldgeom/brep/brick_score.h
+- [[face_12]] - code - include/fieldgeom/brep/brick_score.h
 - [[gouging]] - code - include/fieldgeom/brep/brick_score.h
 - [[gx]] - code - include/fieldgeom/brep/brick_score.h
 - [[gy]] - code - include/fieldgeom/brep/brick_score.h
@@ -29,7 +29,7 @@ Where its members come from:
 - [[pose_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[poses]] - code - bench/speed_check.cpp
 - [[scores]] - code - bench/speed_check.cpp
-- [[solid_5]] - code - include/fieldgeom/brep/brick_score.h
+- [[solid_6]] - code - include/fieldgeom/brep/brick_score.h
 - [[unsure_1]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)

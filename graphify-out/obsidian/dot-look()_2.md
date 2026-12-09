@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L541"
+location: "L571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::look` · in [[service.cpp]] · [apps/service/service.cpp:541](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:541)
+`fg::service::Service::Impl::look` · in [[service.cpp]] · [apps/service/service.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:571)
 
 ```cpp
   std::shared_ptr<Work> look(const std::shared_ptr<Model>& m, const char* kind,
@@ -37,7 +37,7 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

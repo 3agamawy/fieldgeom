@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 141"
+community: "Community 322"
 location: "L153"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_141
+  - community/Community_322
 ---
 
 # sqrt()
@@ -31,9 +31,9 @@ inline Interval sqrt(const Interval& a) {
 ## Connections
 - [[dot-invalid()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_28]] - `calls` [INFERRED]
+- [[TEST()_30]] - `calls` [INFERRED]
 - [[add_ellipse()]] - `calls` [INFERRED]
-- [[box_of()_1]] - `calls` [INFERRED]
+- [[box_of()]] - `calls` [INFERRED]
 - [[box_value()]] - `calls` [INFERRED]
 - [[capsule_value()]] - `calls` [INFERRED]
 - [[cone_value()]] - `calls` [INFERRED]
@@ -46,7 +46,7 @@ inline Interval sqrt(const Interval& a) {
 - [[in_ruled()]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
+- [[nearest_on()_2]] - `calls` [INFERRED]
 - [[nearest_on_circle()]] - `calls` [INFERRED]
 - [[nearest_on_ellipse()]] - `calls` [INFERRED]
 - [[nearest_on_line()]] - `calls` [INFERRED]
@@ -61,6 +61,6 @@ inline Interval sqrt(const Interval& a) {
 - [[sqrt()]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
-- [[up()]] - `calls` [EXTRACTED]
+- [[up()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_141
+#graphify/code #graphify/INFERRED #community/Community_322

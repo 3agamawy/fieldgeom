@@ -13,7 +13,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md) · 311 lines
+File [docs/specs/P2.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P2.md) · 349 lines
 
 Recent commits:
 
@@ -336,6 +336,44 @@ is probed: the corners, the middles of the sides and the centre of every triangl
 surface is built, and 100,000 seeded points spread over the drawn area in the test. The reverse is
 tested too: seeded points of the true surface must lie near the drawn one, so that a hole or a rib
 cannot be missing.
+
+##### 14. An error bound for each place (plans/VIEWER_FIXES.md, item 5): sizing
+
+**Where the gaps reach an answer today.** The reader measures each solid's largest gap `tau`
+(`brep::check`: vertex against the end of an edge's curve, and an edge's curve against the
+surfaces of the faces that use it). `FaceSet::build` turns it into `d.slack = 2 tau + rounding`.
+That one number then does two different jobs:
+
+- *Decisions*, which shape what is computed: the reference's sign rule (`a = lo - widen > 0`,
+  `src/brep/face_set.cpp`), whether a ray passes too close to an edge, the in-trim margin
+  (`src/brep/trim.cpp`), and in the bricks which cells may hold the surface, which faces stay in a
+  cell's list and where a side is believed (`brick_tree.h`, `brick_kernel.h`, `view.slack`).
+- *The stated bound*: the reference widens its interval by it on both ends; the bricks and the GPU
+  state `answer.bound + slack` (`src/api/gpu_evaluator.cpp`); the simulator does the same.
+
+**Plan.** Only the second job changes, and with it the one decision of the reference that rests on
+the stated band: whether the band holds the surface (then no side is given). Every other decision
+keeps the part-wide value, so the bricks, their words and every side they decide stay exactly as
+they are (E5 holds by construction, and no brick format changes). The stated bound becomes
+`rounding + 2 g(p)`, with `g(p)` the largest gap among the edges and corners of the faces that
+could be the nearest at `p`:
+
+- The reader keeps the gap of each edge and each vertex, not only the largest. A face's gap is the
+  largest of its edges and its vertices. A face with an edge use the reader could not measure gets
+  the part-wide value: nothing is assumed about it that the part-wide value does not assume.
+- Which faces could be the nearest: a face G can be the nearest of the solid the file means only if
+  its stated distance is within `2 tau` of the nearest one's, so only faces whose box lies within
+  `upper + 2 tau + rounding` of `p` count, with `upper` the upper end of the stated distance
+  without gaps. The nearest face is always among them, so the bound is never below the gap of its
+  own edges. The faces with a gap are kept sorted by gap, largest first; the first one within reach
+  gives `g(p)`. After 32 that are out of reach, the next one's gap is taken (an upper bound), so a
+  query never looks at more than 32 boxes.
+- The same function serves the reference (inside `FaceSet::eval`), the bricks on the processor and
+  the GPU (when an answer is turned into a sample). The simulator's scores keep the part-wide value.
+- The part-wide value stays as "worst on this part" (`FaceSetInfo::tolerance`, `Bricks::slack`).
+
+**Cost.** No brick format change: about half a day (reader and face set, two answer paths, tests),
+plus the viewer's list of the loosest seams. So the item goes on.
 <!-- context:end -->
 
 ## Connections

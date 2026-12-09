@@ -28,9 +28,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:793](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Builder_1]] - `contains` [EXTRACTED]
 - [[array_10]] - `references` [EXTRACTED]
-- [[c_6]] - `defines` [EXTRACTED]
+- [[c_7]] - `defines` [EXTRACTED]
 - [[crossing_3]] - `defines` [EXTRACTED]
 - [[suspect_1]] - `defines` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_298

@@ -82,7 +82,7 @@ __device__ int inside(const View& v, std::uint32_t root, const float (&p)[2]) {
 
 ## Connections
 - [[View_2]] - `references` [EXTRACTED]
-- [[cross2()_1]] - `calls` [EXTRACTED]
+- [[cross2()]] - `calls` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[look()]] - `calls` [EXTRACTED]
 - [[uint32_t_56]] - `references` [EXTRACTED]

@@ -17,10 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-total()_1]] - `references` [EXTRACTED]
-- [[DatumId]] - `references` [EXTRACTED]
-- [[FeatureId]] - `references` [EXTRACTED]
-- [[Features]] - `references` [EXTRACTED]
-- [[ReferenceCount]] - `references` [EXTRACTED]
+- [[visit()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

@@ -32,7 +32,7 @@ __global__ void keep_nearest(Poses poses, unsigned base, unsigned n, Board board
 
 ## Connections
 - [[Board]] - `references` [EXTRACTED]
-- [[Poses_6]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]

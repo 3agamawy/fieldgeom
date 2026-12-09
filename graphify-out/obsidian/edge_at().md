@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 147"
+community: "Community 159"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_159
 ---
 
 # edge_at()
@@ -35,10 +35,10 @@ FG_HOT Edge edge_at(const Edge* edges, std::uint32_t i) {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [INFERRED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[in_space()]] - `calls` [INFERRED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_159

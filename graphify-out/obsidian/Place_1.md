@@ -31,7 +31,7 @@ struct Place {
 - [[centre_of()]] - `references` [EXTRACTED]
 - [[level_3]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[x_5]] - `defines` [EXTRACTED]
+- [[x_4]] - `defines` [EXTRACTED]
 - [[y_3]] - `defines` [EXTRACTED]
 - [[z_4]] - `defines` [EXTRACTED]
 

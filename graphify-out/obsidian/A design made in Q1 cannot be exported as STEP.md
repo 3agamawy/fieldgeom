@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 47"
+community: "Community 2"
 location: "L42"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_2
 ---
 
 # A design made in Q1 cannot be exported as STEP
@@ -28,4 +28,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:42](vscode://file/C:/Users/3agamawy/fi
 - [[Not planned at all STEP export, B-rep operations, a B-rep kernel, force and wear physics, compensation, firmware]] - `references` [EXTRACTED]
 - [[Q1 CAD application]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_2

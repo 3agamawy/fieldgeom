@@ -19,8 +19,8 @@ Where its members come from:
 - [[LeafSample]] - code - include/fieldgeom/compile/program.h
 - [[bounds_2]] - code - include/fieldgeom/compile/program.h
 - [[closest_4]] - code - include/fieldgeom/compile/program.h
-- [[face_37]] - code - include/fieldgeom/compile/program.h
 - [[face_38]] - code - include/fieldgeom/compile/program.h
+- [[face_39]] - code - include/fieldgeom/compile/program.h
 - [[from_4]] - code - include/fieldgeom/compile/program.h
 - [[gradient_4]] - code - include/fieldgeom/compile/program.h
 - [[has_closest_2]] - code - include/fieldgeom/compile/program.h
@@ -48,14 +48,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 334]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 330]]
 - 1 edge to [[_COMMUNITY_Community 20]]

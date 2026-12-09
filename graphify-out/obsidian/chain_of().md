@@ -87,7 +87,7 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
 
 ## Connections
 - [[dot-edge()_3]] - `calls` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[add_ellipse()]] - `calls` [INFERRED]

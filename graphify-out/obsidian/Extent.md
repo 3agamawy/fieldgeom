@@ -31,7 +31,7 @@ struct Extent {
 
 ## Connections
 - [[ModelExtent]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `references` [EXTRACTED]
+- [[TEST()_31]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box()_3]] - `references` [EXTRACTED]
 - [[box_text()]] - `references` [EXTRACTED]

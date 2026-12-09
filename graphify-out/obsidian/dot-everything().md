@@ -30,7 +30,8 @@ tags:
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[Box3]] - `method` [EXTRACTED]
+- [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
 - [[bounds()]] - `calls` [EXTRACTED]
-- [[box_of()_1]] - `calls` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

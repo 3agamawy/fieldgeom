@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L289"
+location: "L290"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:289](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:289)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:290)
 
 ```cpp
 ApexSide apex_side(const Model& m, const FaceSet::Data& d,
@@ -98,24 +98,22 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
     }
     half = here;
 ```
-*… 49 more lines: [src/brep/face_set_build.cpp:289-417](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:289)*
+*… 49 more lines: [src/brep/face_set_build.cpp:290-418](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:290)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[ApexSide]] - `references` [EXTRACTED]
-- [[Data_2]] - `references` [EXTRACTED]
-- [[Face_5]] - `references` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
+- [[Face_7]] - `references` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[box_distance()]] - `calls` [INFERRED]
-- [[end_of()]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
-- [[start_of()]] - `calls` [INFERRED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

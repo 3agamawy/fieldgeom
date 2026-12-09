@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 184"
+community: "Community 14"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_14
 ---
 
 # at()
@@ -23,8 +23,8 @@ inline Sample at(const Case& c, Vec3 p) { return fg::prim::eval(c.shape, c.k, IV
 
 ## Connections
 - [[Case]] - `references` [EXTRACTED]
-- [[Sample_14]] - `references` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_14

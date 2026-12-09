@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 239"
-location: "L301"
+location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::Impl` · in [[service.cpp]] · [apps/service/service.cpp:301](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:301)
+`fg::service::Service::Impl::Impl` · in [[service.cpp]] · [apps/service/service.cpp:331](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:331)
 
 ```cpp
   explicit Impl(const Config& c) : config(c), key(new_key()) {

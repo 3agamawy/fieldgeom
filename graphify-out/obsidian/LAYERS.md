@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/viewport.ts"
 type: "code"
-community: "Community 4"
+community: "Community 44"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_44
 ---
 
 # LAYERS
@@ -24,4 +24,4 @@ export const LAYERS: Layer[] = ['distance', 'bound', 'face', 'status'];
 ## Connections
 - [[viewport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_44

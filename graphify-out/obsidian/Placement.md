@@ -37,7 +37,7 @@ struct Placement {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[back]] - `defines` [EXTRACTED]
-- [[g_1]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[identity]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[stretch_4]] - `defines` [EXTRACTED]

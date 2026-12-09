@@ -23,7 +23,7 @@ inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_320

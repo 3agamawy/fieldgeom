@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
-location: "L1331"
+community: "Community 293"
+location: "L1332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_293
 ---
 
 # CrossingSearch
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1331](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1331)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1332](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1332)
 
 ```cpp
 // Does the surface of a solid pass through itself? Moves away from the surface, from places on both
@@ -86,7 +86,7 @@ class CrossingSearch {
       const Vec3 d = box_.hi - box_.lo;
       const Vec3 p = box_.lo + Vec3{part(0.8191725133961645) * d.x, part(0.6710436067037893) * d.y,
                                     part(0.5497004779019703) * d.z};
-      const FaceSetSample s = set_.eval(p, {true, false, false});
+      const FaceSetSample s = set_.eval(p, {true, false, false, false});
       at = s.closest.mid();
       const double length = norm(p - at);
       if (!s.has_closest || !(length > 0.0)) {
@@ -98,7 +98,7 @@ class CrossingSearch {
     return walk(at + off * way, where) || walk(at - off * way, where);
   }
 ```
-*… 43 more lines: [src/brep/face_set_build.cpp:1326-1448](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1326)*
+*… 43 more lines: [src/brep/face_set_build.cpp:1327-1449](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1327)*
 <!-- context:end -->
 
 ## Connections
@@ -109,13 +109,13 @@ class CrossingSearch {
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSet_5]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
-- [[box_]] - `defines` [EXTRACTED]
+- [[box__1]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[faces__2]] - `defines` [EXTRACTED]
+- [[faces__3]] - `defines` [EXTRACTED]
 - [[leaves_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[size__4]] - `defines` [EXTRACTED]
+- [[size_t_37]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_293

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
 community: "Community 61"
-location: "L53"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:53)
+`fg::brep::SolidCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:65)
 
 ```cpp
 struct SolidCheck {
@@ -29,6 +29,9 @@ struct SolidCheck {
   std::uint32_t unmeasured = 0;
   std::uint32_t faces_by_kind[kSurfaceKindCount] = {};
   std::uint32_t edges_by_kind[kCurveKindCount] = {};
+  // The edges of the solid with the largest gaps, largest first, at most kLoosestSeams. Edges
+  // with a gap below kSeamFloor, or that could not be measured, are not listed.
+  std::vector<Seam> loosest;
 };
 ```
 <!-- context:end -->
@@ -36,15 +39,17 @@ struct SolidCheck {
 ## Connections
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[N11 the tolerance of a file is measured at import and 2 x tau is part of every error bound]] - `implements` [INFERRED]
+- [[Seam]] - `references` [EXTRACTED]
 - [[ShellCheck]] - `references` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[closed()]] - `references` [EXTRACTED]
 - [[edges_by_kind_1]] - `defines` [EXTRACTED]
 - [[faces_by_kind_1]] - `defines` [EXTRACTED]
+- [[loosest]] - `defines` [EXTRACTED]
 - [[measured_tolerance_2]] - `defines` [EXTRACTED]
-- [[shells_3]] - `defines` [EXTRACTED]
+- [[shells_2]] - `defines` [EXTRACTED]
 - [[uint32_t_71]] - `references` [EXTRACTED]
 - [[unmeasured_1]] - `defines` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
+- [[vector_105]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

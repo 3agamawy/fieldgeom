@@ -33,14 +33,14 @@ std::string slice_pack(std::span<const eval::Sample> samples, const api::GpuUse&
 ## Connections
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [INFERRED]
-- [[GpuUse_3]] - `references` [EXTRACTED]
+- [[GpuUse_4]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Sample_11]] - `references` [EXTRACTED]
 - [[add_samples()]] - `calls` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[span_14]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
+- [[string_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

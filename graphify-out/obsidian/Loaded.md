@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 115"
-location: "L48"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:48)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:50)
 
 ```cpp
 // One test model with everything the tests compare it against. Built once.
@@ -52,10 +52,10 @@ struct Loaded {
 - [[loaded()_1]] - `references` [EXTRACTED]
 - [[model_4]] - `defines` [EXTRACTED]
 - [[program_2]] - `defines` [EXTRACTED]
-- [[result_4]] - `defines` [EXTRACTED]
+- [[result_3]] - `defines` [EXTRACTED]
 - [[set_1]] - `defines` [EXTRACTED]
 - [[shared_ptr_3]] - `references` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 - [[tolerance]] - `defines` [EXTRACTED]
 - [[twin_1]] - `defines` [EXTRACTED]
 

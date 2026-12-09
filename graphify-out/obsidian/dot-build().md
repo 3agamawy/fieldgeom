@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
 community: "Community 17"
-location: "L90"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::build` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:90)
+`fg::brep::FaceSet::build` · in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:99)
 
 ```cpp
   // Prepares solid number `solid` of the model. `tolerance` is the largest gap measured in it

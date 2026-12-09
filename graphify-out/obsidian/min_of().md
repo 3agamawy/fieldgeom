@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 253"
 location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_253
 ---
 
 # min_of()
@@ -22,9 +22,9 @@ FG_HOT float min_of(float a, float b) { return a < b ? a : b; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[active_in()]] - `calls` [EXTRACTED]
-- [[beside()_1]] - `calls` [EXTRACTED]
+- [[beside()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
 - [[foot()_1]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ FG_HOT float min_of(float a, float b) { return a < b ? a : b; }
 - [[rim_look()]] - `calls` [EXTRACTED]
 - [[wedge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_253

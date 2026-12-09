@@ -145,12 +145,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[CardEvaluator]] - `contains` [EXTRACTED]
 - [[DesignBricks]] - `contains` [EXTRACTED]
 - [[FormulaCard]] - `contains` [EXTRACTED]
 - [[GpuEvaluator]] - `contains` [EXTRACTED]
 - [[GpuKeeper]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[Way]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -159,7 +160,6 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]

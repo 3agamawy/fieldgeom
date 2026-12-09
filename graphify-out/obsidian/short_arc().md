@@ -106,7 +106,7 @@ ShortArc short_arc(const PieceCurve& c, std::uint32_t index, double t0, double t
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[ShortArc]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `calls` [INFERRED]
 - [[divide()]] - `calls` [EXTRACTED]

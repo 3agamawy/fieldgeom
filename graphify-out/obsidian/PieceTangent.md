@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 91"
+community: "Community 318"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_318
 ---
 
 # PieceTangent
@@ -31,8 +31,8 @@ struct PieceTangent {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[NearEdges]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[nearest_on()_1]] - `references` [EXTRACTED]
+- [[nearest_on()_2]] - `references` [EXTRACTED]
 - [[only]] - `defines` [EXTRACTED]
 - [[way_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_318

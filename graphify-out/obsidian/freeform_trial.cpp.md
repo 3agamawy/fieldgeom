@@ -640,6 +640,7 @@ Opening comment:
 ## Connections
 - [[Clock_1]] - `contains` [EXTRACTED]
 - [[Foot_3]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
 - [[Settings_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -655,7 +656,6 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[main()_1]] - `contains` [EXTRACTED]
 - [[measure()]] - `contains` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[nearest()_1]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]

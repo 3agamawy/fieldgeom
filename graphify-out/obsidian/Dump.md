@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 96"
-location: "L1136"
+community: "Community 151"
+location: "L1137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_151
 ---
 
 # Dump
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1136](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1136)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1137](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1137)
 
 ```cpp
 // The bytes the content id is the hash of: every number and flag an answer depends on, in the
@@ -98,7 +98,7 @@ class Dump {
   bool known(bool there) {
     flag(there);
 ```
-*… 114 more lines: [src/brep/face_set_build.cpp:1131-1324](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1131)*
+*… 114 more lines: [src/brep/face_set_build.cpp:1132-1325](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1132)*
 <!-- context:end -->
 
 ## Connections
@@ -118,17 +118,17 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_7]] - `references` [EXTRACTED]
+- [[Model_8]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
-- [[bytes__2]] - `defines` [EXTRACTED]
+- [[bytes_]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
-- [[uint8_t_10]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
+- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_151

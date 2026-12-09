@@ -81,7 +81,7 @@ Frame3 own_frame(const OwnVectors& own,
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
 - [[fingerprint()]] - `calls` [INFERRED]
-- [[function]] - `references` [EXTRACTED]
+- [[function_2]] - `references` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[smallest_group()]] - `calls` [EXTRACTED]
 - [[steps()]] - `calls` [EXTRACTED]

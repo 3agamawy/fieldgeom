@@ -25,7 +25,7 @@ tags:
 
 ## Connections
 - [[dot-read_structure()]] - `calls` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Readeradopt()]] - `calls` [EXTRACTED]
 - [[Readerbound()]] - `calls` [EXTRACTED]

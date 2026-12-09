@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 292 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 307 lines
 
 Recent commits:
 
@@ -32,7 +32,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (292 lines)
+> [!abstract]- Full source (307 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -83,7 +83,7 @@ Opening comment:
 >   } else if (m.method === 'Runtime.consoleAPICalled' && ['error', 'warning'].includes(m.params.type)) {
 >     complaints.push(m.params.args.map((a) => a.value ?? a.description).join(' '));
 >   } else if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') {
->     complaints.push(m.params.entry.text);
+>     complaints.push(m.params.entry.text + (m.params.entry.url ? ` (${new URL(m.params.entry.url).pathname})` : ''));
 >   }
 > });
 > let session;
@@ -245,6 +245,21 @@ Opening comment:
 >     assert.ok(await run(`document.querySelectorAll('#not-read .issue').length > 0`));
 >     await pause(1500);
 >     await picture('9_not_read');
+>
+>     // The loosest seams of a file with a corner off its edges (plans/VIEWER_FIXES.md, item 5, E4).
+>     await open(resolve(data, 'step/box_displaced_vertex.stp'));
+>     await until(`${has('box_displaced_vertex.stp', 'aside h1')} && ${has('Outline after')} && document.querySelector('#seams') !== null`, 'the loose box');
+>     const seams = await run(`[...document.querySelectorAll('#seams .seam')].map((e) => e.textContent)`);
+>     assert.equal(seams.length, 3, `the seams: ${seams}`);
+>     assert.match(seams[0], /: 0\.01 mm$/, 'the loosest first');
+>     for (const line of seams) assert.match(line, /^edge #\d+ between faces #\d+ and #\d+: 0\.0\d+ mm$/);
+>     await picture('9_seams');
+>     // Its solid is drawn first (a fine one: the corner is far off the tolerance of the drawing).
+>     await pause(2000);
+>     await until(`${has('solid after')} || ${has('The solid is not drawn')}`, 'the loose box drawn');
+>     console.log('loose box:', await times());
+>     await run(`document.querySelector('[aria-label="Close box_displaced_vertex.stp"]').click()`);
+>     await until(`!${has('box_displaced_vertex.stp', 'nav')}`, 'the loose box closed');
 >
 >     // An assembly and its tree.
 >     await open(resolve(data, 'step/assembly_nauo.stp'));

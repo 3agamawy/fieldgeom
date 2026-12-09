@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 242"
-location: "L1216"
+location: "L1372"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1216](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1216)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1372](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1372)
 
 ```cpp
 // ------------------------------------------------------------- a box no larger than the solid
@@ -98,25 +98,25 @@ struct Frustum {
     };
     constexpr double kTurn = 2.0 * 3.141592653589793;
 ```
-*… 97 more lines: [tests/face_set_test.cpp:1212-1388](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1212)*
+*… 97 more lines: [tests/face_set_test.cpp:1368-1544](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1368)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-box()_2]] - `method` [EXTRACTED]
 - [[dot-distance()_1]] - `method` [EXTRACTED]
 - [[dot-frame()_2]] - `method` [EXTRACTED]
-- [[dot-model()]] - `method` [EXTRACTED]
+- [[dot-model()_1]] - `method` [EXTRACTED]
 - [[dot-pointed()]] - `method` [EXTRACTED]
 - [[dot-r0()]] - `method` [EXTRACTED]
 - [[dot-r1()]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[angle_2]] - `defines` [EXTRACTED]
-- [[apex]] - `defines` [EXTRACTED]
-- [[axis_4]] - `defines` [EXTRACTED]
+- [[angle_1]] - `defines` [EXTRACTED]
+- [[apex_1]] - `defines` [EXTRACTED]
+- [[axis_3]] - `defines` [EXTRACTED]
 - [[base]] - `defines` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[halves_1]] - `defines` [EXTRACTED]
 - [[height_1]] - `defines` [EXTRACTED]
-- [[name_20]] - `defines` [EXTRACTED]
+- [[name_21]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_242

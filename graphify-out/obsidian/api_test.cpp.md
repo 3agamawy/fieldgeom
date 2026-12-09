@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_310
 ---
 
 # api_test.cpp
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 907 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 981 lines
 
 Recent commits:
 
@@ -37,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (907 lines)
+> [!abstract]- Full source (981 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -604,6 +604,80 @@ Opening comment:
 >             << " points; they name another face at " << other_face << "\n";
 > }
 >
+> // plans/VIEWER_FIXES.md, item 5 (E1, E2): one corner of the box is 0.01 mm off its edges. Near the
+> // opposite corner a bound holds no gap at all, on the processor and on the card; near the loose
+> // corner it holds twice the gap. The file is read as a client reads it.
+> TEST(Engine, ABoundHoldsTheGapsOfThePlaceAndNoOthers) {
+>   fg::api::EngineConfig with;
+>   with.threads = 4;
+>   with.gpu = true;
+>   const auto card = fg::api::Engine::create(with);
+>   const auto load = card->load_file(data("box_displaced_vertex.stp"));
+>   ASSERT_EQ(load->wait(), fg::api::JobState::Succeeded);
+>   const auto scene = load->scene();
+>   ASSERT_NE(scene->program, nullptr);
+>   ASSERT_EQ(scene->solids.size(), 1U);
+>   const fg::io::Part& part = scene->import.parts.at(0);
+>   const double gap = part.check.measured_tolerance;
+>   ASSERT_GT(gap, 0.009);
+>   // The loose corner, the one farthest from it, and the faces with a gap: the three at the corner.
+>   std::size_t loose = 0;
+>   for (std::size_t v = 0; v < part.check.vertex_gap.size(); ++v) {
+>     if (part.check.vertex_gap[v] > part.check.vertex_gap[loose]) loose = v;
+>   }
+>   const fg::Vec3 corner = part.model.vertices.at(loose).point;
+>   fg::Vec3 far = corner;
+>   for (const fg::brep::Vertex& v : part.model.vertices) {
+>     if (fg::norm(v.point - corner) > fg::norm(far - corner)) far = v.point;
+>   }
+>   int loose_faces = 0;
+>   for (const auto& [face, g] : scene->solids[0].set->face_gaps()) loose_faces += g > 1e-6 ? 1 : 0;
+>   EXPECT_EQ(loose_faces, 3);
+>
+>   std::mt19937_64 rng(0x5eed'0e15);
+>   const auto unit = [&rng] { return 2.0 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 1.0; };
+>   const fg::Vec3 middle = 0.5 * (corner + far);
+>   std::vector<fg::Vec3> points;
+>   for (int i = 0; i < 500; ++i) {  // near the opposite corner, inside and outside
+>     points.push_back(far + (0.15 * unit()) * (middle - far) +
+>                      0.02 * fg::norm(middle - far) * fg::Vec3{unit(), unit(), unit()});
+>   }
+>   for (int i = 0; i < 500; ++i) {  // around the loose corner
+>     points.push_back(corner + 0.05 * fg::Vec3{unit(), unit(), unit()});
+>   }
+>   const auto plain = card->evaluate(scene, points);
+>   fg::eval::EvalOptions options;
+>   options.within_mm = 1e-3;
+>   const auto quick = card->evaluate(scene, points, options);
+>   ASSERT_EQ(plain->wait(), fg::api::JobState::Succeeded);
+>   ASSERT_EQ(quick->wait(), fg::api::JobState::Succeeded);
+>   const bool gpu = quick->gpu().used;
+>   double widest_far = 0.0;
+>   double widest_far_card = 0.0;
+>   double narrowest_near = 1e300;
+>   double narrowest_near_card = 1e300;
+>   for (std::size_t i = 0; i < points.size(); ++i) {
+>     const fg::eval::Sample& a = plain->samples()[i];
+>     const fg::eval::Sample& b = quick->samples()[i];
+>     ASSERT_EQ(a.status, fg::eval::Status::Certified) << i;
+>     if (i < 500) {
+>       widest_far = std::max(widest_far, a.error_bound);
+>       widest_far_card = std::max(widest_far_card, b.error_bound);
+>     } else {
+>       narrowest_near = std::min(narrowest_near, a.error_bound);
+>       narrowest_near_card = std::min(narrowest_near_card, b.error_bound);
+>     }
+>   }
+>   EXPECT_LT(widest_far, 1e-6);              // E1, the processor
+>   EXPECT_LE(widest_far_card, 1e-3 + 1e-9);  // the card: its own float32 bound alone
+>   EXPECT_GE(narrowest_near, gap);           // E2, the processor
+>   EXPECT_GE(narrowest_near_card, gap);      // and the card
+>   std::cout << "[ measured ] gap " << gap << " mm at one corner. Widest bound near the opposite "
+>             << "corner: processor " << widest_far << " mm, " << (gpu ? "card " : "no card: ")
+>             << widest_far_card << " mm. Narrowest near the loose corner: processor "
+>             << narrowest_near << " mm, card " << narrowest_near_card << " mm\n";
+> }
+>
 > // A part that was designed here runs on the GPU as a solid from a file does, and gives the
 > // distances of the STEP version of the same part. A pocket with a rounded floor has no such
 > // version: there the processor is asked.
@@ -950,10 +1024,11 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_27]] - `contains` [EXTRACTED]
+- [[TEST()_29]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -970,7 +1045,6 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
@@ -984,4 +1058,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_310

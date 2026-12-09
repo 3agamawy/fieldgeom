@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 218"
-location: "L26"
+community: "Community 230"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_230
 ---
 
 # centre
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:26)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:43)
 
 ```cpp
-  double centre[3];
+  double radius = 0.0;  // 0: straight
+  Vec3 centre{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_1]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_230

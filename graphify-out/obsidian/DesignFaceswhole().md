@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 290"
-location: "L320"
+community: "Community 232"
+location: "L318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_232
 ---
 
 # DesignFaces::whole()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::whole` · in [[scene.cpp]] · [src/api/scene.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:320)
+`fg::api::DesignFaces::whole` · in [[scene.cpp]] · [src/api/scene.cpp:318](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:318)
 
 ```cpp
 bool DesignFaces::whole() const {
@@ -31,4 +31,4 @@ bool DesignFaces::whole() const {
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_232

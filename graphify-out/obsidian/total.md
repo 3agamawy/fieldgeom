@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 131"
-location: "L25"
+community: "Community 32"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_32
 ---
 
 # total
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:25)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:61)
 
 ```cpp
-  double kernel = 0.0;  // seconds on the card
-  double total = 0.0;   // seconds with both transfers
+    std::uint64_t total = 0;  // added
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BrickTimes]] - `defines` [EXTRACTED]
+- [[CodeCount]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_32

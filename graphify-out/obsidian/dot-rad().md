@@ -29,6 +29,7 @@ tags:
 - [[dot-add()_9]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [EXTRACTED]
 - [[Interval]] - `method` [EXTRACTED]
+- [[TEST()_5]] - `calls` [INFERRED]
 - [[agrees_with_its_formula()]] - `calls` [INFERRED]
 - [[ask()_3]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]

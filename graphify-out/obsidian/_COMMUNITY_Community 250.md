@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 250
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,10 +24,14 @@ Where its members come from:
 - [[EdgesWithoutAClosedFormAreFitted]] - code
 - [[EveryDesignAgreesWithItsFormula]] - code
 - [[ManyDesignsAreScoredByTheirFormulas]] - code
-- [[TEST()_12]] - code - tests/boundary_test.cpp
-- [[design()]] - code - tests/boundary_test.cpp
-- [[shared_ptr_21]] - code
+- [[Status_7]] - code
+- [[TEST()_14]] - code - tests/boundary_test.cpp
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[points_around()]] - code - tests/determinism_test.cpp
+- [[put()_2]] - code - tests/determinism_test.cpp
 - [[string_55]] - code
+- [[uint64_t_19]] - code
+- [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +41,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 236]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 282]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[TEST()_12]] - degree 18, connects to 6 communities
-- [[design()]] - degree 5, connects to 2 communities
-- [[string_55]] - degree 3, connects to 2 communities
+- [[TEST()_14]] - degree 18, connects to 7 communities
+- [[put()_2]] - degree 10, connects to 4 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities

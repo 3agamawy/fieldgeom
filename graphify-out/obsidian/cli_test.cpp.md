@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 310"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_87
 ---
 
 # cli_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 914 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 918 lines
 
 Recent commits:
 
+- 2026-12-09 · `39702b207` · fg view test: the processor line now says why the card was not used
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
 - 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
-- 2026-12-05 · `7a096ca06` · fg view: a slice shows a distance only where the engine certified one
-- and 7 earlier
+- and 8 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (914 lines)
+> [!abstract]- Full source (918 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
@@ -799,7 +799,11 @@ Opening comment:
 >   EXPECT_EQ(r.out.find("triangles"), std::string::npos) << r.out;
 >   r = run(
 >       {"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface", "--no-gpu"});
->   EXPECT_NE(r.out.find(" triangles on the processor, "), std::string::npos) << r.out;
+>   // Asked not to use the graphics card, the line says so (viewer fixes, item 3).
+>   EXPECT_NE(r.out.find(" triangles on the processor (GPU: the engine was started without the "
+>                        "graphics card), "),
+>             std::string::npos)
+>       << r.out;
 >   r = run({"view", data("box.stp"), "--out", dir.string(), "--slices", "0", "--surface"});
 >   EXPECT_NE(r.out.find(" triangles on the "), std::string::npos) << r.out;
 >   EXPECT_NE(r.out.find("triangles"), std::string::npos) << r.out;
@@ -956,14 +960,15 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[Fingerprint_6]] - `imports` [EXTRACTED]
 - [[Loaded_1]] - `contains` [EXTRACTED]
+- [[Memory_6]] - `imports` [EXTRACTED]
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_3]] - `contains` [EXTRACTED]
+- [[TEST()_4]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -980,7 +985,6 @@ Opening comment:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[load()]] - `contains` [EXTRACTED]
 - [[load_path()]] - `contains` [EXTRACTED]
-- [[memory_7]] - `imports` [EXTRACTED]
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
@@ -996,4 +1000,4 @@ Opening comment:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_87

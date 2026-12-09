@@ -30,7 +30,9 @@ Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose&
     const Vec3 at = Vec3{pose.x, pose.y, pose.z} + b + s * cross(v, w * b + cross(v, b));
     for (std::uint32_t k = 0; k < solids.size(); ++k) {
       const double slack = solids[k].set->info().tolerance;
-      const FaceSetSample a = solids[k].set->eval(to_local(solids[k].at, at));
+      // With the gaps of the whole solid, which the scores state (docs/specs/P2.md, section 14).
+      const FaceSetSample a =
+          solids[k].set->eval(to_local(solids[k].at, at), {true, false, true, false});
       if (!a.lower_ok || !a.upper_ok) {
         lost = true;
         continue;
@@ -82,6 +84,5 @@ Score ask(std::span<const Stand> solids, std::span<const Ball> body, const Pose&
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[settle()_1]] - `calls` [EXTRACTED]
 - [[span_22]] - `references` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

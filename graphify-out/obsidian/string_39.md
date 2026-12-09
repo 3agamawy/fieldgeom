@@ -21,6 +21,6 @@ tags:
 - [[BrickEnginecreate()]] - `references` [EXTRACTED]
 - [[BrickEngineempty()]] - `references` [EXTRACTED]
 - [[BrickEnginejoin()]] - `references` [EXTRACTED]
-- [[short_of_memory()_1]] - `references` [EXTRACTED]
+- [[short_of_memory()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

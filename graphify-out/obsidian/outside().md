@@ -22,7 +22,7 @@ FG_HOT bool outside(const Slot& s) { return (s.facts & kLower) != 0U && s.lo > 0
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]

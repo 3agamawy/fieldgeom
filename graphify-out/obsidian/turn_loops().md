@@ -2,7 +2,7 @@
 source_file: "src/brep/check.cpp"
 type: "code"
 community: "Community 117"
-location: "L315"
+location: "L317"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.cpp]] · [src/brep/check.cpp:315](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:315)
+in [[brepcheck.cpp]] · [src/brep/check.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:317)
 
 ```cpp
 // Two loops that share an edge agree when they run along it in opposite directions. A loop on a
@@ -98,7 +98,7 @@ std::uint32_t turn_loops(Model& m, const Shell& shell, double area_noise, Scratc
     for (const std::uint32_t at : group) {
       const Face& face = m.faces[loops[at].face];
 ```
-*… 26 more lines: [src/brep/check.cpp:309-414](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:309)*
+*… 26 more lines: [src/brep/check.cpp:311-416](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/check.cpp:311)*
 <!-- context:end -->
 
 ## Connections
@@ -111,7 +111,7 @@ std::uint32_t turn_loops(Model& m, const Shell& shell, double area_noise, Scratc
 - [[check()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [EXTRACTED]
 - [[ref()]] - `calls` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_8]] - `references` [EXTRACTED]
 - [[valid()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

@@ -24,7 +24,7 @@ double draw(std::mt19937_64& rng, double lo, double hi) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
 - [[mt19937_64]] - `references` [EXTRACTED]

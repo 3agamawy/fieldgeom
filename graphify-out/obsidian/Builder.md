@@ -130,7 +130,7 @@ class Builder {
 - [[dot-users()]] - `method` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Corner]] - `references` [EXTRACTED]
-- [[Curve_9]] - `references` [EXTRACTED]
+- [[Curve_13]] - `references` [EXTRACTED]
 - [[Edge_3]] - `references` [EXTRACTED]
 - [[Face_1]] - `contains` [EXTRACTED]
 - [[Impl_1]] - `references` [EXTRACTED]
@@ -141,7 +141,7 @@ class Builder {
 - [[cells__1]] - `defines` [EXTRACTED]
 - [[corners__1]] - `defines` [EXTRACTED]
 - [[edges__1]] - `defines` [EXTRACTED]
-- [[int64_t_4]] - `references` [EXTRACTED]
+- [[int64_t_5]] - `references` [EXTRACTED]
 - [[map_5]] - `references` [EXTRACTED]
 - [[memory__2]] - `defines` [EXTRACTED]
 - [[pieces__3]] - `defines` [EXTRACTED]
@@ -149,7 +149,7 @@ class Builder {
 - [[threads__3]] - `defines` [EXTRACTED]
 - [[truth_]] - `defines` [EXTRACTED]
 - [[tuple]] - `references` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

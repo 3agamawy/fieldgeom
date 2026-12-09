@@ -19,7 +19,7 @@ Where its members come from:
 - [[low]] - code - include/fieldgeom/brep/brick_patch.h
 - [[n_3]] - code - include/fieldgeom/brep/brick_patch.h
 - [[told_2]] - code - include/fieldgeom/brep/brick_patch.h
-- [[y_11]] - code - include/fieldgeom/brep/brick_patch.h
+- [[y_12]] - code - include/fieldgeom/brep/brick_patch.h
 
 ## Live Query (requires Dataview plugin)
 

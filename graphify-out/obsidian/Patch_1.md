@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 252"
-location: "L61"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:61](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:61)
+in [[data.ts]] · [apps/web/src/data.ts:66](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:66)
 
 ```text
 // A face as results number it: of an imported part, or of a node of a design.

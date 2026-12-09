@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 84"
+community: "Community 32"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_32
 ---
 
 # Diagnostics
@@ -85,6 +85,7 @@ class Diagnostics {
 - [[Diagnosticsby_code()]] - `method` [EXTRACTED]
 - [[Diagnosticscount()]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[FaceSetbuild_with()]] - `references` [EXTRACTED]
 - [[Historyapply()]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
@@ -99,8 +100,8 @@ class Diagnostics {
 - [[Scene]] - `references` [EXTRACTED]
 - [[Sceneno_faces()]] - `references` [EXTRACTED]
 - [[Solid_2]] - `references` [EXTRACTED]
-- [[TEST()_30]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `references` [INFERRED]
+- [[TEST()_32]] - `references` [EXTRACTED]
+- [[TEST()_2]] - `references` [INFERRED]
 - [[all_messages()]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [EXTRACTED]
 - [[changed()]] - `references` [INFERRED]
@@ -113,16 +114,16 @@ class Diagnostics {
 - [[from_json()]] - `references` [EXTRACTED]
 - [[join_vertices()]] - `references` [EXTRACTED]
 - [[less]] - `references` [EXTRACTED]
-- [[map_9]] - `references` [EXTRACTED]
+- [[map_7]] - `references` [EXTRACTED]
 - [[max_per_code_]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[report_text()]] - `references` [INFERRED]
-- [[size_t_50]] - `references` [EXTRACTED]
-- [[string_103]] - `references` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 - [[totals_]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
-- [[uint64_t_41]] - `references` [EXTRACTED]
-- [[vector_100]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[vector_101]] - `references` [EXTRACTED]
 - [[write_diagnostics()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_32

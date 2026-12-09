@@ -2,7 +2,7 @@
 source_file: "apps/web/src/look.ts"
 type: "code"
 community: "Community 4"
-location: "L74"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:74](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:74)
+in [[look.ts]] · [apps/web/src/look.ts:83](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:83)
 
 ```text
 // The planes a cut along an axis uses: its own x and y are the two axes that follow.

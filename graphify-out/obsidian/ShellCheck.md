@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
 community: "Community 61"
-location: "L30"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::ShellCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:30)
+`fg::brep::ShellCheck` · in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:31)
 
 ```cpp
 struct ShellCheck {
@@ -47,13 +47,13 @@ struct ShellCheck {
 - [[boundary_edges]] - `defines` [EXTRACTED]
 - [[brepcheck.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_5]] - `defines` [EXTRACTED]
+- [[closed_4]] - `defines` [EXTRACTED]
 - [[edges_6]] - `defines` [EXTRACTED]
-- [[faces_13]] - `defines` [EXTRACTED]
+- [[faces_14]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
 - [[int32_t_3]] - `references` [EXTRACTED]
-- [[loops_3]] - `defines` [EXTRACTED]
+- [[loops_2]] - `defines` [EXTRACTED]
 - [[misoriented_edges]] - `defines` [EXTRACTED]
 - [[nonmanifold_edges]] - `defines` [EXTRACTED]
 - [[open_loops_1]] - `defines` [EXTRACTED]

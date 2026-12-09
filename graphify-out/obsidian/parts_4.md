@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "src/brep/patch_pieces.h"
 type: "code"
-community: "Community 325"
-location: "L44"
+community: "Community 260"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_260
 ---
 
 # parts
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:44)
+in [[patch_pieces.h]] · [src/brep/patch_pieces.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:28)
 
 ```cpp
-  std::size_t parts = 0;
+  // Of the last face.
+  std::vector<PartOfFace> parts;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Pieces]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_260

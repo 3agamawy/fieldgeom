@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/panels.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx) · 138 lines
+File [apps/web/src/panels.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx) · 144 lines
 
 Recent commits:
 
@@ -26,14 +26,14 @@ Opening comment:
 // The left side: what was read, what was not, and the tree of parts and faces.
 ```
 
-> [!abstract]- Full source (138 lines)
+> [!abstract]- Full source (144 lines)
 > ```text
 > // The left side: what was read, what was not, and the tree of parts and faces.
 > import { useState } from 'react';
 > import type { ReactNode } from 'react';
 >
 > import type { Fingerprint, Issue, Patch, View } from './data.ts';
-> import { mm, tree } from './look.ts';
+> import { mm, seamLine, tree } from './look.ts';
 > import type { Branch } from './look.ts';
 >
 > const plural = (n: number, one: string, many = one + 's') => `${n} ${n === 1 ? one : many}`;
@@ -105,6 +105,12 @@ Opening comment:
 >         {serious.length > 0 && <Fold title={plural(serious.length, 'error or warning', 'errors and warnings')} open={serious.length <= 12}>{() => <Issues list={serious} />}</Fold>}
 >         {notes.length > 0 && <Fold title={plural(notes.length, 'note')}>{() => <Issues list={notes} />}</Fold>}
 >       </div>
+>       {(view.field.seams?.length ?? 0) > 0 && <><h2>Loosest seams</h2>
+>         <div id="seams">
+>           <p className="dim">Where the file's edges and faces miss each other most. A distance is trusted to twice the gap of the seams near it.</p>
+>           {view.field.seams!.map((seam, i) => <div key={i} className="mono seam">
+>             {seamLine(seam, view.outline.parts.length > 1 ? view.outline.parts[seam.part]?.name || `part ${seam.part + 1}` : undefined)}</div>)}
+>         </div></>}
 >       {prints.length > 0 && <><h2>Fingerprint</h2>
 >         {prints.slice(0, 3).map((p, i) => <Print key={i} {...p} />)}
 >         {prints.length > 3 && <Fold title={`${prints.length - 3} more`}>{() => prints.slice(3).map((p, i) => <Print key={i} {...p} />)}</Fold>}</>}
@@ -181,14 +187,15 @@ Opening comment:
 - [[Places()]] - `contains` [EXTRACTED]
 - [[Print()]] - `contains` [EXTRACTED]
 - [[Report()_1]] - `contains` [EXTRACTED]
-- [[Tree()]] - `contains` [EXTRACTED]
+- [[Tree()_1]] - `contains` [EXTRACTED]
 - [[View_3]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[plural()]] - `contains` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
-- [[tree()_1]] - `imports` [EXTRACTED]
+- [[seamLine()]] - `imports` [EXTRACTED]
+- [[tree()]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

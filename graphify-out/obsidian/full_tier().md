@@ -34,14 +34,14 @@ inline bool full_tier() {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_32]] - `calls` [INFERRED]
-- [[TEST()_10]] - `calls` [INFERRED]
-- [[TEST()_24]] - `calls` [INFERRED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_31]] - `calls` [INFERRED]
-- [[TEST()_8]] - `calls` [INFERRED]
-- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_33]] - `calls` [INFERRED]
+- [[TEST()_11]] - `calls` [INFERRED]
+- [[TEST()_26]] - `calls` [INFERRED]
 - [[TEST()_22]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_9]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[expect_body()]] - `calls` [INFERRED]

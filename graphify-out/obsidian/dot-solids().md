@@ -31,13 +31,11 @@ in [[scene.cpp]] · [src/api/scene.cpp:65](vscode://file/C:/Users/3agamawy/field
         if (job_.cancelled()) return false;
         job_.report("preparing the solids",
                     0.9 * static_cast<double>(done++) / static_cast<double>(total));
-        const double tolerance = k < part.check.solids.size()
-                                     ? part.check.solids[k].measured_tolerance
-                                     : part.check.measured_tolerance;
         SceneSolid solid;
         solid.part = static_cast<std::uint32_t>(p);
         solid.solid = static_cast<std::uint32_t>(k);
-        solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
+        // With the gap of each edge, so that a bound holds only those that matter where it is.
+        solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
         const brep::FaceSetInfo& info = solid.set->info();
         const bool exact =
             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;

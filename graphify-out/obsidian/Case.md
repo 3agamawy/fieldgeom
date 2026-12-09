@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 184"
+community: "Community 14"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_14
 ---
 
 # Case
@@ -27,17 +27,17 @@ struct Case {
 
 ## Connections
 - [[Params_3]] - `references` [EXTRACTED]
-- [[Shape_8]] - `references` [EXTRACTED]
+- [[Shape_7]] - `references` [EXTRACTED]
 - [[at()_1]] - `references` [EXTRACTED]
 - [[cases()]] - `references` [EXTRACTED]
-- [[inside()_2]] - `references` [EXTRACTED]
+- [[inside()]] - `references` [EXTRACTED]
 - [[k]] - `defines` [EXTRACTED]
 - [[label()]] - `references` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[query_points()]] - `references` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
-- [[shape_7]] - `defines` [EXTRACTED]
+- [[shape_6]] - `defines` [EXTRACTED]
 - [[size_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_14

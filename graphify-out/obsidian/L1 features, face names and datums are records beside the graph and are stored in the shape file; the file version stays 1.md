@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 225"
+community: "Community 40"
 location: "L183"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_40
 ---
 
 # L1: features, face names and datums are records beside the graph and are stored in the shape file; the file version stays 1
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:183](vscode://file/C:/Users/3agamawy/fieldge
 - [[U19 step 2 also gets fields without STEP and a feature layer]] - `references` [EXTRACTED]
 - [[feature.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_225
+#graphify/rationale #graphify/EXTRACTED #community/Community_40

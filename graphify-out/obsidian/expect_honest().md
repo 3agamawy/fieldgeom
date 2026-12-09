@@ -2,7 +2,7 @@
 source_file: "tests/face_set_test.cpp"
 type: "code"
 community: "Community 115"
-location: "L644"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:644](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:644)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:800](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:800)
 
 ```cpp
 // ----------------------------------------------------------------------------- criterion 16
@@ -88,7 +88,7 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
 - [[FaceSet_3]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
 - [[Model_3]] - `references` [EXTRACTED]
-- [[TEST()_31]] - `calls` [EXTRACTED]
+- [[TEST()_1]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[magnitude()]] - `calls` [EXTRACTED]

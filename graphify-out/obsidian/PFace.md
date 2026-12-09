@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 91"
+community: "Community 12"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_12
 ---
 
 # PFace
@@ -64,44 +64,44 @@ struct PFace {
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[apex_2]] - `defines` [EXTRACTED]
+- [[apex]] - `defines` [EXTRACTED]
 - [[apex_clear]] - `defines` [EXTRACTED]
-- [[around_2]] - `defines` [EXTRACTED]
-- [[box_21]] - `defines` [EXTRACTED]
-- [[boxed_1]] - `defines` [EXTRACTED]
+- [[around]] - `defines` [EXTRACTED]
+- [[box_5]] - `defines` [EXTRACTED]
+- [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
-- [[exact_8]] - `defines` [EXTRACTED]
+- [[exact_1]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
 - [[free]] - `defines` [EXTRACTED]
-- [[g_4]] - `defines` [EXTRACTED]
+- [[g]] - `defines` [EXTRACTED]
 - [[in_plane()]] - `references` [EXTRACTED]
 - [[in_ruled()]] - `references` [EXTRACTED]
 - [[in_sphere()]] - `references` [EXTRACTED]
 - [[in_torus()]] - `references` [EXTRACTED]
 - [[in_trim()]] - `references` [EXTRACTED]
-- [[known_4]] - `defines` [EXTRACTED]
+- [[known_3]] - `defines` [EXTRACTED]
 - [[left_of()]] - `references` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
-- [[nodes_8]] - `defines` [EXTRACTED]
+- [[nodes]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
-- [[order_1]] - `defines` [EXTRACTED]
-- [[parts_7]] - `defines` [EXTRACTED]
+- [[order]] - `defines` [EXTRACTED]
+- [[parts_1]] - `defines` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
 - [[round_edges()]] - `references` [EXTRACTED]
-- [[sense_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[sense]] - `defines` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
 - [[trim]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
-- [[tube_2]] - `defines` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_118]] - `references` [EXTRACTED]
+- [[tube]] - `defines` [EXTRACTED]
+- [[uint32_t_83]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_12

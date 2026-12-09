@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[FileSource]] - `method` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_215

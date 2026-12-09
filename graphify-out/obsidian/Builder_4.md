@@ -72,13 +72,11 @@ class Builder {
         if (job_.cancelled()) return false;
         job_.report("preparing the solids",
                     0.9 * static_cast<double>(done++) / static_cast<double>(total));
-        const double tolerance = k < part.check.solids.size()
-                                     ? part.check.solids[k].measured_tolerance
-                                     : part.check.measured_tolerance;
         SceneSolid solid;
         solid.part = static_cast<std::uint32_t>(p);
         solid.solid = static_cast<std::uint32_t>(k);
-        solid.set = brep::FaceSet::build(part.model, solid.solid, tolerance, s_.diagnostics);
+        // With the gap of each edge, so that a bound holds only those that matter where it is.
+        solid.set = brep::FaceSet::build(part.model, solid.solid, part.check, s_.diagnostics);
         const brep::FaceSetInfo& info = solid.set->info();
         const bool exact =
             info.bound_only == 0 && info.unbounded == 0 && info.closed && !info.crossing;
@@ -97,8 +95,10 @@ class Builder {
     if (inputs.empty()) return {};
     if (inputs.size() == 1) return inputs[0];
     return s_.graph.add(Kind::Union, std::span<const NodeId>(inputs),
+                        std::span<const graph::Scalar>(), name);
+  }
 ```
-*… 115 more lines: [src/api/scene.cpp:23-217](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
+*… 113 more lines: [src/api/scene.cpp:23-215](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene.cpp:23)*
 <!-- context:end -->
 
 ## Connections
@@ -120,8 +120,8 @@ class Builder {
 - [[placed__1]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_75]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
 - [[uint64_t_37]] - `references` [EXTRACTED]
-- [[vector_111]] - `references` [EXTRACTED]
+- [[vector_114]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

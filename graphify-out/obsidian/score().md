@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
 community: "Community 29"
-location: "L122"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:122)
+in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:124)
 
 ```cpp
 void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -30,13 +30,12 @@ void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses,
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Go]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Placed_5]] - `references` [EXTRACTED]
-- [[Poses_2]] - `references` [EXTRACTED]
-- [[View_14]] - `references` [EXTRACTED]
+- [[Placed_4]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
+- [[View_15]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
-- [[merge()_1]] - `calls` [INFERRED]
 - [[on_threads()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]

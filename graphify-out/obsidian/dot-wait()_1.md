@@ -21,7 +21,7 @@ tags:
   void wait();   // until somebody calls stop()
 ```
 
-Defined at [apps/service/service.cpp:717](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:717):
+Defined at [apps/service/service.cpp:747](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:747):
 
 ```cpp
 void Service::wait() {

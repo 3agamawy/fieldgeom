@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/report.h"
+source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 50"
-location: "L32"
+community: "Community 32"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_32
 ---
 
 # total
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:32)
+in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/diagnostic.h:71)
 
 ```cpp
-  // Every part wherever the assembly places it, in the frame of the roots. Its two counts take
-  // every solid once, however often it is placed.
-  brep::Extent total;
+    std::uint64_t total = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `defines` [EXTRACTED]
+- [[Counts]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_score.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_29
 ---
 
 # bricks_score.cpp
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 206 lines
+File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp) · 208 lines
 
 Recent commits:
 
@@ -29,7 +29,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (206 lines)
+> [!abstract]- Full source (208 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include <algorithm>
@@ -76,7 +76,9 @@ Opening comment:
 >     const Vec3 at = Vec3{pose.x, pose.y, pose.z} + b + s * cross(v, w * b + cross(v, b));
 >     for (std::uint32_t k = 0; k < solids.size(); ++k) {
 >       const double slack = solids[k].set->info().tolerance;
->       const FaceSetSample a = solids[k].set->eval(to_local(solids[k].at, at));
+>       // With the gaps of the whole solid, which the scores state (docs/specs/P2.md, section 14).
+>       const FaceSetSample a =
+>           solids[k].set->eval(to_local(solids[k].at, at), {true, false, true, false});
 >       if (!a.lower_ok || !a.upper_ok) {
 >         lost = true;
 >         continue;
@@ -252,4 +254,4 @@ Opening comment:
 - [[settle()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_29

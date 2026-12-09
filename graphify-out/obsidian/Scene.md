@@ -70,7 +70,7 @@ struct Scene {
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
 - [[diagnostics_3]] - `defines` [EXTRACTED]
-- [[faces_8]] - `defines` [EXTRACTED]
+- [[faces_6]] - `defines` [EXTRACTED]
 - [[features_3]] - `defines` [EXTRACTED]
 - [[graph_1]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
@@ -79,9 +79,9 @@ struct Scene {
 - [[program_5]] - `defines` [EXTRACTED]
 - [[root_2]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[solids_7]] - `defines` [EXTRACTED]
-- [[vector_89]] - `references` [EXTRACTED]
+- [[shared_ptr_22]] - `references` [EXTRACTED]
+- [[solids_8]] - `defines` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_232
