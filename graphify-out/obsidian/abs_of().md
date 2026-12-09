@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 147"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_147
 ---
 
 # abs_of()
@@ -22,7 +22,7 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[active_in()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
@@ -30,7 +30,7 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 - [[foot()_2]] - `calls` [EXTRACTED]
 - [[foot_on()]] - `calls` [INFERRED]
 - [[from_afar()]] - `calls` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
 - [[in_space()]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[off_at()]] - `calls` [EXTRACTED]
@@ -38,4 +38,4 @@ FG_HOT float abs_of(float a) { return a < 0.0F ? -a : a; }
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_on()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_147

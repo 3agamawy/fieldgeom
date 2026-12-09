@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 234"
-location: "L40"
+community: "Community 207"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_234
+  - community/Community_207
 ---
 
 # from
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:40)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:91](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:91)
 
 ```cpp
-  std::uint32_t from = 0;
+  Vec3 from;  // the ends of the part, and of what stands in for it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_2]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_234
+#graphify/code #graphify/EXTRACTED #community/Community_207

@@ -63,13 +63,12 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:135](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_8]] - `calls` [EXTRACTED]
+- [[dot-add()_9]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
-- [[Shape_18]] - `references` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[TEST()_13]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

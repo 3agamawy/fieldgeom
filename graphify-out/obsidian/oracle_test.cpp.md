@@ -1,12 +1,12 @@
 ---
 source_file: "tests/oracle_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # oracle_test.cpp
@@ -332,9 +332,9 @@ Opening comment:
 - [[Case_3]] - `contains` [EXTRACTED]
 - [[Criterion 29 passes thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47]] - `references` [INFERRED]
 - [[L14 the outside check uses thirteen reference parts of SolidCraft under the MIT licence, built from our own primitives]] - `rationale_for` [INFERRED]
-- [[TEST()_9]] - `contains` [EXTRACTED]
+- [[TEST()_32]] - `contains` [EXTRACTED]
 - [[The thirteen reference parts and their expected volumes and boxes come from SolidCraft's testsoracle at commit 7acdfad (cases 01, 02, 03, 10 to 15, 18, 38, 40 and 43), every one marked analytic there]] - `references` [EXTRACTED]
-- [[box()_1]] - `contains` [EXTRACTED]
+- [[box()_2]] - `contains` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[combine()]] - `contains` [EXTRACTED]
@@ -350,11 +350,11 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[read_file()_1]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

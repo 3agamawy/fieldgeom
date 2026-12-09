@@ -17,17 +17,17 @@ Where its members come from:
 - [[dot-PatchRay()]] - code - src/brep/patch_ray.cpp
 - [[dot-leaf()_3]] - code - src/brep/patch_ray.cpp
 - [[dot-room()]] - code - src/brep/patch_ray.cpp
-- [[dot-run()_11]] - code - src/brep/patch_ray.cpp
-- [[Cut_1]] - code - src/brep/patch_ray.cpp
-- [[Found_4]] - code - src/brep/patch_ray.cpp
-- [[Leaf_5]] - code
+- [[dot-run()_12]] - code - src/brep/patch_ray.cpp
+- [[Cut_2]] - code - src/brep/patch_ray.cpp
+- [[Found_3]] - code - src/brep/patch_ray.cpp
+- [[Leaf_7]] - code
 - [[Look]] - code - src/brep/patch_ray.cpp
 - [[Nothing]] - code - src/brep/patch_ray.cpp
 - [[Part_2]] - code - src/brep/patch_ray.cpp
 - [[PatchCrossing]] - code - include/fieldgeom/brep/patch.h
 - [[PatchFacecrossings()]] - code - src/brep/patch_ray.cpp
 - [[PatchRay]] - code - src/brep/patch_ray.cpp
-- [[Unsure_1]] - code - src/brep/patch_ray.cpp
+- [[Unsure]] - code - src/brep/patch_ray.cpp
 - [[at_10]] - code - include/fieldgeom/brep/patch.h
 - [[budget__1]] - code - src/brep/patch_ray.cpp
 - [[depth_1]] - code - src/brep/patch_ray.cpp
@@ -40,14 +40,14 @@ Where its members come from:
 - [[right_]] - code - src/brep/patch_ray.cpp
 - [[s0]] - code - src/brep/patch_ray.cpp
 - [[s1_1]] - code - src/brep/patch_ray.cpp
-- [[side_6]] - code - include/fieldgeom/brep/patch.h
-- [[size__2]] - code - src/brep/patch_ray.cpp
-- [[size_t_14]] - code
-- [[t_1]] - code - include/fieldgeom/brep/patch.h
+- [[side_7]] - code - include/fieldgeom/brep/patch.h
+- [[size__1]] - code - src/brep/patch_ray.cpp
+- [[size_t_13]] - code
+- [[t_2]] - code - include/fieldgeom/brep/patch.h
 - [[t0_2]] - code - src/brep/patch_ray.cpp
 - [[t1_2]] - code - src/brep/patch_ray.cpp
 - [[up_]] - code - src/brep/patch_ray.cpp
-- [[vector_27]] - code
+- [[vector_34]] - code
 - [[way_]] - code - src/brep/patch_ray.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -58,13 +58,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 320]]
 - 4 edges to [[_COMMUNITY_Community 56]]
 - 3 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 276]]
 
 ## Top bridge nodes
 - [[PatchCrossing]] - degree 12, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "rationale"
-community: "Community 242"
+community: "Community 293"
 location: "L80"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_293
 ---
 
 # GPU backend plan: CUDA 12.x behind the compute-backend interface; Vulkan compute and SYCL are later candidates
@@ -16,11 +16,22 @@ tags:
 
 **Why:** CUDA exposes operations with an explicit rounding direction, which interval arithmetic on the GPU needs
 
-> [!quote] [[docsENVIRONMENT|docs/ENVIRONMENT.md]] › Environment › CUDA Toolkit: which version, and two cautions
-> MSVC 19.37 (Visual Studio 2022 17.7) works as the host compiler of CUDA 12.6.2: verified on this
-> machine in step 4.
+> [!quote] [[docsENVIRONMENT|docs/ENVIRONMENT.md]] › Environment
+> **GPU backend plan**
+>
+> - All GPU code sits behind the compute-backend interface described in `ARCHITECTURE.md`. The CPU
+>   float64 reference backend is the only backend built until P3.
+> - Primary GPU backend: CUDA 12.x, built only when CMake finds the toolkit. The build does not fail
+>   without it.
+> - CUDA was chosen over the portable alternatives because it exposes floating-point operations with
+>   an explicit rounding direction, which interval arithmetic on the GPU needs. If the project later
+>   has to run on non-NVIDIA hardware, the candidates are Vulkan compute and SYCL. Neither offers
+>   per-operation directed rounding, so interval bounds there would have to be widened by a fixed
+>   number of units in the last place instead. The backend interface is designed so that either
+>   could be added without touching the layers above it.
+>
 
-Open in VS Code: [docs/ENVIRONMENT.md:80](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:80)
+Open in VS Code: [docs/ENVIRONMENT.md:81](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:81)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +41,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:80](vscode://file/C:/Users/3agamawy/fieldg
 - [[N8 the GPU backend is CUDA 12.x behind the backend interface]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_242
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

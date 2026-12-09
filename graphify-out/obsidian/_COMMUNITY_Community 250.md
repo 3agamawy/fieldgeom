@@ -20,16 +20,16 @@ Where its members come from:
 - [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - code
 - [[APocketDrawnInPiecesBecomesOneShape]] - code
 - [[ATableOfARandomDesignIsRight]] - code
-- [[Boundary_1]] - code
+- [[Boundary_2]] - code
 - [[EdgesWithoutAClosedFormAreFitted]] - code
 - [[EveryDesignAgreesWithItsFormula]] - code
 - [[ManyDesignsAreScoredByTheirFormulas]] - code
 - [[TEST()_13]] - code - tests/boundary_test.cpp
 - [[design()]] - code - tests/boundary_test.cpp
-- [[points_around()_1]] - code - tests/boundary_test.cpp
-- [[shared_ptr_18]] - code
+- [[points_around()]] - code - tests/boundary_test.cpp
+- [[shared_ptr_20]] - code
 - [[string_49]] - code
-- [[vector_55]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,21 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 282]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 176]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 20, connects to 7 communities
-- [[points_around()_1]] - degree 7, connects to 5 communities
+- [[TEST()_13]] - degree 18, connects to 6 communities
+- [[points_around()]] - degree 7, connects to 5 communities
 - [[design()]] - degree 5, connects to 2 communities
 - [[string_49]] - degree 3, connects to 2 communities
-- [[vector_55]] - degree 2, connects to 1 community
+- [[vector_58]] - degree 2, connects to 1 community

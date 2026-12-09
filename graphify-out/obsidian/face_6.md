@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 129"
-location: "L93"
+community: "Community 140"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_140
 ---
 
 # face
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:93)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:20)
 
 ```cpp
-  Array<u32> block;        // where the entries of its eight children are, in eights
-  Array<u32> face0, use0;  // where its lists start, with one more at the end
-  Array<u32> face;         // index, with kInBit
+    std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Level]] - `defines` [EXTRACTED]
+- [[From]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_140

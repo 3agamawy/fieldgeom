@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/io/stl.h"
 type: "code"
-community: "Community 107"
-location: "L136"
+community: "Community 104"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_104
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:136)
+in [[stl.h]] · [include/fieldgeom/io/stl.h:17](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/stl.h:17)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::vector<Vec3> points;              // corners at the same place are one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCloud]] - `defines` [EXTRACTED]
+- [[TriangleMesh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_104

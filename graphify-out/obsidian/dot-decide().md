@@ -62,13 +62,13 @@ tags:
 ## Connections
 - [[dot-faces_from()]] - `calls` [EXTRACTED]
 - [[dot-uses_from()]] - `calls` [EXTRACTED]
-- [[dot-write()_2]] - `calls` [EXTRACTED]
+- [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
-- [[most()_1]] - `calls` [INFERRED]
+- [[most()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

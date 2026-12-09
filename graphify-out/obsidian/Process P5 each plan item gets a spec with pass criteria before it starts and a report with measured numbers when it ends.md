@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
-> | # | Decision | Why |
-> |---|---|---|
-> | P4 | **Sample CAD files from anywhere but our own generator stay in `samples/`, which git ignores, and their terms are checked before use** | Brief section 7. Customer files may be confidential |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:131](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:131)
+Open in VS Code: [docs/DECISIONS.md:117](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:117)
 
 Groups it belongs to:
 

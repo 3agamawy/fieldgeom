@@ -74,7 +74,6 @@ class Engine {
 - [[dot-simulate()]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
 - [[dot-version()]] - `method` [EXTRACTED]
-- [[Drawn]] - `references` [EXTRACTED]
 - [[Enginecreate()]] - `method` [EXTRACTED]
 - [[Engineevaluate()]] - `method` [EXTRACTED]
 - [[Engineimport()]] - `method` [EXTRACTED]
@@ -98,8 +97,8 @@ class Engine {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [INFERRED]
 - [[keeper_]] - `defines` [EXTRACTED]
-- [[load_model()]] - `references` [EXTRACTED]
-- [[shared_ptr_32]] - `references` [EXTRACTED]
+- [[load_model()]] - `references` [INFERRED]
+- [[shared_ptr_35]] - `references` [EXTRACTED]
 - [[simulator_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

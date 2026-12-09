@@ -1,0 +1,27 @@
+---
+source_file: "apps/web/src/workspace.tsx"
+type: "code"
+community: "Community 259"
+location: "L283"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_259
+---
+
+# seconds()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:283](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:283)
+
+```text
+  const seconds = (ms: number) => (ms / 1000).toFixed(ms < 10000 ? 2 : 0) + ' s';
+```
+<!-- context:end -->
+
+## Connections
+- [[Workspace()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_259

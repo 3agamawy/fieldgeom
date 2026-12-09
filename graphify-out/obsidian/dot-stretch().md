@@ -111,9 +111,11 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 - [[dot-stretches()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
+- [[normal()]] - `calls` [INFERRED]
+- [[place()_3]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[unit()]] - `calls` [INFERRED]
-- [[value_4]] - `calls` [INFERRED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[unit()_4]] - `calls` [INFERRED]
+- [[value()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_38

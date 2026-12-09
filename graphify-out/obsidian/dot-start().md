@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "apps/service/service.h"
 type: "code"
-community: "Community 54"
-location: "L171"
+community: "Community 245"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_245
 ---
 
 # .start()
@@ -14,35 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core::start` · in [[engine.cpp]] · [src/api/engine.cpp:171](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:171)
+`fg::service::Service::start` · in [[service.h]] · [apps/service/service.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:48)
 
 ```cpp
-  // Runs `work` on the job's own thread. It says how the job ended, and what it throws fails
-  // the job and nothing else.
-  template <typename Work>
-  void start(const char* what, Work work) {
-    thread = std::thread([this, what, work = std::move(work)]() mutable {
-      {
-        const std::lock_guard<std::mutex> lock(mutex);
-        progress.state = JobState::Running;
-      }
-      JobState end = JobState::Cancelled;
-      try {
-        if (!cancelled()) end = work();
-      } catch (const std::exception& e) {
-        failure = std::string("the ") + what + " stopped: " + e.what();
-        end = JobState::Failed;
-      }
-      finish(end);
-    });
+  bool start();  // false: the port is taken. Answers come from threads of its own
+```
+
+Defined at [apps/service/service.cpp:704](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:704):
+
+```cpp
+bool Service::start() {
+  Impl& s = *impl_;
+  if (s.config.port == 0) {
+    s.port = s.server.bind_to_any_port("127.0.0.1");
+  } else if (s.server.bind_to_port("127.0.0.1", s.config.port)) {
+    s.port = s.config.port;
   }
+  if (s.port <= 0) return false;
+  s.thread = std::thread([&s] { s.server.listen_after_bind(); });
+  s.server.wait_until_ready();
+  return true;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[JobCore]] - `method` [EXTRACTED]
-- [[thread_1]] - `calls` [EXTRACTED]
+- [[dot-SetUp()]] - `calls` [INFERRED]
+- [[Service]] - `method` [EXTRACTED]
+- [[service.cpp]] - `contains` [EXTRACTED]
+- [[thread_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_245

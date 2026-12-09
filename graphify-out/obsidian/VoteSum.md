@@ -32,8 +32,8 @@ struct VoteSum {
 - [[in]] - `defines` [EXTRACTED]
 - [[lowest]] - `defines` [EXTRACTED]
 - [[near_3]] - `defines` [EXTRACTED]
-- [[nearest_3]] - `defines` [EXTRACTED]
-- [[out_1]] - `defines` [EXTRACTED]
+- [[nearest_4]] - `defines` [EXTRACTED]
+- [[out_2]] - `defines` [EXTRACTED]
 - [[tau]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_120

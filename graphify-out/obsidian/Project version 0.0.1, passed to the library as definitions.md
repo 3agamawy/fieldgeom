@@ -28,10 +28,12 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/query/query.cpp
   src/feature/check.cpp
   src/mesh/elements.cpp
+  src/mesh/faces.cpp
   src/mesh/surface.cpp
   src/boundary/curves.cpp
   src/boundary/table.cpp
   src/io/source.cpp
+  src/io/stl.cpp
   src/io/importer.cpp
   src/io/report.cpp
   src/step/part21.cpp
@@ -40,8 +42,6 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:44-68](vscode://file/C
   src/step/reader_units.cpp
   src/step/reader_geometry.cpp
   src/step/reader_topology.cpp
-  src/step/reader_assembly.cpp
-  src/api/formula_evaluator.cpp
 ```
 <!-- context:end -->
 

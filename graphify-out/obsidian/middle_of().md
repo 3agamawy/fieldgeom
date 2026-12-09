@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 12"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_12
 ---
 
 # middle_of()
@@ -40,10 +40,10 @@ Vec3 middle_of(const FaceSet::Data& d, const PEdge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_12

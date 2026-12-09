@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 151"
 location: "L617"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # .read_loops()
@@ -61,10 +61,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:617](vscode://file/C:/
 - [[dot-edge()_4]] - `calls` [EXTRACTED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
-- [[Face_34]] - `references` [EXTRACTED]
+- [[Face_7]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[string_96]] - `references` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
-- [[vector_108]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

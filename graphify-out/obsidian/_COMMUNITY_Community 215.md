@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 215
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case_3]] - code - tests/oracle_test.cpp
-- [[OutsideCheck]] - code
-- [[TEST()_9]] - code - tests/oracle_test.cpp
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_5]] - code - tests/oracle_test.cpp
-- [[id_10]] - code - tests/oracle_test.cpp
-- [[lo_5]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_1]] - code - tests/oracle_test.cpp
-- [[string_36]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[dot-close()_1]] - code - apps/service/service.cpp
+- [[dot-scene()_1]] - code - apps/service/service.cpp
+- [[dot-solid()_2]] - code - apps/service/service.cpp
+- [[dot-view()_2]] - code - apps/service/service.cpp
+- [[Model_2]] - code - apps/service/service.cpp
+- [[Scene_17]] - code
+- [[bytes_1]] - code - apps/service/service.cpp
+- [[id_9]] - code - apps/service/service.cpp
+- [[load_1]] - code - apps/service/service.cpp
+- [[mutex_11]] - code - apps/service/service.cpp
+- [[name_21]] - code - apps/service/service.cpp
+- [[put()]] - code - apps/service/service.cpp
+- [[table_1]] - code - apps/service/service.cpp
+- [[view_6]] - code - apps/service/service.cpp
+- [[view_json()]] - code - apps/service/service.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 21 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 171]]
+- 3 edges to [[_COMMUNITY_Community 240]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[Case_3]] - degree 6, connects to 1 community
-- [[TEST()_9]] - degree 6, connects to 1 community
-- [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_1]] - degree 4, connects to 1 community
+- [[Model_2]] - degree 30, connects to 6 communities
+- [[view_json()]] - degree 7, connects to 4 communities
+- [[put()]] - degree 5, connects to 4 communities
+- [[dot-scene()_1]] - degree 5, connects to 1 community
+- [[dot-solid()_2]] - degree 5, connects to 1 community

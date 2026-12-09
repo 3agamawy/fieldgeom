@@ -1,8 +1,8 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
 community: "Community 48"
-location: "L55"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:55)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:349)
 
 ```cpp
-  brick::View shape{};  // all but the four arrays
-  double slack = 0.0;   // the part of every bound that comes from the gaps of the file
+  std::vector<Vec3> points;  // near the solids, and near where they meet
+  double slack = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[Standing]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

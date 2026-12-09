@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
+community: "Diagnostics Test Helpers"
 location: "L1830"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Diagnostics_Test_Helpers
 ---
 
 # expand()
@@ -27,6 +27,6 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1830](vscode://file/C
 ## Connections
 - [[compose()_1]] - `calls` [EXTRACTED]
 - [[expand()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `contains` [EXTRACTED]
+- [[write_assembly()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

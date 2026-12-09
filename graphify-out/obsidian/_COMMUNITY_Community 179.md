@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 179
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()]] - code - tests/face_set_test.cpp
-- [[box_6]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_2]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_7]] - code - tests/face_set_test.cpp
-- [[program_4]] - code - tests/face_set_test.cpp
-- [[result_3]] - code - tests/face_set_test.cpp
-- [[set_3]] - code - tests/face_set_test.cpp
-- [[shared_ptr_14]] - code
-- [[string_25]] - code
-- [[tolerance_2]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[Builder_1]] - code - src/mesh/surface.cpp
+- [[cell_of_]] - code - src/mesh/surface.cpp
+- [[cells_]] - code - src/mesh/surface.cpp
+- [[corner_of_]] - code - src/mesh/surface.cpp
+- [[corners_]] - code - src/mesh/surface.cpp
+- [[crossings_]] - code - src/mesh/surface.cpp
+- [[elements_]] - code - src/mesh/surface.cpp
+- [[field_]] - code - src/mesh/surface.cpp
+- [[longest_]] - code - src/mesh/surface.cpp
+- [[near__1]] - code - src/mesh/surface.cpp
+- [[only_solids_]] - code - src/mesh/surface.cpp
+- [[options_]] - code - src/mesh/surface.cpp
+- [[origin_]] - code - src/mesh/surface.cpp
+- [[out_]] - code - src/mesh/surface.cpp
+- [[sheets_]] - code - src/mesh/surface.cpp
+- [[triangles_]] - code - src/mesh/surface.cpp
+- [[unit_]] - code - src/mesh/surface.cpp
+- [[units_]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 15 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 263]]
+- 3 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 298]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 9 communities
-- [[at()]] - degree 5, connects to 3 communities
+- [[Builder_1]] - degree 46, connects to 9 communities

@@ -28,9 +28,9 @@ tags:
 - [[changed()]] - `calls` [INFERRED]
 - [[check()_4]] - `calls` [INFERRED]
 - [[edited()]] - `calls` [INFERRED]
-- [[span_5]] - `references` [EXTRACTED]
-- [[to_json()]] - `calls` [INFERRED]
-- [[write_json()_1]] - `calls` [INFERRED]
+- [[span_21]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [INFERRED]
+- [[write_json()]] - `calls` [INFERRED]
 - [[write_text()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_53

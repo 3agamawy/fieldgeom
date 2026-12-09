@@ -125,7 +125,7 @@ FaceSetSample FaceSet::eval(const Vec3& p, const FaceSetQuery& query) const {
 - [[inflate()]] - `calls` [INFERRED]
 - [[near_of()_1]] - `calls` [EXTRACTED]
 - [[scratch_for()]] - `calls` [EXTRACTED]
-- [[sign_of()_1]] - `calls` [EXTRACTED]
+- [[sign_of()]] - `calls` [EXTRACTED]
 - [[vertex_sign()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

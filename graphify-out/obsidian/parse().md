@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 283"
-location: "L30"
+community: "Community 43"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_283
+  - community/Community_43
 ---
 
 # parse()
@@ -14,21 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:30)
+in [[service_test.cpp]] · [tests/service_test.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:42)
 
 ```cpp
-Parsed parse(std::string_view text) {
-  Parsed p;
-  p.file = fg::step::parse_exchange_file(text, p.diags, fg::null_job_context());
-  return p;
+JsonValue parse(const std::string& text) {
+  JsonValue v;
+  fg::JsonError e;
+  EXPECT_TRUE(fg::parse_json(text, v, e)) << e.message << "\n" << text.substr(0, 300);
+  return v;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Parsed]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
-- [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[string_view_21]] - `references` [EXTRACTED]
+- [[dot-ended()]] - `calls` [EXTRACTED]
+- [[dot-id_of()]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[TEST_F()]] - `calls` [EXTRACTED]
+- [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
+- [[unpack()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_283
+#graphify/code #graphify/EXTRACTED #community/Community_43

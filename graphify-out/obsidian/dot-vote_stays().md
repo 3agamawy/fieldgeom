@@ -32,11 +32,12 @@ tags:
 ## Connections
 - [[dot-pad()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[Corners]] - `references` [EXTRACTED]
+- [[Corners_3]] - `references` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
+- [[span()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

@@ -45,14 +45,15 @@ std::string surface_text(const Model& m, const Face& f) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_17]] - `references` [EXTRACTED]
-- [[Model_11]] - `references` [EXTRACTED]
+- [[Face_21]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
+- [[to_string()_5]] - `calls` [INFERRED]
 - [[way()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

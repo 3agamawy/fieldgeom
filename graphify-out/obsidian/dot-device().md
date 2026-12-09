@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
-- [[run()]] - `calls` [INFERRED]
+- [[run()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

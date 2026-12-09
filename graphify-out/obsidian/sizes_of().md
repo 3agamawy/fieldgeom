@@ -40,7 +40,7 @@ std::span<const Size> sizes_of(Kind k) {
 
 ## Connections
 - [[dot-sizes()]] - `calls` [EXTRACTED]
-- [[Kind_17]] - `references` [EXTRACTED]
+- [[Kind_18]] - `references` [EXTRACTED]
 - [[Size]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[span_16]] - `references` [EXTRACTED]

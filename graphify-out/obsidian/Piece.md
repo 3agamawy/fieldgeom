@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 6"
+community: "Community 283"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_283
 ---
 
 # Piece
@@ -29,14 +29,11 @@ struct Piece {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[add_box()]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[box_15]] - `defines` [EXTRACTED]
 - [[degree_2]] - `defines` [EXTRACTED]
 - [[first_9]] - `defines` [EXTRACTED]
 - [[rational_1]] - `defines` [EXTRACTED]
-- [[stationary()]] - `references` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
-- [[way_at()]] - `references` [EXTRACTED]
+- [[uint32_t_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_283

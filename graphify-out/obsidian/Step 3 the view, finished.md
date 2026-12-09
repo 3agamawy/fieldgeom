@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP3.md"
 type: "document"
-community: "Community 199"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_133
 ---
 
 # Step 3: the view, finished
@@ -75,4 +75,4 @@ Open in VS Code: [docs/reports/STEP3.md:1](vscode://file/C:/Users/3agamawy/field
 - [[Criterion 39 the numbers]] - `contains` [EXTRACTED]
 - [[STEP3]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_199
+#graphify/document #graphify/EXTRACTED #community/Community_133

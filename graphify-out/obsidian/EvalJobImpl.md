@@ -60,19 +60,19 @@ struct EvalJob::Impl final : Job::Core {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_8]] - `method` [EXTRACTED]
+- [[dot-run()_9]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse]] - `references` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
+- [[Sample_17]] - `references` [EXTRACTED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper]] - `defines` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
 - [[points_2]] - `defines` [EXTRACTED]
-- [[samples_2]] - `defines` [EXTRACTED]
+- [[samples_1]] - `defines` [EXTRACTED]
 - [[scene_4]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads_1]] - `defines` [EXTRACTED]

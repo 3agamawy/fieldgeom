@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "rationale"
-community: "Community 242"
+community: "Community 293"
 location: "L61"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_293
 ---
 
 # CUDA must be a 12.x release: 12.6 Update 1 or 2 fits the installed driver 560.94
@@ -23,7 +23,7 @@ tags:
 >   drivers still, so they would require a driver update first.
 >   ([CUDA release notes, driver table](https://docs.nvidia.com/cuda/archive/13.0.3/cuda-toolkit-release-notes/index.html))
 
-Open in VS Code: [docs/ENVIRONMENT.md:68](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:68)
+Open in VS Code: [docs/ENVIRONMENT.md:67](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:67)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:68](vscode://file/C:/Users/3agamawy/fieldg
 - [[N8 the GPU backend is CUDA 12.x behind the backend interface]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_242
+#graphify/rationale #graphify/EXTRACTED #community/Community_293

@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 168"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_168
 ---
 
 # Group
@@ -28,11 +28,11 @@ struct Group {  // shapes that are joined, or cut away, by one operation
 ## Connections
 - [[dot-Plates()]] - `references` [EXTRACTED]
 - [[Plates]] - `references` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[leaf_11]] - `defines` [EXTRACTED]
-- [[shape_15]] - `defines` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
-- [[used_2]] - `defines` [EXTRACTED]
+- [[leaf_9]] - `defines` [EXTRACTED]
+- [[shape_6]] - `defines` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[used_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_168

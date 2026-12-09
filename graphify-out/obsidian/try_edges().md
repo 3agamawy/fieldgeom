@@ -53,7 +53,7 @@ void try_edges(const FaceSet::Data& d, Scratch& s, const PFace& f, const Vec3& p
 <!-- context:end -->
 
 ## Connections
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Scratch_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

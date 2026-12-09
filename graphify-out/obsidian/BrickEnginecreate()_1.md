@@ -31,13 +31,13 @@ std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std
 <!-- context:end -->
 
 ## Connections
-- [[dot-load()_2]] - `calls` [EXTRACTED]
+- [[dot-load()_3]] - `calls` [EXTRACTED]
 - [[dot-why()]] - `calls` [EXTRACTED]
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

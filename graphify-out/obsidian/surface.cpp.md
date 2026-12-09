@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_225
 ---
 
 # surface.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp) · 830 lines
+File [src/mesh/surface.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp) · 834 lines
 
 Recent commits:
 
+- 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
@@ -27,7 +28,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (830 lines)
+> [!abstract]- Full source (834 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/mesh/surface.h"
@@ -45,6 +46,7 @@ Opening comment:
 > #include <utility>
 >
 > #include "elements.h"
+> #include "faces.h"
 >
 > namespace fg::mesh {
 > namespace {
@@ -287,6 +289,7 @@ Opening comment:
 >     root.near_count = static_cast<std::uint32_t>(elements_.size());
 >     for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
 >     cells_.push_back(root);
+>     job_.report("looking for the surface", 0.0);
 >     grow({0});
 >     constexpr int kRounds = 10;
 >     for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
@@ -855,7 +858,9 @@ Opening comment:
 >     none.note = "the shape has no end: there is no box to draw it in";
 >     return none;
 >   }
->   return Builder(program, evaluator, options, job).run();
+>   Surface out = Builder(program, evaluator, options, job).run();
+>   cut_at_faces(out, evaluator, job);
+>   return out;
 > }
 >
 > }  // namespace fg::mesh
@@ -863,7 +868,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder_1]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
@@ -874,15 +879,16 @@ Opening comment:
 - [[cstring]] - `imports` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[extract()]] - `contains` [EXTRACTED]
+- [[faces.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_9]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
 - [[meet()_1]] - `contains` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[tuple_1]] - `imports` [EXTRACTED]
-- [[unit()_6]] - `contains` [EXTRACTED]
+- [[tuple_2]] - `imports` [EXTRACTED]
+- [[unit()_7]] - `contains` [EXTRACTED]
 - [[unordered_map_6]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_225

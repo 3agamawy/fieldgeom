@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 72"
+community: "Community 325"
 location: "L211"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_325
 ---
 
 # E9: the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)
@@ -33,11 +33,11 @@ tags:
 > | E14 | **The table of what the test files must read as is one statement for each file** (`tests/data/step/expected_models.inc`, each entry the argument of a macro) | As one initializer it ran MSVC out of heap space (C1060) when the 51st file was added | Cheap |
 > | E15 | **The test on real files counts why every face is not evaluated, by preparing each solid once more with room for all the words.** A scene keeps the words of 50 faces a file | Criterion 33 asks that no face is left out only because of an edge of these kinds. With 6,372 reasons not kept that could not be said | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:212](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:212)
+Open in VS Code: [docs/DECISIONS.md:211](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:211)
 <!-- context:end -->
 
 ## Connections
 - [[Two defects found by the public files in part 2d, each fixed with a test a vertex just before a closed curve's seam read as its start, and small torus patches left unevaluated]] - `references` [EXTRACTED]
 - [[tessellate.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_72
+#graphify/rationale #graphify/EXTRACTED #community/Community_325

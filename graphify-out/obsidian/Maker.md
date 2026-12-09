@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 168"
 location: "L348"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_168
 ---
 
 # Maker
@@ -103,16 +103,16 @@ class Maker {
 
 ## Connections
 - [[dot-Maker()]] - `method` [EXTRACTED]
-- [[dot-add()_7]] - `method` [EXTRACTED]
+- [[dot-add()_8]] - `method` [EXTRACTED]
 - [[dot-join()_1]] - `method` [EXTRACTED]
 - [[dot-leaf()_2]] - `method` [EXTRACTED]
 - [[dot-open_cone()]] - `method` [EXTRACTED]
 - [[dot-open_faces()]] - `method` [EXTRACTED]
 - [[dot-put()]] - `method` [EXTRACTED]
-- [[Formula_10]] - `references` [EXTRACTED]
+- [[Formula_7]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounded_]] - `defines` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_168

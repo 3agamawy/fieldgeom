@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 119"
-location: "L45"
+community: "Community 180"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_180
 ---
 
 # nx
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:45)
+in [[query.h]] · [include/fieldgeom/query/query.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:64)
 
 ```cpp
   std::uint32_t nx = 0;  // points along x, at least 2
@@ -24,4 +24,4 @@ in [[query.h]] · [include/fieldgeom/query/query.h:45](vscode://file/C:/Users/3a
 ## Connections
 - [[SliceRequest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_180

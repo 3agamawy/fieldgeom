@@ -24,7 +24,6 @@ enum class Status : std::uint8_t { Certified, BoundOnly, Unknown };
 ## Connections
 - [[BoundOnly]] - `case_of` [EXTRACTED]
 - [[Certified]] - `case_of` [EXTRACTED]
-- [[Closest]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[Unknown_2]] - `case_of` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]

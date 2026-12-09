@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 182"
+community: "Community 168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_182
+  - community/Community_168
 ---
 
 # uint32_t
@@ -17,7 +17,15 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_6]] - `references` [EXTRACTED]
-- [[Fine]] - `references` [EXTRACTED]
+- [[dot-add()_8]] - `references` [EXTRACTED]
+- [[dot-corners()_2]] - `references` [EXTRACTED]
+- [[dot-face()_1]] - `references` [EXTRACTED]
+- [[dot-find_one()]] - `references` [EXTRACTED]
+- [[dot-is()_1]] - `references` [EXTRACTED]
+- [[dot-join()_1]] - `references` [EXTRACTED]
+- [[dot-leaf()_2]] - `references` [EXTRACTED]
+- [[dot-open_cone()]] - `references` [EXTRACTED]
+- [[dot-open_faces()]] - `references` [EXTRACTED]
+- [[Group_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_182
+#graphify/code #graphify/EXTRACTED #community/Community_168

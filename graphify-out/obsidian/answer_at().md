@@ -27,10 +27,10 @@ inline Answer answer_at(const Placed* solids, std::uint32_t count, double px, do
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `references` [EXTRACTED]
+- [[Answer_4]] - `references` [EXTRACTED]
 - [[Placed_2]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

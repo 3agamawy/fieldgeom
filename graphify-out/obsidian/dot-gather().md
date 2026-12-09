@@ -33,8 +33,8 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:174](vscode://file/C:/
 - [[dot-count()_2]] - `calls` [EXTRACTED]
 - [[dot-gather()]] - `calls` [EXTRACTED]
 - [[Counter_1]] - `method` [EXTRACTED]
-- [[Numbers]] - `references` [EXTRACTED]
+- [[Numbers_1]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

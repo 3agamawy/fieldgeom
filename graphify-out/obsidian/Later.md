@@ -42,11 +42,11 @@ struct Later {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_9]] - `method` [EXTRACTED]
+- [[dot-add()_10]] - `method` [EXTRACTED]
 - [[Saved]] - `references` [EXTRACTED]
-- [[ball_2]] - `defines` [EXTRACTED]
+- [[ball_1]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[count]] - `defines` [EXTRACTED]
+- [[count_1]] - `defines` [EXTRACTED]
 - [[floor]] - `defines` [EXTRACTED]
 - [[kMost]] - `defines` [EXTRACTED]
 - [[least]] - `defines` [EXTRACTED]
@@ -55,6 +55,6 @@ struct Later {
 - [[rest]] - `defines` [EXTRACTED]
 - [[score_design()]] - `references` [EXTRACTED]
 - [[score_pose()]] - `references` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

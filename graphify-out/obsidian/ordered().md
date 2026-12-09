@@ -29,6 +29,6 @@ __host__ __device__ inline unsigned ordered(float x) {
 - [[dot-score()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[key()]] - `calls` [EXTRACTED]
-- [[post()]] - `calls` [EXTRACTED]
+- [[post()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

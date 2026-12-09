@@ -2,7 +2,7 @@
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
 community: "Community 272"
-location: "L38"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:38)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:36)
 
 ```cpp
 // The bytes of a number, lowest first, whatever the machine.
@@ -31,7 +31,7 @@ void put(std::vector<unsigned char>& out, Bits bits) {
 - [[put_f32()]] - `calls` [EXTRACTED]
 - [[put_f32_up()]] - `calls` [EXTRACTED]
 - [[put_f64()]] - `calls` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[vector_65]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

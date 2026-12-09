@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Community 232"
 location: "L1321"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_232
 ---
 
 # .expected_part()
@@ -27,4 +27,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1321](vscode://file/C
 - [[Shape_3]] - `method` [EXTRACTED]
 - [[single()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_232

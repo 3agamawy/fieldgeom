@@ -67,7 +67,7 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -82,8 +82,8 @@ FG_HOT Answer finish(const View& v, const Point& p, const Slot& s) {
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
-- [[times()_2]] - `calls` [EXTRACTED]
+- [[times()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

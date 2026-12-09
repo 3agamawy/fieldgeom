@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 262"
-location: "L88"
+community: "Community 247"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_247
 ---
 
 # side
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:88)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:56)
 
 ```cpp
-  // +1: the point is on the side the surface's normal points to. -1: on the other side.
-  // 0: not certain.
-  int side = 0;
+  std::size_t side = 0;  // of the others, those that know the side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_247

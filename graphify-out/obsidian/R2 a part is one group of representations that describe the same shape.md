@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | R1 | **Who reports a fault: the instance where it is found. What depends on it reports `step.unusable`.** Error: something in a returned solid is wrong or missing, or the file is damaged. Warning: shape-like content that is not converted, or something suspicious. Info: a skip that is by design | One fault gives one message at the place to look, and the severity says whether the solid can be trus …
 
-Open in VS Code: [docs/DECISIONS.md:142](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:142)
+Open in VS Code: [docs/DECISIONS.md:140](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:140)
 <!-- context:end -->
 
 ## Connections

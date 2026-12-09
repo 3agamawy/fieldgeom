@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[Crossing_1]] - code - src/mesh/surface.cpp
 - [[Triangle_1]] - code - src/mesh/surface.cpp
-- [[array_9]] - code
-- [[c_4]] - code - src/mesh/surface.cpp
-- [[cells_4]] - code - src/mesh/surface.cpp
+- [[array_11]] - code
+- [[c_3]] - code - src/mesh/surface.cpp
+- [[cells_3]] - code - src/mesh/surface.cpp
 - [[crossing_3]] - code - src/mesh/surface.cpp
 - [[n_5]] - code - src/mesh/surface.cpp
-- [[p_6]] - code - src/mesh/surface.cpp
-- [[patch_6]] - code - src/mesh/surface.cpp
+- [[p_5]] - code - src/mesh/surface.cpp
+- [[patch_8]] - code - src/mesh/surface.cpp
 - [[suspect_1]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -33,11 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Crossing_1]] - degree 10, connects to 4 communities
-- [[Triangle_1]] - degree 6, connects to 1 community
+- [[Crossing_1]] - degree 10, connects to 5 communities
+- [[Triangle_1]] - degree 6, connects to 2 communities

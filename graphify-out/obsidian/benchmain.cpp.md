@@ -122,9 +122,9 @@ Recent commits:
 - [[probe_model()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

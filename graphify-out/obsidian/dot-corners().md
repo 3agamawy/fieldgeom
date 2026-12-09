@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 25"
-location: "L176"
+community: "Community 145"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_145
 ---
 
 # .corners()
@@ -14,30 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:176)
+in [[faces.cpp]] · [src/mesh/faces.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:115)
 
 ```cpp
-  // Finds the same thing at all corners, in the order -x-y, +x-y, -x+y, +x+y.
-  bool corners(const Shape& plate, std::uint32_t kind, double z, double k0, double k1,
-               std::size_t* found) const {
-    for (int i = 0; i < 4; ++i) {
-      found[i] = find_one(plate, kind, (i & 1) != 0 ? plate.k[0] : -plate.k[0],
-                          (i & 2) != 0 ? plate.k[1] : -plate.k[1], z, 2, k0, k1);
-      if (found[i] == group_.size()) return false;
-    }
-    return true;
+  Triangle corners(std::uint32_t t) const {
+    return {place_of_[s_.triangles[3 * t]], place_of_[s_.triangles[3 * t + 1]],
+            place_of_[s_.triangles[3 * t + 2]]};
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-crossed()]] - `calls` [EXTRACTED]
-- [[dot-find_one()]] - `calls` [EXTRACTED]
-- [[dot-rounded()]] - `calls` [EXTRACTED]
-- [[dot-slot()]] - `calls` [EXTRACTED]
-- [[Plates]] - `method` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
-- [[size_t_28]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[dot-inwards()]] - `calls` [EXTRACTED]
+- [[dot-run()_8]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Cutter]] - `method` [EXTRACTED]
+- [[Triangle_2]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_145

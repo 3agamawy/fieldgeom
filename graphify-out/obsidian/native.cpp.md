@@ -321,7 +321,7 @@ Opening comment:
 
 ## Connections
 - [[Motions_4]] - `contains` [EXTRACTED]
-- [[Scene_26]] - `contains` [EXTRACTED]
+- [[Scene_28]] - `contains` [EXTRACTED]
 - [[Text]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -351,9 +351,9 @@ Opening comment:
 - [[lines()]] - `contains` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[string_view_34]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[string_view_37]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

@@ -26,12 +26,12 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:326](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `calls` [EXTRACTED]
+- [[dot-add()_7]] - `calls` [EXTRACTED]
 - [[dot-all()_1]] - `calls` [EXTRACTED]
 - [[dot-link()_1]] - `calls` [EXTRACTED]
 - [[dot-tip()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

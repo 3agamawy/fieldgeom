@@ -1,0 +1,40 @@
+---
+source_file: "docs/specs/P4.md"
+type: "document"
+community: "Community 307"
+location: "L29"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Community_307
+---
+
+# Pass marks
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[P4|docs/specs/P4.md]] › P4: the web viewer
+> **Pass marks**
+>
+> | # | Mark |
+> |---|---|
+> | 43 | A probe through the service gives the same numbers as the engine, bit for bit, at 10,000 points on the test models |
+> | 44 | A click on a surface lands on it: at 2,000 rays on models with a known formula the place found is within 1e-5 mm of the true one, and no ray goes through a wall |
+> | 45 | Loading shows progress and can be cancelled. A cancelled load leaves nothing behind |
+> | 46 | A request without the key, or sent by another web page, is refused |
+> | 47 | The map against an STL finds an error put there on purpose: a 0.1 mm step shows as 0.1 mm within 0.001 mm |
+> | 48 | What the reader did not convert is listed on the page, with the reason |
+> | 49 | Every function above works in a real browser on the test models, shown with pictures |
+> | 50 | On this computer, a part like those in `samples/demo` is on screen as an outline within 1 second and as a solid within 5 seconds |
+> | 51 | No copyleft or unknown licence in what the page is built from |
+> | 52 | `docs/RUNBOOK.md` says how to start it and what to try, and its steps were followed here |
+>
+
+Open in VS Code: [docs/specs/P4.md:29](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/P4.md:29)
+<!-- context:end -->
+
+## Connections
+- [[P4 the web viewer]] - `contains` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Community_307

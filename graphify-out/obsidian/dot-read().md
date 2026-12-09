@@ -28,7 +28,7 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:183](vscode://file
 <!-- context:end -->
 
 ## Connections
-- [[dot-index()]] - `calls` [EXTRACTED]
+- [[dot-index()_1]] - `calls` [EXTRACTED]
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[dot-skip()]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]

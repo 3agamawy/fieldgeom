@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L411"
+location: "L413"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:411)
+in [[surface.cpp]] · [src/mesh/surface.cpp:413](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:413)
 
 ```cpp
   // Every edge of the octree that no finer cell divides and whose ends are on different sides.
@@ -98,7 +98,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:411](vscode://file/C:/Users/3agamawy
           Root r;
           r.in = up ? pa : pb;
 ```
-*… 48 more lines: [src/mesh/surface.cpp:410-537](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:410)*
+*… 48 more lines: [src/mesh/surface.cpp:412-539](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:412)*
 <!-- context:end -->
 
 ## Connections
@@ -106,9 +106,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:411](vscode://file/C:/Users/3agamawy
 - [[dot-place()_1]] - `calls` [EXTRACTED]
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
-- [[norm()_3]] - `calls` [INFERRED]
 - [[size_6]] - `calls` [EXTRACTED]
-- [[unit()_6]] - `calls` [EXTRACTED]
+- [[unit()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

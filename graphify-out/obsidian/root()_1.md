@@ -25,8 +25,7 @@ FG_HD float root(float x) { return sqrtf(x); }
 - [[FG_HD_4]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
-- [[from_box()]] - `calls` [INFERRED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

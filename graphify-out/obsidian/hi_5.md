@@ -1,12 +1,12 @@
 ---
-source_file: "tests/oracle_test.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 215"
-location: "L58"
+community: "Community 193"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_193
 ---
 
 # hi
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[oracle_test.cpp]] · [tests/oracle_test.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/tests/oracle_test.cpp:58)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:90)
 
 ```cpp
-  const char* id;           // SolidCraft's name of the case
-  double volume;            // their volume_mm3
-  double lo[3], hi[3];      // their bbox
+  P<R> n0, v0;  // an arc's start: the plane through it and the axis, and the point
+  P<R> n1, v1;  // and its end
+  P<R> lo, hi;  // a box around it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_3]] - `defines` [EXTRACTED]
+- [[CurveT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_193

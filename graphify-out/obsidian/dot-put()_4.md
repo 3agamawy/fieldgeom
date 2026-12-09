@@ -32,13 +32,13 @@ tags:
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-designs()_1]] - `calls` [INFERRED]
 - [[dot-keep()_2]] - `calls` [INFERRED]
-- [[dot-load()_2]] - `calls` [INFERRED]
+- [[dot-load()_3]] - `calls` [INFERRED]
 - [[dot-none_again()]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[Array]] - `references` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_131

@@ -40,7 +40,7 @@ struct BrickOptions {
 - [[brick_tables()]] - `references` [EXTRACTED]
 - [[bricks.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `references` [EXTRACTED]
-- [[cells_2]] - `defines` [EXTRACTED]
+- [[cells_1]] - `defines` [EXTRACTED]
 - [[deepest]] - `defines` [EXTRACTED]
 - [[entries]] - `defines` [EXTRACTED]
 - [[far_error]] - `defines` [EXTRACTED]
@@ -49,7 +49,7 @@ struct BrickOptions {
 - [[motion_options()]] - `references` [EXTRACTED]
 - [[simulate()]] - `references` [EXTRACTED]
 - [[threads_2]] - `defines` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 - [[worth]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

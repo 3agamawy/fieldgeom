@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L31"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:31)
+in [[surface.cpp]] · [src/mesh/surface.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:32)
 
 ```cpp
   // How far off a certified value may be. The bound says it, and it counts.

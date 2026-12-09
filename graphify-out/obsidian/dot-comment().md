@@ -27,8 +27,8 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:341](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

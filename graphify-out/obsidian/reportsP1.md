@@ -96,6 +96,7 @@ whole program (best of 5) and 24.1 MB peak memory.
 - [[Not verified, and known limits no independent reader, implied knots, chord-tolerance drawing, boxes hold vertices and edges only]] - `references` [EXTRACTED]
 - [[P1 pass criteria results all twelve pass (184 of 184 tests on each compiler)]] - `references` [EXTRACTED]
 - [[P1 STEP reader (own, read-only)]] - `references` [INFERRED]
+- [[README]] - `references` [EXTRACTED]
 - [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
 - [[The public files (33 NIST, 4 STEPcode) 42 solids, all closed; 7,987 faces; 19,265 edges; every edge drawn]] - `references` [EXTRACTED]
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [EXTRACTED]

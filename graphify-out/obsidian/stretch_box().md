@@ -5,7 +5,7 @@ community: "Community 108"
 location: "L151"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_108
 ---
 
@@ -41,12 +41,9 @@ Box3 stretch_box(const Stretch& st) {
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
-- [[end_of()]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[start_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_108

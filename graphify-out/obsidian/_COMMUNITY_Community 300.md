@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A changed design without starting over]] - document - docs/reports/SIMULATE.md
-- [[Doubtful spots]] - document - docs/reports/SIMULATE.md
-- [[SIMULATE]] - document - docs/reports/SIMULATE.md
-- [[Small changes with a fixture, and simulations an AI can call]] - document - docs/reports/SIMULATE.md
-- [[Three ways in]] - document - docs/reports/SIMULATE.md
-- [[Versions and simulations a second]] - document - docs/reports/SIMULATE.md
-- [[What it does not do_2]] - document - docs/reports/SIMULATE.md
+- [[Link]] - code - src/brep/bricks_build.cpp
+- [[arc_1]] - code - src/brep/bricks_build.cpp
+- [[fat_1]] - code - src/brep/bricks_build.cpp
+- [[middle]] - code - src/brep/bricks_build.cpp
+- [[past_end]] - code - src/brep/bricks_build.cpp
+- [[past_start]] - code - src/brep/bricks_build.cpp
+- [[way_1]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,3 +28,14 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_300
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 157]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+
+## Top bridge nodes
+- [[Link]] - degree 12, connects to 6 communities

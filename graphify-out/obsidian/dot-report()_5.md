@@ -27,8 +27,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_8]] - `calls` [EXTRACTED]
+- [[dot-run()_9]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
-- [[string_view_27]] - `references` [EXTRACTED]
+- [[string_view_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

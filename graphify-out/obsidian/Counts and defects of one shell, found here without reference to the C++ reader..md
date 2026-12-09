@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 236"
+community: "Community 232"
 location: "L364"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_232
 ---
 
 # Counts and defects of one shell, found here without reference to the C++ reader.
@@ -27,4 +27,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[shell_stats()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_236
+#graphify/rationale #graphify/EXTRACTED #community/Community_232

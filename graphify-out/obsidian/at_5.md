@@ -23,6 +23,6 @@ in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3ag
 
 ## Connections
 - [[Ref]] - `defines` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

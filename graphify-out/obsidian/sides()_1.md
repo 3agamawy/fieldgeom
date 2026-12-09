@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 95"
+community: "Community 66"
 location: "L879"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_66
 ---
 
 # sides()
@@ -94,12 +94,11 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree) {
 ## Connections
 - [[Plan]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
+- [[View_15]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `calls` [EXTRACTED]
 - [[evaluate()_4]] - `calls` [INFERRED]
 - [[half_of()]] - `calls` [EXTRACTED]
 - [[scan()]] - `calls` [EXTRACTED]
-- [[size()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_66

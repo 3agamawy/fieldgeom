@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/io/stl.h"
 type: "code"
-community: "Community 121"
-location: "L41"
+community: "Community 104"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_104
 ---
 
 # triangles
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:41)
+in [[stl.h]] · [include/fieldgeom/io/stl.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/stl.h:18)
 
 ```cpp
-  std::vector<std::uint32_t> patch;      // an index into `patches`
-  std::vector<eval::PatchId> patches;    // the surfaces that are drawn, each once
-  std::vector<std::uint32_t> triangles;  // three corners each, counter-clockwise from outside
+  std::vector<Vec3> points;              // corners at the same place are one
+  std::vector<std::uint32_t> triangles;  // three corners each
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `defines` [EXTRACTED]
+- [[TriangleMesh]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_104

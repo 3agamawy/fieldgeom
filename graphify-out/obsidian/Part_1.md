@@ -28,11 +28,11 @@ tags:
 ## Connections
 - [[dot-settle()_1]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `contains` [EXTRACTED]
-- [[cut]] - `defines` [EXTRACTED]
+- [[cut_1]] - `defines` [EXTRACTED]
 - [[depth]] - `defines` [EXTRACTED]
 - [[u0_1]] - `defines` [EXTRACTED]
 - [[u1]] - `defines` [EXTRACTED]
-- [[v0_2]] - `defines` [EXTRACTED]
-- [[v1_2]] - `defines` [EXTRACTED]
+- [[v0_1]] - `defines` [EXTRACTED]
+- [[v1_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

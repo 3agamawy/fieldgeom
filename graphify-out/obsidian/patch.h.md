@@ -240,13 +240,13 @@ Opening comment:
 ## Connections
 - [[BoundaryRun]] - `contains` [EXTRACTED]
 - [[Control]] - `contains` [EXTRACTED]
-- [[Model_15]] - `imports` [EXTRACTED]
 - [[PatchCrossing]] - `contains` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
 - [[PatchFoot]] - `contains` [EXTRACTED]
 - [[PatchSurface]] - `contains` [EXTRACTED]
 - [[SurfacePoint]] - `contains` [EXTRACTED]
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
@@ -258,8 +258,8 @@ Opening comment:
 - [[patch_ray.cpp]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 6"
+community: "Community 322"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_322
 ---
 
 # budget_
@@ -24,4 +24,4 @@ in [[bezier.cpp]] · [src/brep/bezier.cpp:269](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Isolator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_322

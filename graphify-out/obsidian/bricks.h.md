@@ -135,9 +135,9 @@ Opening comment:
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[motion_options()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

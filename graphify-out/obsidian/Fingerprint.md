@@ -29,14 +29,12 @@ struct Fingerprint {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `references` [EXTRACTED]
 - [[brepfingerprint.h]] - `contains` [EXTRACTED]
 - [[code_5]] - `defines` [EXTRACTED]
 - [[complete_4]] - `defines` [EXTRACTED]
 - [[equation]] - `defines` [EXTRACTED]
-- [[equation_text()]] - `references` [EXTRACTED]
-- [[frame_7]] - `defines` [EXTRACTED]
+- [[frame_6]] - `defines` [EXTRACTED]
 - [[missing_1]] - `defines` [EXTRACTED]
-- [[string_63]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

@@ -25,13 +25,11 @@ IVec3 end_of(const Stretch& st) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-end_point()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[box_of()]] - `calls` [EXTRACTED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
-- [[stretch_box()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

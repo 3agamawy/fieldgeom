@@ -2,7 +2,7 @@
 source_file: "src/query/query.cpp"
 type: "code"
 community: "Community 119"
-location: "L29"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.cpp]] · [src/query/query.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/query.cpp:29)
+in [[query.cpp]] · [src/query/query.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/query.cpp:103)
 
 ```cpp
 std::vector<Vec3> slice_points(const SliceRequest& r) {
@@ -34,10 +34,10 @@ std::vector<Vec3> slice_points(const SliceRequest& r) {
 <!-- context:end -->
 
 ## Connections
-- [[SliceRequest]] - `references` [EXTRACTED]
+- [[SliceRequest_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 - [[slice()]] - `calls` [EXTRACTED]
-- [[vector_11]] - `references` [EXTRACTED]
+- [[vector_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_119

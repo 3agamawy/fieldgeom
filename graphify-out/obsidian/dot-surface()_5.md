@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 258"
+community: "Community 17"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_17
 ---
 
 # .surface()
@@ -26,4 +26,4 @@ tags:
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[hit_face()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_17

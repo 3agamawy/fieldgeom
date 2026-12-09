@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 22"
+community: "Community 322"
 location: "L91"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_22
+  - graphify/EXTRACTED
+  - community/Community_322
 ---
 
 # direction()
@@ -41,17 +41,7 @@ inline bool direction(const IVec3& v, IVec3& out) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[capsule_foot()]] - `calls` [INFERRED]
-- [[eval()]] - `calls` [INFERRED]
-- [[in_ruled()]] - `calls` [INFERRED]
-- [[in_sphere()]] - `calls` [INFERRED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
-- [[plane_foot()]] - `calls` [INFERRED]
-- [[radial()]] - `calls` [INFERRED]
-- [[sphere_foot()]] - `calls` [INFERRED]
-- [[torus_along_ring()]] - `calls` [INFERRED]
-- [[torus_foot()]] - `calls` [INFERRED]
-- [[torus_to_ring()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_322

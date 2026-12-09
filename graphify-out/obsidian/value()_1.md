@@ -38,6 +38,12 @@ double value(const Carrier& c, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-faces()]] - `calls` [INFERRED]
+- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
+- [[dot-in_piece()]] - `calls` [INFERRED]
+- [[dot-keep()_1]] - `calls` [INFERRED]
+- [[dot-on_face()]] - `calls` [INFERRED]
+- [[dot-stretch()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[common_point()]] - `calls` [EXTRACTED]
@@ -47,7 +53,7 @@ double value(const Carrier& c, const Vec3& p) {
 - [[meet()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

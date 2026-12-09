@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 22"
+community: "Community 25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_25
 ---
 
 # Shape
@@ -17,14 +17,21 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[bounds()]] - `references` [EXTRACTED]
-- [[check()_3]] - `references` [EXTRACTED]
-- [[eval()]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `references` [EXTRACTED]
-- [[face_name()]] - `references` [EXTRACTED]
-- [[foot()_3]] - `references` [EXTRACTED]
-- [[name()_1]] - `references` [EXTRACTED]
-- [[param_count()]] - `references` [EXTRACTED]
-- [[range()]] - `references` [EXTRACTED]
+- [[dot-along()_2]] - `references` [EXTRACTED]
+- [[dot-at()_3]] - `references` [EXTRACTED]
+- [[dot-corners()_2]] - `references` [EXTRACTED]
+- [[dot-find_one()]] - `references` [EXTRACTED]
+- [[dot-leaf()_2]] - `references` [EXTRACTED]
+- [[dot-open_cone()]] - `references` [EXTRACTED]
+- [[dot-open_faces()]] - `references` [EXTRACTED]
+- [[dot-rounded()]] - `references` [EXTRACTED]
+- [[dot-same()]] - `references` [EXTRACTED]
+- [[dot-same_turn()]] - `references` [EXTRACTED]
+- [[dot-size_of()]] - `references` [EXTRACTED]
+- [[dot-turned()]] - `references` [EXTRACTED]
+- [[Group_1]] - `references` [EXTRACTED]
+- [[Plate]] - `references` [EXTRACTED]
+- [[shape_of()]] - `references` [EXTRACTED]
+- [[step_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_25

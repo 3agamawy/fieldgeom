@@ -1,11 +1,11 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 310
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,9 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BrickTimes]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[kernel_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[total]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[BuildInfo]] - code - bench/harness.h
+- [[build_type]] - code - bench/harness.h
+- [[compiler]] - code - bench/harness.h
+- [[library_version]] - code - bench/harness.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +27,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[BrickTimes]] - degree 4, connects to 2 communities
+- [[BuildInfo]] - degree 6, connects to 3 communities

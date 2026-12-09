@@ -1,12 +1,12 @@
 ---
-source_file: "tests/boundary_test.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 247"
-location: "L54"
+community: "Community 122"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_247
+  - community/Community_122
 ---
 
 # exact
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[boundary_test.cpp]] · [tests/boundary_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:54)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:159)
 
 ```cpp
-  std::size_t exact = 0;
+  std::vector<PFace> faces;             // in the order of the solid's shells
+  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
+  std::vector<std::uint32_t> exact;     // the faces that are evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Quick]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_247
+#graphify/code #graphify/EXTRACTED #community/Community_122

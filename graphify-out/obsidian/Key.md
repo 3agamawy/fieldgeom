@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 173"
+community: "Community 145"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_145
 ---
 
 # Key
@@ -22,6 +22,8 @@ using Key = std::array<std::int64_t, 3>;
 <!-- context:end -->
 
 ## Connections
+- [[dot-key()_2]] - `references` [EXTRACTED]
+- [[Cutter]] - `references` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_145

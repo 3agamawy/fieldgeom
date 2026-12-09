@@ -18,7 +18,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[name()]] - `references` [EXTRACTED]
-- [[write_json()]] - `references` [EXTRACTED]
+- [[sample_json()]] - `references` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

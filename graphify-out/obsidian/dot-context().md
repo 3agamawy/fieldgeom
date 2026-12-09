@@ -50,7 +50,7 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1019](vscode://file/C
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_13]] - `calls` [EXTRACTED]
+- [[dot-add()_16]] - `calls` [EXTRACTED]
 - [[Writer_1]] - `method` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]
 

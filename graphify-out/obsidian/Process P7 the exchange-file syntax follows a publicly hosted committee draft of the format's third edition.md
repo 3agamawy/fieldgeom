@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 36"
 location: "L119"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_36
 ---
 
 # Process P7: the exchange-file syntax follows a publicly hosted committee draft of the format's third edition
@@ -16,12 +16,12 @@ tags:
 
 **Why:** Line breaks are not significant anywhere, and print-control directives may sit inside strings
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
-> | # | Decision | Why | Cost to change |
-> |---|---|---|---|
-> | N11 | **The tolerance of a file is measured at import and `2 x tau` is part of every error bound** | A STEP file defines its solid only up to the exporter's tolerance. Reporting less would be a false claim | Cheap |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
+> | # | Decision | Why |
+> |---|---|---|
+> | P6 | **The STEP reader's knowledge of entity names and attribute orders comes from the public EXPRESS long-form schema files of AP203, AP203 edition 2, AP214 edition 3 and AP242, as distributed in the STEPcode repository** (downloaded 2026-12-03 into `docs/refs/express/`, not committed). `tools/express_attrs.py` extracts the orders and checks `src/step/entity_table.inc` against all four: 135 ent …
 
-Open in VS Code: [docs/DECISIONS.md:119](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:119)
+Open in VS Code: [docs/DECISIONS.md:131](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:131)
 <!-- context:end -->
 
 ## Connections
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:119](vscode://file/C:/Users/3agamawy/fieldge
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 163"
+community: "Community 147"
 location: "L540"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_163
+  - community/Community_147
 ---
 
 # longest()
@@ -31,7 +31,7 @@ FG_HOT V longest(V to, V from, bool box) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ FG_HOT V longest(V to, V from, bool box) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_163
+#graphify/code #graphify/EXTRACTED #community/Community_147

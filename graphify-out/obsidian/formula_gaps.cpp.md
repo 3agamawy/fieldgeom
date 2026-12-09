@@ -169,7 +169,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -182,11 +182,11 @@ Opening comment:
 - [[iterator]] - `imports` [EXTRACTED]
 - [[look()]] - `contains` [EXTRACTED]
 - [[main()_1]] - `contains` [EXTRACTED]
-- [[map_9]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

@@ -5,7 +5,7 @@ community: "Community 20"
 location: "L580"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_20
 ---
 
@@ -63,8 +63,5 @@ in [[table.cpp]] · [src/boundary/table.cpp:580](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[score()]] - `calls` [INFERRED]
-- [[score()_1]] - `calls` [INFERRED]
-- [[settle()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_20

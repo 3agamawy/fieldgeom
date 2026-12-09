@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L540"
+location: "L542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:540](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:540)
+in [[surface.cpp]] · [src/mesh/surface.cpp:542](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:542)
 
 ```cpp
   // One corner of the drawn surface for every cell that a crossing touches.
@@ -98,7 +98,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:540](vscode://file/C:/Users/3agamawy
     // On a crease or at a corner: where the sheets meet. A curved sheet is replaced by the plane
     // that touches it close to that point, twice.
 ```
-*… 38 more lines: [src/mesh/surface.cpp:539-656](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:539)*
+*… 38 more lines: [src/mesh/surface.cpp:541-658](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:541)*
 <!-- context:end -->
 
 ## Connections
@@ -106,10 +106,8 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:540](vscode://file/C:/Users/3agamawy
 - [[dot-size_of()_1]] - `calls` [EXTRACTED]
 - [[dot-step()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[meet()_1]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [INFERRED]
 - [[size_6]] - `calls` [EXTRACTED]
-- [[unit()_6]] - `calls` [EXTRACTED]
+- [[unit()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

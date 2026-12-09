@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 245
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ReaderFuzz]] - code
-- [[TEST()_12]] - code - tests/reader_fuzz_test.cpp
-- [[TenThousandCorruptedCopiesNeitherCrashNorHang]] - code
-- [[below()]] - code - tests/reader_fuzz_test.cpp
-- [[corrupt()]] - code - tests/reader_fuzz_test.cpp
-- [[mt19937_64_4]] - code
-- [[read_file()_3]] - code - tests/reader_fuzz_test.cpp
-- [[size_t_26]] - code
-- [[string_47]] - code
+- [[dot-Service()]] - code - apps/service/service.h
+- [[dot-SetUp()]] - code - tests/service_test.cpp
+- [[dot-key()_1]] - code - apps/service/service.h
+- [[dot-operator=()_6]] - code - apps/service/service.h
+- [[dot-port()]] - code - apps/service/service.h
+- [[dot-start()]] - code - apps/service/service.h
+- [[dot-url()]] - code - apps/service/service.h
+- [[dot-wait()_1]] - code - apps/service/service.h
+- [[Impl_2]] - code
+- [[Service]] - code - apps/service/service.h
+- [[thread_3]] - code - apps/service/service.cpp
+- [[unique_ptr_11]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 239]]
 
 ## Top bridge nodes
-- [[TEST()_12]] - degree 6, connects to 2 communities
-- [[corrupt()]] - degree 5, connects to 1 community
-- [[below()]] - degree 4, connects to 1 community
-- [[read_file()_3]] - degree 3, connects to 1 community
+- [[Service]] - degree 13, connects to 4 communities
+- [[dot-key()_1]] - degree 5, connects to 3 communities
+- [[dot-url()]] - degree 3, connects to 2 communities
+- [[dot-start()]] - degree 4, connects to 1 community
+- [[dot-SetUp()]] - degree 4, connects to 1 community

@@ -51,12 +51,10 @@ void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<
 - [[Crossing_4]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[isolate()]] - `calls` [EXTRACTED]
 - [[point_at()_3]] - `calls` [EXTRACTED]
-- [[vector_89]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

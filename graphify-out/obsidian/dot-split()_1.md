@@ -84,13 +84,13 @@ in [[table.cpp]] · [src/boundary/table.cpp:743](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-crossings()]] - `calls` [INFERRED]
 - [[dot-faces()]] - `calls` [EXTRACTED]
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
+- [[crossings()]] - `calls` [INFERRED]
 - [[frame_about()]] - `calls` [INFERRED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

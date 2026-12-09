@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 242"
+community: "Community 293"
 location: "L8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_293
 ---
 
 # Development machine: Windows 10, i7-8700K (6 cores), 16 GB RAM, GTX 1080 with 8 GB
@@ -36,7 +36,7 @@ tags:
 > | clang-format | 16.0.5 (bundled with Build Tools, not on PATH) | `clang-format --version` inside the MSVC environment |
 > | Python | 3.12.0 (python.org, default of the `py` launcher, development headers present), 3.10 (python.org), 3.11.4 (Miniconda base, first on PATH) | `py -0p`, `python --version` |
 > | conda | 23.5.2 | `conda --version` |
-> | Node.js and npm | **Not installed.** `node`, `npm`, `npx`, `yarn`, `pnpm`, `bun` and `deno` are not on PATH, and none of the usual install folders exist (Program Files, nvm, Volta, Scoop, Chocolatey, the conda environments) | `Get-Command`, `Test-Path` |
+> | Node.js and npm | v26.14.0, unpacked to `D:\node-v26.14.0` (112 MB) on 2026-12-08, checksum verified. Not installed into Windows and not on PATH | `D:\node-v26.14.0\node.exe --version` |
 > | git | 2.42.0.windows.2 | `git --version` |
 > | PowerShell | 7.6.10 | `$PSVersionTable` |
 > | Free disk space | C: 20.5 GB, D: 930 GB, E: 1268 GB | `Get-PSDrive` |
@@ -50,4 +50,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:8](vscode://file/C:/Users/3agamawy/fieldge
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_242
+#graphify/concept #graphify/EXTRACTED #community/Community_293

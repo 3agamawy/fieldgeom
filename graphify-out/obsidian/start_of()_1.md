@@ -27,9 +27,7 @@ IVec3 start_of(const PieceCurve& c) {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[cross_edge()]] - `calls` [INFERRED]
 - [[divide()]] - `calls` [EXTRACTED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]
 

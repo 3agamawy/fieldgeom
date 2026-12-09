@@ -70,6 +70,6 @@ void meet_flat(const Outline& a, const Outline& b, std::vector<Flat>& out) {
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[meet()]] - `calls` [EXTRACTED]
 - [[meet_flat()]] - `calls` [EXTRACTED]
-- [[vector_74]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

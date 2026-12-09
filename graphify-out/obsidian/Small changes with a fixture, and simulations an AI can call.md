@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/SIMULATE.md"
 type: "document"
-community: "Community 300"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_133
 ---
 
 # Small changes with a fixture, and simulations an AI can call
@@ -87,6 +87,6 @@ Open in VS Code: [docs/reports/SIMULATE.md:1](vscode://file/C:/Users/3agamawy/fi
 - [[SIMULATE]] - `contains` [EXTRACTED]
 - [[Three ways in]] - `contains` [EXTRACTED]
 - [[Versions and simulations a second]] - `contains` [EXTRACTED]
-- [[What it does not do_2]] - `contains` [EXTRACTED]
+- [[What it does not do_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_300
+#graphify/document #graphify/EXTRACTED #community/Community_133

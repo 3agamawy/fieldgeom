@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 3
 ---
 
 # Community 323
 
-**Members:** 5 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[DesignFacesDesignFaces()]] - code - src/api/scene.cpp
-- [[DesignFacesget()]] - code - src/api/scene.cpp
-- [[Memory_4]] - code
-- [[build_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_21]] - code
+- [[Refused_2]] - code - apps/service/service.cpp
+- [[runtime_error]] - code
+- [[status_9]] - code - apps/service/service.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[build_scene()]] - degree 6, connects to 5 communities
-- [[DesignFacesget()]] - degree 4, connects to 3 communities
-- [[shared_ptr_21]] - degree 5, connects to 2 communities
-- [[DesignFacesDesignFaces()]] - degree 4, connects to 2 communities
+- [[Refused_2]] - degree 4, connects to 2 communities

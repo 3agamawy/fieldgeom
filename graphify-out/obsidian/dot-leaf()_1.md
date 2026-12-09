@@ -58,7 +58,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:303](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 - [[along()]] - `calls` [EXTRACTED]
@@ -67,6 +67,6 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:303](vscode://file/C:/
 - [[number()_2]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_24]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

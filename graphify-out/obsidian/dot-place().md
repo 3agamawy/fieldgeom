@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.h"
 type: "code"
-community: "Community 150"
+community: "Community 146"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_146
 ---
 
 # .place()
@@ -57,7 +57,9 @@ bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
 <!-- context:end -->
 
 ## Connections
+- [[dot-exact()_1]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
+- [[DesignFaces]] - `references` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Scene_10]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
@@ -65,8 +67,8 @@ bool Simulator::place(const Scene& scene, const Frame3& at, std::uint32_t what,
 - [[compose()]] - `calls` [INFERRED]
 - [[frame_of()]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_146

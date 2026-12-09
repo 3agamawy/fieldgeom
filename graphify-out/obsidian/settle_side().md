@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 301"
 location: "L621"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_301
 ---
 
 # settle_side()
@@ -47,4 +47,4 @@ FG_HD Answer settle_side(const View& view, double px, double py, double pz, cons
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_301

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 282
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Plan]] - code - include/fieldgeom/brep/brick_tree.h
-- [[deepest_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[entries_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[eps]] - code - include/fieldgeom/brep/brick_tree.h
-- [[far_error_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[half_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[mid_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[most_cells]] - code - include/fieldgeom/brep/brick_tree.h
-- [[most_error_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[same_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[slack_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[tolerance_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[worth_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[FaceSet_13]] - code
+- [[Model_18]] - code
+- [[Table]] - code - include/fieldgeom/boundary/table.h
+- [[model_19]] - code - include/fieldgeom/boundary/table.h
+- [[program_5]] - code - include/fieldgeom/boundary/table.h
+- [[seconds]] - code - include/fieldgeom/boundary/table.h
+- [[shared_ptr_22]] - code
+- [[solid_9]] - code - include/fieldgeom/boundary/table.h
+- [[string_57]] - code
+- [[why_5]] - code - include/fieldgeom/boundary/table.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +33,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 292]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[Plan]] - degree 23, connects to 5 communities
+- [[Table]] - degree 18, connects to 7 communities

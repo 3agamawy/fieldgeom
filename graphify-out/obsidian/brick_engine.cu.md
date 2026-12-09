@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 131"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_131
 ---
 
 # brick_engine.cu
@@ -915,16 +915,16 @@ Opening comment:
 - [[BrickEnginecreate()_1]] - `contains` [EXTRACTED]
 - [[BrickEngineempty()_1]] - `contains` [EXTRACTED]
 - [[BrickEnginejoin()_1]] - `contains` [EXTRACTED]
-- [[Clock_7]] - `contains` [EXTRACTED]
+- [[Clock]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
-- [[Formula_14]] - `contains` [EXTRACTED]
+- [[Formula_2]] - `contains` [EXTRACTED]
 - [[Looks]] - `contains` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[Saved]] - `contains` [EXTRACTED]
 - [[Solids]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_3]] - `contains` [EXTRACTED]
+- [[ask()_4]] - `contains` [EXTRACTED]
 - [[ask_design()]] - `contains` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
@@ -932,22 +932,22 @@ Opening comment:
 - [[card_there()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
-- [[devices()_1]] - `contains` [EXTRACTED]
+- [[devices()]] - `contains` [EXTRACTED]
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
 - [[look_at_designs()]] - `contains` [EXTRACTED]
-- [[map_9]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
 - [[map_designs()]] - `contains` [EXTRACTED]
 - [[only()_1]] - `contains` [EXTRACTED]
 - [[ordered()]] - `contains` [EXTRACTED]
 - [[pinned()_1]] - `contains` [EXTRACTED]
-- [[post()]] - `contains` [EXTRACTED]
+- [[post()_2]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
 - [[step()]] - `contains` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[unordered()]] - `contains` [EXTRACTED]
-- [[unpin()_1]] - `contains` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[unpin()]] - `contains` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_131

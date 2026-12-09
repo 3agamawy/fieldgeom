@@ -135,7 +135,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[CardEvaluator]] - `contains` [EXTRACTED]
 - [[DesignBricks]] - `contains` [EXTRACTED]
 - [[FormulaCard]] - `contains` [EXTRACTED]
@@ -150,10 +150,10 @@ Opening comment:
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
-- [[mutex_12]] - `imports` [EXTRACTED]
+- [[mutex_16]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

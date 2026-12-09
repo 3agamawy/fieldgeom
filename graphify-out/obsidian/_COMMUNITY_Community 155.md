@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_11]] - code - src/brep/patch_trim.cpp
+- [[dot-add()_12]] - code - src/brep/patch_trim.cpp
 - [[dot-at_side()]] - code - src/brep/patch_trim.cpp
 - [[dot-follow()_1]] - code - src/brep/patch_trim.cpp
 - [[dot-join()_3]] - code - src/brep/patch_trim.cpp
-- [[dot-run()_13]] - code - src/brep/patch_trim.cpp
+- [[dot-run()_14]] - code - src/brep/patch_trim.cpp
 - [[dot-scaled()]] - code - src/brep/patch_trim.cpp
 - [[dot-settle()_2]] - code - src/brep/patch_trim.cpp
 - [[dot-simplify()]] - code - src/brep/patch_trim.cpp
@@ -35,18 +35,18 @@ Where its members come from:
 - [[e_1]] - code - src/brep/patch_trim.cpp
 - [[f_1]] - code - src/brep/patch_trim.cpp
 - [[function_1]] - code
-- [[g]] - code - src/brep/patch_trim.cpp
+- [[g_1]] - code - src/brep/patch_trim.cpp
 - [[hi_]] - code - src/brep/patch_trim.cpp
 - [[lo_]] - code - src/brep/patch_trim.cpp
 - [[near_]] - code - src/brep/patch_trim.cpp
-- [[off_1]] - code - src/brep/patch_trim.cpp
+- [[off]] - code - src/brep/patch_trim.cpp
 - [[pieces_]] - code - src/brep/patch_trim.cpp
 - [[point_]] - code - src/brep/patch_trim.cpp
 - [[samples_]] - code - src/brep/patch_trim.cpp
 - [[sense_]] - code - src/brep/patch_trim.cpp
-- [[steps]] - code - include/fieldgeom/brep/patch.h
-- [[t]] - code - src/brep/patch_trim.cpp
-- [[vector_25]] - code
+- [[steps_1]] - code - include/fieldgeom/brep/patch.h
+- [[t_1]] - code - src/brep/patch_trim.cpp
+- [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,7 +57,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 258]]
 

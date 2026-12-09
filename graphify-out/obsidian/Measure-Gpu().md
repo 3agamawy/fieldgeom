@@ -74,7 +74,7 @@ function Measure-Gpu {
 - [[Average()]] - `calls` [EXTRACTED]
 - [[Measure-Race()]] - `calls` [EXTRACTED]
 - [[Rate()]] - `calls` [EXTRACTED]
-- [[Say()]] - `calls` [EXTRACTED]
+- [[Say()_1]] - `calls` [EXTRACTED]
 - [[Start-Watch()]] - `calls` [EXTRACTED]
 - [[Stop-Watch()]] - `calls` [EXTRACTED]
 - [[run.ps1]] - `contains` [EXTRACTED]

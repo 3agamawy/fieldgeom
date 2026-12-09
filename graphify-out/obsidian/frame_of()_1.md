@@ -30,7 +30,7 @@ Frame3 frame_of(const Graph& g, const Node& n) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Node_5]] - `references` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

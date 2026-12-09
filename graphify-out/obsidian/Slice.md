@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "Community 212"
-location: "L38"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::cli::Slice` · in [[view.h]] · [apps/fg/view.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:38)
+`fg::cli::Slice` · in [[view.h]] · [apps/fg/view.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:41)
 
 ```cpp
 // One planar cut through the field of the model.
@@ -28,14 +28,14 @@ struct Slice {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_8]] - `references` [EXTRACTED]
-- [[SliceRequest]] - `references` [EXTRACTED]
+- [[Sample_15]] - `references` [EXTRACTED]
+- [[SliceRequest_3]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[at_15]] - `defines` [EXTRACTED]
+- [[at_16]] - `defines` [EXTRACTED]
 - [[axis_3]] - `defines` [EXTRACTED]
 - [[request]] - `defines` [EXTRACTED]
-- [[samples_3]] - `defines` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[samples_2]] - `defines` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

@@ -1,0 +1,37 @@
+---
+source_file: "apps/web/src/data.ts"
+type: "code"
+community: "Community 98"
+location: "L3"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_98
+---
+
+# Vec
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[data.ts]] · [apps/web/src/data.ts:3](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:3)
+
+```text
+export type Vec = [number, number, number];
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-direction()_2]] - `references` [EXTRACTED]
+- [[dot-look()_3]] - `references` [EXTRACTED]
+- [[dot-setBox()]] - `references` [EXTRACTED]
+- [[dot-setMark()]] - `references` [EXTRACTED]
+- [[Cut]] - `references` [EXTRACTED]
+- [[Spot]] - `references` [EXTRACTED]
+- [[Viewport]] - `references` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[look.ts]] - `imports` [EXTRACTED]
+- [[viewport.ts]] - `imports` [EXTRACTED]
+- [[workspace.tsx]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_98

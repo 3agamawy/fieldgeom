@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/RACE.md"
 type: "document"
-community: "Community 280"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_133
 ---
 
 # RACE.md
@@ -83,6 +83,7 @@ To compare another GPU with the GTX 1080: `speedtest/README.md`.
 <!-- context:end -->
 
 ## Connections
+- [[README]] - `references` [EXTRACTED]
 - [[fieldgeom against Open CASCADE and CadQuery]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_133

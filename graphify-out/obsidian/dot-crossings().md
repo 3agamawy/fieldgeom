@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 20"
+community: "Community 56"
 location: "L130"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_20
+  - graphify/EXTRACTED
+  - community/Community_56
 ---
 
 # .crossings()
@@ -26,8 +26,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-split()_1]] - `calls` [INFERRED]
-- [[dot-stretches()]] - `calls` [INFERRED]
 - [[PatchFace]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_56

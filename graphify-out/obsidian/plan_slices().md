@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 212"
-location: "L69"
+community: "Community 289"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_289
 ---
 
 # plan_slices()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:69](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:69)
+in [[view_slices.cpp]] · [apps/fg/view_slices.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp:67)
 
 ```cpp
 Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) {
@@ -70,10 +70,10 @@ Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) 
 
 ## Connections
 - [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - `rationale_for` [INFERRED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_21]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
 - [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - `shares_data_with` [INFERRED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_289

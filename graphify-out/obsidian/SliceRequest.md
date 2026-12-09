@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 119"
-location: "L41"
+community: "Community 180"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_180
 ---
 
 # SliceRequest
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::query::SliceRequest` · in [[query.h]] · [include/fieldgeom/query/query.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:41)
+`fg::query::SliceRequest` · in [[query.h]] · [include/fieldgeom/query/query.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:60)
 
 ```cpp
 // A planar cut through the field: nx by ny points on a rectangle of width by height millimetres,
@@ -31,15 +31,12 @@ struct SliceRequest {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Slice]] - `references` [EXTRACTED]
 - [[height]] - `defines` [EXTRACTED]
 - [[nx]] - `defines` [EXTRACTED]
 - [[ny]] - `defines` [EXTRACTED]
-- [[plane_1]] - `defines` [EXTRACTED]
+- [[plane_2]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
-- [[slice()]] - `references` [EXTRACTED]
-- [[slice_points()]] - `references` [EXTRACTED]
-- [[uint32_t_7]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 - [[width]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_180

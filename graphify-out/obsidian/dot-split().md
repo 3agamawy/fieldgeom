@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 9"
-location: "L285"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:285)
+in [[surface.cpp]] · [src/mesh/surface.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:287)
 
 ```cpp
   void split(std::uint32_t c, std::vector<std::uint32_t>& fresh) {
@@ -46,7 +46,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:285](vscode://file/C:/Users/3agamawy
 - [[dot-run()_5]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[size_6]] - `calls` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

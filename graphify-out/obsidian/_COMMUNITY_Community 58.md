@@ -27,27 +27,27 @@ Where its members come from:
 - [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
 - [[ReadsEveryKindOfValue]] - code
 - [[Result_6]] - document - docs/reports/DESIGNS.md
-- [[Sample_16]] - code
+- [[Sample_21]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
 - [[Scalar]] - code - include/fieldgeom/graph/graph.h
-- [[Shape_23]] - code
-- [[TEST()_24]] - code - tests/shape_test.cpp
+- [[Shape_24]] - code
+- [[TEST()_23]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
 - [[What it does not do_3]] - document - docs/reports/DESIGNS.md
 - [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - code
-- [[bits()]] - code - tests/shape_test.cpp
+- [[bits()_1]] - code - tests/shape_test.cpp
 - [[block_with_hole()_2]] - code - tests/shape_test.cpp
 - [[edited()_1]] - code - tests/shape_test.cpp
 - [[one_of_everything()]] - code - tests/shape_test.cpp
 - [[points()]] - code - tests/shape_test.cpp
 - [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_80]] - code
-- [[uint64_t_28]] - code
-- [[vector_85]] - code
+- [[string_85]] - code
+- [[uint64_t_30]] - code
+- [[vector_95]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,25 +57,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 33]]
+- 8 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 101]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 271]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
 - [[Scalar]] - degree 13, connects to 9 communities
-- [[TEST()_24]] - degree 22, connects to 2 communities
+- [[TEST()_23]] - degree 22, connects to 2 communities
 - [[block_with_hole()_2]] - degree 6, connects to 2 communities
 - [[one_of_everything()]] - degree 6, connects to 2 communities
 - [[points()]] - degree 5, connects to 2 communities

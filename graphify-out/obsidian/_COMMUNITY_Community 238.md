@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 11
 ---
 
 # Community 238
 
-**Members:** 17 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A shape file has no edges to draw the slices then give the size of the view]] - concept - apps/fg/view_page.html
-- [[H10 fg view shows a shape file as slices only]] - rationale - docs/DECISIONS.md
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
+- [[CMakeLists.txt]] - document - CMakeLists.txt
 - [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
-- [[U7 a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2]] - rationale - docs/DECISIONS.md
-- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - concept - docs/reports/P1.md
-- [[features_2]] - code - include/fieldgeom/api/scene.h
-- [[html_text()]] - code - apps/fg/cli.cpp
-- [[index_page()]] - code - apps/fg/cli.cpp
-- [[inspect()]] - code - apps/fg/cli.cpp
-- [[run()_2]] - code - apps/fg/cli.cpp
-- [[string_43]] - code
-- [[string_view_15]] - code
-- [[vector_48]] - code
+- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
+- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
+- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
+- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
+- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
 - [[version()]] - code - src/version.cpp
 - [[version.cpp]] - code - src/version.cpp
 - [[version_string()]] - code - src/version.cpp
-- [[view()]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,29 +34,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 133]]
-- 5 edges to [[_COMMUNITY_Community 186]]
-- 3 edges to [[_COMMUNITY_Community 251]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 308]]
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 180]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 4 edges to [[_COMMUNITY_Community 327]]
+- 3 edges to [[_COMMUNITY_Community 262]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 251]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[view()]] - degree 17, connects to 8 communities
-- [[inspect()]] - degree 11, connects to 4 communities
-- [[index_page()]] - degree 7, connects to 3 communities
-- [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - degree 5, connects to 3 communities
-- [[run()_2]] - degree 8, connects to 2 communities
+- [[CMakeLists.txt]] - degree 7, connects to 3 communities
+- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
+- [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 2 communities
+- [[version.cpp]] - degree 5, connects to 2 communities
+- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities

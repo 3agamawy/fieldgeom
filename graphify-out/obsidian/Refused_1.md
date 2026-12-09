@@ -34,8 +34,8 @@ struct Refused {
 - [[certified_1]] - `defines` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[said]] - `defines` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
+- [[string_69]] - `references` [EXTRACTED]
+- [[uint32_t_58]] - `references` [EXTRACTED]
 - [[unbounded_1]] - `defines` [EXTRACTED]
 - [[wrong_2]] - `defines` [EXTRACTED]
 

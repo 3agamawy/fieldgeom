@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 171"
+community: "Community 235"
 location: "L133"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_235
 ---
 
 # A ball-nosed tool, `length` from the tip to the holder. The nose is exact, the…
@@ -24,4 +24,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[ball_nose()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_171
+#graphify/rationale #graphify/EXTRACTED #community/Community_235

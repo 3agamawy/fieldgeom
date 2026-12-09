@@ -55,14 +55,14 @@ inline double plain_field(const Graph& g, NodeId id, Vec3 p, double scale = 1.0)
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[TEST()_30]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_12]] - `calls` [INFERRED]
+- [[TEST()_29]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[ask_refused()]] - `calls` [INFERRED]
 - [[changes_sign_near()]] - `calls` [EXTRACTED]
-- [[frame_of()_2]] - `calls` [EXTRACTED]
+- [[frame_of()_3]] - `calls` [EXTRACTED]
 - [[is_primitive()_2]] - `calls` [EXTRACTED]
 - [[kernel_sizes()]] - `calls` [EXTRACTED]
 - [[on_twin_surface()]] - `calls` [INFERRED]
@@ -70,6 +70,5 @@ inline double plain_field(const Graph& g, NodeId id, Vec3 p, double scale = 1.0)
 - [[plain_value()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 236"
+community: "Diagnostics Test Helpers"
 location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Diagnostics_Test_Helpers
 ---
 
 # .range_of()
@@ -31,4 +31,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:313](vscode://file/C:
 - [[Where edge number ei runs on its curve.]] - `rationale_for` [EXTRACTED]
 - [[edge_range()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

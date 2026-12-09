@@ -24,7 +24,7 @@ enum Span { kNone = 0, kSome = 1, kWhole = 2 };
 
 ## Connections
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[kNone]] - `case_of` [EXTRACTED]
+- [[kNone_1]] - `case_of` [EXTRACTED]
 - [[kSome]] - `case_of` [EXTRACTED]
 - [[kWhole]] - `case_of` [EXTRACTED]
 

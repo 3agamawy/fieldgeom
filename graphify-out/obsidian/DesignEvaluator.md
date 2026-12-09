@@ -70,7 +70,7 @@ class DesignEvaluator final : public eval::Evaluator {
 
 ## Connections
 - [[dot-DesignEvaluator()]] - `method` [EXTRACTED]
-- [[dot-eval()_5]] - `method` [EXTRACTED]
+- [[dot-eval()_6]] - `method` [EXTRACTED]
 - [[dot-known()_2]] - `method` [EXTRACTED]
 - [[dot-range()_4]] - `method` [EXTRACTED]
 - [[DesignFaces]] - `references` [EXTRACTED]
@@ -78,9 +78,9 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[boxes_]] - `defines` [EXTRACTED]
 - [[design_]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[faces__3]] - `defines` [EXTRACTED]
+- [[faces__2]] - `defines` [EXTRACTED]
 - [[formula__1]] - `defines` [EXTRACTED]
-- [[mutex_3]] - `references` [EXTRACTED]
+- [[mutex_4]] - `references` [EXTRACTED]
 - [[mutex__4]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads__4]] - `defines` [EXTRACTED]

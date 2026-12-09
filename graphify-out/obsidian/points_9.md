@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 258"
-location: "L49"
+community: "Community 184"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_184
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:49)
+in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:177)
 
 ```cpp
-  std::vector<Control> points;  // patch by patch, each one row after row: [a * (dv + 1) + b]
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[Cloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_184

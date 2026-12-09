@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 12"
-location: "L31"
+community: "Community 106"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_106
 ---
 
 # big
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:31)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:112)
 
 ```cpp
-  IVec3 u;           // Ruling: from the axis towards the path. The arcs: from the centre to the end
-  IVec3 s;           // Tube: from the torus's axis towards the path
-  double big = 0.0;  // Tube, Rim: the radius of the tube's centre circle
+  P<R> lo, hi;  // a box around it
+  R r, big;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Path]] - `defines` [EXTRACTED]
+- [[FaceT]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_106

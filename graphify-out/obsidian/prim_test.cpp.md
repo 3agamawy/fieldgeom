@@ -439,7 +439,7 @@ Opening comment:
 
 ## Connections
 - [[Hand]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_9]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -449,7 +449,7 @@ Opening comment:
 - [[prim_support.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

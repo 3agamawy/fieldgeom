@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 114"
+community: "Community 28"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_28
 ---
 
 # .Finder()
@@ -28,8 +28,8 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:40](vscode://file/C:/
 
 ## Connections
 - [[Finder]] - `method` [EXTRACTED]
-- [[Formula_2]] - `references` [EXTRACTED]
+- [[Formula_11]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[make_edges()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_28

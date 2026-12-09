@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 36"
 location: "L116"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_36
 ---
 
 # Process P4: sample CAD files from outside our generator stay in samples/, which git ignores
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
-> | # | Decision | Why |
-> |---|---|---|
-> | P3 | **Legal and patent observations are reported in chat only** | Brief section 7 |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | N10 | **The sign of an imported solid comes from the nearest face, edge or vertex (Bærentzen and Aanæs 2005). Ray crossing parity is the fallback where that rule cannot decide, and the independent check in tests** | Local, exact for a valid shell, and uses the topology STEP states. Winding numbers are global, approximate and slow, and are kept as the replacement fallback if real files need them  …
 
-Open in VS Code: [docs/DECISIONS.md:130](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:130)
+Open in VS Code: [docs/DECISIONS.md:116](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:116)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:130](vscode://file/C:/Users/3agamawy/fieldge
 - [[U16 the user's own STEP files are private and secret and stay on this computer only]] - `conceptually_related_to` [INFERRED]
 - [[Verify the licence of sample STEP files and keep them out of git]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 89"
+community: "Community 247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_247
 ---
 
 # View
@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[Bricksview()]] - `references` [EXTRACTED]
+- [[dot-view()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_247

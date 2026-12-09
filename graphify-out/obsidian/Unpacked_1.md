@@ -1,0 +1,32 @@
+---
+source_file: "apps/web/src/data.ts"
+type: "code"
+community: "Community 98"
+location: "L87"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_98
+---
+
+# Unpacked
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[data.ts]] · [apps/web/src/data.ts:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:87)
+
+```text
+export interface Unpacked { meta: Record<string, unknown>; arrays: Record<string, Numbers> }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-setMap()]] - `references` [EXTRACTED]
+- [[dot-setSlice()]] - `references` [EXTRACTED]
+- [[dot-setSolid()]] - `references` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[viewport.ts]] - `imports` [EXTRACTED]
+- [[workspace.tsx]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_98

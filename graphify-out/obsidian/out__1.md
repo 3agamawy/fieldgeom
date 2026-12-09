@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 9"
-location: "L801"
+community: "Community 19"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_19
 ---
 
 # out_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:801](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:801)
+in [[json.h]] · [include/fieldgeom/core/json.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json.h:49)
 
 ```cpp
-  Surface out_;
+  std::string out_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `defines` [EXTRACTED]
+- [[JsonWriter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_19

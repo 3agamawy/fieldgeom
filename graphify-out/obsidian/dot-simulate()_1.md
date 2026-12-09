@@ -120,7 +120,7 @@ bool Simulator::simulate(const Simulation& ask, unsigned threads, JobContext& jo
 - [[Simulator]] - `method` [EXTRACTED]
 - [[make_version()]] - `calls` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[since()_1]] - `calls` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 21"
-location: "L196"
+community: "Community 140"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_140
 ---
 
 # edges
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:196](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:196)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:32)
 
 ```cpp
-  std::vector<Edge> edges;
+  std::vector<Shape> shapes;               // per step
+  std::vector<prim::formula::Edge> edges;  // once make_edges() was asked for them
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[Formula]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_140

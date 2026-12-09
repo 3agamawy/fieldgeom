@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 131"
-location: "L422"
+community: "Community 43"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_43
 ---
 
 # .load()
@@ -14,33 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::load` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:422](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:422)
+in [[service_test.cpp]] · [tests/service_test.cpp:128](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:128)
 
-```text
-  bool load(const brep::Bricks& b) {
-    view_ = b.view();
-    view_.grid = run_.put(tree_.grid, b.grid);
-    view_.nodes = run_.put(tree_.nodes, b.nodes);
-    view_.cells = run_.put(tree_.cells, b.cells);
-    view_.words = run_.put(tree_.words, b.words);
-    view_.fine = nullptr;
-    if (b.tables != nullptr) {
-      keep(*b.tables);
-    }
-    tree_.blocks = static_cast<unsigned>(b.nodes.size() / 8);
-    tree_.cell_count = static_cast<unsigned>(b.cells.size());
-    tree_.word_count = static_cast<unsigned>(b.words.size());
-    return ready();
+```cpp
+  std::string load(const std::string& name) {
+    const std::string id = id_of(post("/models?name=" + name, step(name)));
+    EXPECT_EQ(ended("models", id), "succeeded") << name;
+    return id;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_2]] - `calls` [EXTRACTED]
-- [[dot-put()_4]] - `calls` [INFERRED]
-- [[dot-ready()]] - `calls` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `calls` [EXTRACTED]
-- [[Bricks]] - `references` [EXTRACTED]
-- [[Engine]] - `method` [EXTRACTED]
+- [[dot-ended()]] - `calls` [EXTRACTED]
+- [[dot-id_of()]] - `calls` [EXTRACTED]
+- [[dot-post()]] - `calls` [EXTRACTED]
+- [[ServiceTest]] - `method` [EXTRACTED]
+- [[TEST_F()]] - `calls` [EXTRACTED]
+- [[step()_1]] - `calls` [EXTRACTED]
+- [[string_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_43

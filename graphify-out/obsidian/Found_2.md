@@ -33,7 +33,7 @@ enum class Found : std::uint8_t {
 - [[Missing_2]] - `case_of` [EXTRACTED]
 - [[NotFound]] - `case_of` [EXTRACTED]
 - [[Resolved]] - `references` [EXTRACTED]
-- [[Waiting]] - `case_of` [EXTRACTED]
+- [[Waiting_1]] - `case_of` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_80

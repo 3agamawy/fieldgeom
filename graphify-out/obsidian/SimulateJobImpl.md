@@ -37,16 +37,16 @@ struct SimulateJob::Impl final : Job::Core {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_9]] - `method` [EXTRACTED]
+- [[dot-run()_10]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[Simulation]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator_2]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[result_4]] - `defines` [EXTRACTED]
+- [[result_3]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[simulation_1]] - `defines` [EXTRACTED]
 - [[simulator_3]] - `defines` [EXTRACTED]
-- [[threads_4]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_194

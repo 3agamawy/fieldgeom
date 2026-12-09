@@ -64,9 +64,10 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[left_of()]] - `calls` [INFERRED]
@@ -74,6 +75,6 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 - [[side_by_nearest()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[turned()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_108

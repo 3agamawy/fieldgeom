@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 180"
+community: "Community 109"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_109
 ---
 
 # SurfaceJob
@@ -39,7 +39,8 @@ class SurfaceJob final : public Job {
 - [[Job]] - `inherits` [EXTRACTED]
 - [[SurfaceJobgpu()]] - `method` [EXTRACTED]
 - [[SurfaceJobsurface()]] - `method` [EXTRACTED]
+- [[Work]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[view()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Community_109

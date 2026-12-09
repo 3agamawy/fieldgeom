@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 43"
+community: "Community 36"
 location: "L115"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_36
 ---
 
 # Process P3: legal and patent observations are reported in chat only
@@ -19,11 +19,11 @@ tags:
 > |---|---|---|
 > | P2 | **Git author identity is set for this repository only** | No global identity existed and commits need one. Nothing global was changed |
 
-Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
+Open in VS Code: [docs/DECISIONS.md:127](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:127)
 <!-- context:end -->
 
 ## Connections
 - [[Legal and patent concerns do not steer design and stay out of the repo]] - `references` [EXTRACTED]
 - [[Process decisions (P1 to P9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_43
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

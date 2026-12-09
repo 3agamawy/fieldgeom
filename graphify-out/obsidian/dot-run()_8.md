@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 54"
-location: "L268"
+community: "Community 145"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_145
 ---
 
 # .run()
@@ -14,45 +14,102 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:268)
+in [[faces.cpp]] · [src/mesh/faces.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:28)
 
 ```cpp
-  JobState run() {
-    if (scene == nullptr) {
-      failure = "there is no scene to evaluate";
-      return JobState::Failed;
+  void run() {
+    const std::size_t count = s_.triangles.size() / 3;
+    place_of_.resize(s_.points.size());
+    std::map<std::tuple<double, double, double>, std::uint32_t> places;
+    std::vector<std::vector<std::uint32_t>> at;  // the corners of each place
+    for (std::uint32_t i = 0; i < s_.points.size(); ++i) {
+      const Vec3& p = s_.points[i];
+      const auto [it, fresh] =
+          places.try_emplace({p.x, p.y, p.z}, static_cast<std::uint32_t>(places_.size()));
+      if (fresh) {
+        places_.push_back(p);
+        at.emplace_back();
+      }
+      place_of_[i] = it->second;
+      at[it->second].push_back(i);
     }
-    if (scene->program == nullptr) {
-      failure = "the scene has no field to evaluate";
-      return JobState::Failed;
+    // Triangles that touch a place where two faces run into each other.
+    std::vector<char> smooth(places_.size(), 0);
+    for (std::size_t p = 0; p < at.size(); ++p) {
+      for (const std::uint32_t i : at[p]) {
+        for (const std::uint32_t j : at[p]) {
+          if (i < j && dot(s_.normals[i], s_.normals[j]) > kSmooth) smooth[p] = 1;
+        }
+      }
     }
-    // Without a certificate the caller asks for what min and max give by themselves.
-    const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
-    const eval::Evaluator* evaluator = chosen.evaluator.get();
-    // In pieces, so that the job can be cancelled and can say how far it is.
-    const std::size_t piece =
-        chosen.card != nullptr ? std::size_t{1} << 21 : std::size_t{1024} * threads;
-    std::vector<eval::Sample> out(points.size());
-    for (std::size_t at = 0; at < points.size(); at += piece) {
-      if (cancelled()) return JobState::Cancelled;
-      const std::size_t n = std::min(piece, points.size() - at);
-      evaluator->eval(std::span<const Vec3>(points).subspan(at, n), options,
-                      std::span<eval::Sample>(out).subspan(at, n));
-      report("evaluating", static_cast<double>(at + n) / static_cast<double>(points.size()));
+    std::vector<std::uint32_t> near;
+    std::vector<Vec3> ask;
+    for (std::uint32_t t = 0; t < count; ++t) {
+      const Triangle c = corners(t);
+      if (smooth[c[0]] + smooth[c[1]] + smooth[c[2]] == 0) continue;
+      near.push_back(t);
+      for (const std::uint32_t k : c) ask.push_back(inwards(places_[k], t));
     }
-    chosen.report(use);
-    samples = std::move(out);
-    return JobState::Succeeded;
-  }
+    if (near.empty()) return;
+    std::vector<eval::Sample> said = eval(ask);
+    if (job_.cancelled()) return;
+    for (std::size_t p = 0; p < s_.patches.size(); ++p) {
+      index_.try_emplace(key(s_.patches[p]), static_cast<std::uint32_t>(p));
+    }
+    // The face at each corner, and the sides along which it changes.
+    labels_.resize(count);
+    struct Change {
+      Side side;
+      std::uint32_t triangle;
+      std::uint32_t face;  // at the side's first end
+      double lo = 0.0;
+      double hi = 1.0;
+    };
+    std::vector<Change> changes;
+    std::map<Side, std::uint32_t> change_of;
+    for (std::uint32_t t = 0; t < count; ++t) labels_[t].fill(own(t));
+    for (std::size_t i = 0; i < near.size(); ++i) {
+      for (std::size_t k = 0; k < 3; ++k) labels_[near[i]][k] = label(said[3 * i + k], near[i]);
+    }
+    for (const std::uint32_t t : near) {
+      const Triangle c = corners(t);
+      for (std::size_t k = 0; k < 3; ++k) {
+        const std::size_t next = (k + 1) % 3;
+        if (labels_[t][k] == labels_[t][next]) continue;
+        const bool ahead = c[k] < c[next];
+        const Side side = ahead ? Side{c[k], c[next]} : Side{c[next], c[k]};
+        const auto fresh = change_of.try_emplace(side, static_cast<std::uint32_t>(changes.size()));
+        if (fresh.second) changes.push_back({side, t, labels_[t][ahead ? k : next]});
+      }
+    }
+    for (int round = 0; round < kHalvings; ++round) {
+      ask.clear();
+      for (const Change& c : changes) ask.push_back(inwards(along(c.side, c.lo, c.hi), c.triangle));
+      said = eval(ask);
+      if (job_.cancelled()) return;
+      for (std::size_t i = 0; i < changes.size(); ++i) {
+        Change& c = changes[i];
+        const double mid = 0.5 * (c.lo + c.hi);
+        (label(said[i], c.triangle) == c.face ? c.lo : c.hi) = mid;
+      }
+    }
+    for (const Change& c : changes) {
+      split_[c.side] = static_cast<std::uint32_t>(places_.size());
+      places_.push_back(along(c.side, c.lo, c.hi));
+    }
 ```
+*… 2 more lines: [src/mesh/faces.cpp:28-109](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:28)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-cancelled()_4]] - `calls` [EXTRACTED]
-- [[dot-eval()_3]] - `calls` [INFERRED]
-- [[dot-report()_5]] - `calls` [EXTRACTED]
-- [[EvalJobImpl]] - `method` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
+- [[dot-along()_1]] - `calls` [EXTRACTED]
+- [[dot-corners()]] - `calls` [EXTRACTED]
+- [[dot-eval()_4]] - `calls` [EXTRACTED]
+- [[dot-inwards()]] - `calls` [EXTRACTED]
+- [[dot-key()_2]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
+- [[dot-own()]] - `calls` [EXTRACTED]
+- [[dot-write()]] - `calls` [EXTRACTED]
+- [[Cutter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_145

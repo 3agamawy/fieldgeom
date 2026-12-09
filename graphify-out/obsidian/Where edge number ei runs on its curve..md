@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 236"
+community: "Diagnostics Test Helpers"
 location: "L314"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Diagnostics_Test_Helpers
 ---
 
 # Where edge number ei runs on its curve.
@@ -28,4 +28,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[dot-range_of()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_236
+#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 144"
+community: "Community 238"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_238
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 98 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 100 lines
 
 Recent commits:
 
+- 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
+- 2026-12-08 · `0845ddc94` · io: read STL scans, text and binary
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
@@ -25,11 +27,9 @@ Recent commits:
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
-- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
-- and 21 earlier
+- and 23 earlier
 
-> [!abstract]- Full source (98 lines)
+> [!abstract]- Full source (100 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -85,10 +85,12 @@ Recent commits:
 >   src/query/query.cpp
 >   src/feature/check.cpp
 >   src/mesh/elements.cpp
+>   src/mesh/faces.cpp
 >   src/mesh/surface.cpp
 >   src/boundary/curves.cpp
 >   src/boundary/table.cpp
 >   src/io/source.cpp
+>   src/io/stl.cpp
 >   src/io/importer.cpp
 >   src/io/report.cpp
 >   src/step/part21.cpp
@@ -141,4 +143,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_144
+#graphify/document #graphify/EXTRACTED #community/Community_238

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "document"
-community: "Community 133"
+community: "Community 242"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_242
 ---
 
 # docs/OPEN_QUESTIONS.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 420 lines
+File [docs/OPEN_QUESTIONS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md) · 421 lines
 
 Recent commits:
 
+- 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `6f97f7d34` · Docs: the table of a designed part is agreed (U33)
 - 2026-12-07 · `6f082e73d` · Docs: review of step 5, all three stages
 - 2026-12-07 · `0f976e243` · Docs: what a fixture that may change asks of the engine (B14)
-- 2026-12-07 · `9b2e88876` · Docs: the formula of a design, and what is set aside for later
-- and 19 earlier
+- and 20 earlier
 
 ### Full text
 
@@ -240,7 +240,8 @@ to `D:\cuda-12.6.2` (`ENVIRONMENT.md`). The question as it was asked:
 - Yes: I install it when P2 is done and go straight on to P3.
 - No answer: I stop after P2 and ask again.
 
-**B2. Node.js with npm, before P4.** Needed to build and test the browser UI. Not needed to run the
+**B2. Node.js with npm, before P4. Answered on 2026-12-08: yes.** Unpacked to `D:\node-v26.14.0`.
+Needed to build and test the browser UI. Not needed to run the
 engine. Its licence has not been checked yet and will be before I ask you to approve the install.
 
 - Yes: installed when P3 is done. No answer: I stop after P3 and ask.
@@ -472,6 +473,7 @@ CAD side, at the latest before M7, as the brief says.
 - [[D2 four reference papers are still missing; none blocks a decision in Phase 1 or 2]] - `references` [EXTRACTED]
 - [[D3 the review of libfive and nTop is still owed before M7]] - `references` [EXTRACTED]
 - [[Deliberately left open (section 16)]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_133
+#graphify/document #graphify/EXTRACTED #community/Community_242

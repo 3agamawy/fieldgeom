@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 171"
+community: "Community 235"
 location: "L246"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_171
+  - community/Community_235
 ---
 
 # A place (3 numbers), or an origin with x, y and z axes (4 by 3).
@@ -32,4 +32,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[_frame()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_171
+#graphify/rationale #graphify/EXTRACTED #community/Community_235

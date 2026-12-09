@@ -57,7 +57,7 @@ FG_HOT void rim_look(const View& v, const Point& p, float e, Answer& a, V& to) {
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -71,8 +71,8 @@ FG_HOT void rim_look(const View& v, const Point& p, float e, Answer& a, V& to) {
 - [[moved()_1]] - `calls` [EXTRACTED]
 - [[near_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
-- [[times()_2]] - `calls` [EXTRACTED]
+- [[times()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

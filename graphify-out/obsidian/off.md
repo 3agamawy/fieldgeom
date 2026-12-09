@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 106"
-location: "L94"
+community: "Community 155"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_155
 ---
 
 # off
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:94)
+in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:121](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:121)
 
 ```cpp
-  R len;  // of a line
-  R fat;  // a link: it and its edge are within this of the segment between its ends
-  R off;  // a link: how far its edge may be off
+    double e = 0.0, f = 0.0, g = 0.0;  // how long steps in u and v are on the surface here
+    double off = 0.0;  // how far the boundary strays up to the next sample, in scaled parameters
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveT]] - `defines` [EXTRACTED]
+- [[Sample_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_155

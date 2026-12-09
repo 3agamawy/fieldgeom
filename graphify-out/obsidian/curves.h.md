@@ -117,15 +117,15 @@ Opening comment:
 ## Connections
 - [[Carrier]] - `contains` [EXTRACTED]
 - [[Curve]] - `contains` [EXTRACTED]
-- [[Model_15]] - `imports` [EXTRACTED]
 - [[Refused]] - `contains` [EXTRACTED]
 - [[Split]] - `contains` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curves.cpp]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

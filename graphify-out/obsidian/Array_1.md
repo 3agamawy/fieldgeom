@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 89"
+community: "Community 224"
 location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_224
 ---
 
 # Array
@@ -39,7 +39,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:618](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-Array()_1]] - `method` [EXTRACTED]
+- [[dot-Array()_2]] - `method` [EXTRACTED]
 - [[dot-all()]] - `method` [EXTRACTED]
 - [[dot-data()]] - `method` [EXTRACTED]
 - [[dot-grow()_2]] - `method` [EXTRACTED]
@@ -47,6 +47,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:618](vscode://file/C:/User
 - [[dot-resize()]] - `method` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[v_]] - `defines` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_224

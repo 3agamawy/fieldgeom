@@ -1,0 +1,173 @@
+---
+source_file: "apps/web/src/look.ts"
+type: "code"
+community: "Community 4"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_4
+---
+
+# look.ts
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 106 lines
+
+Recent commits:
+
+- 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
+
+Opening comment:
+
+```text
+// Colours, numbers and the tree: everything that can be tested without a screen.
+```
+
+> [!abstract]- Full source (106 lines)
+> ```text
+> // Colours, numbers and the tree: everything that can be tested without a screen.
+> import type { Instance, Vec } from './data.ts';
+>
+> export type Rgb = [number, number, number];  // each from 0 to 1
+>
+> const hex = (s: string): Rgb => [0, 2, 4].map((i) => parseInt(s.slice(i, i + 2), 16) / 255) as Rgb;
+>
+> // Distance in a cut: blue inside, brown outside, pale at the surface.
+> export const INSIDE: [Rgb, Rgb] = [hex('a9c6f7'), hex('163482')];
+> export const OUTSIDE: [Rgb, Rgb] = [hex('fae0b8'), hex('8c3a16')];
+> // Error bound: one hue, light means larger. From 1e-15 to 1e-3 mm.
+> export const BOUND: [Rgb, Rgb] = [hex('123a40'), hex('b5f2ea')];
+> // The map against an STL: blue is too little material, orange is too much, grey is right.
+> export const LESS = hex('3f7fe0');
+> export const RIGHT = hex('c9ccd1');
+> export const MORE = hex('e0702a');
+> export const STATUS: Rgb[] = [hex('46a874'), hex('e2aa3c'), hex('70747e')];
+> export const CAP = hex('8d97a8');
+> export const PICKED = hex('ffd24a');
+> export const PLAIN = hex('aab4c3');
+>
+> export const css = (c: Rgb) => `rgb(${c.map((x) => Math.round(255 * x)).join(',')})`;
+> export const glsl = (c: Rgb) => `vec3(${c.map((x) => x.toFixed(5)).join(',')})`;
+>
+> // A colour per number, far from that of its neighbours. GLSL below gives the same.
+> export function hue(n: number): Rgb {
+>   const h = (n * 0.61803398875) % 1;
+>   const f = (k: number) => {
+>     const t = (k + h * 12) % 12;
+>     return 0.64 - 0.6 * 0.36 * Math.max(-1, Math.min(t - 3, 9 - t, 1));
+>   };
+>   return [f(0), f(8), f(4)];
+> }
+> export const HUE_GLSL = `
+> vec3 hue(float n) {
+>   float h = fract(n * 0.61803398875);
+>   vec3 t = mod(vec3(0., 8., 4.) + h * 12., 12.);
+>   return 0.64 - 0.6 * 0.36 * max(vec3(-1.), min(min(t - 3., 9. - t), vec3(1.)));
+> }`;
+>
+> export function niceStep(x: number): number {  // 1, 2 or 5 times a power of ten, near x
+>   if (!(x > 0)) return 1;
+>   const p = 10 ** Math.floor(Math.log10(x));
+>   const m = x / p;
+>   return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * p;
+> }
+>
+> // A length in mm: places as they come, at most `digits` behind the point, tiny ones as a power.
+> export function mm(v: number | null | undefined, digits = 6): string {
+>   if (v === null || v === undefined || !Number.isFinite(v)) return 'none';
+>   if (v !== 0 && Math.abs(v) < 0.5 * 10 ** -digits) return v.toExponential(1);
+>   return String(Number(v.toFixed(digits)));
+> }
+> // An error bound, with two digits. Never rounded down.
+> export function bound(v: number | null | undefined): string {
+>   if (v === null || v === undefined || !Number.isFinite(v)) return 'none';
+>   if (v <= 0) return '0 mm';
+>   const p = 10 ** (Math.floor(Math.log10(v)) - 1);
+>   let up = Math.ceil(v / p) * p;
+>   while (Number(up.toPrecision(2)) < v) up += 0.5 * p;
+>   const n = Number(up.toPrecision(2));
+>   return (n < 1e-4 ? n.toExponential(1) : String(n)) + ' mm';
+> }
+> export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13 ? 0 : x, digits)).join(',  ');
+>
+> // Three numbers typed by a person, or null.
+> export function readPoint(text: string): Vec | null {
+>   const parts = text.trim().split(/[\s,;]+/);
+>   const n = parts.map(Number);
+>   return parts.length === 3 && parts.every((p) => p !== '') && n.every(Number.isFinite) ? (n as Vec) : null;
+> }
+>
+> // The planes a cut along an axis uses: its own x and y are the two axes that follow.
+> export function plane(axis: number, at: number, box: [Vec, Vec], points: number) {
+>   const unit = (k: number): Vec => [0, 1, 2].map((i) => (i === k ? 1 : 0)) as Vec;
+>   const [lo, hi] = box;
+>   const size = hi.map((h, i) => h - lo[i]!);
+>   const pad = 0.15 * Math.max(...size);
+>   const u = (axis + 1) % 3;
+>   const v = (axis + 2) % 3;
+>   const width = size[u]! + 2 * pad;
+>   const height = size[v]! + 2 * pad;
+>   const step = Math.max(width, height) / (points - 1);
+>   const origin = lo.map((l, i) => (i === axis ? at : 0.5 * (l + hi[i]!))) as Vec;
+>   return {
+>     origin, u: unit(u), v: unit(v), width, height,
+>     nx: Math.max(2, Math.round(width / step) + 1), ny: Math.max(2, Math.round(height / step) + 1),
+>   };
+> }
+>
+> // The places of the parts as a tree. The file gives each place a path: "frame / bolt".
+> export interface Branch { name: string; branches: Branch[]; places: { instance: number; name: string }[] }
+> export function tree(instances: Instance[]): Branch {
+>   const root: Branch = { name: '', branches: [], places: [] };
+>   instances.forEach((place, instance) => {
+>     const names = place.path.split(' / ');
+>     let at = root;
+>     for (const name of names.slice(0, -1)) {
+>       let next = at.branches.find((b) => b.name === name);
+>       if (!next) at.branches.push((next = { name, branches: [], places: [] }));
+>       at = next;
+>     }
+>     at.places.push({ instance, name: names[names.length - 1]! });
+>   });
+>   return root;
+> }
+> ```
+<!-- context:end -->
+
+## Connections
+- [[BOUND_2]] - `contains` [EXTRACTED]
+- [[Branch]] - `contains` [EXTRACTED]
+- [[CAP]] - `contains` [EXTRACTED]
+- [[HUE_GLSL]] - `contains` [EXTRACTED]
+- [[INSIDE_2]] - `contains` [EXTRACTED]
+- [[Instance_1]] - `imports` [EXTRACTED]
+- [[LESS_1]] - `contains` [EXTRACTED]
+- [[MORE_1]] - `contains` [EXTRACTED]
+- [[OUTSIDE]] - `contains` [EXTRACTED]
+- [[PICKED]] - `contains` [EXTRACTED]
+- [[PLAIN_1]] - `contains` [EXTRACTED]
+- [[RIGHT]] - `contains` [EXTRACTED]
+- [[Rgb]] - `contains` [EXTRACTED]
+- [[STATUS_10]] - `contains` [EXTRACTED]
+- [[Vec]] - `imports` [EXTRACTED]
+- [[bound()]] - `contains` [EXTRACTED]
+- [[css()]] - `contains` [EXTRACTED]
+- [[data.ts]] - `imports_from` [EXTRACTED]
+- [[glsl()]] - `contains` [EXTRACTED]
+- [[hex()]] - `contains` [EXTRACTED]
+- [[hue()]] - `contains` [EXTRACTED]
+- [[look.test.ts]] - `imports_from` [EXTRACTED]
+- [[mm()_1]] - `contains` [EXTRACTED]
+- [[niceStep()]] - `contains` [EXTRACTED]
+- [[panels.tsx]] - `imports_from` [EXTRACTED]
+- [[plane()]] - `contains` [EXTRACTED]
+- [[point()_2]] - `contains` [EXTRACTED]
+- [[readPoint()]] - `contains` [EXTRACTED]
+- [[tree()]] - `contains` [EXTRACTED]
+- [[viewport.ts]] - `imports_from` [EXTRACTED]
+- [[workspace.tsx]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_4

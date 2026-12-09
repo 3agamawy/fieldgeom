@@ -1,0 +1,65 @@
+---
+type: community
+members: 30
+---
+
+# Community 98
+
+**Members:** 30 nodes
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+Where its members come from:
+<!-- context:end -->
+
+## Members
+- [[dot-add()_17]] - code - apps/web/src/viewport.ts
+- [[dot-choose()]] - code - apps/web/src/viewport.ts
+- [[dot-clear()_1]] - code - apps/web/src/viewport.ts
+- [[dot-click()]] - code - apps/web/src/viewport.ts
+- [[dot-constructor()]] - code - apps/web/src/viewport.ts
+- [[dot-direction()_2]] - code - apps/web/src/viewport.ts
+- [[dot-dispose()]] - code - apps/web/src/viewport.ts
+- [[dot-draw()_1]] - code - apps/web/src/viewport.ts
+- [[dot-look()_3]] - code - apps/web/src/viewport.ts
+- [[dot-material()]] - code - apps/web/src/viewport.ts
+- [[dot-onClick()]] - code - apps/web/src/viewport.ts
+- [[dot-paint()]] - code - apps/web/src/viewport.ts
+- [[dot-radius()_1]] - code - apps/web/src/viewport.ts
+- [[dot-remove()]] - code - apps/web/src/viewport.ts
+- [[dot-resize()_2]] - code - apps/web/src/viewport.ts
+- [[dot-setBox()]] - code - apps/web/src/viewport.ts
+- [[dot-setColours()]] - code - apps/web/src/viewport.ts
+- [[dot-setCut()]] - code - apps/web/src/viewport.ts
+- [[dot-setLook()]] - code - apps/web/src/viewport.ts
+- [[dot-setMap()]] - code - apps/web/src/viewport.ts
+- [[dot-setMark()]] - code - apps/web/src/viewport.ts
+- [[dot-setOutline()]] - code - apps/web/src/viewport.ts
+- [[dot-setRange()]] - code - apps/web/src/viewport.ts
+- [[dot-setSlice()]] - code - apps/web/src/viewport.ts
+- [[dot-setSolid()]] - code - apps/web/src/viewport.ts
+- [[dot-show()]] - code - apps/web/src/viewport.ts
+- [[Unpacked_1]] - code - apps/web/src/data.ts
+- [[Vec]] - code - apps/web/src/data.ts
+- [[Viewport]] - code - apps/web/src/viewport.ts
+- [[glsl()]] - code - apps/web/src/look.ts
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_98
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 259]]
+
+## Top bridge nodes
+- [[Viewport]] - degree 30, connects to 2 communities
+- [[Vec]] - degree 11, connects to 2 communities
+- [[dot-setOutline()]] - degree 7, connects to 2 communities
+- [[Unpacked_1]] - degree 6, connects to 2 communities
+- [[dot-paint()]] - degree 8, connects to 1 community

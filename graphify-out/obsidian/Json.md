@@ -17,12 +17,9 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_32]] - `references` [EXTRACTED]
+- [[TEST()_34]] - `references` [EXTRACTED]
 - [[__init__.py]] - `imports` [EXTRACTED]
-- [[document()]] - `calls` [EXTRACTED]
-- [[prep()]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
-- [[run()_6]] - `calls` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

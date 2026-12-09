@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 140"
-location: "L111"
+community: "Community 153"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_153
 ---
 
 # lo
@@ -14,14 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:111)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:80)
 
 ```cpp
-  P<R> lo, hi;  // a box around it
+  // The distance to the places of the face that are not on its boundary edges, as far as it is
+  // below the limit asked with. `lo` is infinite when there is none. `hi` is infinite when no
+  // such place is certain to be inside the face.
+  double lo = std::numeric_limits<double>::infinity();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceT]] - `defines` [EXTRACTED]
+- [[PatchFoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_153

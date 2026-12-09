@@ -25,7 +25,8 @@ tags:
 > - Yes: I install it when P2 is done and go straight on to P3.
 > - No answer: I stop after P2 and ask again.
 >
-> **B2. Node.js with npm, before P4.** Needed to build and test the browser UI. Not needed to run the
+> **B2. Node.js with npm, before P4. Answered on 2026-12-08: yes.** Unpacked to `D:\node-v26.14.0`.
+> Needed to build and test the browser UI. Not needed to run the
 > engine. Its licence has not been checked yet and will be before I ask you to approve the install.
 >
 > - Yes: installed when P3 is done. No answer: I stop after P3 and ask.
@@ -74,9 +75,8 @@ tags:
 >
 > **B10. What the toolpath format keeps. Due before C3, which defines it. You asked on 2026-12-06 to
 > be reminded then.** G-code is to be one output of the toolpath and not its form, so the format has
-> to keep what G-code loses. The plan already keeps arcs as arcs and the tool axis as a direction
 >
-> *… 67 more lines in the source.*
+> *… 68 more lines in the source.*
 
 Open in VS Code: [docs/OPEN_QUESTIONS.md:200](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:200)
 <!-- context:end -->

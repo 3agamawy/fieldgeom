@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "Community 76"
-location: "L27"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:27)
+in [[view.h]] · [apps/fg/view.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:30)
 
 ```cpp
   double chord_tolerance = 0.0;       // mm: curved edges are drawn within this of the curve

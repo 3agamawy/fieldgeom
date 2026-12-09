@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
+community: "Diagnostics Test Helpers"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Diagnostics_Test_Helpers
 ---
 
 # inverse()
@@ -25,8 +25,8 @@ def inverse(f):
 <!-- context:end -->
 
 ## Connections
-- [[dot()_5]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[place()_4]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

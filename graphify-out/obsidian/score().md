@@ -26,22 +26,21 @@ void score(const Bricks& bricks, std::span<const Ball> body, const Poses& poses,
 <!-- context:end -->
 
 ## Connections
-- [[dot-merge()]] - `calls` [INFERRED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Go]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
-- [[Placed_4]] - `references` [EXTRACTED]
+- [[Placed_5]] - `references` [EXTRACTED]
 - [[Poses_2]] - `references` [EXTRACTED]
-- [[View_7]] - `references` [EXTRACTED]
+- [[View_12]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[full_score()]] - `calls` [INFERRED]
-- [[is_open()]] - `calls` [INFERRED]
+- [[merge()]] - `calls` [INFERRED]
 - [[on_threads()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
 - [[span_18]] - `references` [EXTRACTED]
-- [[vector_66]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

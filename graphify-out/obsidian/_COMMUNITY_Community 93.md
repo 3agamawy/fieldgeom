@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 32
 ---
 
 # Community 93
 
-**Members:** 14 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,38 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceCloud]] - code - tests/brep_support.h
-- [[FacePoint]] - code - tests/brep_support.h
-- [[NearestFace]] - code - tests/brep_support.h
-- [[cover_3]] - code - tests/brep_support.h
-- [[distance_7]] - code - tests/brep_support.h
-- [[face_35]] - code - tests/brep_support.h
-- [[face_36]] - code - tests/brep_support.h
-- [[nearest_face()]] - code - tests/brep_support.h
-- [[normal_7]] - code - tests/brep_support.h
-- [[on_edge]] - code - tests/brep_support.h
-- [[other_3]] - code - tests/brep_support.h
-- [[point_12]] - code - tests/brep_support.h
-- [[points_18]] - code - tests/brep_support.h
-- [[uint32_t_71]] - code
+- [[@typesnode]] - concept - apps/web/package.json
+- [[@typesnode@]] - code - apps/web/package.json
+- [[@typesreact]] - concept - apps/web/package.json
+- [[@typesreact-dom]] - concept - apps/web/package.json
+- [[@typesreact-dom@]] - code - apps/web/package.json
+- [[@typesreact@]] - code - apps/web/package.json
+- [[@typesthree]] - concept - apps/web/package.json
+- [[@typesthree@]] - code - apps/web/package.json
+- [[build]] - code - apps/web/package.json
+- [[build.mjs]] - code - apps/web/build.mjs
+- [[dependencies]] - code - apps/web/package.json
+- [[devDependencies]] - code - apps/web/package.json
+- [[esbuild]] - concept - apps/web/package.json
+- [[esbuild@]] - code - apps/web/package.json
+- [[name_37]] - code - apps/web/package.json
+- [[package.json]] - code - apps/web/package.json
+- [[packages]] - code - apps/web/build.mjs
+- [[private]] - code - apps/web/package.json
+- [[react]] - concept - apps/web/package.json
+- [[react-dom]] - concept - apps/web/package.json
+- [[react-dom@19.3.1]] - code - apps/web/package.json
+- [[react@19.3.1]] - code - apps/web/package.json
+- [[ref_node_fs]] - concept
+- [[scripts]] - code - apps/web/package.json
+- [[test]] - code - apps/web/package.json
+- [[texts]] - code - apps/web/build.mjs
+- [[three]] - concept - apps/web/package.json
+- [[three@0.187.0]] - code - apps/web/package.json
+- [[type_3]] - code - apps/web/package.json
+- [[typescript]] - concept - apps/web/package.json
+- [[typescript@7.0.2]] - code - apps/web/package.json
+- [[version_3]] - code - apps/web/package.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 169]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 252]]
 
 ## Top bridge nodes
-- [[FaceCloud]] - degree 11, connects to 5 communities
-- [[nearest_face()]] - degree 7, connects to 4 communities
-- [[FacePoint]] - degree 9, connects to 3 communities
-- [[NearestFace]] - degree 6, connects to 1 community
-- [[uint32_t_71]] - degree 3, connects to 1 community
+- [[react]] - degree 5, connects to 3 communities
+- [[react-dom]] - degree 3, connects to 1 community
+- [[three]] - degree 3, connects to 1 community
+- [[ref_node_fs]] - degree 2, connects to 1 community

@@ -1,0 +1,29 @@
+---
+source_file: "apps/web/src/data.ts"
+type: "code"
+community: "Community 107"
+location: "L147"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_107
+---
+
+# pause()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[data.ts]] · [apps/web/src/data.ts:147](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:147)
+
+```text
+const pause = (ms: number) => new Promise((done) => setTimeout(done, ms));
+```
+<!-- context:end -->
+
+## Connections
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[finished()]] - `calls` [EXTRACTED]
+- [[loaded()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_107

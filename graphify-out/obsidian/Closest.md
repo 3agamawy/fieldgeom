@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 118"
+community: "Community 269"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_269
 ---
 
 # Closest
@@ -34,18 +34,18 @@ struct Closest {
 
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Status_1]] - `references` [EXTRACTED]
+- [[Status_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[closest_point()]] - `references` [EXTRACTED]
-- [[distance]] - `defines` [EXTRACTED]
+- [[distance_2]] - `defines` [EXTRACTED]
 - [[error_bound_1]] - `defines` [EXTRACTED]
-- [[found_3]] - `defines` [EXTRACTED]
-- [[patch_2]] - `defines` [EXTRACTED]
-- [[point_2]] - `defines` [EXTRACTED]
+- [[found_4]] - `defines` [EXTRACTED]
+- [[patch_6]] - `defines` [EXTRACTED]
+- [[point_9]] - `defines` [EXTRACTED]
 - [[point_error]] - `defines` [EXTRACTED]
 - [[query.h]] - `contains` [EXTRACTED]
-- [[status_4]] - `defines` [EXTRACTED]
-- [[write_json()]] - `references` [EXTRACTED]
+- [[sample_json()]] - `references` [EXTRACTED]
+- [[status_6]] - `defines` [EXTRACTED]
 - [[write_text()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_269

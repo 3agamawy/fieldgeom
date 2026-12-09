@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 28"
-location: "L706"
+community: "Community 179"
+location: "L810"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_179
 ---
 
 # near_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:706](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:706)
+in [[surface.cpp]] · [src/mesh/surface.cpp:810](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:810)
 
 ```cpp
-  std::vector<char> near_;  // which two of them can meet
+  std::vector<std::uint32_t> near_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Finder]] - `defines` [EXTRACTED]
+- [[Builder_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_179

@@ -43,13 +43,13 @@ in [[formula.cpp]] · [src/compile/formula.cpp:229](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()]] - `calls` [EXTRACTED]
+- [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_1]] - `calls` [EXTRACTED]
 - [[dot-find()_6]] - `calls` [EXTRACTED]
 - [[dot-turned()]] - `calls` [EXTRACTED]
 - [[dot-use()_3]] - `calls` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[size_t_28]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

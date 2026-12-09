@@ -33,7 +33,7 @@ struct Pose {
 - [[Motion]] - `references` [EXTRACTED]
 - [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
-- [[ask()_1]] - `references` [EXTRACTED]
+- [[ask()_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[design]] - `defines` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]
@@ -44,9 +44,9 @@ struct Pose {
 - [[score_pose()]] - `references` [EXTRACTED]
 - [[turn_1]] - `defines` [EXTRACTED]
 - [[turn_of()]] - `references` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 - [[x_2]] - `defines` [EXTRACTED]
-- [[y_1]] - `defines` [EXTRACTED]
-- [[z_2]] - `defines` [EXTRACTED]
+- [[y_2]] - `defines` [EXTRACTED]
+- [[z_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

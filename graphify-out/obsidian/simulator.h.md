@@ -102,17 +102,17 @@ Opening comment:
 
 ## Connections
 - [[Simulator]] - `contains` [EXTRACTED]
+- [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[map_9]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
-- [[mutex_12]] - `imports` [EXTRACTED]
-- [[simulate_1]] - `imports` [EXTRACTED]
+- [[mutex_16]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

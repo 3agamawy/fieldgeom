@@ -31,7 +31,7 @@ struct Part {
 - [[graph_1]] - `defines` [EXTRACTED]
 - [[part_of()]] - `references` [EXTRACTED]
 - [[parts()]] - `references` [EXTRACTED]
-- [[root_3]] - `defines` [EXTRACTED]
+- [[root_2]] - `defines` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

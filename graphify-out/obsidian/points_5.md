@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 162"
-location: "L325"
+community: "Community 148"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_148
 ---
 
 # points
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:325](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:325)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:53)
 
 ```cpp
-  std::size_t points = 16'000'000;
+  std::string device;        // its name
+  double preparing = 0.0;    // seconds to bring the solids there, when this job had to
+  std::uint64_t points = 0;  // points it was asked about
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[GpuUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_148

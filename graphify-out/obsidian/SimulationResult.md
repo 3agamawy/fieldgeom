@@ -59,9 +59,9 @@ struct SimulationResult {
 - [[scoring]] - `defines` [EXTRACTED]
 - [[size_t_22]] - `references` [EXTRACTED]
 - [[solids_5]] - `defines` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
-- [[uint32_t_32]] - `references` [EXTRACTED]
-- [[vector_39]] - `references` [EXTRACTED]
+- [[string_36]] - `references` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[vector_45]] - `references` [EXTRACTED]
 - [[versions]] - `defines` [EXTRACTED]
 - [[why_4]] - `defines` [EXTRACTED]
 

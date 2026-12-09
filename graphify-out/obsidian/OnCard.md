@@ -102,7 +102,7 @@ class OnCard {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Array()_2]] - `references` [EXTRACTED]
+- [[dot-Array()_3]] - `references` [EXTRACTED]
 - [[dot-OnCard()]] - `method` [EXTRACTED]
 - [[dot-check()]] - `method` [EXTRACTED]
 - [[dot-copy()_3]] - `method` [EXTRACTED]
@@ -123,7 +123,7 @@ class OnCard {
 - [[kKept]] - `defines` [EXTRACTED]
 - [[kept_]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
-- [[size_t_8]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

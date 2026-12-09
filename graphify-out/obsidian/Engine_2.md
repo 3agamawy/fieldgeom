@@ -103,9 +103,9 @@ class Engine:
 
 ## Connections
 - [[dot-__del__()]] - `method` [EXTRACTED]
-- [[dot-__init__()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `method` [EXTRACTED]
-- [[dot-load()_3]] - `method` [EXTRACTED]
+- [[dot-load()_4]] - `method` [EXTRACTED]
 - [[dot-load_bytes()]] - `method` [EXTRACTED]
 - [[dot-simulate()_2]] - `method` [EXTRACTED]
 - [[Stays loaded, with what it has prepared, for as long as it is kept.]] - `rationale_for` [EXTRACTED]

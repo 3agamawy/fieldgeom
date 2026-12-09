@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 28
 ---
 
 # Community 107
 
-**Members:** 23 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,34 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Patch]] - code - tests/prim_support.h
-- [[Placed_1]] - code - tests/scene_support.h
-- [[Shape_4]] - code
-- [[SurfaceCloud]] - code - tests/scene_support.h
-- [[at]] - code - tests/prim_support.h
-- [[ball()]] - code - tests/prim_support.h
-- [[cover]] - code - tests/scene_support.h
-- [[frame]] - code - tests/scene_support.h
-- [[grown]] - code - tests/scene_support.h
-- [[k]] - code - tests/scene_support.h
-- [[lu]] - code - tests/prim_support.h
-- [[lv]] - code - tests/prim_support.h
-- [[nearest()]] - code - tests/scene_support.h
-- [[node_3]] - code - tests/scene_support.h
-- [[patches()]] - code - tests/prim_support.h
-- [[plain_value()]] - code - tests/scene_support.h
-- [[points_1]] - code - tests/scene_support.h
-- [[rect()]] - code - tests/prim_support.h
-- [[sample_surface()]] - code - tests/prim_support.h
-- [[scale_1]] - code - tests/scene_support.h
-- [[shape_5]] - code - tests/scene_support.h
-- [[surface_cloud()]] - code - tests/scene_support.h
-- [[turned()]] - code - tests/prim_support.h
+- [[App()]] - code - apps/web/src/app.tsx
+- [[Fingerprint_2]] - code - apps/web/src/data.ts
+- [[Issue]] - code - apps/web/src/data.ts
+- [[JobStatus]] - code - apps/web/src/data.ts
+- [[ModelState]] - code - apps/web/src/data.ts
+- [[Numbers]] - code - apps/web/src/data.ts
+- [[OutlineEdge]] - code - apps/web/src/data.ts
+- [[OutlinePart]] - code - apps/web/src/data.ts
+- [[Patch_1]] - code - apps/web/src/data.ts
+- [[Pick]] - code - apps/web/src/data.ts
+- [[Progress]] - code - apps/web/src/data.ts
+- [[SliceRequest_1]] - code - apps/web/src/data.ts
+- [[State_4]] - code - apps/web/src/data.ts
+- [[TYPES]] - code - apps/web/src/data.ts
+- [[View_2]] - code - apps/web/src/data.ts
+- [[api]] - code - apps/web/src/data.ts
+- [[app.tsx]] - code - apps/web/src/app.tsx
+- [[ask()]] - code - apps/web/src/data.ts
+- [[close()]] - code - apps/web/src/app.tsx
+- [[data.ts]] - code - apps/web/src/data.ts
+- [[finished()]] - code - apps/web/src/data.ts
+- [[forget()]] - code - apps/web/src/workspace.tsx
+- [[json()]] - code - apps/web/src/data.ts
+- [[loaded()]] - code - apps/web/src/data.ts
+- [[opened()]] - code - apps/web/src/workspace.tsx
+- [[pause()]] - code - apps/web/src/data.ts
+- [[post()]] - code - apps/web/src/data.ts
+- [[unpack()]] - code - apps/web/src/data.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,21 +51,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 40]]
-- 10 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 184]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 18 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 252]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[surface_cloud()]] - degree 14, connects to 6 communities
-- [[Placed_1]] - degree 12, connects to 4 communities
-- [[Patch]] - degree 11, connects to 4 communities
-- [[plain_value()]] - degree 6, connects to 4 communities
-- [[SurfaceCloud]] - degree 8, connects to 3 communities
+- [[data.ts]] - degree 32, connects to 3 communities
+- [[app.tsx]] - degree 11, connects to 3 communities
+- [[finished()]] - degree 7, connects to 2 communities
+- [[View_2]] - degree 3, connects to 2 communities
+- [[SliceRequest_1]] - degree 3, connects to 2 communities

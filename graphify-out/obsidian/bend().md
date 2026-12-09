@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 320"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_320
 ---
 
 # bend()
@@ -42,4 +42,4 @@ double bend(const SurfaceGeom& g, const Vec3& x, double L) {
 - [[chain_of()]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_320

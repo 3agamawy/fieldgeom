@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 274"
+community: "Community 41"
 location: "L74"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_274
+  - community/Community_41
 ---
 
 # is_conic()
@@ -29,9 +29,9 @@ constexpr bool is_conic(CurveKind k) noexcept {
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]
-- [[is_exact()]] - `calls` [INFERRED]
+- [[is_exact()_1]] - `calls` [INFERRED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_274
+#graphify/code #graphify/INFERRED #community/Community_41

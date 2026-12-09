@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 293"
+community: "Community 2"
 location: "L1354"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_2
 ---
 
 # Mesh extraction: dual contouring over boundary cells, with a patch id on every triangle
@@ -27,7 +27,7 @@ tags:
 > checked with the certified distance tier and not with the raw field value. Every triangle carries
 > its patch id into display and STL groups. P4 needs a first version for the viewer. M7 completes it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1489](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1489)
+Open in VS Code: [docs/ARCHITECTURE.md:1499](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1499)
 <!-- context:end -->
 
 ## Connections
@@ -39,4 +39,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1489](vscode://file/C:/Users/3agamawy/fie
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_293
+#graphify/concept #graphify/EXTRACTED #community/Community_2

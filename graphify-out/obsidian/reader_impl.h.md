@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 87"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_173
 ---
 
 # reader_impl.h
@@ -345,7 +345,7 @@ Opening comment:
 ## Connections
 - [[dot-for_each_ref()]] - `contains` [EXTRACTED]
 - [[Attrs]] - `contains` [EXTRACTED]
-- [[Inst_1]] - `contains` [EXTRACTED]
+- [[Inst]] - `contains` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -359,12 +359,12 @@ Opening comment:
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
 - [[reader_units.cpp]] - `imports` [EXTRACTED]
 - [[schema.h]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[string_view_34]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[string_view_37]] - `imports` [EXTRACTED]
 - [[unordered_map_6]] - `imports` [EXTRACTED]
 - [[unordered_set_1]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_173

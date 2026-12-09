@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 25"
-location: "L149"
+community: "Community 145"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_145
 ---
 
 # .along()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:149)
+in [[faces.cpp]] · [src/mesh/faces.cpp:120](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:120)
 
 ```cpp
-  static double along(const Shape& a, int i, const Shape& b, int j) {
-    return a.turn[i][0] * b.turn[j][0] + a.turn[i][1] * b.turn[j][1] + a.turn[i][2] * b.turn[j][2];
+  Vec3 along(const Side& side, double lo, double hi) const {
+    return places_[side.first] + 0.5 * (lo + hi) * (places_[side.second] - places_[side.first]);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-deepen()]] - `calls` [EXTRACTED]
-- [[dot-find_one()]] - `calls` [EXTRACTED]
-- [[dot-same_turn()]] - `calls` [EXTRACTED]
-- [[Plates]] - `method` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
+- [[dot-run()_8]] - `calls` [EXTRACTED]
+- [[Cutter]] - `method` [EXTRACTED]
+- [[Side_5]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_145

@@ -24,15 +24,15 @@ Where its members come from:
 - [[Field]] - code - src/mesh/surface.cpp
 - [[Hash]] - code - src/mesh/surface.cpp
 - [[Memory_2]] - code - src/mesh/surface.cpp
-- [[Sample_12]] - code
+- [[Sample_19]] - code
 - [[certified_]] - code - src/mesh/surface.cpp
-- [[index]] - code - src/mesh/surface.cpp
+- [[index_1]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
-- [[samples_4]] - code - src/mesh/surface.cpp
-- [[size_t_30]] - code
+- [[samples_5]] - code - src/mesh/surface.cpp
+- [[size_t_31]] - code
 - [[span_15]] - code
 - [[unordered_map_3]] - code
-- [[vector_60]] - code
+- [[vector_62]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,17 +42,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 326]]
-- 1 edge to [[_COMMUNITY_Community 325]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 320]]
+- 4 edges to [[_COMMUNITY_Community 150]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[Field]] - degree 13, connects to 4 communities
+- [[Field]] - degree 13, connects to 3 communities
 - [[Memory_2]] - degree 9, connects to 2 communities
+- [[vector_62]] - degree 9, connects to 2 communities
 - [[dot-ask()]] - degree 8, connects to 2 communities
-- [[dot-upper()]] - degree 6, connects to 2 communities
-- [[dot-Field()]] - degree 3, connects to 2 communities
+- [[dot-size_of()_1]] - degree 3, connects to 2 communities

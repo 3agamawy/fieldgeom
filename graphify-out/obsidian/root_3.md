@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 254"
-location: "L38"
+community: "Community 290"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_290
 ---
 
 # root
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:38)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:84)
 
 ```cpp
-  NodeId root;
+  graph::NodeId root;  // v == 0: the import holds no solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part_3]] - `defines` [EXTRACTED]
+- [[Scene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_290

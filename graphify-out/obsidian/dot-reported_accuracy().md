@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[Accuracy]] - `references` [EXTRACTED]
 - [[Context]] - `method` [EXTRACTED]
-- [[optional]] - `references` [EXTRACTED]
+- [[optional_1]] - `references` [EXTRACTED]
 - [[run_benchmarks()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_251

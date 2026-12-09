@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 26"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_225
 ---
 
 # view.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) · 65 lines
+File [apps/fg/view.h](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h) · 81 lines
 
 Recent commits:
 
+- 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-03 · `1f4a21ed9` · P1: inspection report, engine facade, fg inspect and fg view
@@ -33,7 +34,7 @@ Opening comment:
 // the import result and nothing of the reader.
 ```
 
-> [!abstract]- Full source (65 lines)
+> [!abstract]- Full source (81 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -44,12 +45,15 @@ Opening comment:
 > #pragma once
 >
 > #include <cstdint>
+> #include <map>
 > #include <memory>
 > #include <string>
+> #include <tuple>
 > #include <vector>
 >
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/api/scene.h"
+> #include "fieldgeom/core/json.h"
 > #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/io/report.h"
@@ -88,6 +92,19 @@ Opening comment:
 > // Evaluates all the planes as one job of the engine. False, with `why`, when it did not succeed.
 > bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene>& scene,
 >                      Slices& slices, std::string& why);
+> // Every face that results name, once. Number 0 stands for "none".
+> class PatchTable {
+>  public:
+>   std::uint32_t index(const eval::PatchId& p);
+>   const std::vector<eval::PatchId>& list() const { return list_; }  // number 1 comes first
+>
+>  private:
+>   std::map<std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>, std::uint32_t> index_;
+>   std::vector<eval::PatchId> list_;
+> };
+> // A face in the words of the file, as an object. null: the scene does not know it.
+> void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j);
+>
 > // The slices as the page holds them. Every value is stored with all its bits (little-endian
 > // float64 in base64), the error bounds as float32 rounded up, and each sample's surface as an
 > // index into a table that names the part, the face and the occurrence. With `surface`, also the
@@ -104,6 +121,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[PatchTable]] - `contains` [EXTRACTED]
 - [[Slice]] - `contains` [EXTRACTED]
 - [[Slices]] - `contains` [EXTRACTED]
 - [[ViewStats]] - `contains` [EXTRACTED]
@@ -113,14 +131,18 @@ Opening comment:
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
+- [[json.h]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[service.cpp]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[tuple_2]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_225

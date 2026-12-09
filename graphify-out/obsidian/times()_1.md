@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_math.h"
+source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 116"
-location: "L21"
+community: "Community 112"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_112
 ---
 
 # times()
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_math.h]] · [src/brep/patch_math.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:21)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:105](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:105)
 
-```cpp
-inline Control times(double s, const Control& a) { return {s * a.x, s * a.y, s * a.z, s * a.w}; }
+```text
+const times = () => run(`document.querySelector('#times').innerText`);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Control]] - `references` [EXTRACTED]
-- [[one_low_point()]] - `calls` [EXTRACTED]
-- [[patch_math.h]] - `contains` [EXTRACTED]
+- [[browser.mjs]] - `contains` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_112

@@ -37,7 +37,7 @@ Vec3 query_point(const Ref& r, std::mt19937_64& rng, int j) {
 
 ## Connections
 - [[Ref]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]

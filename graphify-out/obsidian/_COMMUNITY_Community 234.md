@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 14
 ---
 
 # Community 234
 
-**Members:** 18 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Profile]] - code - tests/shell_test.cpp
-- [[Side_2]] - code - tests/shell_test.cpp
-- [[along()_1]] - code - tests/shell_test.cpp
-- [[arc_frame()]] - code - tests/shell_test.cpp
-- [[centre_2]] - code - tests/shell_test.cpp
-- [[corners_1]] - code - tests/shell_test.cpp
-- [[draw_out()]] - code - tests/shell_test.cpp
-- [[drawn_out()]] - code - tests/shell_test.cpp
-- [[from_2]] - code - tests/shell_test.cpp
-- [[in_plane()_1]] - code - tests/shell_test.cpp
-- [[inside_1]] - code - tests/shell_test.cpp
-- [[left_2]] - code - tests/shell_test.cpp
-- [[radius_4]] - code - tests/shell_test.cpp
-- [[regions]] - code - tests/shell_test.cpp
-- [[sides]] - code - tests/shell_test.cpp
-- [[sweep_of()]] - code - tests/shell_test.cpp
-- [[to_2]] - code - tests/shell_test.cpp
-- [[uint32_t_38]] - code
+- [[dot-Array()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-give_back()]] - code - src/gpu/brick_engine.cu
+- [[dot-grow()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-resize()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-room()_2]] - code - src/gpu/brick_engine.cu
+- [[dot-rounded()_1]] - code - src/gpu/brick_engine.cu
+- [[dot-take()_3]] - code - src/gpu/brick_engine.cu
+- [[dot-take()_4]] - code - src/gpu/brick_engine.cu
+- [[dot-~Array()]] - code - src/gpu/brick_engine.cu
+- [[Array]] - code - src/gpu/brick_engine.cu
+- [[pinned()_1]] - code - src/gpu/brick_engine.cu
+- [[run__1]] - code - src/gpu/brick_engine.cu
+- [[size_t_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,15 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 196]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 289]]
+- 16 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[Profile]] - degree 16, connects to 4 communities
-- [[drawn_out()]] - degree 5, connects to 3 communities
-- [[Side_2]] - degree 11, connects to 2 communities
-- [[arc_frame()]] - degree 8, connects to 2 communities
-- [[draw_out()]] - degree 8, connects to 2 communities
+- [[size_t_26]] - degree 14, connects to 3 communities
+- [[Array]] - degree 13, connects to 2 communities
+- [[dot-take()_4]] - degree 7, connects to 1 community
+- [[dot-grow()_3]] - degree 6, connects to 1 community
+- [[dot-give_back()]] - degree 6, connects to 1 community

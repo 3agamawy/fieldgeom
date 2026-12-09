@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 303"
-location: "L287"
+community: "Community 104"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_303
+  - community/Community_104
 ---
 
 # .add()
@@ -14,17 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:287)
+in [[stl.cpp]] · [src/io/stl.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/stl.cpp:17)
 
 ```cpp
-  void add(double v) {
-    lo = std::min(lo, v);
-    hi = std::max(hi, v);
+  std::uint32_t add(const Vec3& p) {
+    const auto [it, fresh] =
+        seen_.try_emplace({p.x, p.y, p.z}, static_cast<std::uint32_t>(mesh_.points.size()));
+    if (fresh) mesh_.points.push_back(p);
+    return it->second;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range_1]] - `method` [EXTRACTED]
+- [[Corners_1]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_303
+#graphify/code #graphify/EXTRACTED #community/Community_104

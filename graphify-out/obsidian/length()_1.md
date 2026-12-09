@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 214"
+community: "Community 147"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_147
 ---
 
 # length()
@@ -22,10 +22,10 @@ FG_HOT float length(float a, float b) { return sqrtf(a * a + b * b); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
-- [[beside()_1]] - `calls` [EXTRACTED]
+- [[beside()]] - `calls` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[distance()]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
@@ -33,7 +33,7 @@ FG_HOT float length(float a, float b) { return sqrtf(a * a + b * b); }
 - [[foot_on()]] - `calls` [INFERRED]
 - [[from_afar()]] - `calls` [INFERRED]
 - [[in_space()]] - `calls` [EXTRACTED]
-- [[least()_2]] - `calls` [EXTRACTED]
+- [[least()_1]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[map_cell()]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ FG_HOT float length(float a, float b) { return sqrtf(a * a + b * b); }
 - [[to_edge()]] - `calls` [INFERRED]
 - [[wedge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_147

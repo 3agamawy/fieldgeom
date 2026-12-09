@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 173"
+type: "code"
+community: "Community 20"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_20
 ---
 
 # tuple
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[surface.cpp]] - `imports` [EXTRACTED]
-- [[table.cpp]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[Builder]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_20

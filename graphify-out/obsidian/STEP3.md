@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP3.md"
 type: "document"
-community: "Community 199"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_133
 ---
 
 # STEP3.md
@@ -76,6 +76,7 @@ How it is built: `DECISIONS.md`, V1 to V6.
 <!-- context:end -->
 
 ## Connections
+- [[README]] - `references` [EXTRACTED]
 - [[Step 3 the view, finished]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_199
+#graphify/document #graphify/EXTRACTED #community/Community_133

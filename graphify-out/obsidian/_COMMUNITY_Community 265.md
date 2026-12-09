@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 265
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge_1]] - code - include/fieldgeom/brep/model.h
+- [[Curve_12]] - code
+- [[Edge_12]] - code
 - [[Found_1]] - code - tests/spline_test.cpp
-- [[curve_10]] - code - include/fieldgeom/brep/model.h
-- [[curve_11]] - code - tests/spline_test.cpp
-- [[edge_9]] - code - tests/spline_test.cpp
-- [[model_12]] - code - tests/spline_test.cpp
-- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
-- [[source_11]] - code - include/fieldgeom/brep/model.h
-- [[t0_5]] - code - include/fieldgeom/brep/model.h
-- [[t1_5]] - code - include/fieldgeom/brep/model.h
-- [[v0_5]] - code - include/fieldgeom/brep/model.h
-- [[v1_5]] - code - include/fieldgeom/brep/model.h
+- [[Model_15]] - code
+- [[curve_13]] - code - tests/spline_test.cpp
+- [[edge_13]] - code - tests/spline_test.cpp
+- [[model_16]] - code - tests/spline_test.cpp
+- [[one_edge()]] - code - tests/spline_test.cpp
+- [[one_spline_edge()]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +32,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 243]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[Edge_1]] - degree 21, connects to 7 communities
-- [[Found_1]] - degree 8, connects to 4 communities
+- [[Found_1]] - degree 8, connects to 2 communities
+- [[one_edge()]] - degree 5, connects to 2 communities
+- [[one_spline_edge()]] - degree 5, connects to 2 communities
+- [[Curve_12]] - degree 3, connects to 1 community

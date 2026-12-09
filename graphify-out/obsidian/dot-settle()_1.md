@@ -98,8 +98,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `calls` [EXTRACTED]
-- [[dot-along()_2]] - `calls` [EXTRACTED]
+- [[dot-add()_11]] - `calls` [EXTRACTED]
+- [[dot-along()_3]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-gap()]] - `calls` [EXTRACTED]
 - [[dot-leaf()_4]] - `calls` [EXTRACTED]

@@ -30,7 +30,7 @@ std::string to_text(const ExchangeFile& file, const Value& value) {
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Instance]] - `references` [EXTRACTED]
+- [[Instance_2]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]

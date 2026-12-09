@@ -27,8 +27,9 @@ Frame3 inside(const Frame3& outer, double scale, const Frame3& f) {
 ## Connections
 - [[dot-build()_3]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[to_world()]] - `calls` [INFERRED]
 - [[turned()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

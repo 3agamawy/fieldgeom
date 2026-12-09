@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 9"
-location: "L807"
+community: "Community 20"
+location: "L995"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_20
 ---
 
 # cells_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:807](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:807)
+in [[table.cpp]] · [src/boundary/table.cpp:995](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:995)
 
 ```cpp
-  std::vector<Cell> cells_;
+  std::map<std::tuple<std::int64_t, std::int64_t, std::int64_t>, std::vector<std::uint32_t>> cells_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_1]] - `defines` [EXTRACTED]
+- [[Builder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_20

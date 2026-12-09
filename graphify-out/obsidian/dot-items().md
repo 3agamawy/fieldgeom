@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/diagnostic.h"
 type: "code"
-community: "Community 59"
+community: "Community 84"
 location: "L53"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_59
+  - community/Community_84
 ---
 
 # .items()
@@ -25,26 +25,27 @@ tags:
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
-- [[TEST()_4]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_5]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[all_diagnostics()]] - `calls` [INFERRED]
 - [[all_messages()]] - `calls` [INFERRED]
 - [[ask_refused()]] - `calls` [INFERRED]
 - [[changed()]] - `calls` [INFERRED]
-- [[codes()_1]] - `calls` [INFERRED]
+- [[codes()_2]] - `calls` [INFERRED]
 - [[count_at()]] - `calls` [INFERRED]
 - [[edited()]] - `calls` [INFERRED]
 - [[expect_diagnostics()]] - `calls` [INFERRED]
 - [[features()]] - `calls` [INFERRED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()]] - `calls` [INFERRED]
 - [[first()]] - `calls` [INFERRED]
 - [[must()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_110]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
+- [[view_json()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 - [[write_diagnostics()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_59
+#graphify/code #graphify/INFERRED #community/Community_84

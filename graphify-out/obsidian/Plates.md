@@ -103,9 +103,9 @@ class Plates {
 
 ## Connections
 - [[dot-Plates()]] - `method` [EXTRACTED]
-- [[dot-along()_1]] - `method` [EXTRACTED]
+- [[dot-along()_2]] - `method` [EXTRACTED]
 - [[dot-at()_3]] - `method` [EXTRACTED]
-- [[dot-corners()]] - `method` [EXTRACTED]
+- [[dot-corners()_2]] - `method` [EXTRACTED]
 - [[dot-crossed()]] - `method` [EXTRACTED]
 - [[dot-deepen()]] - `method` [EXTRACTED]
 - [[dot-face()_1]] - `method` [EXTRACTED]
@@ -123,6 +123,6 @@ class Plates {
 - [[Plate]] - `contains` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 - [[kSame]] - `defines` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

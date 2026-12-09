@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 260"
+community: "Community 211"
 location: "L786"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_211
 ---
 
 # map_cell()
@@ -36,7 +36,7 @@ FG_HOT Active map_cell(const View& v, std::uint32_t i) {
 
 ## Connections
 - [[dot-Quick()]] - `calls` [INFERRED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[active_in()]] - `calls` [EXTRACTED]
 - [[all_steps()]] - `calls` [EXTRACTED]
@@ -44,6 +44,6 @@ FG_HOT Active map_cell(const View& v, std::uint32_t i) {
 - [[map_designs()]] - `calls` [INFERRED]
 - [[map_end()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_211

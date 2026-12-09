@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 301"
 location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_301
 ---
 
 # larger()
@@ -27,6 +27,8 @@ FG_HD float larger(float a, float b) { return a < b ? b : a; }
 - [[evaluate()_4]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[lookup()]] - `calls` [INFERRED]
+- [[reach_of()]] - `calls` [INFERRED]
+- [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_301

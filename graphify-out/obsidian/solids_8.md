@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 48"
-location: "L320"
+community: "Community 4"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_4
 ---
 
 # solids
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:320](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:320)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:13)
 
-```cpp
-  std::vector<One> solids;
+```text
+// What stays when another file is shown and this one comes back.
+const solids = new Map<number, Unpacked>();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Group_2]] - `defines` [EXTRACTED]
+- [[workspace.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_4

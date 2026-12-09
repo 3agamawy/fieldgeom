@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 50"
-location: "L335"
+community: "Community 4"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_4
 ---
 
 # point()
@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:335](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:335)
+in [[look.ts]] · [apps/web/src/look.ts:64](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:64)
 
-```cpp
-std::string point(Vec3 v) { return "(" + num(v.x) + ", " + num(v.y) + ", " + num(v.z) + ")"; }
+```text
+export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13 ? 0 : x, digits)).join(',  ');
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec3]] - `references` [EXTRACTED]
-- [[box_text()]] - `calls` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
-- [[report.cpp]] - `contains` [EXTRACTED]
-- [[report_text()]] - `calls` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[Readout()_1]] - `calls` [EXTRACTED]
+- [[Workspace()]] - `calls` [EXTRACTED]
+- [[look.test.ts]] - `imports` [EXTRACTED]
+- [[look.ts]] - `contains` [EXTRACTED]
+- [[mm()_1]] - `calls` [EXTRACTED]
+- [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_4

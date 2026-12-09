@@ -463,13 +463,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_16]] - `contains` [EXTRACTED]
+- [[TEST()_15]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any()_1]] - `contains` [EXTRACTED]
-- [[any_place()_2]] - `contains` [EXTRACTED]
+- [[any()]] - `contains` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
+- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brepfingerprint.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
-- [[check_2]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[code_of()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
@@ -481,7 +481,7 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[set_9]] - `imports` [EXTRACTED]
 - [[stretched()]] - `contains` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

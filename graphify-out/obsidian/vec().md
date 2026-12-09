@@ -1,12 +1,12 @@
 ---
-source_file: "src/io/report.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 50"
-location: "L60"
+community: "Community 32"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_32
 ---
 
 # vec()
@@ -14,20 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.cpp]] · [src/io/report.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/report.cpp:60)
+in [[service.cpp]] · [apps/service/service.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:92)
 
 ```cpp
-void vec(JsonWriter& j, Vec3 v) {
-  j.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
+Vec3 vec(const JsonValue* v, const char* what) {
+  if (v == nullptr || v->type != JsonValue::Type::Array || v->items.size() != 3) {
+    throw Refused(400, std::string(what) + " is not three numbers");
+  }
+  return {number(&v->items[0], what), number(&v->items[1], what), number(&v->items[2], what)};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `references` [EXTRACTED]
+- [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-pick()]] - `calls` [EXTRACTED]
+- [[dot-probe()_3]] - `calls` [EXTRACTED]
+- [[dot-slice()]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[box()_2]] - `calls` [EXTRACTED]
-- [[report.cpp]] - `contains` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
+- [[number()_6]] - `calls` [EXTRACTED]
+- [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_32

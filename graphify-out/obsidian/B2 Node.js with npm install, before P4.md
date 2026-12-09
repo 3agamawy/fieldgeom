@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 3"
+community: "Community 242"
 location: "L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_242
 ---
 
 # B2: Node.js with npm install, before P4
@@ -15,10 +15,16 @@ tags:
 ## Context
 
 > [!quote] [[docsOPEN_QUESTIONS|docs/OPEN_QUESTIONS.md]] › Open questions › B. Needed before a later item can start
-> **B2. Node.js with npm, before P4.** Needed to build and test the browser UI. Not needed to run the
+> - What: CUDA 12.6 Update 1 or 2, which fits the installed driver, installed to D: or E:. A
+>   multi-gigabyte download from NVIDIA. Details in `ENVIRONMENT.md`.
+> - Yes: I install it when P2 is done and go straight on to P3.
+> - No answer: I stop after P2 and ask again.
+>
+> **B2. Node.js with npm, before P4. Answered on 2026-12-08: yes.** Unpacked to `D:\node-v26.14.0`.
+> Needed to build and test the browser UI. Not needed to run the
 > engine. Its licence has not been checked yet and will be before I ask you to approve the install.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:210](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:210)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:209](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:209)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +34,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:210](vscode://file/C:/Users/3agamawy/fi
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_242

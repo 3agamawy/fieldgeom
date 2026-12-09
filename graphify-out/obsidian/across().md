@@ -32,7 +32,7 @@ FG_HD P<R> across(const P<R>& z) {
 - [[P]] - `references` [EXTRACTED]
 - [[away()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[cross()]] - `calls` [EXTRACTED]
+- [[cross()_1]] - `calls` [EXTRACTED]
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[near_to()]] - `calls` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]

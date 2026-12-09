@@ -64,6 +64,6 @@ file is covered. The bricks are built on the processor.
 <!-- context:end -->
 
 ## Connections
-- [[Step 4 the GPU speed check]] - `contains` [EXTRACTED]
+- [[Step 4 the GPU speed check_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_220

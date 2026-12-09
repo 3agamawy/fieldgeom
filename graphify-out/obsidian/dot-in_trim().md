@@ -5,7 +5,7 @@ community: "Community 17"
 location: "L103"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_17
 ---
 
@@ -24,11 +24,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_4]] - `calls` [INFERRED]
-- [[dot-tip()]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
-- [[cusp_side()]] - `calls` [INFERRED]
-- [[follow_ray()]] - `calls` [INFERRED]
-- [[hit_face()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_17

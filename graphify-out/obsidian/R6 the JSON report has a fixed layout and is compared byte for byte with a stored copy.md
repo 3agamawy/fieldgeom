@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 308"
+community: "Community 92"
 location: "L132"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_308
+  - community/Community_92
 ---
 
 # R6: the JSON report has a fixed layout and is compared byte for byte with a stored copy
@@ -16,12 +16,12 @@ tags:
 
 **Why:** Any change in what the reader makes of a file shows as a diff
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
-> | # | Decision | Why |
-> |---|---|---|
-> | P5 | **Each plan item gets a spec with pass criteria in plain language before it starts, and a report with every measured number when it ends** | Brief sections 5 and 8 |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | R5 | **Bounding boxes hold vertices and edges: exact along lines, circles and ellipses, within a stated chord tolerance along B-splines.** Faces that can bulge beyond their edges are counted, not guessed | An honest box today. The exact box of such faces comes with the field (P2, P5) | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:132](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:132)
+Open in VS Code: [docs/DECISIONS.md:144](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:144)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/DECISIONS.md:132](vscode://file/C:/Users/3agamawy/fieldge
 - [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - `references` [INFERRED]
 - [[report_json()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_308
+#graphify/rationale #graphify/INFERRED #community/Community_92

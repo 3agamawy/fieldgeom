@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 251"
-location: "L93"
+community: "Community 258"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_251
+  - community/Community_258
 ---
 
 # error
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.cpp]] · [bench/harness.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:93)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:54)
 
 ```cpp
-  std::string error;
+  // Every point of the surface is within this of the exact one.
+  double error = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ParseOutcome]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_251
+#graphify/code #graphify/EXTRACTED #community/Community_258

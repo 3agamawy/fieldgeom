@@ -1,0 +1,41 @@
+---
+source_file: "apps/service/service.cpp"
+type: "code"
+community: "Community 32"
+location: "L79"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_32
+---
+
+# body_of()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[service.cpp]] · [apps/service/service.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:79)
+
+```cpp
+JsonValue body_of(const Request& q) {
+  JsonValue v;
+  JsonError e;
+  if (!parse_json(q.body, v, e)) throw Refused(400, "the request is not JSON: " + e.message);
+  if (v.type != JsonValue::Type::Object) throw Refused(400, "the request is not a JSON object");
+  return v;
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-pick()]] - `calls` [EXTRACTED]
+- [[dot-probe()_3]] - `calls` [EXTRACTED]
+- [[dot-slice()]] - `calls` [EXTRACTED]
+- [[dot-surface()_6]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[Request_1]] - `references` [EXTRACTED]
+- [[parse_json()]] - `calls` [INFERRED]
+- [[service.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_32

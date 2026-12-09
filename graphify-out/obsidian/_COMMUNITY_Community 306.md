@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_11]] - code - include/fieldgeom/brep/brick_tree.h
-- [[error_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[side_11]] - code - include/fieldgeom/brep/brick_tree.h
-- [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[Build it]] - document - docs/RUNBOOK.md
+- [[RUNBOOK]] - document - docs/RUNBOOK.md
+- [[Runbook the web viewer]] - document - docs/RUNBOOK.md
+- [[Start it]] - document - docs/RUNBOOK.md
+- [[What to try]] - document - docs/RUNBOOK.md
+- [[When something is wrong]] - document - docs/RUNBOOK.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +27,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_306
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-
-## Top bridge nodes
-- [[Fate]] - degree 8, connects to 2 communities

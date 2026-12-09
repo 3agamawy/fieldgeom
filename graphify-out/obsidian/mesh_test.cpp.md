@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/mesh_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp) · 273 lines
+File [tests/mesh_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp) · 306 lines
 
 Recent commits:
 
+- 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // The drawn surface of a field (fieldgeom/mesh): docs/specs/P2.md, criterion 39.
 ```
 
-> [!abstract]- Full source (273 lines)
+> [!abstract]- Full source (306 lines)
 > ```cpp
 > // The drawn surface of a field (fieldgeom/mesh): docs/specs/P2.md, criterion 39.
 > #include <gtest/gtest.h>
@@ -272,6 +273,39 @@ Opening comment:
 >   EXPECT_EQ(wrong, 0u);
 > }
 >
+> // Where one face runs smoothly into the next there is no edge for the triangles to follow. They are
+> // cut there, so that a face has its own colour up to its end and not beyond.
+> TEST(Mesh, ATriangleCarriesTheFaceItLiesOn) {
+>   for (const std::string& path :
+>        {shape("milled_part.shape.json"), std::string(FG_TEST_DATA_DIR) + "/step/bracket.stp"}) {
+>     const Drawn d = draw(path);
+>     const Surface& s = d.surface;
+>     ASSERT_FALSE(s.triangles.empty());
+>     std::mt19937_64 rng(7);
+>     std::uniform_real_distribution<double> u(0.05, 1.0);
+>     double all = 0.0;
+>     double wrong = 0.0;
+>     const auto field = d.scene->field();
+>     for (std::size_t i = 0; i < s.triangles.size(); i += 21) {
+>       const std::uint32_t* c = &s.triangles[i];
+>       const Vec3& a = s.points[c[0]];
+>       const Vec3 n = cross(s.points[c[1]] - a, s.points[c[2]] - a);
+>       const double w[3] = {u(rng), u(rng), u(rng)};
+>       const Vec3 at =
+>           (w[0] * a + w[1] * s.points[c[1]] + w[2] * s.points[c[2]]) / (w[0] + w[1] + w[2]);
+>       const fg::eval::Sample there = fg::query::probe(*field, at);
+>       all += 0.5 * norm(n);
+>       if (there.patch != s.patches[s.patch[c[0]]]) wrong += 0.5 * norm(n);
+>       ASSERT_EQ(s.patch[c[0]], s.patch[c[1]]);
+>       ASSERT_EQ(s.patch[c[0]], s.patch[c[2]]);
+>     }
+>     std::cout << "[ measured ] " << path.substr(path.find_last_of('/') + 1) << ": "
+>               << s.triangles.size() / 3 << " triangles, " << 100.0 * wrong / all
+>               << "% of the area with a neighbour's face\n";
+>     EXPECT_LT(wrong / all, 0.0005);
+>   }
+> }
+>
 > TEST(Mesh, TheSameWhateverTheNumberOfThreads) {
 >   const Surface a = draw(shape("demo_block.shape.json"), 1).surface;
 >   const Surface b = draw(shape("demo_block.shape.json"), 7).surface;
@@ -305,9 +339,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_11]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Drawn]] - `contains` [EXTRACTED]
-- [[TEST()_22]] - `contains` [EXTRACTED]
+- [[TEST()_21]] - `contains` [EXTRACTED]
 - [[Triangle]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
@@ -315,26 +349,26 @@ Opening comment:
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[distance_to_triangle()]] - `contains` [EXTRACTED]
 - [[distance_to_true()]] - `contains` [EXTRACTED]
-- [[draw()_1]] - `contains` [EXTRACTED]
+- [[draw()_2]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[farthest_drawn_point()]] - `contains` [EXTRACTED]
 - [[farthest_true_point()]] - `contains` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_9]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[open_sides()]] - `contains` [EXTRACTED]
-- [[print()]] - `contains` [EXTRACTED]
+- [[print()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape()_2]] - `contains` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
-- [[triangle()]] - `contains` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
+- [[triangle()_1]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 - [[volume()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

@@ -48,15 +48,13 @@ Tri torus_to_ring(const FaceSet::Data& d, const PFace& f, const IVec3& q, int ri
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
-- [[direction()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [INFERRED]

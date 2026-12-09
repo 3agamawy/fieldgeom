@@ -18,7 +18,7 @@ in [[probe.cpp]] · [apps/fg/probe.cpp:168](vscode://file/C:/Users/3agamawy/fiel
 
 ```cpp
 void vector(JsonWriter& w, const Vec3& v) {
-  w.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
+  w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
 }
 ```
 <!-- context:end -->
@@ -27,6 +27,6 @@ void vector(JsonWriter& w, const Vec3& v) {
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
+- [[sample_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

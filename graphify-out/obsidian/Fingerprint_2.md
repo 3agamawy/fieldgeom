@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 225"
+community: "Community 107"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_107
 ---
 
 # Fingerprint
@@ -13,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[data.ts]] · [apps/web/src/data.ts:22](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:22)
+
+```text
+export interface Fingerprint { code: string; complete: boolean; missing: string; equation: string }
+```
 <!-- context:end -->
 
 ## Connections
-- [[brepfingerprint.cpp]] - `imports` [EXTRACTED]
-- [[check()_1]] - `references` [EXTRACTED]
-- [[cli_test.cpp]] - `imports` [EXTRACTED]
-- [[view.cpp]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[panels.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_107

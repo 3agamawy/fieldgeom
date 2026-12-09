@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
-location: "L813"
+community: "Community 179"
+location: "L815"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_179
 ---
 
 # sheets_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:813](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:813)
+in [[surface.cpp]] · [src/mesh/surface.cpp:815](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:815)
 
 ```cpp
   std::vector<std::vector<Sheet>> sheets_;  // by corner: the surfaces that pass through its cell
@@ -24,4 +24,4 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:813](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[Builder_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_179

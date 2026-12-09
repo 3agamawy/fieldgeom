@@ -51,6 +51,5 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:521](vscode://file/C:
 - [[dot-meet()]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_2]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

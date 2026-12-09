@@ -30,13 +30,13 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:400](vscode://file/C:
 
 ## Connections
 - [[dot-active()]] - `calls` [EXTRACTED]
-- [[dot-add()_8]] - `calls` [EXTRACTED]
+- [[dot-add()_9]] - `calls` [EXTRACTED]
 - [[dot-blank()]] - `calls` [EXTRACTED]
 - [[dot-clear_of()]] - `calls` [EXTRACTED]
 - [[dot-corner()_1]] - `calls` [EXTRACTED]
 - [[dot-find_pairs()]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_49]] - `references` [EXTRACTED]
+- [[uint32_t_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

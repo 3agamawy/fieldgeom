@@ -101,16 +101,16 @@ Opening comment:
 
 ## Connections
 - [[Memory]] - `contains` [EXTRACTED]
-- [[Model_15]] - `imports` [EXTRACTED]
 - [[Table]] - `contains` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_173

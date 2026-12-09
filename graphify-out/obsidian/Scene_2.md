@@ -55,7 +55,7 @@ class Scene:
 - [[dot-__init__()_7]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `references` [EXTRACTED]
-- [[dot-load()_3]] - `references` [EXTRACTED]
+- [[dot-load()_4]] - `references` [EXTRACTED]
 - [[dot-load_bytes()]] - `calls` [EXTRACTED]
 - [[dot-simulate()_2]] - `references` [EXTRACTED]
 - [[A part, a fixture or anything else that was loaded.]] - `rationale_for` [EXTRACTED]

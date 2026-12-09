@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 239"
+community: "Community 124"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_124
 ---
 
 # card
@@ -24,4 +24,4 @@ in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:35](vscode://file/C:/User
 ## Connections
 - [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_124

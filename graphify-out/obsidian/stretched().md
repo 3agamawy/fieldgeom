@@ -30,8 +30,8 @@ Model stretched(Model m, Vec3 way, double at, double by) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_13]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[Model_17]] - `references` [EXTRACTED]
+- [[TEST()_15]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 

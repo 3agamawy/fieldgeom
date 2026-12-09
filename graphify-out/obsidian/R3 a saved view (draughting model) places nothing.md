@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 144"
+community: "Community 133"
 location: "L129"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_144
+  - community/Community_133
 ---
 
 # R3: a saved view (draughting model) places nothing
@@ -16,12 +16,12 @@ tags:
 
 **Why:** Two public NIST files read with phantom components before
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Process
-> | # | Decision | Why |
-> |---|---|---|
-> | P2 | **Git author identity is set for this repository only** | No global identity existed and commits need one. Nothing global was changed |
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Reader, report and view, as built in P1
+> | # | Decision | Why | Cost to change |
+> |---|---|---|---|
+> | R2 | **A part is one group of representations that describe the same shape.** Placements come from the relationship between two representations or from a mapped item, whichever the file uses | Both assembly mechanisms give the same tree. Tested on generated files of both kinds | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
+Open in VS Code: [docs/DECISIONS.md:141](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:141)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldge
 - [[Reader]] - `rationale_for` [INFERRED]
 - [[Reader, report and view decisions as built in P1 (R1 to R9)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_144
+#graphify/rationale #graphify/INFERRED #community/Community_133

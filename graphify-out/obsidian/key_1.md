@@ -1,0 +1,27 @@
+---
+source_file: "apps/service/service.cpp"
+type: "code"
+community: "Community 32"
+location: "L690"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_32
+---
+
+# key
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[service.cpp]] · [apps/service/service.cpp:690](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:690)
+
+```cpp
+  std::string key;
+```
+<!-- context:end -->
+
+## Connections
+- [[impl__1]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_32

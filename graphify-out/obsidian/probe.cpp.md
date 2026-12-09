@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 26"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_225
 ---
 
 # probe.cpp
@@ -18,6 +18,7 @@ File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe
 
 Recent commits:
 
+- 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
@@ -196,17 +197,19 @@ Recent commits:
 > }
 >
 > void vector(JsonWriter& w, const Vec3& v) {
->   w.begin_array(true).number(v.x).number(v.y).number(v.z).end_array();
+>   w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
 > }
 >
-> void write_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
->                 const std::optional<query::Closest>& closest, JsonWriter& w) {
+> }  // namespace
+>
+> void sample_json(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
+>                  const std::optional<query::Closest>& closest, JsonWriter& w) {
 >   const Named n = name(scene, s);
 >   w.begin_object();
 >   w.key("point");
 >   vector(w, p);
->   w.key("value").number(s.value);
->   w.key("error_bound").number(s.error_bound);
+>   w.key("value").exact(s.value);
+>   w.key("error_bound").exact(s.error_bound);
 >   w.key("status").text(eval::to_string(s.status));
 >   w.key("side").text(side_of(s));
 >   w.key("gradient");
@@ -249,8 +252,6 @@ Recent commits:
 >   }
 >   w.end_object();
 > }
->
-> }  // namespace
 >
 > int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
 >   const auto usage = [&](const std::string& why) {
@@ -353,7 +354,7 @@ Recent commits:
 >     w.key("sign").text("negative inside");
 >     w.key("points").begin_array();
 >     for (std::size_t i = 0; i < points.size(); ++i) {
->       write_json(*scene, points[i], samples[i], closest, w);
+>       sample_json(*scene, points[i], samples[i], closest, w);
 >     }
 >     w.end_array();
 >     w.end_object();
@@ -372,9 +373,9 @@ Recent commits:
 
 ## Connections
 - [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `rationale_for` [INFERRED]
-- [[Model_15]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
@@ -384,18 +385,18 @@ Recent commits:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
 - [[number()_1]] - `contains` [EXTRACTED]
-- [[optional_1]] - `imports` [EXTRACTED]
+- [[optional_2]] - `imports` [EXTRACTED]
 - [[probe()_1]] - `contains` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[read_points()]] - `contains` [EXTRACTED]
+- [[sample_json()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
-- [[string_view_34]] - `imports` [EXTRACTED]
+- [[string_view_37]] - `imports` [EXTRACTED]
 - [[text_of()_1]] - `contains` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
-- [[write_json()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_225

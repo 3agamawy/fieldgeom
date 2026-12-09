@@ -20,7 +20,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[add_pose()]] - `references` [EXTRACTED]
 - [[is_open()]] - `references` [EXTRACTED]
 - [[look_closer()]] - `references` [EXTRACTED]
-- [[merge()]] - `references` [EXTRACTED]
+- [[merge()_1]] - `references` [EXTRACTED]
 - [[nearer()]] - `references` [EXTRACTED]
 - [[needs_look()]] - `references` [EXTRACTED]
 - [[score_design()]] - `references` [EXTRACTED]

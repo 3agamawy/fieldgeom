@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "tests/bricks_test.cpp"
 type: "code"
-community: "Community 80"
-location: "L95"
+community: "Community 48"
+location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_48
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:95)
+in [[bricks_test.cpp]] · [tests/bricks_test.cpp:314](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:314)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[Group_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_48

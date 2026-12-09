@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 293"
+community: "Community 47"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_47
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,600 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,610 lines
 
 Recent commits:
 
+- 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
 - 2026-12-08 · `0e5ceb98b` · Report: small changes with a fixture, and simulations an AI can call
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
 - 2026-12-06 · `b1a776440` · docs: part 2d as built, its report and decisions E1 to E15
 - 2026-12-05 · `536867b9f` · docs: step 2c as built, and its part of the report
-- 2026-12-05 · `b718c762d` · docs: step 2b as built, and its part of the report
-- and 7 earlier
+- and 8 earlier
 
 ### Full text
 
@@ -1348,6 +1348,13 @@ struct ImportResult {
 
 ###### 12.6 Service interface
 
+**As built in P4** (`apps/service/service.h` lists every request): models, jobs, probes and clicks as
+planned. Different from the plan below: uploads stay in memory and are never written to disk, progress
+is asked for (`GET /api/v1/state`) instead of streamed, and meshes, cuts and maps travel in one small
+container of plain arrays (`apps/service/pack.h`) instead of glTF. The service listens on 127.0.0.1
+only, makes a new key at each start, and refuses a request without the key, from another origin or
+under another host name. Projects, commands and undo come with the phases that need them.
+
 The service is a thin process around one `Engine`. Its protocol is versioned (`/api/v1/...`) and
 described by a schema file in the repository, from which client code is checked.
 
@@ -1367,6 +1374,9 @@ small JSON header.
 ##### 13. The web application
 
 ###### 13.1 Proposed stack and licences
+
+In use since P4, with the changes in `DECISIONS.md` (T11): esbuild instead of Vite and Vitest, no
+nlohmann/json.
 
 Every licence below was read from the project's repository through the GitHub API on 2026-12-03,
 unless marked otherwise.
@@ -1645,6 +1655,7 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - `references` [EXTRACTED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
 - [[Sign convention negative inside (union = min)]] - `references` [EXTRACTED]
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [EXTRACTED]
@@ -1655,4 +1666,4 @@ a hash grid, matching faces across re-imports, and naming of split faces.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_293
+#graphify/document #graphify/EXTRACTED #community/Community_47

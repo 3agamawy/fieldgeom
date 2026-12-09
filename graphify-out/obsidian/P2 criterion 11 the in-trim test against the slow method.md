@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 293"
+community: "Community 204"
 location: "L151"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_204
 ---
 
 # P2 criterion 11: the in-trim test against the slow method
@@ -30,4 +30,4 @@ Groups it belongs to:
 - [[In-trim test is a surface point inside the face Three-valued, decided along the surface's coordinate curves]] - `references` [INFERRED]
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_293
+#graphify/concept #graphify/EXTRACTED #community/Community_204

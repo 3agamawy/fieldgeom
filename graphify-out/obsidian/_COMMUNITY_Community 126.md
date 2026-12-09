@@ -20,13 +20,13 @@ Where its members come from:
 - [[curves_2]] - code - tests/reader_test.cpp
 - [[edges_3]] - code - tests/reader_test.cpp
 - [[faces_4]] - code - tests/reader_test.cpp
-- [[id_1]] - code - tests/reader_test.cpp
+- [[id_2]] - code - tests/reader_test.cpp
 - [[length]] - code - tests/reader_test.cpp
 - [[measured]] - code - tests/reader_test.cpp
-- [[name_6]] - code - tests/reader_test.cpp
+- [[name_7]] - code - tests/reader_test.cpp
 - [[p_1]] - code - tests/reader_test.cpp
 - [[solids_3]] - code - tests/reader_test.cpp
-- [[stated_1]] - code - tests/reader_test.cpp
+- [[stated]] - code - tests/reader_test.cpp
 - [[surfaces]] - code - tests/reader_test.cpp
 - [[vertices_2]] - code - tests/reader_test.cpp
 

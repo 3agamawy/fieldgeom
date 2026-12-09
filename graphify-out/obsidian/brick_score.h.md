@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 111"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_173
 ---
 
 # brick_score.h
@@ -577,7 +577,7 @@ Opening comment:
 - [[Stand]] - `contains` [EXTRACTED]
 - [[add_pose()]] - `contains` [EXTRACTED]
 - [[apisimulate.h]] - `imports` [EXTRACTED]
-- [[ask()]] - `contains` [EXTRACTED]
+- [[ask()_1]] - `contains` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -592,9 +592,9 @@ Opening comment:
 - [[full_score()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[is_open()]] - `contains` [EXTRACTED]
-- [[least()_1]] - `contains` [EXTRACTED]
+- [[least()_2]] - `contains` [EXTRACTED]
 - [[look_closer()]] - `contains` [EXTRACTED]
-- [[merge()]] - `contains` [EXTRACTED]
+- [[merge()_1]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
 - [[needs_look()]] - `contains` [EXTRACTED]
 - [[operator()]] - `contains` [EXTRACTED]
@@ -603,9 +603,9 @@ Opening comment:
 - [[score_design()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[score_solid()]] - `contains` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[turn_of()]] - `contains` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_173

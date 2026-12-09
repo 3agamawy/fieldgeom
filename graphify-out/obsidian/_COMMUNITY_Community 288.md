@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 288
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Deferred_1]] - code - include/fieldgeom/io/importer.h
-- [[Ignored_2]] - code - include/fieldgeom/io/importer.h
-- [[Read]] - code - include/fieldgeom/io/importer.h
-- [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_3]] - code - include/fieldgeom/io/importer.h
-- [[Unsupported_1]] - code - include/fieldgeom/io/importer.h
-- [[function_5]] - code
-- [[importer.cpp]] - code - src/io/importer.cpp
-- [[measure()]] - code - src/io/report.cpp
-- [[to_string()_2]] - code - src/io/importer.cpp
-- [[uint64_t_23]] - code
-- [[visit()]] - code - src/io/importer.cpp
+- [[Answer_1]] - code - include/fieldgeom/prim/formula.h
+- [[face_27]] - code - include/fieldgeom/prim/formula.h
+- [[gx]] - code - include/fieldgeom/prim/formula.h
+- [[gy]] - code - include/fieldgeom/prim/formula.h
+- [[gz]] - code - include/fieldgeom/prim/formula.h
+- [[hi_10]] - code - include/fieldgeom/prim/formula.h
+- [[lo_11]] - code - include/fieldgeom/prim/formula.h
+- [[state_6]] - code - include/fieldgeom/prim/formula.h
+- [[step_5]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 3 edges to [[_COMMUNITY_Community 163]]
+- 1 edge to [[_COMMUNITY_Community 211]]
 
 ## Top bridge nodes
-- [[visit()]] - degree 7, connects to 3 communities
-- [[measure()]] - degree 4, connects to 3 communities
-- [[Treatment]] - degree 8, connects to 2 communities
-- [[importer.cpp]] - degree 4, connects to 2 communities
+- [[Answer_1]] - degree 12, connects to 2 communities

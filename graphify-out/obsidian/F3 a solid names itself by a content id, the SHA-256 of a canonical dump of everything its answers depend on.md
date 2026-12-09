@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F2 | **A face on a surface of revolution or of extrusion gets no box. Its solid then has no answer anywhere, and `face_set.unbounded` says so** | A box that is too small would certify wrong answers. The profile code these surfaces need comes with P5 or C1 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:157](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:157)
+Open in VS Code: [docs/DECISIONS.md:155](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:155)
 <!-- context:end -->
 
 ## Connections

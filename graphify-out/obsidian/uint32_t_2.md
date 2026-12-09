@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 103"
+community: "Community 104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_104
 ---
 
 # uint32_t
@@ -17,9 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-blob()]] - `references` [EXTRACTED]
-- [[dot-same_skin()]] - `references` [EXTRACTED]
-- [[Element]] - `references` [EXTRACTED]
-- [[Place_3]] - `references` [EXTRACTED]
+- [[TriangleMesh]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_104

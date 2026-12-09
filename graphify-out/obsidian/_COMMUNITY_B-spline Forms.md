@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # B-spline Forms
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 
 - [[interval_test.cpp|tests/interval_test.cpp]]: 16
 - names from outside the repository: 11
+- [[interval.h|include/fieldgeom/core/interval.h]]: 2
 <!-- context:end -->
 
 ## Members
@@ -26,8 +27,9 @@ Where its members come from:
 - [[OperationsThatAreExactByNatureAddNoWidth]] - code
 - [[PointOperationsEncloseTheExactResultWithinOneStep]] - code
 - [[RoundsToNearestWithoutContractionOrReassociation]] - code
-- [[TEST()_27]] - code - tests/interval_test.cpp
+- [[TEST()_26]] - code - tests/interval_test.cpp
 - [[ZeroAndInfinity]] - code
+- [[certainly_less()]] - code - include/fieldgeom/core/interval.h
 - [[cfenv]] - concept
 - [[encloses()]] - code - tests/interval_test.cpp
 - [[err_sign]] - code - tests/interval_test.cpp
@@ -39,11 +41,12 @@ Where its members come from:
 - [[mt19937_64_12]] - code
 - [[one_step_wide()]] - code - tests/interval_test.cpp
 - [[pick()]] - code - tests/interval_test.cpp
+- [[possibly_less()]] - code - include/fieldgeom/core/interval.h
 - [[random_interval()]] - code - tests/interval_test.cpp
 - [[random_value()]] - code - tests/interval_test.cpp
 - [[rounded_1]] - code - tests/interval_test.cpp
 - [[sign()]] - code - tests/interval_test.cpp
-- [[unit()_5]] - code - tests/interval_test.cpp
+- [[unit()_6]] - code - tests/interval_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,14 +56,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 108]]
+- 11 edges to [[_COMMUNITY_Community 322]]
+- 5 edges to [[_COMMUNITY_Community 284]]
 - 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[interval_test.cpp]] - degree 20, connects to 3 communities
-- [[TEST()_27]] - degree 24, connects to 1 community
+- [[TEST()_26]] - degree 24, connects to 2 communities
+- [[interval_test.cpp]] - degree 20, connects to 2 communities
+- [[certainly_less()]] - degree 5, connects to 2 communities
+- [[possibly_less()]] - degree 5, connects to 2 communities
 - [[pick()]] - degree 5, connects to 1 community
-- [[random_interval()]] - degree 5, connects to 1 community
-- [[encloses()]] - degree 4, connects to 1 community

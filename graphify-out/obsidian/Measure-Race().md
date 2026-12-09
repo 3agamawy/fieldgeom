@@ -34,7 +34,7 @@ function Measure-Race($program, $designs, $what) {
 
 ## Connections
 - [[Measure-Gpu()]] - `calls` [EXTRACTED]
-- [[Say()]] - `calls` [EXTRACTED]
+- [[Say()_1]] - `calls` [EXTRACTED]
 - [[run.ps1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_257

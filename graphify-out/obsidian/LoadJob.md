@@ -39,6 +39,7 @@ class LoadJob final : public Job {
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - `rationale_for` [INFERRED]
 - [[Job]] - `inherits` [EXTRACTED]
 - [[LoadJobscene()]] - `method` [EXTRACTED]
+- [[Model_2]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[load_model()]] - `references` [INFERRED]
 

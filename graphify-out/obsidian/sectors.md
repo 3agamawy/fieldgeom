@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/feature/check.h"
 type: "code"
 community: "Community 100"
-location: "L67"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:67)
+in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/check.h:51)
 
 ```cpp
-  std::uint32_t samples = 20000;          // seeded points per leaf of a primitive
-  std::uint32_t imported_samples = 4000;  // per imported solid, which answers more slowly
-  std::uint32_t sectors = 72;             // 5 degrees each
+  std::uint32_t unknown = 0;     // the field gave no bound there
+  std::uint32_t bound_only = 0;  // of shown and covered: answered with a bound only
+  std::uint32_t sectors = 0;     // Ring: sectors around the axis that hold a sample
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CheckOptions]] - `defines` [EXTRACTED]
+- [[FaceCheck]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 140"
-location: "L120"
+community: "Community 122"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_122
 ---
 
 # count
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:120)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:71)
 
 ```cpp
-  std::uint32_t first;  // its boundary, in PartsT::uses
-  std::uint32_t count;  // none: the face is the whole surface
+  std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceT]] - `defines` [EXTRACTED]
+- [[Node_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_122

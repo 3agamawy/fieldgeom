@@ -101,16 +101,14 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[aim()]] - `calls` [EXTRACTED]
 - [[aim_radial()]] - `calls` [EXTRACTED]
-- [[expect_foot()]] - `calls` [INFERRED]
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[local()]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
-- [[turned()_1]] - `calls` [EXTRACTED]
+- [[turned()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

@@ -28,6 +28,6 @@ JobState Job::wait() {
 - [[Job]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[progress]] - `calls` [EXTRACTED]
+- [[progress_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

@@ -33,6 +33,7 @@ IVec3 aim(const Interval& x, const Interval& y, const Interval& z) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]

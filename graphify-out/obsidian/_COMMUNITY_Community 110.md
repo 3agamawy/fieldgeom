@@ -32,10 +32,10 @@ Where its members come from:
 - [[at_]] - code - src/core/json_value.cpp
 - [[line__1]] - code - src/core/json_value.cpp
 - [[line_start__1]] - code - src/core/json_value.cpp
-- [[size_t_2]] - code
-- [[string_1]] - code
+- [[size_t_3]] - code
+- [[string_3]] - code
 - [[text_]] - code - src/core/json_value.cpp
-- [[uint32_t_4]] - code
+- [[uint32_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,7 +48,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 96]]
 - 5 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Parser]] - degree 25, connects to 2 communities

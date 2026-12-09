@@ -57,8 +57,8 @@ struct Scratch {
 - [[stamp]] - `defines` [EXTRACTED]
 - [[through]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
-- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 - [[uses_3]] - `defines` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

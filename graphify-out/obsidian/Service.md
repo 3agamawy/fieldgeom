@@ -1,0 +1,57 @@
+---
+source_file: "apps/service/service.h"
+type: "code"
+community: "Community 245"
+location: "L41"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_245
+---
+
+# Service
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::service::Service` · in [[service.h]] · [apps/service/service.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:41)
+
+```cpp
+class Service {
+ public:
+  explicit Service(const Config& config);
+  ~Service();  // stops
+  Service(const Service&) = delete;
+  Service& operator=(const Service&) = delete;
+
+  bool start();  // false: the port is taken. Answers come from threads of its own
+  void wait();   // until somebody calls stop()
+  void stop();
+
+  int port() const;
+  const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
+  std::string url() const;         // for the browser, with the key
+
+ private:
+  struct Impl;
+  std::unique_ptr<Impl> impl_;
+};
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-Service()]] - `method` [EXTRACTED]
+- [[dot-key()_1]] - `method` [EXTRACTED]
+- [[dot-operator=()_6]] - `method` [EXTRACTED]
+- [[dot-port()]] - `method` [EXTRACTED]
+- [[dot-start()]] - `method` [EXTRACTED]
+- [[dot-stop()]] - `method` [EXTRACTED]
+- [[dot-url()]] - `method` [EXTRACTED]
+- [[dot-wait()_1]] - `method` [EXTRACTED]
+- [[Impl_2]] - `references` [EXTRACTED]
+- [[ServiceTest]] - `references` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
+- [[service.h]] - `contains` [EXTRACTED]
+- [[unique_ptr_11]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_245

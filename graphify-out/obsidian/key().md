@@ -28,6 +28,6 @@ __device__ inline unsigned long long key(const Score& s) {
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[keep_nearest()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]
-- [[post()]] - `calls` [EXTRACTED]
+- [[post()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

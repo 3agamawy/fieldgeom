@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 69"
-location: "L290"
+community: "Community 215"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_215
 ---
 
 # table
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:290](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:290)
+in [[service.cpp]] · [apps/service/service.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:109)
 
 ```cpp
-  fg::boundary::Table table;
+  std::mutex mutex;  // for what follows, and for waiting on the job
+  cli::PatchTable table;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `defines` [EXTRACTED]
+- [[Model_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_215

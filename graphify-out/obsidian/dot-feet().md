@@ -28,9 +28,9 @@ tags:
 
 ## Connections
 - [[dot-H()]] - `calls` [EXTRACTED]
-- [[dot-corners()_2]] - `calls` [EXTRACTED]
+- [[dot-corners()_4]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[Corners]] - `references` [EXTRACTED]
+- [[Corners_3]] - `references` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[feet_of()]] - `calls` [INFERRED]

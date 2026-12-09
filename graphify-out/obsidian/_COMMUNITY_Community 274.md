@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 11
 ---
 
 # Community 274
 
-**Members:** 14 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_12]] - code
-- [[Model_14]] - code
-- [[brepfingerprint.cpp]] - code - src/brep/fingerprint.cpp
-- [[code_of()_1]] - code - src/brep/fingerprint.cpp
-- [[fingerprint()_2]] - code - src/brep/fingerprint.cpp
-- [[has_data()]] - code - src/brep/fingerprint.cpp
-- [[in_frame()]] - code - src/brep/fingerprint.cpp
-- [[is_conic()]] - code - include/fieldgeom/brep/model.h
-- [[pointers_of()]] - code - src/brep/fingerprint.cpp
-- [[seams_of()]] - code - src/brep/fingerprint.cpp
-- [[seen_from()]] - code - src/brep/fingerprint.cpp
-- [[string_57]] - code
-- [[uint32_t_47]] - code
-- [[uint64_t_22]] - code
+- [[Box_14]] - code - include/fieldgeom/compile/program.h
+- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
+- [[Cone_2]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_11]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_3]] - code - include/fieldgeom/compile/program.h
+- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
+- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_3]] - code - include/fieldgeom/compile/program.h
+- [[Torus_2]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,24 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 243]]
-- 2 edges to [[_COMMUNITY_Community 314]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 270]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 216]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[is_conic()]] - degree 8, connects to 6 communities
-- [[brepfingerprint.cpp]] - degree 17, connects to 5 communities
-- [[fingerprint()_2]] - degree 11, connects to 3 communities
-- [[code_of()_1]] - degree 7, connects to 3 communities
-- [[in_frame()]] - degree 7, connects to 3 communities
+- [[LeafKind]] - degree 17, connects to 4 communities

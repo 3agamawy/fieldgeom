@@ -1,12 +1,11 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: ""
 type: "code"
-community: "Community 211"
-location: "L97"
+community: "Community 216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_216
 ---
 
 # map
@@ -14,16 +13,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:97)
-
-```cpp
-  std::uint32_t grown = 0;             // it has a kOffset
-  float cell[3] = {0.0F, 0.0F, 0.0F};  // of the map, see cell_of(). 0: there can be no map
-  const Active* map = nullptr;         // what matters in each cell. Null: every step is done
-```
+`std::map` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
 <!-- context:end -->
 
 ## Connections
-- [[View_1]] - `defines` [EXTRACTED]
+- [[Checker]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_216

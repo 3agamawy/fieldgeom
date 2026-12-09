@@ -38,7 +38,7 @@ Pair both(const Solid& s, const Wrap& wrap) {
 ## Connections
 - [[Pair]] - `references` [EXTRACTED]
 - [[Solid_2]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Wrap]] - `references` [EXTRACTED]
 - [[only()]] - `calls` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]

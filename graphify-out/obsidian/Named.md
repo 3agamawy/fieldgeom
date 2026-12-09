@@ -32,22 +32,22 @@ struct Named {
 <!-- context:end -->
 
 ## Connections
-- [[Face_13]] - `references` [EXTRACTED]
+- [[Face_15]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[Node_7]] - `references` [EXTRACTED]
+- [[Node_6]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
-- [[Part_8]] - `references` [EXTRACTED]
+- [[Part_7]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[face_12]] - `defines` [EXTRACTED]
+- [[face_16]] - `defines` [EXTRACTED]
 - [[feature_1]] - `defines` [EXTRACTED]
 - [[info_1]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [EXTRACTED]
-- [[node_6]] - `defines` [EXTRACTED]
+- [[node_7]] - `defines` [EXTRACTED]
 - [[occurrence_1]] - `defines` [EXTRACTED]
-- [[owner_1]] - `defines` [EXTRACTED]
-- [[part_7]] - `defines` [EXTRACTED]
+- [[owner_2]] - `defines` [EXTRACTED]
+- [[part_8]] - `defines` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
-- [[surface_9]] - `defines` [EXTRACTED]
+- [[string_10]] - `references` [EXTRACTED]
+- [[surface_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

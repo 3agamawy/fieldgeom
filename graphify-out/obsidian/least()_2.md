@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 253"
-location: "L444"
+community: "Community 173"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_173
 ---
 
 # least()
@@ -14,32 +14,70 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:444](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:444)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:230](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:230)
 
 ```cpp
-// As min_of in eval/reference.cpp. A tie keeps the earlier shape.
-FG_HOT Slot least(const Slot& a, const Slot& b) {
-  const std::uint32_t upper = a.hi < b.hi ? a.facts : (b.hi < a.hi ? b.facts : (a.facts | b.facts));
-  Slot s;
-  s.lo = min_of(a.lo, b.lo);
-  s.hi = min_of(a.hi, b.hi);
-  s.facts = (upper & kUpper) | (s.lo > 0.0F ? a.facts & b.facts & kLower : 0U);
-  s.step = b.lo + b.hi < a.lo + a.hi ? b.step : a.step;
-  return s;
-}
+// The same for a design. Score::face is then 32 * step + face of its formula.
+struct DesignScorer {
+  const prim::formula::View& design;
+  std::uint32_t number;
+  const Ball* body;
+  const double* place;
+  const double* turn;
+  PoseScore& o;
+
+  FG_HD_MEMBER prim::formula::Point centre(std::uint32_t i) const {
+    const double b[3] = {static_cast<double>(body[i].x), static_cast<double>(body[i].y),
+                         static_cast<double>(body[i].z)};
+    return prim::formula::point(design,
+                                place[0] + (turn[0] * b[0] + turn[1] * b[1] + turn[2] * b[2]),
+                                place[1] + (turn[3] * b[0] + turn[4] * b[1] + turn[5] * b[2]),
+                                place[2] + (turn[6] * b[0] + turn[7] * b[1] + turn[8] * b[2]));
+  }
+  // No less than this is the clearance of a ball of which run() says `s`.
+  FG_HD_MEMBER float least(const prim::formula::Slot& s, float radius) const {
+    const float lo = prim::formula::at_least(s);
+    return lo > -kFar ? (lo - radius) - 4.8e-7F * (size(lo) + radius) : -kFar;
+  }
+  // Everything that can be said about ball i. Where that needs a closer look than kQuick, the least
+  // clearance that it can have, or else kFar.
+  template <prim::formula::Look kLook>
+  FG_HD_MEMBER float ask(std::uint32_t i) const {
+    namespace f = prim::formula;
+    const f::Point p = centre(i);
+    const f::Answer a = f::evaluate<kLook>(design, p);
+    const float radius = body[i].radius;
+    const bool exact = a.state == f::kExact;
+    if (a.hi < kFar) {
+      const float at = exact ? 0.5F * (a.hi + a.lo) : a.hi;
+      const float clearance = (at - radius) + 0.0F;
+      if (clearance < o.known.clearance) {
+        o.known.clearance = clearance;
+        o.known.bound = (exact ? 0.5F * (a.hi - a.lo) : 0.0F) + 4.8e-7F * (size(at) + radius);
+        o.known.ball = i;
+        o.known.face = 32U * a.step + a.face;
+        o.known.gx = a.gx;
+        o.known.gy = a.gy;
+        o.known.gz = a.gz;
+        o.known.solid = number;
+      }
+    }
+    const float least = a.lo > -kFar ? (a.lo - radius) - 4.8e-7F * (size(a.lo) + radius) : -kFar;
+    if constexpr (kLook == f::kQuick) {
+      if (!exact) {
+        return least;
+      }
+    }
+    float& into = exact ? o.known.at_least : o.vague;
+    into = smaller(into, least);
+    return kFar;
+  }
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
-- [[Hint]] - `references` [EXTRACTED]
-- [[Plain]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[greatest()]] - `calls` [EXTRACTED]
-- [[length()_1]] - `calls` [EXTRACTED]
-- [[max_of()]] - `calls` [EXTRACTED]
-- [[min_of()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[Slot_3]] - `references` [EXTRACTED]
+- [[brick_score.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_173

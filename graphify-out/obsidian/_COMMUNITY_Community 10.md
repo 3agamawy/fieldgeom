@@ -1,11 +1,11 @@
 ---
 type: community
-members: 51
+members: 52
 ---
 
 # Community 10
 
-**Members:** 51 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -27,7 +27,7 @@ Where its members come from:
 - [[Ent]] - code - src/step/schema.h
 - [[EntityInfo]] - code - src/step/schema.h
 - [[Ignored]] - code - src/step/schema.h
-- [[Known]] - code - src/step/schema.h
+- [[Known_1]] - code - src/step/schema.h
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
@@ -49,6 +49,7 @@ Where its members come from:
 - [[matches()]] - code - src/step/schema.cpp
 - [[name]] - code - src/step/schema.h
 - [[name_1]] - code - src/step/schema.cpp
+- [[pair_1]] - code
 - [[pattern]] - code - src/step/schema.cpp
 - [[role_1]] - code - src/step/schema.h
 - [[role_2]] - code - src/step/schema.h
@@ -74,18 +75,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 149]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 87]]
+- 16 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
 - [[Schema]] - degree 19, connects to 4 communities
 - [[schema.cpp]] - degree 16, connects to 4 communities
-- [[Ent]] - degree 14, connects to 4 communities
-- [[EntityInfo]] - degree 18, connects to 2 communities
+- [[Ent]] - degree 14, connects to 3 communities
 - [[Role]] - degree 10, connects to 2 communities
+- [[dot-principal()]] - degree 3, connects to 2 communities

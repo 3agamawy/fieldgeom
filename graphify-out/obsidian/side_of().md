@@ -26,9 +26,9 @@ const char* side_of(const eval::Sample& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_6]] - `references` [EXTRACTED]
+- [[Sample_9]] - `references` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
+- [[sample_json()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

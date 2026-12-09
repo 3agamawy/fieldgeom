@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
+community: "Community 22"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_41
+  - graphify/INFERRED
+  - community/Community_22
 ---
 
 # .direction()
@@ -29,5 +29,19 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 - [[dot-vector()_1]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[aim()]] - `calls` [INFERRED]
+- [[capsule_foot()]] - `calls` [INFERRED]
+- [[eval()]] - `calls` [INFERRED]
+- [[in_ruled()]] - `calls` [INFERRED]
+- [[in_sphere()]] - `calls` [INFERRED]
+- [[leaf_eval()]] - `calls` [INFERRED]
+- [[normal_at()]] - `calls` [INFERRED]
+- [[plane_foot()]] - `calls` [INFERRED]
+- [[prepare_torus_rings()]] - `calls` [INFERRED]
+- [[radial()]] - `calls` [INFERRED]
+- [[sphere_foot()]] - `calls` [INFERRED]
+- [[torus_along_ring()]] - `calls` [INFERRED]
+- [[torus_foot()]] - `calls` [INFERRED]
+- [[torus_to_ring()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/INFERRED #community/Community_22

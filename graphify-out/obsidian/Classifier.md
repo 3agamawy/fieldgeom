@@ -112,8 +112,8 @@ class Classifier {
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
-- [[map_4]] - `references` [EXTRACTED]
+- [[map_8]] - `references` [EXTRACTED]
 - [[memo_]] - `defines` [EXTRACTED]
-- [[uint64_t_36]] - `references` [EXTRACTED]
+- [[uint64_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

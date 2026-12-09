@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 242"
+community: "Community 293"
 location: "L101"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_242
+  - community/Community_293
 ---
 
 # N8: the GPU backend is CUDA 12.x behind the backend interface
@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N7 | **Culling is value-preserving: a primitive is dropped only when ranges prove it cannot win** | Makes "identical with and without culling" true by construction | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:115](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:115)
+Open in VS Code: [docs/DECISIONS.md:113](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:113)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/DECISIONS.md:115](vscode://file/C:/Users/3agamawy/fieldge
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 - [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - `references` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_242
+#graphify/rationale #graphify/INFERRED #community/Community_293

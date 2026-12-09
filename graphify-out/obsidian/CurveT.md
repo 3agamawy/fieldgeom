@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 106"
+community: "Community 193"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_193
 ---
 
 # CurveT
@@ -37,30 +37,30 @@ struct CurveT {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_6]] - `references` [EXTRACTED]
+- [[dot-add()_7]] - `references` [EXTRACTED]
 - [[dot-beats()]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[err]] - `defines` [EXTRACTED]
+- [[err_2]] - `defines` [EXTRACTED]
 - [[fat]] - `defines` [EXTRACTED]
 - [[flags]] - `defines` [EXTRACTED]
-- [[hi]] - `defines` [EXTRACTED]
-- [[kind_5]] - `defines` [EXTRACTED]
+- [[hi_5]] - `defines` [EXTRACTED]
+- [[kind_12]] - `defines` [EXTRACTED]
 - [[len]] - `defines` [EXTRACTED]
-- [[lo]] - `defines` [EXTRACTED]
+- [[lo_5]] - `defines` [EXTRACTED]
 - [[n0]] - `defines` [EXTRACTED]
 - [[n1]] - `defines` [EXTRACTED]
 - [[near_to()]] - `references` [EXTRACTED]
-- [[o]] - `defines` [EXTRACTED]
-- [[off]] - `defines` [EXTRACTED]
-- [[radius]] - `defines` [EXTRACTED]
+- [[o_4]] - `defines` [EXTRACTED]
+- [[off_2]] - `defines` [EXTRACTED]
+- [[radius_2]] - `defines` [EXTRACTED]
 - [[span()]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
-- [[v0]] - `defines` [EXTRACTED]
-- [[v1]] - `defines` [EXTRACTED]
-- [[z]] - `defines` [EXTRACTED]
+- [[uint32_t_4]] - `references` [EXTRACTED]
+- [[v0_4]] - `defines` [EXTRACTED]
+- [[v1_4]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_193

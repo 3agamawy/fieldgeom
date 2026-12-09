@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_40
 ---
 
 # bricks_build.cpp
@@ -924,11 +924,11 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[grows_at()]] - `contains` [EXTRACTED]
 - [[left_of()]] - `contains` [EXTRACTED]
-- [[mutex_12]] - `imports` [EXTRACTED]
+- [[mutex_16]] - `imports` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
-- [[thread_2]] - `imports` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
 - [[unordered_map_6]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_40

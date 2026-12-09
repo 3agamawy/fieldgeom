@@ -41,6 +41,7 @@ class EvalJob final : public Job {
 - [[EvalJobsamples()]] - `method` [EXTRACTED]
 - [[F9 jobs are typed (ImportJob, LoadJob, EvalJob) and give their result only after success; interface 0.2.0]] - `rationale_for` [INFERRED]
 - [[Job]] - `inherits` [EXTRACTED]
+- [[Work]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

@@ -25,7 +25,7 @@ Vec3 placed(const Frame3& f, double scale, Vec3 q) {
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 

@@ -32,7 +32,7 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:73](vscode://file/C:/Users/3ag
 - [[dot-value()_1]] - `calls` [EXTRACTED]
 - [[Parser]] - `method` [EXTRACTED]
 - [[evaluate()_4]] - `calls` [INFERRED]
-- [[string_view_33]] - `references` [EXTRACTED]
+- [[string_view_36]] - `references` [EXTRACTED]
 - [[vote()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_110

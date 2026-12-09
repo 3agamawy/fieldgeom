@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 153"
-location: "L702"
+community: "Community 25"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_25
 ---
 
 # .along()
@@ -14,26 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::along` · in [[patch.cpp]] · [src/brep/patch.cpp:702](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:702)
+in [[formula.cpp]] · [src/compile/formula.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:149)
 
 ```cpp
-  // A lower bound of the distance to the part: how far it is at least along the way n.
-  double along(const Control* c, const Vec3& n) const {
-    const double at = dot(p_, n);
-    double least = kInf;
-    for (std::size_t i = 0; i < size_; ++i) {
-      const double one = (c[i].x * n.x + c[i].y * n.y + c[i].z * n.z) / c[i].w - at;
-      least = std::min(least, one);
-    }
-    return least - err_;
+  static double along(const Shape& a, int i, const Shape& b, int j) {
+    return a.turn[i][0] * b.turn[j][0] + a.turn[i][1] * b.turn[j][1] + a.turn[i][2] * b.turn[j][2];
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-settle()_1]] - `calls` [EXTRACTED]
-- [[Control]] - `references` [EXTRACTED]
-- [[PatchSolver]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
+- [[dot-deepen()]] - `calls` [EXTRACTED]
+- [[dot-find_one()]] - `calls` [EXTRACTED]
+- [[dot-same_turn()]] - `calls` [EXTRACTED]
+- [[Plates]] - `method` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_25

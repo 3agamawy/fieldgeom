@@ -29,7 +29,7 @@ FG_HOT Near near_of(const Step& l, const Point& p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
@@ -40,6 +40,6 @@ FG_HOT Near near_of(const Step& l, const Point& p) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_1]] - `calls` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
-- [[times()_2]] - `calls` [EXTRACTED]
+- [[times()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

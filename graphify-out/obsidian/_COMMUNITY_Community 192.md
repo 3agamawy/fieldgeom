@@ -1,11 +1,11 @@
 ---
 type: community
-members: 2
+members: 16
 ---
 
 # Community 192
 
-**Members:** 2 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-ends()]] - code - tools/gen_step_fixtures.py
-- [[Start and end vertex of one use of an edge.]] - rationale - tools/gen_step_fixtures.py
+- [[allowImportingTsExtensions]] - code - apps/web/tsconfig.json
+- [[compilerOptions]] - code - apps/web/tsconfig.json
+- [[include]] - code - apps/web/tsconfig.json
+- [[jsx]] - code - apps/web/tsconfig.json
+- [[lib]] - code - apps/web/tsconfig.json
+- [[module]] - code - apps/web/tsconfig.json
+- [[moduleResolution]] - code - apps/web/tsconfig.json
+- [[noEmit]] - code - apps/web/tsconfig.json
+- [[noUncheckedIndexedAccess]] - code - apps/web/tsconfig.json
+- [[noUnusedLocals]] - code - apps/web/tsconfig.json
+- [[skipLibCheck]] - code - apps/web/tsconfig.json
+- [[strict]] - code - apps/web/tsconfig.json
+- [[target]] - code - apps/web/tsconfig.json
+- [[tsconfig.json]] - code - apps/web/tsconfig.json
+- [[types_1]] - code - apps/web/tsconfig.json
+- [[verbatimModuleSyntax]] - code - apps/web/tsconfig.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,9 +37,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_192
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 23]]
-
-## Top bridge nodes
-- [[dot-ends()]] - degree 2, connects to 1 community

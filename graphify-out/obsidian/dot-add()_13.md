@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 232"
-location: "L978"
+community: "Community 82"
+location: "L214"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_232
+  - graphify/INFERRED
+  - community/Community_82
 ---
 
 # .add()
@@ -14,24 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:978](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:978)
+`fg::gpu::Again::add` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:214](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:214)
 
-```python
-    def add(self, text):
-        self.items.append([self.next, text])
-        self.next += 1
-        return self.next - 1
+```text
+  __device__ void add(unsigned i) const { list[atomicAdd(count, 1U)] = i; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `calls` [EXTRACTED]
-- [[dot-context()]] - `calls` [EXTRACTED]
-- [[dot-direction()_1]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[dot-point()_2]] - `calls` [EXTRACTED]
-- [[dot-product()_1]] - `calls` [EXTRACTED]
-- [[dot-reserve()]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[Again]] - `method` [EXTRACTED]
+- [[ask()_4]] - `calls` [INFERRED]
+- [[look_at_designs()]] - `calls` [INFERRED]
+- [[score_poses()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/INFERRED #community/Community_82

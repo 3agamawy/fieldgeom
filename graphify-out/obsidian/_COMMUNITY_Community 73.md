@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 13
 ---
 
 # Community 73
 
-**Members:** 17 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_15]] - code - include/fieldgeom/compile/program.h
-- [[Max_3]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_16]] - code - include/fieldgeom/compile/program.h
+- [[Max_2]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_3]] - code - include/fieldgeom/compile/program.h
+- [[Min_2]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
@@ -26,11 +26,7 @@ Where its members come from:
 - [[a_7]] - code - include/fieldgeom/compile/program.h
 - [[b_7]] - code - include/fieldgeom/compile/program.h
 - [[c_7]] - code - include/fieldgeom/compile/program.h
-- [[codes()_2]] - code - tests/compile_test.cpp
-- [[op_6]] - code - include/fieldgeom/compile/program.h
-- [[ops()]] - code - tests/compile_test.cpp
-- [[string_88]] - code
-- [[vector_96]] - code
+- [[op_8]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +36,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 271]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
 - [[Instr]] - degree 9, connects to 4 communities
-- [[codes()_2]] - degree 5, connects to 3 communities
-- [[ops()]] - degree 5, connects to 3 communities
-- [[Op_1]] - degree 10, connects to 1 community
+- [[Op_1]] - degree 9, connects to 1 community

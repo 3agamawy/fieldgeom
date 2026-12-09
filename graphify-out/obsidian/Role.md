@@ -33,7 +33,7 @@ enum class Role : std::uint8_t {
 - [[Deferred]] - `case_of` [EXTRACTED]
 - [[EntityInfo]] - `references` [EXTRACTED]
 - [[Ignored]] - `case_of` [EXTRACTED]
-- [[Known]] - `case_of` [EXTRACTED]
+- [[Known_1]] - `case_of` [EXTRACTED]
 - [[RawClass]] - `references` [EXTRACTED]
 - [[Readerrole()]] - `references` [EXTRACTED]
 - [[Unknown]] - `case_of` [EXTRACTED]

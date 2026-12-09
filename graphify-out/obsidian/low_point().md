@@ -99,7 +99,6 @@ inline Jet low_point(const Control* c, int du, int dv, const Vec3& p, double& s,
 - [[Jet]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[divided()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
 - [[evaluate()]] - `calls` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
 

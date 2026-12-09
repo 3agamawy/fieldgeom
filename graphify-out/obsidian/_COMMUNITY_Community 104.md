@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 29
 ---
 
 # Community 104
 
-**Members:** 18 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,35 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Runs]] - code - bench/speed_check.cpp
-- [[Score]] - code - include/fieldgeom/brep/brick_score.h
-- [[at_least]] - code - include/fieldgeom/brep/brick_score.h
-- [[ball_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[body_1]] - code - bench/speed_check.cpp
-- [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[clearance]] - code - include/fieldgeom/brep/brick_score.h
-- [[face_3]] - code - include/fieldgeom/brep/brick_score.h
-- [[gouging]] - code - include/fieldgeom/brep/brick_score.h
-- [[gx]] - code - include/fieldgeom/brep/brick_score.h
-- [[gy]] - code - include/fieldgeom/brep/brick_score.h
-- [[gz]] - code - include/fieldgeom/brep/brick_score.h
-- [[pose_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[poses]] - code - bench/speed_check.cpp
-- [[scores]] - code - bench/speed_check.cpp
-- [[solid_4]] - code - include/fieldgeom/brep/brick_score.h
-- [[unsure]] - code - include/fieldgeom/brep/brick_score.h
-- [[vector_5]] - code
+- [[dot-Corners()_1]] - code - src/io/stl.cpp
+- [[dot-add()_4]] - code - src/io/stl.cpp
+- [[Corners_1]] - code - src/io/stl.cpp
+- [[CuttingTrianglesKeepsTheSurface]] - code
+- [[ReadsTextAndBinaryTheSame]] - code
+- [[RefusesWhatItIsNot]] - code
+- [[Stl]] - code
+- [[TEST()]] - code - tests/stl_test.cpp
+- [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
+- [[area()]] - code - tests/stl_test.cpp
+- [[array_4]] - code
+- [[binary()]] - code - tests/stl_test.cpp
+- [[finite()]] - code - src/io/stl.cpp
+- [[map]] - code
+- [[points_1]] - code - include/fieldgeom/io/stl.h
+- [[read_binary()]] - code - src/io/stl.cpp
+- [[read_stl()]] - code - src/io/stl.cpp
+- [[read_text()]] - code - src/io/stl.cpp
+- [[refine()]] - code - src/io/stl.cpp
+- [[seen_]] - code - src/io/stl.cpp
+- [[size_t_2]] - code
+- [[string_1]] - code
+- [[string_2]] - code
+- [[string_view_3]] - code
+- [[triangle()]] - code - src/io/stl.cpp
+- [[triangles]] - code - include/fieldgeom/io/stl.h
+- [[uint32_t_2]] - code
+- [[uint32_t_3]] - code
+- [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,18 +52,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 111]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 240]]
 
 ## Top bridge nodes
-- [[Score]] - degree 29, connects to 7 communities
-- [[Runs]] - degree 9, connects to 4 communities
-- [[vector_5]] - degree 2, connects to 1 community
+- [[TriangleMesh]] - degree 16, connects to 3 communities
+- [[triangle()]] - degree 6, connects to 2 communities
+- [[finite()]] - degree 3, connects to 2 communities
+- [[Corners_1]] - degree 9, connects to 1 community
+- [[read_binary()]] - degree 8, connects to 1 community

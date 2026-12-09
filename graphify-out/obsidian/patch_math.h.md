@@ -469,7 +469,7 @@ Opening comment:
 - [[patch_ray.cpp]] - `imports` [EXTRACTED]
 - [[patch_trim.cpp]] - `imports` [EXTRACTED]
 - [[place()]] - `contains` [EXTRACTED]
-- [[times()_1]] - `contains` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[times()_2]] - `contains` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

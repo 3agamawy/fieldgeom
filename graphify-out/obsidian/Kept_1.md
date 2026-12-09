@@ -29,8 +29,8 @@ tags:
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `defines` [EXTRACTED]
 - [[evaluator_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[tried]] - `defines` [EXTRACTED]
 - [[why_1]] - `defines` [EXTRACTED]
 

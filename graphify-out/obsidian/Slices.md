@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "Community 212"
-location: "L44"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::cli::Slices` · in [[view.h]] · [apps/fg/view.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:44)
+`fg::cli::Slices` · in [[view.h]] · [apps/fg/view.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:47)
 
 ```cpp
 struct Slices {
@@ -26,13 +26,13 @@ struct Slices {
 
 ## Connections
 - [[Slice]] - `references` [EXTRACTED]
-- [[TEST()_3]] - `references` [EXTRACTED]
+- [[TEST()_4]] - `references` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [EXTRACTED]
 - [[list_1]] - `defines` [EXTRACTED]
 - [[note_2]] - `defines` [EXTRACTED]
 - [[plan_slices()]] - `references` [EXTRACTED]
-- [[string_35]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [EXTRACTED]
 

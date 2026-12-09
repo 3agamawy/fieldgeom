@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | T11 | **Web stack, adopted when P4 starts: a C++ service with cpp-httplib and nlohmann/json, server-sent events for progress, and a browser UI in TypeScript with React, three.js and Vite** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout. Reasons and alternatives are in `ARCHITECTURE.md` section 13.1 | Moderate. The protocol is the contrac …
+> | T11 | **Web stack, in use since P4 (2026-12-08): a C++ service with cpp-httplib, and a browser UI in TypeScript with React and three.js, bundled by esbuild** | One executable that also serves the UI, no Python runtime at a customer, permissive licences throughout (64 npm packages, all MIT or Apache-2.0). Changed from the plan: esbuild instead of Vite and Vitest, because Vite 8 brings lightningcs …
 
 Open in VS Code: [docs/DECISIONS.md:60](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:60)
 <!-- context:end -->

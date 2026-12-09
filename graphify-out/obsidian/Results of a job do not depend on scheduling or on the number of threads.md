@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 3"
+community: "Community 88"
 location: "L1080"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_88
 ---
 
 # Results of a job do not depend on scheduling or on the number of threads
@@ -34,4 +34,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1081](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Jobs anything longer than a frame runs as a cancellable job with progress; JobContext lives in core]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_3
+#graphify/rationale #graphify/EXTRACTED #community/Community_88

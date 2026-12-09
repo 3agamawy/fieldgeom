@@ -144,5 +144,6 @@ surface, outlines that do not close, offset surfaces.
 
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_286

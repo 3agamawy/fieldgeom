@@ -1,0 +1,130 @@
+---
+source_file: "apps/service/main.cpp"
+type: "code"
+community: "Community 327"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_327
+---
+
+# service/main.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/service/main.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp) · 83 lines
+
+Recent commits:
+
+- 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
+
+Opening comment:
+
+```cpp
+// `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
+```
+
+> [!abstract]- Full source (83 lines)
+> ```cpp
+> // `fg_service`: the web viewer on this computer. Starts the service and opens the browser.
+> #include <algorithm>
+> #include <cstdio>
+> #include <cstdlib>
+> #include <filesystem>
+> #include <string>
+> #include <thread>
+>
+> #include "service.h"
+>
+> #ifdef _WIN32
+> #ifndef NOMINMAX
+> #define NOMINMAX
+> #endif
+> #ifndef WIN32_LEAN_AND_MEAN
+> #define WIN32_LEAN_AND_MEAN
+> #endif
+> #include <windows.h>
+> // After windows.h
+> #include <shellapi.h>
+> #endif
+>
+> namespace {
+>
+> constexpr const char* kUsage =
+>     "fg_service [--port N] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
+>     "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n";
+>
+> void open_browser(const std::string& url) {
+> #ifdef _WIN32
+>   ShellExecuteA(nullptr, "open", url.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+> #else
+>   (void)url;  // the link is on the screen
+> #endif
+> }
+>
+> }  // namespace
+>
+> int main(int argc, char** argv) {
+>   fg::service::Config config;
+>   // Some processors stay free for everything else.
+>   const unsigned all = std::max(1U, std::thread::hardware_concurrency());
+>   config.threads = std::clamp(all > 4 ? all - 4 : 1U, 1U, 8U);
+>   config.gpu = true;
+>   bool open = true;
+>   for (int i = 1; i < argc; ++i) {
+>     const std::string arg = argv[i];
+>     const bool more = i + 1 < argc;
+>     if (arg == "--port" && more) {
+>       config.port = std::atoi(argv[++i]);
+>     } else if (arg == "--threads" && more) {
+>       config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
+>     } else if (arg == "--web" && more) {
+>       config.web = argv[++i];
+>     } else if (arg == "--no-gpu") {
+>       config.gpu = false;
+>     } else if (arg == "--no-open") {
+>       open = false;
+>     } else {
+>       std::fputs(kUsage, arg == "--help" ? stdout : stderr);
+>       return arg == "--help" ? 0 : 1;
+>     }
+>   }
+>   if (config.web.empty()) {
+>     std::error_code none;
+>     config.web = (std::filesystem::absolute(argv[0], none).parent_path() / "web").string();
+>   }
+>   if (!std::filesystem::exists(std::filesystem::path(config.web) / "index.html")) {
+>     std::fprintf(stderr, "fg_service: the page is not in \"%s\" (docs/RUNBOOK.md)\n",
+>                  config.web.c_str());
+>     return 1;
+>   }
+>   fg::service::Service service(config);
+>   if (!service.start()) {
+>     std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+>     return 1;
+>   }
+>   std::printf("The viewer runs at\n  %s\nClose this window to end it.\n", service.url().c_str());
+>   std::fflush(stdout);
+>   if (open) open_browser(service.url());
+>   service.wait();
+>   return 0;
+> }
+> ```
+<!-- context:end -->
+
+## Connections
+- [[algorithm]] - `imports` [EXTRACTED]
+- [[cstdio]] - `imports` [EXTRACTED]
+- [[cstdlib]] - `imports` [EXTRACTED]
+- [[filesystem]] - `imports` [EXTRACTED]
+- [[main()_6]] - `contains` [EXTRACTED]
+- [[open_browser()]] - `contains` [EXTRACTED]
+- [[service.h]] - `imports` [EXTRACTED]
+- [[shellapi]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
+- [[windows]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_327

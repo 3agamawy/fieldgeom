@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 304"
 location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_304
 ---
 
 # Trace
@@ -32,12 +32,11 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:607](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
 - [[dr]] - `defines` [EXTRACTED]
 - [[dz_1]] - `defines` [EXTRACTED]
-- [[r_2]] - `defines` [EXTRACTED]
-- [[radius_5]] - `defines` [EXTRACTED]
+- [[r_4]] - `defines` [EXTRACTED]
+- [[radius_6]] - `defines` [EXTRACTED]
 - [[round_3]] - `defines` [EXTRACTED]
 - [[z_16]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_304

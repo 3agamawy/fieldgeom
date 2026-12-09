@@ -14,19 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsENVIRONMENT|docs/ENVIRONMENT.md]] › Environment › GPU backend plan
-> - All GPU code sits behind the compute-backend interface described in `ARCHITECTURE.md`. The CPU
->   float64 reference backend is the only backend built until P3.
-> - Primary GPU backend: CUDA 12.x, built only when CMake finds the toolkit. The build does not fail
->   without it.
-> - CUDA was chosen over the portable alternatives because it exposes floating-point operations with
->   an explicit rounding direction, which interval arithmetic on the GPU needs. If the project later
->   has to run on non-NVIDIA hardware, the candidates are Vulkan compute and SYCL. Neither offers
->   per-operation directed rounding, so interval bounds there would have to be widened by a fixed
->   number of units in the last place instead. The backend interface is designed so that either
->   could be added without touching the layers above it.
+> [!quote] [[docsENVIRONMENT|docs/ENVIRONMENT.md]] › Environment
+> **How to build**
+>
+> ```powershell
+> ./tools/build.ps1                    # configure, build, run tests (MSVC)
+> ./tools/build.ps1 -Preset clang-cl   # the same with clang-cl
+> ./tools/build.ps1 -Bench             # also run the benchmark harness
+> ./tools/build.ps1 -Format            # also check formatting
+> ./tools/build.ps1 -Clean             # delete this preset's build directory first
+> ```
+>
+> On other platforms, or from a shell that already has a C++20 compiler, CMake 3.24 or later and
+> Ninja on PATH:
+>
+> ```sh
+> cmake --preset default
+> cmake --build --preset default
+> ctest --preset default
+> ```
 
-Open in VS Code: [docs/ENVIRONMENT.md:93](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:93)
+Open in VS Code: [docs/ENVIRONMENT.md:94](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:94)
 <!-- context:end -->
 
 ## Connections

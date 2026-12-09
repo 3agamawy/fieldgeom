@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 299
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_8]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_2]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[dot-error()_1]] - code - src/brep/bricks_build.cpp
+- [[dot-for_float32()]] - code - src/brep/bricks_build.cpp
+- [[dot-low()]] - code - src/brep/bricks_build.cpp
+- [[Filler]] - code - src/brep/bricks_build.cpp
+- [[chains_]] - code - src/brep/bricks_build.cpp
+- [[first_]] - code - src/brep/bricks_build.cpp
+- [[mid_]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 289]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 271]]
+- 9 edges to [[_COMMUNITY_Community 217]]
+- 7 edges to [[_COMMUNITY_Community 157]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 300]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[random_part()]] - degree 10, connects to 5 communities
-- [[random_frame()_2]] - degree 6, connects to 4 communities
-- [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
-- [[SceneOptions]] - degree 7, connects to 1 community
+- [[Filler]] - degree 28, connects to 8 communities
+- [[dot-low()]] - degree 5, connects to 1 community
+- [[dot-for_float32()]] - degree 4, connects to 1 community

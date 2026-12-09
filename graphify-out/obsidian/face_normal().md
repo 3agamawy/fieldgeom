@@ -27,7 +27,7 @@ inline bool face_normal(const PFace& f, const IVec3& x, IVec3& normal) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()_1]] - `calls` [INFERRED]
+- [[dot-corners()_3]] - `calls` [INFERRED]
 - [[dot-edge_entries()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[FaceSeteval()]] - `calls` [INFERRED]

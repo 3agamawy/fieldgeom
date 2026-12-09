@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L61"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:61)
+in [[surface.cpp]] · [src/mesh/surface.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:62)
 
 ```cpp
   // Moves every point onto the surface, as far as the field leads it there.
@@ -33,6 +33,6 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:61](vscode://file/C:/Users/3agamawy/
 - [[dot-ask()]] - `calls` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

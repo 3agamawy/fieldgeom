@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L1288"
+community: "Community 235"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_235
 ---
 
 # .__init__()
@@ -14,32 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1288](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1288)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:125](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:125)
 
 ```python
-    def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
-        self.w, self.name, self.u = w, name, u
-        self.pd, self.pds = w.product(name)
-        self.ctx = w.context(u, uncertainty)
-        self.origin = w.placement((0.0, 0.0, 0.0), Z, X)
-        self.items = [self.origin]
-        self.rep = w.reserve()
-        w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (self.pds, self.rep))
-        self.solids = []
-        self.extra_absr_items = []
-        self.absr = None
-        self.indirect = indirect
-        self.stated = uncertainty * u.len
-        for s in solids:
-            self.solids.append(emit_solid(w, s, u))
-        if solids and indirect:
-            self.absr = w.reserve()
-            w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (self.rep, self.absr))
+    def __init__(self, balls, miss: float = 0.0, holder: int | None = None, larger: float = 0.0):
+        self.balls = np.ascontiguousarray(balls, dtype=np.float32).reshape(-1, 4)
+        self.miss = float(miss)
+        self.holder = len(self.balls) if holder is None else int(holder)
+        self.larger = float(larger)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_3]] - `method` [EXTRACTED]
-- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[Tool]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_235

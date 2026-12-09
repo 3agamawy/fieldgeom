@@ -58,9 +58,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:364](vscode://file/C:/Users/3agamawy
 - [[dot-curves()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Curve_7]] - `references` [EXTRACTED]
-- [[map_2]] - `references` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
-- [[value_4]] - `calls` [INFERRED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[map_5]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[value()_1]] - `calls` [INFERRED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

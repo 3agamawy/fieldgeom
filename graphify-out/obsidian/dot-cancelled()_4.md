@@ -24,9 +24,9 @@ tags:
 ## Connections
 - [[dot-end()]] - `calls` [EXTRACTED]
 - [[dot-read()_3]] - `calls` [EXTRACTED]
-- [[dot-run()_8]] - `calls` [EXTRACTED]
-- [[dot-run()_10]] - `calls` [EXTRACTED]
-- [[dot-start()]] - `calls` [EXTRACTED]
+- [[dot-run()_9]] - `calls` [EXTRACTED]
+- [[dot-run()_11]] - `calls` [EXTRACTED]
+- [[dot-start()_1]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

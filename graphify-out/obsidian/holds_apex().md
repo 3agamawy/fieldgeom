@@ -47,11 +47,12 @@ bool holds_apex(const Model& m, const Face& face, const Surface& s, double chord
 
 ## Connections
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Face_32]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
-- [[Surface_20]] - `references` [EXTRACTED]
+- [[Face_33]] - `references` [EXTRACTED]
+- [[Model_26]] - `references` [EXTRACTED]
+- [[Surface_22]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[reach_of()_1]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
+- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 325
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[norm()_3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[placed()_1]] - code - include/fieldgeom/brep/brick_scene.h
-- [[to_segment()]] - code - tests/bezier_test.cpp
-- [[to_stand_in()]] - code - tests/bezier_test.cpp
+- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - rationale - docs/DECISIONS.md
+- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - rationale - docs/DECISIONS.md
+- [[Two defects found by the public files in part 2d, each fixed with a test a vertex just before a closed curve's seam read as its start, and small torus patches left unevaluated]] - concept - docs/reports/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,28 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 86]]
-- 7 edges to [[_COMMUNITY_Community 141]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 223]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 154]]
-- 2 edges to [[_COMMUNITY_Community 178]]
-- 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[norm()_3]] - degree 34, connects to 13 communities
-- [[placed()_1]] - degree 10, connects to 6 communities
-- [[to_stand_in()]] - degree 8, connects to 4 communities
-- [[to_segment()]] - degree 6, connects to 3 communities
+- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - degree 2, connects to 1 community
+- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - degree 2, connects to 1 community

@@ -5,7 +5,7 @@ community: "Community 12"
 location: "L498"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_12
 ---
 
@@ -53,15 +53,13 @@ Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, con
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Data]] - `references` [EXTRACTED]
+- [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross()_1]] - `calls` [INFERRED]
-- [[direction()]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[in_torus()]] - `calls` [EXTRACTED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [INFERRED]
@@ -69,4 +67,4 @@ Tri torus_along_ring(const FaceSet::Data& d, const PFace& f, const IVec3& a, con
 - [[to_frame()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 216"
-location: "L407"
+community: "Community 179"
+location: "L801"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_179
 ---
 
 # options_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:407](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:407)
+in [[surface.cpp]] · [src/mesh/surface.cpp:801](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:801)
 
 ```cpp
-  CheckOptions options_;
+  SurfaceOptions options_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `defines` [EXTRACTED]
+- [[Builder_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_179

@@ -19,6 +19,5 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[dot-Builder()]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]
-- [[GpuEvaluator]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

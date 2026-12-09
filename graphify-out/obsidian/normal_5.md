@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 318"
-location: "L41"
+community: "Community 315"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_318
+  - community/Community_315
 ---
 
 # normal
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:41)
+in [[brep_support.h]] · [tests/brep_support.h:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:303)
 
 ```cpp
-  Vec3 point;             // the nearest point of the element
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
+  Vec3 normal;         // of the surface there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
+- [[TEST()_18]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_318
+#graphify/code #graphify/EXTRACTED #community/Community_315

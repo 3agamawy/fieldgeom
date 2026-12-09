@@ -16,12 +16,12 @@ tags:
 
 **Why:** Makes identical with and without culling true by construction
 
-> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Numerics
+> [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Structure
 > | # | Decision | Why | Cost to change |
 > |---|---|---|---|
-> | N6 | **No fast-math, no fused multiply-add contraction, checked by a test** | Both silently break N3 to N5 | Cheap |
+> | S8 | **An importer cannot skip an entity silently: every instance is used, ignored by a stated rule, or reported, and the three counts must add up** | The brief's "never fail silently", enforced by a test instead of by care | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:114](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:114)
+Open in VS Code: [docs/DECISIONS.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:100)
 <!-- context:end -->
 
 ## Connections

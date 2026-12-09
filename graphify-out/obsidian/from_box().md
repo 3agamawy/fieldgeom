@@ -34,7 +34,6 @@ FG_HD float from_box(const Placed& s, const double* q) {
 - [[Placed_2]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]
-- [[root()_1]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_223

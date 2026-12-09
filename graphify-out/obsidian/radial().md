@@ -30,10 +30,10 @@ IVec3 radial(const IVec3& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[cone_foot()]] - `calls` [EXTRACTED]
 - [[cylinder_foot()]] - `calls` [EXTRACTED]
-- [[direction()]] - `calls` [INFERRED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 - [[torus_foot()]] - `calls` [EXTRACTED]
 

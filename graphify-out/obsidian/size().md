@@ -26,9 +26,7 @@ FG_HD float size(float x) { return x < 0.0F ? -x : x; }
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_4]] - `calls` [EXTRACTED]
 - [[foot_of()]] - `calls` [EXTRACTED]
-- [[lookup()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
-- [[sides()_1]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 46"
-location: "L97"
+community: "Community 104"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_104
 ---
 
 # triangle()
@@ -14,24 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:97)
+in [[stl.cpp]] · [src/io/stl.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/stl.cpp:29)
 
 ```cpp
-Triangle triangle(const Surface& s, std::size_t t) {
-  return {s.points[s.triangles[3 * t]], s.points[s.triangles[3 * t + 1]],
-          s.points[s.triangles[3 * t + 2]]};
+void triangle(TriangleMesh& mesh, Corners& corners, const Vec3 (&p)[3]) {
+  const std::uint32_t c[3] = {corners.add(p[0]), corners.add(p[1]), corners.add(p[2])};
+  if (c[0] != c[1] && c[1] != c[2] && c[2] != c[0]) {
+    mesh.triangles.insert(mesh.triangles.end(), {c[0], c[1], c[2]});
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_18]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
-- [[Triangle]] - `references` [EXTRACTED]
-- [[farthest_drawn_point()]] - `calls` [EXTRACTED]
-- [[farthest_true_point()]] - `calls` [EXTRACTED]
-- [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_36]] - `references` [EXTRACTED]
-- [[volume()]] - `calls` [EXTRACTED]
+- [[Corners_1]] - `references` [EXTRACTED]
+- [[TriangleMesh]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[read_binary()]] - `calls` [EXTRACTED]
+- [[read_text()]] - `calls` [EXTRACTED]
+- [[stl.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_104

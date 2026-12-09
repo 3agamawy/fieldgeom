@@ -18,7 +18,7 @@ tags:
 > One small thing was installed, inside the project only: a Python virtual environment at `.venv`
 > (ignored by git) holding `pypdf`, used to extract text from the reference PDFs for reading.
 
-Open in VS Code: [docs/ENVIRONMENT.md:53](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:53)
+Open in VS Code: [docs/ENVIRONMENT.md:51](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ENVIRONMENT.md:51)
 <!-- context:end -->
 
 ## Connections

@@ -22,7 +22,6 @@ Job::Job(std::unique_ptr<Core> core) : core_(std::move(core)) {}
 <!-- context:end -->
 
 ## Connections
-- [[dot-wait()]] - `calls` [INFERRED]
 - [[cancel]] - `calls` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[unique_ptr]] - `references` [EXTRACTED]

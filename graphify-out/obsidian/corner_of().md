@@ -27,7 +27,7 @@ FG_HD double corner_of(const Plan& plan, u32 level) {
 ## Connections
 - [[dot-H()]] - `calls` [EXTRACTED]
 - [[dot-decide()]] - `calls` [EXTRACTED]
-- [[dot-write()_2]] - `calls` [EXTRACTED]
+- [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]

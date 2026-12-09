@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 296
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally]] - code - src/feature/check.cpp
-- [[bound_only_2]] - code - src/feature/check.cpp
-- [[covered_1]] - code - src/feature/check.cpp
-- [[has_1]] - code - src/feature/check.cpp
-- [[samples_5]] - code - src/feature/check.cpp
-- [[shown_1]] - code - src/feature/check.cpp
-- [[shows_1]] - code - src/feature/check.cpp
-- [[uint8_t_7]] - code
-- [[unknown_4]] - code - src/feature/check.cpp
+- [[Found]] - code - src/brep/patch.cpp
+- [[at_23]] - code - src/brep/patch.cpp
+- [[hi_11]] - code - src/brep/patch.cpp
+- [[lo_12]] - code - src/brep/patch.cpp
+- [[normal_4]] - code - src/brep/patch.cpp
+- [[side_11]] - code - src/brep/patch.cpp
+- [[u_3]] - code - src/brep/patch.cpp
+- [[v_6]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 216]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 190]]
 
 ## Top bridge nodes
-- [[Tally]] - degree 12, connects to 1 community
+- [[Found]] - degree 11, connects to 3 communities

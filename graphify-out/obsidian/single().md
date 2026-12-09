@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
+community: "Community 232"
 location: "L1420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_232
 ---
 
 # single()
@@ -43,7 +43,7 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 <!-- context:end -->
 
 ## Connections
-- [[dot-close()_1]] - `calls` [INFERRED]
+- [[dot-close()_2]] - `calls` [INFERRED]
 - [[dot-expected_part()]] - `calls` [INFERRED]
 - [[dot-text()_2]] - `calls` [INFERRED]
 - [[Shape_3]] - `calls` [EXTRACTED]
@@ -53,4 +53,4 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_232

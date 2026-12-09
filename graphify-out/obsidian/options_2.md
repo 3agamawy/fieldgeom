@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 180"
-location: "L308"
+community: "Community 268"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_268
 ---
 
 # options
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:308](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:308)
+in [[harness.cpp]] · [bench/harness.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:92)
 
 ```cpp
-  mesh::SurfaceOptions options;
+  Options options;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
+- [[ParseOutcome]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Community_268

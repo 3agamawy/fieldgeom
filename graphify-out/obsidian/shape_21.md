@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 48"
-location: "L54"
+community: "Community 35"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_35
 ---
 
 # shape
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:54)
+in [[scene_support.h]] · [tests/scene_support.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:98)
 
 ```cpp
-  brick::View shape{};  // all but the four arrays
+  Shape shape;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_35

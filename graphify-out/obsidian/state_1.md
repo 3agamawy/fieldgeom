@@ -35,7 +35,7 @@ enum class State : std::uint8_t {
 - [[NotChecked]] - `case_of` [EXTRACTED]
 - [[Ok_3]] - `case_of` [EXTRACTED]
 - [[Status]] - `references` [EXTRACTED]
-- [[Waiting_2]] - `case_of` [EXTRACTED]
+- [[Waiting_3]] - `case_of` [EXTRACTED]
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

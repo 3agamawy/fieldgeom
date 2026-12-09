@@ -39,7 +39,7 @@ __global__ __launch_bounds__(128, 4) void look_at_designs(Solids solids, const B
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_12]] - `calls` [INFERRED]
+- [[dot-add()_13]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
@@ -48,6 +48,6 @@ __global__ __launch_bounds__(128, 4) void look_at_designs(Solids solids, const B
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[post()]] - `calls` [EXTRACTED]
+- [[post()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

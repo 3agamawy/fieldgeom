@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 109"
+community: "Community 83"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_83
 ---
 
 # .wait()
@@ -24,6 +24,5 @@ tags:
 
 ## Connections
 - [[Job]] - `method` [EXTRACTED]
-- [[JobJob()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_83

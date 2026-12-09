@@ -106,6 +106,6 @@ inline bool one_low_point(const Control* c, int du, int dv, const Vec3& p, const
 - [[Jet]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
-- [[times()_1]] - `calls` [EXTRACTED]
+- [[times()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

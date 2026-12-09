@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 10
 ---
 
 # Community 283
 
-**Members:** 14 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-RecordingJob()]] - code - tests/part21_test.cpp
-- [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[dot-report()_3]] - code - tests/part21_test.cpp
-- [[Parsed]] - code - tests/part21_test.cpp
-- [[RecordingJob]] - code - tests/part21_test.cpp
-- [[cancel_after_]] - code - tests/part21_test.cpp
-- [[diags_1]] - code - tests/part21_test.cpp
-- [[file_2]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
-- [[fractions]] - code - tests/part21_test.cpp
-- [[parse()]] - code - tests/part21_test.cpp
-- [[polls_]] - code - tests/part21_test.cpp
-- [[stages]] - code - tests/part21_test.cpp
-- [[string_view_21]] - code
+- [[Crossing]] - code - include/fieldgeom/brep/bezier.h
+- [[Piece]] - code - include/fieldgeom/brep/bezier.h
+- [[at_21]] - code - include/fieldgeom/brep/bezier.h
+- [[box_15]] - code - include/fieldgeom/brep/bezier.h
+- [[certain_1]] - code - include/fieldgeom/brep/bezier.h
+- [[degree_2]] - code - include/fieldgeom/brep/bezier.h
+- [[first_9]] - code - include/fieldgeom/brep/bezier.h
+- [[piece_3]] - code - include/fieldgeom/brep/bezier.h
+- [[rational_1]] - code - include/fieldgeom/brep/bezier.h
+- [[uint32_t_57]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 304]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[first()]] - degree 6, connects to 4 communities
-- [[RecordingJob]] - degree 11, connects to 3 communities
-- [[Parsed]] - degree 6, connects to 3 communities
-- [[parse()]] - degree 4, connects to 2 communities
-- [[string_view_21]] - degree 4, connects to 1 community
+- [[Piece]] - degree 8, connects to 3 communities
+- [[Crossing]] - degree 6, connects to 2 communities

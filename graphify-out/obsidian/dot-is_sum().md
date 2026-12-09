@@ -27,7 +27,7 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:297](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-write()]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
 

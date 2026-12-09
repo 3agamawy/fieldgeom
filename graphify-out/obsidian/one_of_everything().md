@@ -52,8 +52,8 @@ Shape one_of_everything() {
 ## Connections
 - [[Graph]] - `references` [INFERRED]
 - [[Scalar]] - `calls` [INFERRED]
-- [[Shape_23]] - `references` [EXTRACTED]
-- [[TEST()_24]] - `calls` [EXTRACTED]
+- [[Shape_24]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [EXTRACTED]
 - [[What it does not do_3]] - `references` [INFERRED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
 

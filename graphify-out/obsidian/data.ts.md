@@ -1,0 +1,250 @@
+---
+source_file: "apps/web/src/data.ts"
+type: "code"
+community: "Community 107"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_107
+---
+
+# data.ts
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 182 lines
+
+Recent commits:
+
+- 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
+
+Opening comment:
+
+```text
+// What the service answers (apps/service/service.h) and how it is asked.
+```
+
+> [!abstract]- Full source (182 lines)
+> ```text
+> // What the service answers (apps/service/service.h) and how it is asked.
+>
+> export type Vec = [number, number, number];
+>
+> export interface Progress {
+>   state: 'queued' | 'running' | 'succeeded' | 'failed' | 'cancelled';
+>   stage: string;
+>   fraction: number;
+>   failure: string;
+> }
+> export interface ModelState extends Progress { id: number; name: string; bytes: number }
+> export interface JobStatus extends Progress { id: number; model: number; kind: string }
+> export interface State { models: ModelState[]; jobs: JobStatus[] }
+>
+> export interface Issue {
+>   severity: 'info' | 'warning' | 'error' | 'fatal';
+>   code: string;
+>   id?: number;
+>   message: string;
+>   effect: string;
+> }
+> export interface Fingerprint { code: string; complete: boolean; missing: string; equation: string }
+> export interface OutlineEdge {
+>   id: number;
+>   curve: string;
+>   faces: number[];
+>   drawn: boolean;
+>   points: number[];
+> }
+> export interface OutlinePart {
+>   name: string;
+>   fingerprints: Fingerprint[];
+>   faces: [number, string][];  // entity number in the file, kind of surface
+>   edges: OutlineEdge[];
+> }
+> export interface Instance { part: number; path: string; matrix: number[] }
+> export interface View {
+>   report: {
+>     file: { name: string; format: string; application_protocol?: string; complete: boolean };
+>     summary: {
+>       parts: number; solids: number; solids_closed: number; faces: number; edges: number;
+>       faces_not_exact: number; errors: number; warnings: number; infos: number;
+>       faces_by_kind: Record<string, number>;
+>       box_mm: { min: Vec; max: Vec; size: Vec } | null;
+>     };
+>     parts: {
+>       name: string; measured_tolerance_mm: number; stated_tolerance_mm: number | null;
+>       units: { length: string; length_to_mm: number; stated: boolean };
+>     }[];
+>     census: { type: string; count: number; treatment: string; kind?: string; reported: number }[];
+>     diagnostics: { items: Issue[] };
+>   };
+>   outline: { parts: OutlinePart[]; instances: Instance[]; instances_complete: boolean };
+>   field: {
+>     solid: boolean; design: boolean; box?: [Vec, Vec]; fingerprint?: Fingerprint;
+>     diagnostics: Issue[];
+>   };
+> }
+>
+> // A face as results number it: of an imported part, or of a node of a design.
+> export interface Patch {
+>   part?: string; part_index?: number; path: string; face?: number; id?: number; surface?: string;
+>   node?: number; kind?: string; name?: string; side?: string;
+> }
+> export interface Sample {
+>   point: Vec;
+>   value: number | null;
+>   error_bound: number | null;  // null: there is none
+>   status: 'certified' | 'bound-only' | 'unknown';
+>   side: string;
+>   gradient: (number | null)[];
+>   part?: string;
+>   part_index?: number;
+>   occurrence?: string;
+>   face?: { index: number; entity: number; type: string; surface: string; name: string };
+>   node?: { id: number; kind: string; name: string; face: number };
+>   feature?: { name: string; kind: string; role: string };
+>   closest?: Vec;
+> }
+> export interface Pick {
+>   hit: boolean; certain: boolean; cut: boolean; within?: number; patch?: number; sample?: Sample;
+> }
+>
+> // ---------------------------------------------------------------------------- binary results
+> type Numbers = Float64Array | Float32Array | Uint32Array | Uint8Array | Int8Array;
+> const TYPES = { f64: Float64Array, f32: Float32Array, u32: Uint32Array, u8: Uint8Array, i8: Int8Array };
+> export interface Unpacked { meta: Record<string, unknown>; arrays: Record<string, Numbers> }
+>
+> // A pack of the service (apps/service/pack.h), without copying its numbers.
+> export function unpack(bytes: ArrayBuffer): Unpacked {
+>   const head = new Uint8Array(bytes, 0, 8);
+>   if (String.fromCharCode(...head.subarray(0, 4)) !== 'FGB1') throw new Error('not a result of the engine');
+>   const length = new DataView(bytes).getUint32(4, true);
+>   const header = JSON.parse(new TextDecoder().decode(new Uint8Array(bytes, 8, length))) as {
+>     meta: Record<string, unknown>;
+>     arrays: Record<string, { type: keyof typeof TYPES; offset: number; count: number }>;
+>   };
+>   const arrays: Record<string, Numbers> = {};
+>   for (const [name, a] of Object.entries(header.arrays)) {
+>     arrays[name] = new TYPES[a.type](bytes, 8 + length + a.offset, a.count);
+>   }
+>   return { meta: header.meta, arrays };
+> }
+>
+> // ---------------------------------------------------------------------------- requests
+> async function ask(path: string, init?: RequestInit): Promise<Response> {
+>   let answer: Response;
+>   try {
+>     answer = await fetch('/api/v1/' + path, init);
+>   } catch (e) {
+>     if (init?.signal?.aborted) throw e;
+>     throw new Error('The viewer’s program does not answer. Start it again.');
+>   }
+>   if (answer.ok) return answer;
+>   let why = answer.status === 413 ? 'the file is too large' : 'status ' + answer.status;
+>   try {
+>     why = ((await answer.json()) as { error: string }).error;
+>   } catch { /* the status has to do */ }
+>   throw new Error(why);
+> }
+> const json = async <T>(path: string, init?: RequestInit) => (await (await ask(path, init)).json()) as T;
+> const post = <T>(path: string, body: BodyInit | object) =>
+>   json<T>(path, { method: 'POST', body: body instanceof Blob ? body : JSON.stringify(body) });
+>
+> export const api = {
+>   state: () => json<State>('state'),
+>   open: (file: File) => post<{ id: number }>('models?name=' + encodeURIComponent(file.name), file),
+>   close: (model: number) => ask('models/' + model, { method: 'DELETE' }),
+>   view: (model: number) => json<View>(`models/${model}/view`),
+>   patches: async (model: number, from: number) =>
+>     (await json<{ patches: (Patch | null)[] }>(`models/${model}/patches?from=${from}`)).patches,
+>   probe: async (model: number, point: Vec) =>
+>     (await post<{ points: Sample[] }>(`models/${model}/probe`, { points: [point] })).points[0]!,
+>   pick: (model: number, ray: { origin: Vec; direction: Vec; keep?: { point: Vec; normal: Vec } }) =>
+>     post<Pick>(`models/${model}/pick`, ray),
+>   surface: (model: number) => post<{ id: number }>(`models/${model}/surface`, {}),
+>   slice: (model: number, s: SliceRequest) => post<{ id: number }>(`models/${model}/slice`, s),
+>   deviation: (model: number, file: File) =>
+>     post<{ id: number }>(`models/${model}/deviation?name=${encodeURIComponent(file.name)}`, file),
+>   drop: (job: number) => ask('jobs/' + job, { method: 'DELETE' }),
+> };
+>
+> export interface SliceRequest {
+>   origin: Vec; u: Vec; v: Vec; width: number; height: number; nx: number; ny: number;
+> }
+>
+> const pause = (ms: number) => new Promise((done) => setTimeout(done, ms));
+>
+> // Follows a model while it loads. False: it was closed.
+> export async function loaded(model: number, report: (p: Progress) => void): Promise<boolean> {
+>   for (;;) {
+>     const m = (await api.state()).models.find((x) => x.id === model);
+>     if (!m) return false;
+>     report(m);
+>     if (m.state === 'succeeded') return true;
+>     if (m.state === 'failed' || m.state === 'cancelled') throw new Error(m.failure || 'cancelled');
+>     await pause(60);
+>   }
+> }
+>
+> // Follows a job, takes its result, and has the service forget it. Null: it was cancelled, here by
+> // `signal` or with its model.
+> export async function finished(started: Promise<{ id: number }>, signal: AbortSignal,
+>                                report?: (p: Progress) => void): Promise<Unpacked | null> {
+>   const { id } = await started;
+>   try {
+>     for (let wait = 15; !signal.aborted; wait = Math.min(150, wait * 1.5)) {
+>       const job = (await api.state()).jobs.find((x) => x.id === id);
+>       if (!job || job.state === 'cancelled') return null;
+>       if (job.state === 'failed') throw new Error(job.failure);
+>       if (job.state === 'succeeded') {
+>         const bytes = await (await ask(`jobs/${id}/result`)).arrayBuffer();
+>         return signal.aborted ? null : unpack(bytes);
+>       }
+>       report?.(job);
+>       await pause(wait);
+>     }
+>     return null;
+>   } finally {
+>     api.drop(id).catch(() => undefined);  // gone already, with its model
+>   }
+> }
+> ```
+<!-- context:end -->
+
+## Connections
+- [[Fingerprint_2]] - `contains` [EXTRACTED]
+- [[Instance_1]] - `contains` [EXTRACTED]
+- [[Issue]] - `contains` [EXTRACTED]
+- [[JobStatus]] - `contains` [EXTRACTED]
+- [[ModelState]] - `contains` [EXTRACTED]
+- [[Numbers]] - `contains` [EXTRACTED]
+- [[OutlineEdge]] - `contains` [EXTRACTED]
+- [[OutlinePart]] - `contains` [EXTRACTED]
+- [[Patch_1]] - `contains` [EXTRACTED]
+- [[Pick]] - `contains` [EXTRACTED]
+- [[Progress]] - `contains` [EXTRACTED]
+- [[Sample_3]] - `contains` [EXTRACTED]
+- [[SliceRequest_1]] - `contains` [EXTRACTED]
+- [[State_4]] - `contains` [EXTRACTED]
+- [[TYPES]] - `contains` [EXTRACTED]
+- [[Unpacked_1]] - `contains` [EXTRACTED]
+- [[Vec]] - `contains` [EXTRACTED]
+- [[View_2]] - `contains` [EXTRACTED]
+- [[api]] - `contains` [EXTRACTED]
+- [[app.tsx]] - `imports_from` [EXTRACTED]
+- [[ask()]] - `contains` [EXTRACTED]
+- [[finished()]] - `contains` [EXTRACTED]
+- [[json()]] - `contains` [EXTRACTED]
+- [[loaded()]] - `contains` [EXTRACTED]
+- [[look.test.ts]] - `imports_from` [EXTRACTED]
+- [[look.ts]] - `imports_from` [EXTRACTED]
+- [[panels.tsx]] - `imports_from` [EXTRACTED]
+- [[pause()]] - `contains` [EXTRACTED]
+- [[post()]] - `contains` [EXTRACTED]
+- [[unpack()]] - `contains` [EXTRACTED]
+- [[viewport.ts]] - `imports_from` [EXTRACTED]
+- [[workspace.tsx]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_107

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 269"
+community: "Community 133"
 location: "L117"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_133
 ---
 
 # The same test on an RTX 5070
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_11|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
 > **The same test on an RTX 5070**
 >
 > You ran `speedtest` on another computer on 2026-12-07, twice: RTX 5070, Ryzen 7 9800X3D slowed to
@@ -37,4 +37,4 @@ Open in VS Code: [docs/reports/FORMULA.md:117](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[The formula of a design on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_269
+#graphify/document #graphify/EXTRACTED #community/Community_133

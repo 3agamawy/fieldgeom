@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 51"
-location: "L258"
+community: "Community 145"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_145
 ---
 
 # .eval()
@@ -14,39 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:258](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:258)
+in [[faces.cpp]] · [src/mesh/faces.cpp:128](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:128)
 
 ```cpp
-  void eval(std::span<const Vec3> points, const EvalOptions& options,
-            std::span<Sample> out) const override {
-    const std::size_t n = std::min(points.size(), out.size());
-    // Each thread takes one stretch of the batch. A point's result depends on nothing but the
-    // point, so how the batch is split cannot change it.
-    const std::size_t parts = std::min<std::size_t>(threads_, std::max<std::size_t>(n, 1));
-    const auto work = [&](std::size_t part) {
-      Scratch scratch;
-      for (std::size_t i = n * part / parts; i < n * (part + 1) / parts; ++i) {
-        out[i] = evaluate_with(*program_, points[i], options, false, scratch).sample;
-      }
-    };
-    std::vector<std::thread> pool;
-    for (std::size_t part = 1; part < parts; ++part) {
-      pool.emplace_back(work, part);
+  std::vector<eval::Sample> eval(const std::vector<Vec3>& points) const {
+    std::vector<eval::Sample> out(points.size());
+    eval::EvalOptions options;
+    options.within_mm = s_.tolerance;
+    const std::size_t batch = std::max<std::size_t>(evaluator_.batch(), 1);
+    for (std::size_t i = 0; i < points.size() && !job_.cancelled(); i += batch) {
+      const std::size_t n = std::min(batch, points.size() - i);
+      evaluator_.eval(std::span(points).subspan(i, n), options, std::span(out).subspan(i, n));
     }
-    work(0);
-    for (std::thread& t : pool) {
-      t.join();
-    }
+    return out;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalOptions]] - `references` [EXTRACTED]
-- [[Reference]] - `method` [EXTRACTED]
-- [[Sample_15]] - `references` [EXTRACTED]
+- [[dot-run()_8]] - `calls` [EXTRACTED]
+- [[Cutter]] - `method` [EXTRACTED]
+- [[Sample_10]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[evaluate_with()]] - `calls` [EXTRACTED]
-- [[span_24]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_145

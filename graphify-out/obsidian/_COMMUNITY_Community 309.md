@@ -18,9 +18,9 @@ Where its members come from:
 - [[code_5]] - code - include/fieldgeom/brep/fingerprint.h
 - [[complete_4]] - code - include/fieldgeom/brep/fingerprint.h
 - [[equation]] - code - include/fieldgeom/brep/fingerprint.h
-- [[frame_7]] - code - include/fieldgeom/brep/fingerprint.h
+- [[frame_6]] - code - include/fieldgeom/brep/fingerprint.h
 - [[missing_1]] - code - include/fieldgeom/brep/fingerprint.h
-- [[string_63]] - code
+- [[string_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Fingerprint]] - degree 10, connects to 4 communities
+- [[Fingerprint]] - degree 8, connects to 2 communities

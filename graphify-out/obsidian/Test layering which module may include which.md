@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 144"
+community: "Community 36"
 location: "L46"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_36
 ---
 
 # Test layering: which module may include which
@@ -14,12 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:46-62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:46)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:46-65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:46)
 
 ```cmake
+  feature_test.cpp
+  fingerprint_test.cpp
+  mesh_test.cpp
   oracle_test.cpp
   cli_test.cpp)
-target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
+target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
 target_compile_definitions(
   fg_tests
@@ -47,4 +50,4 @@ Groups it belongs to:
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_36

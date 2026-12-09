@@ -145,7 +145,6 @@ Opening comment:
 ## Connections
 - [[BrickEngine]] - `contains` [EXTRACTED]
 - [[BrickTimes]] - `contains` [EXTRACTED]
-- [[Formula_3]] - `imports` [EXTRACTED]
 - [[Place]] - `contains` [EXTRACTED]
 - [[ScoreReport]] - `contains` [EXTRACTED]
 - [[TakePoses]] - `contains` [EXTRACTED]
@@ -163,12 +162,13 @@ Opening comment:
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[memory_5]] - `imports` [EXTRACTED]
+- [[primformula.h]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_103]] - `imports` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

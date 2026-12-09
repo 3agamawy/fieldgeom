@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 9"
-location: "L228"
+community: "Community 179"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_179
 ---
 
 # Builder
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:228](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:228)
+in [[surface.cpp]] · [src/mesh/surface.cpp:229](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:229)
 
 ```cpp
 class Builder {
@@ -48,6 +48,7 @@ class Builder {
     root.near_count = static_cast<std::uint32_t>(elements_.size());
     for (std::uint32_t e = 0; e < elements_.size(); ++e) near_.push_back(e);
     cells_.push_back(root);
+    job_.report("looking for the surface", 0.0);
     grow({0});
     constexpr int kRounds = 10;
     for (int round = 0; round < kRounds && !job_.cancelled(); ++round) {
@@ -96,9 +97,8 @@ class Builder {
     }
   }
 
-  // Refines the given cells until none of them can hide anything: at most one smooth piece of
 ```
-*… 320 more lines: [src/mesh/surface.cpp:228-627](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:228)*
+*… 320 more lines: [src/mesh/surface.cpp:229-628](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:229)*
 <!-- context:end -->
 
 ## Connections
@@ -116,37 +116,37 @@ class Builder {
 - [[dot-size_of()_1]] - `method` [EXTRACTED]
 - [[dot-split()]] - `method` [EXTRACTED]
 - [[dot-step()]] - `method` [EXTRACTED]
-- [[dot-write()_1]] - `method` [EXTRACTED]
+- [[dot-write()_2]] - `method` [EXTRACTED]
 - [[Cell_1]] - `references` [EXTRACTED]
 - [[Crossing_1]] - `references` [EXTRACTED]
 - [[Elements]] - `references` [EXTRACTED]
 - [[Field]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[Sheet]] - `references` [EXTRACTED]
-- [[Surface_22]] - `references` [EXTRACTED]
+- [[Surface_24]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[Triangle_1]] - `contains` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cell_of_]] - `defines` [EXTRACTED]
-- [[cells__1]] - `defines` [EXTRACTED]
+- [[cells_]] - `defines` [EXTRACTED]
 - [[corner_of_]] - `defines` [EXTRACTED]
-- [[corners__1]] - `defines` [EXTRACTED]
+- [[corners_]] - `defines` [EXTRACTED]
 - [[crossings_]] - `defines` [EXTRACTED]
 - [[elements_]] - `defines` [EXTRACTED]
 - [[field_]] - `defines` [EXTRACTED]
 - [[longest_]] - `defines` [EXTRACTED]
-- [[near__2]] - `defines` [EXTRACTED]
+- [[near__1]] - `defines` [EXTRACTED]
 - [[only_solids_]] - `defines` [EXTRACTED]
-- [[options__1]] - `defines` [EXTRACTED]
+- [[options_]] - `defines` [EXTRACTED]
 - [[origin_]] - `defines` [EXTRACTED]
-- [[out__1]] - `defines` [EXTRACTED]
+- [[out_]] - `defines` [EXTRACTED]
 - [[sheets_]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 - [[triangles_]] - `defines` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
 - [[unit_]] - `defines` [EXTRACTED]
 - [[units_]] - `defines` [EXTRACTED]
 - [[unordered_map_3]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_179

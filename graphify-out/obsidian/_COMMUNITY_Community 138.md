@@ -21,13 +21,13 @@ Where its members come from:
 - [[expect_part()]] - code - tests/reader_test.cpp
 - [[expect_vec()]] - code - tests/reader_test.cpp
 - [[is_zero()]] - code - tests/reader_test.cpp
-- [[map_1]] - code
+- [[map_2]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_13]] - code
+- [[uint32_t_16]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
 - [[x_6]] - code - tests/reader_test.cpp
-- [[y_4]] - code - tests/reader_test.cpp
-- [[z_5]] - code - tests/reader_test.cpp
+- [[y_5]] - code - tests/reader_test.cpp
+- [[z_6]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,7 +43,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 139]]
 - 2 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 237]]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 252
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[KindRule]] - code - include/fieldgeom/graph/feature.h
-- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
-- [[catalogue()]] - code - src/graph/feature.cpp
-- [[expect_2]] - code - include/fieldgeom/graph/feature.h
-- [[kind_16]] - code - include/fieldgeom/graph/feature.h
-- [[meaning]] - code - include/fieldgeom/graph/feature.h
-- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
-- [[needs_source]] - code - include/fieldgeom/graph/feature.h
-- [[required]] - code - include/fieldgeom/graph/feature.h
-- [[role_4]] - code - include/fieldgeom/graph/feature.h
-- [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span_13]] - code
-- [[span_14]] - code
-- [[string_view_17]] - code
+- [[Branch]] - code - apps/web/src/look.ts
+- [[Choice]] - code - apps/web/src/panels.tsx
+- [[Faces()]] - code - apps/web/src/panels.tsx
+- [[Fold()]] - code - apps/web/src/panels.tsx
+- [[Issues()]] - code - apps/web/src/panels.tsx
+- [[Places()]] - code - apps/web/src/panels.tsx
+- [[Print()]] - code - apps/web/src/panels.tsx
+- [[Report()]] - code - apps/web/src/panels.tsx
+- [[Tree()_1]] - code - apps/web/src/panels.tsx
+- [[panels.tsx]] - code - apps/web/src/panels.tsx
+- [[plural()]] - code - apps/web/src/panels.tsx
+- [[tree()]] - code - apps/web/src/look.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,10 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[KindRule]] - degree 10, connects to 2 communities
-- [[RoleRule]] - degree 8, connects to 2 communities
-- [[catalogue()]] - degree 3, connects to 1 community
+- [[panels.tsx]] - degree 20, connects to 3 communities
+- [[Report()]] - degree 8, connects to 2 communities
+- [[Tree()_1]] - degree 6, connects to 2 communities
+- [[tree()]] - degree 4, connects to 1 community
+- [[Branch]] - degree 2, connects to 1 community

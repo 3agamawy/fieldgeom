@@ -37,7 +37,7 @@ struct ModelCheck {
 - [[extent_min]] - `defines` [EXTRACTED]
 - [[has_extent]] - `defines` [EXTRACTED]
 - [[measured_tolerance_1]] - `defines` [EXTRACTED]
-- [[solids_10]] - `defines` [EXTRACTED]
-- [[vector_90]] - `references` [EXTRACTED]
+- [[solids_12]] - `defines` [EXTRACTED]
+- [[vector_99]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint_text.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 78"
-location: "L160"
+community: "Community 199"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_199
 ---
 
 # .index()
@@ -14,26 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:160)
+`fg::cli::PatchTable::index` · in [[view.h]] · [apps/fg/view.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:60)
 
 ```cpp
-  // A number from 1 to `count`, as an index.
-  std::uint32_t index(std::string_view letter, std::size_t count) {
-    need(letter);
-    std::uint32_t v = 0;
-    read(v);
-    good_ = good_ && v >= 1 && v <= count;
-    return good_ ? v - 1 : 0;
-  }
+  std::uint32_t index(const eval::PatchId& p);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-need()]] - `calls` [EXTRACTED]
-- [[dot-read()]] - `calls` [EXTRACTED]
-- [[Line]] - `method` [EXTRACTED]
-- [[size_t_44]] - `references` [EXTRACTED]
-- [[string_view_31]] - `references` [EXTRACTED]
-- [[uint32_t_67]] - `references` [EXTRACTED]
+- [[PatchTable]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_199

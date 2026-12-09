@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 236"
+community: "Diagnostics Test Helpers"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Diagnostics_Test_Helpers
 ---
 
 # edge_range()
@@ -40,4 +40,4 @@ def edge_range(c, p0, p1, same, closed):
 - [[emit_solid()]] - `indirect_call` [INFERRED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers

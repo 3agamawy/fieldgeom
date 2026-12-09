@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 129"
+community: "Community 66"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_66
 ---
 
 # Tree
@@ -40,8 +40,8 @@ struct Tree {
 
 ## Connections
 - [[dot-Tree()]] - `method` [EXTRACTED]
-- [[Array_11]] - `references` [EXTRACTED]
-- [[Cell_2]] - `references` [EXTRACTED]
+- [[Array_12]] - `references` [EXTRACTED]
+- [[Cell_6]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[blocks]] - `defines` [EXTRACTED]
@@ -49,17 +49,17 @@ struct Tree {
 - [[build_all()]] - `references` [EXTRACTED]
 - [[build_tree()]] - `references` [EXTRACTED]
 - [[cell_count]] - `defines` [EXTRACTED]
-- [[cells_1]] - `defines` [EXTRACTED]
-- [[grid]] - `defines` [EXTRACTED]
-- [[grid_level]] - `defines` [EXTRACTED]
+- [[cells_5]] - `defines` [EXTRACTED]
+- [[grid_2]] - `defines` [EXTRACTED]
+- [[grid_level_1]] - `defines` [EXTRACTED]
 - [[grow()_3]] - `references` [EXTRACTED]
 - [[lay_out()]] - `references` [EXTRACTED]
-- [[nodes_1]] - `defines` [EXTRACTED]
-- [[open_3]] - `defines` [EXTRACTED]
-- [[places]] - `defines` [EXTRACTED]
+- [[nodes_4]] - `defines` [EXTRACTED]
+- [[open_6]] - `defines` [EXTRACTED]
+- [[places_1]] - `defines` [EXTRACTED]
 - [[sides()_1]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[word_count]] - `defines` [EXTRACTED]
-- [[words]] - `defines` [EXTRACTED]
+- [[words_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_66

@@ -98,11 +98,11 @@ void expect_body(const char* name, const FaceSet& set, const Body& body, bool po
 
 ## Connections
 - [[Body]] - `references` [EXTRACTED]
-- [[FaceSet_7]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[FaceSet_6]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[mt19937_64_2]] - `references` [EXTRACTED]
+- [[mt19937_64_3]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[to_points()]] - `calls` [EXTRACTED]
 

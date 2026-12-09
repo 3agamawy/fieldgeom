@@ -52,10 +52,10 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:184](vscode://file/C:/
 ## Connections
 - [[dot-count()_2]] - `calls` [EXTRACTED]
 - [[Counter_1]] - `method` [EXTRACTED]
-- [[Numbers]] - `references` [EXTRACTED]
+- [[Numbers_1]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[points_of()]] - `calls` [EXTRACTED]
 - [[steps()_1]] - `calls` [EXTRACTED]
+- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

@@ -31,6 +31,6 @@ double to_points(const std::vector<Vec3>& points, Vec3 p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 43"
+community: "Community 36"
 location: "L36"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_43
+  - community/Community_36
 ---
 
 # The tests are told where samples/ and the test data live
@@ -18,9 +18,12 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-60
 
 ```cmake
   spline_test.cpp
+  stl_test.cpp
   api_test.cpp
   determinism_test.cpp
+  ray_test.cpp
   report_test.cpp
+  service_test.cpp
   shape_fingerprint_test.cpp
   shape_test.cpp
   shell_test.cpp
@@ -29,7 +32,7 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-60
   mesh_test.cpp
   oracle_test.cpp
   cli_test.cpp)
-target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli GTest::gtest_main)
+target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
 target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data)
 target_compile_definitions(
   fg_tests
@@ -39,9 +42,6 @@ target_compile_definitions(
           FG_EXPECTED_VERSION_STRING="${PROJECT_VERSION}"
           FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
           FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
-fg_set_compiler_flags(fg_tests)
-if(TARGET fg_bench_harness)
-  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
 ```
 <!-- context:end -->
 
@@ -51,4 +51,4 @@ if(TARGET fg_bench_harness)
 - [[real_files_test.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_43
+#graphify/concept #graphify/INFERRED #community/Community_36

@@ -58,8 +58,8 @@ tags:
 ## Connections
 - [[FG_HD_2]] - `references` [EXTRACTED]
 - [[FineVote]] - `method` [EXTRACTED]
-- [[least()]] - `calls` [INFERRED]
+- [[foot()_1]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
-- [[uint32_t_28]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_182

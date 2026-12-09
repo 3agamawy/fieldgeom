@@ -37,7 +37,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
 - [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
 - [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
-- [[Boundary_1]] - `references` [EXTRACTED]
+- [[Boundary_2]] - `references` [EXTRACTED]
 - [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
 - [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
 - [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
@@ -45,10 +45,8 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[between()]] - `calls` [INFERRED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
 - [[design()]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
-- [[points_around()_1]] - `calls` [EXTRACTED]
-- [[put()]] - `calls` [INFERRED]
+- [[points_around()]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [INFERRED]
 - [[random_design()]] - `calls` [EXTRACTED]
-- [[to_string()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_250

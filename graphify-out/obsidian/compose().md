@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 187"
+community: "Community 320"
 location: "L55"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_187
+  - community/Community_320
 ---
 
 # compose()
@@ -31,8 +31,8 @@ constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
 - [[Readerplacement_from_relationship()]] - `calls` [INFERRED]
 - [[extent_of()]] - `calls` [INFERRED]
 - [[rotate()]] - `calls` [EXTRACTED]
-- [[to_world()]] - `calls` [EXTRACTED]
+- [[to_world()_1]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_187
+#graphify/code #graphify/INFERRED #community/Community_320

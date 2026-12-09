@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 214"
+community: "Community 260"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_260
 ---
 
 # V
@@ -29,10 +29,10 @@ struct V {
 - [[Near_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `references` [EXTRACTED]
-- [[beside()_1]] - `references` [EXTRACTED]
+- [[beside()]] - `references` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
 - [[distance()]] - `references` [EXTRACTED]
-- [[dot()_3]] - `references` [EXTRACTED]
+- [[dot()_1]] - `references` [EXTRACTED]
 - [[edge_off()]] - `references` [EXTRACTED]
 - [[foot()_2]] - `references` [EXTRACTED]
 - [[foot_on()]] - `references` [EXTRACTED]
@@ -47,11 +47,11 @@ struct V {
 - [[rim_look()]] - `references` [EXTRACTED]
 - [[scaled_sum()]] - `references` [EXTRACTED]
 - [[sum()]] - `references` [EXTRACTED]
-- [[times()_2]] - `references` [EXTRACTED]
+- [[times()_3]] - `references` [EXTRACTED]
 - [[to_edge()]] - `references` [EXTRACTED]
 - [[wedge()]] - `references` [EXTRACTED]
-- [[x_13]] - `defines` [EXTRACTED]
-- [[y_8]] - `defines` [EXTRACTED]
-- [[z_10]] - `defines` [EXTRACTED]
+- [[x_14]] - `defines` [EXTRACTED]
+- [[y_10]] - `defines` [EXTRACTED]
+- [[z_13]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_260

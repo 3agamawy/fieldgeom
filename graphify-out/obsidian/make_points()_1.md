@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 320"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_320
 ---
 
 # make_points()
@@ -50,9 +50,9 @@ std::vector<Vec3> make_points(const fg::Box3& box, std::size_t n, bool slices) {
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
-- [[size_t_15]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[vector_5]] - `references` [EXTRACTED]
+- [[vector_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_320

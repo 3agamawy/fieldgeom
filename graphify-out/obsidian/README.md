@@ -1,11 +1,11 @@
 ---
 source_file: "README.md"
 type: "document"
-community: "Community 47"
+community: "Community 133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_133
 ---
 
 # README.md
@@ -240,7 +240,7 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], [[FORMULA_11\|formula]], [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
 
 Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 
@@ -357,13 +357,30 @@ errors, and 1 when it could not be read at all.
 - [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - `references` [EXTRACTED]
 - [[Building on Windows with toolsbuild.ps1]] - `references` [EXTRACTED]
 - [[Design principles]] - `references` [EXTRACTED]
+- [[FORMULA_3]] - `references` [EXTRACTED]
+- [[FREEFORM_1]] - `references` [EXTRACTED]
 - [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - `references` [EXTRACTED]
+- [[RACE]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
+- [[SIMULATE]] - `references` [EXTRACTED]
+- [[STEP3]] - `references` [EXTRACTED]
+- [[STEP5]] - `references` [EXTRACTED]
 - [[Status early development; P1 and fg are done; the engine does not produce a field yet]] - `references` [EXTRACTED]
 - [[Step 1 done fg inspect, fg view and the engine API]] - `references` [EXTRACTED]
 - [[Trying it fg inspect and fg view on a generated test model; exit codes 0, 2 and 1]] - `references` [EXTRACTED]
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - `references` [EXTRACTED]
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - `references` [EXTRACTED]
+- [[docsARCHITECTURE]] - `references` [EXTRACTED]
+- [[docsCOST_PLAN]] - `references` [EXTRACTED]
+- [[docsDECISIONS]] - `references` [EXTRACTED]
+- [[docsENVIRONMENT]] - `references` [EXTRACTED]
+- [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
+- [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
+- [[docsTASKS]] - `references` [EXTRACTED]
 - [[fieldgeom a GPU-native, field-based geometry engine, and in the long run a CADCAM product]] - `references` [EXTRACTED]
+- [[reportsP1]] - `references` [EXTRACTED]
+- [[reportsP2]] - `references` [EXTRACTED]
+- [[reportsSTEP4]] - `references` [EXTRACTED]
+- [[speedtestREADME]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_47
+#graphify/document #graphify/EXTRACTED #community/Community_133

@@ -29,7 +29,6 @@ inline NodeId half_space(Graph& g, Vec3 at, Vec3 normal) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
 - [[twin_of()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

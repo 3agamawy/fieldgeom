@@ -36,15 +36,15 @@ in [[formula.cpp]] · [src/compile/formula.cpp:162](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[dot-along()_1]] - `calls` [EXTRACTED]
+- [[dot-along()_2]] - `calls` [EXTRACTED]
 - [[dot-at()_3]] - `calls` [EXTRACTED]
-- [[dot-corners()]] - `calls` [EXTRACTED]
+- [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[dot-is()_1]] - `calls` [EXTRACTED]
 - [[dot-rounded()]] - `calls` [EXTRACTED]
 - [[dot-size_of()]] - `calls` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
-- [[size_t_28]] - `references` [EXTRACTED]
-- [[uint32_t_41]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
+- [[size_t_29]] - `references` [EXTRACTED]
+- [[uint32_t_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

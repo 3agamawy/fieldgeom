@@ -165,7 +165,6 @@ Opening comment:
 ## Connections
 - [[Dir2]] - `contains` [EXTRACTED]
 - [[Foot]] - `contains` [EXTRACTED]
-- [[Model_15]] - `imports` [EXTRACTED]
 - [[Nearest]] - `contains` [EXTRACTED]
 - [[Root]] - `contains` [EXTRACTED]
 - [[Stretch]] - `contains` [EXTRACTED]
@@ -173,6 +172,7 @@ Opening comment:
 - [[Sweep]] - `contains` [EXTRACTED]
 - [[Tri]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -181,8 +181,8 @@ Opening comment:
 - [[kernel.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L27"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:27)
+in [[surface.cpp]] · [src/mesh/surface.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:28)
 
 ```cpp
 // ------------------------------------------------------------------------------ asking the engine
@@ -98,7 +98,7 @@ class Field {
     std::vector<Vec3> around;
     for (const std::size_t i : open) {
 ```
-*… 41 more lines: [src/mesh/surface.cpp:24-144](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:24)*
+*… 41 more lines: [src/mesh/surface.cpp:25-145](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:25)*
 <!-- context:end -->
 
 ## Connections

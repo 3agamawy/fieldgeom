@@ -1,0 +1,45 @@
+---
+source_file: "docs/RUNBOOK.md"
+type: "document"
+community: "Community 306"
+location: "L11"
+tags:
+  - graphify/document
+  - graphify/EXTRACTED
+  - community/Community_306
+---
+
+# What to try
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+> [!quote] [[RUNBOOK|docs/RUNBOOK.md]] › Runbook: the web viewer
+> **What to try**
+>
+> 1. Drop a STEP file on the page, or press **Open a file**. The outline comes first, then the solid.
+> 2. Left side: **Not read** lists what the file holds that was not converted, with the reason.
+> 3. Click the part. The engine follows the click in the field and says the place, the face and the
+>    error bound. A second click adds the distance from the first one: compare it with the drawing.
+> 4. Type a place such as `20 15 3` and press **Probe**: the distance from there to the surface.
+>    Negative is inside the material.
+> 5. **Cut** x, y or z, and move the slider. The cut shows the distance, the error bound, the nearest
+>    face or the status.
+> 6. Drop an STL of the same part on the page. Blue is too little material, orange is too much. Its
+>    numbers are read as millimetres. The map looks from the STL to the part, so a piece that is
+>    missing from the STL altogether shows only as a gap.
+> 7. Click a part or a face in the tree on the left to light it up.
+>
+> Dragging turns the part, the wheel zooms, the right mouse button moves it.
+>
+> Parts with freeform (B-spline) faces work, and their solid and cuts are slow: the processor computes
+> them. Everything that runs long has a Cancel button. Clicks work without the solid.
+>
+
+Open in VS Code: [docs/RUNBOOK.md:11](vscode://file/C:/Users/3agamawy/fieldgeom/docs/RUNBOOK.md:11)
+<!-- context:end -->
+
+## Connections
+- [[Runbook the web viewer]] - `contains` [EXTRACTED]
+
+#graphify/document #graphify/EXTRACTED #community/Community_306

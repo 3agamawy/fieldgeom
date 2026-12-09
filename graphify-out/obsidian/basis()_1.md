@@ -39,7 +39,7 @@ double basis(const std::vector<double>& k, std::size_t i, std::uint32_t p, doubl
 - [[by_definition()]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_17]] - `references` [EXTRACTED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[uint32_t_31]] - `references` [EXTRACTED]
+- [[vector_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

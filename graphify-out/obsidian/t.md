@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_trim.cpp"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 155"
-location: "L118"
+community: "Community 141"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_141
 ---
 
 # t
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:118)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:265](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:265)
 
 ```cpp
-    double t = 0.0;
+  double t = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_2]] - `defines` [EXTRACTED]
+- [[Brute_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_141

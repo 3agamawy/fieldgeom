@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 26"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_225
 ---
 
 # query.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/query/query.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h) · 57 lines
+File [include/fieldgeom/query/query.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h) · 76 lines
 
 Recent commits:
 
+- 2026-12-08 · `6461e93ee` · query: ray_cast, marching by the proven lower bound
 - 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
 - 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
 
@@ -34,7 +35,7 @@ Opening comment:
 // point is given that the evaluator could not stand behind.
 ```
 
-> [!abstract]- Full source (57 lines)
+> [!abstract]- Full source (76 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -74,6 +75,25 @@ Opening comment:
 > };
 > Closest closest_point(const compile::Program& program, const Vec3& p);
 >
+> // Where a ray first meets the surface: what a click in a picture asks.
+> struct RayHit {
+>   bool hit = false;
+>   // True: nothing of the surface was passed on the way. False: part of the way leads through a
+>   // region where nothing certain is known. Without a hit, `t` says how far it was followed.
+>   bool certain = true;
+>   bool started_inside = false;  // the ray starts in the material: the hit is its start
+>   double t = 0.0;               // how far along the ray, mm
+>   Vec3 point;
+>   double within = 0.0;  // the surface is no farther from `point` than this, mm
+>   eval::Sample sample;  // the field there
+>   std::uint32_t steps = 0;
+> };
+> // `way` needs no unit length. Nothing beyond t_max is looked at. Each step is as long as the field
+> // says is certainly free, so a wall cannot be missed. Next to the surface it goes on in steps of a
+> // hundred thousandth of a millimetre, or a quarter of what the field leaves open there.
+> // A ray that skims a face less than 0.05 mm above it can count as a hit: `within` says how far off.
+> RayHit ray_cast(const compile::Program& program, const Vec3& origin, const Vec3& way, double t_max);
+>
 > // A planar cut through the field: nx by ny points on a rectangle of width by height millimetres,
 > // centred on the plane's origin, with its sides along the plane's x and y axes.
 > struct SliceRequest {
@@ -98,6 +118,7 @@ Opening comment:
 
 ## Connections
 - [[Closest]] - `contains` [EXTRACTED]
+- [[RayHit]] - `contains` [EXTRACTED]
 - [[SliceRequest]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
@@ -107,11 +128,14 @@ Opening comment:
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
+- [[probe.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.cpp]] - `imports` [EXTRACTED]
-- [[span_30]] - `imports` [EXTRACTED]
+- [[ray_test.cpp]] - `imports` [EXTRACTED]
+- [[service.cpp]] - `imports` [EXTRACTED]
+- [[span_32]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_225

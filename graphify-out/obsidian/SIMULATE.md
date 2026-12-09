@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/SIMULATE.md"
 type: "document"
-community: "Community 300"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_133
 ---
 
 # SIMULATE.md
@@ -102,6 +102,7 @@ be trusted. Those designs are answered by their formula, exact at 2,154 of 2,400
 <!-- context:end -->
 
 ## Connections
+- [[README]] - `references` [EXTRACTED]
 - [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_300
+#graphify/document #graphify/EXTRACTED #community/Community_133

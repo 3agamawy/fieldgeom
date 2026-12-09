@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # Community 240
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Brute_1]] - code - tests/bezier_test.cpp
-- [[Ref]] - code - tests/bezier_test.cpp
-- [[brute_nearest()]] - code - tests/bezier_test.cpp
-- [[distance_1]] - code - tests/bezier_test.cpp
-- [[first_7]] - code - tests/bezier_test.cpp
-- [[function_2]] - code
-- [[pieces_2]] - code - tests/bezier_test.cpp
-- [[pts]] - code - tests/bezier_test.cpp
-- [[size_5]] - code - tests/bezier_test.cpp
-- [[size_t_25]] - code
-- [[spans]] - code - tests/bezier_test.cpp
-- [[string_44]] - code
-- [[t_2]] - code - tests/bezier_test.cpp
-- [[to_ref]] - code - tests/bezier_test.cpp
-- [[ts]] - code - tests/bezier_test.cpp
-- [[vector_51]] - code
-- [[what_2]] - code - tests/bezier_test.cpp
+- [[dot-drop()_1]] - code - apps/service/service.cpp
+- [[Work]] - code - apps/service/service.cpp
+- [[eval_1]] - code - apps/service/service.cpp
+- [[id_11]] - code - apps/service/service.cpp
+- [[kind_17]] - code - apps/service/service.cpp
+- [[mesh]] - code - apps/service/service.cpp
+- [[model_13]] - code - apps/service/service.cpp
+- [[mutex_5]] - code
+- [[mutex_12]] - code - apps/service/service.cpp
+- [[name_23]] - code - apps/service/service.cpp
+- [[surface_13]] - code - apps/service/service.cpp
+- [[unique_ptr_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +35,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 325]]
+- 12 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 215]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 171]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Ref]] - degree 24, connects to 4 communities
-- [[brute_nearest()]] - degree 6, connects to 3 communities
-- [[Brute_1]] - degree 4, connects to 1 community
-- [[function_2]] - degree 2, connects to 1 community
-- [[size_5]] - degree 2, connects to 1 community
+- [[Work]] - degree 25, connects to 7 communities
+- [[mutex_5]] - degree 3, connects to 2 communities
+- [[unique_ptr_9]] - degree 3, connects to 2 communities
+- [[dot-drop()_1]] - degree 5, connects to 1 community

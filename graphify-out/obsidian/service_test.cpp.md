@@ -1,0 +1,463 @@
+---
+source_file: "tests/service_test.cpp"
+type: "code"
+community: "Community 225"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_225
+---
+
+# service_test.cpp
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 393 lines
+
+Recent commits:
+
+- 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
+
+Opening comment:
+
+```cpp
+// The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
+// 43 and 45 to 48).
+```
+
+> [!abstract]- Full source (393 lines)
+> ```cpp
+> // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
+> // 43 and 45 to 48).
+> #include <gtest/gtest.h>
+>
+> #include <bit>
+> #include <chrono>
+> #include <cmath>
+> #include <cstdint>
+> #include <cstring>
+> #include <fstream>
+> #include <iostream>
+> #include <iterator>
+> #include <limits>
+> #include <map>
+> #include <memory>
+> #include <random>
+> #include <sstream>
+> #include <string>
+> #include <thread>
+> #include <vector>
+>
+> #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/core/json.h"
+> #include "fieldgeom/core/json_value.h"
+> #include "fieldgeom/eval/evaluator.h"
+> #include "http.h"
+> #include "service.h"
+>
+> namespace {
+>
+> using fg::JsonValue;
+> using fg::Vec3;
+>
+> std::string slurp(const std::string& path) {
+>   std::ifstream in(path, std::ios::binary);
+>   return {std::istreambuf_iterator<char>(in), {}};
+> }
+> std::string step(const std::string& name) {
+>   return slurp(std::string(FG_TEST_DATA_DIR) + "/step/" + name);
+> }
+>
+> JsonValue parse(const std::string& text) {
+>   JsonValue v;
+>   fg::JsonError e;
+>   EXPECT_TRUE(fg::parse_json(text, v, e)) << e.message << "\n" << text.substr(0, 300);
+>   return v;
+> }
+>
+> // A finished result, taken apart.
+> struct Unpacked {
+>   JsonValue header;
+>   std::string data;
+>   template <typename T>
+>   std::vector<T> array(const char* name) const {
+>     const JsonValue* a = header.get("arrays")->get(name);
+>     if (a == nullptr) return {};
+>     std::vector<T> out(a->get("count")->count);
+>     std::memcpy(out.data(), data.data() + a->get("offset")->count, out.size() * sizeof(T));
+>     return out;
+>   }
+>   const JsonValue& meta(const char* name) const { return *header.get("meta")->get(name); }
+> };
+> Unpacked unpack(const std::string& bytes) {
+>   Unpacked out;
+>   EXPECT_GT(bytes.size(), 8u);
+>   EXPECT_EQ(bytes.substr(0, 4), "FGB1");
+>   std::uint32_t length = 0;
+>   std::memcpy(&length, bytes.data() + 4, 4);
+>   EXPECT_EQ((8 + length) % 8, 0u);
+>   out.header = parse(bytes.substr(8, length));
+>   out.data = bytes.substr(8 + length);
+>   return out;
+> }
+>
+> class ServiceTest : public ::testing::Test {
+>  protected:
+>   void SetUp() override {
+>     fg::service::Config config;
+>     config.threads = 2;
+>     config.most_bytes = 4 << 20;
+>     service_ = std::make_unique<fg::service::Service>(config);
+>     ASSERT_TRUE(service_->start());
+>     http_ = std::make_unique<httplib::Client>("127.0.0.1", service_->port());
+>     http_->set_default_headers({{"X-FG-Key", service_->key()}});
+>     http_->set_read_timeout(60);
+>   }
+>
+>   std::string post(const std::string& path, const std::string& body, int expect = 200) {
+>     const auto r = http_->Post("/api/v1" + path, body, "application/octet-stream");
+>     EXPECT_TRUE(r) << path;
+>     if (!r) return "null";
+>     EXPECT_EQ(r->status, expect) << path << " " << r->body;
+>     return r->body;
+>   }
+>   std::string get(const std::string& path, int expect = 200) {
+>     const auto r = http_->Get("/api/v1" + path);
+>     EXPECT_TRUE(r) << path;
+>     if (!r) return "null";
+>     EXPECT_EQ(r->status, expect) << path << " " << r->body.substr(0, 300);
+>     return r->body;
+>   }
+>   void drop(const std::string& path, int expect = 200) {
+>     const auto r = http_->Delete("/api/v1" + path);
+>     ASSERT_TRUE(r);
+>     EXPECT_EQ(r->status, expect) << path;
+>   }
+>   static std::string id_of(const std::string& answer) {
+>     const JsonValue v = parse(answer);
+>     const JsonValue* id = v.get("id");
+>     return id == nullptr ? "0" : std::to_string(id->count);
+>   }
+>   // Waits for a model ("models") or a job ("jobs") and says how it ended.
+>   std::string ended(const char* list, const std::string& id) {
+>     for (int i = 0; i < 3000; ++i) {
+>       const JsonValue state = parse(get("/state"));
+>       bool there = false;
+>       for (const JsonValue& x : state.get(list)->items) {
+>         if (std::to_string(x.get("id")->count) != id) continue;
+>         there = true;
+>         const std::string s = x.get("state")->text;
+>         if (s != "queued" && s != "running") return s;
+>       }
+>       if (!there) return "gone";
+>       std::this_thread::sleep_for(std::chrono::milliseconds(20));
+>     }
+>     return "still running";
+>   }
+>   std::string load(const std::string& name) {
+>     const std::string id = id_of(post("/models?name=" + name, step(name)));
+>     EXPECT_EQ(ended("models", id), "succeeded") << name;
+>     return id;
+>   }
+>   Unpacked result(const std::string& job) {
+>     EXPECT_EQ(ended("jobs", job), "succeeded");
+>     return unpack(get("/jobs/" + job + "/result"));
+>   }
+>
+>   std::unique_ptr<fg::service::Service> service_;
+>   std::unique_ptr<httplib::Client> http_;
+> };
+>
+> std::uint64_t bits(double v) { return std::bit_cast<std::uint64_t>(v); }
+> // Over HTTP an endless bound is null.
+> double number(const JsonValue& v) {
+>   return v.type == JsonValue::Type::Null ? std::numeric_limits<double>::infinity() : v.number;
+> }
+>
+> // Mark 43.
+> TEST_F(ServiceTest, AProbeGivesTheEnginesOwnNumbersBitForBit) {
+>   const auto engine = fg::api::Engine::create();
+>   std::mt19937_64 rng(43);
+>   int compared = 0;
+>   for (const char* name : {"box.stp", "bracket.stp", "torus.stp", "cone_frustum.stp"}) {
+>     const std::string id = load(name);
+>     const auto job = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/" + name);
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>     const auto field = job->scene()->field();
+>     const fg::Box3 box = field->bounds;
+>     const Vec3 size = box.hi - box.lo;
+>     std::uniform_real_distribution<double> u(-0.3, 1.3);
+>     std::vector<Vec3> points;
+>     fg::JsonWriter w;
+>     w.begin_object().key("points").begin_array();
+>     for (int i = 0; i < 2500; ++i) {
+>       points.push_back(box.lo + Vec3{u(rng) * size.x, u(rng) * size.y, u(rng) * size.z});
+>       const Vec3& p = points.back();
+>       w.begin_array(true).exact(p.x).exact(p.y).exact(p.z).end_array();
+>     }
+>     w.end_array().end_object();
+>     const JsonValue answer = parse(post("/models/" + id + "/probe", w.take()));
+>     const std::vector<JsonValue>& got = answer.get("points")->items;
+>     ASSERT_EQ(got.size(), points.size());
+>     for (std::size_t i = 0; i < got.size(); ++i, ++compared) {
+>       const fg::eval::Sample s = fg::eval::evaluate(*field, points[i]).sample;
+>       ASSERT_EQ(bits(number(*got[i].get("value"))), bits(s.value)) << name << " " << i;
+>       ASSERT_EQ(bits(number(*got[i].get("error_bound"))), bits(s.error_bound)) << name << " " << i;
+>       ASSERT_EQ(got[i].get("status")->text, fg::eval::to_string(s.status));
+>       const std::vector<JsonValue>& g = got[i].get("gradient")->items;
+>       ASSERT_EQ(bits(number(g[0])), bits(s.gradient.x));
+>       ASSERT_EQ(bits(number(g[1])), bits(s.gradient.y));
+>       ASSERT_EQ(bits(number(g[2])), bits(s.gradient.z));
+>     }
+>   }
+>   EXPECT_EQ(compared, 10'000);
+> }
+>
+> TEST_F(ServiceTest, AClickFindsTheFaceAndRespectsTheCut) {
+>   const std::string id = load("box.stp");
+>   const std::string path = "/models/" + id + "/pick";
+>   // From above onto the top, at z = 12.7.
+>   JsonValue hit = parse(post(path, R"({"origin":[10,10,100],"direction":[0,0,-1]})"));
+>   EXPECT_TRUE(hit.get("hit")->flag);
+>   EXPECT_TRUE(hit.get("certain")->flag);
+>   EXPECT_FALSE(hit.get("cut")->flag);
+>   const JsonValue* sample = hit.get("sample");
+>   ASSERT_NE(sample, nullptr);
+>   EXPECT_NEAR(sample->get("point")->items[2].number, 12.7, 1e-5);
+>   EXPECT_EQ(sample->get("face")->get("surface")->text, "plane");
+>   // The face has the number it has in the results.
+>   const JsonValue patches = parse(get("/models/" + id + "/patches?from=1"));
+>   const std::uint64_t number_of = hit.get("patch")->count;
+>   ASSERT_GE(number_of, 1u);
+>   ASSERT_LE(number_of, patches.get("patches")->items.size());
+>   EXPECT_EQ(patches.get("patches")->items[number_of - 1].get("id")->count,
+>             sample->get("face")->get("entity")->count);
+>   // With everything above z = 5 cut away, the click lands on the cut, inside the material.
+>   hit = parse(post(path, R"({"origin":[10,10,100],"direction":[0,0,-1],
+>                              "keep":{"point":[0,0,5],"normal":[0,0,-1]}})"));
+>   EXPECT_TRUE(hit.get("hit")->flag);
+>   EXPECT_TRUE(hit.get("cut")->flag);
+>   EXPECT_NEAR(hit.get("sample")->get("point")->items[2].number, 5.0, 1e-12);
+>   EXPECT_NEAR(hit.get("sample")->get("value")->number, -5.0, 1e-9);
+>   // From below, with everything below cut away, and looking past the part.
+>   hit = parse(post(path, R"({"origin":[10,10,100],"direction":[0,0,1]})"));
+>   EXPECT_FALSE(hit.get("hit")->flag);
+>   hit = parse(post(path, R"({"origin":[10,10,-9],"direction":[0,0,-1],
+>                              "keep":{"point":[0,0,5],"normal":[0,0,1]}})"));
+>   EXPECT_FALSE(hit.get("hit")->flag);
+>   for (const char* bad : {"", "{}", "[1,2]", R"({"origin":[1,2],"direction":[0,0,1]})",
+>                           R"({"origin":[1,2,3],"direction":[0,0,0]})",
+>                           R"({"origin":[1,2,"x"],"direction":[0,0,1]})"}) {
+>     EXPECT_NE(parse(post(path, bad, 400)).get("error"), nullptr) << bad;
+>   }
+> }
+>
+> TEST_F(ServiceTest, ACutAndTheSolidComeAsPacks) {
+>   const std::string id = load("box.stp");
+>   const Unpacked cut = result(id_of(post("/models/" + id + "/slice",
+>                                          R"({"origin":[20,15,5],"u":[1,0,0],"v":[0,1,0],
+>                                              "width":60,"height":40,"nx":61,"ny":41})")));
+>   const std::vector<double> value = cut.array<double>("value");
+>   const std::vector<float> bound = cut.array<float>("bound");
+>   ASSERT_EQ(value.size(), 61u * 41u);
+>   ASSERT_EQ(bound.size(), value.size());
+>   ASSERT_EQ(cut.array<std::uint8_t>("status").size(), value.size());
+>   EXPECT_NEAR(value[20 * 61 + 30], -5.0, 1e-9);      // the middle, 5 mm above the bottom
+>   EXPECT_NEAR(value[20 * 61 + 0], 10.0, 1e-9);       // 10 mm beside it
+>   for (const float b : bound) ASSERT_LE(b, 0.001F);  // what a cut may be off by
+>
+>   const Unpacked solid = result(id_of(post("/models/" + id + "/surface", "{}")));
+>   const std::vector<float> points = solid.array<float>("points");
+>   const std::vector<std::uint32_t> triangles = solid.array<std::uint32_t>("triangles");
+>   EXPECT_GE(triangles.size(), 36u);
+>   EXPECT_EQ(solid.array<std::int8_t>("normals").size(), points.size() / 3 * 4);
+>   EXPECT_EQ(solid.array<std::uint32_t>("patch").size(), points.size() / 3);
+>   EXPECT_EQ(solid.meta("note").text, "");
+>   for (const std::uint32_t t : triangles) ASSERT_LT(t, points.size() / 3);
+>   for (const char* bad :
+>        {"{}", R"({"origin":[0,0,0],"u":[1,0,0],"v":[0,1,0],"width":1,"height":1,"nx":1,"ny":5})",
+>         R"({"origin":[0,0,0],"u":[1,0,0],"v":[0,1,0],"width":1,"height":1,"nx":9999,"ny":9999})",
+>         R"({"origin":[0,0,0],"u":[1,0,0],"v":[1,0,0],"width":1,"height":1,"nx":9,"ny":9})"}) {
+>     post("/models/" + id + "/slice", bad, 400);
+>   }
+> }
+>
+> // An STL of the box, its top raised by `step` mm where x is above 20.
+> std::string stl(double step) {
+>   std::ostringstream out;
+>   out.precision(17);
+>   out << "solid box\n";
+>   const auto quad = [&](Vec3 a, Vec3 b, Vec3 c, Vec3 d) {
+>     for (const std::vector<Vec3>& t : {std::vector<Vec3>{a, b, c}, std::vector<Vec3>{a, c, d}}) {
+>       out << "facet normal 0 0 0\nouter loop\n";
+>       for (const Vec3& p : t) out << "vertex " << p.x << " " << p.y << " " << p.z << "\n";
+>       out << "endloop\nendfacet\n";
+>     }
+>   };
+>   const double x = 40;
+>   const double y = 30.5;
+>   const double z = 12.7;
+>   const double h = z + step;
+>   quad({0, 0, 0}, {0, y, 0}, {x, y, 0}, {x, 0, 0});
+>   quad({0, 0, z}, {20, 0, z}, {20, y, z}, {0, y, z});
+>   quad({20, 0, z}, {20, 0, h}, {20, y, h}, {20, y, z});
+>   quad({20, 0, h}, {x, 0, h}, {x, y, h}, {20, y, h});
+>   quad({0, 0, 0}, {0, 0, z}, {0, y, z}, {0, y, 0});
+>   quad({x, 0, 0}, {x, y, 0}, {x, y, h}, {x, 0, h});
+>   out << "endsolid box\n";
+>   return out.str();
+> }
+>
+> // Mark 47.
+> TEST_F(ServiceTest, TheMapFindsAStepOfATenthOfAMillimetre) {
+>   const std::string id = load("box.stp");
+>   for (const double step : {0.0, 0.1, -0.1}) {
+>     const Unpacked map = result(id_of(post("/models/" + id + "/deviation?name=a.stl", stl(step))));
+>     const std::vector<double> value = map.array<double>("value");
+>     const std::vector<float> points = map.array<float>("points");
+>     ASSERT_EQ(points.size(), 3 * value.size());
+>     ASSERT_GT(value.size(), 1000u);
+>     double most = 0.0;
+>     for (std::size_t i = 0; i < value.size(); ++i) {
+>       if (std::abs(value[i]) > std::abs(most)) most = value[i];
+>       // Away from the step nothing is off.
+>       if (points[3 * i] < 19.0F) ASSERT_NEAR(value[i], 0.0, 0.001);
+>     }
+>     EXPECT_NEAR(most, step, 0.001);
+>     EXPECT_NEAR(map.meta("worst").number, step, 0.001);
+>     std::cout << "[ measured ] step " << step << " mm shows as " << most << " mm, " << value.size()
+>               << " points\n";
+>   }
+>   const std::string why = post("/models/" + id + "/deviation?name=a.stl", "not an stl", 400);
+>   EXPECT_NE(why.find("STL"), std::string::npos) << why;
+> }
+>
+> // Mark 48: what the reader did not convert is in what the page is given, with the reason.
+> TEST_F(ServiceTest, WhatWasNotReadIsSaid) {
+>   const std::string id =
+>       id_of(post("/models?name=box_missing_face.stp", step("box_missing_face.stp")));
+>   ended("models", id);
+>   const JsonValue view = parse(get("/models/" + id + "/view"));
+>   const JsonValue* report = view.get("report");
+>   ASSERT_NE(report, nullptr);
+>   ASSERT_NE(report->get("diagnostics"), nullptr);
+>   ASSERT_NE(view.get("outline"), nullptr);
+>   ASSERT_NE(view.get("field"), nullptr);
+>   ASSERT_FALSE(view.get("field")->get("diagnostics")->items.empty());
+>   EXPECT_FALSE(view.get("field")->get("diagnostics")->items[0].get("message")->text.empty());
+>   // Not a model at all: the load ends, and the reason is there.
+>   const std::string junk = id_of(post("/models?name=notes.txt", "hello"));
+>   const std::string how = ended("models", junk);
+>   if (how == "failed") {
+>     const JsonValue state = parse(get("/state"));
+>     EXPECT_FALSE(state.get("models")->items.back().get("failure")->text.empty());
+>   } else {
+>     EXPECT_FALSE(
+>         parse(get("/models/" + junk + "/view")).get("report")->get("diagnostics")->items.empty());
+>   }
+> }
+>
+> // Mark 45.
+> TEST_F(ServiceTest, AClosedModelLeavesNothingBehind) {
+>   const std::string one = id_of(post("/models?name=bracket.stp", step("bracket.stp")));
+>   drop("/models/" + one);  // while it loads
+>   EXPECT_EQ(ended("models", one), "gone");
+>   get("/models/" + one + "/view", 404);
+>   const std::string two = load("bracket.stp");
+>   const std::string job = id_of(post("/models/" + two + "/surface", R"({"tolerance":0.001})"));
+>   get("/jobs/" + job + "/result", 409);  // not finished
+>   drop("/models/" + two);
+>   EXPECT_EQ(ended("jobs", job), "gone");
+>   const JsonValue state = parse(get("/state"));
+>   EXPECT_TRUE(state.get("models")->items.empty());
+>   EXPECT_TRUE(state.get("jobs")->items.empty());
+>   drop("/models/99", 404);
+>   drop("/jobs/99", 404);
+>   // Too large: refused, and the service goes on.
+>   const auto r = http_->Post("/api/v1/models?name=big.stp", std::string(5 << 20, ' '), "a/b");
+>   if (r) EXPECT_EQ(r->status, 413);
+>   get("/info");
+> }
+>
+> // Mark 46.
+> TEST_F(ServiceTest, OnlyItsOwnPageMayAsk) {
+>   const std::string here = "127.0.0.1:" + std::to_string(service_->port());
+>   const std::string cookie = "fg_key_" + std::to_string(service_->port()) + "=";
+>   httplib::Client other("127.0.0.1", service_->port());
+>   const auto status = [&](const httplib::Headers& headers, const char* path = "/api/v1/state") {
+>     const auto r = other.Get(path, headers);
+>     return r ? r->status : -1;
+>   };
+>   EXPECT_EQ(status({}), 403);
+>   EXPECT_EQ(status({}, "/"), 403);
+>   EXPECT_EQ(status({}, "/?key=wrong"), 403);
+>   EXPECT_EQ(status({{"X-FG-Key", "wrong"}}), 403);
+>   EXPECT_EQ(status({{"X-FG-Key", ""}}), 403);
+>   EXPECT_EQ(status({{"Cookie", cookie}}), 403);
+>   EXPECT_EQ(status({{"X-FG-Key", service_->key()}}), 200);
+>   EXPECT_EQ(status({{"Cookie", "a=b; " + cookie + service_->key()}}), 200);
+>   // Another page, or a name that only leads here.
+>   EXPECT_EQ(status({{"X-FG-Key", service_->key()}, {"Origin", "http://example.com"}}), 403);
+>   EXPECT_EQ(status({{"X-FG-Key", service_->key()}, {"Origin", "null"}}), 403);
+>   EXPECT_EQ(status({{"X-FG-Key", service_->key()}, {"Host", "example.com"}}), 403);
+>   EXPECT_EQ(status({{"X-FG-Key", service_->key()}, {"Origin", "http://" + here}}), 200);
+>   // A file sent without the key is not taken in, and the next request is read as one.
+>   const auto sent = other.Post("/api/v1/models?name=a", std::string(1 << 20, 'x'), "text/plain");
+>   if (sent) EXPECT_EQ(sent->status, 403);
+>   EXPECT_TRUE(parse(get("/state")).get("models")->items.empty());
+>   // The start link gives the key to the browser and nowhere else.
+>   const auto first = other.Get("/?key=" + service_->key());
+>   ASSERT_TRUE(first);
+>   EXPECT_EQ(first->status, 303);
+>   EXPECT_EQ(first->get_header_value("Location"), "/");
+>   const std::string set = first->get_header_value("Set-Cookie");
+>   EXPECT_NE(set.find("HttpOnly"), std::string::npos);
+>   EXPECT_NE(set.find("SameSite=Strict"), std::string::npos);
+>   EXPECT_FALSE(first->get_header_value("Content-Security-Policy").empty());
+>   EXPECT_GE(service_->key().size(), 32u);
+>   fg::service::Service second({});
+>   EXPECT_NE(second.key(), service_->key());
+> }
+>
+> }  // namespace
+> ```
+<!-- context:end -->
+
+## Connections
+- [[ServiceTest]] - `contains` [EXTRACTED]
+- [[TEST_F()]] - `contains` [EXTRACTED]
+- [[Unpacked]] - `contains` [EXTRACTED]
+- [[bit]] - `imports` [EXTRACTED]
+- [[bits()]] - `contains` [EXTRACTED]
+- [[chrono]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
+- [[cstring]] - `imports` [EXTRACTED]
+- [[engine.h]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[fstream]] - `imports` [EXTRACTED]
+- [[gtest]] - `imports` [EXTRACTED]
+- [[http.h]] - `imports` [EXTRACTED]
+- [[iostream]] - `imports` [EXTRACTED]
+- [[iterator]] - `imports` [EXTRACTED]
+- [[json.h]] - `imports` [EXTRACTED]
+- [[json_value.h]] - `imports` [EXTRACTED]
+- [[limits_1]] - `imports` [EXTRACTED]
+- [[map_13]] - `imports` [EXTRACTED]
+- [[memory_5]] - `imports` [EXTRACTED]
+- [[number()_7]] - `contains` [EXTRACTED]
+- [[parse()]] - `contains` [EXTRACTED]
+- [[random]] - `imports` [EXTRACTED]
+- [[service.h]] - `imports` [EXTRACTED]
+- [[slurp()]] - `contains` [EXTRACTED]
+- [[sstream]] - `imports` [EXTRACTED]
+- [[step()_1]] - `contains` [EXTRACTED]
+- [[stl()]] - `contains` [EXTRACTED]
+- [[string_111]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
+- [[unpack()_1]] - `contains` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_225

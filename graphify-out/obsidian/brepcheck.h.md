@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # brep/check.h
@@ -127,21 +127,31 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Model_15]] - `imports` [EXTRACTED]
 - [[ModelCheck]] - `contains` [EXTRACTED]
 - [[Module brep (fgbrep) neutral B-rep data, topology validation, the face-set kernel]] - `implements` [INFERRED]
 - [[ShellCheck]] - `contains` [EXTRACTED]
 - [[SolidCheck]] - `contains` [EXTRACTED]
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
+- [[brep_support.h]] - `imports` [EXTRACTED]
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[face_set_test.cpp]] - `imports` [EXTRACTED]
+- [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
+- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
+- [[kernel_test.cpp]] - `imports` [EXTRACTED]
+- [[reader.cpp]] - `imports` [EXTRACTED]
 - [[reader_topology.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[shell_test.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
+- [[tessellate.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

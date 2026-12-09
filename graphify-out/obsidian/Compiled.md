@@ -27,7 +27,7 @@ struct Compiled {
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[codes()_2]] - `references` [EXTRACTED]
+- [[codes()]] - `references` [EXTRACTED]
 - [[compile()]] - `references` [EXTRACTED]
 - [[diagnostics_1]] - `defines` [EXTRACTED]
 - [[program_1]] - `defines` [EXTRACTED]

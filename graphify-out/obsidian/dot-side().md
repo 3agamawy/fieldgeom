@@ -34,6 +34,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:169](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Side_1]] - `references` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[same()_2]] - `calls` [INFERRED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

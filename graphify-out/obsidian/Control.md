@@ -28,7 +28,7 @@ struct Control {
 <!-- context:end -->
 
 ## Connections
-- [[dot-along()_2]] - `references` [EXTRACTED]
+- [[dot-along()_3]] - `references` [EXTRACTED]
 - [[dot-middle()_1]] - `references` [EXTRACTED]
 - [[dot-room()_1]] - `references` [EXTRACTED]
 - [[dot-room()]] - `references` [EXTRACTED]
@@ -51,13 +51,13 @@ struct Control {
 - [[one_low_point()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]
-- [[times()_1]] - `references` [EXTRACTED]
+- [[times()_2]] - `references` [EXTRACTED]
 - [[to_pieces()]] - `references` [EXTRACTED]
 - [[uneven()]] - `references` [EXTRACTED]
 - [[w]] - `defines` [EXTRACTED]
 - [[weighted()]] - `references` [EXTRACTED]
 - [[x_3]] - `defines` [EXTRACTED]
-- [[y_2]] - `defines` [EXTRACTED]
-- [[z_3]] - `defines` [EXTRACTED]
+- [[y_3]] - `defines` [EXTRACTED]
+- [[z_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_116

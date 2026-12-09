@@ -30,8 +30,6 @@ Tri on_arc(const Path& p, const IVec3& v) {
 - [[Path]] - `references` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
 - [[both()]] - `calls` [INFERRED]
-- [[cross()_1]] - `calls` [INFERRED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[on_path()]] - `calls` [EXTRACTED]
 - [[positive()]] - `calls` [INFERRED]
 - [[trim.cpp]] - `contains` [EXTRACTED]

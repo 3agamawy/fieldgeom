@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/schema.h"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 10"
-location: "L35"
+community: "Community 315"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_315
 ---
 
 # Known
@@ -14,14 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[schema.h]] · [src/step/schema.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/schema.h:35)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:29)
 
 ```cpp
-  Known,        // read
+struct Known {
+  const char* file;
+  Vec3 centre;
+  double reach;  // a ball of this radius around the centre holds the part
+  Formula formula;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Role]] - `case_of` [EXTRACTED]
+- [[Formula_12]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[centre_4]] - `defines` [EXTRACTED]
+- [[file_1]] - `defines` [EXTRACTED]
+- [[formula_13]] - `defines` [EXTRACTED]
+- [[known()]] - `references` [EXTRACTED]
+- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[reach_5]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_315

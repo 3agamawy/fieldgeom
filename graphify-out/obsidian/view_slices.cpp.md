@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 284"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_284
 ---
 
 # view_slices.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 318 lines
+File [apps/fg/view_slices.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view_slices.cpp) · 316 lines
 
 Recent commits:
 
+- 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `ff5a1bbd8` · Engine: designed parts give exact distances and run on the GPU
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
@@ -32,15 +33,13 @@ Opening comment:
 // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 ```
 
-> [!abstract]- Full source (318 lines)
+> [!abstract]- Full source (316 lines)
 > ```cpp
 > // The slices of `fg view`: where the planes are, their evaluation as one job, and their JSON.
 > #include <algorithm>
 > #include <cmath>
 > #include <cstring>
 > #include <limits>
-> #include <map>
-> #include <tuple>
 >
 > #include "fieldgeom/brep/model.h"
 > #include "fieldgeom/core/json.h"
@@ -183,21 +182,67 @@ Opening comment:
 >   return true;
 > }
 >
+> std::uint32_t PatchTable::index(const eval::PatchId& p) {
+>   const auto [it, fresh] = index_.try_emplace({p.node, p.face, p.instance}, 0U);
+>   if (fresh) {
+>     list_.push_back(p);
+>     it->second = static_cast<std::uint32_t>(list_.size());
+>   }
+>   return it->second;
+> }
+>
+> void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j) {
+>   const api::PatchInfo info = api::describe(scene, p);
+>   if (!info.known) {
+>     // Not an imported solid: a primitive of the graph, named by its node.
+>     const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
+>     if (node == nullptr) {
+>       j.null();
+>       return;
+>     }
+>     j.begin_object(true);
+>     j.key("node").count(node->id.v);
+>     j.key("kind").text(graph::kind_name(node->kind));
+>     j.key("name").text(node->name);
+>     j.key("face").count(p.face);
+>     // The side as a person calls it, and the node that puts it there.
+>     const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
+>     j.key("side").text(
+>         primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
+>                   : "face " + std::to_string(p.face));
+>     std::string path;
+>     if (p.instance < scene.program->instances.size()) {
+>       for (const graph::NodeId id : scene.program->instances[p.instance].path) {
+>         const graph::Node* placing = scene.graph.find(id);
+>         if (placing == nullptr) continue;
+>         path += (path.empty() ? "" : " / ") +
+>                 (placing->name.empty() ? "node " + std::to_string(id.v) : placing->name);
+>       }
+>     }
+>     j.key("path").text(path);
+>     j.end_object();
+>     return;
+>   }
+>   const io::Part& part = scene.import.parts[info.part];
+>   j.begin_object(true);
+>   j.key("part").text(part.name);
+>   j.key("part_index").count(info.part);
+>   j.key("path").text(api::path_text(scene, info));
+>   if (info.has_face) {
+>     const brep::Face& face = part.model.faces[info.face];
+>     j.key("face").count(info.face);
+>     j.key("id").count(face.source.entity_id);
+>     j.key("type").text(face.source.entity_type);
+>     j.key("surface").text(face.surface < part.model.surfaces.size()
+>                               ? brep::to_string(part.model.surfaces[face.surface].kind)
+>                               : "");
+>   }
+>   j.end_object();
+> }
+>
 > std::string view_slices_json(const api::Scene& scene, const Slices& slices,
 >                              const mesh::Surface* surface) {
->   // Every surface a sample names, once. Entry 0 stands for "none".
->   using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
->   std::map<Key, std::uint32_t> index;
->   std::vector<eval::PatchId> patches;
->   const auto index_of = [&](const eval::PatchId& p) {
->     const auto [it, fresh] = index.try_emplace(Key{p.node, p.face, p.instance}, 0U);
->     if (fresh) {
->       patches.push_back(p);
->       it->second = static_cast<std::uint32_t>(patches.size());
->     }
->     return it->second;
->   };
->
+>   PatchTable table;
 >   JsonWriter j;
 >   j.begin_object();
 >   j.key("note").text(slices.note);
@@ -235,7 +280,7 @@ Opening comment:
 >     for (const eval::Sample& sample : s.samples) {
 >       put_f64(value, sample.value);
 >       put_f32_up(bound, sample.error_bound);
->       put(patch, index_of(sample.patch));
+>       put(patch, table.index(sample.patch));
 >       status.push_back(static_cast<unsigned char>(sample.status));
 >     }
 >     j.begin_object();
@@ -277,7 +322,7 @@ Opening comment:
 >       for (const double v : {n.x, n.y, n.z, 0.0}) {
 >         normal.push_back(static_cast<unsigned char>(std::lround(127.0 * v) & 0xff));
 >       }
->       put(patch, index_of(surface->patches[surface->patch[i]]));
+>       put(patch, table.index(surface->patches[surface->patch[i]]));
 >     }
 >     for (const std::uint32_t t : surface->triangles) put(triangle, t);
 >     j.begin_object();
@@ -299,53 +344,7 @@ Opening comment:
 >
 >   j.key("patches").begin_array();
 >   j.null();
->   for (const eval::PatchId& p : patches) {
->     const api::PatchInfo info = api::describe(scene, p);
->     if (!info.known) {
->       // Not an imported solid: a primitive of the graph, named by its node.
->       const graph::Node* node = scene.graph.find(graph::NodeId{p.node});
->       if (node == nullptr) {
->         j.null();
->         continue;
->       }
->       j.begin_object(true);
->       j.key("node").count(node->id.v);
->       j.key("kind").text(graph::kind_name(node->kind));
->       j.key("name").text(node->name);
->       j.key("face").count(p.face);
->       // The side as a person calls it, and the node that puts it there.
->       const bool primitive = static_cast<int>(node->kind) < prim::kShapeCount;
->       j.key("side").text(
->           primitive ? std::string(prim::face_name(static_cast<prim::Shape>(node->kind), p.face))
->                     : "face " + std::to_string(p.face));
->       std::string path;
->       if (p.instance < scene.program->instances.size()) {
->         for (const graph::NodeId id : scene.program->instances[p.instance].path) {
->           const graph::Node* placing = scene.graph.find(id);
->           if (placing == nullptr) continue;
->           path += (path.empty() ? "" : " / ") +
->                   (placing->name.empty() ? "node " + std::to_string(id.v) : placing->name);
->         }
->       }
->       j.key("path").text(path);
->       j.end_object();
->       continue;
->     }
->     const io::Part& part = scene.import.parts[info.part];
->     j.begin_object(true);
->     j.key("part").text(part.name);
->     j.key("path").text(api::path_text(scene, info));
->     if (info.has_face) {
->       const brep::Face& face = part.model.faces[info.face];
->       j.key("face").count(info.face);
->       j.key("id").count(face.source.entity_id);
->       j.key("type").text(face.source.entity_type);
->       j.key("surface").text(face.surface < part.model.surfaces.size()
->                                 ? brep::to_string(part.model.surfaces[face.surface].kind)
->                                 : "");
->     }
->     j.end_object();
->   }
+>   for (const eval::PatchId& p : table.list()) patch_json(scene, p, j);
 >   j.end_array();
 >   j.end_object();
 >   return j.take();
@@ -356,26 +355,26 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_2]] - `imports` [EXTRACTED]
-- [[Model_15]] - `imports` [EXTRACTED]
+- [[PatchTableindex()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[base64()]] - `contains` [EXTRACTED]
+- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluate_slices()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
+- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_9]] - `imports` [EXTRACTED]
+- [[patch_json()]] - `contains` [EXTRACTED]
 - [[plan_slices()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[put()_1]] - `contains` [EXTRACTED]
 - [[put_f32()]] - `contains` [EXTRACTED]
 - [[put_f32_up()]] - `contains` [EXTRACTED]
 - [[put_f64()]] - `contains` [EXTRACTED]
-- [[tuple_1]] - `imports` [EXTRACTED]
 - [[vector()_1]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_284

@@ -2,7 +2,7 @@
 source_file: "apps/fg/view.h"
 type: "code"
 community: "Community 76"
-location: "L24"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::cli::ViewStats` · in [[view.h]] · [apps/fg/view.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:24)
+`fg::cli::ViewStats` · in [[view.h]] · [apps/fg/view.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:27)
 
 ```cpp
 struct ViewStats {
@@ -30,13 +30,13 @@ struct ViewStats {
 
 ## Connections
 - [[The page writes its counts and status into data attributes of the body for checks from outside]] - `conceptually_related_to` [INFERRED]
-- [[chord_tolerance]] - `defines` [EXTRACTED]
+- [[chord_tolerance_1]] - `defines` [EXTRACTED]
 - [[edges_8]] - `defines` [EXTRACTED]
 - [[edges_not_drawn]] - `defines` [EXTRACTED]
 - [[instances_4]] - `defines` [EXTRACTED]
 - [[instances_complete]] - `defines` [EXTRACTED]
 - [[segments]] - `defines` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[uint64_t_16]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]

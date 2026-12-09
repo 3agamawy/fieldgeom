@@ -152,6 +152,7 @@ What to watch for:
 - [[Estimated total of the four steps 14.5 to 26 hours, about $377 to $676 (estimates, not measurements)]] - `references` [EXTRACTED]
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[Step 1 finish P1, with the edge view (fg inspect and fg view)]] - `references` [EXTRACTED]
 - [[Step 2 P2 slimmed, with slices (fg probe)]] - `references` [EXTRACTED]
 - [[Step 3 finish the view]] - `references` [EXTRACTED]

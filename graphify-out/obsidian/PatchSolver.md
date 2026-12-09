@@ -103,15 +103,15 @@ class PatchSolver {
 
 ## Connections
 - [[dot-PatchSolver()]] - `method` [EXTRACTED]
-- [[dot-add()_10]] - `method` [EXTRACTED]
-- [[dot-along()_2]] - `method` [EXTRACTED]
+- [[dot-add()_11]] - `method` [EXTRACTED]
+- [[dot-along()_3]] - `method` [EXTRACTED]
 - [[dot-answer()]] - `method` [EXTRACTED]
 - [[dot-away()]] - `method` [EXTRACTED]
 - [[dot-gap()]] - `method` [EXTRACTED]
 - [[dot-leaf()_4]] - `method` [EXTRACTED]
 - [[dot-middle()_1]] - `method` [EXTRACTED]
 - [[dot-room()_1]] - `method` [EXTRACTED]
-- [[dot-run()_12]] - `method` [EXTRACTED]
+- [[dot-run()_13]] - `method` [EXTRACTED]
 - [[dot-settle()_1]] - `method` [EXTRACTED]
 - [[Found]] - `method` [EXTRACTED]
 - [[Part_1]] - `contains` [EXTRACTED]
@@ -125,7 +125,7 @@ class PatchSolver {
 - [[kMostParts]] - `defines` [EXTRACTED]
 - [[p__2]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[size__1]] - `defines` [EXTRACTED]
+- [[size_]] - `defines` [EXTRACTED]
 - [[size_t_21]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 

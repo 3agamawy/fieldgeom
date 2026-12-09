@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 9"
-location: "L761"
+community: "Community 178"
+location: "L349"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_178
 ---
 
 # .write()
@@ -14,44 +14,46 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:761](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:761)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:349)
 
 ```cpp
-  // The result: a corner for every surface that meets at it, with that surface's normal there.
-  void write() {
-    std::stable_partition(triangles_.begin(), triangles_.end(),
-                          [](const Triangle& t) { return !t.suspect; });
-    using Key = std::tuple<std::uint64_t, std::uint32_t, std::uint32_t>;
-    std::map<Key, std::uint32_t> patches;
-    std::map<std::pair<std::uint32_t, std::uint32_t>, std::uint32_t> written;
-    for (const Triangle& t : triangles_) {
-      const eval::PatchId& id = crossings_[t.crossing].patch;
-      const auto [patch, fresh] = patches.try_emplace(
-          Key{id.node, id.face, id.instance}, static_cast<std::uint32_t>(out_.patches.size()));
-      if (fresh) out_.patches.push_back(id);
-      for (const std::uint32_t c : t.c) {
-        const auto [at, added] =
-            written.try_emplace({c, patch->second}, static_cast<std::uint32_t>(out_.points.size()));
-        if (added) {
-          Vec3 n = crossings_[t.crossing].n;
-          for (const Sheet& s : sheets_[c]) {
-            if (s.patch == id) n = s.n;
-          }
-          out_.points.push_back(corners_[c]);
-          out_.normals.push_back(n);
-          out_.patch.push_back(patch->second);
-        }
-        out_.triangles.push_back(at->second);
-      }
-      out_.suspect += t.suspect ? 1 : 0;
+  // `exact`: an offset above needs the true distance, not only the side.
+  void write(const Term& t, const std::string& before, const std::string& after, std::size_t indent,
+             const std::string& outer_name, bool exact) {
+    const std::string& name = outer_name.empty() ? t.name : outer_name;
+    const Term* in = t.in.empty() ? nullptr : &t.in[0];
+    if ((t.op == Op::Min || t.op == Op::Max) && t.in.size() == 1) {
+      // Looked through, with what is behind a minus kept in brackets.
+      return write(*in, before + "(", ")" + after, indent, name, exact);
     }
-    if (out_.triangles.empty()) out_.note = "no surface was found in the field";
+    if (t.op == Op::Negate) {
+      if (in->op == Op::Negate) return write(in->in[0], before, after, indent, name, exact);
+      const bool sum = is_sum(*in, exact);
+      return write(*in, before + (sum ? "-(" : "-"), (sum ? ")" : "") + after, indent, name, exact);
+    }
+    if (t.op == Op::Grow) return write(*in, before, plus(-t.by) + after, indent, name, true);
+    if (t.op == Op::Leaf) {
+      out += std::string(indent, ' ') + before + leaf(t, exact) + after + comment(name);
+      return;
+    }
+    out += std::string(indent, ' ') + before + (t.op == Op::Min ? "min(" : "max(") + comment(name);
+    for (std::size_t i = 0; i < t.in.size(); ++i) {
+      write(t.in[i], "", i + 1 < t.in.size() ? "," : "", indent + 2, "", exact);
+    }
+    out += std::string(indent, ' ') + ")" + after + "\n";
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_5]] - `calls` [EXTRACTED]
-- [[Builder_1]] - `method` [EXTRACTED]
+- [[dot-comment()]] - `calls` [EXTRACTED]
+- [[dot-is_sum()]] - `calls` [EXTRACTED]
+- [[dot-leaf()_1]] - `calls` [EXTRACTED]
+- [[dot-write()_1]] - `calls` [EXTRACTED]
+- [[Term]] - `references` [EXTRACTED]
+- [[Writer]] - `method` [EXTRACTED]
+- [[plus()]] - `calls` [EXTRACTED]
+- [[size_t_19]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_178

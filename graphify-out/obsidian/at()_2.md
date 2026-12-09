@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.cpp"
 type: "code"
-community: "Community 28"
+community: "Community 320"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_320
 ---
 
 # at()
@@ -25,6 +25,5 @@ double& at(Vec3& v, int k) { return k == 0 ? v.x : k == 1 ? v.y : v.z; }
 - [[dot-see()]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[elements.cpp]] - `contains` [EXTRACTED]
-- [[extent_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_320

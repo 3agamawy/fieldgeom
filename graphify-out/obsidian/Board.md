@@ -44,7 +44,7 @@ struct Board {
 - [[open_7]] - `defines` [EXTRACTED]
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]
-- [[post()]] - `references` [EXTRACTED]
+- [[post()_2]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 - [[unsure_3]] - `defines` [EXTRACTED]
 

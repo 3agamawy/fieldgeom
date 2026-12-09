@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 54"
-location: "L206"
+community: "Community 215"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_215
 ---
 
 # mutex
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:206](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:206)
+in [[service.cpp]] · [apps/service/service.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:108)
 
 ```cpp
-  mutable std::mutex mutex;
+  std::mutex mutex;  // for what follows, and for waiting on the job
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JobCore]] - `defines` [EXTRACTED]
+- [[Model_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_215

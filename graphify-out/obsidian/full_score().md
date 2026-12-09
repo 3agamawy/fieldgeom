@@ -40,8 +40,8 @@ inline PoseScore full_score(const Placed* solids, std::uint32_t count,
 - [[Placed_3]] - `references` [EXTRACTED]
 - [[Pose]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
-- [[View_2]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `calls` [INFERRED]
+- [[View_3]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]
 - [[is_open()]] - `calls` [EXTRACTED]
@@ -49,6 +49,6 @@ inline PoseScore full_score(const Placed* solids, std::uint32_t count,
 - [[needs_look()]] - `calls` [EXTRACTED]
 - [[score()]] - `calls` [INFERRED]
 - [[score_pose()]] - `calls` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

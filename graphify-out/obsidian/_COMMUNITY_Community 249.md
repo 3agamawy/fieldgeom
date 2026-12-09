@@ -17,10 +17,10 @@ Where its members come from:
 - [[Outline]] - code - src/boundary/curves.cpp
 - [[dp]] - code - src/boundary/curves.cpp
 - [[dz]] - code - src/boundary/curves.cpp
-- [[p_4]] - code - src/boundary/curves.cpp
+- [[p_3]] - code - src/boundary/curves.cpp
 - [[r_1]] - code - src/boundary/curves.cpp
-- [[round_1]] - code - src/boundary/curves.cpp
-- [[z_13]] - code - src/boundary/curves.cpp
+- [[round_2]] - code - src/boundary/curves.cpp
+- [[z_12]] - code - src/boundary/curves.cpp
 
 ## Live Query (requires Dataview plugin)
 

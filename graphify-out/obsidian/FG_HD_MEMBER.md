@@ -17,8 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_9]] - `references` [EXTRACTED]
+- [[dot-add()_10]] - `references` [EXTRACTED]
 - [[QuickPlace]] - `references` [EXTRACTED]
-- [[ask()]] - `references` [EXTRACTED]
+- [[ask()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_111

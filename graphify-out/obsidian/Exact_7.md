@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 79"
-location: "L14"
+community: "Community 54"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_54
 ---
 
 # Exact
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:14](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:14)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:52)
 
 ```cpp
-enum class DistanceKind : std::uint8_t { Exact, LowerBound, Unknown };
+  Formula,  // the formula alone
+  Exact,    // the formula, and its faces for what that is not certain of
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DistanceKind]] - `case_of` [EXTRACTED]
+- [[Way]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/race.py"
 type: "rationale"
-community: "Community 291"
+community: "Community 68"
 location: "L186"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_68
 ---
 
 # One share of the points. The file is opened before the clock starts.
@@ -31,4 +31,4 @@ From [[race.py|tools/race.py]] · [tools/race.py:186-193](vscode://file/C:/Users
 ## Connections
 - [[worker()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_291
+#graphify/rationale #graphify/EXTRACTED #community/Community_68

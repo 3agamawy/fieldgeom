@@ -106,14 +106,16 @@ void crossings(const Curve& k, double lo, double hi, const Carrier& c, std::vect
 - [[dot-at()]] - `calls` [INFERRED]
 - [[dot-radius()]] - `calls` [INFERRED]
 - [[dot-speed()]] - `calls` [INFERRED]
+- [[dot-split()_1]] - `calls` [INFERRED]
+- [[dot-stretches()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_13]] - `references` [EXTRACTED]
+- [[Curve_14]] - `references` [EXTRACTED]
 - [[Split]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[value()_1]] - `calls` [EXTRACTED]
-- [[vector_74]] - `references` [EXTRACTED]
+- [[vector_82]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

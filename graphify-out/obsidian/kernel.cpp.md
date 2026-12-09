@@ -761,6 +761,6 @@ Opening comment:
 - [[ray_may_meet()]] - `contains` [EXTRACTED]
 - [[roots()]] - `contains` [EXTRACTED]
 - [[start_of()]] - `contains` [EXTRACTED]
-- [[turned()_1]] - `contains` [EXTRACTED]
+- [[turned()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

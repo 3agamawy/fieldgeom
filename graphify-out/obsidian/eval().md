@@ -37,14 +37,14 @@ Sample eval(Shape s, const Params& k, const IVec3& p) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
 - [[dot-rad()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Params_3]] - `references` [EXTRACTED]
-- [[Sample_9]] - `references` [EXTRACTED]
-- [[Shape_13]] - `references` [EXTRACTED]
-- [[direction()]] - `calls` [INFERRED]
+- [[Sample_16]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[foot()_3]] - `calls` [EXTRACTED]
 - [[primitive.cpp]] - `contains` [EXTRACTED]
 

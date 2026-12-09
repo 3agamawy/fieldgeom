@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 262"
+community: "Community 153"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_153
 ---
 
 # PatchFoot
@@ -37,17 +37,17 @@ struct PatchFoot {
 
 ## Connections
 - [[dot-answer()]] - `references` [EXTRACTED]
-- [[dot-run()_12]] - `references` [EXTRACTED]
+- [[dot-run()_13]] - `references` [EXTRACTED]
 - [[PatchFacenearest()]] - `references` [EXTRACTED]
 - [[PatchFacenearest_untrimmed()]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_20]] - `defines` [EXTRACTED]
-- [[hi_10]] - `defines` [EXTRACTED]
-- [[lo_11]] - `defines` [EXTRACTED]
-- [[normal_4]] - `defines` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
+- [[hi_1]] - `defines` [EXTRACTED]
+- [[lo_1]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_9]] - `defines` [EXTRACTED]
-- [[u_3]] - `defines` [EXTRACTED]
-- [[v_7]] - `defines` [EXTRACTED]
+- [[side_6]] - `defines` [EXTRACTED]
+- [[u_2]] - `defines` [EXTRACTED]
+- [[v_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_153

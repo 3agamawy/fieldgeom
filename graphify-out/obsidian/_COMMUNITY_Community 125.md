@@ -20,14 +20,14 @@ Where its members come from:
 - [[XFace]] - code - tests/reader_test.cpp
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges]] - code - tests/reader_test.cpp
-- [[edge_4]] - code - tests/reader_test.cpp
-- [[id]] - code - tests/reader_test.cpp
+- [[edge_5]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
 - [[loops]] - code - tests/reader_test.cpp
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
-- [[surface_4]] - code - tests/reader_test.cpp
-- [[uint64_t_6]] - code
+- [[surface_5]] - code - tests/reader_test.cpp
+- [[uint64_t_5]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -49,7 +49,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[uint64_t_6]] - degree 11, connects to 8 communities
+- [[uint64_t_5]] - degree 11, connects to 8 communities
 - [[XFace]] - degree 9, connects to 3 communities
 - [[XLoop]] - degree 8, connects to 2 communities
 - [[same_cycle()]] - degree 5, connects to 2 communities

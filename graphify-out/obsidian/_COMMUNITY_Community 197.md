@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 28
 ---
 
 # Community 197
 
-**Members:** 19 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,6 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Client bindings (Python fieldgeom, P2) nanobind wrappers over the facade]] - concept - docs/ARCHITECTURE.md
+- [[Client cli (fg executable, P1)]] - concept - docs/ARCHITECTURE.md
 - [[L15 a new module, feature (fgfeature), above eval and beside query in the layering]] - rationale - docs/DECISIONS.md
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - concept - docs/ARCHITECTURE.md
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - concept - docs/ARCHITECTURE.md
@@ -33,6 +34,14 @@ Where its members come from:
 - [[Module query (fgquery) probe, closest point, casts, slices, clearance, deviation, mass properties]] - concept - docs/ARCHITECTURE.md
 - [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - concept - docs/ARCHITECTURE.md
 - [[Module sweep (fgsweep, Phase 2) tool profile, motion, sweep methods]] - concept - docs/ARCHITECTURE.md
+- [[P1.12 real files (37 public files and two of the user's)]] - concept - docs/TASKS.md
+- [[P1.2 exchange-file parser, tests first]] - concept - docs/TASKS.md
+- [[P1.3 damaged-input and random-corruption tests]] - concept - docs/TASKS.md
+- [[P1.4 test-file generator and the 38 generated models]] - concept - docs/TASKS.md
+- [[P1.5 units and contexts]] - concept - docs/TASKS.md
+- [[P1.7 validation and measured tolerance]] - concept - docs/TASKS.md
+- [[P1.8 assemblies]] - concept - docs/TASKS.md
+- [[P1 STEP reader (own, read-only)]] - concept - docs/PROJECT_BRIEF.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,25 +51,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 87]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 293]]
-- 2 edges to [[_COMMUNITY_Community 144]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 173]]
+- 6 edges to [[_COMMUNITY_Community 293]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 204]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 - 2 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 242]]
-- 2 edges to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 193]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Diagnostics Test Helpers]]
+- 1 edge to [[_COMMUNITY_Community 242]]
+- 1 edge to [[_COMMUNITY_Community 218]]
+- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
+- [[P1 STEP reader (own, read-only)]] - degree 29, connects to 14 communities
 - [[Layers and modules (kernel, import, product, client) and their dependency order]] - degree 26, connects to 5 communities
-- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - degree 10, connects to 3 communities
-- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - degree 9, connects to 3 communities
-- [[Module step (fgstep, P1) ISO 10303-21 parser, entity mapping, units, assembly tree]] - degree 7, connects to 3 communities
-- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - degree 10, connects to 2 communities
+- [[Module core (fg) vectors, transforms, Interval, ids, diagnostics, job context]] - degree 10, connects to 3 communities
+- [[Module io (fgio, P1) importer and exporter interfaces, byte sources, import results, entity census]] - degree 10, connects to 2 communities
+- [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - degree 9, connects to 2 communities

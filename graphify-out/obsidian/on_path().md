@@ -51,7 +51,6 @@ Tri on_path(const Path& p, const IVec3& x) {
 - [[both()]] - `calls` [INFERRED]
 - [[cross_edge()]] - `calls` [EXTRACTED]
 - [[cross_pieces()]] - `calls` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
 - [[odd()]] - `calls` [EXTRACTED]
 - [[on_arc()]] - `calls` [EXTRACTED]
 - [[positive()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 20"
-location: "L97"
+community: "Community 151"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_151
 ---
 
 # grown()
@@ -14,20 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:97)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:99)
 
 ```cpp
-Box3 grown(const Box3& b, double by) { return {b.lo - Vec3{by, by, by}, b.hi + Vec3{by, by, by}}; }
+Box3 grown(const Box3& b, double by) { return inflate(IVec3(b), by).box(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-curves()]] - `calls` [EXTRACTED]
-- [[dot-hold_against_the_formula()]] - `calls` [EXTRACTED]
-- [[dot-matters()]] - `calls` [EXTRACTED]
-- [[dot-stretches()]] - `calls` [EXTRACTED]
-- [[dot-take_apart()]] - `calls` [EXTRACTED]
+- [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[table.cpp]] - `contains` [EXTRACTED]
+- [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[inflate()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_151

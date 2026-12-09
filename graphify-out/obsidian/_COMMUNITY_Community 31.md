@@ -67,14 +67,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 173]]
 - 4 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 216]]
 - 2 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 289]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes

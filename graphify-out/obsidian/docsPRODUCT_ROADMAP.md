@@ -189,6 +189,7 @@ what lets a toolpath, a dimension or an inspection item say "my input changed" a
 - [[Order of Q1 to Q5 a machining-first order would reach G-code sooner; the user chooses]] - `references` [EXTRACTED]
 - [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[Roadmap status a proposal, plan only; nothing in Phase 4 is built before approval]] - `references` [EXTRACTED]
 - [[What stays fixed from Phase 1 to Phase 4 seven properties of the engine]] - `references` [EXTRACTED]
 

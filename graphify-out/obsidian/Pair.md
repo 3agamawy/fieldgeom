@@ -30,10 +30,10 @@ struct Pair {
 - [[Program]] - `references` [EXTRACTED]
 - [[both()_1]] - `references` [EXTRACTED]
 - [[compare()]] - `references` [EXTRACTED]
-- [[leaf_14]] - `defines` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[solid_10]] - `defines` [EXTRACTED]
+- [[leaf_15]] - `defines` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[solid_11]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[twin_3]] - `defines` [EXTRACTED]
+- [[twin_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

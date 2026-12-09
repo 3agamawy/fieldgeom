@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 147"
-location: "L230"
+community: "Community 150"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_150
 ---
 
 # .Builder()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:230)
+in [[surface.cpp]] · [src/mesh/surface.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:231)
 
 ```cpp
   Builder(const compile::Program& program, const eval::Evaluator& evaluator,
@@ -49,6 +49,5 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:230](vscode://file/C:/Users/3agamawy
 - [[Program]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[extract()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_150

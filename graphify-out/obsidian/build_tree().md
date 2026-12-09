@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 129"
+community: "Community 66"
 location: "L949"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_66
 ---
 
 # build_tree()
@@ -64,4 +64,4 @@ void build_tree(Exec& run, const Plan& plan, const PartsT<float>& parts,
 - [[grow()_3]] - `calls` [EXTRACTED]
 - [[lay_out()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_66

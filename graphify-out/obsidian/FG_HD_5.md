@@ -19,7 +19,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 ## Connections
 - [[dot-H()]] - `references` [EXTRACTED]
 - [[dot-centre()_1]] - `references` [EXTRACTED]
-- [[dot-corners()_2]] - `references` [EXTRACTED]
+- [[dot-corners()_4]] - `references` [EXTRACTED]
 - [[dot-decide()]] - `references` [EXTRACTED]
 - [[dot-face_of()]] - `references` [EXTRACTED]
 - [[dot-faces_from()]] - `references` [EXTRACTED]
@@ -32,7 +32,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-uses_from()]] - `references` [EXTRACTED]
 - [[dot-vote_stays()]] - `references` [EXTRACTED]
 - [[dot-votes_from()]] - `references` [EXTRACTED]
-- [[dot-write()_2]] - `references` [EXTRACTED]
+- [[dot-write()_3]] - `references` [EXTRACTED]
 - [[centre_of()]] - `references` [EXTRACTED]
 - [[chunks()]] - `references` [EXTRACTED]
 - [[corner_of()]] - `references` [EXTRACTED]

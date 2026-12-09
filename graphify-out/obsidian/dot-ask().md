@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 263"
-location: "L34"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:34)
+in [[surface.cpp]] · [src/mesh/surface.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:35)
 
 ```cpp
   // One sample per point. After a cancel the samples are empty ones.
@@ -51,9 +51,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:34](vscode://file/C:/Users/3agamawy/
 - [[dot-upper()]] - `calls` [EXTRACTED]
 - [[Certify]] - `references` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
-- [[Sample_12]] - `references` [EXTRACTED]
+- [[Sample_19]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[span_15]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

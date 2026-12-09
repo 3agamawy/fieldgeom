@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 304
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_4]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[message]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[uint32_t_52]] - code
+- [[Trace]] - code - src/compile/formula_edges.cpp
+- [[dr]] - code - src/compile/formula_edges.cpp
+- [[dz_1]] - code - src/compile/formula_edges.cpp
+- [[r_4]] - code - src/compile/formula_edges.cpp
+- [[radius_6]] - code - src/compile/formula_edges.cpp
+- [[round_3]] - code - src/compile/formula_edges.cpp
+- [[z_16]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 268]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 283]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[Diagnostic]] - degree 25, connects to 10 communities
+- [[Trace]] - degree 9, connects to 2 communities

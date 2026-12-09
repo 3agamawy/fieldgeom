@@ -28,7 +28,7 @@ FG_HD P<double> centre_of(const Plan& plan, const Place& at) {
 
 ## Connections
 - [[dot-centre()_1]] - `calls` [EXTRACTED]
-- [[dot-write()_2]] - `calls` [EXTRACTED]
+- [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]

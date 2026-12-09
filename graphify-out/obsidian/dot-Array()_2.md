@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 131"
-location: "L52"
+community: "Community 224"
+location: "L620"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_224
 ---
 
 # .Array()
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::Array::Array` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:52)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:620](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:620)
 
-```text
-    explicit Array(OnCard& run) : run_(&run) {}
+```cpp
+    explicit Array(OnThreads&) {}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Array]] - `method` [EXTRACTED]
-- [[OnCard]] - `references` [EXTRACTED]
+- [[Array_1]] - `method` [EXTRACTED]
+- [[OnThreads]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_224

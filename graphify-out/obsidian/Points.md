@@ -40,15 +40,15 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:300](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_5]] - `method` [EXTRACTED]
+- [[dot-add()_6]] - `method` [EXTRACTED]
 - [[dot-edge_entries()]] - `references` [EXTRACTED]
 - [[Filler]] - `contains` [EXTRACTED]
 - [[Point_1]] - `references` [EXTRACTED]
 - [[all]] - `defines` [EXTRACTED]
 - [[at_9]] - `defines` [EXTRACTED]
-- [[size_t_47]] - `references` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 - [[unordered_map_2]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

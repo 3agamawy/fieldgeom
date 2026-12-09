@@ -69,13 +69,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `calls` [EXTRACTED]
+- [[dot-add()_11]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-middle()_1]] - `calls` [EXTRACTED]
 - [[dot-room()_1]] - `calls` [EXTRACTED]
-- [[dot-run()_12]] - `calls` [EXTRACTED]
+- [[dot-run()_13]] - `calls` [EXTRACTED]
 - [[dot-settle()_1]] - `calls` [EXTRACTED]
-- [[Leaf_4]] - `references` [EXTRACTED]
+- [[Leaf_6]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 

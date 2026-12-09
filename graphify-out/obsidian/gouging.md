@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 104"
-location: "L98"
+community: "Community 29"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_29
 ---
 
 # gouging
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:98)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:106)
 
 ```cpp
-  std::uint32_t solid = 0;                // and of which solid. Their count: of the design
-  float gx = 0.0F, gy = 0.0F, gz = 0.0F;  // the way out from there
-  std::uint32_t gouging = 0;              // poses with a clearance below -tolerance
+  float floor;            // no such ball of the pose has less clearance
+  std::uint32_t gouging;  // how the pose is counted so far, as in Score
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Score]] - `defines` [EXTRACTED]
+- [[Open]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_29

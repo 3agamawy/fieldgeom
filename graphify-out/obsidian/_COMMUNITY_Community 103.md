@@ -32,9 +32,9 @@ Where its members come from:
 - [[side_4]] - code - src/mesh/elements.h
 - [[size_t_1]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
-- [[uint32_t_2]] - code
+- [[uint32_t_1]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_4]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,11 +44,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 317]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes

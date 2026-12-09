@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 248"
-location: "L142"
+community: "Community 111"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_111
 ---
 
 # known
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:142](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:142)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:112)
 
 ```cpp
-  bool known = false;       // false: the patch does not belong to a solid of this scene
+  Score known;         // at_least: of the balls that are not left to the reference
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[PoseScore]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_111

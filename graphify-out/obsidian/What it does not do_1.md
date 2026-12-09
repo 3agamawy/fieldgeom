@@ -1,12 +1,12 @@
 ---
-source_file: "docs/reports/FORMULA.md"
+source_file: "docs/reports/SIMULATE.md"
 type: "document"
-community: "Community 269"
-location: "L100"
+community: "Community 133"
+location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_133
 ---
 
 # What it does not do
@@ -14,29 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_11|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] [[SIMULATE|docs/reports/SIMULATE.md]] › Small changes with a fixture, and simulations an AI can call
 > **What it does not do**
 >
-> This list is from 2026-12-07. The section above replaces its first and last points.
->
->
-> - **It slows down with the number of shapes.** At 18 shapes the bricks are 2 to 3 times as fast, once
->   they are made. For many toolpaths on one complex design that does not change, bricks stay better.
-> - **Other pockets drawn in pieces**, such as an L, keep their seams, and tool places near those can be
->   unsure.
-> - **The stated error grows with the size of the part.** `milled_part` is 100 mm long and has
->   the 0.0015 mm above. Larger parts are not measured.
-> - **No design that holds a STEP solid** (B14).
-> - **`18-hole-features` is a weak spot.** From above it does 6,925 toolpaths a second by its formula
->   and 13,390 by bricks, and 60,082 of 2,048,000 places are unsure. Not understood yet.
->
-> `fg` and the engine's interface ask the formula first (`RACE.md`).
->
+> - **Only the given places are looked at**, not the way between them. Keep them closer together than
+>   the clearance that matters.
+> - **A tool is made of balls.** The ball nose is exact and the shank is good to 0.1 mm, which is taken
+>   off the clearance. The holder is taken up to 1.5 mm too large, so it can be reported as too close
+>   when it is not, never the other way round. Flat end mills are not possible yet.
+> - **The stock is not simulated.** The tool is held against the finished part and the fixture.
+> - **The fixture has no versions in one call.** A changed fixture is prepared again.
+> - Not tried on several GPUs at once on a real machine.
 
-Open in VS Code: [docs/reports/FORMULA.md:100](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FORMULA.md:100)
+Open in VS Code: [docs/reports/SIMULATE.md:68](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/SIMULATE.md:68)
 <!-- context:end -->
 
 ## Connections
-- [[The formula of a design on the GPU]] - `contains` [EXTRACTED]
+- [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_269
+#graphify/document #graphify/EXTRACTED #community/Community_133

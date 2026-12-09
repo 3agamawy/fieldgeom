@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 46"
-location: "L37"
+community: "Community 259"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_259
 ---
 
 # draw()
@@ -14,31 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:37)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:107)
 
-```cpp
-Drawn draw(const std::string& path, unsigned threads = std::thread::hardware_concurrency()) {
-  Drawn out;
-  fg::api::EngineConfig config;
-  config.threads = threads;
-  out.engine = fg::api::Engine::create(config);
-  const auto load = out.engine->load_file(path);
-  EXPECT_EQ(load->wait(), fg::api::JobState::Succeeded) << load->failure();
-  out.scene = load->scene();
-  const auto job = out.engine->surface(out.scene);
-  EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << job->failure();
-  out.surface = job->surface();
-  return out;
-}
+```text
+  const draw = async () => {
+    stopSolid.current?.abort();
+    const stop = (stopSolid.current = new AbortController());
+    setDrawing({ state: 'running', stage: 'starting', fraction: 0, failure: '' });
+    try {
+      const r = solids.get(model) ?? (await finished(api.surface(model), stop.signal, setDrawing));
+      if (r && !stop.signal.aborted) {
+        solids.set(model, r);
+        port.current?.setSolid(r);
+        setSolid(r);
+        const at = openedAt.get(model);
+        if (at !== undefined) requestAnimationFrame(() => setTimes((t) => (t.solid ? t : { ...t, solid: performance.now() - at })));
+        await learn();
+      }
+    } catch (e) {
+      if (!stop.signal.aborted) wrong(e);
+    } finally {
+      if (stopSolid.current === stop) setDrawing(null);
+    }
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Drawn]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
-- [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[scene_22]] - `calls` [EXTRACTED]
-- [[string_73]] - `references` [EXTRACTED]
-- [[surface_19]] - `calls` [EXTRACTED]
+- [[Workspace()]] - `contains` [EXTRACTED]
+- [[finished()]] - `calls` [EXTRACTED]
+- [[learn()]] - `calls` [EXTRACTED]
+- [[wrong()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_259

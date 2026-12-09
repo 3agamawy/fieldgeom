@@ -34,6 +34,6 @@ const char* expect_key(graph::Expect e) {
 ## Connections
 - [[Expect]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[write_json()_1]] - `calls` [EXTRACTED]
+- [[write_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

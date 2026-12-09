@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 269"
+community: "Community 133"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_269
+  - community/Community_133
 ---
 
 # Single distances
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_11|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
 > **Single distances**
 >
 > 100,000 points for each of 17 designs, half of them close to the surface: 0 wrong. 90% to 100% of
@@ -29,4 +29,4 @@ Open in VS Code: [docs/reports/FORMULA.md:35](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[The formula of a design on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_269
+#graphify/document #graphify/EXTRACTED #community/Community_133

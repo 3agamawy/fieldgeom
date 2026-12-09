@@ -17,6 +17,7 @@ File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 116 lin
 
 Recent commits:
 
+- 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-07 · `1540b687a` · tools: gentle.ps1 runs a command with few processors and a memory cap
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
 - 2026-12-04 · `a3f262147` · docs: the user's first two STEP files read at GATE S1; they are private
@@ -125,7 +126,7 @@ are in `docs/TASKS.md`.
   code or docs. Download from open sources only, never from shadow libraries.
 - Keep the spatial structure, the swept-volume method and all GPU code behind interfaces.
 - Do not install anything without asking. CUDA 12.6.2 is approved and unpacked in `D:\cuda-12.6.2`.
-  Node.js is not installed: the user is asked about it when P4 is next.
+  Node.js 26.14.0 is approved and unpacked in `D:\node-v26.14.0` (not on PATH).
 
 ##### Build and test (Windows, MSVC)
 

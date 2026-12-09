@@ -31,7 +31,7 @@ tags:
 >   (feature tree, operation list, tool library, property panels) and the largest pool of people
 >   who know it.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1374](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1374)
+Open in VS Code: [docs/ARCHITECTURE.md:1384](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1384)
 <!-- context:end -->
 
 ## Connections

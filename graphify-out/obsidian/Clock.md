@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 173"
-location: "L36"
+community: "Community 131"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_131
 ---
 
 # Clock
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:36)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:31)
 
-```cpp
+```text
 using Clock = std::chrono::steady_clock;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_131

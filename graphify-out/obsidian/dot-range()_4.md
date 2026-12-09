@@ -27,7 +27,7 @@ in [[engine.cpp]] · [src/api/engine.cpp:85](vscode://file/C:/Users/3agamawy/fie
 - [[dot-known()_2]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[DesignEvaluator]] - `method` [EXTRACTED]
-- [[Range]] - `references` [EXTRACTED]
-- [[span_12]] - `references` [EXTRACTED]
+- [[Range_4]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

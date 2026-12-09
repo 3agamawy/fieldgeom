@@ -26,14 +26,13 @@ enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange }
 
 ## Connections
 - [[Instr]] - `references` [EXTRACTED]
-- [[Leaf_15]] - `case_of` [EXTRACTED]
-- [[Max_3]] - `case_of` [EXTRACTED]
+- [[Leaf_16]] - `case_of` [EXTRACTED]
+- [[Max_2]] - `case_of` [EXTRACTED]
 - [[MaxRange]] - `case_of` [EXTRACTED]
-- [[Min_3]] - `case_of` [EXTRACTED]
+- [[Min_2]] - `case_of` [EXTRACTED]
 - [[MinRange]] - `case_of` [EXTRACTED]
 - [[Neg]] - `case_of` [EXTRACTED]
 - [[Offset_1]] - `case_of` [EXTRACTED]
-- [[ops()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_73

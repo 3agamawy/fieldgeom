@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 91"
+community: "Community 151"
 location: "L795"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_151
 ---
 
 # .run()
@@ -103,22 +103,22 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:795](vscode://file/C:/
 
 ## Connections
 - [[dot-bound_only()]] - `calls` [EXTRACTED]
-- [[dot-corners()_1]] - `calls` [EXTRACTED]
+- [[dot-corners()_3]] - `calls` [EXTRACTED]
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[dot-freeform()]] - `calls` [EXTRACTED]
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
-- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-inner_uses()]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
-- [[grown()_3]] - `calls` [EXTRACTED]
+- [[grown()]] - `calls` [EXTRACTED]
+- [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_151

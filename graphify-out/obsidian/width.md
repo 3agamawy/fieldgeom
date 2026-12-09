@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 119"
-location: "L43"
+community: "Community 180"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_180
 ---
 
 # width
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:43)
+in [[query.h]] · [include/fieldgeom/query/query.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:62)
 
 ```cpp
   double width = 0.0;
@@ -24,4 +24,4 @@ in [[query.h]] · [include/fieldgeom/query/query.h:43](vscode://file/C:/Users/3a
 ## Connections
 - [[SliceRequest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_180

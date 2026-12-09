@@ -28,7 +28,7 @@ __device__ inline Placed only(const Solids& solids) {
 
 ## Connections
 - [[Solids]] - `references` [EXTRACTED]
-- [[ask()_3]] - `calls` [EXTRACTED]
+- [[ask()_4]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `calls` [EXTRACTED]
 

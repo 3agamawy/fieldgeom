@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 38"
+community: "Community 256"
 location: "L48"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_38
+  - graphify/EXTRACTED
+  - community/Community_256
 ---
 
 # to_local
@@ -24,12 +24,5 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:48](vscode://file/C:/Us
 
 ## Connections
 - [[Placement]] - `defines` [EXTRACTED]
-- [[meet()]] - `calls` [INFERRED]
-- [[normal()]] - `calls` [INFERRED]
-- [[outline()_1]] - `calls` [INFERRED]
-- [[pipe_and_bend()]] - `calls` [INFERRED]
-- [[roundness()]] - `calls` [INFERRED]
-- [[same()_1]] - `calls` [INFERRED]
-- [[value()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_256

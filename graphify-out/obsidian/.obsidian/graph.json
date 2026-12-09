@@ -36,13 +36,6 @@
       }
     },
     {
-      "query": "tag:#community/Damage_Records",
-      "color": {
-        "a": 1,
-        "rgb": 10253663
-      }
-    },
-    {
       "query": "tag:#community/Real_Files_Tests",
       "color": {
         "a": 1,

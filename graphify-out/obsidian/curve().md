@@ -104,9 +104,10 @@ struct Writer {
 ## Connections
 - [[P]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
+- [[axis_1]] - `calls` [INFERRED]
 - [[beaten()]] - `calls` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
+- [[dot()]] - `calls` [EXTRACTED]
 - [[entry()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[span()]] - `calls` [EXTRACTED]

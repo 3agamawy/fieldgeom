@@ -42,7 +42,7 @@ struct EntityInfo {
 - [[label]] - `defines` [EXTRACTED]
 - [[layout]] - `defines` [EXTRACTED]
 - [[name]] - `defines` [EXTRACTED]
-- [[pair_2]] - `references` [EXTRACTED]
+- [[pair_1]] - `references` [EXTRACTED]
 - [[role_2]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
 - [[string_view_2]] - `references` [EXTRACTED]

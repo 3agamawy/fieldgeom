@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 316
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,10 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Grow]] - code - src/graph/fingerprint.cpp
-- [[Leaf_13]] - code - src/graph/fingerprint.cpp
-- [[Max_1]] - code - src/graph/fingerprint.cpp
-- [[Min_1]] - code - src/graph/fingerprint.cpp
-- [[Negate]] - code - src/graph/fingerprint.cpp
-- [[Op]] - code - src/graph/fingerprint.cpp
+- [[FileSourceFileSource()]] - code - src/io/source.cpp
+- [[MemorySourceMemorySource()]] - code - src/io/source.cpp
+- [[source.cpp]] - code - src/io/source.cpp
+- [[string_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +27,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 266]]
+- 2 edges to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[Op]] - degree 7, connects to 2 communities
+- [[source.cpp]] - degree 12, connects to 8 communities
+- [[string_63]] - degree 3, connects to 1 community

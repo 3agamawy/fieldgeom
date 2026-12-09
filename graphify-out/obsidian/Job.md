@@ -41,14 +41,15 @@ class Job {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Job()]] - `method` [EXTRACTED]
+- [[dot-Job()_1]] - `method` [EXTRACTED]
 - [[dot-cancel()]] - `method` [EXTRACTED]
 - [[dot-failure()]] - `method` [EXTRACTED]
+- [[dot-job()]] - `references` [EXTRACTED]
 - [[dot-operator=()_1]] - `method` [EXTRACTED]
 - [[dot-progress()]] - `method` [EXTRACTED]
+- [[dot-state()]] - `references` [INFERRED]
 - [[dot-wait()]] - `method` [EXTRACTED]
 - [[Core_1]] - `references` [EXTRACTED]
-- [[Core_2]] - `references` [EXTRACTED]
 - [[EvalJob]] - `inherits` [EXTRACTED]
 - [[ImportJob]] - `inherits` [EXTRACTED]
 - [[Jobcancel()]] - `method` [EXTRACTED]
@@ -61,6 +62,6 @@ class Job {
 - [[core_]] - `defines` [EXTRACTED]
 - [[ended_well()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[unique_ptr_16]] - `references` [EXTRACTED]
+- [[unique_ptr_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_83

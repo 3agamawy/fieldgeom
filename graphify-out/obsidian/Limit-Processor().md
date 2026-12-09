@@ -53,7 +53,7 @@ function Limit-Processor($then) {
 - [[Get-Lead()]] - `calls` [EXTRACTED]
 - [[Measure-Processor()]] - `calls` [EXTRACTED]
 - [[Num()_1]] - `calls` [EXTRACTED]
-- [[Say()]] - `calls` [EXTRACTED]
+- [[Say()_1]] - `calls` [EXTRACTED]
 - [[Set-Clock()]] - `calls` [EXTRACTED]
 - [[run.ps1]] - `contains` [EXTRACTED]
 

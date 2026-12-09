@@ -40,7 +40,7 @@ struct Tables {
 - [[FaceT]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
-- [[View]] - `references` [EXTRACTED]
+- [[View_15]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `references` [EXTRACTED]
 - [[curves_4]] - `defines` [EXTRACTED]
@@ -55,7 +55,7 @@ struct Tables {
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_4]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
-- [[view_8]] - `defines` [EXTRACTED]
+- [[vector_101]] - `references` [EXTRACTED]
+- [[view_16]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

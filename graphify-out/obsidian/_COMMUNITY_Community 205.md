@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Span]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kNone]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kNone_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[kSome]] - code - include/fieldgeom/brep/brick_parts.h
 - [[kWhole]] - code - include/fieldgeom/brep/brick_parts.h
 

@@ -26,9 +26,9 @@ struct XCoEdge {
 
 ## Connections
 - [[XLoop]] - `references` [EXTRACTED]
-- [[edge_4]] - `defines` [EXTRACTED]
+- [[edge_5]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[reversed]] - `defines` [EXTRACTED]
-- [[uint64_t_6]] - `references` [EXTRACTED]
+- [[uint64_t_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_125

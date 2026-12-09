@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 17"
-location: "L185"
+community: "Community 322"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_322
 ---
 
 # sign_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:185](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:185)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:36)
 
 ```cpp
 int sign_of(const Interval& v) { return v.lo() > 0.0 ? 1 : (v.hi() < 0.0 ? -1 : 0); }
@@ -24,11 +24,8 @@ int sign_of(const Interval& v) { return v.lo() > 0.0 ? 1 : (v.hi() < 0.0 ? -1 : 
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[FaceSeteval()]] - `calls` [EXTRACTED]
+- [[dot-solve()]] - `calls` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[edge_sign()]] - `calls` [EXTRACTED]
-- [[face_set.cpp]] - `contains` [EXTRACTED]
-- [[follow_ray()]] - `calls` [EXTRACTED]
-- [[vertex_sign()]] - `calls` [EXTRACTED]
+- [[bezier.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_322

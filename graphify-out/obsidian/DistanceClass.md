@@ -40,9 +40,9 @@ struct DistanceClass {
 - [[Program]] - `references` [EXTRACTED]
 - [[complete_6]] - `defines` [EXTRACTED]
 - [[distance_class.h]] - `contains` [EXTRACTED]
-- [[inside_2]] - `defines` [EXTRACTED]
+- [[inside_3]] - `defines` [EXTRACTED]
 - [[lipschitz]] - `defines` [EXTRACTED]
 - [[no_promise()]] - `references` [EXTRACTED]
-- [[outside]] - `defines` [EXTRACTED]
+- [[outside_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

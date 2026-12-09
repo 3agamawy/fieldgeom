@@ -22,15 +22,15 @@ Where its members come from:
 - [[Ok_3]] - code - include/fieldgeom/feature/check.h
 - [[State_1]] - code - include/fieldgeom/feature/check.h
 - [[Status]] - code - include/fieldgeom/feature/check.h
-- [[Waiting_2]] - code - include/fieldgeom/feature/check.h
+- [[Waiting_3]] - code - include/fieldgeom/feature/check.h
 - [[faces_17]] - code - include/fieldgeom/feature/check.h
 - [[feature_6]] - code - include/fieldgeom/feature/check.h
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
-- [[state_8]] - code - include/fieldgeom/feature/check.h
-- [[string_95]] - code
+- [[state_9]] - code - include/fieldgeom/feature/check.h
+- [[string_105]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_107]] - code
+- [[vector_113]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 
@@ -42,14 +42,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 173]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
 - [[Status]] - degree 12, connects to 3 communities
 - [[Coverage]] - degree 6, connects to 3 communities
 - [[State_1]] - degree 8, connects to 1 community
-- [[state_8]] - degree 2, connects to 1 community

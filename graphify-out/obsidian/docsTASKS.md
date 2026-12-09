@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 223 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 225 lines
 
 Recent commits:
 
+- 2026-12-08 · `bfaa854ab` · docs: P4 web viewer, what it must do and its pass marks
 - 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `396f730ce` · A10: who is at fault in the 62 refused files, checked against Open CASCADE
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `fa6715c34` · Race again with designs answered by their formulas
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
-- 2026-12-07 · `6218de63c` · Docs: result of exact distances for designed parts
-- and 31 earlier
+- and 32 earlier
 
 ### Full text
 
@@ -145,7 +145,6 @@ Proposed in the review, not agreed:
 - [ ] An engine without a GPU answers from the bricks on the processor (B16). No date
 - [ ] Speed: what the measurements point to (`reports/STEP5.md`, "Where the time goes")
 - [ ] A time limit for the second look on the GPU
-- [ ] Freeform faces computed on the GPU itself. Today the processor answers near them
 
 Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 
@@ -173,7 +172,7 @@ from the Phase 1 list below, `COST_PLAN.md` wins.
   without an error. Still wanted: a part with freeform surfaces
 - [!] Which CAD systems and exporters your customers use (A2). Your two files name one system
 - [x] CUDA (B1): approved and unpacked on 2026-12-06
-- [!] Node.js install, needed before P4 (B2)
+- [x] Node.js (B2): approved and unpacked to `D:\node-v26.14.0` on 2026-12-08
 
 None of these blocks P1 or P2.
 
@@ -228,7 +227,10 @@ None of these blocks P1 or P2.
   - [ ] Python bindings (criterion 19): deferred until you say go
 - [x] P3. GPU evaluation: bricks, whole scenes, designs by their formula, simulations
   (`reports/STEP5.md`, `reports/SIMULATE.md`). Open: several GPUs, and memory for the largest parts
-- [!] P4. Upload and viewer. Needs the Node.js install approved first
+- [~] P4. The web viewer (`specs/P4.md`), started 2026-12-08
+- [ ] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
+  that measures the gain, then the search itself, then solids that run through themselves. Guess: $20
+  to $45 together
 - [x] P5. Freeform faces, on the processor (`reports/FREEFORM.md`). Open: the search on the GPU itself
 - [ ] P6. Hardening on real files
 - [ ] GATE 1. Stop for your review of Phase 1
@@ -263,6 +265,7 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [[Phase 2 cuts (only after Phase 1 is approved)]] - `references` [EXTRACTED]
 - [[Phase 3 deeper engine]] - `references` [EXTRACTED]
 - [[Phase 4 the CADCAM product, built last]] - `references` [EXTRACTED]
+- [[README]] - `references` [EXTRACTED]
 - [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - `references` [EXTRACTED]
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]

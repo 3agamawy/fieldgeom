@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/brep/brick_parts.h"
 type: "code"
-community: "Community 12"
-location: "L141"
+community: "Community 11"
+location: "L43"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_12
+  - graphify/EXTRACTED
+  - community/Community_11
 ---
 
 # cross()
@@ -14,33 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:141](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:141)
+in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:43)
 
 ```cpp
-FG_HD V3 cross(V3 a, V3 b) {
+template <class R>
+FG_HD P<R> cross(const P<R>& a, const P<R>& b) {
   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-make_triangles()]] - `calls` [INFERRED]
-- [[FG_HD_4]] - `references` [EXTRACTED]
-- [[TEST()_2]] - `calls` [INFERRED]
-- [[V3]] - `references` [EXTRACTED]
-- [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[from_axis()]] - `calls` [INFERRED]
-- [[in_ruled()]] - `calls` [INFERRED]
-- [[in_sphere()]] - `calls` [INFERRED]
-- [[make_runs()]] - `calls` [INFERRED]
-- [[nearby()]] - `calls` [EXTRACTED]
-- [[on_arc()]] - `calls` [INFERRED]
-- [[on_stand_in()]] - `calls` [INFERRED]
-- [[own_frame()]] - `calls` [INFERRED]
-- [[random_frame()]] - `calls` [INFERRED]
-- [[short_arc()]] - `calls` [INFERRED]
-- [[to_stand_in()]] - `calls` [INFERRED]
-- [[torus_along_ring()]] - `calls` [INFERRED]
-- [[torus_to_ring()]] - `calls` [INFERRED]
+- [[FG_HD]] - `references` [EXTRACTED]
+- [[P]] - `references` [EXTRACTED]
+- [[across()]] - `calls` [EXTRACTED]
+- [[brick_parts.h]] - `contains` [EXTRACTED]
+- [[feet_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -735,7 +735,7 @@ Opening comment:
 - [[Hit]] - `contains` [EXTRACTED]
 - [[Scratch_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[beside()]] - `contains` [EXTRACTED]
+- [[beside()_1]] - `contains` [EXTRACTED]
 - [[boundary_at()]] - `contains` [EXTRACTED]
 - [[box_distance()]] - `contains` [EXTRACTED]
 - [[by_rays()]] - `contains` [EXTRACTED]
@@ -748,9 +748,9 @@ Opening comment:
 - [[hit_face()]] - `contains` [EXTRACTED]
 - [[near_of()_1]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()_1]] - `contains` [EXTRACTED]
+- [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_112]] - `imports` [EXTRACTED]
+- [[vector_117]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

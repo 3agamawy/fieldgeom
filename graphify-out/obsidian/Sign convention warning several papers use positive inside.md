@@ -1,12 +1,12 @@
 ---
 source_file: "docs/refs/READING_LIST.md"
 type: "concept"
-community: "Community 3"
+community: "Community 2"
 location: "L9"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # Sign convention warning: several papers use positive inside
@@ -25,4 +25,4 @@ Open in VS Code: [docs/refs/READING_LIST.md:9](vscode://file/C:/Users/3agamawy/f
 - [[Sign convention negative inside (union = min)]] - `references` [EXTRACTED]
 - [[refsREADING_LIST]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_2

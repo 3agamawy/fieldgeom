@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 111"
+community: "Community 107"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_107
 ---
 
 # View
@@ -13,12 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[data.ts]] · [apps/web/src/data.ts:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:37)
+
+```text
+export interface View {
+  report: {
+    file: { name: string; format: string; application_protocol?: string; complete: boolean };
+    summary: {
+      parts: number; solids: number; solids_closed: number; faces: number; edges: number;
+      faces_not_exact: number; errors: number; warnings: number; infos: number;
+      faces_by_kind: Record<string, number>;
+      box_mm: { min: Vec; max: Vec; size: Vec } | null;
+    };
+    parts: {
+      name: string; measured_tolerance_mm: number; stated_tolerance_mm: number | null;
+      units: { length: string; length_to_mm: number; stated: boolean };
+    }[];
+    census: { type: string; count: number; treatment: string; kind?: string; reported: number }[];
+    diagnostics: { items: Issue[] };
+  };
+  outline: { parts: OutlinePart[]; instances: Instance[]; instances_complete: boolean };
+  field: {
+    solid: boolean; design: boolean; box?: [Vec, Vec]; fingerprint?: Fingerprint;
+    diagnostics: Issue[];
+  };
+}
+```
 <!-- context:end -->
 
 ## Connections
-- [[full_score()]] - `references` [EXTRACTED]
-- [[look_closer()]] - `references` [EXTRACTED]
-- [[score_pose()]] - `references` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[panels.tsx]] - `imports` [EXTRACTED]
+- [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_107

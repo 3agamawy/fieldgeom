@@ -31,7 +31,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-load()_2]] - `calls` [EXTRACTED]
+- [[dot-load()_3]] - `calls` [EXTRACTED]
 - [[dot-make()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
 - [[dot-put()_4]] - `calls` [INFERRED]
@@ -41,7 +41,7 @@ tags:
 - [[Pose]] - `references` [EXTRACTED]
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[fine_of()]] - `calls` [INFERRED]
-- [[span_4]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

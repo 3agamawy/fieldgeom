@@ -1,17 +1,17 @@
 # Graph Report - fieldgeom  (2026-12-08)
 
 ## Corpus Check
-- 315 files · ~527,236 words
+- 341 files · ~549,304 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 77 file(s) not represented in the graph (top: .stp 52, .step 10, .cmake 6)
+- Unclassified: 78 file(s) not represented in the graph (top: .stp 52, .step 10, .cmake 6)
 
 ## Summary
-- 7753 nodes · 18717 edges · 329 communities (316 shown, 13 thin omitted)
-- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 1867 edges (avg confidence: 0.87)
+- 8273 nodes · 19770 edges · 328 communities (313 shown, 15 thin omitted)
+- Extraction: 91% EXTRACTED · 9% INFERRED · 0% AMBIGUOUS · INFERRED: 1802 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `be38a35c`
+- Built from commit: `38314dd7`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,7 +20,7 @@
 - Parser
 - P3: GPU evaluation
 - Layers and modules (kernel, import, product, client) and their dependency order
-- Header
+- workspace.tsx
 - Obtained: 53 documents, sorted by first author, each title linked to where it can be read
 - interactives/index.html
 - Inst
@@ -28,9 +28,9 @@
 - Builder
 - docs/OPEN_QUESTIONS.md
 - brick_parts.h
-- .hi
+- PFace
 - TEST
-- Node
+- Inst
 - TEST
 - P2 pass criteria (22 checks)
 - cstdint
@@ -48,7 +48,7 @@
 - Score
 - reader_test.cpp
 - Part 2c: the feature layer; 335 of 335 tests pass on both compilers at the quick tier
-- write_parts
+- impl_
 - graph.cpp
 - Extent
 - Graph
@@ -56,10 +56,9 @@
 - Diagnostics Test Helpers
 - curves.cpp
 - Batch
-- vector
 - Counter
 - Diagnostics Counts
-- specs/P1.md
+- TEST_F
 - Scene
 - Schema
 - TEST
@@ -82,7 +81,7 @@
 - Diagnostic Severity
 - P1: STEP reader (own, read-only)
 - B-spline Forms
-- Tables
+- Plan
 - Ring
 - race.py
 - design_speed.cpp
@@ -97,7 +96,7 @@
 - Line
 - vector
 - Dump
-- gen_step_fixtures.py
+- main
 - brick_engine.cu
 - Box3
 - Diagnostics
@@ -107,35 +106,35 @@
 - engine.cpp
 - OnThreads
 - FaceName
-- Data
+- NearEdges
 - TEST
-- face_cloud
+- package.json
 - reader_test.cpp
 - grow
 - JsonValue
 - JsonValue
-- Damage Records
+- Viewport
 - Leaf
 - plain_field
 - sqr
 - XFile
 - Elements
-- Score
+- TriangleMesh
 - Real Files Tests
-- PartsT
-- surface_cloud
+- FaceT
+- data.ts
 - sqr
 - engine.cpp
 - Parser
 - brick_score.h
-- Occurrence
+- browser.mjs
 - KindRule
 - Program
 - Viewed
 - Control
 - check
 - Sample
-- .parse_param
+- EvalOptions
 - Anchors
 - Surface
 - PEdge
@@ -149,21 +148,21 @@
 - Closest
 - .score
 - Engine
-- docs/OPEN_QUESTIONS.md
+- README.md
 - Box3
 - FileInfo
 - Formula
 - Simulator
 - expect_part
 - FaceSet::Data
-- FaceT
+- Formula
 - TEST
 - GpuKeeper
 - Share
 - fg/view_page.html
-- Reference documents and reading rules (brief section 11)
-- BallNoseTool
-- Evaluator
+- Cutter
+- .place
+- FG_HOT
 - FormulaEvaluator
 - reader.cpp
 - JobContext
@@ -173,7 +172,7 @@
 - OwnVectors
 - PatchTracer
 - shape_test.cpp
-- bricks_build.cpp
+- Point
 - PatchRay
 - close_look
 - FaceSum
@@ -183,43 +182,44 @@
 - XSolid
 - first
 - Share
-- Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06
-- One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which
-- face_cloud
+- U20: B-spline edge curves are their own step right after step 2, behind its own gate and before step 3
+- Maker
+- TEST
 - View
-- __init__.py
+- map_pack
 - Q: Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade?
-- design_speed.cpp
+- string
 - Nearest
 - BSplineSurface
 - Sha256
 - Sample
 - graph/fingerprint.cpp
-- Loaded
-- GpuUse
+- Builder
+- RayHit
 - .range_of
 - Fine
 - FootF
 - surface_cloud
 - State
-- feature.h
+- check
 - Frame3
 - Leaf
 - Named
 - patch.cpp
 - check_view.sh
-- C3: cut playback, 3-axis and 3+2
+- compilerOptions
+- CurveT
 - SimulationResult
 - FootT
 - TEST
 - Layers and modules (kernel, import, product, client) and their dependency order
 - NearT
-- Step 3: the view, finished
+- PatchId
 - express_attrs.py
 - Axial
 - BrickEngine
 - Kind
-- P1: STEP reader (own, read-only)
+- The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces
 - Span
 - Step 5: the engine on the GPU
 - ShortArc
@@ -230,141 +230,141 @@
 - Slices
 - VoteWhy
 - Step
-- Case
+- Model
 - feature/check.cpp
+- .face
 - Decisions made by the user (U1 to U17)
 - TEST
 - Step 4: the GPU speed check
 - DesignEvaluator
 - Edge
 - Answer
-- Step 4: the GPU speed check
-- cli_test.cpp
+- vector
+- vector
 - Side
 - Vote
 - engine_race.cpp
 - The fingerprint of a part
 - TEST
 - State
-- Writer
+- write_parts
 - Fingerprint
-- Profile
+- size_t
 - _said
-- emit_solid
+- Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06
 - XDiag
-- view
-- impl_
-- Ref
+- CMakeLists.txt
+- Config
+- Work
 - string
-- P3: GPU evaluation
+- docs/OPEN_QUESTIONS.md
 - fingerprint_text.cpp
-- TEST
+- Service
 - Cell
 - TEST
 - PatchInfo
 - Outline
 - TEST
-- harness.cpp
-- KindRule
+- Result
+- panels.tsx
 - Slot
 - TEST
 - LeafRange
 - IAffine
 - run.ps1
 - PatchSurface
-- .eval
-- uint32_t
+- Workspace
+- V
 - SceneSolid
-- PatchFoot
+- run_benchmarks
 - Field
 - FaceSetInfo
-- Edge
+- Found
 - ByteSource
 - Type
-- Severity
-- The formula of a design on the GPU
+- Options
+- Closest
 - TEST
 - TEST
 - view_slices_json
 - Op
-- brep/fingerprint.cpp
+- LeafKind
 - Curve
-- Speed test: your GPU against the GTX 1080
+- CrossingSearch
 - Cell
 - Memory::Impl
 - History
-- fieldgeom against Open CASCADE and CadQuery
-- Plan
-- RecordingJob
-- vec.h
+- to_json
+- Table
+- Piece
+- cstdint
 - State
 - Freeform faces (item 3, P5)
 - Fact
-- Treatment
-- between
+- Answer
+- plan_slices
 - Scene
-- time
+- probe_model
 - build
-- docs/ARCHITECTURE.md
-- PatchId
+- P3: GPU evaluation
+- Sheet
 - Kind
-- Tally
+- Found
 - Ran
 - Crossing
-- random_part
-- Small changes with a fixture, and simulations an AI can call
-- Answer
+- Filler
+- Link
+- score_solid
 - Look
 - Range
-- Diagnostic
-- walk
-- Fate
-- .eval
-- P1.11: fg inspect and its stored reports, with bounding boxes in mm
+- Trace
+- .guard
+- Runbook: the web viewer
+- P4: the web viewer
+- Fault
 - Fingerprint
-- BrickTimes
+- BuildInfo
 - Sweep
 - SurfacePoint
 - Arc
-- is_exact
-- Kind
-- Op
+- EdgeKind
+- TEST
+- source.cpp
 - Kind
 - Seen
-- Body
-- Hand
+- Placement
+- Vec3
 - Radial
-- Nearest
-- build_scene
+- Interval
+- Refused
 - Near
-- norm
-- Certify
-- TEST
-- As
+- E13: on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated
+- Level
+- harness.cpp
 
 ## God Nodes (most connected - your core abstractions)
-1. `Vec3` - 323 edges
+1. `Vec3` - 340 edges
 2. `Reader` - 175 edges
 3. `Graph` - 100 edges
 4. `Attrs` - 99 edges
 5. `IVec3` - 95 edges
 6. `Interval` - 84 edges
-7. `Engine` - 81 edges
-8. `Frame3` - 77 edges
-9. `Box3` - 76 edges
-10. `Program` - 74 edges
+7. `JsonWriter` - 81 edges
+8. `Engine` - 81 edges
+9. `Frame3` - 77 edges
+10. `Box3` - 76 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `check()` --implements--> `P1.7: validation and measured tolerance`  [INFERRED]
-  src/brep/check.cpp → docs/TASKS.md
 - `R1: a fault is reported at the instance where it is found; what depends on it reports step.unusable` --rationale_for--> `Diagnostics`  [INFERRED]
   docs/DECISIONS.md → include/fieldgeom/core/diagnostic.h
 - `H5: a shape file is told by its content (it starts with a brace), not by its name` --rationale_for--> `Engine::load()`  [INFERRED]
   docs/DECISIONS.md → src/api/engine.cpp
-- `SolidCheck` --implements--> `N11: the tolerance of a file is measured at import and 2 x tau is part of every error bound`  [INFERRED]
-  include/fieldgeom/brep/check.h → docs/DECISIONS.md
-- `F8: what an assembly gets wrong is reported, not dropped in silence` --rationale_for--> `Builder`  [INFERRED]
-  docs/DECISIONS.md → src/api/scene.cpp
+- `check()` --implements--> `P1.7: validation and measured tolerance`  [INFERRED]
+  src/brep/check.cpp → docs/TASKS.md
+- `inspect()` --implements--> `U7: a minimal command-line tool in P1 to inspect a STEP file; Python bindings from P2`  [INFERRED]
+  apps/fg/cli.cpp → docs/DECISIONS.md
+- `inspect()` --implements--> `P1.11: fg inspect and its stored reports, with bounding boxes in mm`  [INFERRED]
+  apps/fg/cli.cpp → docs/TASKS.md
 
 ## Import Cycles
 - None detected.
@@ -389,7 +389,7 @@
 - **How an imported solid answers a probe: the nearest face, the sign from its normal, boxes skipped, the face named** — docs_interactives_w03_face_set_nearest_face, docs_interactives_w03_face_set_sign_from_normal, docs_interactives_w04_bvh_skip_rule, docs_interactives_w03_face_set_face_from_step [INFERRED 0.85]
 - **The evidence chain: a spec with criteria, tests first, independent references, a report with measured numbers** — docs_decisions_p5, docs_specs_test_plan_rule_tests_first, docs_specs_test_plan_rule_independent, docs_specs_test_plan_rule_measured, docs_specs_test_plan_report_contents [INFERRED 0.85]
 
-## Communities (329 total, 13 thin omitted)
+## Communities (328 total, 15 thin omitted)
 
 ### Community 0 - "Parser"
 Cohesion: 0.09
@@ -400,64 +400,64 @@ Cohesion: 0.02
 Nodes (97): Attrs, axis, axis1, axis_position, basis_curve, bound, bound_orientation, cfs_faces (+89 more)
 
 ### Community 2 - "P3: GPU evaluation"
-Cohesion: 0.06
-Nodes (77): Freeform faces (P5): certified branch-and-bound over the parameter domain, after Snyder 1992, Checks at import: every edge used twice, Euler characteristic, outward normals, Inverted trajectory: the swept field is the smallest tool distance over the motion, Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell, What the reading changed, and what each source contributed (section 15), Fallback and independent check: ray crossing parity; the generalized winding number is the replacement, Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals), Spatial cache (section 7): the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU (+69 more)
+Cohesion: 0.04
+Nodes (112): Composition rules for distance classes: union, intersection, difference, offset, sweep, Distance classes (section 3.2): EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound, Freeform faces (P5): certified branch-and-bound over the parameter domain, after Snyder 1992, Inverted trajectory: the swept field is the smallest tool distance over the motion, Mesh extraction: dual contouring over boundary cells, with a patch id on every triangle, What the reading changed, and what each source contributed (section 15), Fallback and independent check: ray crossing parity; the generalized winding number is the replacement, Spatial cache (section 7): the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU (+104 more)
 
 ### Community 3 - "Layers and modules (kernel, import, product, client) and their dependency order"
 Cohesion: 0.06
-Nodes (33): As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet, Engine API (section 12): what product-ready from day one means in code, Face table of an imported solid: STEP entity id, name, surface kind and geometric signature, Field graph (section 3): nodes, parameters and ids, Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult, Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core, Client service (fg_service executable, P4): HTTP and event stream over the facade, Client web (TypeScript browser UI, P4): uses the service protocol only (+25 more)
+Nodes (34): As built in step 2b: the canonical JSON document is the shape file; diff and the store for imported data are not built yet, Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId, Engine API (section 12): what product-ready from day one means in code, Face table of an imported solid: STEP entity id, name, surface kind and geometric signature, Field graph (section 3): nodes, parameters and ids, Importers, exporters and diagnostics (section 12.5): Importer, Diagnostic, ImportResult, Mass properties as enclosures computed from ranges, Client service (fg_service executable, P4): HTTP and event stream over the facade (+26 more)
 
-### Community 4 - "Header"
-Cohesion: 0.15
-Nodes (11): Header, author, authorization, description, implementation_level, name, organization, originating_system (+3 more)
+### Community 4 - "workspace.tsx"
+Cohesion: 0.11
+Nodes (31): Instance, Sample, BOUND, bound(), CAP, hue(), HUE_GLSL, INSIDE (+23 more)
 
 ### Community 5 - "Obtained: 53 documents, sorted by first author, each title linked to where it can be read"
-Cohesion: 0.06
-Nodes (31): Node kinds: primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep, Each page sits in an iframe whose height follows a message (fgH) posted through shim.js, Part one: B-rep versus field (w01 to w05), Part three: fields through the whole stack (w11), Part two: CPU versus GPU (w06 to w10), Eleven explainer pages, one line each on what it shows, Served by GitHub Pages from docs/ on main (docs/.nojekyll), The pictures in img/ are what the top README shows, taken from the pages in a headless browser (+23 more)
+Cohesion: 0.07
+Nodes (33): Node kinds: primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep, Step 4: GPU speed check at equal error bound, Caution: any measured speedup is a GTX 1080 number, a generation NVIDIA no longer develops for, Each page sits in an iframe whose height follows a message (fgH) posted through shim.js, Part one: B-rep versus field (w01 to w05), Part three: fields through the whole stack (w11), Part two: CPU versus GPU (w06 to w10), Eleven explainer pages, one line each on what it shows (+25 more)
 
 ### Community 6 - "interactives/index.html"
-Cohesion: 0.05
-Nodes (55): Crossing, at, certain, piece, Piece, box, degree, first (+47 more)
+Cohesion: 0.07
+Nodes (41): PieceCurve, box, pieces, w, xyz, add_box(), add_conic(), add_hyperbola() (+33 more)
 
 ### Community 7 - "Inst"
-Cohesion: 0.10
-Nodes (34): P1.6: geometry and topology into brep::Model, Reader::not_a_representation(), Reader::placement_frame(), Reader::remove_cycles(), Reader::rep_has_item(), Reader::resolve_usage(), Reader::scan_items(), Reader::curve_at() (+26 more)
+Cohesion: 0.11
+Nodes (25): P1.6: geometry and topology into brep::Model, any_perpendicular(), Reader::placement_frame(), Reader::resolve_usage(), Reader::scan_items(), Reader::curve_at(), Reader::direction3(), Reader::frame() (+17 more)
 
 ### Community 8 - "report_test.cpp"
 Cohesion: 0.04
-Nodes (35): Reader::curve(), Reader, built_as_, built_stamp_, cancelled_, component_group_, component_of_product_, Context (+27 more)
+Nodes (34): Reader::curve(), Reader::placeholder_curve(), Reader::placeholder_surface(), Reader, built_as_, built_stamp_, cancelled_, component_group_ (+26 more)
 
 ### Community 9 - "Builder"
-Cohesion: 0.10
-Nodes (21): Builder, cell_of_, cells_, corner_of_, corners_, crossings_, elements_, field_ (+13 more)
+Cohesion: 0.20
+Nodes (3): size, meet(), unit()
 
 ### Community 10 - "docs/OPEN_QUESTIONS.md"
 Cohesion: 0.06
 Nodes (34): Attrs::Attrs(), Schema::get(), Ent, None, role, EntityInfo, ancestors, attrs (+26 more)
 
 ### Community 11 - "brick_parts.h"
-Cohesion: 0.21
-Nodes (31): across(), away(), axial(), beaten(), Corners, anchors, at, upper (+23 more)
+Cohesion: 0.20
+Nodes (30): axis, across(), away(), axial(), Corners, anchors, at, upper (+22 more)
 
-### Community 12 - ".hi"
-Cohesion: 0.10
-Nodes (45): As built in part 2d: edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three rings test a torus face of any outline, Criterion 31 passes: 269,621 points on the faces of 20 models, no confident wrong answer, 0 "cannot tell", P2 criterion 31, in-trim: a surface point is on the right side of such an edge; "cannot tell" is allowed, a confident wrong answer fails, cross(), dot(), Tri, Maybe, No (+37 more)
+### Community 12 - "PFace"
+Cohesion: 0.05
+Nodes (77): Tri, Maybe, No, Yes, chain_of(), cusp_side(), middle_of(), prepare_sphere() (+69 more)
 
 ### Community 13 - "TEST"
 Cohesion: 0.10
 Nodes (10): block_with_hole(), compiled(), data(), must(), plate_with_two_holes(), same_bits(), status_of(), stored() (+2 more)
 
-### Community 14 - "Node"
-Cohesion: 0.08
-Nodes (20): Node, args, id, inputs, kind, name, resources, suppressed (+12 more)
+### Community 14 - "Inst"
+Cohesion: 0.11
+Nodes (22): Reader::loose_solids(), Reader::not_a_representation(), Reader::rep_has_item(), Inst, read(), Reader::diag(), Reader::follow(), Reader::follow_item() (+14 more)
 
 ### Community 16 - "P2 pass criteria (22 checks)"
 Cohesion: 0.07
-Nodes (20): Slimmed P2: criteria 1 to 18 and 22, no Python bindings, Part 2a: criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier, Real files (criterion 22): 0 disagreements between the sign and the ray count, Brute-force reference: surface samples are kept only where the composite field changes sign, Property tests on random scenes of two to eight primitives, P2 criterion 7: the sign equals the Boolean twin's at 100,000 points per model, P2 criteria 8 and 9: distance against closed forms and against brute force, P2 criterion 10: the largest error bound on the test models is at most 1 nm (a target until measured) (+12 more)
+Nodes (20): Slimmed P2: criteria 1 to 18 and 22, no Python bindings, Working agreements (brief section 8), Part 2a: criteria 1 to 18 and 20 to 22 pass; 306 of 306 tests on each compiler at the full tier, Real files (criterion 22): 0 disagreements between the sign and the ray count, Brute-force reference: surface samples are kept only where the composite field changes sign, Property tests on random scenes of two to eight primitives, P2 criterion 7: the sign equals the Boolean twin's at 100,000 points per model, P2 criteria 8 and 9: distance against closed forms and against brute force (+12 more)
 
 ### Community 17 - "cstdint"
 Cohesion: 0.06
-Nodes (47): A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user, Two defects were found by the check on real files and fixed, each with a test of its own, FaceSet, FaceSetQuery, hierarchy, rays_only, walk, beside() (+39 more)
+Nodes (45): A6: inside or outside by rays in a file with large gaps: a known limit, not a question for the user, FaceSet, FaceSetQuery, hierarchy, rays_only, walk, beside(), boundary_at() (+37 more)
 
 ### Community 18 - "Reader"
 Cohesion: 0.17
@@ -465,151 +465,147 @@ Nodes (8): from_json(), hex_to(), known_kinds(), looks_like_shape(), Reader, nod
 
 ### Community 19 - "docs/OPEN_QUESTIONS.md"
 Cohesion: 0.07
-Nodes (27): JsonWriter, after_key_, Level, empty, one_line, levels_, out_, append_string() (+19 more)
+Nodes (25): matrix(), JsonWriter, after_key_, levels_, out_, append_string(), json_string(), JsonWriter::before_value() (+17 more)
 
 ### Community 20 - "Builder"
-Cohesion: 0.06
-Nodes (34): value, Builder, carriers_, cells_, corners_, edges_, Face, carrier (+26 more)
+Cohesion: 0.07
+Nodes (30): Builder, carriers_, cells_, corners_, edges_, Face, carrier, loops (+22 more)
 
 ### Community 21 - "SourceRef"
 Cohesion: 0.04
-Nodes (54): P1.1: core additions, B-rep data model, byte sources, CoEdge, edge, reversed, Curve, frame, kind, params (+46 more)
+Nodes (61): P1.1: core additions, B-rep data model, byte sources, CoEdge, edge, reversed, Curve, frame, kind, params (+53 more)
 
 ### Community 22 - "Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties"
-Cohesion: 0.09
-Nodes (41): clamp(), cross(), direction(), hull(), IVec3, x, y, z (+33 more)
+Cohesion: 0.11
+Nodes (32): clamp(), Params, Elements::Elements(), bounds(), box_foot(), capsule_foot(), check(), cone_foot() (+24 more)
 
 ### Community 23 - "string"
-Cohesion: 0.16
-Nodes (20): box_solid(), bracket_solid(), cone_apex_solid(), cone_bare_apex_solid(), cross_hole_solid(), slope(), cut_cone_solid(), cut_cylinder_solid() (+12 more)
+Cohesion: 0.15
+Nodes (20): box_solid(), bracket_solid(), cone_apex_solid(), cone_bare_apex_solid(), cross_hole_solid(), cut_cone_solid(), cut_cylinder_solid(), cylinder_solid() (+12 more)
 
 ### Community 24 - "Term"
-Cohesion: 0.14
-Nodes (16): collect(), Counter, frame, reach, Numbers, points_of(), steps(), Term (+8 more)
+Cohesion: 0.10
+Nodes (22): collect(), Counter, frame, reach, Numbers, Op, Grow, Leaf (+14 more)
 
 ### Community 25 - "Plates"
-Cohesion: 0.07
-Nodes (34): Formula, cell, centre, edges, From, face, leaf, grown (+26 more)
+Cohesion: 0.28
+Nodes (5): Plates, kSame, Plate, faces, shape
 
 ### Community 26 - "vector"
-Cohesion: 0.16
-Nodes (4): Clock, Clock, TEST(), update_wanted()
+Cohesion: 0.13
+Nodes (7): Clock, Range, hi, lo, Clock, Clock, Clock
 
 ### Community 27 - "Lowering"
 Cohesion: 0.10
 Nodes (23): Resources, Context, identity, path, scale, describe(), finish_placement(), intersection() (+15 more)
 
 ### Community 28 - "dot"
-Cohesion: 0.06
-Nodes (39): make_points(), operator+(), Vec3, x, y, z, dot(), ray_may_meet() (+31 more)
+Cohesion: 0.10
+Nodes (19): Finder, all_, box_, middle_, near_, Piece, from, to (+11 more)
 
 ### Community 29 - "Score"
 Cohesion: 0.07
 Nodes (26): Ball, radius, x, y, z, Go, Open, floor (+18 more)
 
 ### Community 30 - "reader_test.cpp"
-Cohesion: 0.06
-Nodes (25): SurfaceGeom, big, frame, k, kind, r, prepare(), ring_point() (+17 more)
+Cohesion: 0.07
+Nodes (29): SurfaceGeom, big, frame, k, kind, r, prepare(), ring_point() (+21 more)
 
 ### Community 31 - "Part 2c: the feature layer; 335 of 335 tests pass on both compilers at the quick tier"
 Cohesion: 0.06
 Nodes (34): Later, as their own steps: commands that design features, recognising features on imported parts, fillets, shells, patterns, drafts and threads, Criterion 24 passes: 9,348 and 7,503 slice samples of the two example shapes equal their probes in every bit, Criterion 25 passes: on the wall at most 2.6e-15 mm before and 5.3e-15 mm after the edit, 17,300 far points with 0 differing in any bit, undo gives the first file back byte for byte, Criterion 26 passes: the 35 mm hole reports changed (open on 24 of 72 sides) with where and remedy; 60 mm reports broken, Criterion 27 passes: waiting, missing and not found as stated; "wall" still resolves after the rebuild as a counterbored hole; 16 references, 0 by a guess, Criterion 28 passes: on eight models every face is in a feature or unrecognised, none in both and none in neither, Criterion 29 passes: thirteen SolidCraft parts at 1,000,000 points each, all within four standard errors, the worst 2.47, Sign on two public cone-band STEP files (local): 102.881 mm3 against the known 102.625, 1.14 standard errors off, every answer certified (+26 more)
 
-### Community 32 - "write_parts"
+### Community 32 - "impl_"
 Cohesion: 0.14
-Nodes (7): Shape, single(), Units, write_parts(), single_unbalanced(), unbalance(), unbalanced_diags()
+Nodes (15): body_of(), id_json(), new_key(), number(), impl_, config, engine, key (+7 more)
 
 ### Community 33 - "graph.cpp"
-Cohesion: 0.13
-Nodes (20): check_node(), describe(), error(), Graph::active_inputs(), Graph::add(), Graph::add_face_set(), Graph::add_param(), Graph::find() (+12 more)
+Cohesion: 0.07
+Nodes (32): Graph, next_node_, next_param_, Param, id, name, value, ParamId (+24 more)
 
 ### Community 34 - "Extent"
 Cohesion: 0.07
-Nodes (26): as_splines(), ask_refused(), at(), Case, box, cloud, diagnostics, model (+18 more)
+Nodes (27): Twin, g, root, as_splines(), ask_refused(), at(), Case, box (+19 more)
 
 ### Community 35 - "Graph"
-Cohesion: 0.07
-Nodes (34): Graph, next_node_, next_param_, NodeId, v, Shape, features, graph (+26 more)
+Cohesion: 0.06
+Nodes (36): NodeId, v, Shape, features, graph, root, Graph::without_node(), part_twin() (+28 more)
 
 ### Community 36 - "Tooling decisions (T1 to T12)"
-Cohesion: 0.10
-Nodes (18): C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH, Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft, fg probe (planned): distance, sign, face and instance id, bound and status at a point, TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4), cpp-httplib (MIT, planned for the service in P4), GoogleTest 1.18.0 (BSD-3-Clause, tests only), Mongoose was checked and excluded (GPL version 2 or commercial), nanobind (BSD-3-Clause, planned for the Python bindings in P2) (+10 more)
+Cohesion: 0.05
+Nodes (33): C++20 without extensions, compile commands exported, options FG_BUILD_TESTS and FG_BUILD_BENCH, Proposed web stack and licences: cpp-httplib, nlohmann/json, TypeScript, Vite, React, three.js; nothing copyleft, fg probe (planned): distance, sign, face and instance id, bound and status at a point, TypeScript, Vite, React, three.js and Vitest (planned for the browser UI in P4), cpp-httplib (MIT, planned for the service in P4), GoogleTest 1.18.0 (BSD-3-Clause, tests only), Mongoose was checked and excluded (GPL version 2 or commercial), nanobind (BSD-3-Clause, planned for the Python bindings in P2) (+25 more)
 
 ### Community 37 - "Diagnostics Test Helpers"
-Cohesion: 0.14
-Nodes (23): add(), box_void_solid(), check_solid(), circle_as_spline(), cross(), curve_param(), curve_point(), curve_tangent() (+15 more)
+Cohesion: 0.11
+Nodes (31): add(), box_void_solid(), check_solid(), circle_as_spline(), compose(), cross(), slope(), curve_param() (+23 more)
 
 ### Community 38 - "curves.cpp"
-Cohesion: 0.13
-Nodes (45): to_local, Box3, hi, lo, add_line(), add_round(), Carrier, big (+37 more)
+Cohesion: 0.14
+Nodes (42): add_line(), add_round(), Carrier, big, f, k, kind, r (+34 more)
 
 ### Community 39 - "Batch"
-Cohesion: 0.06
-Nodes (36): Batch, cell, exact, face, face0, fate, item, item0 (+28 more)
-
-### Community 40 - "vector"
-Cohesion: 0.13
-Nodes (8): Criterion 23 passes: the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused, Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one, P2 criterion 23: a saved shape reads back as the same shape, names(), scene_of(), ScenePtr, any(), any_place()
+Cohesion: 0.05
+Nodes (42): Batch, cell, exact, face, face0, fate, item, item0 (+34 more)
 
 ### Community 41 - "Counter"
-Cohesion: 0.17
-Nodes (7): Counter, edges_, frame_, reach_, to_, Numbers, upper_half()
+Cohesion: 0.12
+Nodes (14): is_conic(), code_of(), Counter, edges_, frame_, reach_, to_, fingerprint() (+6 more)
 
 ### Community 42 - "Diagnostics Counts"
 Cohesion: 0.06
 Nodes (25): both(), compare(), load(), only(), Pair, leaf, solid, twin (+17 more)
 
-### Community 43 - "specs/P1.md"
+### Community 43 - "TEST_F"
 Cohesion: 0.11
-Nodes (12): Process decisions (P1 to P9), D1: the text of the ISO STEP standards was not obtained; what could not be verified, Legal and licensing rules (brief section 7), P1 criterion 12: every real file under samples/ loads, Sources for the format: public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files, Layer 2: what the entities mean, a table of entity types and attribute orders, Layer 3: building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree), Not in P1: distance, sign, B-spline evaluation, display, face matching, writing STEP (+4 more)
+Nodes (14): bits(), number(), parse(), ServiceTest, http_, service_, slurp(), step() (+6 more)
 
 ### Community 44 - "Scene"
-Cohesion: 0.10
-Nodes (15): DesignFaces, design_, made_, mutex_, tried_, why_, Memory, NewSize (+7 more)
+Cohesion: 0.09
+Nodes (17): DesignFaces, design_, made_, mutex_, tried_, why_, Memory, NewSize (+9 more)
 
 ### Community 45 - "Schema"
 Cohesion: 0.07
 Nodes (34): Face, face, owner, FaceName, number, origin, role, FaceOrigin (+26 more)
 
 ### Community 46 - "TEST"
-Cohesion: 0.11
+Cohesion: 0.10
 Nodes (19): distance_to_triangle(), distance_to_true(), draw(), Drawn, engine, scene, surface, farthest_drawn_point() (+11 more)
 
 ### Community 47 - "M7: CAD modeling layer"
-Cohesion: 0.07
-Nodes (31): Kill criterion after M3: stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error, Milestones M0 to M7, Version 1: a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7, Reading list in priority A (read fully) and B (skim), Step-first draft: Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it, Reading split by phase: Phase 1 papers read now, the rest when their phase begins, Plan: Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5), Ask the user for three real files: prismatic, with fillets and chamfers, with freeform surfaces (+23 more)
+Cohesion: 0.08
+Nodes (27): Kill criterion after M3: stop if the GPU engine with certified bounds is not roughly 10x faster than the CPU reference at equal error, Milestones M0 to M7, Version 1: a field-based engine proved first on manufacturing simulation; CAD modelling after M3 as M7, Reading list in priority A (read fully) and B (skim), Step-first draft: Phase 1 is upload a STEP model into a local app, convert it to a signed-distance field on the GPU, see and probe it, Reading split by phase: Phase 1 papers read now, the rest when their phase begins, Plan: Phase 1 (P0 to P6, GATE 1), Phase 2 (C1 to C4, GATE G1), Phase 3 (M4 to M7), Phase 4 (Q1 to Q5), Ask the user for three real files: prismatic, with fillets and chamfers, with freeform surfaces (+19 more)
 
 ### Community 48 - "TEST"
 Cohesion: 0.03
-Nodes (52): Bricks, cells, fine, grid, nodes, set, shape, slack (+44 more)
+Nodes (50): Bricks, cells, fine, grid, nodes, set, shape, slack (+42 more)
 
 ### Community 49 - "Fixture Part Writers"
-Cohesion: 0.09
-Nodes (27): DatumKind, Axis, Frame, Plane, Point, Expect, None, Ring (+19 more)
+Cohesion: 0.06
+Nodes (38): DatumKind, Axis, Frame, Plane, Point, Expect, None, Ring (+30 more)
 
 ### Community 50 - "TEST"
-Cohesion: 0.18
-Nodes (24): to_string(), box(), box_text(), closed(), curve_kinds(), edges_by_kind(), faces_by_kind(), kinds() (+16 more)
+Cohesion: 0.08
+Nodes (43): The inspection tool: fg inspect <file> [--json], ImportResult, accounting, assembly, cancelled, census, diagnostics, file (+35 more)
 
 ### Community 51 - "reference.cpp"
-Cohesion: 0.08
-Nodes (32): Detail, closest, distance, field, has_closest, sample, EvalOptions, certify (+24 more)
+Cohesion: 0.11
+Nodes (26): Detail, closest, distance, field, has_closest, sample, evaluate(), evaluate_with() (+18 more)
 
 ### Community 52 - "FaceSetInfo"
 Cohesion: 0.06
 Nodes (28): Reader::resolve_mapped(), built_, Group, component, part, products, reps, usage_only (+20 more)
 
 ### Community 53 - "TEST"
-Cohesion: 0.15
-Nodes (18): count_of(), expect_key(), face_text(), feature_text(), features(), finding(), joined(), label() (+10 more)
+Cohesion: 0.11
+Nodes (21): count_of(), expect_key(), face_text(), feature_text(), features(), finding(), joined(), label() (+13 more)
 
 ### Community 54 - "Job::Core"
-Cohesion: 0.09
-Nodes (18): JobProgress, fraction, stage, state, JobState, Cancelled, Failed, Queued (+10 more)
+Cohesion: 0.06
+Nodes (29): JobProgress, fraction, stage, state, JobState, Cancelled, Failed, Queued (+21 more)
 
 ### Community 55 - "TEST"
-Cohesion: 0.11
-Nodes (16): Extent, edges_not_measured, faces_beyond_edges, max, min, valid, Reach, arcs (+8 more)
+Cohesion: 0.10
+Nodes (17): Two defects were found by the check on real files and fixed, each with a test of its own, Extent, edges_not_measured, faces_beyond_edges, max, min, valid, Reach (+9 more)
 
 ### Community 56 - "PatchFace"
 Cohesion: 0.08
@@ -624,8 +620,8 @@ Cohesion: 0.07
 Nodes (14): How a design is answered, Parts designed here: exact distances, on the GPU, Result, What it does not do, Scalar, Graph::value(), bits(), block_with_hole() (+6 more)
 
 ### Community 59 - "TEST"
-Cohesion: 0.07
-Nodes (6): all_messages(), codes(), dump(), many_instances(), TEST(), wrap()
+Cohesion: 0.05
+Nodes (13): dump(), many_instances(), parse(), Parsed, diags, file, RecordingJob, cancel_after_ (+5 more)
 
 ### Community 60 - "Foot"
 Cohesion: 0.33
@@ -636,68 +632,68 @@ Cohesion: 0.07
 Nodes (27): ModelCheck, extent_max, extent_min, has_extent, measured_tolerance, solids, ShellCheck, boundary_edges (+19 more)
 
 ### Community 62 - "CensusEntry"
-Cohesion: 0.09
-Nodes (22): P1.9: census, accounting, diagnostics, Accounting, ignored, instances, reported, used, CensusEntry, count (+14 more)
+Cohesion: 0.10
+Nodes (20): P1.9: census, accounting, diagnostics, Accounting, ignored, instances, reported, used, CensusEntry, count (+12 more)
 
 ### Community 63 - "Diagnostic Severity"
 Cohesion: 0.05
 Nodes (10): data(), report_of(), Seen, cancelled, finished, started, some_points(), TEST() (+2 more)
 
 ### Community 64 - "P1: STEP reader (own, read-only)"
-Cohesion: 0.21
+Cohesion: 0.17
 Nodes (4): main(), fetch(), main(), read_manifest()
 
 ### Community 65 - "B-spline Forms"
-Cohesion: 0.14
-Nodes (15): encloses(), Exact, err_sign, exact_product(), exact_quotient(), rounded, exact_sqrt(), exact_sum() (+7 more)
-
-### Community 66 - "Tables"
 Cohesion: 0.13
-Nodes (13): fine_of(), Tables, curves, curves32, ends, entries, face_at, faces (+5 more)
+Nodes (17): certainly_less(), possibly_less(), encloses(), Exact, err_sign, exact_product(), exact_quotient(), rounded (+9 more)
+
+### Community 66 - "Plan"
+Cohesion: 0.05
+Nodes (40): build_all(), build_tree(), lay_out(), Plan, deepest, entries, eps, far_error (+32 more)
 
 ### Community 67 - "Ring"
-Cohesion: 0.09
-Nodes (22): all_diagnostics(), Box, a, b, curve, text, circle(), count_at() (+14 more)
+Cohesion: 0.12
+Nodes (17): all_diagnostics(), Box, a, b, curve, text, circle(), count_at() (+9 more)
 
 ### Community 68 - "race.py"
-Cohesion: 0.09
-Nodes (13): cq_ask(), cq_join(), cq_make(), document(), occt_ask(), occt_join(), occt_make(), occt_open() (+5 more)
+Cohesion: 0.07
+Nodes (17): ask(), cq_ask(), cq_join(), cq_make(), document(), middle(), occt_ask(), occt_join() (+9 more)
 
 ### Community 69 - "design_speed.cpp"
-Cohesion: 0.09
-Nodes (26): Case, formula, name, poses, shape, table, check(), compare() (+18 more)
+Cohesion: 0.12
+Nodes (20): Case, formula, name, poses, shape, table, check(), compare() (+12 more)
 
 ### Community 70 - "TEST"
 Cohesion: 0.07
-Nodes (16): BSplineCurve, degree, knots, points, weights, by_definition(), cubic(), distance_to_polyline() (+8 more)
+Nodes (14): BSplineCurve, degree, knots, points, weights, by_definition(), cubic(), distance_to_polyline() (+6 more)
 
 ### Community 71 - "job.cpp"
-Cohesion: 0.08
-Nodes (4): bytes_of(), random_vec(), TEST(), uniform()
+Cohesion: 0.05
+Nodes (10): FileSource, file_, MemorySource, bytes_, FileSource::read_at(), MemorySource::read_at(), bytes_of(), random_vec() (+2 more)
 
 ### Community 72 - "brep/model.h"
-Cohesion: 0.33
-Nodes (14): Two defects found by the public files in part 2d, each fixed with a test: a vertex just before a closed curve's seam read as its start, and small torus patches left unevaluated, conic_polyline(), cut(), distance_to_chord(), edge_polyline(), high(), is_closed(), low() (+6 more)
+Cohesion: 0.34
+Nodes (14): conic_polyline(), cut(), distance_to_chord(), edge_polyline(), high(), is_closed(), low(), parameter_of() (+6 more)
 
 ### Community 73 - "LeafSample"
-Cohesion: 0.12
-Nodes (15): Instr, a, b, c, op, Op, Leaf, Max (+7 more)
+Cohesion: 0.15
+Nodes (13): Instr, a, b, c, op, Op, Leaf, Max (+5 more)
 
 ### Community 74 - "Job"
-Cohesion: 0.07
-Nodes (10): expect_honest(), half_width(), magnitude(), refit_edges(), Star, corner, hole, kHalf (+2 more)
+Cohesion: 0.05
+Nodes (22): at(), expect_honest(), half_width(), Loaded, box, cloud, diagnostics, file (+14 more)
 
 ### Community 75 - "TEST"
 Cohesion: 0.07
-Nodes (18): assembly_points(), box_of(), reference(), RefPart, part, path, program, TEST() (+10 more)
+Nodes (21): assembly_points(), box_of(), names(), reference(), RefPart, part, path, program (+13 more)
 
 ### Community 76 - "TEST"
-Cohesion: 0.10
-Nodes (20): html_text(), matrix(), The page writes its counts and status into data attributes of the body for checks from outside, Placeholders for the title, the report and the model that fg view fills in, view_model_json(), view_page(), ViewStats, chord_tolerance (+12 more)
+Cohesion: 0.19
+Nodes (12): html_text(), The page writes its counts and status into data attributes of the body for checks from outside, Placeholders for the title, the report and the model that fg view fills in, view_model_json(), view_page(), ViewStats, chord_tolerance, edges (+4 more)
 
 ### Community 77 - "fg/main.cpp"
-Cohesion: 0.17
-Nodes (8): add_capped(), Builder, part_nodes_, part_used_, placed_, rank_, describe(), resources()
+Cohesion: 0.22
+Nodes (6): add_capped(), Builder, part_nodes_, part_used_, placed_, rank_
 
 ### Community 79 - "vector"
 Cohesion: 0.14
@@ -707,65 +703,65 @@ Nodes (16): bound_at_best(), DistanceClass, complete, inside, lipschitz, outside
 Cohesion: 0.07
 Nodes (26): Datum, args, id, kind, name, DatumId, v, Features (+18 more)
 
-### Community 81 - "gen_step_fixtures.py"
-Cohesion: 0.17
-Nodes (15): compose(), cstr(), dump_geo(), dump_part(), frame12(), hx(), inverse(), main() (+7 more)
+### Community 81 - "main"
+Cohesion: 0.29
+Nodes (8): cstr(), dump_geo(), dump_part(), frame12(), hx(), main(), Out, vec3()
 
 ### Community 82 - "brick_engine.cu"
 Cohesion: 0.06
-Nodes (43): Again, count, list, ask(), ask_design(), Board, best, gouging (+35 more)
+Nodes (43): merge(), nearer(), Score, at_least, ball, bound, clearance, face (+35 more)
 
 ### Community 83 - "Box3"
 Cohesion: 0.10
-Nodes (10): As built in step 2: the facade is interface 0.2.0 and there is no Project yet, EvalJob, Job, core_, LoadJob, SimulateJob, EvalJob::gpu(), Job::cancel() (+2 more)
+Nodes (8): As built in step 2: the facade is interface 0.2.0 and there is no Project yet, EvalJob, Job, core_, LoadJob, EvalJob::gpu(), Job::cancel(), Job::failure()
 
 ### Community 84 - "Diagnostics"
-Cohesion: 0.12
-Nodes (11): Diagnostics, CodeCount, code, kept, total, Counts, kept, total (+3 more)
+Cohesion: 0.06
+Nodes (31): Diagnostic, code, effect, entity_id, entity_type, line, message, severity (+23 more)
 
 ### Community 85 - "native.cpp"
-Cohesion: 0.12
+Cohesion: 0.13
 Nodes (24): ended_well(), fg_abi(), fg_changed(), fg_distances(), fg_engine(), fg_engine_free(), fg_load(), fg_motions() (+16 more)
 
 ### Community 86 - "brick_kernel.h"
-Cohesion: 0.20
-Nodes (28): along(), evaluate(), finish_radial(), foot_of(), larger(), lookup(), loosened(), nearby() (+20 more)
+Cohesion: 0.23
+Nodes (28): along(), cross(), dot(), evaluate(), finish_radial(), foot_of(), lookup(), loosened() (+20 more)
 
 ### Community 87 - "reader_test.cpp"
-Cohesion: 0.09
-Nodes (19): Commands as built in step 2c: eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4), Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view, A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set, 10,000 corrupted copies: no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s, Criterion 33 passes: 0 disagreements at 3,158,380 points; certified points on the 1,588 public files from 81.8% to 90.3%, fully certified files from 1,248 to 1,399, none lost, Why the remaining faces are not evaluated: 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-spline curve or a parabola, M0 pass criteria: a clean build and passing tests on both presets, an empty benchmark document, the format check, P1 criterion 1: exchange-file parsing (+11 more)
+Cohesion: 0.05
+Nodes (34): A7: a closed shell that is not the boundary of a solid (faces cross or overlap) is still answered as certified: a known gap, found in three files of the BenchCAD edit set, 10,000 corrupted copies: no crash and no hang; 7,443 still gave a part, 9,406 reported an error; 2.7 s, Criterion 23 passes: the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused, Criterion 33 passes: 0 disagreements at 3,158,380 points; certified points on the 1,588 public files from 81.8% to 90.3%, fully certified files from 1,248 to 1,399, none lost, Of 20,000 damaged copies of a shape file 19,645 were refused and none crashed; 355 read as a whole shape, 211 of them a different one, Why the remaining faces are not evaluated: 8,312 for their surface kind, 49 for an open boundary, 6 for a hyperbola that is all but two lines, 2 for an edge without a curve; none only for a B-spline curve or a parabola, P1 criterion 1: exchange-file parsing, P1 criterion 2: damaged input (10,000 randomly corrupted copies, no crash and no hang) (+26 more)
 
 ### Community 88 - "engine.cpp"
-Cohesion: 0.06
-Nodes (19): P1.10: engine facade, importer registry, import as a job, ApiVersion, major, minor, patch, Engine, config_, keeper_ (+11 more)
+Cohesion: 0.07
+Nodes (18): Jobs: anything longer than a frame runs as a cancellable job with progress; JobContext lives in core, P1.10: engine facade, importer registry, import as a job, ApiVersion, major, minor, patch, Engine, config_ (+10 more)
 
 ### Community 89 - "OnThreads"
-Cohesion: 0.07
-Nodes (14): Bricks::bytes(), Bricks::view(), OnThreads, Array, v_, busy_, done_, job_ (+6 more)
+Cohesion: 0.10
+Nodes (10): OnThreads, busy_, done_, job_, mutex_, pool_, round_, start_ (+2 more)
 
 ### Community 90 - "FaceName"
 Cohesion: 0.11
 Nodes (17): Coverage, in_features, unrecognised, State, Broken, Changed, Missing, NotChecked (+9 more)
 
-### Community 91 - "Data"
-Cohesion: 0.07
-Nodes (40): inflate(), Builder, edge_of, edge_why, vertex_bad, edge_box(), face_box(), grow() (+32 more)
+### Community 91 - "NearEdges"
+Cohesion: 0.29
+Nodes (6): PieceTangent, only, way, NearEdges, near, ways
 
 ### Community 92 - "TEST"
-Cohesion: 0.11
-Nodes (6): model_names(), read_file(), read_model(), TEST(), TEST_P(), update_wanted()
+Cohesion: 0.07
+Nodes (15): Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census, P1.11: fg inspect and its stored reports, with bounding boxes in mm, fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors, Box, max, min, placed, model_names() (+7 more)
 
-### Community 93 - "face_cloud"
-Cohesion: 0.15
-Nodes (13): FaceCloud, cover, points, FacePoint, face, normal, on_edge, point (+5 more)
+### Community 93 - "package.json"
+Cohesion: 0.08
+Nodes (29): packages, texts, dependencies, react@19.3.1, react-dom@19.3.1, three@0.187.0, devDependencies, esbuild@* (+21 more)
 
 ### Community 94 - "reader_test.cpp"
-Cohesion: 0.11
-Nodes (20): CurveKind, BSpline, Circle, Ellipse, Hyperbola, Line, Parabola, Unsupported (+12 more)
+Cohesion: 0.09
+Nodes (23): CurveKind, BSpline, Circle, Ellipse, Hyperbola, Line, Parabola, Unsupported (+15 more)
 
 ### Community 95 - "grow"
-Cohesion: 0.24
-Nodes (10): centre_of(), chunks(), corner_of(), grow(), half_of(), low(), owners(), scan() (+2 more)
+Cohesion: 0.22
+Nodes (11): beaten(), span(), centre_of(), chunks(), corner_of(), grow(), half_of(), low() (+3 more)
 
 ### Community 96 - "JsonValue"
 Cohesion: 0.16
@@ -773,23 +769,23 @@ Nodes (9): JsonError, column, line, message, JsonLimits, max_bytes, max_depth, J
 
 ### Community 97 - "JsonValue"
 Cohesion: 0.10
-Nodes (23): add_motion(), list(), number(), number_or(), numbers(), Place, at, axis (+15 more)
+Nodes (22): add_motion(), list(), number(), number_or(), numbers(), Place, at, axis (+14 more)
 
-### Community 98 - "Damage Records"
-Cohesion: 0.14
-Nodes (6): FileSource, file_, MemorySource, bytes_, FileSource::read_at(), MemorySource::read_at()
+### Community 98 - "Viewport"
+Cohesion: 0.17
+Nodes (4): Unpacked, Vec, glsl(), Viewport
 
 ### Community 99 - "Leaf"
-Cohesion: 0.06
-Nodes (33): FaceFrom, face, instance, source, Leaf, bounds, from, instance (+25 more)
+Cohesion: 0.10
+Nodes (22): FaceFrom, face, instance, source, Leaf, bounds, from, instance (+14 more)
 
 ### Community 100 - "plain_field"
-Cohesion: 0.11
-Nodes (17): CheckOptions, imported_samples, samples, sectors, seed, FaceCheck, bound_only, checked (+9 more)
+Cohesion: 0.17
+Nodes (12): FaceCheck, bound_only, checked, covered, expect, name, resolved, samples (+4 more)
 
 ### Community 101 - "sqr"
-Cohesion: 0.11
-Nodes (19): Kind, Box, Capsule, Complement, Cone, Cylinder, Difference, FaceSet (+11 more)
+Cohesion: 0.06
+Nodes (30): Kind, Box, Capsule, Complement, Cone, Cylinder, Difference, FaceSet (+22 more)
 
 ### Community 102 - "XFile"
 Cohesion: 0.14
@@ -799,49 +795,49 @@ Nodes (16): add_file(), all_files(), expect_accounting(), expect_assembly(), exp
 Cohesion: 0.11
 Nodes (15): Element, flipped, place, side, v, Elements, list_, Place (+7 more)
 
-### Community 104 - "Score"
-Cohesion: 0.11
-Nodes (17): Runs, body, poses, scores, Score, at_least, ball, bound (+9 more)
+### Community 104 - "TriangleMesh"
+Cohesion: 0.10
+Nodes (14): TriangleMesh, points, triangles, Corners, seen_, finite(), read_binary(), read_stl() (+6 more)
 
 ### Community 105 - "Real Files Tests"
 Cohesion: 0.12
 Nodes (16): P2 report, part 2a: an imported file as a field, `fg probe`, slices in `fg view`, Part 2b: fields without STEP, the shape file, Pass criteria, Pass criteria, Real files (criterion 22), Reported without a gate, Reported without a gate, Seeds (+8 more)
 
-### Community 106 - "PartsT"
-Cohesion: 0.07
-Nodes (30): CurveT, err, fat, flags, hi, kind, len, lo (+22 more)
+### Community 106 - "FaceT"
+Cohesion: 0.06
+Nodes (31): FaceT, big, c1, count, err, first, hi, kind (+23 more)
 
-### Community 107 - "surface_cloud"
+### Community 107 - "data.ts"
 Cohesion: 0.11
-Nodes (22): ball(), Patch, at, lu, lv, patches(), rect(), sample_surface() (+14 more)
+Nodes (26): App(), close(), api, ask(), Fingerprint, finished(), Issue, JobStatus (+18 more)
 
 ### Community 108 - "sqr"
-Cohesion: 0.06
-Nodes (79): Dir2, c, s, Root, simple, x, Stretch, a (+71 more)
+Cohesion: 0.09
+Nodes (58): Stretch, a, b, d0, d1, frame, kind, sweep (+50 more)
 
 ### Community 109 - "engine.cpp"
-Cohesion: 0.07
-Nodes (38): EngineConfig, gpu, threads, Chosen, before, card, evaluator, Engine::create() (+30 more)
+Cohesion: 0.06
+Nodes (41): EngineConfig, gpu, threads, SimulateJob, SurfaceJob, Chosen, before, card (+33 more)
 
 ### Community 110 - "Parser"
 Cohesion: 0.27
 Nodes (5): Parser, at_, line_, line_start_, text_
 
 ### Community 111 - "brick_score.h"
-Cohesion: 0.09
-Nodes (38): smaller(), add_pose(), ask(), full_score(), is_open(), Later, ball, count (+30 more)
+Cohesion: 0.07
+Nodes (36): pose_of(), add_pose(), ask(), full_score(), is_open(), Later, ball, count (+28 more)
 
-### Community 112 - "Occurrence"
-Cohesion: 0.15
-Nodes (13): Part, check, model, name, source, stated_tolerance, units, Units (+5 more)
+### Community 112 - "browser.mjs"
+Cohesion: 0.13
+Nodes (23): choose(), click(), complaints, cutDone(), data, has(), mouse(), open() (+15 more)
 
 ### Community 113 - "KindRule"
 Cohesion: 0.12
 Nodes (15): Totals, closed_solids, edges, edges_by_kind, edges_not_measured, faces, faces_beyond_edges, faces_by_kind (+7 more)
 
 ### Community 114 - "Program"
-Cohesion: 0.11
-Nodes (18): Compiled, diagnostics, program, FaceSet, InstanceInfo, path, Program, bounds (+10 more)
+Cohesion: 0.08
+Nodes (20): Compiled, diagnostics, program, FaceSet, InstanceInfo, path, Program, bounds (+12 more)
 
 ### Community 115 - "Viewed"
 Cohesion: 0.13
@@ -853,15 +849,15 @@ Nodes (27): Control, w, x, y, z, add(), Basis, b (+19 more)
 
 ### Community 117 - "check"
 Cohesion: 0.13
-Nodes (21): any_same_way(), check(), check_shell(), distance_to(), join_vertices(), number(), parameter_of(), planar_area() (+13 more)
+Nodes (20): any_same_way(), check(), check_shell(), distance_to(), join_vertices(), number(), parameter_of(), planar_area() (+12 more)
 
 ### Community 118 - "Sample"
-Cohesion: 0.11
-Nodes (19): Sample, error_bound, gradient, patch, status, value, Status, BoundOnly (+11 more)
+Cohesion: 0.18
+Nodes (11): Sample, error_bound, gradient, patch, status, value, Status, BoundOnly (+3 more)
 
-### Community 119 - ".parse_param"
-Cohesion: 0.16
-Nodes (10): As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program, SliceRequest, height, nx, ny, plane, width, probe() (+2 more)
+### Community 119 - "EvalOptions"
+Cohesion: 0.12
+Nodes (14): As built in step 2: probe, closest_point, slice_points and slice, all taking the compiled program, Certify, Exact, None, Witness, EvalOptions, certify, exact_budget (+6 more)
 
 ### Community 120 - "Anchors"
 Cohesion: 0.12
@@ -872,16 +868,16 @@ Cohesion: 0.11
 Nodes (15): Surface, farthest, limited, no_bound, normals, note, open, patch (+7 more)
 
 ### Community 122 - "PEdge"
-Cohesion: 0.05
-Nodes (37): FaceSet::Data, boxes, curves, edges, exact, faces, flip, info (+29 more)
+Cohesion: 0.08
+Nodes (26): FaceSet::Data, boxes, curves, edges, exact, faces, flip, info (+18 more)
 
 ### Community 123 - "history.cpp"
-Cohesion: 0.24
-Nodes (8): Command, Apply, apply(), History::apply(), History::History(), History::redo(), History::undo(), type_of()
+Cohesion: 0.30
+Nodes (6): Command, Apply, apply(), History::apply(), History::History(), type_of()
 
 ### Community 124 - "GpuEvaluator"
-Cohesion: 0.15
-Nodes (4): CardEvaluator, GpuEvaluator::batch(), GpuEvaluator::use(), GpuEvaluator
+Cohesion: 0.07
+Nodes (12): CardEvaluator, GpuEvaluator::batch(), GpuEvaluator::use(), GpuEvaluator, impl_, card, leaf, mutex (+4 more)
 
 ### Community 125 - "Checker"
 Cohesion: 0.15
@@ -900,32 +896,32 @@ Cohesion: 0.13
 Nodes (6): file_label(), import(), read_file(), spline_surface(), TEST(), with_spline_surface()
 
 ### Community 129 - "Level"
-Cohesion: 0.07
-Nodes (30): build_all(), build_tree(), lay_out(), Level, block, cells, face, face0 (+22 more)
+Cohesion: 0.12
+Nodes (16): Level, block, cells, face, face0, place, upper, use (+8 more)
 
 ### Community 130 - "Closest"
-Cohesion: 0.27
-Nodes (9): name(), number(), probe(), read_points(), side_of(), text_of(), vector(), write_json() (+1 more)
+Cohesion: 0.26
+Nodes (9): name(), number(), probe(), read_points(), sample_json(), side_of(), text_of(), vector() (+1 more)
 
 ### Community 131 - ".score"
-Cohesion: 0.09
-Nodes (12): TakePoses, BrickEngine::build(), BrickEngine::create(), BrickEngine::empty(), BrickEngine::join(), card_there(), OnCard, Array (+4 more)
+Cohesion: 0.07
+Nodes (23): BrickTimes, kernel, total, TakePoses, ask_design(), BrickEngine::build(), BrickEngine::create(), BrickEngine::empty() (+15 more)
 
 ### Community 132 - "Engine"
 Cohesion: 0.05
-Nodes (36): Engine, again_, again_count_, alone_, answers_, best_, body_, counts_ (+28 more)
+Nodes (37): Engine, again_, again_count_, alone_, answers_, best_, body_, counts_ (+29 more)
 
-### Community 133 - "docs/OPEN_QUESTIONS.md"
-Cohesion: 0.06
-Nodes (46): Assemblies: a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only, Deliberately left open (section 16), MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves), What each status promises: certified, bound-only, unknown, P4 as drafted: orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook, Deferred until the user says go: P4, P5, P6 and the Python bindings, Estimated total of the four steps: 14.5 to 26 hours, about $377 to $676 (estimates, not measurements), GATE S1 (hard): step 2 starts only when the user explicitly says so (+38 more)
+### Community 133 - "README.md"
+Cohesion: 0.03
+Nodes (59): html_text(), index_page(), inspect(), run(), view(), A shape file has no edges to draw: the slices then give the size of the view, P4 as drafted: orbit view of GPU meshes, sections, click-to-probe, error-bound heat map, deviation against an uploaded STL, a runbook, Deferred until the user says go: P4, P5, P6 and the Python bindings (+51 more)
 
 ### Community 134 - "Box3"
 Cohesion: 0.14
 Nodes (14): XShell, boundary, closed, e, f, faces, genus, id (+6 more)
 
 ### Community 135 - "FileInfo"
-Cohesion: 0.06
-Nodes (35): Assembly, components, roots, Component, children, name, part, source (+27 more)
+Cohesion: 0.05
+Nodes (45): Assembly, components, roots, Component, children, name, part, source (+37 more)
 
 ### Community 136 - "Formula"
 Cohesion: 0.24
@@ -943,65 +939,65 @@ Nodes (11): by_entity(), expect_geometry(), expect_part(), expect_vec(), is_zero
 Cohesion: 0.15
 Nodes (12): XGeo, id, kind, o, params, x, y, z (+4 more)
 
-### Community 140 - "FaceT"
-Cohesion: 0.12
-Nodes (16): FaceT, big, c1, count, err, first, hi, kind (+8 more)
+### Community 140 - "Formula"
+Cohesion: 0.10
+Nodes (20): Formula, cell, centre, edges, From, face, leaf, grown (+12 more)
 
 ### Community 141 - "TEST"
-Cohesion: 0.14
-Nodes (19): circle_spline(), curve(), hyperbola_ref(), parabola_ref(), query_point(), random_direction(), random_frame(), random_spline() (+11 more)
+Cohesion: 0.08
+Nodes (36): Brute, distance, brute_nearest(), t, circle_spline(), curve(), hyperbola_ref(), parabola_ref() (+28 more)
 
 ### Community 142 - "GpuKeeper"
-Cohesion: 0.10
-Nodes (20): DesignBricks, mutex_, scene_, threads_, tried_, why_, FormulaCard, engine (+12 more)
+Cohesion: 0.08
+Nodes (21): since(), DesignBricks, mutex_, scene_, threads_, tried_, why_, FormulaCard (+13 more)
 
 ### Community 143 - "Share"
 Cohesion: 0.17
 Nodes (12): ValueKind, Binary, Derived, Enum, Integer, List, Omitted, Other (+4 more)
 
 ### Community 144 - "fg/view_page.html"
-Cohesion: 0.07
-Nodes (19): The page of fg view is embedded in the tool as bytes at build time, The executable fg, from main.cpp, linked to the command library, The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges, Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind, Two layers of edge pieces: drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends, A link can open the page on one colouring and one picked edge, Not converted: deferred, unsupported and unknown entity types, each with its count, Click an edge: the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part (+11 more)
+Cohesion: 0.05
+Nodes (35): The page of fg view is embedded in the tool as bytes at build time, The executable fg, from main.cpp, linked to the command library, The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges, Colour by face (an edge shows the colours of its two faces in turns), by placed part, or by curve kind, Two layers of edge pieces: drawn edges as polylines, and edges that cannot be drawn as a dashed red line between their ends, A link can open the page on one colouring and one picked edge, Not converted: deferred, unsupported and unknown entity types, each with its count, Click an edge: the nearest piece within 7 pixels; shows its STEP entity, curve, faces and placed part (+27 more)
 
-### Community 145 - "Reference documents and reading rules (brief section 11)"
-Cohesion: 0.08
-Nodes (36): Composition rules for distance classes: union, intersection, difference, offset, sweep, Not given yet: a stable face name across re-imports, and names for the pieces of a split face, C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath, D2: four reference papers are still missing; none blocks a decision in Phase 1 or 2, D3: the review of libfive and nTop is still owed before M7, A design made in Q1 cannot be exported as STEP, Q1.1 Feature tree, Q1.3 Features: extrude, revolve, hole, pattern, shell, blends (+28 more)
+### Community 145 - "Cutter"
+Cohesion: 0.17
+Nodes (10): Key, Cutter, index_, kNone, labels_, place_of_, places_, split_ (+2 more)
 
-### Community 146 - "BallNoseTool"
-Cohesion: 0.29
-Nodes (7): BallNoseTool, holder_length, holder_miss, holder_radius, length, miss, radius
+### Community 146 - ".place"
+Cohesion: 0.10
+Nodes (15): BallNoseTool, holder_length, holder_miss, holder_radius, length, miss, radius, ToolBalls (+7 more)
 
-### Community 147 - "Evaluator"
-Cohesion: 0.24
-Nodes (5): Evaluator, SurfaceOptions, max_cells, tolerance, extract()
+### Community 147 - "FG_HOT"
+Cohesion: 0.31
+Nodes (20): abs_of(), active_in(), along_cone(), around_low_end(), beside(), beyond(), distance(), foot_on() (+12 more)
 
 ### Community 148 - "FormulaEvaluator"
-Cohesion: 0.11
-Nodes (11): FormulaEvaluator, card_, exact_, faces_, formula_, id_, mutex_, reference_ (+3 more)
+Cohesion: 0.06
+Nodes (20): GpuUse, asking, device, left, points, preparing, used, why (+12 more)
 
 ### Community 149 - "reader.cpp"
-Cohesion: 0.06
+Cohesion: 0.05
 Nodes (45): ExchangeFile, cancelled, complete, data_sections, header, header_records, id_index, instances (+37 more)
 
 ### Community 150 - "JobContext"
-Cohesion: 0.07
-Nodes (16): JobContext, Share, from_, to_, shape_scene(), balls(), fill(), frame_of() (+8 more)
+Cohesion: 0.06
+Nodes (19): JobContext, Evaluator, SurfaceOptions, max_cells, tolerance, Share, from_, to_ (+11 more)
 
 ### Community 151 - "Dump"
-Cohesion: 0.12
-Nodes (14): CrossingSearch, box_, faces_, leaves_, on_faces_, size_, Dump, bytes_ (+6 more)
+Cohesion: 0.10
+Nodes (18): Builder, edge_of, edge_why, vertex_bad, Dump, bytes_, edge_numbers_, hash_ (+10 more)
 
 ### Community 152 - "reader_assembly.cpp"
-Cohesion: 0.16
-Nodes (11): inverse(), pair_key(), Reader::add_occurrence(), Reader::adopt(), Reader::build_part(), Reader::component_for_group(), Reader::component_for_product(), Reader::loose_solids() (+3 more)
+Cohesion: 0.17
+Nodes (10): inverse(), pair_key(), Reader::add_occurrence(), Reader::adopt(), Reader::build_part(), Reader::component_for_group(), Reader::component_for_product(), Reader::placement_from_mapped_item() (+2 more)
 
 ### Community 153 - "PatchSolver"
-Cohesion: 0.08
-Nodes (25): PatchSolver, best_, budget_, err_, Found, at, hi, lo (+17 more)
+Cohesion: 0.07
+Nodes (27): PatchFoot, at, hi, lo, normal, side, u, v (+19 more)
 
 ### Community 154 - "OwnVectors"
-Cohesion: 0.10
-Nodes (16): OwnVectors, origin, pointers, reach, spare, Pointer, tag, v (+8 more)
+Cohesion: 0.18
+Nodes (9): OwnVectors, origin, pointers, reach, spare, Pointer, tag, v (+1 more)
 
 ### Community 155 - "PatchTracer"
 Cohesion: 0.12
@@ -1011,17 +1007,17 @@ Nodes (19): BoundaryRun, at, steps, PatchTracer, closed_, hi_, lo_, near_ (+11 m
 Cohesion: 0.24
 Nodes (3): sample_files(), TEST(), top_folder()
 
-### Community 157 - "bricks_build.cpp"
-Cohesion: 0.09
-Nodes (30): bend(), chain_of(), Corner, left, corners_of(), cusp_side(), Filler, chains_ (+22 more)
+### Community 157 - "Point"
+Cohesion: 0.19
+Nodes (9): Point, by, name, normal, x, Points, all, at (+1 more)
 
 ### Community 158 - "PatchRay"
 Cohesion: 0.07
 Nodes (28): PatchCrossing, at, in, side, t, PatchFace::crossings(), PatchRay, budget_ (+20 more)
 
 ### Community 159 - "close_look"
-Cohesion: 0.11
-Nodes (25): Edge, at, edge_at(), axis, cos, face, into, kind (+17 more)
+Cohesion: 0.14
+Nodes (22): dot(), Edge, at, edge_at(), axis, cos, face, into (+14 more)
 
 ### Community 160 - "FaceSum"
 Cohesion: 0.20
@@ -1032,12 +1028,12 @@ Cohesion: 0.22
 Nodes (7): Damage, code, data, id, line, name, remain
 
 ### Community 162 - "run"
-Cohesion: 0.07
-Nodes (29): dump(), main(), make_runs(), run(), Settings, bricks, check, only_build (+21 more)
+Cohesion: 0.06
+Nodes (33): dump(), main(), make_runs(), run(), Runs, body, poses, scores (+25 more)
 
 ### Community 163 - "prim/formula.h"
-Cohesion: 0.27
-Nodes (29): abs_of(), active_in(), all_steps(), at_least(), close_look(), evaluate(), exact_sum(), finish() (+21 more)
+Cohesion: 0.21
+Nodes (29): at_least(), close_look(), evaluate(), exact_sum(), finish(), in_space(), inside(), into() (+21 more)
 
 ### Community 164 - "XSolid"
 Cohesion: 0.25
@@ -1051,41 +1047,41 @@ Nodes (8): XEdge, curve, id, same, t0, t1, v0, v1
 Cohesion: 0.29
 Nodes (3): Model, edits, scene
 
-### Community 167 - "Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06"
-Cohesion: 0.08
-Nodes (18): As built in step 2: the volume of a bound-only face is one box, As built in part 2d: a face is bound-only for an edge only when its curve is refused; a refused curve without sound numbers leaves a plane, cylinder or cone face unbounded and its solid unanswered, A8: what is not evaluated yet besides B-splines, measured on 1,588 public files: hyperbola and parabola edges (36 files, in no plan item), surfaces of revolution (18, P5), faulty shells (66, P6), and nothing else: 1,195 of 1,195 clean files fully certified, The widest certified bound comes from the files' own gaps: one NIST file's fitted edge misses its sphere by 0.0506 mm, and the whole solid then has a bound of 0.101 mm, Criterion 30 passes on both compilers with the same numbers: 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure, Criterion 32 passes: 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm, Criterion 34 passes: four spoiled files leave two faces bound-only with the reason named; on a flat face a curve without sound numbers leaves the whole solid unanswered, Criterion 35 passes: the digests of five new models written by MSVC are what clang-cl computes (+10 more)
+### Community 167 - "U20: B-spline edge curves are their own step right after step 2, behind its own gate and before step 3"
+Cohesion: 0.20
+Nodes (6): As built in step 2: the volume of a bound-only face is one box, A8: what is not evaluated yet besides B-splines, measured on 1,588 public files: hyperbola and parabola edges (36 files, in no plan item), surfaces of revolution (18, P5), faulty shells (66, P6), and nothing else: 1,195 of 1,195 clean files fully certified, Part 2d: edges on B-spline curves, hyperbolas and parabolas; 364 of 364 tests pass on both compilers; criteria 30 to 35 pass, Part 2d: edges that are B-spline curves, hyperbolas or parabolas; a face with such an edge is evaluated like any other; B-spline surfaces and swept surfaces wait for P5, Part 2d is done (2026-12-06): a face whose edges are B-spline curves, hyperbolas or parabolas is evaluated like any other; criteria 30 to 35 pass on both compilers; certified points on the 1,588 public files went from 81.8% to 90.3%, Stopped after part 2c for the user's go on part 2d, the B-spline edge curves, which have their own gate
 
-### Community 168 - "One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which"
-Cohesion: 0.25
-Nodes (4): P1.5: units and contexts, lower(), Reader::unit_factor(), si_exponent()
-
-### Community 169 - "face_cloud"
+### Community 168 - "Maker"
 Cohesion: 0.18
-Nodes (13): chart(), face_cloud(), face_loops(), loop_points(), LoopPoints, on_twin_surface(), solid_points(), surface_point() (+5 more)
+Nodes (9): Group, leaf, shape, used, make_formula(), Maker, bounded_, shape_of() (+1 more)
+
+### Community 169 - "TEST"
+Cohesion: 0.09
+Nodes (24): chart(), face_cloud(), face_loops(), FaceCloud, cover, points, FacePoint, face (+16 more)
 
 ### Community 170 - "View"
-Cohesion: 0.14
-Nodes (14): Fine, View, allow, cells, fine, grid, grid_level, nodes (+6 more)
+Cohesion: 0.13
+Nodes (15): Fine, std::uint32_t cell_at(), View, allow, cells, fine, grid, grid_level (+7 more)
 
-### Community 171 - "__init__.py"
-Cohesion: 0.12
-Nodes (7): ball_nose(), _doubles(), Error, _find(), _frame(), Tool, turns_to()
+### Community 171 - "map_pack"
+Cohesion: 0.19
+Nodes (10): Pack, arrays_, data_, up(), add_samples(), gpu_json(), map_pack(), singles() (+2 more)
 
 ### Community 172 - "Q: Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade?"
 Cohesion: 0.29
 Nodes (7): XSolid, box_max, box_min, has_box, id, name, shells
 
-### Community 173 - "design_speed.cpp"
-Cohesion: 0.10
-Nodes (9): Clock, Clock, look(), main(), Clock, occurrence(), path_text(), Clock (+1 more)
+### Community 173 - "string"
+Cohesion: 0.11
+Nodes (8): Clock, Clock, look(), main(), Commands as built in step 2c: eleven typed commands applied all or none, History holds whole shapes, no branches yet; the JSON command record comes with the service (P4), Features as built in step 2c: Feature, FaceName, FaceRef, Datum and a catalogue of 27 kinds in fg::graph, stored in the shape file; owner_of and resolve by name only; not built: recognition, datums from faces, names for split faces, the feature tree in the view, least(), operator[]()
 
 ### Community 175 - "BSplineSurface"
-Cohesion: 0.08
-Nodes (23): BSplineSurface, degree_u, degree_v, knots_u, knots_v, points, rows, weights (+15 more)
+Cohesion: 0.07
+Nodes (31): BSplineSurface, degree_u, degree_v, knots_u, knots_v, points, rows, weights (+23 more)
 
 ### Community 176 - "Sha256"
-Cohesion: 0.10
-Nodes (13): Digest, Sha256, buffer_, bytes_, filled_, state_, sha256(), Sha256::block() (+5 more)
+Cohesion: 0.09
+Nodes (14): Digest, Sha256, buffer_, bytes_, filled_, state_, fingerprint_code(), set_origin() (+6 more)
 
 ### Community 177 - "Sample"
 Cohesion: 0.33
@@ -1095,20 +1091,20 @@ Nodes (5): Sample, closest, face, gradient, value
 Cohesion: 0.22
 Nodes (14): along(), Builder, pieces, solids, too_many, from_axis(), most(), number() (+6 more)
 
-### Community 179 - "Loaded"
-Cohesion: 0.15
-Nodes (12): at(), Loaded, box, cloud, diagnostics, file, model, program (+4 more)
+### Community 179 - "Builder"
+Cohesion: 0.11
+Nodes (18): Builder, cell_of_, cells_, corner_of_, corners_, crossings_, elements_, field_ (+10 more)
 
-### Community 180 - "GpuUse"
-Cohesion: 0.07
-Nodes (22): GpuUse, asking, device, left, points, preparing, used, why (+14 more)
+### Community 180 - "RayHit"
+Cohesion: 0.12
+Nodes (15): RayHit, certain, hit, point, sample, started_inside, steps, t (+7 more)
 
 ### Community 181 - ".range_of"
 Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: Why does JobContext link the GPU plan and thesis check to the parser, the reader and the engine facade?, Source Nodes
 
 ### Community 182 - "Fine"
-Cohesion: 0.20
+Cohesion: 0.18
 Nodes (9): Fine, error, face_at, mid, names, parts, FineVote, fine (+1 more)
 
 ### Community 183 - "FootF"
@@ -1116,20 +1112,20 @@ Cohesion: 0.29
 Nodes (7): FootF, n, off, s, sense, stretch, valid
 
 ### Community 184 - "surface_cloud"
-Cohesion: 0.08
-Nodes (10): at(), Case, k, shape, size, cases(), inside(), label() (+2 more)
+Cohesion: 0.06
+Nodes (24): at(), ball(), Case, k, shape, size, cases(), Cloud (+16 more)
 
 ### Community 185 - "State"
 Cohesion: 0.40
 Nodes (5): State, Ignored, Reported, Unseen, Used
 
-### Community 186 - "feature.h"
-Cohesion: 0.12
-Nodes (8): any_place(), check(), fingerprint(), shape(), short_number(), edited(), load_model(), text_of()
+### Community 186 - "check"
+Cohesion: 0.22
+Nodes (5): any_place(), check(), fingerprint(), shape(), short_number()
 
 ### Community 187 - "Frame3"
-Cohesion: 0.14
-Nodes (16): compose(), Frame3, origin, x, y, z, rotate(), to_world() (+8 more)
+Cohesion: 0.09
+Nodes (22): Frame3, origin, x, y, z, Place, at, box (+14 more)
 
 ### Community 188 - "Leaf"
 Cohesion: 0.07
@@ -1143,37 +1139,41 @@ Nodes (9): Named, face, feature, info, node, occurrence, owner, part (+1 more)
 Cohesion: 0.20
 Nodes (20): boundary_corners(), boundary_points(), cuts_of(), ellipse(), from_extrusion(), from_revolution(), from_spline(), keep_one_stretch() (+12 more)
 
-### Community 193 - "C3: cut playback, 3-axis and 3+2"
-Cohesion: 0.10
-Nodes (27): Neutral, read-only B-rep data (fg::brep): Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model, Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact, Machine models: a chain of axes with solids that are fields; collision is query::clearance, Post-processors: one per target controller behind one interface; the G-code reader is the inverse, Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties, Controller-neutral toolpath format: moves with the tool axis as a direction; arcs stay arcs, C4: the Mazak machine: control options and sample programs are needed for Q3, Hook C3: the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame (+19 more)
+### Community 192 - "compilerOptions"
+Cohesion: 0.12
+Nodes (15): compilerOptions, allowImportingTsExtensions, jsx, lib, module, moduleResolution, noEmit, noUncheckedIndexedAccess (+7 more)
+
+### Community 193 - "CurveT"
+Cohesion: 0.12
+Nodes (16): CurveT, err, fat, flags, hi, kind, len, lo (+8 more)
 
 ### Community 194 - "SimulationResult"
 Cohesion: 0.05
-Nodes (43): Motions, body, poses, runs, MotionScore, patch, score, what (+35 more)
+Nodes (38): Motions, body, poses, runs, MotionScore, patch, score, what (+30 more)
 
 ### Community 195 - "FootT"
 Cohesion: 0.33
 Nodes (6): FootT, dist, ok, q, rho, stretch
 
 ### Community 196 - "TEST"
-Cohesion: 0.11
-Nodes (10): in_box(), in_disc(), same(), TEST(), Touching, touching(), at, name (+2 more)
+Cohesion: 0.07
+Nodes (28): along(), arc_frame(), draw_out(), drawn_out(), expect_distance(), in_box(), in_disc(), in_plane() (+20 more)
 
 ### Community 197 - "Layers and modules (kernel, import, product, client) and their dependency order"
-Cohesion: 0.28
-Nodes (18): Layers and modules (kernel, import, product, client) and their dependency order, Module api (fg::api): engine facade, job system, importer and exporter registry, Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade, Module brep (fg::brep): neutral B-rep data, topology validation, the face-set kernel, Module cache (fg::cache): spatial index interface and implementations, Module compile (fg::compile): lowering a graph to a program (tape), Module core (fg): vectors, transforms, Interval, ids, diagnostics, job context, Module eval (fg::eval): evaluator interface, CPU reference backend, certificates (+10 more)
+Cohesion: 0.16
+Nodes (27): Layers and modules (kernel, import, product, client) and their dependency order, Module api (fg::api): engine facade, job system, importer and exporter registry, Client bindings (Python fieldgeom, P2): nanobind wrappers over the facade, Module brep (fg::brep): neutral B-rep data, topology validation, the face-set kernel, Module cache (fg::cache): spatial index interface and implementations, Client cli (fg executable, P1), Module compile (fg::compile): lowering a graph to a program (tape), Module core (fg): vectors, transforms, Interval, ids, diagnostics, job context (+19 more)
 
 ### Community 198 - "NearT"
 Cohesion: 0.40
 Nodes (5): NearT, dist, on, w, x
 
-### Community 199 - "Step 3: the view, finished"
-Cohesion: 0.50
-Nodes (3): Criterion 38: the numbers, Criterion 39: the numbers, Step 3: the view, finished
+### Community 199 - "PatchId"
+Cohesion: 0.16
+Nodes (6): PatchTable, PatchTable::index(), PatchId, face, instance, node
 
 ### Community 200 - "express_attrs.py"
-Cohesion: 0.26
-Nodes (9): cmd_check(), table_full(), cmd_show(), describe(), Entity, full_order(), main(), parse_schema() (+1 more)
+Cohesion: 0.24
+Nodes (10): P1.0: verify the public format sources and sample terms (entity table: 135 entities, no mismatch), cmd_check(), table_full(), cmd_show(), describe(), Entity, full_order(), main() (+2 more)
 
 ### Community 201 - "Axial"
 Cohesion: 0.50
@@ -1187,9 +1187,9 @@ Nodes (5): BrickEngine::build(), BrickEngine::create(), BrickEngine::empty(), Br
 Cohesion: 0.18
 Nodes (11): Kind, kCircle, kCone, kCylinder, kDark, kLine, kPlane, kPoint (+3 more)
 
-### Community 204 - "P1: STEP reader (own, read-only)"
-Cohesion: 0.11
-Nodes (18): Hook C4: a strategy is a function registered by name that returns a toolpath, Hook M4: motion is expressed as tool poses over time, independent of any machine, Hook M5: curves traced on fields are a reusable result type with identity, Hook M6: accessibility is a query with a bound, not a voxel map, Hook M7: feature history as a view, sketch profiles, blends, mass properties, meshing, names for split faces, Hook P1: the importer returns diagnostics, census, units, the assembly tree and the source entity of every face, Hook P1 and P2: engine facade, job context and command log exist from the first import; the project file has a schema version, Hook P2: selections are stored as lists of PatchId, not as screen state (+10 more)
+### Community 204 - "The face-set leaf (section 4): an imported solid is one leaf with the exact distance to its trimmed faces"
+Cohesion: 0.09
+Nodes (30): Closest point on an edge curve: line and circle in closed form, ellipse by an interval-isolated quartic, Distance to one trimmed face: the interior term (foot points) and the boundary term (edges), Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box, What the tests must show before the face set is relied on (section 4.11), Closed-form foot points on plane, sphere, cylinder, cone and torus, Checks at import: every edge used twice, Euler characteristic, outward normals, In-trim test: is a surface point inside the face? Three-valued, decided along the surface's coordinate curves, Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals) (+22 more)
 
 ### Community 205 - "Span"
 Cohesion: 0.50
@@ -1201,7 +1201,7 @@ Nodes (6): Review of all three stages, Stage 1: preparing a part, Stage 2: simul
 
 ### Community 207 - "ShortArc"
 Cohesion: 0.22
-Nodes (9): ShortArc, axis, box, centre, from, off, radius, to (+1 more)
+Nodes (9): ShortArc, box, centre, from, off, radius, to, turn (+1 more)
 
 ### Community 208 - "Flag"
 Cohesion: 0.22
@@ -1217,31 +1217,35 @@ Nodes (3): Reason, kTooCoarse, kTooLong
 
 ### Community 211 - "View"
 Cohesion: 0.11
-Nodes (17): Active, load, run, Edge, point(), std::uint32_t first_bit(), View, cell (+9 more)
+Nodes (20): Active, load, run, all_steps(), Edge, map_cell(), map_end(), point() (+12 more)
 
 ### Community 212 - "Slices"
-Cohesion: 0.12
-Nodes (13): Slices, A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered, A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown), The read-out under the pointer: point, distance, error bound, status, and the part and face or the graph node that is nearest, Slices: cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them, Slice, at, axis (+5 more)
+Cohesion: 0.18
+Nodes (8): Slices, Slice, at, axis, request, samples, list, note
 
 ### Community 213 - "VoteWhy"
 Cohesion: 0.25
 Nodes (8): VoteWhy, kVoteArc, kVoteBox, kVoteCorner, kVoteFoot, kVoteLine, kVoteLink, kVoteWhys
 
 ### Community 214 - "Step"
-Cohesion: 0.13
-Nodes (29): along_cone(), around_low_end(), beside(), beyond(), distance(), foot_on(), foot(), length() (+21 more)
+Cohesion: 0.14
+Nodes (13): Step, at, flip, k, off, op, open, rest (+5 more)
 
-### Community 215 - "Case"
-Cohesion: 0.17
-Nodes (8): Case, hi, id, lo, volume, file_of(), read_file(), TEST()
+### Community 215 - "Model"
+Cohesion: 0.16
+Nodes (10): Model, bytes, id, load, mutex, name, table, view (+2 more)
 
 ### Community 216 - "feature/check.cpp"
-Cohesion: 0.11
-Nodes (23): check(), Checker, leaves_, options_, program_, tallies_, coverage(), face_count() (+15 more)
+Cohesion: 0.07
+Nodes (36): CheckOptions, imported_samples, samples, sectors, seed, check(), Checker, leaves_ (+28 more)
+
+### Community 217 - ".face"
+Cohesion: 0.28
+Nodes (7): Corner, left, corners_of(), grows_at(), left_of(), plain(), unit()
 
 ### Community 218 - "Decisions made by the user (U1 to U17)"
 Cohesion: 0.10
-Nodes (14): Question for the user: parametric feature history, API-first, or both?, M1 was the closed-form cusp test, 0.6251 um, Decisions made by the user (U1 to U17), Hook C1 and C2: a sweep is a leaf with the move index as its instance; cells record the first move that cut them, C1: cusp test and sweep tests, C2: guaranteed interval culling for tool sweeps (500,000 cutter locations), Expected cusp height 0.6251 um for R = 2 mm and s = 100 um, Barbier et al. 2025: Lipschitz Pruning of primitive-based SDFs (+6 more)
+Nodes (14): Per-cell face lists: a face is dropped only when it can never be the nearest one in the cell, Question for the user: parametric feature history, API-first, or both?, M1 was the closed-form cusp test, 0.6251 um, Decisions made by the user (U1 to U17), Hook C1 and C2: a sweep is a leaf with the move index as its instance; cells record the first move that cut them, C1: cusp test and sweep tests, C2: guaranteed interval culling for tool sweeps (500,000 cutter locations), Expected cusp height 0.6251 um for R = 2 mm and s = 100 um (+6 more)
 
 ### Community 219 - "TEST"
 Cohesion: 0.12
@@ -1252,24 +1256,20 @@ Cohesion: 0.33
 Nodes (5): Not in this step, Pass marks, Points and parts, Step 4: the GPU speed check, What is compared
 
 ### Community 221 - "DesignEvaluator"
-Cohesion: 0.17
+Cohesion: 0.16
 Nodes (8): DesignEvaluator, boxes_, design_, faces_, formula_, mutex_, threads_, EvalJob::samples()
 
 ### Community 222 - "Edge"
-Cohesion: 0.17
+Cohesion: 0.15
 Nodes (12): Edge, c0, c1, curve, t0, t1, use, Use (+4 more)
 
 ### Community 223 - "Answer"
-Cohesion: 0.19
-Nodes (15): may_look_again(), second_look(), answer_at(), from_box(), into(), lookup(), Placed, hi (+7 more)
-
-### Community 224 - "Step 4: the GPU speed check"
-Cohesion: 0.40
-Nodes (4): Limits, Step 4: the GPU speed check, The numbers, What it tells us
-
-### Community 225 - "cli_test.cpp"
 Cohesion: 0.16
-Nodes (3): Client cli (fg executable, P1), FileSource::FileSource(), MemorySource::MemorySource()
+Nodes (15): answer_at(), from_box(), into(), lookup(), Placed, placed(), hi, lo (+7 more)
+
+### Community 224 - "vector"
+Cohesion: 0.20
+Nodes (4): Bricks::bytes(), Bricks::view(), Array, v_
 
 ### Community 226 - "Side"
 Cohesion: 0.40
@@ -1288,76 +1288,72 @@ Cohesion: 0.40
 Nodes (4): Parts designed here: one formula, The fingerprint of a part, The four marks, What it does not do
 
 ### Community 230 - "TEST"
-Cohesion: 0.11
-Nodes (7): Block, block, g, hole, part, block_with_hole(), TEST()
+Cohesion: 0.10
+Nodes (8): Block, block, g, hole, part, block_with_hole(), build(), TEST()
 
 ### Community 231 - "State"
 Cohesion: 0.40
 Nodes (5): State, kAskReference, kCertified, kSideOpen, kUnknown
 
-### Community 232 - "Writer"
-Cohesion: 0.18
-Nodes (4): real(), extrusion(), rational_curve(), Writer
+### Community 232 - "write_parts"
+Cohesion: 0.06
+Nodes (19): emit_solid(), frame_of(), lengths(), flag(), real(), reversed_loop(), scaled(), Shape (+11 more)
 
 ### Community 233 - "Fingerprint"
 Cohesion: 0.29
 Nodes (6): Fingerprint, code, complete, formula, missing, place
 
-### Community 234 - "Profile"
-Cohesion: 0.18
-Nodes (17): along(), arc_frame(), draw_out(), drawn_out(), in_plane(), Profile, corners, inside (+9 more)
+### Community 234 - "size_t"
+Cohesion: 0.27
+Nodes (3): Array, run_, pinned()
 
 ### Community 235 - "_said"
-Cohesion: 0.11
-Nodes (5): Engine, Motions, Result, _said(), Scene
+Cohesion: 0.07
+Nodes (12): ball_nose(), _doubles(), Engine, Error, _find(), _frame(), Motions, Result (+4 more)
 
-### Community 236 - "emit_solid"
-Cohesion: 0.12
-Nodes (9): edge_range(), emit_solid(), lengths(), flag(), reversed_loop(), scaled(), shell_stats(), open_shell() (+1 more)
+### Community 236 - "Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06"
+Cohesion: 0.15
+Nodes (10): As built in part 2d: edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three rings test a torus face of any outline, Criterion 30 passes on both compilers with the same numbers: 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure, Criterion 31 passes: 269,621 points on the faces of 20 models, no confident wrong answer, 0 "cannot tell", Criterion 32 passes: 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm, Criterion 35 passes: the digests of five new models written by MSVC are what clang-cl computes, P2 criterion 30, the curve kernel: the nearest point of such a curve and its crossings with a plane are enclosed, at 100,000 seeded points against a slow dense search, P2 criterion 31, in-trim: a surface point is on the right side of such an edge; "cannot tell" is allowed, a confident wrong answer fails, P2 criterion 32, twins: a cylinder with a cross hole and a cone cut by two planes give the same field as the same shapes made of primitives (+2 more)
 
 ### Community 237 - "XDiag"
 Cohesion: 0.40
 Nodes (5): XDiag, code, id, line, n
 
-### Community 238 - "view"
-Cohesion: 0.18
-Nodes (10): html_text(), index_page(), inspect(), run(), view(), A shape file has no edges to draw: the slices then give the size of the view, Project version 0.0.1, passed to the library as definitions, What exists after P1: the reader, fg inspect, fg view, the engine facade (+2 more)
+### Community 238 - "CMakeLists.txt"
+Cohesion: 0.24
+Nodes (4): The harness records the compiler and the build type with every run, The bench folder comes before the tests, because the harness has unit tests of its own, Project version 0.0.1, passed to the library as definitions, version_string()
 
-### Community 239 - "impl_"
+### Community 239 - "Config"
 Cohesion: 0.17
-Nodes (8): impl_, card, leaf, mutex, program, reference, slack, use
+Nodes (7): Config, gpu, most_bytes, port, threads, web, Service::Service()
 
-### Community 240 - "Ref"
-Cohesion: 0.12
-Nodes (13): Brute, distance, brute_nearest(), t, Ref, first, pieces, pts (+5 more)
+### Community 240 - "Work"
+Cohesion: 0.17
+Nodes (9): Work, eval, id, kind, mesh, model, mutex, name (+1 more)
 
 ### Community 241 - "string"
 Cohesion: 0.18
 Nodes (11): data(), fresh_folder(), json_number(), load(), load_path(), Loaded, engine, scene (+3 more)
 
-### Community 242 - "P3: GPU evaluation"
-Cohesion: 0.11
-Nodes (19): Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token, GPU bricks and local frames (P3): data is re-expressed relative to the brick origin in float64, then rounded to FP32, Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU, Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash, The web application (section 13), Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE, Step 4: GPU speed check at equal error bound, The CUDA Toolkit is not installed; it needs approval, asked when P3 is next (+11 more)
+### Community 242 - "docs/OPEN_QUESTIONS.md"
+Cohesion: 0.06
+Nodes (41): Assemblies: a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only, Where customer CAD files are stored: in Phase 1 nothing leaves the machine; loopback only, with a random token, Transforms are folded into leaves, so evaluation never walks a transform stack, Where the GPU runs for customers (not decided): workstation, hosted, customer server, WebGPU, Large models: one mesh per part, coarse first and refined as jobs, binary transfer by content hash, Deliberately left open (section 16), MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves), From graph to program (section 5): compile gives an immutable program of leaves and a tape (+33 more)
 
 ### Community 243 - "fingerprint_text.cpp"
-Cohesion: 0.35
+Cohesion: 0.27
 Nodes (13): edge_text(), equation_text(), fine(), mm(), number(), place(), plain(), read_edge() (+5 more)
-
-### Community 245 - "TEST"
-Cohesion: 0.28
-Nodes (4): below(), corrupt(), read_file(), TEST()
 
 ### Community 246 - "Cell"
 Cohesion: 0.25
 Nodes (8): Cell, child, live, near, near_count, x, y, z
 
 ### Community 247 - "TEST"
-Cohesion: 0.12
+Cohesion: 0.11
 Nodes (11): Quick, asked, exact, exact_by_edges, formula, map, most, other_bits (+3 more)
 
 ### Community 248 - "PatchInfo"
-Cohesion: 0.20
-Nodes (8): PatchInfo, face, has_face, known, part, path, root, solid
+Cohesion: 0.13
+Nodes (12): PatchInfo, face, has_face, known, part, path, root, solid (+4 more)
 
 ### Community 249 - "Outline"
 Cohesion: 0.29
@@ -1367,20 +1363,20 @@ Nodes (7): Outline, dp, dz, p, r, round, z
 Cohesion: 0.12
 Nodes (3): design(), points_around(), TEST()
 
-### Community 251 - "harness.cpp"
-Cohesion: 0.04
-Nodes (52): Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document, The harness records the compiler and the build type with every run, Accuracy, bound_mm, error_mm, append_key(), append_number(), append_string() (+44 more)
+### Community 251 - "Result"
+Cohesion: 0.13
+Nodes (16): Accuracy, bound_mm, error_mm, Context, Metric, name, unit, value (+8 more)
 
-### Community 252 - "KindRule"
-Cohesion: 0.15
-Nodes (11): KindRule, kind, meaning, needs_source, roles, RoleRule, expect, meaning (+3 more)
+### Community 252 - "panels.tsx"
+Cohesion: 0.33
+Nodes (11): Branch, tree(), Choice, Faces(), Fold(), Issues(), Places(), plural() (+3 more)
 
 ### Community 253 - "Slot"
-Cohesion: 0.11
-Nodes (24): greatest(), grown(), Hint, e, has, line, lo, main (+16 more)
+Cohesion: 0.14
+Nodes (14): grown(), Hint, e, has, line, lo, main, other (+6 more)
 
 ### Community 254 - "TEST"
-Cohesion: 0.16
+Cohesion: 0.15
 Nodes (8): everything(), Part, graph, part_of(), root, parts(), placed(), TEST()
 
 ### Community 255 - "LeafRange"
@@ -1388,28 +1384,32 @@ Cohesion: 0.50
 Nodes (4): LeafRange, lower_ok, upper_ok, value
 
 ### Community 256 - "IAffine"
-Cohesion: 0.19
-Nodes (11): Placement, back, g, identity, stretch, IAffine, c, m (+3 more)
+Cohesion: 0.18
+Nodes (12): Placement, back, g, identity, stretch, to_local, IAffine, c (+4 more)
 
 ### Community 257 - "run.ps1"
 Cohesion: 0.28
 Nodes (13): Average(), Get-Lead(), Limit-Processor(), Measure-Gpu(), Measure-Processor(), Measure-Race(), Num(), Rate() (+5 more)
 
 ### Community 258 - "PatchSurface"
-Cohesion: 0.14
+Cohesion: 0.15
 Nodes (9): PatchSurface, du, dv, error, ku, kv, open, points (+1 more)
 
-### Community 260 - "uint32_t"
-Cohesion: 0.10
-Nodes (20): Answer, face, gx, gy, gz, hi, lo, state (+12 more)
+### Community 259 - "Workspace"
+Cohesion: 0.24
+Nodes (9): css(), Scale(), Swatch(), Workspace(), click(), draw(), learn(), say() (+1 more)
+
+### Community 260 - "V"
+Cohesion: 0.14
+Nodes (14): Foot, at, face, out, Near, e, face, hair (+6 more)
 
 ### Community 261 - "SceneSolid"
 Cohesion: 0.18
 Nodes (9): SceneOccurrence, child, node, parent, SceneSolid, node, part, set (+1 more)
 
-### Community 262 - "PatchFoot"
-Cohesion: 0.20
-Nodes (10): PatchFoot, at, hi, lo, normal, side, u, v (+2 more)
+### Community 262 - "run_benchmarks"
+Cohesion: 0.27
+Nodes (8): Benchmark, body, name, is_selected(), Registry, benchmarks_, run(), run_benchmarks()
 
 ### Community 263 - "Field"
 Cohesion: 0.15
@@ -1417,51 +1417,55 @@ Nodes (7): Field, certified_, Hash, Memory, index, samples, plain_
 
 ### Community 264 - "FaceSetInfo"
 Cohesion: 0.07
-Nodes (28): FaceSetInfo, bound_only, bounds, closed, crossing, exact, faces, freeform (+20 more)
+Nodes (29): FaceSetInfo, bound_only, bounds, closed, crossing, exact, faces, freeform (+21 more)
 
-### Community 265 - "Edge"
-Cohesion: 0.17
-Nodes (12): Edge, curve, same_sense, source, t0, t1, v0, v1 (+4 more)
+### Community 265 - "Found"
+Cohesion: 0.28
+Nodes (6): Found, curve, edge, model, one_edge(), one_spline_edge()
 
 ### Community 266 - "ByteSource"
-Cohesion: 0.18
-Nodes (7): Importer, ByteSource, Engine::load(), ImporterRegistry::find(), read_all(), make_importer(), StepImporter
+Cohesion: 0.11
+Nodes (13): ImporterRegistry, importers_, Importer, Probe, detail, recognized, ByteSource, Engine::load() (+5 more)
 
 ### Community 267 - "Type"
 Cohesion: 0.29
 Nodes (7): Type, Array, Bool, Null, Number, Object, String
 
-### Community 268 - "Severity"
+### Community 268 - "Options"
 Cohesion: 0.18
-Nodes (9): Severity, Error, Info, Warning, Diagnostics::add(), Diagnostics::add_once(), Diagnostics::count(), Diagnostics::Diagnostics() (+1 more)
+Nodes (11): Options, commit, filter, list, out_path, repetitions, parse_arguments(), ParseOutcome (+3 more)
 
-### Community 269 - "The formula of a design on the GPU"
-Cohesion: 0.25
-Nodes (7): How it works, Simulated toolpaths, Single distances, The formula of a design on the GPU, The last 1%, 2026-12-08, The same test on an RTX 5070, What it does not do
+### Community 269 - "Closest"
+Cohesion: 0.18
+Nodes (9): Closest, distance, error_bound, found, patch, point, point_error, status (+1 more)
 
 ### Community 270 - "TEST"
-Cohesion: 0.19
+Cohesion: 0.14
 Nodes (5): code_of(), mirrored(), model_of(), stretched(), TEST()
 
+### Community 271 - "TEST"
+Cohesion: 0.11
+Nodes (10): TEST(), random_frame(), random_part(), random_scene(), random_tree(), SceneOptions, complements, offsets (+2 more)
+
 ### Community 272 - "view_slices_json"
-Cohesion: 0.24
-Nodes (8): base64(), evaluate_slices(), put(), put_f32(), put_f32_up(), put_f64(), vector(), view_slices_json()
+Cohesion: 0.23
+Nodes (9): base64(), evaluate_slices(), patch_json(), put(), put_f32(), put_f32_up(), put_f64(), vector() (+1 more)
 
 ### Community 273 - "Op"
 Cohesion: 0.29
 Nodes (7): Op, kLoad, kMaxLeaf, kMaxTop, kMinLeaf, kMinTop, kOffset
 
-### Community 274 - "brep/fingerprint.cpp"
-Cohesion: 0.30
-Nodes (8): is_conic(), code_of(), fingerprint(), has_data(), in_frame(), pointers_of(), seams_of(), seen_from()
+### Community 274 - "LeafKind"
+Cohesion: 0.18
+Nodes (11): LeafKind, Box, Capsule, Cone, Cylinder, FaceSet, Plane, Revolve (+3 more)
 
 ### Community 275 - "Curve"
 Cohesion: 0.17
 Nodes (10): Curve, a, b, bezier, closed, f, hi, kind (+2 more)
 
-### Community 276 - "Speed test: your GPU against the GTX 1080"
-Cohesion: 0.40
-Nodes (4): Speed test: your GPU against the GTX 1080, old method against new, Watching the GPU work, What is measured, What makes it fair
+### Community 276 - "CrossingSearch"
+Cohesion: 0.24
+Nodes (6): CrossingSearch, box_, faces_, leaves_, on_faces_, size_
 
 ### Community 277 - "Cell"
 Cohesion: 0.25
@@ -1472,24 +1476,24 @@ Cohesion: 0.14
 Nodes (12): Split, slope, t, add(), key_of(), Memory::Impl, cuts, Kept (+4 more)
 
 ### Community 279 - "History"
-Cohesion: 0.19
-Nodes (3): History, labels_, revisions_
+Cohesion: 0.16
+Nodes (5): History, labels_, revisions_, History::redo(), History::undo()
 
-### Community 280 - "fieldgeom against Open CASCADE and CadQuery"
-Cohesion: 0.50
-Nodes (3): Again, with designs answered by their formulas, fieldgeom against Open CASCADE and CadQuery, How it was measured
+### Community 280 - "to_json"
+Cohesion: 0.29
+Nodes (5): append_key(), append_number(), append_string(), peak_memory_bytes(), to_json()
 
-### Community 282 - "Plan"
-Cohesion: 0.15
-Nodes (13): Plan, deepest, entries, eps, far_error, half, mid, most_cells (+5 more)
+### Community 282 - "Table"
+Cohesion: 0.20
+Nodes (6): Table, model, program, seconds, solid, why
 
-### Community 283 - "RecordingJob"
-Cohesion: 0.14
-Nodes (10): first(), parse(), Parsed, diags, file, RecordingJob, cancel_after_, fractions (+2 more)
+### Community 283 - "Piece"
+Cohesion: 0.20
+Nodes (9): Crossing, at, certain, piece, Piece, box, degree, first (+1 more)
 
-### Community 284 - "vec.h"
+### Community 284 - "cstdint"
 Cohesion: 0.17
-Nodes (10): cross(), dot(), is_finite(), norm(), to_local(), Refused, why, any_perpendicular() (+2 more)
+Nodes (3): Transform, Refused, why
 
 ### Community 285 - "State"
 Cohesion: 0.50
@@ -1503,37 +1507,33 @@ Nodes (8): Freeform faces (item 3, P5), Later the same day, Speed, Springs that 
 Cohesion: 0.67
 Nodes (3): Fact, kLower, kUpper
 
-### Community 288 - "Treatment"
-Cohesion: 0.17
-Nodes (9): Treatment, Deferred, Ignored, Read, Unknown, Unsupported, to_string(), visit() (+1 more)
+### Community 288 - "Answer"
+Cohesion: 0.22
+Nodes (9): Answer, face, gx, gy, gz, hi, lo, state (+1 more)
 
-### Community 289 - "between"
-Cohesion: 0.24
-Nodes (7): random_case(), random_direction(), random_frame(), random_surface(), between(), unit(), expect_distance()
+### Community 289 - "plan_slices"
+Cohesion: 0.29
+Nodes (5): A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered, A slice has four layers: distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown), The read-out under the pointer: point, distance, error bound, status, and the part and face or the graph node that is nearest, Slices: cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them, plan_slices()
 
 ### Community 290 - "Scene"
-Cohesion: 0.17
-Nodes (11): As built in step 2: an import becomes one field, api::Scene, Scene, components, diagnostics, faces, graph, import, occurrences (+3 more)
+Cohesion: 0.13
+Nodes (13): As built in step 2: an import becomes one field, api::Scene, Scene, components, diagnostics, faces, features, graph, import (+5 more)
 
-### Community 291 - "time"
-Cohesion: 0.29
-Nodes (4): ask(), middle(), worker(), main()
-
-### Community 293 - "docs/ARCHITECTURE.md"
+### Community 293 - "P3: GPU evaluation"
 Cohesion: 0.06
-Nodes (40): Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins), Certify::Exact: a failed check escalates to a branch-and-bound closest-point search, Distance classes (section 3.2): EXACT, LOWER BOUND, UNKNOWN per side, with a Lipschitz bound, Drawing generation: views from patch-id changes, sections as 2D fields, dimensions attached by PatchId, Closest point on an edge curve: line and circle in closed form, ellipse by an interval-isolated quartic, Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status, Distance to one trimmed face: the interior term (foot points) and the boundary term (edges), Face hierarchy (a BVH per solid), nearest-first point query and ranges over a box (+32 more)
+Nodes (30): Tolerance per part: stated by the file against measured (the largest gap between pieces the file joins), Certify::Exact: a failed check escalates to a branch-and-bound closest-point search, Evaluation API (section 6): Sample with value, error_bound, gradient, PatchId and Status, What a result from a face set promises: certified, with rounding, in-trim and tolerance terms, Floating point (section 6.4): float64, no fast-math, outward rounding with nextafter, degenerate intervals, GPU bricks and local frames (P3): data is re-expressed relative to the brick origin in float64, then rounded to FP32, Pipeline: importers, project, graph, compile to a program (flat tape), evaluator, spatial cache, queries, The fourteen positions that needed approval (+22 more)
 
-### Community 294 - "PatchId"
-Cohesion: 0.17
-Nodes (10): PatchId, face, instance, node, Sheet, count, flat, n (+2 more)
+### Community 294 - "Sheet"
+Cohesion: 0.33
+Nodes (6): Sheet, count, flat, n, p, patch
 
 ### Community 295 - "Kind"
 Cohesion: 0.33
 Nodes (6): Kind, kBall, kCone, kCylinder, kPlane, kRing
 
-### Community 296 - "Tally"
-Cohesion: 0.22
-Nodes (8): Tally, bound_only, covered, has, samples, shown, shows, unknown
+### Community 296 - "Found"
+Cohesion: 0.25
+Nodes (8): Found, at, hi, lo, normal, side, u, v
 
 ### Community 297 - "Ran"
 Cohesion: 0.20
@@ -1543,17 +1543,17 @@ Nodes (9): count(), next_text(), number_at(), Ran, code, err, out, run() (+1 mor
 Cohesion: 0.20
 Nodes (9): Triangle, c, crossing, suspect, Crossing, cells, n, p (+1 more)
 
-### Community 299 - "random_part"
-Cohesion: 0.29
-Nodes (9): random_frame(), random_part(), random_scene(), random_tree(), SceneOptions, complements, offsets, planes (+1 more)
+### Community 299 - "Filler"
+Cohesion: 0.38
+Nodes (4): Filler, chains_, first_, mid_
 
-### Community 300 - "Small changes with a fixture, and simulations an AI can call"
+### Community 300 - "Link"
 Cohesion: 0.29
-Nodes (6): A changed design without starting over, Doubtful spots, Small changes with a fixture, and simulations an AI can call, Three ways in, Versions and simulations a second, What it does not do
+Nodes (7): Link, arc, fat, middle, past_end, past_start, way
 
-### Community 301 - "Answer"
-Cohesion: 0.22
-Nodes (9): Answer, bound, face, gx, gy, gz, solid, state (+1 more)
+### Community 301 - "score_solid"
+Cohesion: 0.14
+Nodes (15): may_look_again(), second_look(), Answer, bound, face, gx, gy, gz (+7 more)
 
 ### Community 302 - "Look"
 Cohesion: 0.50
@@ -1563,33 +1563,29 @@ Nodes (4): Look, kAll, kEdges, kQuick
 Cohesion: 0.50
 Nodes (3): Range, hi, lo
 
-### Community 304 - "Diagnostic"
-Cohesion: 0.22
-Nodes (8): Diagnostic, code, effect, entity_id, entity_type, line, message, severity
+### Community 304 - "Trace"
+Cohesion: 0.29
+Nodes (7): Trace, dr, dz, r, radius, round, z
 
-### Community 305 - "walk"
-Cohesion: 0.25
-Nodes (6): Transform, Box, max, min, placed, walk()
-
-### Community 306 - "Fate"
+### Community 306 - "Runbook: the web viewer"
 Cohesion: 0.33
-Nodes (6): Fate, count, error, side, split, words
+Nodes (5): Build it, Runbook: the web viewer, Start it, What to try, When something is wrong
 
-### Community 307 - ".eval"
-Cohesion: 0.25
-Nodes (3): Range, hi, lo
+### Community 307 - "P4: the web viewer"
+Cohesion: 0.33
+Nodes (5): How it is built, Not in this step, P4: the web viewer, Pass marks, What you get
 
-### Community 308 - "P1.11: fg inspect and its stored reports, with bounding boxes in mm"
-Cohesion: 0.38
-Nodes (5): Side panel from the inspect report: status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census, The inspection tool: fg inspect <file> [--json], P1.11: fg inspect and its stored reports, with bounding boxes in mm, fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors, StoredReport
+### Community 308 - "Fault"
+Cohesion: 0.40
+Nodes (5): Fault, at, code, name, written
 
 ### Community 309 - "Fingerprint"
 Cohesion: 0.29
 Nodes (6): Fingerprint, code, complete, equation, frame, missing
 
-### Community 310 - "BrickTimes"
-Cohesion: 0.67
-Nodes (3): BrickTimes, kernel, total
+### Community 310 - "BuildInfo"
+Cohesion: 0.50
+Nodes (4): BuildInfo, build_type, compiler, library_version
 
 ### Community 311 - "Sweep"
 Cohesion: 0.40
@@ -1603,13 +1599,13 @@ Nodes (7): SurfacePoint, at, u, uu, uv, v, vv
 Cohesion: 0.33
 Nodes (6): Arc, a, b, frame, t0, t1
 
-### Community 315 - "Kind"
-Cohesion: 0.33
-Nodes (6): Kind, Arc, Ray, Rim, Ruling, Tube
+### Community 314 - "EdgeKind"
+Cohesion: 0.50
+Nodes (4): EdgeKind, kArc, kLine, kSpace
 
-### Community 316 - "Op"
-Cohesion: 0.33
-Nodes (6): Op, Grow, Leaf, Max, Min, Negate
+### Community 315 - "TEST"
+Cohesion: 0.09
+Nodes (18): Kind, Arc, Ray, Rim, Ruling, Tube, normal, box() (+10 more)
 
 ### Community 317 - "Kind"
 Cohesion: 0.33
@@ -1619,60 +1615,52 @@ Nodes (6): Kind, Arc, Blob, BoxPart, Plane, Segment
 Cohesion: 0.33
 Nodes (6): Seen, distance, normal, point, radius, toward
 
-### Community 319 - "Body"
-Cohesion: 0.33
-Nodes (5): Body, around, boundary, cover, inner
+### Community 319 - "Placement"
+Cohesion: 0.50
+Nodes (4): Placement, Failed, Ok, Unsupported
 
-### Community 320 - "Hand"
-Cohesion: 0.33
-Nodes (5): Hand, k, p, shape, value
+### Community 320 - "Vec3"
+Cohesion: 0.05
+Nodes (38): make_points(), Box3, hi, lo, compose(), cross(), dot(), is_finite() (+30 more)
 
 ### Community 321 - "Radial"
 Cohesion: 0.40
 Nodes (5): Radial, m, r, rho, up
 
-### Community 322 - "Nearest"
-Cohesion: 0.40
-Nodes (4): Nearest, distance, point, where
-
-### Community 323 - "build_scene"
-Cohesion: 0.40
-Nodes (3): build_scene(), DesignFaces::DesignFaces(), DesignFaces::get()
+### Community 322 - "Interval"
+Cohesion: 0.08
+Nodes (35): Dir2, c, s, Nearest, distance, point, where, Root (+27 more)
 
 ### Community 324 - "Near"
 Cohesion: 0.50
 Nodes (4): Near, dist, w, y
 
-### Community 325 - "norm"
+### Community 326 - "Level"
 Cohesion: 0.67
-Nodes (4): norm(), placed(), to_segment(), to_stand_in()
+Nodes (3): Level, empty, one_line
 
-### Community 326 - "Certify"
-Cohesion: 0.50
-Nodes (4): Certify, Exact, None, Witness
-
-### Community 328 - "As"
-Cohesion: 0.67
-Nodes (3): As, Splines, Swept
+### Community 327 - "harness.cpp"
+Cohesion: 0.11
+Nodes (9): main(), open_browser(), Test bench.empty_harness: with a filter that matches nothing the harness still writes a valid document, M0 pass criteria: a clean build and passing tests on both presets, an empty benchmark document, the format check, Version, major_version, minor_version, patch_version (+1 more)
 
 ## Knowledge Gaps
-- **2477 isolated node(s):** `vertices`, `edges`, `faces`, `loops`, `pieces` (+2472 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3596 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2534 isolated node(s):** `file`, `page`, `status`, `note`, `parts` (+2529 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3804 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Vec3` connect `dot` to `interactives/index.html`, `Inst`, `Builder`, `.hi`, `cstdint`, `Builder`, `SourceRef`, `Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties`, `Term`, `Lowering`, `reader_test.cpp`, `Extent`, `Graph`, `curves.cpp`, `Counter`, `Diagnostics Counts`, `TEST`, `TEST`, `TEST`, `reference.cpp`, `TEST`, `PatchFace`, `PFace`, `write_parts`, `Diagnostic Severity`, `Ring`, `TEST`, `job.cpp`, `brep/model.h`, `Job`, `TEST`, `Line`, `Data`, `face_cloud`, `JsonValue`, `Leaf`, `Elements`, `surface_cloud`, `sqr`, `engine.cpp`, `Control`, `check`, `Sample`, `.parse_param`, `Surface`, `PEdge`, `GpuEvaluator`, `FaceCheck`, `Closest`, `.score`, `Engine`, `Formula`, `expect_part`, `TEST`, `Dump`, `PatchSolver`, `OwnVectors`, `PatchTracer`, `bricks_build.cpp`, `PatchRay`, `run`, `face_cloud`, `BSplineSurface`, `Sha256`, `Sample`, `graph/fingerprint.cpp`, `Loaded`, `surface_cloud`, `Frame3`, `patch.cpp`, `TEST`, `ShortArc`, `DesignEvaluator`, `Edge`, `engine_race.cpp`, `Profile`, `Ref`, `fingerprint_text.cpp`, `TEST`, `TEST`, `PatchFoot`, `Field`, `FaceSetInfo`, `TEST`, `view_slices_json`, `Curve`, `Memory::Impl`, `vec.h`, `between`, `PatchId`, `Crossing`, `walk`, `.eval`, `SurfacePoint`, `Seen`, `Body`, `Hand`, `norm`?**
-  _High betweenness centrality (0.201) - this node is a cross-community bridge._
+- **Why does `Vec3` connect `Vec3` to `interactives/index.html`, `Inst`, `Builder`, `PFace`, `cstdint`, `Builder`, `SourceRef`, `Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties`, `Term`, `Lowering`, `dot`, `reader_test.cpp`, `impl_`, `Extent`, `Graph`, `curves.cpp`, `Counter`, `Diagnostics Counts`, `TEST`, `TEST`, `TEST`, `reference.cpp`, `TEST`, `PatchFace`, `PFace`, `write_parts`, `Diagnostic Severity`, `Ring`, `TEST`, `job.cpp`, `brep/model.h`, `Job`, `TEST`, `Line`, `TEST`, `JsonValue`, `Leaf`, `Elements`, `TriangleMesh`, `sqr`, `engine.cpp`, `brick_score.h`, `Program`, `Control`, `check`, `Sample`, `EvalOptions`, `Surface`, `PEdge`, `GpuEvaluator`, `FaceCheck`, `Closest`, `.score`, `Engine`, `Formula`, `expect_part`, `TEST`, `Cutter`, `Dump`, `PatchSolver`, `OwnVectors`, `PatchTracer`, `Point`, `PatchRay`, `run`, `TEST`, `map_pack`, `BSplineSurface`, `Sha256`, `Sample`, `graph/fingerprint.cpp`, `Builder`, `RayHit`, `surface_cloud`, `Frame3`, `patch.cpp`, `TEST`, `ShortArc`, `Model`, `.face`, `DesignEvaluator`, `Edge`, `engine_race.cpp`, `fingerprint_text.cpp`, `TEST`, `TEST`, `Field`, `FaceSetInfo`, `Closest`, `TEST`, `view_slices_json`, `Curve`, `CrossingSearch`, `Memory::Impl`, `cstdint`, `Sheet`, `Found`, `Crossing`, `Filler`, `Link`, `Trace`, `SurfacePoint`, `TEST`, `Seen`, `Interval`?**
+  _High betweenness centrality (0.204) - this node is a cross-community bridge._
 - **Are the 3 inferred relationships involving `Reader` (e.g. with `R3: a saved view (draughting model) places nothing` and `S7: the STEP reader produces neutral B-rep data (fg::brep) and knows nothing about fields`) actually correct?**
   _`Reader` has 3 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `vertices`, `edges`, `faces` to the rest of the system?**
-  _2477 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `file`, `page`, `status` to the rest of the system?**
+  _2534 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Parser` be split into smaller, more focused modules?**
   _Cohesion score 0.0903866248693835 - nodes in this community are weakly interconnected._
-- **Why does `Reader` connect `report_test.cpp` to `Parser`, `Layers and modules (kernel, import, product, client) and their dependency order`, `State`, `Inst`, `One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which`, `docs/OPEN_QUESTIONS.md`, `specs/P1.md`, `fg/view_page.html`, `Diagnostics`, `reader.cpp`, `JobContext`, `reader_test.cpp`, `reader_assembly.cpp`, `FaceSetInfo`, `CensusEntry`?**
-  _High betweenness centrality (0.065) - this node is a cross-community bridge._
+- **Why does `Engine` connect `Engine` to `Vec3`, `CurveT`, `Plan`, `.score`, `design_speed.cpp`, `FaceT`, `size_t`, `brick_score.h`, `brick_engine.cu`, `View`, `Score`?**
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
 - **Are the 11 inferred relationships involving `Graph` (e.g. with `write_json()` and `write_text()`) actually correct?**
   _`Graph` has 11 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Parser` be split into smaller, more focused modules?**

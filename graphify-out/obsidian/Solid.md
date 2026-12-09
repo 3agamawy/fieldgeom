@@ -32,8 +32,8 @@ struct Solid {
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[name_20]] - `defines` [EXTRACTED]
 - [[shells_2]] - `defines` [EXTRACTED]
-- [[source_8]] - `defines` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[source_9]] - `defines` [EXTRACTED]
+- [[string_38]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

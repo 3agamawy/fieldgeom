@@ -28,9 +28,9 @@ struct Again {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_12]] - `method` [EXTRACTED]
+- [[dot-add()_13]] - `method` [EXTRACTED]
 - [[dot-none_again()]] - `references` [EXTRACTED]
-- [[ask()_3]] - `references` [EXTRACTED]
+- [[ask()_4]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[count_13]] - `defines` [EXTRACTED]
 - [[list_4]] - `defines` [EXTRACTED]

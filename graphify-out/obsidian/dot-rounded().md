@@ -65,7 +65,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:302](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[dot-at()_3]] - `calls` [EXTRACTED]
-- [[dot-corners()]] - `calls` [EXTRACTED]
+- [[dot-corners()_2]] - `calls` [EXTRACTED]
 - [[dot-deepen()]] - `calls` [EXTRACTED]
 - [[dot-find_one()]] - `calls` [EXTRACTED]
 - [[dot-size_of()]] - `calls` [EXTRACTED]
@@ -73,6 +73,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:302](vscode://file/C:/Users/3agam
 - [[From]] - `references` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_14]] - `references` [EXTRACTED]
+- [[Shape_13]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

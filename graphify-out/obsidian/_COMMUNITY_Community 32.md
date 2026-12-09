@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 37
 ---
 
 # Community 32
 
-**Members:** 20 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_8]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_9]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_1]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_3]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[dot-Refused()]] - code - apps/service/service.cpp
+- [[dot-add()_15]] - code - apps/service/service.cpp
+- [[dot-deviation()]] - code - apps/service/service.cpp
+- [[dot-find()_8]] - code - apps/service/service.cpp
+- [[dot-look()_2]] - code - apps/service/service.cpp
+- [[dot-open()]] - code - apps/service/service.cpp
+- [[dot-patches()_1]] - code - apps/service/service.cpp
+- [[dot-pick()]] - code - apps/service/service.cpp
+- [[dot-probe()_3]] - code - apps/service/service.cpp
+- [[dot-routes()]] - code - apps/service/service.cpp
+- [[dot-slice()]] - code - apps/service/service.cpp
+- [[dot-state()]] - code - apps/service/service.cpp
+- [[dot-surface()_6]] - code - apps/service/service.cpp
+- [[Engine_8]] - code
+- [[Request_1]] - code
+- [[Server_1]] - code
+- [[body_of()]] - code - apps/service/service.cpp
+- [[config_1]] - code - apps/service/service.cpp
+- [[engine_9]] - code - apps/service/service.cpp
+- [[id_json()]] - code - apps/service/service.cpp
+- [[impl__1]] - code - apps/service/service.h
+- [[key_1]] - code - apps/service/service.cpp
+- [[map_7]] - code
+- [[models]] - code - apps/service/service.cpp
+- [[mutex_14]] - code - apps/service/service.cpp
+- [[new_key()]] - code - apps/service/service.cpp
+- [[next_1]] - code - apps/service/service.cpp
+- [[number()_6]] - code - apps/service/service.cpp
+- [[port_1]] - code - apps/service/service.cpp
+- [[server]] - code - apps/service/service.cpp
+- [[shared_ptr_25]] - code
+- [[string_64]] - code
+- [[thread]] - code
+- [[uint64_t_22]] - code
+- [[vec()]] - code - apps/service/service.cpp
+- [[vector_75]] - code
+- [[works]] - code - apps/service/service.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +60,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 232]]
-- 5 edges to [[_COMMUNITY_Community 236]]
+- 21 edges to [[_COMMUNITY_Community 215]]
+- 12 edges to [[_COMMUNITY_Community 240]]
+- 8 edges to [[_COMMUNITY_Community 171]]
+- 7 edges to [[_COMMUNITY_Community 97]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 239]]
+- 4 edges to [[_COMMUNITY_Community 245]]
+- 4 edges to [[_COMMUNITY_Community 305]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[write_parts()]] - degree 46, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_3]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
-- [[Units_1]] - degree 6, connects to 1 community
+- [[impl__1]] - degree 44, connects to 7 communities
+- [[dot-routes()]] - degree 16, connects to 6 communities
+- [[string_64]] - degree 24, connects to 4 communities
+- [[dot-pick()]] - degree 11, connects to 4 communities
+- [[dot-probe()_3]] - degree 11, connects to 4 communities

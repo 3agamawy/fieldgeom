@@ -2,7 +2,7 @@
 source_file: "src/mesh/surface.cpp"
 type: "code"
 community: "Community 298"
-location: "L791"
+location: "L793"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:791](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:791)
+in [[surface.cpp]] · [src/mesh/surface.cpp:793](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:793)
 
 ```cpp
   struct Triangle {
@@ -27,10 +27,10 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:791](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Builder_1]] - `contains` [EXTRACTED]
-- [[array_9]] - `references` [EXTRACTED]
-- [[c_4]] - `defines` [EXTRACTED]
+- [[array_11]] - `references` [EXTRACTED]
+- [[c_3]] - `defines` [EXTRACTED]
 - [[crossing_3]] - `defines` [EXTRACTED]
 - [[suspect_1]] - `defines` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_298

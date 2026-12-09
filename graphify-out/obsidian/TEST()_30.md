@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "tests/assembly_test.cpp"
 type: "code"
-community: "Community 74"
-location: "L97"
+community: "Community 75"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_75
 ---
 
 # TEST()
@@ -14,68 +14,48 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97)
+in [[assembly_test.cpp]] · [tests/assembly_test.cpp:157](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FaceSet.EveryTestModelIsPreparedInFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:97): ------------------------------------------------------------------------- preparation
-- [`FaceSet.DistanceSignAndFaceAgreeWithTheReferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:122): ---------------------------------------------------- criteria 7, 8, 9, 10 and 12, in one sweep
-- [`FaceSet.InTrimAgreesWithTheSlowTest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:231): ----------------------------------------------------------------------------- criterion 11
-- [`FaceSet.SpecialPositionsKeepEveryPromise`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:314): ----------------------------------------------------------------------------- criterion 13 Points where a formula could divide by zero or a rule could fail to choose: every vertex, the middle of every edge, points of every face, and the centres, axes and apexes of the surfaces and curves.
-- [`FaceSet.RaysAgreeWithTheNearestFeatureAndWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:411): ----------------------------------------------------------------------------- criterion 14
-- [`FaceSet.TheFoldOfTheWedgeFallsBackToRays`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:452): Where two faces fold onto each other the nearest edge has no side of its own. The wedge has such an edge along the y axis, and the points here are the ones nearest to it.
-- [`FaceSet.AFileWithGapsGetsAWiderBoundThatHolds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:508): Every edge curve is moved 3 microns off its place. The surfaces and the vertices stay. The solid the file then states is each surface trimmed by its own, displaced, curves.
-- [`FaceSet.ARayNeverSlipsThroughTheStepBetweenTwoFaces`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:582): Every plane of the box is moved 0.3 mm along its own normal. The edges and the vertices stay, so each face now ends in a step of that height. A ray can pass through such a step and meet neither of the two faces, or both: it must be given up, never counted.
-- [`FaceSet.AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:708): The bracket with one straight edge given a curve the kernel does not evaluate: the same straight stretch as a B-spline curve of degree 17, one above the highest that is. The two faces that use the edge are then known only as boxes.
-- [`FaceSet.ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:782): The same from a file: the bracket with the end face of one leg on a B-spline surface, whose degree is raised here above the highest that is evaluated. What is left is the box of the surface's control points, which the test knows from the fixture (tools/gen_step_fixtures.py).
-- [`FaceSet.BSplineEdgesAndSurfacesAllGetBoxes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:806): The P1 fixture with a B-spline surface and two B-spline edge curves, one of them rational. The rational curve is a quarter circle that leaves the box sideways, off both of its faces: that is measured as a gap of several millimetres, and the solid is known no better than that.
-- [`FaceSet.AFaceWithoutABoxMakesTheWholeSolidUnknown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:837): A face whose surface is of a kind that gives no box leaves nothing to say about the solid.
-- [`FaceSet.AnOpenShellIsNeverCertified`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:866): An open shell has no inside: distances are given without a promise.
-- [`FaceSet.TheHierarchyChangesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:884): ----------------------------------------------------------------------------- criterion 17
-- [`FaceSet.AFaceWithManyEdgesGivesTheSameAnswers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1066)
-- [`FaceSet.TheContentIdNamesTheSolidAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1114): ------------------------------------------------------------------------- the content id The id names what the answers depend on: the solid's geometry, its face numbers and the tolerance. Where the file kept its entities does not matter.
+- [`Assembly.EachSolidIsStoredOnceAndPlacedByItsOccurrences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:157): ----------------------------------------------------------------------------- structure Three solids, nine placements: the file's parts are stored once and placed by Transform nodes, and the leaves of the program are the placed parts of the importer's own walk.
+- [`Assembly.ClearPointsAreCertifiedAndContactsAreBoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:194): ------------------------------------------------------------------- criteria 12 and 18 Where the nearest part's closest point is clear of the other parts the result is certified, equals the smallest part distance and names the right occurrence. Where that point lies on or in another part the result is bound-only. No result of any status says more than is true.
+- [`Scene.APartAloneIsItsSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:271): --------------------------------------------------------------------------- one part A file with one part and no assembly: the field is the solid itself, placed by nothing.
+- [`Scene.WhatASolidCannotAnswerIsInTheDiagnostics`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:310): ----------------------------------------------------------------- what cannot be answered The scene is built whatever the solids are like, and says what they cannot answer.
+- [`Scene.AnImportWithoutASolidHasNoProgram`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:337): An import without a solid has no field, and the scene says so.
+- [`Scene.AnAssemblyThatExpandsBeyondTheLimitIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:369): A file can place far more solids than it has lines. The solid is stored once whatever the number of placements, and beyond the limit no field is built and the scene says so.
+- [`Scene.AnAssemblyThatBreaksItsPromisesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:392): Importers promise an assembly without cycles and with every part in a component. A scene does not rely on it: what it cannot follow it leaves out, and it says so.
+- [`Scene.TheCycleFileGivesTheAssemblyWithoutTheCycle`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:425): The file with a component that uses itself: the reader reports the cycle and leaves the use out, and the field is the rest of the assembly.
+- [`Scene.ACancelledJobBuildsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:435): A cancelled job publishes nothing.
+- [`Scene.BuildingTwiceGivesTheSameField`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:444): The same file gives the same graph, the same program and the same answers every time.
 <!-- context:end -->
 
 ## Connections
-- [[ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - `references` [EXTRACTED]
-- [[AFaceWithManyEdgesGivesTheSameAnswers]] - `references` [EXTRACTED]
-- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - `references` [EXTRACTED]
-- [[AFileWithGapsGetsAWiderBoundThatHolds]] - `references` [EXTRACTED]
-- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - `references` [EXTRACTED]
-- [[AnOpenShellIsNeverCertified]] - `references` [EXTRACTED]
-- [[BSplineEdgesAndSurfacesAllGetBoxes]] - `references` [EXTRACTED]
-- [[DistanceSignAndFaceAgreeWithTheReferences]] - `references` [EXTRACTED]
-- [[EveryTestModelIsPreparedInFull]] - `references` [EXTRACTED]
-- [[FaceSet_18]] - `references` [EXTRACTED]
-- [[InTrimAgreesWithTheSlowTest]] - `references` [EXTRACTED]
-- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - `references` [EXTRACTED]
-- [[SpecialPositionsKeepEveryPromise]] - `references` [EXTRACTED]
-- [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
-- [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
-- [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[ACancelledJobBuildsNothing]] - `references` [EXTRACTED]
+- [[APartAloneIsItsSolid]] - `references` [EXTRACTED]
+- [[AnAssemblyThatBreaksItsPromisesIsReported]] - `references` [EXTRACTED]
+- [[AnAssemblyThatExpandsBeyondTheLimitIsRefused]] - `references` [EXTRACTED]
+- [[AnImportWithoutASolidHasNoProgram]] - `references` [EXTRACTED]
+- [[Assembly]] - `references` [EXTRACTED]
+- [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
+- [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
+- [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
+- [[Scene_27]] - `references` [EXTRACTED]
+- [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
+- [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
+- [[assembly_points()]] - `calls` [EXTRACTED]
+- [[assembly_test.cpp]] - `contains` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[expect_honest()]] - `calls` [EXTRACTED]
 - [[face_cloud()]] - `calls` [INFERRED]
-- [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()_1]] - `calls` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[loaded()]] - `calls` [EXTRACTED]
-- [[loop_points()]] - `calls` [INFERRED]
-- [[magnitude()]] - `calls` [EXTRACTED]
-- [[nearest_face()]] - `calls` [INFERRED]
-- [[on_twin_surface()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[refit_edges()]] - `calls` [EXTRACTED]
+- [[names()]] - `calls` [EXTRACTED]
+- [[reference()]] - `calls` [EXTRACTED]
+- [[scene_of()]] - `calls` [EXTRACTED]
 - [[solid_points()]] - `calls` [INFERRED]
-- [[surface_point()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
-- [[to_string()_3]] - `calls` [INFERRED]
+- [[tower()]] - `calls` [EXTRACTED]
+- [[truth()]] - `calls` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
-- [[winding()]] - `calls` [INFERRED]
 - [[with_unevaluated_splines()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_75

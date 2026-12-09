@@ -31,7 +31,7 @@ FG_HOT std::uint32_t first_bit(std::uint64_t bits) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[uint64_t_18]] - `references` [EXTRACTED]
 

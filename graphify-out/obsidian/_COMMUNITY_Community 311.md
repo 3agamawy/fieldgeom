@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Full]] - code - include/fieldgeom/brep/kernel.h
-- [[Half_2]] - code - include/fieldgeom/brep/kernel.h
+- [[Half_1]] - code - include/fieldgeom/brep/kernel.h
 - [[Major]] - code - include/fieldgeom/brep/kernel.h
 - [[Minor]] - code - include/fieldgeom/brep/kernel.h
 - [[Sweep]] - code - include/fieldgeom/brep/kernel.h

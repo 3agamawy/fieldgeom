@@ -22,11 +22,11 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:136](vscode://file
 <!-- context:end -->
 
 ## Connections
-- [[dot-index()]] - `calls` [EXTRACTED]
+- [[dot-index()_1]] - `calls` [EXTRACTED]
 - [[dot-list()_2]] - `calls` [EXTRACTED]
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[dot-take()_2]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
-- [[string_view_31]] - `references` [EXTRACTED]
+- [[string_view_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_78

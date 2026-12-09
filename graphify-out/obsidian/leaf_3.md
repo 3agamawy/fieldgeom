@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 137"
-location: "L40"
+community: "Community 124"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_124
 ---
 
 # leaf
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.h]] · [src/api/simulator.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:40)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:36)
 
 ```cpp
-    std::uint32_t leaf = 0;
+  std::vector<std::uint32_t> leaf;  // of each place
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stands]] - `defines` [EXTRACTED]
+- [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_124

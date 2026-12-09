@@ -112,7 +112,7 @@ FG_HD Answer evaluate(const Cell& cell, const float* words, V3 p, float allow, f
 - [[larger()]] - `calls` [EXTRACTED]
 - [[lookup()_1]] - `calls` [EXTRACTED]
 - [[nearby()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
 - [[sides()_1]] - `calls` [INFERRED]

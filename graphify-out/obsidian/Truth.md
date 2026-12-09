@@ -35,7 +35,7 @@ struct Truth {
 - [[margin_1]] - `defines` [EXTRACTED]
 - [[nearest_7]] - `defines` [EXTRACTED]
 - [[second]] - `defines` [EXTRACTED]
-- [[size_t_43]] - `references` [EXTRACTED]
+- [[size_t_45]] - `references` [EXTRACTED]
 - [[truth()]] - `references` [EXTRACTED]
 - [[value_11]] - `defines` [EXTRACTED]
 

@@ -44,6 +44,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:346](vscode://file/C:/Users/3agamawy
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Curve_7]] - `references` [EXTRACTED]
 - [[add()_1]] - `calls` [EXTRACTED]
-- [[vector_41]] - `references` [EXTRACTED]
+- [[meet()]] - `calls` [INFERRED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

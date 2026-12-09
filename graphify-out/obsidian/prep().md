@@ -50,7 +50,6 @@ def prep(folder, count):
 <!-- context:end -->
 
 ## Connections
-- [[Json]] - `calls` [EXTRACTED]
 - [[cadquery]] - `calls` [EXTRACTED]
 - [[cq_join()]] - `indirect_call` [INFERRED]
 - [[cq_make()]] - `indirect_call` [INFERRED]

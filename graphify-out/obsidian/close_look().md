@@ -103,7 +103,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -128,10 +128,10 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[out_of()]] - `calls` [EXTRACTED]
 - [[outside()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
 - [[scaled_sum()]] - `calls` [INFERRED]
 - [[step_at()]] - `calls` [EXTRACTED]
-- [[times()_2]] - `calls` [EXTRACTED]
+- [[times()_3]] - `calls` [EXTRACTED]
 - [[to_edge()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

@@ -1,0 +1,63 @@
+---
+source_file: "apps/service/service.cpp"
+type: "code"
+community: "Community 32"
+location: "L358"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_32
+---
+
+# .state()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::service::Service::Impl::state` · in [[service.cpp]] · [apps/service/service.cpp:358](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:358)
+
+```cpp
+  std::string state() {
+    const std::lock_guard<std::mutex> lock(mutex);
+    JsonWriter w;
+    const auto progress = [&](const api::Job& job) {
+      const api::JobProgress p = job.progress();
+      w.key("state").text(api::to_string(p.state));
+      w.key("stage").text(p.stage);
+      w.key("fraction").number(p.fraction);
+      w.key("failure").text(p.state == api::JobState::Failed ? job.failure() : "");
+      w.end_object();
+    };
+    w.begin_object();
+    w.key("models").begin_array();
+    for (const auto& [id, m] : models) {
+      w.begin_object(true);
+      w.key("id").count(id);
+      w.key("name").text(m->name);
+      w.key("bytes").count(m->bytes);
+      progress(*m->load);
+    }
+    w.end_array();
+    w.key("jobs").begin_array();
+    for (const auto& [id, work] : works) {
+      w.begin_object(true);
+      w.key("id").count(id);
+      w.key("model").count(work->model->id);
+      w.key("kind").text(work->kind);
+      progress(work->job());
+    }
+    w.end_array();
+    w.end_object();
+    return w.take();
+  }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-routes()]] - `calls` [EXTRACTED]
+- [[Job]] - `references` [INFERRED]
+- [[JsonWriter]] - `references` [INFERRED]
+- [[impl__1]] - `method` [EXTRACTED]
+- [[string_64]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_32

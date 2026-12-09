@@ -31,21 +31,16 @@ struct Curve {
 
 ## Connections
 - [[CurveKind]] - `references` [EXTRACTED]
-- [[Found_1]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
-- [[Ring]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array_7]] - `references` [EXTRACTED]
+- [[array_8]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[conic_polyline()]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
-- [[kind_12]] - `defines` [EXTRACTED]
-- [[one_edge()]] - `references` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
+- [[kind_13]] - `defines` [EXTRACTED]
 - [[params_1]] - `defines` [EXTRACTED]
-- [[read_spline()]] - `references` [EXTRACTED]
 - [[source_5]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

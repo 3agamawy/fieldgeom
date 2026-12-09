@@ -35,7 +35,7 @@ FG_HOT float in_space(const View& v, std::uint32_t i, const Point& p, float most
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [EXTRACTED]
@@ -49,6 +49,6 @@ FG_HOT float in_space(const View& v, std::uint32_t i, const Point& p, float most
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-corners()_2]] - `calls` [EXTRACTED]
+- [[dot-corners()_4]] - `calls` [EXTRACTED]
 - [[dot-is_open()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]

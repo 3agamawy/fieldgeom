@@ -57,10 +57,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1180](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `calls` [INFERRED]
+- [[dot-add()_11]] - `calls` [INFERRED]
 - [[dot-answer()]] - `calls` [INFERRED]
 - [[dot-look()]] - `calls` [EXTRACTED]
-- [[dot-run()_12]] - `calls` [INFERRED]
+- [[dot-run()_13]] - `calls` [INFERRED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 

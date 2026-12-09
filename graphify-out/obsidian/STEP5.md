@@ -242,6 +242,7 @@ All measured in stages 2 and 3. What each points to was not tried.
 <!-- context:end -->
 
 ## Connections
+- [[README]] - `references` [EXTRACTED]
 - [[Step 5 the engine on the GPU]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_206

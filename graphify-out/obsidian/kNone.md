@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/mesh/faces.cpp"
 type: "code"
-community: "Community 205"
-location: "L350"
+community: "Community 145"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_205
+  - community/Community_145
 ---
 
 # kNone
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:350](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:350)
+in [[faces.cpp]] · [src/mesh/faces.cpp:225](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:225)
 
 ```cpp
-// Do points within X of c have their nearest point of the line or circle between its ends?
-enum Span { kNone = 0, kSome = 1, kWhole = 2 };
+  static constexpr std::uint32_t kNone = 0xffffffffU;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Span]] - `case_of` [EXTRACTED]
+- [[Cutter]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_205
+#graphify/code #graphify/EXTRACTED #community/Community_145

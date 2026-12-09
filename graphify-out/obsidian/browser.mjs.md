@@ -1,0 +1,290 @@
+---
+source_file: "apps/web/test/browser.mjs"
+type: "code"
+community: "Community 112"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_112
+---
+
+# browser.mjs
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 223 lines
+
+Recent commits:
+
+- 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
+
+Opening comment:
+
+```text
+// The viewer as a person uses it: starts the service, opens the page in a real browser without a
+// window, does everything the page offers and checks what it says. Pictures go to the output folder.
+//
+//   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
+```
+
+> [!abstract]- Full source (223 lines)
+> ```text
+> // The viewer as a person uses it: starts the service, opens the page in a real browser without a
+> // window, does everything the page offers and checks what it says. Pictures go to the output folder.
+> //
+> //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
+> import assert from 'node:assert/strict';
+> import { spawn } from 'node:child_process';
+> import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+> import { resolve } from 'node:path';
+>
+> const [service, browser, outArg, timeOnly] = process.argv.slice(2);
+> const out = resolve(outArg);
+> const web = resolve(import.meta.dirname, '../dist');
+> const data = resolve(import.meta.dirname, '../../../tests/data');
+> const pause = (ms) => new Promise((done) => setTimeout(done, ms));
+> mkdirSync(out, { recursive: true });
+>
+> function started(program, args, pattern, stream) {
+>   const child = spawn(program, args);
+>   return new Promise((done, failed) => {
+>     let text = '';
+>     child[stream].on('data', (d) => {
+>       text += d;
+>       const m = pattern.exec(text);
+>       if (m) done([child, m[1]]);
+>     });
+>     child.on('exit', (code) => failed(new Error(`${program} ended with ${code}: ${text}`)));
+>   });
+> }
+> const [server, url] = await started(service, ['--web', web, '--no-open'], /(http:\S+)/, 'stdout');
+> const profile = resolve(out, 'profile');
+> const [edge, debug] = await started(browser, ['--headless=new', '--remote-debugging-port=0', '--no-first-run',
+>   '--window-size=1400,900', '--user-data-dir=' + profile, 'about:blank'], /listening on (ws:\S+)/, 'stderr');
+>
+> const socket = new WebSocket(debug);
+> await new Promise((done) => socket.addEventListener('open', done));
+> let next = 1;
+> const waiting = new Map();
+> const complaints = [];
+> socket.addEventListener('message', (e) => {
+>   const m = JSON.parse(e.data);
+>   if (m.id) {
+>     const [done, failed] = waiting.get(m.id);
+>     waiting.delete(m.id);
+>     if (m.error) failed(new Error(m.error.message)); else done(m.result);
+>   } else if (m.method === 'Runtime.exceptionThrown') {
+>     complaints.push(m.params.exceptionDetails.exception?.description ?? m.params.exceptionDetails.text);
+>   } else if (m.method === 'Runtime.consoleAPICalled' && ['error', 'warning'].includes(m.params.type)) {
+>     complaints.push(m.params.args.map((a) => a.value ?? a.description).join(' '));
+>   } else if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') {
+>     complaints.push(m.params.entry.text);
+>   }
+> });
+> let session;
+> const send = (method, params = {}) => new Promise((done, failed) => {
+>   waiting.set(next, [done, failed]);
+>   socket.send(JSON.stringify({ id: next++, method, params, sessionId: session }));
+> });
+> const { targetInfos } = await send('Target.getTargets');
+> session = (await send('Target.attachToTarget', { targetId: targetInfos.find((t) => t.type === 'page').targetId, flatten: true })).sessionId;
+> for (const d of ['Page', 'Runtime', 'DOM', 'Log']) await send(d + '.enable');
+> await send('Emulation.setDeviceMetricsOverride', { width: 1400, height: 900, deviceScaleFactor: 1, mobile: false });
+>
+> const run = async (code) => {
+>   const r = await send('Runtime.evaluate', { expression: code, awaitPromise: true, returnByValue: true });
+>   if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? code);
+>   return r.result.value;
+> };
+> const until = async (code, what = code, seconds = 60) => {
+>   for (let i = 0; i < seconds * 20; ++i) {
+>     if (await run(`Boolean(${code})`)) return;
+>     await pause(50);
+>   }
+>   await picture('stuck');
+>   throw new Error('never happened: ' + what + '\n' + (await run('document.body.innerText')).slice(0, 1500));
+> };
+> const has = (text, where = 'body') => `document.querySelector('${where}')?.innerText.includes(${JSON.stringify(text)})`;
+> const picture = async (name) => {
+>   await pause(150);
+>   writeFileSync(resolve(out, name + '.png'), Buffer.from((await send('Page.captureScreenshot')).data, 'base64'));
+> };
+> const open = async (file) => {
+>   const { root } = await send('DOM.getDocument');
+>   const { nodeId } = await send('DOM.querySelector', { nodeId: root.nodeId, selector: '#file' });
+>   await send('DOM.setFileInputFiles', { nodeId, files: [file] });
+> };
+> const press = (text, where = 'body') => run(`(() => {
+>   const b = [...document.querySelectorAll('${where} button, ${where} summary, ${where} label')].find((x) => x.innerText.trim() === ${JSON.stringify(text)});
+>   if (!b) throw new Error('no button ' + ${JSON.stringify(text)});
+>   b.click();
+> })()`);
+> const choose = (label, value) => run(`(() => {
+>   const s = document.querySelector('[aria-label="${label}"]');
+>   Object.getOwnPropertyDescriptor(Object.getPrototypeOf(s), 'value').set.call(s, ${JSON.stringify(value)});
+>   s.dispatchEvent(new Event(s.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true }));
+> })()`);
+> const mouse = (type, x, y) => send('Input.dispatchMouseEvent', { type, x, y, button: 'left', buttons: type === 'mouseReleased' ? 0 : 1, clickCount: 1 });
+> // A spot of the picture, from 0 to 1 both ways.
+> const spot = (fx, fy) => run(`(() => { const r = document.querySelector('canvas').getBoundingClientRect(); return [r.left + ${fx} * r.width, r.top + ${fy} * r.height]; })()`);
+> const click = async (fx, fy) => {
+>   const [x, y] = await spot(fx, fy);
+>   await mouse('mousePressed', x, y);
+>   await mouse('mouseReleased', x, y);
+> };
+> const readout = () => run(`document.querySelector('#readout')?.innerText ?? ''`);
+> const times = () => run(`document.querySelector('#times').innerText`);
+> // Waits until the cut is there in its fine form.
+> const cutDone = async () => { await pause(120); await until(`!${has('computing the cut')}`, 'the cut'); };
+>
+> try {
+>   await send('Page.navigate', { url });
+>   if (timeOnly) {
+>     // Says nothing about the part: the file can be a private one.
+>     await until(has('Drop a STEP file here'));
+>     await open(resolve(timeOnly));
+>     let solid = false;
+>     for (let i = 0; i < 600 && !solid; ++i) {
+>       await pause(200);
+>       solid = await run(has('solid after'));
+>     }
+>     console.log(/Outline after [0-9.]+ s(, solid after [0-9.]+ s)?/.exec(await run('document.body.innerText'))?.[0] ?? 'no outline',
+>                 solid ? '' : '(no solid within 120 s)');
+>   } else {
+>     await until(has('Drop a STEP file here'));
+>     assert.equal(await run('location.search'), '', 'the key does not stay in the address');
+>     await picture('1_start');
+>
+>     await open(resolve(data, 'step/bracket.stp'));
+>     await until(has('solid after'), 'the solid');
+>     console.log('bracket:', await times());
+>     assert.ok(await run(has('Nothing was left out.', '#not-read')));
+>     await picture('2_solid');
+>
+>     await click(0.45, 0.65);
+>     await until(has('On the surface', '#readout'));
+>     assert.match(await readout(), /certified/);
+>     await picture('3_click');
+>
+>     await press('z', 'fieldset:nth-child(3)');
+>     await cutDone();
+>     await picture('4_cut_distance');
+>     await choose('What the cut shows', 'bound');
+>     await cutDone();
+>     await picture('5_cut_bound');
+>     await choose('What the cut shows', 'face');
+>     await choose('Where the cut is', '0.3');
+>     await press('outside too');
+>     await cutDone();
+>     await picture('6_cut_faces_outside');
+>     await press('off', 'fieldset:nth-child(3)');
+>
+>     // Number by number: the box is 40 by 30.5 by 12.7 mm.
+>     await open(resolve(data, 'step/box.stp'));
+>     await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the box');
+>     await until(has('40 × 30.5 × 12.7', 'aside'));
+>     await press('z', 'fieldset:nth-child(2)');
+>     await click(0.5, 0.5);
+>     await until(has('On the surface', '#readout'));
+>     assert.match(await readout(), /,\s+12\.7\s/);
+>     await run(`document.querySelector('[aria-label="A place to ask about"]').focus()`);
+>     await send('Input.insertText', { text: '20 15 3' });
+>     await press('Probe');
+>     await until(has('-3 mm', '#readout'), 'the probe');
+>     assert.match(await readout(), /From the spot before/);
+>     await picture('7_probe');
+>
+>     // An STL that is 0.1 mm too high on one half.
+>     const z = 12.7;
+>     const quads = [[[0, 0, 0], [0, 30.5, 0], [40, 30.5, 0], [40, 0, 0]], [[0, 0, z], [20, 0, z], [20, 30.5, z], [0, 30.5, z]],
+>       [[20, 0, z + 0.1], [40, 0, z + 0.1], [40, 30.5, z + 0.1], [20, 30.5, z + 0.1]]];
+>     const stl = quads.flatMap(([a, b, c, d]) => [[a, b, c], [a, c, d]]).map((t) =>
+>       `facet normal 0 0 0\nouter loop\n${t.map((p) => 'vertex ' + p.join(' ')).join('\n')}\nendloop\nendfacet`).join('\n');
+>     writeFileSync(resolve(out, 'step.stl'), `solid s\n${stl}\nendsolid s\n`);
+>     await open(resolve(out, 'step.stl'));
+>     await until(has('Largest difference', '#map'));
+>     assert.ok(await run(has('0.1 mm', '#map')));
+>     await press('corner', 'fieldset:nth-child(2)');
+>     await click(0.62, 0.42);
+>     await until(has('On the STL', '#readout'));
+>     await picture('8_map');
+>     await press('Close the map');
+>
+>     // What could not be read is said.
+>     await open(resolve(data, 'step/box_missing_face.stp'));
+>     await until(has('box_missing_face.stp', 'aside h1'));
+>     assert.ok(await run(`document.querySelectorAll('#not-read .issue').length > 0`));
+>     await pause(1500);
+>     await picture('9_not_read');
+>
+>     // An assembly and its tree.
+>     await open(resolve(data, 'step/assembly_nauo.stp'));
+>     await until(`${has('assembly_nauo.stp', 'aside h1')} && ${has('solid after')}`, 'the assembly');
+>     await run(`[...document.querySelectorAll('#tree button.row')].at(0).click()`);
+>     await picture('10_assembly');
+>
+>     // A design: no STEP, no outline, the field from the start.
+>     await open(resolve(data, 'shape/milled_part.shape.json'));
+>     await until(`${has('milled_part', 'aside h1')} && ${has('solid after')}`, 'the design');
+>     console.log('design:', await times());
+>     await click(0.5, 0.5);
+>     await until(has('Made by', '#readout'));
+>     await picture('11_design');
+>
+>     // Closed means gone, and a reload finds what is still open.
+>     const count = () => run(`fetch('/api/v1/state').then((r) => r.json()).then((s) => s.models.length)`);
+>     assert.equal(await count(), 5);
+>     await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
+>     for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);
+>     assert.equal(await count(), 4);
+>     await send('Page.reload');
+>     await until(`document.querySelectorAll('.tab').length === 4`);
+>     assert.deepEqual(complaints, []);
+>     console.log('every step worked');
+>   }
+> } finally {
+>   if (complaints.length) console.log('the browser complains:', complaints.slice(0, 5));
+>   await send('Browser.close').catch(() => undefined);
+>   server.removeAllListeners('exit');
+>   server.kill();
+>   await pause(800);
+>   rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 300 });
+>   edge.kill();
+> }
+> process.exit(process.exitCode ?? 0);
+> ```
+<!-- context:end -->
+
+## Connections
+- [[service, browser, outArg, timeOnly]] - `contains` [EXTRACTED]
+- [[choose()]] - `contains` [EXTRACTED]
+- [[click()]] - `contains` [EXTRACTED]
+- [[complaints]] - `contains` [EXTRACTED]
+- [[cutDone()]] - `contains` [EXTRACTED]
+- [[data]] - `contains` [EXTRACTED]
+- [[has()]] - `contains` [EXTRACTED]
+- [[mouse()]] - `contains` [EXTRACTED]
+- [[open()]] - `contains` [EXTRACTED]
+- [[out_1]] - `contains` [EXTRACTED]
+- [[pause()_1]] - `contains` [EXTRACTED]
+- [[picture()]] - `contains` [EXTRACTED]
+- [[press()]] - `contains` [EXTRACTED]
+- [[profile_2]] - `contains` [EXTRACTED]
+- [[readout()]] - `contains` [EXTRACTED]
+- [[ref_node_assert]] - `imports_from` [EXTRACTED]
+- [[ref_node_child_process]] - `imports_from` [EXTRACTED]
+- [[ref_node_fs]] - `imports_from` [EXTRACTED]
+- [[ref_node_path]] - `imports_from` [EXTRACTED]
+- [[run()]] - `contains` [EXTRACTED]
+- [[send()]] - `contains` [EXTRACTED]
+- [[socket]] - `contains` [EXTRACTED]
+- [[spot()]] - `contains` [EXTRACTED]
+- [[started()]] - `contains` [EXTRACTED]
+- [[times()_1]] - `contains` [EXTRACTED]
+- [[until()]] - `contains` [EXTRACTED]
+- [[waiting]] - `contains` [EXTRACTED]
+- [[web]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_112

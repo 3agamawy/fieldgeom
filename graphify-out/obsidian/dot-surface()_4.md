@@ -62,8 +62,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:93](vscode://file/C:/Use
 - [[dot-put()_2]] - `calls` [EXTRACTED]
 - [[dot-two_way()]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Surface_17]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
-- [[is_exact()]] - `calls` [INFERRED]
+- [[Surface_18]] - `references` [EXTRACTED]
+- [[is_exact()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

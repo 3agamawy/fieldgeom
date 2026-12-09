@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 82"
-location: "L214"
+community: "Community 155"
+location: "L353"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_82
+  - graphify/EXTRACTED
+  - community/Community_155
 ---
 
 # .add()
@@ -14,17 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Again::add` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:214](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:214)
+`fg::brep::PatchTracer::add` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:353)
 
-```text
-  __device__ void add(unsigned i) const { list[atomicAdd(count, 1U)] = i; }
+```cpp
+  // Turns the samples of a piece into straight sides, as few as stay within kStray of them.
+  void add(std::vector<Sample>& piece) {
+    if (sense_ < 0.0) {
+      std::reverse(piece.begin(), piece.end());
+      for (std::size_t k = 0; k + 1 < piece.size(); ++k) {
+        piece[k].off = piece[k + 1].off;
+      }
+    }
+    to_its_side(piece);
+    const auto first = static_cast<std::uint32_t>(f_.sides_.size());
+    simplify(piece, 0, piece.size() - 1);
+    const auto last = static_cast<std::uint32_t>(f_.sides_.size());
+    for (std::uint32_t i = first; i + 1 < last; ++i) {
+      f_.sides_[i].after = i + 1;
+      f_.sides_[i + 1].before = i;
+    }
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Again]] - `method` [EXTRACTED]
-- [[ask()_3]] - `calls` [INFERRED]
-- [[look_at_designs()]] - `calls` [INFERRED]
-- [[score_poses()]] - `calls` [INFERRED]
+- [[dot-run()_14]] - `calls` [EXTRACTED]
+- [[dot-simplify()]] - `calls` [EXTRACTED]
+- [[dot-to_its_side()]] - `calls` [EXTRACTED]
+- [[PatchTracer]] - `method` [EXTRACTED]
+- [[Sample_2]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_155

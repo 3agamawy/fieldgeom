@@ -25,6 +25,6 @@ tags:
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[Memory_1]] - `references` [EXTRACTED]
 - [[changed()]] - `calls` [INFERRED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

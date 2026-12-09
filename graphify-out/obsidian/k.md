@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 107"
-location: "L99"
+community: "Community 140"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_140
 ---
 
 # k
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:99)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:26)
 
 ```cpp
-  Params k;
+    double k[4] = {0.0, 0.0, 0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Placed_1]] - `defines` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_140

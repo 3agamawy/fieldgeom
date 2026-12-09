@@ -49,6 +49,6 @@ bool Simulator::run(const Simulation& ask, unsigned threads, JobContext& job, Si
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_150

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 86"
+community: "Community 301"
 location: "L596"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_301
 ---
 
 # side_of()
@@ -56,7 +56,8 @@ FG_HD float side_of(const View& view, double px, double py, double pz, Answer at
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 - [[evaluate()_4]] - `calls` [EXTRACTED]
 - [[lookup()]] - `calls` [INFERRED]
+- [[score_solid()]] - `calls` [INFERRED]
 - [[settle_side()]] - `calls` [EXTRACTED]
 - [[size()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_301
