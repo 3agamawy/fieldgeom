@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 232"
+community: "Community 196"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_196
 ---
 
 # Scene
@@ -69,19 +69,19 @@ struct Scene {
 - [[SceneOccurrence]] - `references` [EXTRACTED]
 - [[SceneSolid]] - `references` [EXTRACTED]
 - [[components_1]] - `defines` [EXTRACTED]
-- [[diagnostics_3]] - `defines` [EXTRACTED]
-- [[faces_6]] - `defines` [EXTRACTED]
+- [[diagnostics_2]] - `defines` [EXTRACTED]
+- [[faces_5]] - `defines` [EXTRACTED]
 - [[features_3]] - `defines` [EXTRACTED]
 - [[graph_1]] - `defines` [EXTRACTED]
 - [[import]] - `defines` [EXTRACTED]
 - [[occurrences_1]] - `defines` [EXTRACTED]
 - [[probe()_1]] - `references` [INFERRED]
-- [[program_5]] - `defines` [EXTRACTED]
-- [[root_2]] - `defines` [EXTRACTED]
+- [[program_4]] - `defines` [EXTRACTED]
+- [[root_1]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_22]] - `references` [EXTRACTED]
-- [[solids_8]] - `defines` [EXTRACTED]
-- [[vector_113]] - `references` [EXTRACTED]
+- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[solids_5]] - `defines` [EXTRACTED]
+- [[vector_75]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_196

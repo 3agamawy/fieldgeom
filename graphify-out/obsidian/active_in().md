@@ -87,7 +87,7 @@ FG_HOT Active active_in(const View& v, const Point& p, float radius, const Activ
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()_1]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
 - [[step_at()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_253

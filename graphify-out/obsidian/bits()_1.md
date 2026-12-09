@@ -22,9 +22,9 @@ std::uint64_t bits(double v) { return std::bit_cast<std::uint64_t>(v); }
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_27]] - `calls` [EXTRACTED]
+- [[TEST()_26]] - `calls` [EXTRACTED]
 - [[same_bits()_1]] - `calls` [EXTRACTED]
 - [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[uint64_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

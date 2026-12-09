@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 293
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-look()]] - code - src/brep/face_set_build.cpp
-- [[dot-walk()]] - code - src/brep/face_set_build.cpp
-- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
-- [[box__1]] - code - src/brep/face_set_build.cpp
-- [[faces__3]] - code - src/brep/face_set_build.cpp
-- [[leaves_]] - code - src/brep/face_set_build.cpp
-- [[on_faces_]] - code - src/brep/face_set_build.cpp
-- [[size__4]] - code - src/brep/face_set_build.cpp
-- [[size_t_37]] - code
+- [[Face_21]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_11]] - code
+- [[Part_12]] - code
+- [[face_22]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info]] - code - apps/fg/probe.cpp
+- [[node_12]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_13]] - code - apps/fg/probe.cpp
+- [[surface_17]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 153]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 236]]
-- 1 edge to [[_COMMUNITY_Community 158]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 296]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[CrossingSearch]] - degree 15, connects to 5 communities
-- [[dot-look()]] - degree 7, connects to 4 communities
-- [[dot-walk()]] - degree 6, connects to 3 communities
+- [[Named]] - degree 17, connects to 4 communities

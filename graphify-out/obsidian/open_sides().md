@@ -43,8 +43,8 @@ std::size_t open_sides(const Surface& s) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_19]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
+- [[Surface_21]] - `references` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_43]] - `references` [EXTRACTED]
 

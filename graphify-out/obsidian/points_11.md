@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 261"
-location: "L346"
+community: "Community 320"
+location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_320
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:346)
+in [[prim_support.h]] · [tests/prim_support.h:177](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:177)
 
 ```cpp
-  std::size_t points = 16'000'000;
+  std::vector<Vec3> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[Cloud]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_320

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 339"
-location: "L21"
+community: "Fixture Part Writers"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_339
+  - community/Fixture_Part_Writers
 ---
 
 # Plane
@@ -14,14 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:21)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:90)
 
 ```cpp
-    Plane,    // v = the plane's four numbers, with its distance moved by the offset
+// Reference geometry: a named point, axis, plane or coordinate system. The numbers are in world
+// millimetres, and each may be a parameter:
+//   point  x, y, z
+//   axis   a point on it, then its direction
+//   plane  a point on it, then its normal
+//   frame  the origin, then the x, y and z axes (as a Transform node takes them)
+enum class DatumKind : std::uint8_t { Point, Axis, Plane, Frame };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_4]] - `case_of` [EXTRACTED]
+- [[DatumKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_339
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

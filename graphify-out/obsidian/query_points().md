@@ -40,6 +40,6 @@ inline std::vector<Vec3> query_points(const Case& c, std::mt19937_64& rng, int c
 - [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[random_point()]] - `calls` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

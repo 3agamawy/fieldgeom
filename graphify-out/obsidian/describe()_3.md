@@ -58,7 +58,7 @@ PatchInfo describe(const Scene& scene, const eval::PatchId& patch) {
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[Scene_27]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

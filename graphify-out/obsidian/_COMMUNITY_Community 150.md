@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Formula_4]] - code
+- [[Formula_5]] - code
 - [[Version_1]] - code - src/api/simulator.cpp
-- [[formula_5]] - code - src/api/simulator.cpp
+- [[formula_6]] - code - src/api/simulator.cpp
 - [[make_version()]] - code - src/api/simulator.cpp
-- [[program_4]] - code - src/api/simulator.cpp
-- [[shared_ptr_12]] - code
-- [[size_t_14]] - code
+- [[program_3]] - code - src/api/simulator.cpp
+- [[shared_ptr_9]] - code
+- [[size_t_9]] - code
 - [[why_1]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -31,9 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 310]]
-- 1 edge to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 232]]
 

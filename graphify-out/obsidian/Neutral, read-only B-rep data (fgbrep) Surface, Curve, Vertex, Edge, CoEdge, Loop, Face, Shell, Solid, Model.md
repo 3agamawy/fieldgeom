@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 200"
+community: "Community 9"
 location: "L245"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_9
 ---
 
 # Neutral, read-only B-rep data (fg::brep): Surface, Curve, Vertex, Edge, CoEdge, Loop, Face, Shell, Solid, Model
@@ -58,4 +58,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:246](vscode://file/C:/Users/3agamawy/fiel
 - [[P1 goal read a STEP file into neutral B-rep data, check it, and say exactly what is in it]] - `references` [EXTRACTED]
 - [[The face-set leaf (section 4) an imported solid is one leaf with the exact distance to its trimmed faces]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_200
+#graphify/concept #graphify/EXTRACTED #community/Community_9

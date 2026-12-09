@@ -17,7 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Surface_1]] - `references` [EXTRACTED]
-- [[SurfaceOptions]] - `references` [EXTRACTED]
+- [[dot-corners()]] - `references` [EXTRACTED]
+- [[dot-inwards()]] - `references` [EXTRACTED]
+- [[dot-label()_1]] - `references` [EXTRACTED]
+- [[dot-own()]] - `references` [EXTRACTED]
+- [[dot-write()]] - `references` [EXTRACTED]
+- [[Cutter]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

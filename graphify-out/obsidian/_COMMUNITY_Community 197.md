@@ -23,7 +23,7 @@ Where its members come from:
 - [[memory_4]] - code - include/fieldgeom/api/engine.h
 - [[points_8]] - code - include/fieldgeom/api/engine.h
 - [[preparing_1]] - code - include/fieldgeom/api/engine.h
-- [[uint32_t_37]] - code
+- [[uint32_t_36]] - code
 - [[used_1]] - code - include/fieldgeom/api/engine.h
 - [[why_3]] - code - include/fieldgeom/api/engine.h
 
@@ -37,8 +37,8 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 148]]
 - 2 edges to [[_COMMUNITY_Community 310]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 342]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 - 1 edge to [[_COMMUNITY_Community 171]]
 

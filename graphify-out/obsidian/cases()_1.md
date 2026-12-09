@@ -34,10 +34,10 @@ const std::vector<std::unique_ptr<Case>>& cases() {
 
 ## Connections
 - [[Case_1]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[make_case()]] - `calls` [EXTRACTED]
-- [[unique_ptr_15]] - `references` [EXTRACTED]
-- [[vector_85]] - `references` [EXTRACTED]
+- [[unique_ptr_13]] - `references` [EXTRACTED]
+- [[vector_86]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

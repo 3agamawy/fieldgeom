@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 260"
-location: "L28"
+community: "Community 262"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_262
 ---
 
 # parts
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.h]] · [src/brep/patch_pieces.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:28)
+in [[cli.cpp]] · [apps/fg/cli.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:104)
 
 ```cpp
-  // Of the last face.
-  std::vector<PartOfFace> parts;
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Pieces]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_262

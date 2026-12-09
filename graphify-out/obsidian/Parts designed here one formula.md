@@ -2,7 +2,7 @@
 source_file: "docs/reports/FINGERPRINT.md"
 type: "document"
 community: "Community 229"
-location: "L54"
+location: "L68"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FINGERPRINT_4|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
+> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
 > **Parts designed here: one formula**
 >
 > A shape file is a field from the start, so nothing has to be worked out (U32). `fg fingerprint
@@ -44,7 +44,7 @@ tags:
 > another way, or saved as STEP, has another one. A cone that is grown or shrunk has no formula yet.
 >
 
-Open in VS Code: [docs/reports/FINGERPRINT.md:54](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FINGERPRINT.md:54)
+Open in VS Code: [docs/reports/FINGERPRINT.md:68](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FINGERPRINT.md:68)
 <!-- context:end -->
 
 ## Connections

@@ -24,7 +24,7 @@ Where its members come from:
 - [[drawn_out()]] - code - tests/shell_test.cpp
 - [[from_1]] - code - tests/shell_test.cpp
 - [[in_plane()_1]] - code - tests/shell_test.cpp
-- [[inside]] - code - tests/shell_test.cpp
+- [[inside_1]] - code - tests/shell_test.cpp
 - [[left_2]] - code - tests/shell_test.cpp
 - [[radius_3]] - code - tests/shell_test.cpp
 - [[regions]] - code - tests/shell_test.cpp

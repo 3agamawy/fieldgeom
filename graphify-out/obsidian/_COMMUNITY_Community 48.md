@@ -28,7 +28,7 @@ Where its members come from:
 - [[SeveralSolidsAreAnsweredAsOne]] - code
 - [[SeveralSolidsAreScoredAsOne]] - code
 - [[Standing]] - code - tests/bricks_test.cpp
-- [[TEST()_26]] - code - tests/bricks_test.cpp
+- [[TEST()_25]] - code - tests/bricks_test.cpp
 - [[TheGraphicsCardBuildsTheSameBricks]] - code
 - [[TheGraphicsCardGivesTheSameBits]] - code
 - [[TheSecondLookIsRight]] - code
@@ -43,15 +43,15 @@ Where its members come from:
 - [[groups()]] - code - tests/bricks_test.cpp
 - [[most_left]] - code - tests/bricks_test.cpp
 - [[motion_of()]] - code - tests/bricks_test.cpp
-- [[mt19937_64_11]] - code
-- [[name_34]] - code - tests/bricks_test.cpp
+- [[mt19937_64_9]] - code
+- [[name_35]] - code - tests/bricks_test.cpp
 - [[placed_7]] - code - tests/bricks_test.cpp
 - [[places]] - code - tests/bricks_test.cpp
-- [[points_16]] - code - tests/bricks_test.cpp
+- [[points_15]] - code - tests/bricks_test.cpp
 - [[points_of()_1]] - code - tests/bricks_test.cpp
-- [[poses_3]] - code - tests/bricks_test.cpp
+- [[poses_4]] - code - tests/bricks_test.cpp
 - [[runs_4]] - code - tests/bricks_test.cpp
-- [[shared_ptr_34]] - code
+- [[shared_ptr_33]] - code
 - [[size_t_44]] - code
 - [[slack_5]] - code - tests/bricks_test.cpp
 - [[solids_9]] - code - tests/bricks_test.cpp
@@ -59,8 +59,8 @@ Where its members come from:
 - [[stands_1]] - code - tests/bricks_test.cpp
 - [[tool()]] - code - tests/bricks_test.cpp
 - [[turn_7]] - code - tests/bricks_test.cpp
-- [[uint64_t_31]] - code
-- [[vector_93]] - code
+- [[uint64_t_32]] - code
+- [[vector_92]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,10 +81,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[TEST()_26]] - degree 26, connects to 7 communities
+- [[TEST()_25]] - degree 26, connects to 7 communities
 - [[Standing]] - degree 15, connects to 4 communities
 - [[bricks_of()]] - degree 8, connects to 4 communities
 - [[Motion]] - degree 9, connects to 3 communities

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md) · 22 lines
+File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md) · 23 lines
 
 Recent commits:
 
+- 2026-12-09 · `53427179d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
@@ -48,6 +49,7 @@ owner's own files were measured too; their rows stay on this computer.
 | 3 | What the page says about the GPU, in the browser test: nothing → "Solid — GPU: 100% of the points, processor: 0%" and the same line for a cut (bracket); started with `--no-gpu`: nothing → "Processor only: the engine was started without the graphics card", for the solid and the cut. Before, a job without the GPU gave no reason at all; exact answers now say "exact answers were asked for, which only the processor gives" | engine answers as after item 1 (only the reasons are new) | engine answers as after item 1 |
 | 4 | `bracket.stp`, 20,000 points, with the card limited to a quarter of what its bricks take (2,836,480 of 11,345,920 bytes): before, the whole part went to the processor; after, 64 groups, the card answered 20,000 of 20,000 points, 0 answers differ from those without a limit. Parts of the cube against the whole on the processor, 7 test parts: 139,999 of 140,000 points with the same bits, 1 left to the whole | 1.89 s, 100%, 0% | 3.10 s, 99.902%, 0.098% |
 | 5 | Widest bound away from a loose seam. Box with one edge curve moved 0.003 mm, 8,116 points on the tight faces: 0.006 → 1.3e-12 mm; beside the seam never below 0.006 mm (E1, E2). Box with a corner 0.01 mm off (`box_displaced_vertex.stp`), near the opposite corner: processor 0.0192 → 6.7e-13 mm, card 0.0200 → 4.3e-5 mm (its float32 bound alone); near the loose corner both ≥ 0.02 mm. Cut of 1,600 points without the card: exact part median 2.5e-12 → 1.3e-12 mm; freeform part (one seam of 3.5e-6 mm) below 1e-6 mm 0 → 84 points; loose-corner box 0 → 513. 100 public files (E3): 0 answers outside their bound of 18,600 (processor) and 15,603 (bricks), 2,770 bounds narrower, by up to 4.1e-7 mm | 2.07 s, 100%, 0% | 3.03 s, 99.902%, 0.098% |
+| 6 | Fingerprint of a part with freeform faces: `FG1-PART-` and INCOMPLETE (the rule before) → a full `FG1-` code. Test parts with a B-spline surface or a surface of revolution or extrusion (3 files): 60 moves, the same code; 10 control points moved by 0.001 mm, none missed; read back, 3,000 points inside both stated bounds. First 10 public freeform parts (BenchCAD): 200 moves, the same code; 256 control points moved 0.001 mm, none missed; 10,000 points inside both stated bounds (+0.000001 mm, the text's precision), largest difference of the middles 0.000342 mm. The freeform table part: `FG1-07cac30d-…`, `--check` 4.3e-7 mm. The four old marks still pass; the code of the cylinder with a slanted cut in `FINGERPRINT.md` (2026-12-07) is unchanged | not drawn again: the drawing is unchanged by this item | not drawn again: the drawing is unchanged by this item |
 <!-- context:end -->
 
 ## Connections

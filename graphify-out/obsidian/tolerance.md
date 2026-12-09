@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 115"
-location: "L54"
+community: "Community 121"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_121
 ---
 
 # tolerance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:54)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:46)
 
 ```cpp
-  double tolerance = 0.0;
+  double tolerance = 0.0;      // the one that was used, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Surface_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_121

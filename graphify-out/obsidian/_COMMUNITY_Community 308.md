@@ -18,13 +18,13 @@ Where its members come from:
 - [[dot-room()]] - code - bench/freeform_trial.cu
 - [[dot-~Memory()]] - code - bench/freeform_trial.cu
 - [[Memory_2]] - code - bench/freeform_trial.cu
-- [[Part_13]] - code
+- [[Part_15]] - code
 - [[all_2]] - code - bench/freeform_trial.cu
 - [[bad]] - code - bench/freeform_trial.cu
 - [[search()]] - code - bench/freeform_trial.cu
 - [[since()_3]] - code - bench/freeform_trial.cu
-- [[size_t_38]] - code
-- [[string_71]] - code
+- [[size_t_36]] - code
+- [[string_66]] - code
 - [[time_point_3]] - code
 - [[vector_78]] - code
 
@@ -36,8 +36,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 352]]
-- 1 edge to [[_COMMUNITY_Community 222]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 319]]
 - 1 edge to [[_COMMUNITY_Community 286]]
 
 ## Top bridge nodes

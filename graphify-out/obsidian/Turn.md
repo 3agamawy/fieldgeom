@@ -32,7 +32,7 @@ struct Turn {
 - [[angle_2]] - `defines` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[random_turn()]] - `references` [EXTRACTED]
-- [[st_1]] - `defines` [EXTRACTED]
+- [[st_2]] - `defines` [EXTRACTED]
 - [[u0_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_355

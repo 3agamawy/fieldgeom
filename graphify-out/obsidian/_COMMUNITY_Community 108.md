@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 108
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,14 +24,13 @@ Where its members come from:
 - [[pair_2]] - code
 - [[pieces_1]] - code - tests/bezier_test.cpp
 - [[pts]] - code - tests/bezier_test.cpp
-- [[size_2]] - code - tests/bezier_test.cpp
 - [[size_t_3]] - code
 - [[spans]] - code - tests/bezier_test.cpp
 - [[string_3]] - code
 - [[t]] - code - tests/bezier_test.cpp
 - [[to_ref]] - code - tests/bezier_test.cpp
 - [[ts]] - code - tests/bezier_test.cpp
-- [[vector_7]] - code
+- [[vector_6]] - code
 - [[what]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -51,4 +50,3 @@ SORT file.name ASC
 - [[brute_nearest()]] - degree 5, connects to 2 communities
 - [[Brute_1]] - degree 4, connects to 1 community
 - [[at]] - degree 2, connects to 1 community
-- [[size_2]] - degree 2, connects to 1 community

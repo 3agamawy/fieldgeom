@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[7. Tabs keep their view, and finished solids survive a reload]] - document - docs/plans/VIEWER_FIXES.md
 - [[AXES]] - code - apps/web/src/workspace.tsx
-- [[BOUND_3]] - code - apps/web/src/look.ts
+- [[BOUND_2]] - code - apps/web/src/look.ts
 - [[GpuUse_1]] - code - apps/web/src/gpu.ts
 - [[LAYER_NAMES]] - code - apps/web/src/workspace.tsx
 - [[Readout()_1]] - code - apps/web/src/workspace.tsx

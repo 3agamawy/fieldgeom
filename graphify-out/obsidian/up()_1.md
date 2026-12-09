@@ -23,7 +23,7 @@ inline double up(double x) { return std::nextafter(x, std::numeric_limits<double
 
 ## Connections
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 

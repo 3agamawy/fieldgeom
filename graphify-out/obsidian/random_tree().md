@@ -50,7 +50,7 @@ inline NodeId random_tree(Graph& g, std::mt19937_64& rng, int depth, const Scene
 - [[NodeId]] - `references` [EXTRACTED]
 - [[SceneOptions]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
-- [[mt19937_64_6]] - `references` [EXTRACTED]
+- [[mt19937_64_7]] - `references` [EXTRACTED]
 - [[random_part()]] - `calls` [EXTRACTED]
 - [[random_scene()]] - `calls` [EXTRACTED]
 - [[random_tree()]] - `calls` [EXTRACTED]

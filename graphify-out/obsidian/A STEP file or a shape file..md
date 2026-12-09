@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 258"
+community: "Community 248"
 location: "L271"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_248
 ---
 
 # A STEP file or a shape file.
@@ -25,4 +25,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[dot-load()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_258
+#graphify/rationale #graphify/EXTRACTED #community/Community_248

@@ -28,7 +28,7 @@ Where its members come from:
 - [[base]] - code - tests/face_set_test.cpp
 - [[halves_1]] - code - tests/face_set_test.cpp
 - [[height_1]] - code - tests/face_set_test.cpp
-- [[name_21]] - code - tests/face_set_test.cpp
+- [[name_22]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 317"
-location: "L54"
+community: "Community 294"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_294
 ---
 
 # count
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:54)
+in [[surface.cpp]] · [src/mesh/surface.cpp:161](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:161)
 
 ```cpp
-  std::uint32_t first, count;
+  std::uint32_t count = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SideNode]] - `defines` [EXTRACTED]
+- [[Sheet]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_294

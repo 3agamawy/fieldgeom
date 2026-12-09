@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # shape.h
@@ -161,4 +161,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[string_view_37]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

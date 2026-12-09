@@ -35,10 +35,10 @@ struct Component {
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[int32_t]] - `references` [EXTRACTED]
-- [[name_10]] - `defines` [EXTRACTED]
-- [[part_7]] - `defines` [EXTRACTED]
-- [[source_2]] - `defines` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[name_7]] - `defines` [EXTRACTED]
+- [[part_5]] - `defines` [EXTRACTED]
+- [[source]] - `defines` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

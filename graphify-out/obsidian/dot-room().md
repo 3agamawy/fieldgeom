@@ -30,6 +30,6 @@ in [[freeform_trial.cu]] · [bench/freeform_trial.cu:392](vscode://file/C:/Users
 ## Connections
 - [[dot-copy()_1]] - `calls` [EXTRACTED]
 - [[Memory_2]] - `method` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_308

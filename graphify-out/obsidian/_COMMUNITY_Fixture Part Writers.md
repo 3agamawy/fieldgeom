@@ -29,10 +29,10 @@ Where its members come from:
 - [[None_3]] - code - include/fieldgeom/graph/feature.h
 - [[Owns]] - code - include/fieldgeom/graph/feature.h
 - [[PatternOf]] - code - include/fieldgeom/graph/feature.h
-- [[Plane_5]] - code - include/fieldgeom/graph/feature.h
-- [[Point_10]] - code - include/fieldgeom/graph/feature.h
+- [[Plane_4]] - code - include/fieldgeom/graph/feature.h
+- [[Point_11]] - code - include/fieldgeom/graph/feature.h
 - [[RelationKind]] - code - include/fieldgeom/graph/feature.h
-- [[Ring_1]] - code - include/fieldgeom/graph/feature.h
+- [[Ring_2]] - code - include/fieldgeom/graph/feature.h
 - [[RoleRule]] - code - include/fieldgeom/graph/feature.h
 - [[Some]] - code - include/fieldgeom/graph/feature.h
 - [[catalogue()]] - code - src/graph/feature.cpp
@@ -43,7 +43,7 @@ Where its members come from:
 - [[expect_name()]] - code - src/graph/feature.cpp
 - [[expect_of()]] - code - src/graph/feature.cpp
 - [[found_name()]] - code - src/graph/feature.cpp
-- [[kind_28]] - code - include/fieldgeom/graph/feature.h
+- [[kind_27]] - code - include/fieldgeom/graph/feature.h
 - [[kind_rule()]] - code - src/graph/feature.cpp
 - [[meaning]] - code - include/fieldgeom/graph/feature.h
 - [[meaning_1]] - code - include/fieldgeom/graph/feature.h
@@ -52,14 +52,14 @@ Where its members come from:
 - [[required]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
 - [[roles]] - code - include/fieldgeom/graph/feature.h
-- [[span_30]] - code
-- [[span_31]] - code
-- [[string_90]] - code
-- [[string_view_26]] - code
+- [[span_28]] - code
+- [[span_29]] - code
+- [[string_89]] - code
 - [[string_view_27]] - code
-- [[uint64_t_32]] - code
+- [[string_view_28]] - code
+- [[uint64_t_33]] - code
 - [[validate()]] - code - src/graph/feature.cpp
-- [[vector_94]] - code
+- [[vector_93]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,12 +69,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 10 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 80]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 255]]
 - 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 219]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 123]]
 

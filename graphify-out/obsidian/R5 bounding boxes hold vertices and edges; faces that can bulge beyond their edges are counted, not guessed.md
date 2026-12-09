@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 200"
+community: "Community 9"
 location: "L131"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_200
+  - community/Community_9
 ---
 
 # R5: bounding boxes hold vertices and edges; faces that can bulge beyond their edges are counted, not guessed
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:131](vscode://file/C:/Users/3agamawy/fieldge
 - [[The bounding box holds vertices and edges, with warnings where faces may bulge beyond their edges]] - `semantically_similar_to` [INFERRED]
 - [[extent_of()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_200
+#graphify/rationale #graphify/INFERRED #community/Community_9

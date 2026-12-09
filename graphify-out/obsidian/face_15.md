@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 211"
-location: "L484"
+community: "Community 224"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_224
 ---
 
 # face
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:484](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:484)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:43)
 
 ```cpp
-  std::uint32_t face;
+  std::uint32_t face = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Near_1]] - `defines` [EXTRACTED]
+- [[PatchId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_224

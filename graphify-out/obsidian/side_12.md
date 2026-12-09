@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 222"
-location: "L411"
+community: "Community 247"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_247
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:411)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:56)
 
 ```cpp
-  int side = 0;
+  std::size_t side = 0;  // of the others, those that know the side
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_3]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_247

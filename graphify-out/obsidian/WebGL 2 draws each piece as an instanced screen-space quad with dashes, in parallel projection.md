@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 200"
+community: "Community 9"
 location: "L250"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_9
 ---
 
 # WebGL 2 draws each piece as an instanced screen-space quad with dashes, in parallel projection
@@ -44,4 +44,4 @@ const creases = surface && !layers.edges.count ? buildCreases() : null;
 ## Connections
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_200
+#graphify/concept #graphify/EXTRACTED #community/Community_9

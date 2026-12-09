@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Turn]] - code - tests/bezier_test.cpp
 - [[angle_2]] - code - tests/bezier_test.cpp
-- [[st_1]] - code - tests/bezier_test.cpp
+- [[st_2]] - code - tests/bezier_test.cpp
 - [[u0_3]] - code - tests/bezier_test.cpp
 
 ## Live Query (requires Dataview plugin)

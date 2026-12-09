@@ -40,7 +40,7 @@ class PatchTable {
 - [[tuple_1]] - `references` [EXTRACTED]
 - [[uint32_t_43]] - `references` [EXTRACTED]
 - [[uint64_t_17]] - `references` [EXTRACTED]
-- [[vector_55]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 - [[view.h]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 

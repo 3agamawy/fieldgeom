@@ -27,7 +27,7 @@ constexpr bool is(const Interval& a, double x) { return a.lo() == x && a.hi() ==
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

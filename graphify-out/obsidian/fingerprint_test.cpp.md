@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp) · 544 lines
+File [tests/fingerprint_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/fingerprint_test.cpp) · 590 lines
 
 Recent commits:
 
+- 2026-12-09 · `53427179d` · The fingerprint covers freeform faces (viewer fixes, item 6)
 - 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
 
 Opening comment:
@@ -30,7 +31,7 @@ Opening comment:
 // 4. a part with faces that have no equation is marked as incomplete.
 ```
 
-> [!abstract]- Full source (544 lines)
+> [!abstract]- Full source (590 lines)
 > ```cpp
 > // Tests for the fingerprint of a part (docs/DECISIONS.md, U30). The four marks agreed on
 > // 2026-12-07:
@@ -402,10 +403,11 @@ Opening comment:
 >             << " points: largest difference " << worst << " mm\n";
 > }
 >
-> // Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not there.
+> // Mark 4. A B-spline curve without its points, one with a negative weight, a face that is not
+> // there.
 > TEST(Fingerprint, APartThatIsNotAllThereSaysSo) {
->   for (const char* file : {"sphere_bands_no_points.stp", "sphere_bands_negative_weight.stp",
->                            "box_missing_face.stp"}) {
+>   for (const char* file :
+>        {"sphere_bands_no_points.stp", "sphere_bands_negative_weight.stp", "box_missing_face.stp"}) {
 >     const Model m = model_of(file);
 >     const Fingerprint print = fingerprint(m, 0);
 >     EXPECT_FALSE(print.complete) << file;
@@ -450,35 +452,46 @@ Opening comment:
 >   };
 >   for (const char* file : kFreeform) {
 >     const Model m = model_of(file);
->     const std::string code = fingerprint(m, 0).code;
->     const auto expect_other = [&](const Model& changed, const std::string& what) {
->       ++changes;
->       if (fingerprint(changed, 0).code != code) return;
->       if (++missed <= 10) ADD_FAILURE() << file << ": the same code after a change of " << what;
->     };
->     for (std::size_t i = 0; i < m.surfaces.size(); ++i) {
->       const brep::Surface& s = m.surfaces[i];
->       const std::string name = "surface " + std::to_string(i) + ", point ";
->       if (s.kind == brep::SurfaceKind::BSpline) {
->         for (std::size_t k = 0; k < m.spline_surfaces[s.spline].points.size(); ++k) {
->           Model c = m;
->           moved(c.spline_surfaces[s.spline].points, k);
->           expect_other(c, name + std::to_string(k));
->         }
->       } else if (s.kind == brep::SurfaceKind::Revolution ||
->                  s.kind == brep::SurfaceKind::Extrusion) {
->         const brep::Curve& k = m.curves[s.curve];
->         if (k.kind == brep::CurveKind::BSpline) {
->           for (std::size_t j = 0; j < m.splines[k.spline].points.size(); ++j) {
+>     for (std::uint32_t solid = 0; solid < m.solids.size(); ++solid) {
+>       const std::string code = fingerprint(m, solid).code;
+>       const auto expect_other = [&](const Model& changed, const std::string& what) {
+>         ++changes;
+>         if (fingerprint(changed, solid).code != code) return;
+>         if (++missed <= 10) ADD_FAILURE() << file << ": the same code after a change of " << what;
+>       };
+>       std::set<std::uint32_t> mine;
+>       for (const brep::Shell& shell : m.solids[solid].shells) {
+>         for (const std::uint32_t f : shell.faces) mine.insert(m.faces[f].surface);
+>       }
+>       for (const std::uint32_t i : mine) {
+>         const brep::Surface& s = m.surfaces[i];
+>         const std::string name = "surface " + std::to_string(i) + ", point ";
+>         if (s.kind == brep::SurfaceKind::BSpline) {
+>           for (std::size_t k = 0; k < m.spline_surfaces[s.spline].points.size(); ++k) {
 >             Model c = m;
->             moved(c.splines[k.spline].points, j);
->             expect_other(c, name + std::to_string(j) + " of its curve");
+>             moved(c.spline_surfaces[s.spline].points, k);
+>             expect_other(c, name + std::to_string(k));
 >           }
->         } else {
->           Model c = m;
->           c.curves[s.curve].frame.origin =
->               c.curves[s.curve].frame.origin + kChange * cross(s.frame.z, k.frame.x);
->           expect_other(c, "surface " + std::to_string(i) + ", the place of its curve");
+>         } else if (s.kind == brep::SurfaceKind::Revolution ||
+>                    s.kind == brep::SurfaceKind::Extrusion) {
+>           const brep::Curve& k = m.curves[s.curve];
+>           if (k.kind == brep::CurveKind::BSpline) {
+>             for (std::size_t j = 0; j < m.splines[k.spline].points.size(); ++j) {
+>               Model c = m;
+>               moved(c.splines[k.spline].points, j);
+>               expect_other(c, name + std::to_string(j) + " of its curve");
+>             }
+>           } else {
+>             // Away from the axis of a revolution, across the way of an extrusion.
+>             Vec3 way = s.kind == brep::SurfaceKind::Revolution ? k.frame.origin - s.frame.origin
+>                        : k.kind == brep::CurveKind::Line       ? cross(s.frame.z, k.frame.x)
+>                                                                : k.frame.x;
+>             way = way - dot(way, s.frame.z) * s.frame.z;
+>             if (!(norm(way) > 1e-9)) continue;
+>             Model c = m;
+>             c.curves[s.curve].frame.origin = k.frame.origin + (kChange / norm(way)) * way;
+>             expect_other(c, "surface " + std::to_string(i) + ", the place of its curve");
+>           }
 >         }
 >       }
 >     }
@@ -486,6 +499,40 @@ Opening comment:
 >   std::cout << "[ measured ] " << changes << " control points moved by 0.001 mm, " << missed
 >             << " missed\n";
 >   EXPECT_GT(changes, 0U);
+> }
+>
+> // Where round its axis the curve of a revolution lies, and where along its way the curve of an
+> // extrusion lies, says nothing about the shape.
+> TEST(Fingerprint, WhereASweptCurveIsWrittenDoesNotMatter) {
+>   const Model m = model_of("cylinder_swept.stp");
+>   std::size_t tried = 0;
+>   for (std::uint32_t solid = 0; solid < m.solids.size(); ++solid) {
+>     const std::string code = fingerprint(m, solid).code;
+>     Model c = m;
+>     for (const brep::Shell& shell : m.solids[solid].shells) {
+>       for (const std::uint32_t f : shell.faces) {
+>         const brep::Surface& s = m.surfaces[m.faces[f].surface];
+>         brep::Curve& k = c.curves[s.curve];
+>         if (s.kind == brep::SurfaceKind::Revolution) {
+>           // 37 degrees round z, which is the axis here.
+>           const double a = 37.0 * 3.14159265358979323846 / 180.0;
+>           const auto turn = [&](Vec3 v) {
+>             return Vec3{std::cos(a) * v.x - std::sin(a) * v.y,
+>                         std::sin(a) * v.x + std::cos(a) * v.y, v.z};
+>           };
+>           ASSERT_LT(norm(cross(s.frame.z, Vec3{0, 0, 1})), 1e-12);
+>           ASSERT_LT(norm(cross(s.frame.origin, Vec3{0, 0, 1})), 1e-12);
+>           k.frame = Frame3{turn(k.frame.origin), turn(k.frame.x), turn(k.frame.y), turn(k.frame.z)};
+>           ++tried;
+>         } else if (s.kind == brep::SurfaceKind::Extrusion) {
+>           k.frame.origin = k.frame.origin + 3.0 * s.frame.z;
+>           ++tried;
+>         }
+>       }
+>     }
+>     EXPECT_EQ(fingerprint(c, solid).code, code) << "solid " << solid;
+>   }
+>   EXPECT_EQ(tried, 2U);
 > }
 >
 > // Mark 3 for freeform faces. The text gives every place to 0.000001 mm, so the solid it describes
@@ -580,13 +627,13 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_6]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[TEST()_9]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any()_1]] - `contains` [EXTRACTED]
 - [[any_place()_2]] - `contains` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[check_3]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[code_of()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]

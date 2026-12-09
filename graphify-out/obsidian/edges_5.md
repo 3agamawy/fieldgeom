@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 25"
-location: "L32"
+community: "Community 262"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_262
 ---
 
 # edges
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:32)
+in [[cli.cpp]] · [apps/fg/cli.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:104)
 
 ```cpp
-  std::vector<Shape> shapes;               // per step
-  std::vector<prim::formula::Edge> edges;  // once make_edges() was asked for them
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_262

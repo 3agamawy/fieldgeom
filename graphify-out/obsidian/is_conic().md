@@ -25,7 +25,9 @@ constexpr bool is_conic(CurveKind k) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [INFERRED]
+- [[dot-curve()_2]] - `calls` [INFERRED]
+- [[dot-middle_of()]] - `calls` [INFERRED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[has_data()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 66"
-location: "L1063"
+community: "Community 61"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_61
 ---
 
 # pieces
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1063](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1063)
+in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:36)
 
 ```cpp
-  // The freeform faces (brick_patch.h).
-  std::vector<Piece> pieces;
+  std::uint32_t pieces = 0;             // groups of faces joined through shared edges
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[ShellCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_61

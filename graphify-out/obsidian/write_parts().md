@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 176"
+community: "Community 256"
 location: "L1448"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_256
 ---
 
 # write_parts()
@@ -123,7 +123,7 @@ def write_parts(out):
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_12]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[no_part()]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `indirect_call` [INFERRED]
@@ -149,4 +149,4 @@ def write_parts(out):
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_256

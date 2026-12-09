@@ -35,7 +35,7 @@ in [[service.cpp]] · [apps/service/service.cpp:46](vscode://file/C:/Users/3agam
 - [[Refused_2]] - `method` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[number()_1]] - `calls` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

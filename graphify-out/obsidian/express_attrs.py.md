@@ -282,7 +282,7 @@ The schema files are not part of this repository (see docs/refs/express/ and doc
 - [[cmd_show()]] - `contains` [EXTRACTED]
 - [[describe()]] - `contains` [EXTRACTED]
 - [[full_order()]] - `contains` [EXTRACTED]
-- [[main()_3]] - `contains` [EXTRACTED]
+- [[main()_5]] - `contains` [EXTRACTED]
 - [[parse_schema()]] - `contains` [EXTRACTED]
 - [[re]] - `imports` [EXTRACTED]
 - [[strip_comments()]] - `contains` [EXTRACTED]

@@ -32,11 +32,11 @@ Where its members come from:
 - [[gpu]] - code - apps/service/service.h
 - [[most_bytes]] - code - apps/service/service.h
 - [[port_1]] - code - apps/service/service.h
-- [[size_t_26]] - code
-- [[string_50]] - code
+- [[size_t_23]] - code
+- [[string_44]] - code
 - [[thread_3]] - code - apps/service/service.cpp
 - [[threads_4]] - code - apps/service/service.h
-- [[unique_ptr_10]] - code
+- [[unique_ptr_8]] - code
 - [[web_1]] - code - apps/service/service.h
 
 ## Live Query (requires Dataview plugin)
@@ -47,10 +47,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 225]]
 - 8 edges to [[_COMMUNITY_Community 122]]
-- 7 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
 - [[Service]] - degree 13, connects to 3 communities

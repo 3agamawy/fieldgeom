@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[frame_of()_3]] - `references` [EXTRACTED]
+- [[frame_of()_2]] - `references` [EXTRACTED]
 - [[kernel_sizes()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

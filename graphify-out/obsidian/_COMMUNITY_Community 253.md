@@ -22,11 +22,11 @@ Where its members come from:
 - [[facts]] - code - include/fieldgeom/prim/formula.h
 - [[greatest()]] - code - include/fieldgeom/prim/formula.h
 - [[grown()_2]] - code - include/fieldgeom/prim/formula.h
-- [[has_1]] - code - include/fieldgeom/prim/formula.h
+- [[has]] - code - include/fieldgeom/prim/formula.h
 - [[hi_10]] - code - include/fieldgeom/prim/formula.h
 - [[hi_11]] - code - include/fieldgeom/prim/formula.h
-- [[least()_2]] - code - include/fieldgeom/prim/formula.h
-- [[line_5]] - code - include/fieldgeom/prim/formula.h
+- [[least()_1]] - code - include/fieldgeom/prim/formula.h
+- [[line_4]] - code - include/fieldgeom/prim/formula.h
 - [[lo_10]] - code - include/fieldgeom/prim/formula.h
 - [[lo_11]] - code - include/fieldgeom/prim/formula.h
 - [[lo_12]] - code - include/fieldgeom/prim/formula.h

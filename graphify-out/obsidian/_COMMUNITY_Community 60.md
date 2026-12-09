@@ -39,16 +39,16 @@ Where its members come from:
 - [[loss_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[nodes_6]] - code - include/fieldgeom/brep/brick_patch.h
 - [[patch_foot()]] - code - include/fieldgeom/brep/brick_patch.h
-- [[pieces_7]] - code - include/fieldgeom/brep/brick_patch.h
-- [[root_7]] - code - include/fieldgeom/brep/brick_patch.h
+- [[pieces_8]] - code - include/fieldgeom/brep/brick_patch.h
+- [[root_8]] - code - include/fieldgeom/brep/brick_patch.h
 - [[rough]] - code - include/fieldgeom/brep/brick_patch.h
 - [[sense_3]] - code - include/fieldgeom/brep/brick_patch.h
 - [[sides_4]] - code - include/fieldgeom/brep/brick_patch.h
 - [[smaller()]] - code - include/fieldgeom/brep/brick_math.h
 - [[spot_at()]] - code - include/fieldgeom/brep/brick_patch.h
-- [[stretch_5]] - code - include/fieldgeom/brep/brick_patch.h
+- [[stretch_4]] - code - include/fieldgeom/brep/brick_patch.h
 - [[tree_3]] - code - include/fieldgeom/brep/brick_patch.h
-- [[uint32_t_70]] - code
+- [[uint32_t_74]] - code
 - [[uv_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[vary_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[x_21]] - code - include/fieldgeom/brep/brick_patch.h
@@ -66,7 +66,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 324]]
+- 10 edges to [[_COMMUNITY_Community 324]]
 - 6 edges to [[_COMMUNITY_Community 86]]
 - 4 edges to [[_COMMUNITY_Community 66]]
 - 4 edges to [[_COMMUNITY_Community 95]]
@@ -76,7 +76,6 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 170]]
 - 1 edge to [[_COMMUNITY_Community 341]]
-- 1 edge to [[_COMMUNITY_Community 265]]
 - 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 131]]
@@ -84,7 +83,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Patches]] - degree 23, connects to 7 communities
-- [[brick_patch.h]] - degree 19, connects to 7 communities
+- [[brick_patch.h]] - degree 19, connects to 6 communities
 - [[PieceNode]] - degree 10, connects to 4 communities
 - [[TrimSide]] - degree 11, connects to 3 communities
 - [[larger()]] - degree 9, connects to 3 communities

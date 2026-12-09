@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 80"
+community: "Community 50"
 location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_50
 ---
 
 # ImportResult
@@ -52,14 +52,14 @@ struct ImportResult {
 - [[all_diagnostics()]] - `references` [EXTRACTED]
 - [[assembly_1]] - `defines` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
-- [[cancelled_3]] - `defines` [EXTRACTED]
+- [[cancelled_2]] - `defines` [EXTRACTED]
 - [[census]] - `defines` [EXTRACTED]
 - [[count_at()]] - `references` [EXTRACTED]
 - [[diagnostics_6]] - `defines` [EXTRACTED]
 - [[expect_accounting()]] - `references` [EXTRACTED]
 - [[expect_assembly()]] - `references` [EXTRACTED]
 - [[expect_diagnostics()]] - `references` [EXTRACTED]
-- [[file_6]] - `defines` [EXTRACTED]
+- [[file_5]] - `defines` [EXTRACTED]
 - [[find_curve()]] - `references` [EXTRACTED]
 - [[import()]] - `references` [EXTRACTED]
 - [[import_step()]] - `references` [EXTRACTED]
@@ -67,7 +67,7 @@ struct ImportResult {
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[measure()_1]] - `references` [EXTRACTED]
 - [[parts_7]] - `defines` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
+- [[read()_1]] - `references` [EXTRACTED]
 - [[read_model()]] - `references` [EXTRACTED]
 - [[reference()]] - `references` [EXTRACTED]
 - [[report_json()]] - `references` [EXTRACTED]
@@ -76,7 +76,7 @@ struct ImportResult {
 - [[spline_surface()]] - `references` [EXTRACTED]
 - [[totals_of()]] - `references` [EXTRACTED]
 - [[tower()]] - `references` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 - [[view_model_json()]] - `references` [EXTRACTED]
 - [[view_page()]] - `references` [EXTRACTED]
 - [[walk()_2]] - `references` [EXTRACTED]
@@ -84,4 +84,4 @@ struct ImportResult {
 - [[write_parts()_1]] - `references` [EXTRACTED]
 - [[write_summary()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_50

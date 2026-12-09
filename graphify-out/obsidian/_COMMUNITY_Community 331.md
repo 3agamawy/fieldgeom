@@ -21,8 +21,8 @@ Where its members come from:
 - [[int8_t]] - code
 - [[lo_19]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
-- [[major_1]] - code - include/fieldgeom/api/engine.h
-- [[minor_1]] - code - include/fieldgeom/api/engine.h
+- [[major]] - code - include/fieldgeom/api/engine.h
+- [[minor]] - code - include/fieldgeom/api/engine.h
 - [[open_5]] - code - bench/freeform_trial.h
 - [[patch_9]] - code - include/fieldgeom/api/engine.h
 - [[side_16]] - code - bench/freeform_trial.h

@@ -1,12 +1,11 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: ""
 type: "code"
-community: "Community 315"
-location: "L19"
+community: "Community 25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_25
 ---
 
 # Formula
@@ -14,16 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:19)
-
-```cpp
-using Formula = std::function<double(const Vec3&)>;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `references` [EXTRACTED]
-- [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()]] - `references` [EXTRACTED]
+- [[dot-Maker()]] - `references` [EXTRACTED]
+- [[Maker]] - `references` [EXTRACTED]
+- [[make_formula()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_25

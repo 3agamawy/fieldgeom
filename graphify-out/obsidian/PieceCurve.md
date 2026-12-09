@@ -49,7 +49,7 @@ struct PieceCurve {
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[end_of()_1]] - `references` [EXTRACTED]
 - [[nearest_on()_2]] - `references` [EXTRACTED]
-- [[pieces_5]] - `defines` [EXTRACTED]
+- [[pieces_6]] - `defines` [EXTRACTED]
 - [[pieces_of()]] - `references` [EXTRACTED]
 - [[point_at()_4]] - `references` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]

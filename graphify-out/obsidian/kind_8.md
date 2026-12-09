@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 139"
-location: "L43"
+community: "Community 159"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_159
 ---
 
 # kind
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:43)
+in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:30)
 
 ```cpp
-  const char* kind;
+  float rest[3];  // what float32 leaves of `at`
+  std::uint32_t kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XGeo]] - `defines` [EXTRACTED]
+- [[Edge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_159

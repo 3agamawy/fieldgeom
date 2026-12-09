@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 66
 ---
 
 # Community 26
 
-**Members:** 35 nodes
+**Members:** 66 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-across()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-around()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-cut()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-derived()]] - code - src/brep/patch_pieces.cpp
+- [[dot-down()]] - code - src/brep/patch_pieces.cpp
+- [[dot-find_poles()]] - code - src/brep/patch_pieces.cpp
+- [[dot-fit()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-flat()]] - code - src/brep/patch_pieces.cpp
+- [[dot-grow()_4]] - code - src/brep/patch_pieces.cpp
+- [[dot-product()_2]] - code - src/brep/patch_pieces.cpp
+- [[dot-run()_12]] - code - src/brep/patch_pieces.cpp
+- [[dot-spread()_1]] - code - src/brep/patch_pieces.cpp
+- [[dot-trim()]] - code - src/brep/patch_pieces.cpp
+- [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
+- [[dot-up()]] - code - src/brep/patch_pieces.cpp
+- [[Cubic_1]] - code - src/brep/patch_pieces.cpp
+- [[Leaf_11]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
+- [[Range_3]] - code - src/brep/patch_pieces.cpp
+- [[Stretch2]] - code - src/brep/patch_pieces.cpp
 - [[at_side_]] - code - src/brep/patch_pieces.cpp
 - [[at_u_]] - code - src/brep/patch_pieces.cpp
 - [[at_v_]] - code - src/brep/patch_pieces.cpp
 - [[boxes__1]] - code - src/brep/patch_pieces.cpp
 - [[budget__2]] - code - src/brep/patch_pieces.cpp
+- [[c_4]] - code - src/brep/patch_pieces.cpp
 - [[control_]] - code - src/brep/patch_pieces.cpp
 - [[errors_]] - code - src/brep/patch_pieces.cpp
 - [[first__1]] - code - src/brep/patch_pieces.cpp
@@ -37,6 +57,8 @@ Where its members come from:
 - [[kUneven_1]] - code - src/brep/patch_pieces.cpp
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
+- [[middle_1]] - code - src/brep/patch_pieces.cpp
+- [[off_5]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
 - [[power_]] - code - src/brep/patch_pieces.cpp
@@ -44,11 +66,20 @@ Where its members come from:
 - [[raise_v_]] - code - src/brep/patch_pieces.cpp
 - [[root_]] - code - src/brep/patch_pieces.cpp
 - [[sense__1]] - code - src/brep/patch_pieces.cpp
-- [[size__2]] - code - src/brep/patch_pieces.cpp
+- [[size__3]] - code - src/brep/patch_pieces.cpp
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
+- [[size_t_27]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
+- [[span_20]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
+- [[u0_2]] - code - src/brep/patch_pieces.cpp
+- [[u1_2]] - code - src/brep/patch_pieces.cpp
+- [[uint32_t_51]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
+- [[v0_6]] - code - src/brep/patch_pieces.cpp
+- [[v1_6]] - code - src/brep/patch_pieces.cpp
+- [[vector_62]] - code
+- [[with]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,15 +89,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 259]]
-- 8 edges to [[_COMMUNITY_Community 296]]
 - 4 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 340]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 342]]
 
 ## Top bridge nodes
-- [[PatchExport]] - degree 64, connects to 9 communities
+- [[PatchExport]] - degree 64, connects to 5 communities
+- [[dot-cut()_1]] - degree 16, connects to 2 communities
+- [[dot-fit()_1]] - degree 6, connects to 2 communities
+- [[Cubic_1]] - degree 8, connects to 1 community
+- [[dot-around()_2]] - degree 5, connects to 1 community

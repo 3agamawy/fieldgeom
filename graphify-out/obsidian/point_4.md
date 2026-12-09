@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/query/query.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 180"
-location: "L47"
+community: "Community 141"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_180
+  - community/Community_141
 ---
 
 # point
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[query.h]] · [include/fieldgeom/query/query.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:47)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:72)
 
 ```cpp
-  bool started_inside = false;  // the ray starts in the material: the hit is its start
-  double t = 0.0;               // how far along the ray, mm
-  Vec3 point;
+  Interval distance;       // contains the distance from p to the stretch
+  IVec3 point;             // contains a point of the stretch no farther from p than distance.hi()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RayHit]] - `defines` [EXTRACTED]
+- [[Nearest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_180
+#graphify/code #graphify/EXTRACTED #community/Community_141

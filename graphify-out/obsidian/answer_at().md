@@ -27,7 +27,7 @@ inline Answer answer_at(const Placed* solids, std::uint32_t count, double px, do
 <!-- context:end -->
 
 ## Connections
-- [[Answer_6]] - `references` [EXTRACTED]
+- [[Answer_7]] - `references` [EXTRACTED]
 - [[Placed_2]] - `references` [EXTRACTED]
 - [[brick_scene.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [EXTRACTED]

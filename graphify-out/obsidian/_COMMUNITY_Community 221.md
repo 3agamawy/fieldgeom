@@ -21,14 +21,14 @@ Where its members come from:
 - [[DesignEvaluator]] - code - src/api/engine.cpp
 - [[EvalJobsamples()]] - code - src/api/engine.cpp
 - [[Range_6]] - code
-- [[Sample_15]] - code
+- [[Sample_16]] - code
 - [[boxes_]] - code - src/api/engine.cpp
 - [[design_]] - code - src/api/engine.cpp
-- [[faces__2]] - code - src/api/engine.cpp
+- [[faces__3]] - code - src/api/engine.cpp
 - [[formula__1]] - code - src/api/engine.cpp
-- [[mutex_4]] - code
+- [[mutex_3]] - code
 - [[mutex__4]] - code - src/api/engine.cpp
-- [[span_16]] - code
+- [[span_17]] - code
 - [[threads__4]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -39,18 +39,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 232]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 - 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
 - [[DesignEvaluator]] - degree 15, connects to 3 communities
 - [[dot-eval()_6]] - degree 6, connects to 2 communities
 - [[EvalJobsamples()]] - degree 4, connects to 2 communities
 - [[dot-range()_4]] - degree 5, connects to 1 community
-- [[Sample_15]] - degree 3, connects to 1 community
+- [[Sample_16]] - degree 3, connects to 1 community

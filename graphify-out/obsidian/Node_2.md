@@ -28,8 +28,8 @@ struct Node {
 - [[Part_1]] - `references` [EXTRACTED]
 - [[child_3]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[hi_9]] - `defines` [EXTRACTED]
-- [[lo_9]] - `defines` [EXTRACTED]
+- [[hi_8]] - `defines` [EXTRACTED]
+- [[lo_8]] - `defines` [EXTRACTED]
 - [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

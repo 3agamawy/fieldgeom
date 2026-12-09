@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerknots_of()]] - `references` [EXTRACTED]
-- [[Readersurface_box()]] - `references` [EXTRACTED]
-- [[Readerswept()]] - `references` [EXTRACTED]
+- [[Readernot_a_representation()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

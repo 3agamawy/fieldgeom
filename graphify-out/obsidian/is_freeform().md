@@ -5,7 +5,7 @@ community: "Community 94"
 location: "L49"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_94
 ---
 
@@ -37,10 +37,13 @@ bool is_freeform(const Model& m, const Surface& s) noexcept {
 
 ## Connections
 - [[dot-surface()_3]] - `calls` [INFERRED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
 - [[Model_30]] - `references` [EXTRACTED]
-- [[Surface_25]] - `references` [EXTRACTED]
+- [[Surface_26]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[is_exact()_1]] - `calls` [EXTRACTED]
+- [[pointers_of()]] - `calls` [INFERRED]
+- [[surface_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/INFERRED #community/Community_94

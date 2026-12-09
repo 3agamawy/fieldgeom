@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
-location: "L246"
+community: "Community 316"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_316
 ---
 
 # seen_from()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:246)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:355)
 
 ```cpp
 // The numbers of all faces as a frame sees them. The order of the faces does not matter.
@@ -35,10 +35,10 @@ std::uint64_t seen_from(const Model& m, Counter& counter, const Frame3& frame) {
 ## Connections
 - [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[mixed()]] - `calls` [INFERRED]
-- [[uint64_t_28]] - `references` [EXTRACTED]
+- [[uint64_t_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_316

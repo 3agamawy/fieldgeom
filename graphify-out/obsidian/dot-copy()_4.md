@@ -36,7 +36,7 @@ tags:
 - [[dot-read()_4]] - `calls` [EXTRACTED]
 - [[dot-score()_1]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[size_t_10]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
+- [[vector_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

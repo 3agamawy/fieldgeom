@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/scene.cpp"
 type: "code"
-community: "Community 310"
+community: "Community 46"
 location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_46
 ---
 
 # DesignFaces::DesignFaces()
@@ -27,6 +27,6 @@ DesignFaces::DesignFaces(std::shared_ptr<const compile::Program> design, unsigne
 - [[Memory_6]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
+- [[shared_ptr_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_46

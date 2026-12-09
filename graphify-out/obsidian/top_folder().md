@@ -2,7 +2,7 @@
 source_file: "tests/real_files_test.cpp"
 type: "code"
 community: "Community 156"
-location: "L44"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[real_files_test.cpp]] · [tests/real_files_test.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:44)
+in [[real_files_test.cpp]] · [tests/real_files_test.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/tests/real_files_test.cpp:46)
 
 ```cpp
 std::string top_folder(const fs::path& path) {
@@ -29,6 +29,6 @@ std::string top_folder(const fs::path& path) {
 - [[path_5]] - `references` [EXTRACTED]
 - [[real_files_test.cpp]] - `contains` [EXTRACTED]
 - [[sample_files()]] - `calls` [EXTRACTED]
-- [[string_22]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_156

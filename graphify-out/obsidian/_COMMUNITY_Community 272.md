@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 272
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BSplineCurve]] - code - include/fieldgeom/brep/model.h
-- [[by_definition()_1]] - code - tests/spline_test.cpp
-- [[degree_2]] - code - include/fieldgeom/brep/model.h
-- [[high()_1]] - code - tests/spline_test.cpp
-- [[knots_1]] - code - include/fieldgeom/brep/model.h
-- [[low()_1]] - code - tests/spline_test.cpp
-- [[points_12]] - code - include/fieldgeom/brep/model.h
-- [[uniform()]] - code - tests/spline_test.cpp
-- [[weights_2]] - code - include/fieldgeom/brep/model.h
+- [[dot-Builder()_1]] - code - src/mesh/surface.cpp
+- [[dot-Cutter()]] - code - src/mesh/faces.cpp
+- [[dot-Field()]] - code - src/mesh/surface.cpp
+- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
+- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
+- [[Surface_15]] - code
+- [[Surface_16]] - code
+- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
+- [[cut_at_faces()]] - code - src/mesh/faces.cpp
+- [[extract()]] - code - src/mesh/surface.cpp
+- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
+- [[size_t_31]] - code
+- [[tolerance_3]] - code - include/fieldgeom/mesh/surface.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,22 +37,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 173]]
-- 7 edges to [[_COMMUNITY_Community 144]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 291]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 5 edges to [[_COMMUNITY_Community 143]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 179]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 145]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 34, connects to 10 communities
-- [[by_definition()_1]] - degree 7, connects to 4 communities
-- [[high()_1]] - degree 4, connects to 2 communities
-- [[low()_1]] - degree 4, connects to 2 communities
-- [[uniform()]] - degree 3, connects to 2 communities
+- [[Evaluator]] - degree 19, connects to 11 communities
+- [[SurfaceOptions]] - degree 9, connects to 5 communities
+- [[extract()]] - degree 9, connects to 4 communities
+- [[dot-Builder()_1]] - degree 6, connects to 3 communities
+- [[cut_at_faces()]] - degree 6, connects to 2 communities

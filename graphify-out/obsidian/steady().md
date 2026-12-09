@@ -55,7 +55,7 @@ double steady(fg::gpu::BrickEngine& engine, const Case& c, std::span<const brick
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
 - [[since()_5]] - `calls` [EXTRACTED]
 - [[size_t_49]] - `references` [EXTRACTED]
-- [[span_32]] - `references` [EXTRACTED]
-- [[string_97]] - `references` [EXTRACTED]
+- [[span_30]] - `references` [EXTRACTED]
+- [[string_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

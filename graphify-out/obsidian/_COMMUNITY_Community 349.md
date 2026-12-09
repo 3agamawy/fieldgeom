@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 349
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Answer_7]] - code
-- [[Placed_5]] - code
-- [[evaluate()_3]] - code - src/brep/bricks_build.cpp
-- [[span_28]] - code
+- [[Grow]] - code - src/graph/fingerprint.cpp
+- [[Leaf_15]] - code - src/graph/fingerprint.cpp
+- [[Max]] - code - src/graph/fingerprint.cpp
+- [[Min]] - code - src/graph/fingerprint.cpp
+- [[Negate]] - code - src/graph/fingerprint.cpp
+- [[Op]] - code - src/graph/fingerprint.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[evaluate()_3]] - degree 8, connects to 3 communities
+- [[Op]] - degree 7, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 57
+members: 59
 ---
 
 # Community 10
 
-**Members:** 57 nodes
+**Members:** 59 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[dot-attr()]] - code - src/step/schema.h
 - [[dot-attr_name()]] - code - src/step/schema.h
 - [[dot-classify()_1]] - code - src/step/schema.h
+- [[dot-ent()]] - code - src/step/reader_impl.h
 - [[dot-find()_4]] - code - src/step/schema.h
 - [[dot-get()_5]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
@@ -33,6 +34,7 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
 - [[Readerunusable()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
@@ -80,18 +82,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 149]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 284]]
-- 4 edges to [[_COMMUNITY_Community 8]]
+- 12 edges to [[_COMMUNITY_Community 250]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 149]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 353]]
 
 ## Top bridge nodes
+- [[Attr]] - degree 14, connects to 5 communities
 - [[schema.cpp]] - degree 16, connects to 4 communities
-- [[Attr]] - degree 14, connects to 4 communities
+- [[Readeris()]] - degree 7, connects to 4 communities
 - [[Schema]] - degree 19, connects to 3 communities
-- [[Ent]] - degree 14, connects to 3 communities
 - [[Readerunusable()]] - degree 9, connects to 3 communities

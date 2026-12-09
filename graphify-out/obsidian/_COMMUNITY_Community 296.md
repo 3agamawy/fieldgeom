@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 296
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-across()_2]] - code - src/brep/patch_pieces.cpp
-- [[dot-cut()_1]] - code - src/brep/patch_pieces.cpp
-- [[dot-derived()]] - code - src/brep/patch_pieces.cpp
-- [[dot-fit()_1]] - code - src/brep/patch_pieces.cpp
-- [[dot-spread()_1]] - code - src/brep/patch_pieces.cpp
-- [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
-- [[Cubic_1]] - code - src/brep/patch_pieces.cpp
-- [[c_6]] - code - src/brep/patch_pieces.cpp
-- [[vector_76]] - code
+- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
+- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
+- [[face_23]] - code - include/fieldgeom/api/scene.h
+- [[has_face]] - code - include/fieldgeom/api/scene.h
+- [[known_4]] - code - include/fieldgeom/api/scene.h
+- [[occurrence()]] - code - src/api/scene.cpp
+- [[part_14]] - code - include/fieldgeom/api/scene.h
+- [[path_8]] - code - include/fieldgeom/api/scene.h
+- [[path_text()]] - code - src/api/scene.cpp
+- [[root_6]] - code - include/fieldgeom/api/scene.h
+- [[solid_9]] - code - include/fieldgeom/api/scene.h
+- [[vector_75]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,17 +35,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 340]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 196]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 293]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 232]]
 
 ## Top bridge nodes
-- [[dot-cut()_1]] - degree 16, connects to 6 communities
-- [[Cubic_1]] - degree 8, connects to 3 communities
-- [[dot-fit()_1]] - degree 6, connects to 3 communities
-- [[dot-uneven_at()]] - degree 3, connects to 2 communities
-- [[dot-across()_2]] - degree 3, connects to 1 community
+- [[PatchInfo]] - degree 14, connects to 4 communities
+- [[path_text()]] - degree 5, connects to 3 communities
+- [[occurrence()]] - degree 2, connects to 1 community
+- [[vector_75]] - degree 2, connects to 1 community

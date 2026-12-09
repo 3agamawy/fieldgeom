@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_12|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
 > **What it does not do**
 >
 > This list is from 2026-12-07. The section above replaces its first and last points.

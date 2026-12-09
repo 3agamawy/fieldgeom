@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 32
 ---
 
 # Community 89
 
-**Members:** 34 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,7 +28,6 @@ Where its members come from:
 - [[dot-wait_for_work()]] - code - src/brep/bricks_build.cpp
 - [[dot-~OnThreads()]] - code - src/brep/bricks_build.cpp
 - [[Array_1]] - code - src/brep/bricks_build.cpp
-- [[Bricksbytes()]] - code - src/brep/bricks_build.cpp
 - [[OnThreads]] - code - src/brep/bricks_build.cpp
 - [[busy_]] - code - src/brep/bricks_build.cpp
 - [[condition_variable]] - code
@@ -39,14 +38,13 @@ Where its members come from:
 - [[mutex__6]] - code - src/brep/bricks_build.cpp
 - [[pool_]] - code - src/brep/bricks_build.cpp
 - [[round_]] - code - src/brep/bricks_build.cpp
-- [[size_t_53]] - code
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
 - [[string_107]] - code
 - [[thread_2]] - code
-- [[uint64_t_45]] - code
+- [[uint64_t_44]] - code
 - [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_116]] - code
+- [[vector_117]] - code
 - [[why__2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -58,13 +56,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 217]]
-- 6 edges to [[_COMMUNITY_Community 157]]
-- 4 edges to [[_COMMUNITY_Community 189]]
+- 5 edges to [[_COMMUNITY_Community 157]]
+- 3 edges to [[_COMMUNITY_Community 189]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 
 ## Top bridge nodes
-- [[vector_116]] - degree 13, connects to 3 communities
-- [[size_t_53]] - degree 9, connects to 2 communities
-- [[Bricksbytes()]] - degree 3, connects to 2 communities
-- [[OnThreads]] - degree 29, connects to 1 community
+- [[vector_117]] - degree 13, connects to 3 communities
+- [[OnThreads]] - degree 29, connects to 2 communities
+- [[dot-resize()]] - degree 4, connects to 2 communities
 - [[Array_1]] - degree 9, connects to 1 community
+- [[dot-grow()_2]] - degree 3, connects to 1 community

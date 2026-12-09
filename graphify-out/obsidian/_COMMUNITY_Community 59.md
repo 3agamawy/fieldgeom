@@ -1,11 +1,11 @@
 ---
 type: community
-members: 50
+members: 45
 ---
 
 # Community 59
 
-**Members:** 50 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,7 +16,6 @@ Where its members come from:
 ## Members
 - [[dot-RecordingJob()]] - code - tests/part21_test.cpp
 - [[dot-cancelled()_2]] - code - tests/part21_test.cpp
-- [[dot-items()]] - code - include/fieldgeom/core/diagnostic.h
 - [[dot-report()_3]] - code - tests/part21_test.cpp
 - [[ByteOrderMark]] - code
 - [[CommentsAnywhereBetweenTokens]] - code
@@ -42,26 +41,22 @@ Where its members come from:
 - [[SeveralDataSectionsAndTheParameterForm]] - code
 - [[SignatureSections]] - code
 - [[Strings]] - code
-- [[TEST()_28]] - code - tests/part21_test.cpp
+- [[TEST()_27]] - code - tests/part21_test.cpp
 - [[TextFormIsAFixedPoint]] - code
 - [[TheEffectNamesTheLinesThatWereSkipped]] - code
 - [[TruncatedFiles]] - code
 - [[UserDefinedKeyword]] - code
-- [[all_messages()]] - code - tests/part21_test.cpp
 - [[cancel_after_]] - code - tests/part21_test.cpp
-- [[codes()_2]] - code - tests/part21_test.cpp
 - [[diags_1]] - code - tests/part21_test.cpp
 - [[dump()_1]] - code - tests/part21_test.cpp
-- [[file_5]] - code - tests/part21_test.cpp
-- [[first()]] - code - tests/part21_test.cpp
+- [[file_6]] - code - tests/part21_test.cpp
 - [[fractions]] - code - tests/part21_test.cpp
 - [[many_instances()]] - code - tests/part21_test.cpp
 - [[parse()_1]] - code - tests/part21_test.cpp
 - [[polls_]] - code - tests/part21_test.cpp
 - [[stages]] - code - tests/part21_test.cpp
-- [[string_95]] - code
-- [[string_view_31]] - code
-- [[vector_101]] - code
+- [[string_96]] - code
+- [[string_view_32]] - code
 - [[vector_102]] - code
 - [[wrap()]] - code - tests/part21_test.cpp
 
@@ -73,31 +68,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 32]]
+- 9 edges to [[_COMMUNITY_Community 32]]
+- 7 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 186]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 161]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[dot-items()]] - degree 24, connects to 16 communities
+- [[TEST()_27]] - degree 36, connects to 3 communities
 - [[Parsed]] - degree 6, connects to 3 communities
-- [[first()]] - degree 6, connects to 3 communities
-- [[TEST()_28]] - degree 36, connects to 2 communities
 - [[RecordingJob]] - degree 11, connects to 2 communities
+- [[dump()_1]] - degree 4, connects to 2 communities
+- [[vector_102]] - degree 3, connects to 2 communities

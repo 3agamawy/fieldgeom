@@ -26,9 +26,9 @@ double length_of(const std::vector<Vec3>& line) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_31]] - `calls` [EXTRACTED]
+- [[TEST()_30]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_127

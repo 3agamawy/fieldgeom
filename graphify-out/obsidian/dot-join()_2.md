@@ -79,8 +79,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:691](vscode://file/C:/Users/3agamawy
 - [[Half]] - `references` [EXTRACTED]
 - [[Loop_1]] - `references` [EXTRACTED]
 - [[normal()]] - `calls` [INFERRED]
-- [[place()_3]] - `calls` [INFERRED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[place()_2]] - `calls` [INFERRED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

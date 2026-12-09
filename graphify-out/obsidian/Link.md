@@ -38,7 +38,7 @@ struct Link {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `references` [EXTRACTED]
 - [[fat_1]] - `defines` [EXTRACTED]
-- [[middle_1]] - `defines` [EXTRACTED]
+- [[middle]] - `defines` [EXTRACTED]
 - [[past_end]] - `defines` [EXTRACTED]
 - [[past_start]] - `defines` [EXTRACTED]
 - [[way_1]] - `defines` [EXTRACTED]

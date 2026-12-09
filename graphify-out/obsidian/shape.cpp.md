@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/shape.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 46"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_46
 ---
 
 # shape.cpp
@@ -826,9 +826,9 @@ Opening comment:
 - [[known_kinds()]] - `contains` [EXTRACTED]
 - [[looks_like_shape()]] - `contains` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[to_json()_1]] - `contains` [EXTRACTED]
+- [[to_json()]] - `contains` [EXTRACTED]
 - [[type_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
 - [[count_13]] - code - include/fieldgeom/brep/brick_tree.h
-- [[error_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[error_6]] - code - include/fieldgeom/brep/brick_tree.h
 - [[side_18]] - code - include/fieldgeom/brep/brick_tree.h
 - [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[words_2]] - code - include/fieldgeom/brep/brick_tree.h

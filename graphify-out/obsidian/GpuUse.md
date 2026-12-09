@@ -47,9 +47,9 @@ struct GpuUse {
 - [[memory_4]] - `defines` [EXTRACTED]
 - [[points_8]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[string_102]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[uint64_t_44]] - `references` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint64_t_30]] - `references` [EXTRACTED]
 - [[used_1]] - `defines` [EXTRACTED]
 - [[why_3]] - `defines` [EXTRACTED]
 

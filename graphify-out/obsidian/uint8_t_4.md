@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 256"
+community: "Community 255"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_255
 ---
 
 # uint8_t
@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Sha256block()]] - `references` [EXTRACTED]
-- [[Sha256update()]] - `references` [EXTRACTED]
-- [[sha256()]] - `references` [EXTRACTED]
+- [[ResourceId]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_255

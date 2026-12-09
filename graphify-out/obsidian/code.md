@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "tests/part21_test.cpp"
 type: "code"
-community: "Community 144"
-location: "L696"
+community: "Community 161"
+location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_161
 ---
 
 # code
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:696](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:696)
+in [[part21_test.cpp]] · [tests/part21_test.cpp:450](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:450)
 
 ```cpp
-  const char* code;
+  const char* data;                   // goes between the standard head and tail
+  const char* code;                   // the diagnostic expected
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fault]] - `defines` [EXTRACTED]
+- [[Damage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_161

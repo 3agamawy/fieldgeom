@@ -47,7 +47,7 @@ double farthest_drawn_point(const Drawn& d, std::size_t count) {
 
 ## Connections
 - [[Drawn]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [EXTRACTED]
+- [[TEST()_24]] - `calls` [EXTRACTED]
 - [[distance_to_true()]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_43]] - `references` [EXTRACTED]

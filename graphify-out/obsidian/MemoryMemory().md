@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 310"
+community: "Community 40"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_310
+  - community/Community_40
 ---
 
 # Memory::Memory()
@@ -24,4 +24,4 @@ Memory::Memory() : impl_(std::make_unique<Impl>()) {}
 ## Connections
 - [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_310
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 47"
+community: "Community 67"
 location: "L82"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_67
 ---
 
 # Q2: CAM application
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:82](vscode://file/C:/Users/3agamawy/fiel
 - [[Q2.4 Simulation view]] - `references` [EXTRACTED]
 - [[Q2.5 Machine models kinematics, travel limits, collision]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_67

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 20
 ---
 
 # Community 256
 
-**Members:** 12 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256Sha256()]] - code - src/core/sha256.cpp
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[sha256.cpp]] - code - src/core/sha256.cpp
-- [[span_18]] - code
-- [[string_59]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint8_t_4]] - code
+- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_3]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_parts()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 236]]
+- 15 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 176]]
+- 5 edges to [[_COMMUNITY_Community 261]]
 
 ## Top bridge nodes
-- [[sha256.cpp]] - degree 9, connects to 3 communities
-- [[Digest]] - degree 6, connects to 3 communities
-- [[to_hex()]] - degree 5, connects to 2 communities
-- [[Sha256update()]] - degree 5, connects to 1 community
-- [[sha256()]] - degree 5, connects to 1 community
+- [[write_parts()]] - degree 46, connects to 5 communities
+- [[single()]] - degree 9, connects to 3 communities
+- [[Shape_3]] - degree 8, connects to 1 community
+- [[single_unbalanced()]] - degree 8, connects to 1 community
+- [[Units_1]] - degree 6, connects to 1 community

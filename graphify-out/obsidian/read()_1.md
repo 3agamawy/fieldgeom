@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 214"
-location: "L469"
+community: "Community 250"
+location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_250
 ---
 
 # read()
@@ -14,36 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:469](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:469)
+in [[reader.cpp]] · [src/step/reader.cpp:600](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:600)
 
 ```cpp
-FG_HOT void read(Slot& out, const Step& l, std::uint32_t step, const Point& p) {
-  const V q = into(l, p);
-  const float d = l.flip != 0U ? -distance(l, q) : distance(l, q);
-  const float e = off_at(l, q);
-  out = {d - e, d + e, kLower | kUpper, step};
+io::ImportResult read(std::string_view bytes, std::string_view name, JobContext& job) {
+  io::ImportResult out;
+  out.file.name = std::string(io::base_name(name));
+  out.file.format = "STEP";
+  out.file.bytes = bytes.size();
+  const ExchangeFile file = parse_exchange_file(bytes, out.diagnostics, job);
+  if (file.cancelled) {
+    out.cancelled = true;
+    return out;
+  }
+  Reader reader(file, out, job);
+  reader.run();
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
-- [[Hint]] - `references` [EXTRACTED]
-- [[Plain]] - `references` [EXTRACTED]
-- [[Point]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
-- [[active_in()]] - `calls` [EXTRACTED]
-- [[beside()]] - `calls` [EXTRACTED]
-- [[distance()]] - `calls` [EXTRACTED]
-- [[foot()_1]] - `calls` [EXTRACTED]
-- [[into()]] - `calls` [EXTRACTED]
-- [[longest()]] - `calls` [EXTRACTED]
-- [[near_of()_1]] - `calls` [EXTRACTED]
-- [[off_at()]] - `calls` [EXTRACTED]
-- [[out_of()]] - `calls` [EXTRACTED]
-- [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[dot-import()_3]] - `calls` [EXTRACTED]
+- [[ImportResult]] - `references` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[parse_exchange_file()]] - `calls` [INFERRED]
+- [[reader.cpp]] - `contains` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_250

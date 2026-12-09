@@ -28,6 +28,6 @@ in [[table.cpp]] · [src/boundary/table.cpp:633](vscode://file/C:/Users/3agamawy
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

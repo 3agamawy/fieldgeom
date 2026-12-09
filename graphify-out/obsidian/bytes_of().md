@@ -1,12 +1,12 @@
 ---
 source_file: "tests/core_test.cpp"
 type: "code"
-community: "Community 356"
+community: "Community 71"
 location: "L347"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/Community_71
 ---
 
 # bytes_of()
@@ -26,10 +26,10 @@ std::span<const std::uint8_t> bytes_of(const std::string& s) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_32]] - `calls` [EXTRACTED]
+- [[TEST()_31]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[span_29]] - `references` [EXTRACTED]
-- [[string_83]] - `references` [EXTRACTED]
-- [[uint8_t_7]] - `references` [EXTRACTED]
+- [[span_31]] - `references` [EXTRACTED]
+- [[string_100]] - `references` [EXTRACTED]
+- [[uint8_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_356
+#graphify/code #graphify/EXTRACTED #community/Community_71

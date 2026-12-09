@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 133"
+community: "Community 9"
 location: "L27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_9
 ---
 
 # The view (fg view): one self-contained offline HTML page per model under out/view
@@ -33,4 +33,4 @@ Open in VS Code: [docs/COST_PLAN.md:47](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[view()]] - `implements` [INFERRED]
 - [[view_page()]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_9

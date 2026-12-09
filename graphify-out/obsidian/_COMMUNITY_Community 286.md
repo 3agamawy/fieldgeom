@@ -14,23 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Node_13]] - code
+- [[Node_10]] - code
 - [[Piece_8]] - code
-- [[Side_14]] - code
+- [[Side_13]] - code
 - [[View_2]] - code - bench/freeform_trial.cu
 - [[answer()]] - code - bench/freeform_trial.cu
-- [[ask()_2]] - code - bench/freeform_trial.cu
-- [[centre_5]] - code - bench/freeform_trial.cu
+- [[ask()_3]] - code - bench/freeform_trial.cu
+- [[centre_6]] - code - bench/freeform_trial.cu
 - [[cross2()]] - code - bench/freeform_trial.cu
 - [[double3]] - code
 - [[double4]] - code
-- [[inside()_3]] - code - bench/freeform_trial.cu
+- [[inside()_2]] - code - bench/freeform_trial.cu
 - [[look()]] - code - bench/freeform_trial.cu
-- [[nodes_4]] - code - bench/freeform_trial.cu
-- [[pieces_3]] - code - bench/freeform_trial.cu
-- [[side_nodes]] - code - bench/freeform_trial.cu
-- [[sides_2]] - code - bench/freeform_trial.cu
-- [[uint32_t_56]] - code
+- [[nodes_5]] - code - bench/freeform_trial.cu
+- [[pieces_4]] - code - bench/freeform_trial.cu
+- [[side_nodes_1]] - code - bench/freeform_trial.cu
+- [[sides_3]] - code - bench/freeform_trial.cu
+- [[uint32_t_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,9 +40,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 352]]
+- 6 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 245]]
 - 1 edge to [[_COMMUNITY_Community 335]]
 - 1 edge to [[_COMMUNITY_Community 140]]
 - 1 edge to [[_COMMUNITY_Community 308]]
@@ -51,5 +51,5 @@ SORT file.name ASC
 - [[look()]] - degree 10, connects to 4 communities
 - [[View_2]] - degree 14, connects to 2 communities
 - [[answer()]] - degree 6, connects to 2 communities
-- [[inside()_3]] - degree 5, connects to 1 community
-- [[ask()_2]] - degree 4, connects to 1 community
+- [[inside()_2]] - degree 5, connects to 1 community
+- [[ask()_3]] - degree 4, connects to 1 community

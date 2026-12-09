@@ -24,15 +24,15 @@ inline double between(std::mt19937_64& rng, double lo, double hi) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_33]] - `calls` [INFERRED]
+- [[TEST()_32]] - `calls` [INFERRED]
 - [[TEST()_14]] - `calls` [INFERRED]
-- [[TEST()_17]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
 - [[TEST()_22]] - `calls` [INFERRED]
-- [[TEST()_23]] - `calls` [INFERRED]
 - [[TEST()_1]] - `calls` [INFERRED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
 - [[TEST()_10]] - `calls` [INFERRED]
-- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_23]] - `calls` [INFERRED]
 - [[ask_refused()]] - `calls` [INFERRED]
 - [[assembly_points()]] - `calls` [INFERRED]
 - [[expect_distance()]] - `calls` [INFERRED]

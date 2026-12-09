@@ -19,14 +19,14 @@ Where its members come from:
 - [[dot-get()_3]] - code - src/api/gpu_evaluator.h
 - [[dot-in_parts()]] - code - src/api/gpu_evaluator.h
 - [[GpuEvaluatorbatch()]] - code - src/api/gpu_evaluator.cpp
-- [[Scene_21]] - code
+- [[Scene_19]] - code
 - [[Tables_6]] - code
 - [[room_on_card()]] - code - src/api/gpu_evaluator.cpp
 - [[shared_ptr_28]] - code
 - [[size_t_41]] - code
 - [[string_78]] - code
 - [[table_bytes()]] - code - src/api/gpu_evaluator.cpp
-- [[uint64_t_27]] - code
+- [[uint64_t_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,15 +41,14 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 325]]
 - 1 edge to [[_COMMUNITY_Community 234]]
 - 1 edge to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[dot-get()_3]] - degree 10, connects to 6 communities
+- [[dot-get()_3]] - degree 10, connects to 5 communities
 - [[dot-get()_1]] - degree 9, connects to 5 communities
 - [[dot-in_parts()]] - degree 9, connects to 4 communities
 - [[dot-create()_2]] - degree 9, connects to 3 communities

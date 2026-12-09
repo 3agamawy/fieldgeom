@@ -31,7 +31,7 @@ Vec3 random_direction(std::mt19937_64& rng) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]

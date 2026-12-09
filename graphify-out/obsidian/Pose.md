@@ -33,7 +33,7 @@ struct Pose {
 - [[Motion]] - `references` [EXTRACTED]
 - [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
-- [[ask()_3]] - `references` [EXTRACTED]
+- [[ask()_2]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[design]] - `defines` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]

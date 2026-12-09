@@ -47,6 +47,5 @@ const char* to_string(SurfaceKind k) noexcept {
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[SurfaceKind]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
-- [[surface_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

@@ -32,7 +32,7 @@ tags:
 - [[Blob]] - `case_of` [EXTRACTED]
 - [[BoxPart]] - `case_of` [EXTRACTED]
 - [[Element]] - `defines` [EXTRACTED]
-- [[Plane_4]] - `case_of` [EXTRACTED]
+- [[Plane_3]] - `case_of` [EXTRACTED]
 - [[Segment]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_339

@@ -52,12 +52,12 @@ bool evaluate_slices(api::Engine& engine, const std::shared_ptr<const api::Scene
 <!-- context:end -->
 
 ## Connections
-- [[Engine_8]] - `references` [EXTRACTED]
+- [[Engine_6]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [INFERRED]
-- [[Scene_17]] - `references` [EXTRACTED]
+- [[Scene_11]] - `references` [EXTRACTED]
 - [[Slices]] - `references` [EXTRACTED]
-- [[shared_ptr_18]] - `references` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
+- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 

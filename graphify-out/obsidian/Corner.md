@@ -27,7 +27,7 @@ struct Corner {
 ## Connections
 - [[Builder]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[p_6]] - `defines` [EXTRACTED]
+- [[p_5]] - `defines` [EXTRACTED]
 - [[slope_1]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 

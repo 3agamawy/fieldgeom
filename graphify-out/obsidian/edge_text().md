@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L58"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:58](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:58)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:106)
 
 ```cpp
 std::string edge_text(const Model& m, const Edge& e) {
@@ -43,14 +43,8 @@ std::string edge_text(const Model& m, const Edge& e) {
       break;
   }
   const BSplineCurve& b = m.splines[c.spline];
-  std::string t = "spline degree=" + std::to_string(b.degree) + " t=" + plain({e.t0, e.t1}) +
-                  " knots=" + plain(b.knots) +
-                  (b.weights.empty() ? "" : " weights=" + plain(b.weights)) + " points=(";
-  for (std::size_t i = 0; i < b.points.size(); ++i) {
-    const Vec3& p = b.points[i];
-    t += (i == 0 ? "" : ", ") + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.z);
-  }
-  return t + ")" + ends;
+  return "spline degree=" + std::to_string(b.degree) + " t=" + plain({e.t0, e.t1}) +
+         spline_numbers(b.knots, b.weights, b.points) + ends;
 }
 ```
 <!-- context:end -->
@@ -64,7 +58,8 @@ std::string edge_text(const Model& m, const Edge& e) {
 - [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
 - [[plain()_1]] - `calls` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
+- [[spline_numbers()]] - `calls` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

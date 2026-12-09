@@ -17,8 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `references` [EXTRACTED]
-- [[SceneOccurrence]] - `references` [EXTRACTED]
-- [[SceneSolid]] - `references` [EXTRACTED]
+- [[dot-place()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_232

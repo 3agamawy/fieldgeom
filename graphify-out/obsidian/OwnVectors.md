@@ -39,6 +39,6 @@ struct OwnVectors {
 - [[set_origin()]] - `references` [EXTRACTED]
 - [[smallest_group()]] - `references` [EXTRACTED]
 - [[spare]] - `defines` [EXTRACTED]
-- [[vector_31]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

@@ -385,7 +385,7 @@ Opening comment:
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
-- [[frame_of()_3]] - `contains` [EXTRACTED]
+- [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[has_kind()]] - `contains` [EXTRACTED]
 - [[is_primitive()_2]] - `contains` [EXTRACTED]

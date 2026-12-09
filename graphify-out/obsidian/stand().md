@@ -48,12 +48,12 @@ Standing stand(const Group& group, std::uint64_t seed, int count) {
 ## Connections
 - [[Group_2]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[bricks_of()]] - `calls` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[frame()]] - `calls` [EXTRACTED]
 - [[placed_7]] - `calls` [EXTRACTED]
 - [[points_of()_1]] - `calls` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[uint64_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

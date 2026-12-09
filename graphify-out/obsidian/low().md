@@ -24,8 +24,8 @@ double low(const BSplineCurve& c) { return c.knots[c.degree]; }
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[is_closed()]] - `calls` [EXTRACTED]
-- [[parameter_of()]] - `calls` [EXTRACTED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[parameter_of()_1]] - `calls` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
 - [[point_on()]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]

@@ -18,7 +18,7 @@ Where its members come from:
 - [[Blob]] - code - src/mesh/elements.h
 - [[BoxPart]] - code - src/mesh/elements.h
 - [[Kind_4]] - code - src/mesh/elements.h
-- [[Plane_4]] - code - src/mesh/elements.h
+- [[Plane_3]] - code - src/mesh/elements.h
 - [[Segment]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)

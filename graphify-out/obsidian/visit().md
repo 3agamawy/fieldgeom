@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/importer.cpp"
 type: "code"
-community: "Community 80"
+community: "Community 50"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_50
 ---
 
 # visit()
@@ -73,6 +73,6 @@ bool visit(const Assembly& assembly, std::uint64_t max_nodes,
 - [[importer.cpp]] - `contains` [EXTRACTED]
 - [[measure()_1]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_40]] - `references` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_50

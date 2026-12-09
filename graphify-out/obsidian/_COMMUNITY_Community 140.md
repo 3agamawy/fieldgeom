@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 28
 ---
 
 # Community 140
 
-**Members:** 32 nodes
+**Members:** 28 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -29,9 +29,8 @@ Where its members come from:
 - [[Box_2]] - code - bench/freeform_trial.cpp
 - [[Cubic]] - code - bench/freeform_trial.cpp
 - [[Leaf_4]] - code
-- [[Part_10]] - code
+- [[Part_8]] - code
 - [[PatchExport_1]] - code - bench/freeform_trial.cpp
-- [[Range_2]] - code - bench/freeform_trial.cpp
 - [[c_1]] - code - bench/freeform_trial.cpp
 - [[dot()_1]] - code - bench/freeform_trial.cu
 - [[hi_1]] - code - bench/freeform_trial.cpp
@@ -40,12 +39,9 @@ Where its members come from:
 - [[kMost_2]] - code - bench/freeform_trial.cpp
 - [[kUneven]] - code - bench/freeform_trial.cpp
 - [[lo_1]] - code - bench/freeform_trial.cpp
-- [[middle]] - code - bench/freeform_trial.cpp
-- [[off_1]] - code - bench/freeform_trial.cpp
 - [[span_6]] - code
 - [[uint32_t_17]] - code
-- [[vector_25]] - code
-- [[with]] - code - bench/freeform_trial.cpp
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,16 +52,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 222]]
 - 4 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 222]]
+- 2 edges to [[_COMMUNITY_Community 360]]
 - 2 edges to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 286]]
-- 1 edge to [[_COMMUNITY_Community 352]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 319]]
 
 ## Top bridge nodes
-- [[PatchExport_1]] - degree 22, connects to 3 communities
+- [[PatchExport_1]] - degree 22, connects to 4 communities
 - [[dot()_1]] - degree 5, connects to 3 communities
 - [[dot-cut()]] - degree 18, connects to 2 communities
 - [[dot-add()_12]] - degree 10, connects to 2 communities

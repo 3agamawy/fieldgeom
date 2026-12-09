@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[look()_1]] - code - bench/formula_gaps.cpp
-- [[main()_6]] - code - bench/formula_gaps.cpp
+- [[main()_8]] - code - bench/formula_gaps.cpp
 - [[size_t_42]] - code
 - [[string_81]] - code
 
@@ -32,4 +32,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[look()_1]] - degree 5, connects to 2 communities
-- [[main()_6]] - degree 2, connects to 1 community
+- [[main()_8]] - degree 2, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L94"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:94](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:94)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:136)
 
 ```cpp
 std::string surface_text(const Model& m, const Face& f) {
@@ -38,22 +38,38 @@ std::string surface_text(const Model& m, const Face& f) {
     case SurfaceKind::Torus:
       return sign + "torus" + axis + " R=" + mm(s.params[0]) + " r=" + mm(s.params[1]);
     default:
-      return std::string("? ") + to_string(s.kind);
+      break;
   }
+  if (!is_freeform(m, s)) return std::string("? ") + to_string(s.kind);
+  if (s.kind == SurfaceKind::Revolution) {
+    return sign + "revolution" + axis + " curve=" + swept_text(m, m.curves[s.curve]);
+  }
+  if (s.kind == SurfaceKind::Extrusion) {
+    return sign + "extrusion z=" + way(s.frame.z) + " curve=" + swept_text(m, m.curves[s.curve]);
+  }
+  const BSplineSurface& b = m.spline_surfaces[s.spline];
+  return sign + "bspline degrees=(" + std::to_string(b.degree_u) + ", " +
+         std::to_string(b.degree_v) + ") rows=" + std::to_string(b.rows) +
+         " knots_u=" + plain(b.knots_u) + " knots_v=" + plain(b.knots_v) +
+         (b.weights.empty() ? "" : " weights=" + plain(b.weights)) +
+         " points=" + points_text(b.points);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Face_18]] - `references` [EXTRACTED]
+- [[Face_16]] - `references` [EXTRACTED]
 - [[Model_15]] - `references` [EXTRACTED]
 - [[equation_text()]] - `calls` [EXTRACTED]
 - [[fine()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[is_freeform()]] - `calls` [INFERRED]
 - [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[to_string()_5]] - `calls` [INFERRED]
+- [[plain()_1]] - `calls` [EXTRACTED]
+- [[points_text()]] - `calls` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
+- [[swept_text()]] - `calls` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

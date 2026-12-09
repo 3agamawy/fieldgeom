@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
-location: "L276"
+community: "Community 316"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_316
 ---
 
 # in_frame()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:276](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:276)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:385](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:385)
 
 ```cpp
 Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
@@ -41,6 +41,7 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
   std::vector<std::uint32_t> edges;
   std::vector<std::uint32_t> curves;
   std::vector<std::uint32_t> splines;
+  std::vector<std::uint32_t> spline_surfaces;
   const auto vertex = [&](std::uint32_t i) {
     if (take(vertices, i, model.vertices, o.vertices)) {
       o.vertices.back().point = to_local(frame, o.vertices.back().point);
@@ -75,6 +76,14 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
         Surface t = model.surfaces[f.surface];
         t.frame = moved(t.frame);
         t.boxed = false;  // the box does not turn with the part
+        if (t.kind == SurfaceKind::BSpline) {
+          if (take(spline_surfaces, t.spline, model.spline_surfaces, o.spline_surfaces)) {
+            for (Vec3& p : o.spline_surfaces.back().points) p = to_local(frame, p);
+          }
+          t.spline = now(spline_surfaces, t.spline);
+        } else if (t.kind == SurfaceKind::Revolution || t.kind == SurfaceKind::Extrusion) {
+          t.curve = curve(t.curve);
+        }
         f.surface = static_cast<std::uint32_t>(o.surfaces.size());
         o.surfaces.push_back(t);
       }
@@ -88,17 +97,16 @@ Model in_frame(const Model& model, std::uint32_t solid, const Frame3& frame) {
   }
   o.solids.push_back(std::move(s));
   return o;
-}
 ```
+*… 1 more lines: [src/brep/fingerprint.cpp:385-465](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:385)*
 <!-- context:end -->
 
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[TEST()_9]] - `calls` [INFERRED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[uint32_t_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_316

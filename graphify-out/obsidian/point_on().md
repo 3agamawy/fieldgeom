@@ -49,7 +49,7 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 - [[is_conic()]] - `calls` [INFERRED]
 - [[low()]] - `calls` [EXTRACTED]
 - [[planar_area()]] - `calls` [INFERRED]
-- [[point_at()]] - `calls` [EXTRACTED]
+- [[point_at()_1]] - `calls` [EXTRACTED]
 - [[rewrite()]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 - [[usable()]] - `calls` [EXTRACTED]

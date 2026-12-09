@@ -34,7 +34,7 @@ Where its members come from:
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t_1]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_5]] - code
+- [[vector_4]] - code
 
 ## Live Query (requires Dataview plugin)
 

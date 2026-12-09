@@ -16,23 +16,23 @@ Where its members come from:
 ## Members
 - [[dot-batch()_1]] - code - src/api/formula_evaluator.h
 - [[dot-use()_1]] - code - src/api/formula_evaluator.h
-- [[Formula_3]] - code
+- [[Formula_4]] - code
 - [[FormulaEvaluator]] - code - src/api/formula_evaluator.h
-- [[Scene_11]] - code
+- [[Scene_7]] - code
 - [[card__1]] - code - src/api/formula_evaluator.h
 - [[exact_]] - code - src/api/formula_evaluator.h
 - [[faces__1]] - code - src/api/formula_evaluator.h
 - [[formula_]] - code - src/api/formula_evaluator.h
 - [[id_]] - code - src/api/formula_evaluator.h
-- [[mutex_3]] - code
+- [[mutex_2]] - code
 - [[mutex__3]] - code - src/api/formula_evaluator.h
 - [[reference_]] - code - src/api/formula_evaluator.h
 - [[scene__1]] - code - src/api/formula_evaluator.h
-- [[shared_ptr_11]] - code
-- [[size_t_13]] - code
+- [[shared_ptr_8]] - code
+- [[size_t_8]] - code
 - [[threads__2]] - code - src/api/formula_evaluator.h
-- [[uint64_t_10]] - code
-- [[unique_ptr_6]] - code
+- [[uint64_t_9]] - code
+- [[unique_ptr_3]] - code
 - [[waited_]] - code - src/api/formula_evaluator.h
 
 ## Live Query (requires Dataview plugin)
@@ -46,7 +46,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 197]]
 - 2 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 - 1 edge to [[_COMMUNITY_Community 310]]
 - 1 edge to [[_COMMUNITY_Community 327]]
 

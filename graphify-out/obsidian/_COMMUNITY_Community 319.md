@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 319
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Failed]] - code - src/step/reader_impl.h
-- [[Ok_2]] - code - src/step/reader_impl.h
-- [[Placement_1]] - code - src/step/reader_impl.h
-- [[Unsupported_1]] - code - src/step/reader_impl.h
+- [[Foot_3]] - code - bench/freeform_trial.cpp
+- [[Query]] - code - bench/freeform_trial.h
+- [[at_25]] - code - bench/freeform_trial.h
+- [[edge_15]] - code - bench/freeform_trial.h
+- [[hi_16]] - code - bench/freeform_trial.cpp
+- [[lo_17]] - code - bench/freeform_trial.cpp
+- [[nearest()]] - code - bench/freeform_trial.cpp
+- [[side_15]] - code - bench/freeform_trial.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,7 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 308]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 140]]
 
 ## Top bridge nodes
-- [[Placement_1]] - degree 4, connects to 1 community
+- [[Query]] - degree 8, connects to 5 communities
+- [[nearest()]] - degree 8, connects to 4 communities
+- [[Foot_3]] - degree 5, connects to 1 community

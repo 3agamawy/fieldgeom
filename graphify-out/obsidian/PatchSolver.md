@@ -125,8 +125,8 @@ class PatchSolver {
 - [[kMostParts]] - `defines` [EXTRACTED]
 - [[p__1]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
-- [[size_t_20]] - `references` [EXTRACTED]
+- [[size__1]] - `defines` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

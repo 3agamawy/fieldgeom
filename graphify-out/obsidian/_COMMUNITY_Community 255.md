@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 20
 ---
 
 # Community 255
 
-**Members:** 13 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case_3]] - code - tests/oracle_test.cpp
-- [[OutsideCheck]] - code
-- [[TEST()_16]] - code - tests/oracle_test.cpp
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_12]] - code - tests/oracle_test.cpp
-- [[id_12]] - code - tests/oracle_test.cpp
-- [[lo_13]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_3]] - code - tests/oracle_test.cpp
-- [[string_58]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
+- [[dot-nodes()]] - code - include/fieldgeom/graph/graph.h
+- [[Node]] - code - include/fieldgeom/graph/graph.h
+- [[ResourceId]] - code - include/fieldgeom/graph/graph.h
+- [[args]] - code - include/fieldgeom/graph/graph.h
+- [[array_9]] - code
+- [[hash_1]] - code - include/fieldgeom/graph/graph.h
+- [[hex_of()]] - code - src/graph/shape.cpp
+- [[id_11]] - code - include/fieldgeom/graph/graph.h
+- [[inputs]] - code - include/fieldgeom/graph/graph.h
+- [[kind_16]] - code - include/fieldgeom/graph/graph.h
+- [[name_26]] - code - include/fieldgeom/graph/graph.h
+- [[resources]] - code - include/fieldgeom/graph/graph.h
+- [[span_19]] - code
+- [[suppressed]] - code - include/fieldgeom/graph/graph.h
+- [[to_json()]] - code - src/graph/shape.cpp
+- [[uint64_t_19]] - code
+- [[uint8_t_4]] - code
+- [[vector_60]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +43,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 219]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[Case_3]] - degree 6, connects to 1 community
-- [[TEST()_16]] - degree 6, connects to 1 community
-- [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_3]] - degree 4, connects to 1 community
+- [[to_json()]] - degree 13, connects to 7 communities
+- [[Node]] - degree 16, connects to 5 communities
+- [[ResourceId]] - degree 9, connects to 4 communities
+- [[uint64_t_19]] - degree 5, connects to 2 communities
+- [[hex_of()]] - degree 4, connects to 2 communities

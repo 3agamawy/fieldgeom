@@ -28,8 +28,8 @@ tags:
 - [[changed()]] - `calls` [INFERRED]
 - [[check()_4]] - `calls` [INFERRED]
 - [[edited()]] - `calls` [INFERRED]
-- [[span_24]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `calls` [INFERRED]
+- [[span_19]] - `references` [EXTRACTED]
+- [[to_json()]] - `calls` [INFERRED]
 - [[write_json()]] - `calls` [INFERRED]
 - [[write_text()_1]] - `calls` [INFERRED]
 

@@ -26,7 +26,7 @@ tags:
 
 ## Connections
 - [[Interval]] - `method` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 - [[range()]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 

@@ -28,8 +28,8 @@ std::string label(std::string_view text) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
-- [[string_view_29]] - `references` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
+- [[string_view_30]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

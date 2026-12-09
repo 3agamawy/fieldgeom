@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 193"
+community: "Community 82"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_82
 ---
 
 # Score
@@ -43,28 +43,28 @@ struct Score {
 - [[MotionScore]] - `references` [EXTRACTED]
 - [[PoseScore]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
-- [[ask()_3]] - `references` [EXTRACTED]
+- [[ask()_2]] - `references` [EXTRACTED]
 - [[at_least]] - `defines` [EXTRACTED]
 - [[ball_2]] - `defines` [EXTRACTED]
-- [[bound_1]] - `defines` [EXTRACTED]
+- [[bound_4]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[clearance]] - `defines` [EXTRACTED]
-- [[face_12]] - `defines` [EXTRACTED]
-- [[gouging]] - `defines` [EXTRACTED]
-- [[gx]] - `defines` [EXTRACTED]
-- [[gy]] - `defines` [EXTRACTED]
-- [[gz]] - `defines` [EXTRACTED]
+- [[face_36]] - `defines` [EXTRACTED]
+- [[gouging_1]] - `defines` [EXTRACTED]
+- [[gx_2]] - `defines` [EXTRACTED]
+- [[gy_2]] - `defines` [EXTRACTED]
+- [[gz_2]] - `defines` [EXTRACTED]
 - [[keep_nearest()]] - `references` [EXTRACTED]
 - [[key()]] - `references` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
-- [[merge()]] - `references` [EXTRACTED]
+- [[merge()_1]] - `references` [EXTRACTED]
 - [[nearer()]] - `references` [EXTRACTED]
-- [[pose_1]] - `defines` [EXTRACTED]
+- [[pose_3]] - `defines` [EXTRACTED]
 - [[post()_2]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[solid_6]] - `defines` [EXTRACTED]
+- [[solid_14]] - `defines` [EXTRACTED]
 - [[uint32_t_7]] - `references` [EXTRACTED]
-- [[unsure_1]] - `defines` [EXTRACTED]
+- [[unsure_2]] - `defines` [EXTRACTED]
 - [[whole()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_82

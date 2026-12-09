@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 258"
+community: "Community 248"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_248
 ---
 
 # .__del__()
@@ -26,4 +26,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:187](vscode://file/C:/Users/
 ## Connections
 - [[Motions_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_248

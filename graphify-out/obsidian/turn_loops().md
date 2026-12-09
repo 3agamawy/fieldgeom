@@ -103,7 +103,7 @@ std::uint32_t turn_loops(Model& m, const Shell& shell, double area_noise, Scratc
 
 ## Connections
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_4]] - `references` [EXTRACTED]
 - [[Scratch_2]] - `references` [EXTRACTED]
 - [[Shell]] - `references` [EXTRACTED]
 - [[any_same_way()]] - `calls` [EXTRACTED]

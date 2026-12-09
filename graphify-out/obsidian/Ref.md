@@ -51,14 +51,14 @@ struct Ref {
 - [[pts]] - `defines` [EXTRACTED]
 - [[query_point()]] - `references` [EXTRACTED]
 - [[sample()]] - `references` [EXTRACTED]
-- [[size_2]] - `defines` [EXTRACTED]
+- [[size_4]] - `defines` [EXTRACTED]
 - [[size_t_3]] - `references` [EXTRACTED]
 - [[spans]] - `defines` [EXTRACTED]
 - [[spline_ref()]] - `references` [EXTRACTED]
 - [[string_3]] - `references` [EXTRACTED]
 - [[to_ref]] - `defines` [EXTRACTED]
 - [[ts]] - `defines` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 - [[what]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

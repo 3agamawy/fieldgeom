@@ -58,6 +58,6 @@ void PatchFace::grow_sides(std::uint32_t first, std::uint32_t count) {
 - [[dot-grow_sides()]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_68]] - `references` [EXTRACTED]
+- [[uint32_t_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

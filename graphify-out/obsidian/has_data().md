@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
 community: "Community 41"
-location: "L272"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:272)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:381](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:381)
 
 ```cpp
 bool has_data(const Model& m, const Curve& c) {
@@ -24,12 +24,15 @@ bool has_data(const Model& m, const Curve& c) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-curve()_2]] - `calls` [EXTRACTED]
+- [[dot-middle_of()]] - `calls` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[Curve_18]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[edge_text()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [EXTRACTED]
+- [[swept_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

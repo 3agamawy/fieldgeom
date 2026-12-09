@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 14"
-location: "L32"
+community: "Community 179"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_179
 ---
 
 # size
@@ -14,14 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:32)
+in [[surface.cpp]] · [src/mesh/surface.cpp:149](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:149)
 
 ```cpp
-  double size;  // roughly how far the surface reaches from the origin
+  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `defines` [EXTRACTED]
+- [[dot-check_triangles()]] - `calls` [EXTRACTED]
+- [[dot-find_crossings()]] - `calls` [EXTRACTED]
+- [[dot-grow()_1]] - `calls` [EXTRACTED]
+- [[dot-make_triangles()]] - `calls` [EXTRACTED]
+- [[dot-place_corners()]] - `calls` [EXTRACTED]
+- [[dot-split()]] - `calls` [EXTRACTED]
+- [[Cell_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_179

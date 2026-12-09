@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 259"
+community: "Community 26"
 location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_26
 ---
 
 # .find_poles()
@@ -47,7 +47,7 @@ tags:
 
 ## Connections
 - [[dot-run()_12]] - `calls` [EXTRACTED]
-- [[Leaf_13]] - `references` [EXTRACTED]
+- [[Leaf_11]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 189"
 location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_189
 ---
 
 # .face()
@@ -117,4 +117,4 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/User
 - [[plain()]] - `calls` [EXTRACTED]
 - [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_189

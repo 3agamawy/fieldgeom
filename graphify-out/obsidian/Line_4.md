@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 237"
-location: "L98"
+community: "Community 253"
+location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Community_253
 ---
 
 # line
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:98](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:98)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:504](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:504)
 
 ```cpp
-  std::uint64_t id;    // 0: any instance
-  std::uint32_t line;  // 0: any line
+  V main;  // off an edge of a shape: the way to the one of its faces that is farther off
+  V line;  // where two planes meet that give lo: the way there, or nothing
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XDiag]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_237
+#graphify/code #graphify/EXTRACTED #community/Community_253

@@ -32,12 +32,12 @@ struct Outline {
 ## Connections
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[dp]] - `defines` [EXTRACTED]
-- [[dz_1]] - `defines` [EXTRACTED]
+- [[dz]] - `defines` [EXTRACTED]
 - [[meet_flat()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]
 - [[p_7]] - `defines` [EXTRACTED]
-- [[r_5]] - `defines` [EXTRACTED]
-- [[round_3]] - `defines` [EXTRACTED]
-- [[z_18]] - `defines` [EXTRACTED]
+- [[r_4]] - `defines` [EXTRACTED]
+- [[round_2]] - `defines` [EXTRACTED]
+- [[z_17]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_328

@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L52"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:52)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:67)
 
 ```cpp
 // Knots, weights and parameters: they do not change when the part moves.
@@ -30,7 +30,9 @@ std::string plain(const std::vector<double>& list) {
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
-- [[vector_22]] - `references` [EXTRACTED]
+- [[spline_numbers()]] - `calls` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
+- [[surface_text()]] - `calls` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

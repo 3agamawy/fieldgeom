@@ -28,7 +28,7 @@ Where its members come from:
 - [[miss]] - code - include/fieldgeom/api/simulate.h
 - [[miss_1]] - code - include/fieldgeom/api/simulate.h
 - [[radius_1]] - code - include/fieldgeom/api/simulate.h
-- [[vector_28]] - code
+- [[vector_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,14 +38,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 310]]
-- 2 edges to [[_COMMUNITY_Community 194]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
-- [[ToolBalls]] - degree 9, connects to 3 communities
+- [[ToolBalls]] - degree 9, connects to 4 communities
 - [[fill()]] - degree 4, connects to 2 communities
+- [[vector_24]] - degree 3, connects to 2 communities
 - [[BallNoseTool]] - degree 8, connects to 1 community
 - [[balls()]] - degree 4, connects to 1 community
-- [[vector_28]] - degree 3, connects to 1 community

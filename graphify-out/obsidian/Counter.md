@@ -71,50 +71,55 @@ class Counter {
   void surface(const Surface& s, double sense) {
     const Frame3& f = s.frame;
     put(static_cast<std::int64_t>(s.kind));
-    if (!is_exact(s.kind)) return;
+    if (!is_exact(s.kind) && !is_freeform(m_, s)) return;
     if (s.kind == SurfaceKind::Plane) {
       direction(sense * f.z);
       length(sense * dot(f.origin - frame_->origin, f.z));
       return;
     }
-    put(sense > 0.0 ? 1 : 0);
-    if (s.kind == SurfaceKind::Sphere) {
-      point(f.origin);
-      length(s.params[0]);
+    if (s.kind == SurfaceKind::BSpline) {
+      put(sense > 0.0 ? 1 : 0);
+      const BSplineSurface& b = m_.spline_surfaces[s.spline];
+      put(b.degree_u);
+      put(b.degree_v);
+      put(b.rows);
+      put(static_cast<std::int64_t>(b.points.size()));
+      for (const Vec3& p : b.points) point(p);
+      weights(b.weights, true);
+      knots(b.knots_u, true);
+      knots(b.knots_v, true);
       return;
     }
-    if (s.kind == SurfaceKind::Torus) {
-      two_way(f.z, reach_);
-      point(f.origin);
-      length(s.params[0]);
-      length(s.params[1]);
-      return;
-    }
-    // The file may name any point of an axis. This is the one nearest to the part's own origin.
-    const double along = dot(frame_->origin - f.origin, f.z);
-    point(f.origin + along * f.z);
-    if (s.kind == SurfaceKind::Cylinder) {
-      two_way(f.z, reach_);
-      length(s.params[0]);
-    } else {  // a cone grows along z
+    if (s.kind == SurfaceKind::Revolution || s.kind == SurfaceKind::Extrusion) {
+      // Turning z round turns the normal round, and so does the sense of the face.
+      direction(sense * f.z);
+      const Curve& c = m_.curves[s.curve];
+      const auto across = [&](Vec3 v) { return v - dot(v, f.z) * f.z; };
+      // The curve is counted in a frame that goes with it where the sweep does not see it: round
+      // the axis of a revolution, along the way of an extrusion.
 ```
-*… 55 more lines: [src/brep/fingerprint.cpp:42-176](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:42)*
+*… 142 more lines: [src/brep/fingerprint.cpp:42-263](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:42)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Counter()]] - `method` [EXTRACTED]
+- [[dot-curve()_2]] - `method` [EXTRACTED]
 - [[dot-direction()]] - `method` [EXTRACTED]
 - [[dot-edge()_2]] - `method` [EXTRACTED]
 - [[dot-face()_4]] - `method` [EXTRACTED]
+- [[dot-knots()]] - `method` [EXTRACTED]
 - [[dot-length()]] - `method` [EXTRACTED]
+- [[dot-middle_of()]] - `method` [EXTRACTED]
 - [[dot-point()_1]] - `method` [EXTRACTED]
 - [[dot-put()_2]] - `method` [EXTRACTED]
 - [[dot-surface()_4]] - `method` [EXTRACTED]
+- [[dot-swept()_1]] - `method` [EXTRACTED]
 - [[dot-turned()_1]] - `method` [EXTRACTED]
 - [[dot-two_way()]] - `method` [EXTRACTED]
 - [[dot-vector()_1]] - `method` [EXTRACTED]
+- [[dot-weights()]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[Numbers_3]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[code_of()_1]] - `references` [EXTRACTED]
@@ -123,6 +128,6 @@ class Counter {
 - [[reach_]] - `defines` [EXTRACTED]
 - [[seen_from()]] - `references` [EXTRACTED]
 - [[to__1]] - `defines` [EXTRACTED]
-- [[vector_89]] - `references` [EXTRACTED]
+- [[vector_90]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

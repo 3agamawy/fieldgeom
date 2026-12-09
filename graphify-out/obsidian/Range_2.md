@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 140"
+community: "Community 360"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_360
 ---
 
 # Range
@@ -30,8 +30,8 @@ tags:
 ## Connections
 - [[dot-product()_1]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
-- [[middle]] - `defines` [EXTRACTED]
-- [[off_1]] - `defines` [EXTRACTED]
-- [[with]] - `defines` [EXTRACTED]
+- [[middle_2]] - `defines` [EXTRACTED]
+- [[off_6]] - `defines` [EXTRACTED]
+- [[with_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_360

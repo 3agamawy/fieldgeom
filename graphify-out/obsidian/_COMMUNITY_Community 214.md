@@ -15,17 +15,17 @@ Where its members come from:
 
 ## Members
 - [[Step]] - code - include/fieldgeom/prim/formula.h
-- [[at_18]] - code - include/fieldgeom/prim/formula.h
+- [[at_16]] - code - include/fieldgeom/prim/formula.h
 - [[flip]] - code - include/fieldgeom/prim/formula.h
 - [[into()]] - code - include/fieldgeom/prim/formula.h
 - [[k_1]] - code - include/fieldgeom/prim/formula.h
 - [[near_of()_1]] - code - include/fieldgeom/prim/formula.h
-- [[off_4]] - code - include/fieldgeom/prim/formula.h
+- [[off_3]] - code - include/fieldgeom/prim/formula.h
 - [[off_at()]] - code - include/fieldgeom/prim/formula.h
 - [[op_3]] - code - include/fieldgeom/prim/formula.h
 - [[open_3]] - code - include/fieldgeom/prim/formula.h
 - [[out_of()]] - code - include/fieldgeom/prim/formula.h
-- [[read()_1]] - code - include/fieldgeom/prim/formula.h
+- [[read()]] - code - include/fieldgeom/prim/formula.h
 - [[rest_2]] - code - include/fieldgeom/prim/formula.h
 - [[round]] - code - include/fieldgeom/prim/formula.h
 - [[shape_9]] - code - include/fieldgeom/prim/formula.h
@@ -52,7 +52,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Step]] - degree 34, connects to 6 communities
-- [[read()_1]] - degree 18, connects to 4 communities
+- [[read()]] - degree 18, connects to 4 communities
 - [[near_of()_1]] - degree 12, connects to 2 communities
 - [[off_at()]] - degree 9, connects to 2 communities
 - [[into()]] - degree 8, connects to 2 communities

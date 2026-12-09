@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 91"
-location: "L176"
+community: "Community 74"
+location: "L440"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_74
 ---
 
 # face
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:176)
+in [[brep_support.h]] · [tests/brep_support.h:440](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:440)
 
 ```cpp
-    double gap;          // in mm, at most info.tolerance
-    Box3 box;            // holds the face, or everything when it has no box
-    std::uint32_t face;  // index into `faces`
+  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
+  std::uint32_t face = brep::kNoIndex;                        // the face it is on
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loose]] - `defines` [EXTRACTED]
+- [[NearestFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_74

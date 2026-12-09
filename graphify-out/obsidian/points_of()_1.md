@@ -45,12 +45,12 @@ std::vector<Vec3> points_of(const Bricks& b, std::mt19937_64& rng, int count) {
 
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
-- [[TEST()_26]] - `calls` [EXTRACTED]
+- [[TEST()_25]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
 - [[motion_of()]] - `calls` [EXTRACTED]
-- [[mt19937_64_11]] - `references` [EXTRACTED]
+- [[mt19937_64_9]] - `references` [EXTRACTED]
 - [[stand()]] - `calls` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

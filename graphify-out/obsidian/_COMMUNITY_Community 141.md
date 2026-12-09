@@ -1,11 +1,11 @@
 ---
 type: community
-members: 44
+members: 49
 ---
 
 # Community 141
 
-**Members:** 44 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
 - [[dot-contains()_1]] - code - include/fieldgeom/core/ivec.h
 - [[dot-contains()_2]] - code - include/fieldgeom/core/interval.h
 - [[dot-hi()]] - code - include/fieldgeom/core/interval.h
@@ -25,6 +24,7 @@ Where its members come from:
 - [[dot-solve()]] - code - src/brep/bezier.cpp
 - [[Dir2]] - code - include/fieldgeom/brep/kernel.h
 - [[Interval]] - code - include/fieldgeom/core/interval.h
+- [[Nearest]] - code - include/fieldgeom/brep/kernel.h
 - [[Range_5]] - code
 - [[Root]] - code - include/fieldgeom/brep/kernel.h
 - [[above()]] - code - src/brep/trim.cpp
@@ -33,18 +33,21 @@ Where its members come from:
 - [[c_2]] - code - include/fieldgeom/brep/kernel.h
 - [[certainly_less()]] - code - include/fieldgeom/core/interval.h
 - [[direction()]] - code - include/fieldgeom/core/ivec.h
+- [[distance_3]] - code - include/fieldgeom/brep/kernel.h
+- [[dot()_2]] - code - include/fieldgeom/core/ivec.h
 - [[horner()]] - code - src/brep/kernel.cpp
 - [[horner_slope()]] - code - src/brep/kernel.cpp
 - [[hull()]] - code - include/fieldgeom/core/interval.h
 - [[intersect()]] - code - src/brep/kernel.cpp
-- [[interval.h]] - code - include/fieldgeom/core/interval.h
 - [[is()]] - code - include/fieldgeom/core/interval.h
+- [[make_stretch()]] - code - src/brep/face_set_build.cpp
 - [[max()]] - code - include/fieldgeom/core/interval.h
 - [[min()]] - code - include/fieldgeom/core/interval.h
 - [[norm()_1]] - code - include/fieldgeom/core/ivec.h
-- [[operator-()]] - code - include/fieldgeom/core/interval.h
+- [[operator+()_1]] - code - include/fieldgeom/core/ivec.h
+- [[point_4]] - code - include/fieldgeom/brep/kernel.h
 - [[possibly_less()]] - code - include/fieldgeom/core/interval.h
-- [[product()]] - code - include/fieldgeom/core/interval.h
+- [[prepare_torus()]] - code - src/brep/face_set_build.cpp
 - [[quadratic()]] - code - src/brep/kernel.cpp
 - [[ray_cast()]] - code - src/query/query.cpp
 - [[ray_hits()]] - code - src/brep/kernel.cpp
@@ -53,8 +56,10 @@ Where its members come from:
 - [[sign_of()]] - code - src/brep/bezier.cpp
 - [[simple]] - code - include/fieldgeom/brep/kernel.h
 - [[span_7]] - code
+- [[uint8_t_2]] - code
 - [[value()]] - code - src/brep/bezier.cpp
-- [[vector_26]] - code
+- [[vector_22]] - code
+- [[where]] - code - include/fieldgeom/brep/kernel.h
 - [[width()]] - code - tests/prim_support.h
 - [[with_sign_of()]] - code - include/fieldgeom/prim/kernels.h
 - [[x_7]] - code - include/fieldgeom/brep/kernel.h
@@ -67,45 +72,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 322]]
-- 27 edges to [[_COMMUNITY_Community 12]]
+- 52 edges to [[_COMMUNITY_Community 322]]
+- 25 edges to [[_COMMUNITY_Community 12]]
 - 24 edges to [[_COMMUNITY_Community 6]]
-- 14 edges to [[_COMMUNITY_Community 22]]
-- 10 edges to [[_COMMUNITY_Community 284]]
+- 15 edges to [[_COMMUNITY_Community 284]]
 - 10 edges to [[_COMMUNITY_Community 17]]
 - 8 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 8 edges to [[_COMMUNITY_B-spline Forms]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 151]]
+- 7 edges to [[_COMMUNITY_B-spline Forms]]
+- 6 edges to [[_COMMUNITY_Community 51]]
 - 6 edges to [[_COMMUNITY_Community 320]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 151]]
-- 3 edges to [[_COMMUNITY_Community 330]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 114]]
 - 3 edges to [[_COMMUNITY_Community 175]]
-- 2 edges to [[_COMMUNITY_Community 196]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 293]]
 - 2 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 156]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 312]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 180]]
 - 1 edge to [[_COMMUNITY_Community 264]]
 - 1 edge to [[_COMMUNITY_Community 314]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 332]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 329]]
 - 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 361]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[Interval]] - degree 84, connects to 20 communities
-- [[dot-lo()]] - degree 56, connects to 14 communities
-- [[dot-hi()]] - degree 54, connects to 14 communities
-- [[interval.h]] - degree 27, connects to 5 communities
+- [[Interval]] - degree 84, connects to 21 communities
+- [[dot-lo()]] - degree 55, connects to 12 communities
+- [[dot-hi()]] - degree 53, connects to 11 communities
 - [[ray_hits()]] - degree 14, connects to 5 communities
+- [[make_stretch()]] - degree 7, connects to 4 communities

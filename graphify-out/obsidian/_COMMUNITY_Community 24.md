@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 23
 ---
 
 # Community 24
 
-**Members:** 29 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,31 +18,25 @@ Where its members come from:
 - [[dot-gather()]] - code - src/graph/fingerprint.cpp
 - [[dot-leaf()]] - code - src/graph/fingerprint.cpp
 - [[Counter_1]] - code - src/graph/fingerprint.cpp
-- [[Grow]] - code - src/graph/fingerprint.cpp
-- [[Kind_14]] - code
-- [[Leaf_9]] - code - src/graph/fingerprint.cpp
-- [[Max]] - code - src/graph/fingerprint.cpp
-- [[Min]] - code - src/graph/fingerprint.cpp
-- [[Negate]] - code - src/graph/fingerprint.cpp
+- [[Kind_13]] - code
 - [[Numbers_1]] - code - src/graph/fingerprint.cpp
-- [[Op]] - code - src/graph/fingerprint.cpp
 - [[Term]] - code - src/graph/fingerprint.cpp
-- [[array_9]] - code
-- [[at_20]] - code - src/graph/fingerprint.cpp
+- [[array_8]] - code
+- [[at_17]] - code - src/graph/fingerprint.cpp
 - [[by_2]] - code - src/graph/fingerprint.cpp
 - [[collect()]] - code - src/graph/fingerprint.cpp
 - [[frame_4]] - code - src/graph/fingerprint.cpp
 - [[in_5]] - code - src/graph/fingerprint.cpp
 - [[int64_t_6]] - code
-- [[kind_15]] - code - src/graph/fingerprint.cpp
-- [[name_20]] - code - src/graph/fingerprint.cpp
+- [[kind_14]] - code - src/graph/fingerprint.cpp
+- [[name_21]] - code - src/graph/fingerprint.cpp
 - [[op_4]] - code - src/graph/fingerprint.cpp
 - [[points_of()]] - code - src/graph/fingerprint.cpp
 - [[reach_3]] - code - src/graph/fingerprint.cpp
 - [[size_6]] - code - src/graph/fingerprint.cpp
-- [[solid_8]] - code - src/graph/fingerprint.cpp
+- [[solid_7]] - code - src/graph/fingerprint.cpp
 - [[steps()_1]] - code - src/graph/fingerprint.cpp
-- [[vector_57]] - code
+- [[vector_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,16 +46,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 169]]
+- 11 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 154]]
 - 2 edges to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 349]]
+- 1 edge to [[_COMMUNITY_Community 317]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[Term]] - degree 25, connects to 3 communities
+- [[Term]] - degree 25, connects to 5 communities
 - [[collect()]] - degree 9, connects to 3 communities
 - [[Counter_1]] - degree 7, connects to 2 communities
 - [[points_of()]] - degree 6, connects to 2 communities
-- [[Op]] - degree 7, connects to 1 community
+- [[dot-leaf()]] - degree 7, connects to 1 community

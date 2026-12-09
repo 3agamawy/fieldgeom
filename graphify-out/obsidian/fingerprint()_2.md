@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
-location: "L349"
+community: "Community 316"
+location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_316
 ---
 
 # fingerprint()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:349](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:349)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:467](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:467)
 
 ```cpp
 Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
@@ -22,8 +22,7 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
   const Model alone = in_frame(model, solid, Frame3{});
   std::size_t dark = 0;
   for (const Face& f : alone.faces) {
-    const bool told = is_exact(alone, f) && is_exact(alone.surfaces[f.surface].kind);
-    dark += told ? 0 : 1;
+    dark += is_exact(alone, f) ? 0 : 1;  // exact or freeform, with every edge
   }
   if (dark != 0) {
     out.missing = std::to_string(dark) + " of " + std::to_string(alone.faces.size()) +
@@ -47,16 +46,17 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
+- [[TEST()_9]] - `calls` [INFERRED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[code_of()_1]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [INFERRED]
 - [[equation_text()]] - `calls` [INFERRED]
 - [[in_frame()]] - `calls` [EXTRACTED]
-- [[is_exact()_1]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [EXTRACTED]
 - [[seams_of()]] - `calls` [EXTRACTED]
 - [[seen_from()]] - `calls` [EXTRACTED]
-- [[uint32_t_63]] - `references` [EXTRACTED]
+- [[uint32_t_61]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_316

@@ -40,7 +40,7 @@ std::string fingerprint_code(std::string prefix, std::span<const std::int64_t> n
 - [[int64_t_2]] - `references` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[span_10]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[to_hex()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

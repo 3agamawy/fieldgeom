@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 300
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Model_20]] - code
-- [[Part]] - code - include/fieldgeom/io/importer.h
-- [[Units]] - code - include/fieldgeom/io/importer.h
-- [[angle_name]] - code - include/fieldgeom/io/importer.h
-- [[angle_to_rad]] - code - include/fieldgeom/io/importer.h
-- [[check_2]] - code - include/fieldgeom/io/importer.h
-- [[length_name]] - code - include/fieldgeom/io/importer.h
-- [[length_to_mm]] - code - include/fieldgeom/io/importer.h
-- [[model_21]] - code - include/fieldgeom/io/importer.h
-- [[name_27]] - code - include/fieldgeom/io/importer.h
-- [[source_8]] - code - include/fieldgeom/io/importer.h
-- [[stated_1]] - code - include/fieldgeom/io/importer.h
-- [[stated_tolerance]] - code - include/fieldgeom/io/importer.h
-- [[units_3]] - code - include/fieldgeom/io/importer.h
+- [[Curve]] - code - src/boundary/curves.h
+- [[a_4]] - code - src/boundary/curves.h
+- [[b_4]] - code - src/boundary/curves.h
+- [[bezier_1]] - code - src/boundary/curves.h
+- [[closed_3]] - code - src/boundary/curves.h
+- [[f_2]] - code - src/boundary/curves.h
+- [[hi_14]] - code - src/boundary/curves.h
+- [[kind_19]] - code - src/boundary/curves.h
+- [[lo_15]] - code - src/boundary/curves.h
+- [[on_1]] - code - src/boundary/curves.h
+- [[uint32_t_59]] - code
+- [[vector_77]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,12 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 248]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Part]] - degree 13, connects to 5 communities
-- [[Units]] - degree 8, connects to 2 communities
+- [[Curve]] - degree 19, connects to 5 communities

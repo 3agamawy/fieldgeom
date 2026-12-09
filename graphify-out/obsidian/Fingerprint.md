@@ -30,11 +30,11 @@ struct Fingerprint {
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[brepfingerprint.h]] - `contains` [EXTRACTED]
-- [[code_2]] - `defines` [EXTRACTED]
+- [[code_1]] - `defines` [EXTRACTED]
 - [[complete_2]] - `defines` [EXTRACTED]
 - [[equation]] - `defines` [EXTRACTED]
 - [[frame_1]] - `defines` [EXTRACTED]
 - [[missing]] - `defines` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

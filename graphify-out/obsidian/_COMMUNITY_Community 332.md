@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 332
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Nearest]] - code - include/fieldgeom/brep/kernel.h
-- [[distance_5]] - code - include/fieldgeom/brep/kernel.h
-- [[point_9]] - code - include/fieldgeom/brep/kernel.h
-- [[uint8_t_6]] - code
-- [[where]] - code - include/fieldgeom/brep/kernel.h
+- [[Array_12]] - code - include/fieldgeom/core/json_value.h
+- [[Bool]] - code - include/fieldgeom/core/json_value.h
+- [[Null]] - code - include/fieldgeom/core/json_value.h
+- [[Number]] - code - include/fieldgeom/core/json_value.h
+- [[Object]] - code - include/fieldgeom/core/json_value.h
+- [[String_113]] - code - include/fieldgeom/core/json_value.h
+- [[Type]] - code - include/fieldgeom/core/json_value.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[Nearest]] - degree 7, connects to 3 communities
+- [[Type]] - degree 9, connects to 2 communities

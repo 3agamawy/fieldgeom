@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 22
 ---
 
 # Community 248
 
-**Members:** 15 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Edge_1]] - code - include/fieldgeom/brep/model.h
-- [[SourceRef]] - code - include/fieldgeom/core/diagnostic.h
-- [[Vertex]] - code - include/fieldgeom/brep/model.h
-- [[curve_12]] - code - include/fieldgeom/brep/model.h
-- [[entity_id]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type]] - code - include/fieldgeom/core/diagnostic.h
-- [[point_6]] - code - include/fieldgeom/brep/model.h
-- [[same_sense_1]] - code - include/fieldgeom/brep/model.h
-- [[source_6]] - code - include/fieldgeom/brep/model.h
-- [[source_7]] - code - include/fieldgeom/brep/model.h
-- [[string_view_17]] - code
-- [[t0_4]] - code - include/fieldgeom/brep/model.h
-- [[t1_4]] - code - include/fieldgeom/brep/model.h
-- [[v0_4]] - code - include/fieldgeom/brep/model.h
-- [[v1_4]] - code - include/fieldgeom/brep/model.h
+- [[dot-__del__()]] - code - python/fieldgeom/__init__.py
+- [[dot-__del__()_1]] - code - python/fieldgeom/__init__.py
+- [[dot-__del__()_2]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_3]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_4]] - code - python/fieldgeom/__init__.py
+- [[dot-__init__()_5]] - code - python/fieldgeom/__init__.py
+- [[dot-changed()]] - code - python/fieldgeom/__init__.py
+- [[dot-load()_4]] - code - python/fieldgeom/__init__.py
+- [[dot-load_bytes()]] - code - python/fieldgeom/__init__.py
+- [[dot-simulate()_2]] - code - python/fieldgeom/__init__.py
+- [[A STEP file or a shape file.]] - rationale - python/fieldgeom/__init__.py
+- [[A part, a fixture or anything else that was loaded.]] - rationale - python/fieldgeom/__init__.py
+- [[Engine_2]] - code - python/fieldgeom/__init__.py
+- [[Motions_1]] - code - python/fieldgeom/__init__.py
+- [[Motions of a tool. Make them once and use them often they stay on the GPU.…]] - rationale - python/fieldgeom/__init__.py
+- [[Result_1]] - code - python/fieldgeom/__init__.py
+- [[Scene_2]] - code - python/fieldgeom/__init__.py
+- [[Scores every motion against every version of the part. around (scene, place)…]] - rationale - python/fieldgeom/__init__.py
+- [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - rationale - python/fieldgeom/__init__.py
+- [[Stays loaded, with what it has prepared, for as long as it is kept.]] - rationale - python/fieldgeom/__init__.py
+- [[The same design with other sizes.]] - rationale - python/fieldgeom/__init__.py
+- [[_said()]] - code - python/fieldgeom/__init__.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,21 +45,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 284]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 12 edges to [[_COMMUNITY_Community 258]]
 
 ## Top bridge nodes
-- [[SourceRef]] - degree 22, connects to 12 communities
-- [[Edge_1]] - degree 11, connects to 3 communities
-- [[Vertex]] - degree 6, connects to 3 communities
+- [[Scene_2]] - degree 9, connects to 1 community
+- [[_said()]] - degree 9, connects to 1 community
+- [[Engine_2]] - degree 8, connects to 1 community
+- [[dot-simulate()_2]] - degree 7, connects to 1 community
+- [[Motions_1]] - degree 6, connects to 1 community

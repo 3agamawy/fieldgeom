@@ -25,9 +25,9 @@ Where its members come from:
 - [[GpuUse_3]] - code
 - [[Impl]] - code
 - [[Range_4]] - code
-- [[Sample_6]] - code
+- [[Sample_7]] - code
 - [[span_4]] - code
-- [[unique_ptr_3]] - code
+- [[unique_ptr_1]] - code
 
 ## Live Query (requires Dataview plugin)
 

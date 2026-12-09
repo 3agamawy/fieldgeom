@@ -26,18 +26,18 @@ Where its members come from:
 - [[Model_10]] - code
 - [[TEST()_8]] - code - tests/shell_test.cpp
 - [[Touching]] - code - tests/shell_test.cpp
-- [[at_14]] - code - tests/shell_test.cpp
+- [[at_13]] - code - tests/shell_test.cpp
 - [[expect_distance()]] - code - tests/shell_test.cpp
-- [[function_5]] - code
+- [[function_4]] - code
 - [[in_box()]] - code - tests/shell_test.cpp
 - [[in_disc()]] - code - tests/shell_test.cpp
 - [[mt19937_64_1]] - code
-- [[name_18]] - code - tests/shell_test.cpp
+- [[name_15]] - code - tests/shell_test.cpp
 - [[profile_3]] - code - tests/shell_test.cpp
 - [[same()]] - code - tests/shell_test.cpp
 - [[touching()]] - code - tests/shell_test.cpp
 - [[turn()]] - code - tests/shell_test.cpp
-- [[vector_42]] - code
+- [[vector_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,9 +51,9 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 230]]
 - 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
 - [[TEST()_8]] - degree 18, connects to 4 communities

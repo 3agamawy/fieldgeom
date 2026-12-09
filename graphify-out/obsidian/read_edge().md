@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L220"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:220](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:220)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:360](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:360)
 
 ```cpp
 void read_edge(Line& line, Model& m) {
@@ -34,28 +34,15 @@ void read_edge(Line& line, Model& m) {
     if (!(e.t1 > 0.0)) return line.fail();
     c.frame = line.frame(from, any_perpendicular(along / e.t1), along / e.t1);
   } else if (line.take("spline")) {
-    read_spline(line, m, c, e);
+    read_spline(line, m, c, &e);
     ends();
   } else {
-    const bool circle = line.take("circle");
-    c.kind = circle                   ? CurveKind::Circle
-             : line.take("ellipse")   ? CurveKind::Ellipse
-             : line.take("hyperbola") ? CurveKind::Hyperbola
-             : line.take("parabola")  ? CurveKind::Parabola
-                                      : CurveKind::Unsupported;
-    if (c.kind == CurveKind::Unsupported) return line.fail();
-    const Vec3 o = line.vector("o=");
-    const Vec3 x = circle ? Vec3{} : line.vector("x=");
-    const Vec3 z = line.vector("z=");
-    c.frame = circle ? line.frame(o, z) : line.frame(o, z, x);
-    const bool two = c.kind == CurveKind::Ellipse || c.kind == CurveKind::Hyperbola;
-    c.params[0] = line.number(circle ? "r=" : (two ? "a=" : "f="));
-    if (two) c.params[1] = line.number("b=");
+    read_conic(line, c, false);
     ends();
-    if (!line.good() || !(c.params[0] > 0.0) || (two && !(c.params[1] > 0.0))) return line.fail();
+    if (!line.good()) return;
     e.t0 = parameter_of(c, m.vertices[e.v0].point);
     e.t1 = e.v0 == e.v1 ? e.t0 : parameter_of(c, m.vertices[e.v1].point);
-    const bool turns = circle || c.kind == CurveKind::Ellipse;
+    const bool turns = c.kind == CurveKind::Circle || c.kind == CurveKind::Ellipse;
     if (turns && e.t1 <= e.t0) e.t1 += 360.0 / kDegrees;
     if (!(e.t1 > e.t0)) return line.fail();
   }
@@ -71,6 +58,7 @@ void read_edge(Line& line, Model& m) {
 - [[Model_15]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[read_conic()]] - `calls` [EXTRACTED]
 - [[read_equation()]] - `calls` [EXTRACTED]
 - [[read_spline()]] - `calls` [EXTRACTED]
 

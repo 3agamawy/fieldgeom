@@ -148,11 +148,11 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_3]] - `contains` [EXTRACTED]
+- [[BOUND_2]] - `contains` [EXTRACTED]
 - [[Branch]] - `contains` [EXTRACTED]
 - [[CAP]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]
-- [[INSIDE_1]] - `contains` [EXTRACTED]
+- [[INSIDE_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LESS_1]] - `contains` [EXTRACTED]
 - [[MORE_1]] - `contains` [EXTRACTED]

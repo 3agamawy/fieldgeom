@@ -28,9 +28,9 @@ struct Side {
 
 ## Connections
 - [[Part_1]] - `references` [EXTRACTED]
-- [[a_4]] - `defines` [EXTRACTED]
+- [[a_3]] - `defines` [EXTRACTED]
 - [[after_1]] - `defines` [EXTRACTED]
-- [[b_4]] - `defines` [EXTRACTED]
+- [[b_3]] - `defines` [EXTRACTED]
 - [[band_2]] - `defines` [EXTRACTED]
 - [[before_2]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]

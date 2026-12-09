@@ -17,26 +17,26 @@ Where its members come from:
 - [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - code
 - [[AlongAFaceAndNonsense]] - code
 - [[Arc_2]] - code - src/brep/trim.cpp
-- [[Formula_10]] - code - tests/ray_test.cpp
+- [[Formula_12]] - code - tests/ray_test.cpp
 - [[Kind]] - code - src/brep/trim.cpp
 - [[Known]] - code - tests/ray_test.cpp
 - [[Ray_1]] - code - src/brep/trim.cpp
 - [[Rim]] - code - src/brep/trim.cpp
 - [[Ruling]] - code - src/brep/trim.cpp
-- [[Scene_20]] - code
+- [[Scene_18]] - code
 - [[StartsInsideAndInAHollow]] - code
-- [[TEST()_21]] - code - tests/ray_test.cpp
+- [[TEST()_20]] - code - tests/ray_test.cpp
 - [[Tube_2]] - code - src/brep/trim.cpp
-- [[box()_1]] - code - tests/ray_test.cpp
-- [[centre_6]] - code - tests/ray_test.cpp
+- [[box()_2]] - code - tests/ray_test.cpp
+- [[centre_7]] - code - tests/ray_test.cpp
 - [[file_2]] - code - tests/ray_test.cpp
-- [[formula_11]] - code - tests/ray_test.cpp
+- [[formula_13]] - code - tests/ray_test.cpp
 - [[known()]] - code - tests/ray_test.cpp
 - [[load()_1]] - code - tests/ray_test.cpp
 - [[normal_5]] - code - tests/brep_support.h
 - [[reach_4]] - code - tests/ray_test.cpp
 - [[shared_ptr_27]] - code
-- [[string_72]] - code
+- [[string_69]] - code
 - [[vector_79]] - code
 - [[walk()]] - code - tests/ray_test.cpp
 
@@ -55,7 +55,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Known]] - degree 8, connects to 2 communities
-- [[box()_1]] - degree 4, connects to 2 communities
+- [[box()_2]] - degree 4, connects to 2 communities
 - [[walk()]] - degree 4, connects to 2 communities
-- [[TEST()_21]] - degree 11, connects to 1 community
+- [[TEST()_20]] - degree 11, connects to 1 community
 - [[Kind]] - degree 6, connects to 1 community

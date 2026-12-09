@@ -28,9 +28,9 @@ struct XDiag {
 
 ## Connections
 - [[XFile]] - `references` [EXTRACTED]
-- [[code_4]] - `defines` [EXTRACTED]
-- [[id_11]] - `defines` [EXTRACTED]
-- [[line_4]] - `defines` [EXTRACTED]
+- [[code_3]] - `defines` [EXTRACTED]
+- [[id_8]] - `defines` [EXTRACTED]
+- [[line_3]] - `defines` [EXTRACTED]
 - [[n_2]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_16]] - `references` [EXTRACTED]

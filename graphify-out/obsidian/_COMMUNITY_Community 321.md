@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Radial]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[m_3]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[r_4]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[r_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[rho_2]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[up_1]] - code - include/fieldgeom/brep/brick_kernel.h
 

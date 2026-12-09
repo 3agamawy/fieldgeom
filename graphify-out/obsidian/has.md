@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 238"
-location: "L67"
+community: "Community 253"
+location: "L507"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_253
 ---
 
 # has
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:67)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:507](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:507)
 
 ```cpp
-  std::vector<std::uint8_t> has;    // per sector: a sample fell there
+  bool has;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_253

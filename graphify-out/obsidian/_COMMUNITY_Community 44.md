@@ -18,7 +18,7 @@ Where its members come from:
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[Cut]] - code - apps/web/src/viewport.ts
 - [[HUE_GLSL]] - code - apps/web/src/look.ts
-- [[INSIDE_1]] - code - apps/web/src/look.ts
+- [[INSIDE_2]] - code - apps/web/src/look.ts
 - [[LAYERS]] - code - apps/web/src/viewport.ts
 - [[LESS_1]] - code - apps/web/src/look.ts
 - [[Layer]] - code - apps/web/src/viewport.ts
@@ -53,5 +53,5 @@ SORT file.name ASC
 - [[look.ts]] - degree 33, connects to 4 communities
 - [[viewport.ts]] - degree 28, connects to 4 communities
 - [[hue()]] - degree 5, connects to 2 communities
-- [[INSIDE_1]] - degree 3, connects to 1 community
+- [[INSIDE_2]] - degree 3, connects to 1 community
 - [[LESS_1]] - degree 3, connects to 1 community

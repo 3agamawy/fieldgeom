@@ -35,8 +35,8 @@ struct Config {
 - [[most_bytes]] - `defines` [EXTRACTED]
 - [[port_1]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[size_t_26]] - `references` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
+- [[size_t_23]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 - [[threads_4]] - `defines` [EXTRACTED]
 - [[web_1]] - `defines` [EXTRACTED]
 

@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Spot]] - code - bench/freeform_trial.cu
-- [[at_21]] - code - bench/freeform_trial.cu
+- [[at_18]] - code - bench/freeform_trial.cu
 - [[u_4]] - code - bench/freeform_trial.cu
 - [[uu_1]] - code - bench/freeform_trial.cu
 - [[uv_2]] - code - bench/freeform_trial.cu
-- [[v_7]] - code - bench/freeform_trial.cu
+- [[v_8]] - code - bench/freeform_trial.cu
 - [[vv_1]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 352]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[Spot]] - degree 8, connects to 2 communities

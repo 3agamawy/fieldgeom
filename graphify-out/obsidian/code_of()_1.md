@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 41"
-location: "L258"
+community: "Community 316"
+location: "L367"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_316
 ---
 
 # code_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:258](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:258)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:367](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:367)
 
 ```cpp
 std::string code_of(const Model& m, Counter& counter, const Frame3& frame, bool complete) {
@@ -34,10 +34,10 @@ std::string code_of(const Model& m, Counter& counter, const Frame3& frame, bool 
 ## Connections
 - [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_21]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
-- [[string_85]] - `references` [EXTRACTED]
+- [[string_70]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_316

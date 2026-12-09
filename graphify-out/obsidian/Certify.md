@@ -27,7 +27,7 @@ enum class Certify : std::uint8_t { None, Witness, Exact };
 ## Connections
 - [[dot-ask()]] - `references` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Exact_3]] - `case_of` [EXTRACTED]
+- [[Exact_4]] - `case_of` [EXTRACTED]
 - [[None_1]] - `case_of` [EXTRACTED]
 - [[Witness]] - `case_of` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]

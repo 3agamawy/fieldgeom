@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/sha256.h"
 type: "code"
-community: "Community 256"
+community: "Community 96"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_96
 ---
 
 # .block()
@@ -26,4 +26,4 @@ tags:
 - [[Sha256finish()]] - `calls` [EXTRACTED]
 - [[Sha256update()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_96

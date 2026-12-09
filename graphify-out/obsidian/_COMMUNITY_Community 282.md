@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 282
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,22 +15,20 @@ Where its members come from:
 
 ## Members
 - [[dot-impl()]] - code - include/fieldgeom/boundary/table.h
-- [[FaceSet_16]] - code
+- [[FaceSet_15]] - code
 - [[Impl_3]] - code
 - [[Memory]] - code - include/fieldgeom/boundary/table.h
 - [[Memory_5]] - code
-- [[Model_16]] - code
+- [[Model_17]] - code
 - [[Table]] - code - include/fieldgeom/boundary/table.h
-- [[build()]] - code - src/boundary/table.cpp
-- [[model_17]] - code - include/fieldgeom/boundary/table.h
-- [[points_around()_1]] - code - tests/boundary_test.cpp
+- [[build()_1]] - code - src/boundary/table.cpp
+- [[model_18]] - code - include/fieldgeom/boundary/table.h
 - [[program_6]] - code - include/fieldgeom/boundary/table.h
 - [[seconds]] - code - include/fieldgeom/boundary/table.h
-- [[shared_ptr_26]] - code
-- [[solid_9]] - code - include/fieldgeom/boundary/table.h
-- [[string_64]] - code
-- [[unique_ptr_13]] - code
-- [[vector_72]] - code
+- [[shared_ptr_25]] - code
+- [[solid_8]] - code - include/fieldgeom/boundary/table.h
+- [[string_59]] - code
+- [[unique_ptr_10]] - code
 - [[why_4]] - code - include/fieldgeom/boundary/table.h
 
 ## Live Query (requires Dataview plugin)
@@ -45,16 +43,10 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[Table]] - degree 18, connects to 5 communities
-- [[points_around()_1]] - degree 7, connects to 5 communities
-- [[build()]] - degree 6, connects to 3 communities
+- [[Table]] - degree 18, connects to 6 communities
+- [[build()_1]] - degree 6, connects to 3 communities
 - [[Memory]] - degree 4, connects to 1 community
-- [[vector_72]] - degree 2, connects to 1 community

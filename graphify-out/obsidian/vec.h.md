@@ -128,7 +128,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[cross()_3]] - `contains` [EXTRACTED]
+- [[cross()_2]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[dot()_4]] - `contains` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]

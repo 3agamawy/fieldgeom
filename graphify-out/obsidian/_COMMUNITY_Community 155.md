@@ -29,8 +29,8 @@ Where its members come from:
 - [[BoundaryRun]] - code - include/fieldgeom/brep/patch.h
 - [[PatchTracer]] - code - src/brep/patch_trim.cpp
 - [[Sample_2]] - code - src/brep/patch_trim.cpp
-- [[at_9]] - code - include/fieldgeom/brep/patch.h
-- [[at_10]] - code - src/brep/patch_trim.cpp
+- [[at_8]] - code - include/fieldgeom/brep/patch.h
+- [[at_9]] - code - src/brep/patch_trim.cpp
 - [[closed_]] - code - src/brep/patch_trim.cpp
 - [[e_1]] - code - src/brep/patch_trim.cpp
 - [[f_1]] - code - src/brep/patch_trim.cpp
@@ -39,7 +39,7 @@ Where its members come from:
 - [[hi_]] - code - src/brep/patch_trim.cpp
 - [[lo_]] - code - src/brep/patch_trim.cpp
 - [[near_]] - code - src/brep/patch_trim.cpp
-- [[off_2]] - code - src/brep/patch_trim.cpp
+- [[off_1]] - code - src/brep/patch_trim.cpp
 - [[pieces__1]] - code - src/brep/patch_trim.cpp
 - [[point_]] - code - src/brep/patch_trim.cpp
 - [[samples_]] - code - src/brep/patch_trim.cpp
@@ -47,7 +47,7 @@ Where its members come from:
 - [[span_11]] - code
 - [[steps]] - code - include/fieldgeom/brep/patch.h
 - [[t_1]] - code - src/brep/patch_trim.cpp
-- [[vector_33]] - code
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 

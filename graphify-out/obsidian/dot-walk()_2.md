@@ -112,6 +112,6 @@ tags:
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Sample_2]] - `references` [EXTRACTED]
 - [[point_at()_3]] - `calls` [INFERRED]
-- [[vector_33]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

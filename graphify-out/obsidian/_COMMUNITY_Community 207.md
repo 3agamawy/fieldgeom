@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[AShortArcStaysWithinItsBound]] - code
 - [[AnEllipseInPiecesIsTheEllipse]] - code
-- [[Bezier_1]] - code
+- [[Bezier]] - code
 - [[CrossingsOfAPlaneAreTheSignChanges]] - code
 - [[CurvesThatCannotBeReadAreRefusedWithAReason]] - code
 - [[PointsOnTheCurveAtItsEndsAndAtACorner]] - code
@@ -31,7 +31,6 @@ Where its members come from:
 - [[hyperbola_ref()]] - code - tests/bezier_test.cpp
 - [[mt19937_64_4]] - code
 - [[mt19937_64_5]] - code
-- [[on_stand_in()]] - code - tests/bezier_test.cpp
 - [[parabola_ref()]] - code - tests/bezier_test.cpp
 - [[query_point()]] - code - tests/bezier_test.cpp
 - [[random_direction()]] - code - tests/bezier_test.cpp
@@ -40,6 +39,7 @@ Where its members come from:
 - [[random_spline()]] - code - tests/bezier_test.cpp
 - [[random_turn()]] - code - tests/bezier_test.cpp
 - [[sample()]] - code - tests/bezier_test.cpp
+- [[size_4]] - code - tests/bezier_test.cpp
 - [[spline_at()]] - code - tests/bezier_test.cpp
 - [[spline_ref()]] - code - tests/bezier_test.cpp
 - [[to_segment()]] - code - tests/bezier_test.cpp
@@ -55,12 +55,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 12 edges to [[_COMMUNITY_Community 108]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 320]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 320]]
 - 6 edges to [[_COMMUNITY_Community 30]]
 - 5 edges to [[_COMMUNITY_Community 267]]
-- 3 edges to [[_COMMUNITY_Community 272]]
-- 2 edges to [[_COMMUNITY_Community 235]]
+- 3 edges to [[_COMMUNITY_Community 235]]
+- 3 edges to [[_COMMUNITY_Community 70]]
 - 2 edges to [[_COMMUNITY_Community 355]]
 - 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 14]]
@@ -68,22 +68,25 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 6]]
 - 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 271]]
 - 2 edges to [[_COMMUNITY_Community 34]]
 - 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
 - [[between()]] - degree 30, connects to 13 communities
-- [[random_point()]] - degree 20, connects to 11 communities
-- [[bezier_test.cpp]] - degree 32, connects to 7 communities
-- [[TEST()_11]] - degree 28, connects to 4 communities
+- [[random_point()]] - degree 20, connects to 12 communities
+- [[bezier_test.cpp]] - degree 32, connects to 10 communities
+- [[TEST()_11]] - degree 28, connects to 5 communities
 - [[query_point()]] - degree 8, connects to 2 communities

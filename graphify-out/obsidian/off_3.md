@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 183"
-location: "L257"
+community: "Community 214"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_214
 ---
 
 # off
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:257](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:257)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:65)
 
 ```cpp
-  float s;        // the signed distance to the surface, positive outside the solid
-  V3 n;           // the unit normal of the surface's own side
-  float off;      // the distance along n
+  float at[3];            // the origin of the shape, from the design's centre
+  float off;              // its value is off by at most off * (|q| + size)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FootF]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_214

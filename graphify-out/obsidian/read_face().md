@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L267"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:267](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:267)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:394](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:394)
 
 ```cpp
 void read_face(Line& line, Model& m) {
@@ -27,6 +27,12 @@ void read_face(Line& line, Model& m) {
     const Vec3 n = line.vector("n=");
     const double d = line.number("d=");
     s.frame = line.frame(d * n, n);
+  } else if (line.take("bspline")) {
+    read_bspline(line, m, s);
+  } else if (line.take("revolution")) {
+    read_swept(line, m, s, true);
+  } else if (line.take("extrusion")) {
+    read_swept(line, m, s, false);
   } else if (line.take("sphere")) {
     s.kind = SurfaceKind::Sphere;
     s.frame.origin = line.vector("o=");
@@ -77,6 +83,8 @@ void read_face(Line& line, Model& m) {
 - [[Line]] - `references` [EXTRACTED]
 - [[Model_15]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[read_bspline()]] - `calls` [EXTRACTED]
 - [[read_equation()]] - `calls` [EXTRACTED]
+- [[read_swept()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

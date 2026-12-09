@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 122"
+community: "Community 238"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_238
 ---
 
 # Model
@@ -57,20 +57,20 @@ struct Model {
 - [[PatchTable]] - `references` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[add_samples()]] - `references` [EXTRACTED]
-- [[bytes]] - `defines` [EXTRACTED]
-- [[id_1]] - `defines` [EXTRACTED]
+- [[bytes_1]] - `defines` [EXTRACTED]
+- [[id_9]] - `defines` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
 - [[load]] - `defines` [EXTRACTED]
-- [[mutex_9]] - `defines` [EXTRACTED]
-- [[mutex]] - `references` [EXTRACTED]
-- [[name_6]] - `defines` [EXTRACTED]
+- [[mutex_11]] - `defines` [EXTRACTED]
+- [[mutex_5]] - `references` [EXTRACTED]
+- [[name_19]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
 - [[table_1]] - `defines` [EXTRACTED]
 - [[uint64_t_5]] - `references` [EXTRACTED]
-- [[unique_ptr_2]] - `references` [EXTRACTED]
-- [[view_5]] - `defines` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[view_12]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_238

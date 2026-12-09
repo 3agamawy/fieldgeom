@@ -24,6 +24,6 @@ in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldg
 
 ## Connections
 - [[Kind]] - `case_of` [EXTRACTED]
-- [[TEST()_21]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

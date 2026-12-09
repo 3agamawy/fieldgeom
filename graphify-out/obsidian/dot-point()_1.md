@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 320"
+community: "Community 41"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_41
 ---
 
 # .point()
@@ -22,11 +22,12 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:83](vscode://file/C:/Use
 <!-- context:end -->
 
 ## Connections
+- [[dot-curve()_2]] - `calls` [EXTRACTED]
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
+- [[dot-swept()_1]] - `calls` [EXTRACTED]
 - [[dot-vector()_1]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_41

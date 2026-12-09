@@ -28,7 +28,7 @@ tags:
 - [[Severity]] - `references` [EXTRACTED]
 - [[TEST()_7]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
+- [[uint64_t_24]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[write_summary()]] - `calls` [INFERRED]
 

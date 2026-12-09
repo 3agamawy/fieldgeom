@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 136"
-location: "L126"
+location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:126)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:181](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:181)
 
 ```cpp
   bool done() {

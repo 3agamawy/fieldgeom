@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 141"
+community: "Community 284"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_284
 ---
 
 # interval.h
@@ -255,7 +255,7 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[max()]] - `contains` [EXTRACTED]
 - [[min()]] - `contains` [EXTRACTED]
-- [[operator-()]] - `contains` [EXTRACTED]
+- [[operator-()_1]] - `contains` [EXTRACTED]
 - [[possibly_less()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[product()]] - `contains` [EXTRACTED]
@@ -264,4 +264,4 @@ Opening comment:
 - [[sqrt()]] - `contains` [EXTRACTED]
 - [[up()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_284

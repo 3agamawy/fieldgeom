@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 145"
+community: "Community 272"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_272
 ---
 
 # SurfaceOptions
@@ -35,7 +35,7 @@ struct SurfaceOptions {
 - [[extract()]] - `references` [EXTRACTED]
 - [[max_cells]] - `defines` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
-- [[tolerance_2]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[tolerance_3]] - `defines` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_272

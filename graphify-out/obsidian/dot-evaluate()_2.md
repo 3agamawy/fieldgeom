@@ -72,7 +72,7 @@ tags:
 - [[follow()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]
-- [[string_13]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[string_61]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

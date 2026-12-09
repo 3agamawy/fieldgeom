@@ -60,7 +60,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheContentIdNamesTheSolidAndNothingElse]] - `references` [EXTRACTED]
 - [[TheFoldOfTheWedgeFallsBackToRays]] - `references` [EXTRACTED]
 - [[TheHierarchyChangesNothing]] - `references` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[changed()]] - `calls` [INFERRED]
 - [[expect_honest()]] - `calls` [EXTRACTED]

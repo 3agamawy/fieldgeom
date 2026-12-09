@@ -1,8 +1,8 @@
 ---
-source_file: "apps/fg/features.cpp"
+source_file: "apps/fg/model.cpp"
 type: "code"
 community: "Community 53"
-location: "L22"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,9 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:22)
+in [[fgmodel.cpp]] · [apps/fg/model.cpp:17](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/model.cpp:17)
 
 ```cpp
+// The shortest text that reads back as the same number.
 std::string text_of(double v) {
   char buffer[40];
   const auto end = std::to_chars(buffer, buffer + sizeof buffer, v).ptr;
@@ -26,8 +27,8 @@ std::string text_of(double v) {
 <!-- context:end -->
 
 ## Connections
-- [[features.cpp]] - `contains` [EXTRACTED]
+- [[edited()]] - `calls` [EXTRACTED]
+- [[fgmodel.cpp]] - `contains` [EXTRACTED]
 - [[string_92]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

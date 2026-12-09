@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 342"
+community: "Community 26"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_342
+  - community/Community_26
 ---
 
 # Stretch2
@@ -28,7 +28,7 @@ tags:
 - [[PatchExport]] - `contains` [EXTRACTED]
 - [[u0_2]] - `defines` [EXTRACTED]
 - [[u1_2]] - `defines` [EXTRACTED]
-- [[v0_5]] - `defines` [EXTRACTED]
-- [[v1_5]] - `defines` [EXTRACTED]
+- [[v0_6]] - `defines` [EXTRACTED]
+- [[v1_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_342
+#graphify/code #graphify/EXTRACTED #community/Community_26

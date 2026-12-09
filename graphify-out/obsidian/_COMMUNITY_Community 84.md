@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 30
 ---
 
 # Community 84
 
-**Members:** 22 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnostic]] - code - include/fieldgeom/core/diagnostic.h
-- [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
-- [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error_7]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[Severity]] - code - include/fieldgeom/core/diagnostic.h
-- [[Warning]] - code - include/fieldgeom/core/diagnostic.h
-- [[code_7]] - code - include/fieldgeom/core/diagnostic.h
-- [[effect]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_id_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[entity_type_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[line_6]] - code - include/fieldgeom/core/diagnostic.h
-- [[message_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[severity_1]] - code - include/fieldgeom/core/diagnostic.h
-- [[string_103]] - code
-- [[string_view_35]] - code
-- [[to_string()_4]] - code - src/core/diagnostic.cpp
-- [[uint32_t_78]] - code
-- [[uint32_t_79]] - code
-- [[uint64_t_42]] - code
+- [[dot-result()_1]] - code - include/fieldgeom/api/engine.h
+- [[Core_2]] - code
+- [[Engine_13]] - code
+- [[Enginecreate()]] - code - src/api/engine.cpp
+- [[Engineevaluate()]] - code - src/api/engine.cpp
+- [[Enginesimulate()]] - code - src/api/engine.cpp
+- [[Enginesurface()]] - code - src/api/engine.cpp
+- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
+- [[ImportJobImpl]] - code - src/api/engine.cpp
+- [[ImportJobImportJob()]] - code - src/api/engine.cpp
+- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
+- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
+- [[JobJob()]] - code - src/api/engine.cpp
+- [[LoadJobImpl]] - code - src/api/engine.cpp
+- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
+- [[LoadJobscene()]] - code - src/api/engine.cpp
+- [[Scene_26]] - code
+- [[SimulateJob]] - code - include/fieldgeom/api/engine.h
+- [[SimulateJobSimulateJob()]] - code - src/api/engine.cpp
+- [[SimulateJobresult()]] - code - src/api/engine.cpp
+- [[SurfaceJobSurfaceJob()]] - code - src/api/engine.cpp
+- [[engine.cpp]] - code - src/api/engine.cpp
+- [[formula_17]] - concept
+- [[result_7]] - code - src/api/engine.cpp
+- [[scene_27]] - code - src/api/engine.cpp
+- [[shared_ptr_35]] - code
+- [[source_10]] - code - src/api/engine.cpp
+- [[source_11]] - code - src/api/engine.cpp
+- [[unique_ptr_18]] - code
+- [[vector_114]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,20 +53,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 2 edges to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 16 edges to [[_COMMUNITY_Community 109]]
+- 13 edges to [[_COMMUNITY_Community 88]]
+- 8 edges to [[_COMMUNITY_Community 266]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 310]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 221]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 342]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 259]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 353]]
 
 ## Top bridge nodes
-- [[Diagnostic]] - degree 25, connects to 8 communities
-- [[Severity]] - degree 10, connects to 3 communities
-- [[Diagnosticsadd()]] - degree 9, connects to 3 communities
-- [[Diagnosticsadd_once()]] - degree 8, connects to 3 communities
-- [[Diagnosticscount()]] - degree 4, connects to 2 communities
+- [[engine.cpp]] - degree 54, connects to 14 communities
+- [[Engineevaluate()]] - degree 9, connects to 4 communities
+- [[shared_ptr_35]] - degree 10, connects to 3 communities
+- [[Enginesurface()]] - degree 7, connects to 3 communities
+- [[unique_ptr_18]] - degree 17, connects to 2 communities

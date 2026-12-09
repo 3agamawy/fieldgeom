@@ -28,7 +28,7 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_10]] - code - include/fieldgeom/feature/check.h
-- [[string_109]] - code
+- [[string_108]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
 - [[vector_118]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
@@ -42,7 +42,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 53]]

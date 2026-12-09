@@ -5,7 +5,7 @@ community: "Community 22"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_22
 ---
 
@@ -23,8 +23,9 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-curve()_2]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
+- [[dot-swept()_1]] - `calls` [EXTRACTED]
 - [[dot-turned()_1]] - `calls` [EXTRACTED]
 - [[dot-vector()_1]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
@@ -37,4 +38,4 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 - [[sphere_foot()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_22

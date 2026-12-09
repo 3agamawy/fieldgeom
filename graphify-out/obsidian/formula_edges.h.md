@@ -330,7 +330,7 @@ Opening comment:
 ## Connections
 - [[Edge]] - `contains` [EXTRACTED]
 - [[EdgeKind]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
+- [[dot()_3]] - `contains` [EXTRACTED]
 - [[edge_at()]] - `contains` [EXTRACTED]
 - [[edge_off()]] - `contains` [EXTRACTED]
 - [[foot_on()]] - `contains` [EXTRACTED]

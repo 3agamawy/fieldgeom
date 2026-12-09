@@ -27,9 +27,9 @@ std::string names(const std::vector<const fg::io::Occurrence*>& path) {
 
 ## Connections
 - [[Occurrence]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
+- [[TEST()_32]] - `calls` [EXTRACTED]
 - [[assembly_test.cpp]] - `contains` [EXTRACTED]
-- [[string_99]] - `references` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
 - [[vector_111]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 60"
-location: "L62"
+community: "Community 6"
+location: "L466"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_6
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:62)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:466](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:466)
 
 ```cpp
-  const Piece* pieces;
+  std::size_t pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patches]] - `defines` [EXTRACTED]
+- [[Undo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_6

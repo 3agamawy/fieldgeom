@@ -22,8 +22,8 @@ Where its members come from:
 - [[dot-range()]] - code - src/api/formula_evaluator.h
 - [[dot-range()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[Range_7]] - code
-- [[Sample_19]] - code
-- [[Scene_22]] - code
+- [[Sample_20]] - code
+- [[Scene_20]] - code
 - [[shared_ptr_30]] - code
 - [[since()_4]] - code - src/api/formula_evaluator.cpp
 - [[span_27]] - code
@@ -47,7 +47,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 232]]
 - 1 edge to [[_COMMUNITY_Community 25]]

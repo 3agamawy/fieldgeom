@@ -96,6 +96,6 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:152](vscode://file/C:/Users/3agamawy/fie
 - [[dot-corners()]] - `calls` [EXTRACTED]
 - [[dot-run()_8]] - `calls` [EXTRACTED]
 - [[Cutter]] - `method` [EXTRACTED]
-- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

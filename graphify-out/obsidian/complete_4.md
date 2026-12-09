@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/report.h"
+source_file: "include/fieldgeom/graph/fingerprint.h"
 type: "code"
-community: "Community 76"
-location: "L37"
+community: "Community 233"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_233
 ---
 
 # complete
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report.h]] · [include/fieldgeom/io/report.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/report.h:37)
+in [[graphfingerprint.h]] · [include/fieldgeom/graph/fingerprint.h:23](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/fingerprint.h:23)
 
 ```cpp
-  bool complete = true;  // false: the assembly has more nodes than were visited
+  std::string code;  // "FG1-FIELD-" and 128 bits in hexadecimal. Not complete: "FG1-FIELD-PART-"
+  bool complete = false;  // false: something of the part is not in the formula
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ModelExtent]] - `defines` [EXTRACTED]
+- [[Fingerprint_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_233

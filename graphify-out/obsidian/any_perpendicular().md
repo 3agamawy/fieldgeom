@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 7"
+community: "Community 243"
 location: "L8"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_7
+  - community/Community_243
 ---
 
 # any_perpendicular()
@@ -38,6 +38,7 @@ Vec3 any_perpendicular(Vec3 d) {
 
 ## Connections
 - [[dot-frame()_3]] - `calls` [INFERRED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
 - [[Readercurve_at()]] - `calls` [INFERRED]
 - [[Readerswept()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -45,7 +46,8 @@ Vec3 any_perpendicular(Vec3 d) {
 - [[own_frame()]] - `calls` [INFERRED]
 - [[random_frame()_2]] - `calls` [INFERRED]
 - [[read_edge()]] - `calls` [INFERRED]
+- [[read_swept()]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_7
+#graphify/code #graphify/INFERRED #community/Community_243

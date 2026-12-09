@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "bench/harness.cpp"
 type: "code"
-community: "Community 222"
-location: "L518"
+community: "Community 270"
+location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_270
 ---
 
 # run()
@@ -14,84 +14,63 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:518](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:518)
+in [[harness.cpp]] · [bench/harness.cpp:284](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:284)
 
 ```cpp
-bool run(const std::string& file, const Settings& settings) {
-  const auto engine = fg::api::Engine::create();
-  const auto load = engine->load_file(file);
-  const auto name = file.substr(file.find_last_of("/\\") + 1);
-  if (load->wait() != fg::api::JobState::Succeeded || load->scene() == nullptr ||
-      load->scene()->solids.empty()) {
-    std::printf("%s: no solid (%s)\n", name.c_str(), load->failure().c_str());
-    return false;
+int run(const Registry& registry, int argc, char** argv) {
+  const ParseOutcome parsed = parse_arguments(argc, argv);
+  if (parsed.help) {
+    std::cout << kUsage;
+    return 0;
   }
-  const std::shared_ptr<const fg::brep::FaceSet> set = load->scene()->solids[0].set;
-  std::vector<const PatchFace*> faces;
-  std::size_t leaves = 0;
-  int most = 0;
-  for (const fg::brep::PFace& f : set->data().faces) {
-    if (f.free != nullptr) {
-      faces.push_back(f.free.get());
-      leaves += f.free->leaves();
-      most = std::max(most, f.free->surface().size());
+  if (!parsed.error.empty()) {
+    std::cerr << "fg_bench: " << parsed.error << "\n" << kUsage;
+    return 2;
+  }
+  const Options& options = parsed.options;
+  if (options.list) {
+    for (const Benchmark& benchmark : registry.all()) {
+      std::cout << benchmark.name << "\n";
     }
+    return 0;
   }
-  if (faces.empty()) {
-    std::printf("%s: no freeform face\n", name.c_str());
-    return true;
-  }
-  const fg::Box3 box = set->info().bounds;
-  const Vec3 size = box.hi - box.lo;
-  std::printf("\n%s: %u faces, %zu freeform, %zu leaves, up to %d control points, %.0f mm\n",
-              name.c_str(), set->info().faces, faces.size(), leaves, most, norm(size));
-  const Clock::time_point start = Clock::now();
-  const fg::trial::Part part = fg::brep::PatchExport::part(faces, 0.5 * (box.lo + box.hi));
-  std::printf("  %zu pieces, %.1f MB, made in %.2f s on one thread\n", part.pieces.size(),
-              static_cast<double>(part.pieces.size() * sizeof(fg::trial::Piece) +
-                                  part.nodes.size() * sizeof(fg::trial::Node)) /
-                  1048576.0,
-              std::chrono::duration<double>(Clock::now() - start).count());
-  std::fflush(stdout);
-  std::mt19937_64 rng(0x5eed'0008);
-  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
-  bool good = true;
-  for (const bool near : {false, true}) {
-    std::vector<Vec3> points;
-    while (points.size() < settings.points) {
-      if (near) {
-        Vec3 at;
-        Vec3 normal;
-        const auto which = static_cast<std::size_t>(unit() * static_cast<double>(faces.size()));
-        if (fg::brep::PatchExport::place(*faces[which], unit, at, normal)) {
-          points.push_back(at + (2.0 * unit() - 1.0) * normal);
-        }
-      } else {
-        points.push_back({box.lo.x + (1.2 * unit() - 0.1) * size.x,
-                          box.lo.y + (1.2 * unit() - 0.1) * size.y,
-                          box.lo.z + (1.2 * unit() - 0.1) * size.z});
-      }
+  try {
+    const std::vector<Result> results = run_benchmarks(registry, options);
+    const BuildInfo build{version_string(), FG_BENCH_COMPILER, FG_BENCH_BUILD_TYPE};
+    const std::int64_t unix_time = std::chrono::duration_cast<std::chrono::seconds>(
+                                       std::chrono::system_clock::now().time_since_epoch())
+                                       .count();
+    const std::string document = to_json(build, options, results, peak_memory_bytes(), unix_time);
+    if (options.out_path.empty()) {
+      std::cout << document;
+      return 0;
     }
-    std::vector<fg::trial::Query> queries(points.size());
-    timed(points.size(), [&](std::size_t i) {
-      queries[i] = {points[i], edge(set->data(), points[i])};
-    });
-    good = measure(*set, part, faces, queries, settings, near ? "near" : "around") && good;
+    std::ofstream file(options.out_path, std::ios::binary);
+    file << document;
+    file.close();
+    if (!file) {
+      std::cerr << "fg_bench: could not write " << options.out_path << "\n";
+      return 1;
+    }
+    std::cerr << "fg_bench: wrote " << results.size() << " result(s) to " << options.out_path
+              << "\n";
+    return 0;
+  } catch (const std::exception& error) {
+    std::cerr << "fg_bench: " << error.what() << "\n";
+    return 1;
   }
-  return good;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-data()_1]] - `calls` [INFERRED]
-- [[FaceSet_1]] - `references` [INFERRED]
-- [[Settings_1]] - `references` [EXTRACTED]
-- [[edge()]] - `calls` [EXTRACTED]
-- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
-- [[measure()]] - `calls` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
-- [[timed()_1]] - `calls` [EXTRACTED]
+- [[dot-all()_2]] - `calls` [INFERRED]
+- [[Registry]] - `references` [EXTRACTED]
+- [[harness.cpp]] - `contains` [EXTRACTED]
+- [[parse_arguments()]] - `calls` [EXTRACTED]
+- [[peak_memory_bytes()]] - `calls` [EXTRACTED]
+- [[run_benchmarks()]] - `calls` [EXTRACTED]
+- [[to_json()_1]] - `calls` [EXTRACTED]
+- [[version_string()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_270

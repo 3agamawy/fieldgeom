@@ -1,12 +1,12 @@
 ---
-source_file: "bench/main.cpp"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 303"
-location: "L77"
+community: "Community 241"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_303
+  - community/Community_241
 ---
 
 # main()
@@ -14,23 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[benchmain.cpp]] · [bench/main.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp:77)
+in [[express_attrs.py]] · [tools/express_attrs.py:216](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:216)
 
-```cpp
-int main(int argc, char** argv) {
-  fg::bench::Registry registry;
-  // Benchmarks are added here, one registry.add(...) call each.
-  registry.add("p2.probe.bracket", [](fg::bench::Context& c) { probe_model(c, "bracket.stp"); });
-  registry.add("p2.probe.assembly",
-               [](fg::bench::Context& c) { probe_model(c, "assembly_nauo.stp"); });
-  return fg::bench::run(registry, argc, argv);
-}
+```python
+def main():
+    if len(sys.argv) < 3 or sys.argv[1] not in ('show', 'check'):
+        print(__doc__)
+        return 2
+    return cmd_show(sys.argv[2:]) if sys.argv[1] == 'show' else cmd_check(sys.argv[2:])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_2]] - `calls` [INFERRED]
-- [[benchmain.cpp]] - `contains` [EXTRACTED]
-- [[probe_model()]] - `calls` [EXTRACTED]
+- [[cmd_check()]] - `calls` [EXTRACTED]
+- [[cmd_show()]] - `calls` [EXTRACTED]
+- [[express_attrs.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_303
+#graphify/code #graphify/EXTRACTED #community/Community_241

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 169"
-location: "L46"
+community: "Community 12"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_12
 ---
 
 # pieces
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:46)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:57)
 
 ```cpp
-  std::size_t pieces = 0;
+  // An edge on a B-spline curve, a hyperbola or a parabola: its pieces in Data::curves. Then
+  // `st` says nothing.
+  std::uint32_t pieces = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder_3]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -2,7 +2,7 @@
 source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
 community: "Community 243"
-location: "L193"
+location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:193](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:193)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:257)
 
 ```cpp
-void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
+// The parameters `t` come only with an edge.
+void read_spline(Line& line, Model& m, Curve& c, Edge* e) {
   BSplineCurve b;
   const double degree = line.number("degree=");
-  const std::vector<double> t = line.list("t=");
+  const std::vector<double> t = e != nullptr ? line.list("t=") : std::vector<double>{0.0, 1.0};
   b.knots = line.list("knots=");
   if (line.take("weights=")) b.weights = line.list("");
   const std::vector<double> p = line.list("points=");
@@ -28,10 +29,8 @@ void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
   if (!line.good() || !(degree >= 1.0 && degree <= kMaxCurveDegree) ||
       degree != std::floor(degree) || t.size() != 2 || t[0] == t[1] || p.size() % 3 != 0 ||
       static_cast<double>(n) <= degree ||
-      b.knots.size() != n + static_cast<std::size_t>(degree) + 1 ||
-      (!b.weights.empty() && b.weights.size() != n) ||
-      !std::is_sorted(b.knots.begin(), b.knots.end()) || !(b.knots.front() < b.knots.back()) ||
-      std::any_of(b.weights.begin(), b.weights.end(), [](double w) { return !(w > 0.0); })) {
+      b.knots.size() != n + static_cast<std::size_t>(degree) + 1 || !weights_ok(b.weights, n) ||
+      !knots_ok(b.knots)) {
     return line.fail();
   }
   b.degree = static_cast<std::uint32_t>(degree);
@@ -39,19 +38,24 @@ void read_spline(Line& line, Model& m, Curve& c, Edge& e) {
   c.kind = CurveKind::BSpline;
   c.spline = static_cast<std::uint32_t>(m.splines.size());
   m.splines.push_back(std::move(b));
-  e.t0 = t[0];
-  e.t1 = t[1];
-  e.same_sense = t[1] > t[0];
+  if (e != nullptr) {
+    e->t0 = t[0];
+    e->t1 = t[1];
+    e->same_sense = t[1] > t[0];
+  }
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve_11]] - `references` [EXTRACTED]
+- [[Curve_14]] - `references` [EXTRACTED]
 - [[Edge_10]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
 - [[Model_15]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[knots_ok()]] - `calls` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
+- [[read_swept()]] - `calls` [EXTRACTED]
+- [[weights_ok()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

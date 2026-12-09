@@ -20,7 +20,7 @@ Where its members come from:
 - [[error_4]] - code - bench/harness.cpp
 - [[filter]] - code - bench/harness.h
 - [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
+- [[list_1]] - code - bench/harness.h
 - [[options_3]] - code - bench/harness.cpp
 - [[out_path]] - code - bench/harness.h
 - [[parse_arguments()]] - code - bench/harness.cpp
@@ -35,7 +35,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 270]]
-- 3 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 289]]
 - 2 edges to [[_COMMUNITY_Community 295]]
 - 1 edge to [[_COMMUNITY_Community 251]]
 

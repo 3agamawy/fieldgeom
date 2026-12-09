@@ -39,6 +39,6 @@ FG_HOT Edge edge_at(const Edge* edges, std::uint32_t i) {
 - [[close_look()]] - `calls` [INFERRED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 - [[in_space()]] - `calls` [INFERRED]
-- [[uint32_t_24]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_159

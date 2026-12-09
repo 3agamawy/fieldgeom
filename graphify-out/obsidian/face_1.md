@@ -35,7 +35,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:623](vscode://file/C:/Users/3agamawy
 - [[loops_1]] - `defines` [EXTRACTED]
 - [[out_4]] - `defines` [EXTRACTED]
 - [[probe_1]] - `defines` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

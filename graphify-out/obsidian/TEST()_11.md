@@ -31,7 +31,7 @@ graphify keeps one node for all the test cases of a file. They are:
 ## Connections
 - [[AShortArcStaysWithinItsBound]] - `references` [EXTRACTED]
 - [[AnEllipseInPiecesIsTheEllipse]] - `references` [EXTRACTED]
-- [[Bezier_1]] - `references` [EXTRACTED]
+- [[Bezier]] - `references` [EXTRACTED]
 - [[CrossingsOfAPlaneAreTheSignChanges]] - `references` [EXTRACTED]
 - [[CurvesThatCannotBeReadAreRefusedWithAReason]] - `references` [EXTRACTED]
 - [[PointsOnTheCurveAtItsEndsAndAtACorner]] - `references` [EXTRACTED]
@@ -53,7 +53,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[random_spline()]] - `calls` [EXTRACTED]
 - [[random_turn()]] - `calls` [EXTRACTED]
 - [[short_arc()]] - `calls` [INFERRED]
-- [[size_2]] - `calls` [EXTRACTED]
+- [[size_4]] - `calls` [EXTRACTED]
 - [[to_segment()]] - `calls` [EXTRACTED]
 - [[to_stand_in()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]

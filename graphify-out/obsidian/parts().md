@@ -33,7 +33,7 @@ std::vector<std::pair<std::string, Part>> parts() {
 - [[pair_6]] - `references` [EXTRACTED]
 - [[part_of()_1]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
-- [[vector_62]] - `references` [EXTRACTED]
+- [[string_53]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_254

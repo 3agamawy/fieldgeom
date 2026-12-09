@@ -447,11 +447,11 @@ Opening comment:
 
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
-- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
-- [[INSIDE_1]] - `imports` [EXTRACTED]
+- [[INSIDE_2]] - `imports` [EXTRACTED]
 - [[LAYER_NAMES]] - `contains` [EXTRACTED]
 - [[LESS_1]] - `imports` [EXTRACTED]
 - [[Layer]] - `imports` [EXTRACTED]

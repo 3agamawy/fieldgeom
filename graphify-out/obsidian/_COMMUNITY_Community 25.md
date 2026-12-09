@@ -1,11 +1,11 @@
 ---
 type: community
-members: 71
+members: 70
 ---
 
 # Community 25
 
-**Members:** 71 nodes
+**Members:** 70 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -41,31 +41,30 @@ Where its members come from:
 - [[dot-use()_3]] - code - src/compile/formula.cpp
 - [[Edge_11]] - code
 - [[Formula]] - code - include/fieldgeom/compile/formula.h
-- [[Formula_9]] - code
+- [[Formula_10]] - code
 - [[From]] - code - include/fieldgeom/compile/formula.h
 - [[Group_1]] - code - src/compile/formula.cpp
-- [[Leaf_11]] - code
+- [[Leaf_9]] - code
 - [[Maker]] - code - src/compile/formula.cpp
 - [[Op_5]] - code
 - [[Plate]] - code - src/compile/formula.cpp
 - [[Plates]] - code - src/compile/formula.cpp
 - [[Shape_1]] - code - include/fieldgeom/compile/formula.h
 - [[Shape_12]] - code
-- [[at_22]] - code - include/fieldgeom/compile/formula.h
+- [[at_19]] - code - include/fieldgeom/compile/formula.h
 - [[bounded_]] - code - src/compile/formula.cpp
 - [[cell_4]] - code - include/fieldgeom/compile/formula.h
-- [[centre_4]] - code - include/fieldgeom/compile/formula.h
-- [[edges_5]] - code - include/fieldgeom/compile/formula.h
-- [[face_19]] - code - include/fieldgeom/compile/formula.h
-- [[faces_7]] - code - src/compile/formula.cpp
-- [[formula.cpp]] - code - src/compile/formula.cpp
+- [[centre_5]] - code - include/fieldgeom/compile/formula.h
+- [[edges_4]] - code - include/fieldgeom/compile/formula.h
+- [[face_17]] - code - include/fieldgeom/compile/formula.h
+- [[faces_8]] - code - src/compile/formula.cpp
 - [[grown_1]] - code - include/fieldgeom/compile/formula.h
 - [[k_2]] - code - include/fieldgeom/compile/formula.h
 - [[kPlateFrom]] - code - include/fieldgeom/compile/formula.h
 - [[kSame]] - code - src/compile/formula.cpp
-- [[kind_16]] - code - include/fieldgeom/compile/formula.h
-- [[leaf_10]] - code - include/fieldgeom/compile/formula.h
-- [[leaf_12]] - code - src/compile/formula.cpp
+- [[kind_15]] - code - include/fieldgeom/compile/formula.h
+- [[leaf_8]] - code - include/fieldgeom/compile/formula.h
+- [[leaf_10]] - code - src/compile/formula.cpp
 - [[make_formula()]] - code - src/compile/formula.cpp
 - [[plates_1]] - code - include/fieldgeom/compile/formula.h
 - [[round_1]] - code - include/fieldgeom/compile/formula.h
@@ -73,17 +72,17 @@ Where its members come from:
 - [[shape_14]] - code - src/compile/formula.cpp
 - [[shape_of()]] - code - src/compile/formula.cpp
 - [[shapes]] - code - include/fieldgeom/compile/formula.h
-- [[size_t_28]] - code
+- [[size_t_26]] - code
 - [[spaces_1]] - code - include/fieldgeom/compile/formula.h
 - [[step_of()]] - code - src/compile/formula.cpp
 - [[steps_3]] - code - include/fieldgeom/compile/formula.h
-- [[string_54]] - code
+- [[string_48]] - code
 - [[turn_6]] - code - include/fieldgeom/compile/formula.h
 - [[uint32_t_49]] - code
 - [[uint32_t_50]] - code
 - [[used_3]] - code - src/compile/formula.cpp
-- [[vector_59]] - code
-- [[vector_60]] - code
+- [[vector_57]] - code
+- [[vector_58]] - code
 - [[with_edges_1]] - code - include/fieldgeom/compile/formula.h
 
 ## Live Query (requires Dataview plugin)
@@ -94,17 +93,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 114]]
 - 3 edges to [[_COMMUNITY_Community 214]]
 - 3 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
 - [[Formula]] - degree 19, connects to 3 communities
-- [[formula.cpp]] - degree 10, connects to 2 communities
-- [[Maker]] - degree 12, connects to 1 community
-- [[dot-add()_9]] - degree 10, connects to 1 community
-- [[shape_of()]] - degree 6, connects to 1 community
+- [[Maker]] - degree 12, connects to 2 communities
+- [[shape_of()]] - degree 6, connects to 2 communities
+- [[make_formula()]] - degree 5, connects to 2 communities
+- [[step_of()]] - degree 4, connects to 2 communities

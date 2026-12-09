@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 142"
-location: "L82"
+community: "Community 238"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_238
 ---
 
 # mutex
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:82)
+in [[service.cpp]] · [apps/service/service.cpp:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:134)
 
 ```cpp
+  io::TriangleMesh mesh;               // of a map
+  std::string name;                    // of its file
   std::mutex mutex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FormulaCard]] - `defines` [EXTRACTED]
+- [[Work]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_238

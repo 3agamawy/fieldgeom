@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 236"
+community: "Community 225"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_225
 ---
 
 # TEST()
@@ -28,4 +28,4 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[digest_of()]] - `calls` [EXTRACTED]
 - [[update_wanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_236
+#graphify/code #graphify/EXTRACTED #community/Community_225

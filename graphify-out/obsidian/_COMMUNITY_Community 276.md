@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 276
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-FileSource()]] - code - include/fieldgeom/io/source.h
-- [[dot-ok()_2]] - code - include/fieldgeom/io/source.h
-- [[dot-operator=()_5]] - code - include/fieldgeom/io/source.h
-- [[dot-read_at()_1]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_3]] - code - include/fieldgeom/io/source.h
-- [[dot-size()_4]] - code - include/fieldgeom/io/source.h
-- [[FileSource]] - code - include/fieldgeom/io/source.h
-- [[file_]] - code - include/fieldgeom/io/source.h
-- [[uint64_t_20]] - code
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[at()_1]] - code - tests/face_set_test.cpp
+- [[box_15]] - code - tests/face_set_test.cpp
+- [[cloud_1]] - code - tests/face_set_test.cpp
+- [[diagnostics_3]] - code - tests/face_set_test.cpp
+- [[file_1]] - code - tests/face_set_test.cpp
+- [[model_16]] - code - tests/face_set_test.cpp
+- [[program_5]] - code - tests/face_set_test.cpp
+- [[result_2]] - code - tests/face_set_test.cpp
+- [[set_5]] - code - tests/face_set_test.cpp
+- [[shared_ptr_24]] - code
+- [[string_56]] - code
+- [[tolerance_4]] - code - tests/face_set_test.cpp
+- [[twin_1]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,11 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 215]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 266]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes
-- [[FileSource]] - degree 13, connects to 4 communities
-- [[dot-size()_4]] - degree 3, connects to 1 community
+- [[Loaded]] - degree 24, connects to 8 communities
+- [[at()_1]] - degree 5, connects to 3 communities

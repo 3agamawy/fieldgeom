@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[NearT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dist_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[on_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[on]] - code - include/fieldgeom/brep/brick_parts.h
 - [[w_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[x_14]] - code - include/fieldgeom/brep/brick_parts.h
 

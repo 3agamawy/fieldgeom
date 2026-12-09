@@ -24,10 +24,10 @@ Where its members come from:
 - [[box_13]] - code - src/brep/patch_pieces.h
 - [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
 - [[error_3]] - code - src/brep/patch_pieces.h
-- [[nodes_3]] - code - src/brep/patch_pieces.h
-- [[parts_4]] - code - src/brep/patch_pieces.h
+- [[nodes_4]] - code - src/brep/patch_pieces.h
+- [[parts_3]] - code - src/brep/patch_pieces.h
 - [[rest_3]] - code - src/brep/patch_pieces.h
-- [[sides_1]] - code - src/brep/patch_pieces.h
+- [[sides_2]] - code - src/brep/patch_pieces.h
 - [[tree_1]] - code - src/brep/patch_pieces.h
 - [[tree_2]] - code - src/brep/patch_pieces.h
 - [[uint32_t_52]] - code

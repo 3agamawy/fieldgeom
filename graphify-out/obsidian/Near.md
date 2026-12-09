@@ -33,6 +33,6 @@ struct Near {
 - [[dist_2]] - `defines` [EXTRACTED]
 - [[loosened()]] - `references` [EXTRACTED]
 - [[w_2]] - `defines` [EXTRACTED]
-- [[y_15]] - `defines` [EXTRACTED]
+- [[y_14]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_324

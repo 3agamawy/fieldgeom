@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 47"
+community: "Community 67"
 location: "L70"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_67
 ---
 
 # C3: cut playback, 3-axis and 3+2
@@ -42,4 +42,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:70](vscode://file/C:/Users/3agamawy/fiel
 - [[Sweep methods LinearMoveSweep (C1), InvertedTrajectorySweep (C3, M4), alternatives in M4]] - `references` [EXTRACTED]
 - [[Tool sweeps behind an interface stock = base shape minus the union of swept tools]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_67

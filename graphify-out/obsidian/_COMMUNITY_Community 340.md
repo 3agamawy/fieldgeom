@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 340
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-product()_2]] - code - src/brep/patch_pieces.cpp
-- [[Range_3]] - code - src/brep/patch_pieces.cpp
-- [[middle_2]] - code - src/brep/patch_pieces.cpp
-- [[off_6]] - code - src/brep/patch_pieces.cpp
-- [[with_1]] - code - src/brep/patch_pieces.cpp
+- [[Trace]] - code - src/compile/formula_edges.cpp
+- [[dr]] - code - src/compile/formula_edges.cpp
+- [[dz_1]] - code - src/compile/formula_edges.cpp
+- [[r_5]] - code - src/compile/formula_edges.cpp
+- [[radius_7]] - code - src/compile/formula_edges.cpp
+- [[round_3]] - code - src/compile/formula_edges.cpp
+- [[z_18]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,9 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 296]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[dot-product()_2]] - degree 4, connects to 2 communities
-- [[Range_3]] - degree 5, connects to 1 community
+- [[Trace]] - degree 9, connects to 2 communities

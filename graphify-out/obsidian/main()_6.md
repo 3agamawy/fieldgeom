@@ -1,12 +1,12 @@
 ---
-source_file: "bench/formula_gaps.cpp"
+source_file: "bench/main.cpp"
 type: "code"
-community: "Community 345"
-location: "L122"
+community: "Community 303"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_303
 ---
 
 # main()
@@ -14,25 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
+in [[benchmain.cpp]] · [bench/main.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/main.cpp:77)
 
 ```cpp
 int main(int argc, char** argv) {
-  std::size_t count = 20000;
-  for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
-      count = static_cast<std::size_t>(std::atoll(argv[++i]));
-    } else {
-      look(argv[i], count);
-    }
-  }
-  return 0;
+  fg::bench::Registry registry;
+  // Benchmarks are added here, one registry.add(...) call each.
+  registry.add("p2.probe.bracket", [](fg::bench::Context& c) { probe_model(c, "bracket.stp"); });
+  registry.add("p2.probe.assembly",
+               [](fg::bench::Context& c) { probe_model(c, "assembly_nauo.stp"); });
+  return fg::bench::run(registry, argc, argv);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[dot-add()_2]] - `calls` [INFERRED]
+- [[benchmain.cpp]] - `contains` [EXTRACTED]
+- [[probe_model()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_303

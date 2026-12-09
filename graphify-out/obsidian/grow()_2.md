@@ -34,7 +34,7 @@ void grow(Extent& e, Vec3 p) {
 - [[Extent]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[extent_of()]] - `calls` [EXTRACTED]
-- [[merge()_1]] - `calls` [EXTRACTED]
+- [[merge()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

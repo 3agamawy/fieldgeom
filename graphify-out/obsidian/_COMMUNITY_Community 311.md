@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 311
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
-- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
-- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
-- [[StoredReport]] - code - tests/report_test.cpp
-- [[TestWithParamstdstring]] - code
-- [[The inspection tool fg inspect file --json]] - concept - docs/specs/P1.md
-- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
+- [[Json]] - code
+- [[One share of the points. The file is opened before the clock starts.]] - rationale - tools/race.py
+- [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[ask()_4]] - code - tools/race.py
+- [[collections]] - concept
+- [[main()_7]] - code - tools/samples_census.py
+- [[middle()]] - code - tools/race.py
+- [[samples_census.py]] - code - tools/samples_census.py
+- [[subprocess]] - concept
+- [[time]] - concept
+- [[worker()]] - code - tools/race.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,18 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 133]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 258]]
 
 ## Top bridge nodes
-- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - degree 6, connects to 3 communities
-- [[The inspection tool fg inspect file --json]] - degree 5, connects to 3 communities
-- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 3 communities
-- [[StoredReport]] - degree 5, connects to 2 communities
-- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - degree 5, connects to 2 communities
+- [[Json]] - degree 4, connects to 3 communities
+- [[time]] - degree 9, connects to 2 communities
+- [[samples_census.py]] - degree 8, connects to 2 communities
+- [[worker()]] - degree 6, connects to 2 communities
+- [[ask()_4]] - degree 4, connects to 1 community

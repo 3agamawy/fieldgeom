@@ -39,6 +39,6 @@ FG_HOT V into(const Step& l, const Point& p) {
 - [[in_space()]] - `calls` [EXTRACTED]
 - [[near_of()_1]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[read()_1]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_214

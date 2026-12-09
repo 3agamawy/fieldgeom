@@ -1,12 +1,12 @@
 ---
 source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 250"
+community: "Community 247"
 location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_250
+  - community/Community_247
 ---
 
 # TEST()
@@ -37,7 +37,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
 - [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
 - [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
-- [[Boundary_2]] - `references` [EXTRACTED]
+- [[Boundary_1]] - `references` [EXTRACTED]
 - [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
 - [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
 - [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
@@ -45,8 +45,8 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[between()]] - `calls` [INFERRED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
 - [[design()]] - `calls` [EXTRACTED]
-- [[points_around()_1]] - `calls` [EXTRACTED]
+- [[points_around()]] - `calls` [EXTRACTED]
 - [[put()_2]] - `calls` [INFERRED]
 - [[random_design()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_250
+#graphify/code #graphify/EXTRACTED #community/Community_247

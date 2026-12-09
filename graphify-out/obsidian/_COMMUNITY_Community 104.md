@@ -24,7 +24,7 @@ Where its members come from:
 - [[TEST()]] - code - tests/stl_test.cpp
 - [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
 - [[area()]] - code - tests/stl_test.cpp
-- [[array_4]] - code
+- [[array_3]] - code
 - [[binary()]] - code - tests/stl_test.cpp
 - [[finite()]] - code - src/io/stl.cpp
 - [[map]] - code
@@ -42,7 +42,7 @@ Where its members come from:
 - [[triangles]] - code - include/fieldgeom/io/stl.h
 - [[uint32_t_2]] - code
 - [[uint32_t_3]] - code
-- [[vector_6]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,10 +52,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 225]]
+- 7 edges to [[_COMMUNITY_Community 46]]
 - 4 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 238]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes

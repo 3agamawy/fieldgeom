@@ -2,7 +2,7 @@
 source_file: "docs/reports/FINGERPRINT.md"
 type: "document"
 community: "Community 229"
-location: "L82"
+location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FINGERPRINT_4|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
+> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
 > **What it does not do**
 >
 > - The same shape with its faces cut up in another way gets another code. Two CAD systems may do
@@ -26,7 +26,7 @@ tags:
 > - A STEP file does not give one formula yet, only the list of its faces, edges and corners.
 > - The equation is checked with the engine's own code, which gets nothing but the text.
 
-Open in VS Code: [docs/reports/FINGERPRINT.md:82](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FINGERPRINT.md:82)
+Open in VS Code: [docs/reports/FINGERPRINT.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FINGERPRINT.md:96)
 <!-- context:end -->
 
 ## Connections

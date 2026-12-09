@@ -42,7 +42,7 @@ struct SurfaceGeom {
 - [[foot()_3]] - `references` [EXTRACTED]
 - [[frame_5]] - `defines` [EXTRACTED]
 - [[implicit()]] - `references` [EXTRACTED]
-- [[k_4]] - `defines` [EXTRACTED]
+- [[k_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[kind_18]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]

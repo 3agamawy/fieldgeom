@@ -111,6 +111,6 @@ __device__ void look(const View& v, const Piece& piece, const double3& at, State
 - [[double3]] - `references` [EXTRACTED]
 - [[evaluate()_1]] - `calls` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_3]] - `calls` [EXTRACTED]
+- [[inside()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

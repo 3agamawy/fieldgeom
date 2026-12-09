@@ -35,7 +35,7 @@ struct XShell {
 - [[f]] - `defines` [EXTRACTED]
 - [[faces_4]] - `defines` [EXTRACTED]
 - [[genus]] - `defines` [EXTRACTED]
-- [[id_5]] - `defines` [EXTRACTED]
+- [[id_2]] - `defines` [EXTRACTED]
 - [[is_void]] - `defines` [EXTRACTED]
 - [[l]] - `defines` [EXTRACTED]
 - [[misoriented]] - `defines` [EXTRACTED]
@@ -45,6 +45,6 @@ struct XShell {
 - [[uint32_t_16]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
 - [[v_3]] - `defines` [EXTRACTED]
-- [[vector_4]] - `references` [EXTRACTED]
+- [[vector_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_134

@@ -29,8 +29,8 @@ struct Foot {
 
 ## Connections
 - [[V]] - `references` [EXTRACTED]
-- [[at_17]] - `defines` [EXTRACTED]
-- [[face_14]] - `defines` [EXTRACTED]
+- [[at_15]] - `defines` [EXTRACTED]
+- [[face_12]] - `defines` [EXTRACTED]
 - [[out_6]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[uint32_t_39]] - `references` [EXTRACTED]

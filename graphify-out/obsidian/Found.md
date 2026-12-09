@@ -33,13 +33,13 @@ in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fie
 - [[dot-add()_13]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_8]] - `defines` [EXTRACTED]
+- [[at_7]] - `defines` [EXTRACTED]
 - [[hi_3]] - `defines` [EXTRACTED]
 - [[lo_3]] - `defines` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]
 - [[side_8]] - `defines` [EXTRACTED]
 - [[u_3]] - `defines` [EXTRACTED]
 - [[v_5]] - `defines` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

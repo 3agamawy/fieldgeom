@@ -433,12 +433,12 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[CAP]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `contains` [EXTRACTED]
 - [[Cut]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `imports` [EXTRACTED]
-- [[INSIDE_1]] - `imports` [EXTRACTED]
+- [[INSIDE_2]] - `imports` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LAYERS]] - `contains` [EXTRACTED]
 - [[LESS_1]] - `imports` [EXTRACTED]

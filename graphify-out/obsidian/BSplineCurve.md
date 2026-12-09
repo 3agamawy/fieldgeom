@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 272"
+community: "Community 70"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_70
 ---
 
 # BSplineCurve
@@ -40,7 +40,7 @@ struct BSplineCurve {
 - [[circle()]] - `references` [EXTRACTED]
 - [[circle_spline()]] - `references` [EXTRACTED]
 - [[cubic()]] - `references` [EXTRACTED]
-- [[degree_2]] - `defines` [EXTRACTED]
+- [[degree_3]] - `defines` [EXTRACTED]
 - [[high()]] - `references` [EXTRACTED]
 - [[high()_1]] - `references` [EXTRACTED]
 - [[inside_its_points()]] - `references` [EXTRACTED]
@@ -49,19 +49,19 @@ struct BSplineCurve {
 - [[low()]] - `references` [EXTRACTED]
 - [[low()_1]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
-- [[parameter_of()]] - `references` [EXTRACTED]
-- [[point_at()]] - `references` [EXTRACTED]
-- [[points_12]] - `defines` [EXTRACTED]
+- [[parameter_of()_1]] - `references` [EXTRACTED]
+- [[point_at()_1]] - `references` [EXTRACTED]
+- [[points_19]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[random_spline()]] - `references` [EXTRACTED]
 - [[refuse()]] - `references` [EXTRACTED]
 - [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_117]] - `references` [EXTRACTED]
+- [[vector_46]] - `references` [EXTRACTED]
 - [[weights_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_70

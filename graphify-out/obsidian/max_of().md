@@ -32,7 +32,7 @@ FG_HOT float max_of(float a, float b) { return a < b ? b : a; }
 - [[from_afar()]] - `calls` [INFERRED]
 - [[greatest()]] - `calls` [EXTRACTED]
 - [[in_space()]] - `calls` [EXTRACTED]
-- [[least()_2]] - `calls` [EXTRACTED]
+- [[least()_1]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]

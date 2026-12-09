@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 232"
+community: "Community 196"
 location: "L568"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_232
+  - community/Community_196
 ---
 
 # As built in step 2: an import becomes one field, api::Scene
@@ -35,4 +35,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:568](vscode://file/C:/Users/3agamawy/fiel
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - `references` [INFERRED]
 - [[Scene]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_232
+#graphify/concept #graphify/INFERRED #community/Community_196

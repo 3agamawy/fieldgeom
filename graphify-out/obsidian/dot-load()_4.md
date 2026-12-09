@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 258"
+community: "Community 248"
 location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_248
 ---
 
 # .load()
@@ -29,4 +29,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:270](vscode://file/C:/Users/
 - [[Engine_2]] - `method` [EXTRACTED]
 - [[Scene_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_248
