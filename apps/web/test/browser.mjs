@@ -105,6 +105,14 @@ const readout = () => run(`document.querySelector('#readout')?.innerText ?? ''`)
 const times = () => run(`document.querySelector('#times').innerText`);
 // Waits until the cut is there in its fine form.
 const cutDone = async () => { await pause(120); await until(`!${has('computing the cut')}`, 'the cut'); };
+// What the graphics card did, as the page says it: both shares, which add up to 100%.
+const gpuShares = async (where) => {
+  const line = await run(`document.querySelector('${where}')?.innerText ?? ''`);
+  const m = /GPU: ([0-9.]+)% of the points, processor: ([0-9.]+)%/.exec(line);
+  assert.ok(m, `${where} gives the shares of the graphics card and the processor: "${line}"`);
+  assert.ok(Math.abs(Number(m[1]) + Number(m[2]) - 100) < 1e-9, `the shares add up to 100%: ${line}`);
+  return line;
+};
 
 try {
   await send('Page.navigate', { url });
@@ -142,6 +150,7 @@ try {
     await until(has('bracket.stp', 'h1'), 'the bracket again');
     await until(has('solid after'), 'its solid, kept');
     assert.ok(await run(has('Nothing was left out.', '#not-read')));
+    console.log('bracket, solid:', await gpuShares('#gpu-solid'));
     await picture('2_solid');
 
     await click(0.45, 0.65);
@@ -151,6 +160,7 @@ try {
 
     await press('z', 'fieldset:nth-child(3)');
     await cutDone();
+    console.log('bracket, cut:', await gpuShares('#gpu-cut'));
     await picture('4_cut_distance');
     await choose('What the cut shows', 'bound');
     await cutDone();
@@ -246,6 +256,26 @@ try {
     await send('Page.reload');
     await until(`document.querySelectorAll('.tab').length === 4`);
     assert.deepEqual(complaints, []);
+
+    // Started without the graphics card, the page says that the processor did it all, and why.
+    const [plain, plainUrl] = await started(service, ['--web', web, '--no-open', '--no-gpu'], /(http:\S+)/, 'stdout');
+    try {
+      await send('Page.navigate', { url: plainUrl });
+      await until(has('Drop a STEP file here'));
+      await open(resolve(data, 'step/bracket.stp'));
+      await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the solid without the card');
+      const solidLine = await run(`document.querySelector('#gpu-solid')?.innerText ?? ''`);
+      assert.match(solidLine, /Processor only: \S/, 'the solid without the card');
+      await press('z', 'fieldset:nth-child(3)');
+      await cutDone();
+      const cutLine = await run(`document.querySelector('#gpu-cut')?.innerText ?? ''`);
+      assert.match(cutLine, /Processor only: \S/, 'a cut without the card');
+      console.log('without the card:', solidLine, '|', cutLine);
+      assert.deepEqual(complaints, []);
+    } finally {
+      plain.removeAllListeners('exit');
+      plain.kill();
+    }
     console.log('every step worked');
   }
 } finally {

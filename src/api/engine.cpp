@@ -106,15 +106,24 @@ class DesignEvaluator final : public eval::Evaluator {
 // A picture asks every shape of a design about every box.
 constexpr std::size_t kMostSimple = 32;
 
+// Why a job has no keeper.
+constexpr const char* kNoCard = "the engine was started without the graphics card";
+constexpr const char* kExact = "exact answers were asked for, which only the processor gives";
+
 // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
+// Without a keeper, `without` says why.
 struct Chosen {
   std::shared_ptr<eval::Evaluator> evaluator;
   std::shared_ptr<CardEvaluator> card;
   GpuUse before;
 
-  Chosen(GpuKeeper* keeper, const std::shared_ptr<const Scene>& scene, Way way, unsigned threads,
-         GpuUse& use) {
-    if (keeper != nullptr) card = keeper->get(scene, way, threads, use.why);
+  Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
+         unsigned threads, GpuUse& use) {
+    if (keeper != nullptr) {
+      card = keeper->get(scene, way, threads, use.why);
+    } else {
+      use.why = without;
+    }
     if (card != nullptr) {
       before = card->use();
       evaluator = card;
@@ -276,7 +285,9 @@ struct EvalJob::Impl final : Job::Core {
     }
     // Without a certificate the caller asks for what min and max give by themselves.
     const Way way = options.certify != eval::Certify::None ? Way::Exact : Way::Formula;
-    const Chosen chosen(options.within_mm > 0.0 ? keeper.get() : nullptr, scene, way, threads, use);
+    const bool quick = options.within_mm > 0.0;
+    const Chosen chosen(quick ? keeper.get() : nullptr, quick ? kNoCard : kExact, scene, way,
+                        threads, use);
     const eval::Evaluator* evaluator = chosen.evaluator.get();
     // In pieces, so that the job can be cancelled and can say how far it is.
     const std::size_t piece =
@@ -335,7 +346,7 @@ struct SurfaceJob::Impl final : Job::Core {
            formula.plates.empty();
   }
   void draw(Way way, const compile::Program& program) {
-    const Chosen chosen(keeper.get(), scene, way, threads, use);
+    const Chosen chosen(keeper.get(), kNoCard, scene, way, threads, use);
     surface = mesh::extract(program, *chosen.evaluator, options, *this);
     chosen.report(use);
   }

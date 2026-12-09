@@ -391,6 +391,35 @@ TEST(Engine, ABatchIsEvaluatedAsAJobAndThreadsChangeNothing) {
   EXPECT_TRUE(empty->samples().empty());
 }
 
+// A job that the graphics card did not answer says why, so that the page can say it
+// (plans/VIEWER_FIXES.md, item 3).
+TEST(Engine, AJobWithoutTheGraphicsCardSaysWhy) {
+  const auto plain = fg::api::Engine::create();
+  fg::api::EngineConfig with;
+  with.gpu = true;
+  const auto card = fg::api::Engine::create(with);
+  const auto load = plain->load_file(data("bracket.stp"));
+  ASSERT_EQ(load->wait(), JobState::Succeeded);
+  const auto scene = load->scene();
+  const std::vector<fg::Vec3> points{{0.0, 0.0, 0.0}, {1.0, 2.0, 3.0}};
+  fg::eval::EvalOptions quick;
+  quick.within_mm = 1e-3;
+  const auto off = plain->evaluate(scene, points, quick);
+  ASSERT_EQ(off->wait(), JobState::Succeeded);
+  EXPECT_FALSE(off->gpu().used);
+  EXPECT_NE(off->gpu().why.find("without the graphics card"), std::string::npos) << off->gpu().why;
+  const auto drawn = plain->surface(scene);
+  ASSERT_EQ(drawn->wait(), JobState::Succeeded);
+  EXPECT_FALSE(drawn->gpu().used);
+  EXPECT_NE(drawn->gpu().why.find("without the graphics card"), std::string::npos)
+      << drawn->gpu().why;
+  // Exact answers only come from the processor, with a card or without.
+  const auto exact = card->evaluate(scene, points);
+  ASSERT_EQ(exact->wait(), JobState::Succeeded);
+  EXPECT_FALSE(exact->gpu().used);
+  EXPECT_NE(exact->gpu().why.find("exact"), std::string::npos) << exact->gpu().why;
+}
+
 // With a graphics card the answers are the reference's within the bound that was allowed, and name
 // the same faces. Without `within_mm` they are the reference's, bit for bit.
 TEST(Engine, TheGraphicsCardAnswersWithinTheBoundThatWasAllowed) {

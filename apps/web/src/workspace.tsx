@@ -5,6 +5,8 @@ import type { ReactNode, RefObject } from 'react';
 import { api, finished } from './data.ts';
 import type { Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
 import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
+import { gpuLine } from './gpu.ts';
+import type { GpuUse } from './gpu.ts';
 import { Report, Tree } from './panels.tsx';
 import { Timings } from './timing.ts';
 import { Viewport } from './viewport.ts';
@@ -193,10 +195,13 @@ export function Workspace({ model, addMap, fail }: {
   const [depth, setDepth] = useState(0);
   const reach = depth || 1;
   const step = niceStep(reach / 5);
+  // What the graphics card did for the cut on screen.
+  const [cutGpu, setCutGpu] = useState<GpuUse | undefined>();
 
   useEffect(() => {
     if (axis === null || !box || layer === 'none' || !view?.field.solid) {
       port.current?.setSlice(null, null);
+      setCutGpu(undefined);
       return;
     }
     // A coarse picture first, then a fine one. A newer cut stops both.
@@ -213,6 +218,7 @@ export function Workspace({ model, addMap, fail }: {
         }
         setDepth((d) => Math.max(d, deepest));
         port.current?.setSlice(s, r);
+        setCutGpu(r.meta.gpu as GpuUse | undefined);
       }
       await learn();
       setCutting(false);
@@ -307,7 +313,7 @@ export function Workspace({ model, addMap, fail }: {
   useEffect(() => { if (port.current) port.current.onClick = (ray, onMap) => void click(ray, onMap); });
 
   const goTo = readPoint(typed);
-  const meta = solid?.meta as { note: string; tolerance: number; farthest: number; open: number; suspect: number; limited: boolean; no_bound: number } | undefined;
+  const meta = solid?.meta as { note: string; tolerance: number; farthest: number; open: number; suspect: number; limited: boolean; no_bound: number; gpu?: GpuUse } | undefined;
   const mapMeta = map?.meta as { name: string; worst?: number; worst_bound?: number; worst_at?: Vec; unknown: number } | undefined;
   const seconds = (ms: number) => (ms / 1000).toFixed(ms < 10000 ? 2 : 0) + ' s';
 
@@ -380,6 +386,8 @@ export function Workspace({ model, addMap, fail }: {
                 {[...new Set([0.001, 0.01, 0.1, 1, 10, range])].sort((a, b) => a - b).map((r) => <option key={r} value={r}>{mm(r)}</option>)}
               </select> mm <button onClick={dropMap}>Close the map</button></div>
             </div>}
+            {meta && <div className="dim" id="gpu-solid">Solid — {gpuLine(meta.gpu)}</div>}
+            {cutGpu && axis !== null && layer !== 'none' && <div className="dim" id="gpu-cut">Cut — {gpuLine(cutGpu)}</div>}
             <div className="dim" id="times">
               {times.outline !== undefined && `Outline after ${seconds(times.outline)}`}
               {times.solid !== undefined && `, solid after ${seconds(times.solid)}`}

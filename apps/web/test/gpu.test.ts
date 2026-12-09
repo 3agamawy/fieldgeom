@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+
+import { gpuLine } from '../src/gpu.ts';
+
+const shares = (line: string) => /^GPU: ([0-9.]+)% of the points, processor: ([0-9.]+)%$/.exec(line)!.slice(1).map(Number);
+
+test('the line gives both shares, and they add up to 100%', () => {
+  assert.equal(gpuLine({ used: true, why: '', points: 1000, left: 13 }), 'GPU: 98.7% of the points, processor: 1.3%');
+  assert.equal(gpuLine({ used: true, why: '', points: 500, left: 0 }), 'GPU: 100% of the points, processor: 0%');
+  for (const [points, left] of [[878297, 987], [3, 1], [7, 6], [1e6, 1], [1e6, 999999], [12345, 6789]]) {
+    const [card, processor] = shares(gpuLine({ used: true, why: '', points: points!, left: left! }));
+    assert.ok(Math.abs(card! + processor! - 100) < 1e-9, `${points} and ${left}: ${card} + ${processor}`);
+    // Neither share that is something shows as nothing.
+    assert.ok(card! > 0 && processor! > 0, `${points} and ${left}`);
+  }
+});
+
+test('without the graphics card the line says why', () => {
+  assert.equal(gpuLine({ used: false, why: 'the engine was started without the graphics card', points: 0, left: 0 }),
+    'Processor only: the engine was started without the graphics card');
+  assert.equal(gpuLine({ used: true, why: 'out of memory', points: 40, left: 40 }), 'Processor only: out of memory');
+  // A reason is always given, even when the service had none.
+  assert.match(gpuLine({ used: false, why: '', points: 0, left: 0 }), /^Processor only: \S/);
+  assert.equal(gpuLine(undefined), '');
+});
