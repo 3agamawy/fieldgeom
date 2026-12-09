@@ -16,10 +16,25 @@ into a distance field with a certified error bound, and answers on the processor
 surfaces of revolution and extrusion) are [read too](docs/reports/FREEFORM.md). So are solids that
 touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 `fg simulate` and a Python package [run many toolpaths](docs/reports/SIMULATE.md) against a part and
-its fixture.
+its fixture. `fg fingerprint` writes a part's field as an
+[equation and a short code](docs/reports/FINGERPRINT.md) that stay the same when the part is moved
+or turned.
+
+**The web viewer** runs on your own computer: drop a STEP file on the page, turn the solid, click
+it for the distance and its error bound, cut it open, and lay an STL scan of the same part over it.
+It is built and is being tested on real files. [More below](#the-web-viewer).
+
+**In progress:** near freeform faces the GPU still asks the processor. Moving that search to the
+GPU [passed its trial](docs/specs/FREEFORM_GPU.md) and is being built into the engine. In the
+trial, on the middle one of 11 public parts, the GPU was 12.1 times as fast as 8 processor threads,
+and there was no point where the two disagreed.
 
 **Speed:** [measured against Open CASCADE and CadQuery](docs/reports/RACE.md). To compare your own
 GPU with ours, run the [speed test](speedtest/README.md). It needs only Windows and an NVIDIA driver.
+On an RTX 5070 the GPU's part of a simulation ran 4.7 times as fast as on the GTX 1080 this is
+developed on, with the same answers. The whole job ran 4.1 times as fast, with that computer's
+processor slowed to about the speed of ours
+([both runs](docs/reports/FORMULA.md#both-methods-2026-12-08)).
 
 ## Why fields, and why on the GPU
 
@@ -176,6 +191,35 @@ and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/inter
 (a field written as block minus cutters is only a lower bound next to an opening; the engine says
 so and never calls it exact).
 
+## The web viewer
+
+Built on 8 December 2026 and now being tested on real files. What it must do, with its pass marks,
+is in [`docs/specs/P4.md`](docs/specs/P4.md). Its report follows when that test is done.
+
+- **What runs.** `fg_service` is a small program around the engine that also serves the page. It
+  listens on your own computer only, asks for a key that it makes new at each start, and connects
+  to nothing. Files stay in memory: nothing is written to disk, and a file is forgotten when it is
+  closed or the program ends.
+- **Open a file.** Drop a STEP file or a shape file on the page. The outline comes first and the
+  shaded solid follows, with a progress bar and a Cancel button. The tree on the left lists the
+  parts and their faces, and a list says what the file holds that was not converted, and why.
+- **Check it with numbers.** Click the part. The engine follows the click as a ray through the
+  field, never through the triangles, and gives the place, the face, the distance and the error
+  bound. A second click adds the distance between the two. A point can also be typed in.
+- **Cut it open.** A cut along x, y or z, moved with a slider, coloured by distance, by error
+  bound, by nearest face or by status.
+- **Compare a scan.** Drop an STL of the same part on the page. Its numbers are read as
+  millimetres. The map shows where the scan has too little material and where it has too much. It
+  looks from the scan to the part, so a piece that is missing from the scan altogether shows only
+  as a gap.
+
+Parts with freeform faces work, but their solid and their cuts are slow today: near such faces the
+processor still does the work. [Freeform faces on the GPU](docs/specs/FREEFORM_GPU.md) is meant to
+change that.
+
+To start it, build the engine and the page as [`docs/RUNBOOK.md`](docs/RUNBOOK.md) says, then
+double-click `start_viewer.bat`.
+
 ## Design principles
 
 - **Analytic fields are the source of truth.** Grids and bricks are caches.
@@ -207,9 +251,12 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([report](docs/reports/P2.md)) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([report](docs/reports/STEP3.md)) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([report](docs/reports/STEP4.md)) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([GPU](docs/reports/STEP5.md), [formula](docs/reports/FORMULA.md), [simulations](docs/reports/SIMULATE.md), [freeform faces](docs/reports/FREEFORM.md)) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([GPU](docs/reports/STEP5.md), [formula](docs/reports/FORMULA.md), [designed parts exact](docs/reports/DESIGNS.md), [simulations](docs/reports/SIMULATE.md), [freeform faces](docs/reports/FREEFORM.md)) |
+| **P4. The web viewer** | Open a STEP file in the browser, see it as a solid, probe it with a click, cut it open, compare an STL scan with it | built, being tested on real files ([what it must do](docs/specs/P4.md), [how to start it](docs/RUNBOOK.md)) |
+| **Freeform faces on the GPU** | Near a freeform face the GPU gives the whole answer itself (distance, nearest face, side) and no longer asks the processor | trial passed, engine work in progress ([plan and trial result](docs/specs/FREEFORM_GPU.md)) |
 
-Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
+Next: the fixes from the test of the viewer, then hardening on real files (P6) and the review of
+Phase 1 (Gate 1).
 
 ## All phases
 
@@ -221,8 +268,8 @@ Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
 | P1 | STEP reader: ISO 10303-21 parsing; AP203, AP214 and AP242 geometry and topology; units; assemblies; topology validation and measured tolerance | done ([report](docs/reports/P1.md)) |
 | P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([report](docs/reports/P2.md)) |
 | P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | done ([report](docs/reports/STEP5.md)) |
-| P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | |
-| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU ([report](docs/reports/FREEFORM.md)); near such faces the GPU asks the CPU |
+| P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | built, being tested on real files ([what it must do](docs/specs/P4.md), [runbook](docs/RUNBOOK.md)) |
+| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU ([report](docs/reports/FREEFORM.md)). Near such faces the GPU still asks the CPU: the search on the GPU passed its trial and is in progress ([plan and trial result](docs/specs/FREEFORM_GPU.md)) |
 | P6 | Hardening on real files and larger assemblies | |
 | Gate 1 | Review of Phase 1 | |
 
@@ -272,6 +319,9 @@ loads the compiler environment itself:
 The first configure downloads GoogleTest, so it needs network access. See
 [`docs/ENVIRONMENT.md`](docs/ENVIRONMENT.md) for the toolchain.
 
+The page of the web viewer is built separately, with Node.js. The steps are in
+[`docs/RUNBOOK.md`](docs/RUNBOOK.md).
+
 ## Trying it
 
 After a build, on one of the generated test models:
@@ -295,15 +345,27 @@ Open the written page in a browser. `fg view` takes several files at once and th
 index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
 errors, and 1 when it could not be read at all.
 
+The code of a part, and the equation of its field:
+
+```powershell
+./build/default/apps/fg.exe fingerprint tests/data/step/bracket.stp --equation
+```
+
+The web viewer: build its page as [`docs/RUNBOOK.md`](docs/RUNBOOK.md) says, double-click
+`start_viewer.bat`, and drop a STEP file on the page that opens.
+
 ## Repository layout
 
 | Path | Contents |
 |---|---|
-| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, face-set fields, field graph and shape file, feature layer, evaluator, engine API |
+| `include/fieldgeom/`, `src/` | the C++20 library: core types, B-rep data model and checks, importers, STEP reader, inspection report, face-set fields, field graph and shape file, feature layer, evaluator, STL reader, surface meshing, ray casting, the GPU backend, engine API |
 | `apps/fg/` | the `fg` command-line tool and the page that `fg view` writes |
+| `apps/service/` | `fg_service`: the engine behind a local web interface, with jobs, probes and comparisons |
+| `apps/web/` | the page of the web viewer (TypeScript, React, three.js) and its test in a real browser |
+| `start_viewer.bat` | starts the web viewer |
 | `tests/` | unit tests; generated STEP test files in `tests/data/step/`, example shape files in `tests/data/shape/` |
 | `python/` | the Python package: simulations of a tool against a part and its fixture |
-| `bench/` | benchmark harness |
+| `bench/` | benchmark harness, and the trial of freeform faces on the GPU |
 | `speedtest/` | the speed test for your own GPU |
 | `tools/` | build script and helper scripts, including the STEP test-file generator |
 | `docs/` | architecture, specifications, reports, decisions, open questions, task list |
@@ -315,6 +377,7 @@ errors, and 1 when it could not be read at all.
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md): how the engine is built
 - [`docs/specs/`](docs/specs/): specifications and pass criteria per plan item
 - [`docs/reports/`](docs/reports/): what each finished plan item measured, starting with P1
+- [`docs/RUNBOOK.md`](docs/RUNBOOK.md): how to start the web viewer, and what to try in it
 - [`docs/TASKS.md`](docs/TASKS.md): current status
 - [`docs/COST_PLAN.md`](docs/COST_PLAN.md): the current order of Phase 1
 - [`docs/DECISIONS.md`](docs/DECISIONS.md) and [`docs/OPEN_QUESTIONS.md`](docs/OPEN_QUESTIONS.md)
