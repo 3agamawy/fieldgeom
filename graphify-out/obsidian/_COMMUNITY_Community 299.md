@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ScoreReport]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[asked_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[open_4]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[size_t_38]] - code
+- [[dot-array()_1]] - code - tests/service_test.cpp
+- [[dot-meta()]] - code - tests/service_test.cpp
+- [[Unpacked]] - code - tests/service_test.cpp
+- [[data_3]] - code - tests/service_test.cpp
+- [[header_3]] - code - tests/service_test.cpp
+- [[vector_75]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +29,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 345]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[ScoreReport]] - degree 7, connects to 2 communities
+- [[Unpacked]] - degree 9, connects to 3 communities
+- [[dot-meta()]] - degree 2, connects to 1 community

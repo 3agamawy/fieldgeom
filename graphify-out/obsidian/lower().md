@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_units.cpp"
 type: "code"
-community: "Community 7"
+community: "Community 284"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_284
 ---
 
 # lower()
@@ -30,7 +30,7 @@ std::string lower(std::string_view s) {
 ## Connections
 - [[Readerunit_factor()]] - `calls` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
-- [[string_99]] - `references` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
+- [[string_view_17]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_284

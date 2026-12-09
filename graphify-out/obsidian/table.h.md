@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 40"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_225
 ---
 
 # table.h
@@ -113,4 +113,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_225

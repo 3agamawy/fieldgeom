@@ -24,7 +24,7 @@ tags:
                                               std::uint64_t memory = 0);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:133](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:133):
+Defined at [src/api/gpu_evaluator.cpp:176](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:176):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile::Program> program,
@@ -117,8 +117,8 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[room_on_card()]] - `calls` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
 - [[uint64_t_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

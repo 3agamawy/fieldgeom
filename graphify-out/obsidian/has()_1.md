@@ -24,9 +24,9 @@ bool has(const std::vector<std::string>& list, const std::string& code) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_11]] - `calls` [EXTRACTED]
+- [[TEST()_12]] - `calls` [EXTRACTED]
 - [[graph_test.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

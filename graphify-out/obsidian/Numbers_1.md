@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 24"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_24
 ---
 
 # Numbers
@@ -27,4 +27,4 @@ using Numbers = std::vector<std::int64_t>;
 - [[dot-leaf()]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_24

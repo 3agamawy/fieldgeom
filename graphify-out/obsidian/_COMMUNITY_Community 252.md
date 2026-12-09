@@ -20,7 +20,7 @@ Where its members come from:
 - [[Workspace()]] - code - apps/web/src/workspace.tsx
 - [[click()_1]] - code - apps/web/src/workspace.tsx
 - [[css()]] - code - apps/web/src/look.ts
-- [[draw()_1]] - code - apps/web/src/workspace.tsx
+- [[draw()]] - code - apps/web/src/workspace.tsx
 - [[drawingOf()]] - code - apps/web/src/workspace.tsx
 - [[drop()]] - code - apps/web/src/workspace.tsx
 - [[dropMap()]] - code - apps/web/src/workspace.tsx
@@ -45,7 +45,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 98]]
 - 2 edges to [[_COMMUNITY_Community 317]]
-- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
 - [[Workspace()]] - degree 28, connects to 4 communities

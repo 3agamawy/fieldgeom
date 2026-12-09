@@ -21,7 +21,7 @@ tags:
                                      unsigned threads, std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:367](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:367):
+Defined at [src/api/gpu_evaluator.cpp:419](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:419):
 
 ```cpp
 std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
@@ -56,10 +56,10 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_21]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

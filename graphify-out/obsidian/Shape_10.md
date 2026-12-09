@@ -22,7 +22,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[eval()]] - `references` [EXTRACTED]
 - [[face_count()]] - `references` [EXTRACTED]
 - [[face_name()]] - `references` [EXTRACTED]
-- [[foot()_3]] - `references` [EXTRACTED]
+- [[foot()_2]] - `references` [EXTRACTED]
 - [[name()_1]] - `references` [EXTRACTED]
 - [[param_count()]] - `references` [EXTRACTED]
 - [[range()]] - `references` [EXTRACTED]

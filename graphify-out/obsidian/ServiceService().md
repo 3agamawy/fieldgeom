@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 239"
-location: "L760"
+community: "Community 230"
+location: "L773"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_230
 ---
 
 # Service::Service()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:760](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:760)
+in [[service.cpp]] · [apps/service/service.cpp:773](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:773)
 
 ```cpp
 Service::Service(const Config& config) : impl_(std::make_unique<Impl>(config)) {}
@@ -26,4 +26,4 @@ Service::Service(const Config& config) : impl_(std::make_unique<Impl>(config)) {
 - [[Config]] - `references` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_230

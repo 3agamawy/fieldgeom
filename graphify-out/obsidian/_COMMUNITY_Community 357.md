@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 357
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[EngineEngine()]] - code - src/api/engine.cpp
-- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
-- [[gpu_1]] - code - include/fieldgeom/api/engine.h
-- [[gpu_memory]] - code - include/fieldgeom/api/engine.h
-- [[threads_7]] - code - include/fieldgeom/api/engine.h
-- [[uint64_t_31]] - code
+- [[design()]] - code - tests/boundary_test.cpp
+- [[shared_ptr_28]] - code
+- [[string_80]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 247]]
+- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[EngineConfig]] - degree 8, connects to 3 communities
-- [[EngineEngine()]] - degree 2, connects to 1 community
-- [[uint64_t_31]] - degree 2, connects to 1 community
+- [[design()]] - degree 5, connects to 3 communities
+- [[string_80]] - degree 3, connects to 2 communities

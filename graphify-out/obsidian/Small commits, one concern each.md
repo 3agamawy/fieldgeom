@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "rationale"
-community: "Community 47"
+community: "Community 109"
 location: "L99"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_109
 ---
 
 # Small commits, one concern each
@@ -23,4 +23,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:99](vscode://file/C:/Users/3agamawy/fiel
 ## Connections
 - [[Working agreements (brief section 8)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/Community_109

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_345
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 981 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 1,027 lines
 
 Recent commits:
 
+- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- and 3 earlier
+- and 4 earlier
 
 Opening comment:
 
@@ -37,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (981 lines)
+> [!abstract]- Full source (1,027 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -512,6 +512,52 @@ Opening comment:
 >             << " points (all of them " << all->gpu().points - all->gpu().left
 >             << " with no limit), and " << different << " answers differ. " << some->gpu().why
 >             << "\n";
+> }
+>
+> // Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md,
+> // item 9). A bound tighter than float32 can give leaves the answers it had as "wider than allowed".
+> TEST(Engine, ThePointsLeftToTheProcessorAreCountedByReason) {
+>   fg::api::EngineConfig with;
+>   with.threads = 4;
+>   with.gpu = true;
+>   const auto card = fg::api::Engine::create(with);
+>   const auto sum = [](const fg::api::GpuUse::LeftBy& b) {
+>     return b.exact + b.failed + b.outside + b.no_list + b.nothing + b.dark + b.unknown + b.box +
+>            b.trim + b.side + b.wide;
+>   };
+>   for (const char* file : {"bracket.stp", "bracket_bspline.stp", "cylinder_swept.stp"}) {
+>     const auto load = card->load_file(data(file));
+>     ASSERT_EQ(load->wait(), JobState::Succeeded) << file;
+>     const auto scene = load->scene();
+>     const fg::Box3 box = scene->program->bounds;
+>     std::mt19937_64 rng(0x5eed'0909);
+>     const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+>     std::vector<fg::Vec3> points(5000);
+>     for (fg::Vec3& p : points) {
+>       const fg::Vec3 size = box.hi - box.lo;
+>       p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+>     }
+>     fg::eval::EvalOptions options;
+>     options.within_mm = 1e-3;
+>     const auto quick = card->evaluate(scene, points, options);
+>     ASSERT_EQ(quick->wait(), JobState::Succeeded) << file;
+>     if (!quick->gpu().used) GTEST_SKIP() << quick->gpu().why;
+>     const fg::api::GpuUse& q = quick->gpu();
+>     EXPECT_EQ(sum(q.left_by), q.left) << file;
+>     EXPECT_EQ(q.left_by.exact + q.left_by.failed, 0U) << file;
+>     options.within_mm = 1e-12;
+>     const auto tight = card->evaluate(scene, points, options);
+>     ASSERT_EQ(tight->wait(), JobState::Succeeded) << file;
+>     const fg::api::GpuUse& t = tight->gpu();
+>     EXPECT_EQ(sum(t.left_by), t.left) << file;
+>     EXPECT_GE(t.left_by.wide, q.points - q.left) << file;
+>     std::cout << "[ measured ] " << file << ": left " << q.left << " of " << q.points
+>               << " (outside " << q.left_by.outside << ", no list " << q.left_by.no_list
+>               << ", nothing " << q.left_by.nothing << ", dark " << q.left_by.dark << ", unknown "
+>               << q.left_by.unknown << ", box " << q.left_by.box << ", trim " << q.left_by.trim
+>               << ", side " << q.left_by.side << ", wide " << q.left_by.wide << "); within 1e-12 mm "
+>               << t.left_by.wide << " wider than allowed\n";
+>   }
 > }
 >
 > // With a graphics card the answers are the reference's within the bound that was allowed, and name
@@ -1024,14 +1070,14 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
 - [[TEST()_28]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_1]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
@@ -1058,4 +1104,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_345

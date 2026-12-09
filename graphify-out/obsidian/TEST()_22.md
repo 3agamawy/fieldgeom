@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L180"
+community: "Community 354"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_354
 ---
 
 # TEST()
@@ -14,45 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:180](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180)
+in [[patch_test.cpp]] · [tests/patch_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`CurveEdges.EveryFaceWithSuchEdgesIsEvaluated`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:180): ------------------------------------------------------------------------- preparation
-- [`CurveEdges.InTrimAgreesWithTheSlowTestOrCannotTell`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:204): ----------------------------------------------------------------------------- criterion 31
-- [`CurveEdges.SideAndDistanceAgreeWithTheTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:305): ----------------------------------------------------------------------------- criterion 32
-- [`CurveEdges.AJointOnAPathsPlaneIsCountedOnce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:466): The planes through the middle of a model, along its axes, pass through the joints between the pieces of its curves: the cross hole's fitted curves have joints at y = 3 and y = -3 on the plane z = 0, and an arc written as a B-spline curve has one every quarter turn. A path in such a plane meets a curve exactly at a joint, and both pieces that meet there report it. Found after part 2d (A9): the answer was then certain but up to 2.5 mm wide.
-- [`CurveEdges.ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:507)
-- [`CurveEdges.QueryTimeWithSuchEdgesIsReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:625): --------------------------------------------------------------- reported, without a gate What a query costs on a model whose edges are B-spline curves, against the same model with its lines and circles.
+- [`Patch.ASurfaceInPatchesIsTheSurfaceOfTheDefinition`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:136)
+- [`Patch.TheNearestPointOfASheetAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:208)
+- [`Patch.ASmallFaceGetsFewPiecesHoweverItsParameterRuns`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:269): A face whose parameter crawls at one end and races at the other, as on a blend, wants many pieces before their second derivatives change little. When it is small against its solid it gets about as many as its share, and those still make up all of it.
+- [`Patch.ASolidWithAWavyTopAgreesWithBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:433)
+- [`Patch.TheCrossingsOfARayAreCountedAndCertain`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:507): The crossings of a ray with a wavy surface, against the places where the ray passes through its height, looked for in many small steps.
+- [`Patch.TheTopOfADomeDoesNotGuessASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:589): A dome turned from an arc that meets the axis at a slant: its top has a small dimple, or a small tip. The surface shrinks to a point there and has no normal of its own. From inside, the bottom of the dimple is the nearest place for everything near the axis.
+- [`Patch.ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:763): The block's wavy top dips through its bottom. Below the bottom the surface is inside out.
+- [`Patch.PiecesThatOverlapAreOneBody`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:824): Two pieces in one shell that overlap, as the turns of a tight coil do. They are one body.
+- [`FreeformTwin.GivesTheDistancesOfTheExactSolid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:1113): A solid is written again with freeform surfaces, all of them or half of them, and must give the same distances as with its exact ones.
 <!-- context:end -->
 
 ## Connections
-- [[ACurveThatIsRefusedLeavesItsFacesAsBoundsAndSaysWhy]] - `references` [EXTRACTED]
-- [[AJointOnAPathsPlaneIsCountedOnce]] - `references` [EXTRACTED]
-- [[CurveEdges]] - `references` [EXTRACTED]
-- [[EveryFaceWithSuchEdgesIsEvaluated]] - `references` [EXTRACTED]
-- [[InTrimAgreesWithTheSlowTestOrCannotTell]] - `references` [EXTRACTED]
-- [[QueryTimeWithSuchEdgesIsReported]] - `references` [EXTRACTED]
-- [[SideAndDistanceAgreeWithTheTwin]] - `references` [EXTRACTED]
-- [[as_splines()]] - `calls` [EXTRACTED]
-- [[ask_refused()]] - `calls` [EXTRACTED]
-- [[at()_3]] - `calls` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[cases()_1]] - `calls` [EXTRACTED]
-- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[face_loops()]] - `calls` [INFERRED]
-- [[faces_of()]] - `calls` [EXTRACTED]
+- [[dot-total()]] - `calls` [INFERRED]
+- [[ASmallFaceGetsFewPiecesHoweverItsParameterRuns]] - `references` [EXTRACTED]
+- [[ASolidWithAWavyTopAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[ASurfaceInPatchesIsTheSurfaceOfTheDefinition]] - `references` [EXTRACTED]
+- [[ATopThatDipsThroughTheBottomLeavesAPocketWithoutASide]] - `references` [EXTRACTED]
+- [[Patch_9]] - `references` [EXTRACTED]
+- [[PiecesThatOverlapAreOneBody]] - `references` [EXTRACTED]
+- [[TheCrossingsOfARayAreCountedAndCertain]] - `references` [EXTRACTED]
+- [[TheNearestPointOfASheetAgreesWithBruteForce]] - `references` [EXTRACTED]
+- [[TheTopOfADomeDoesNotGuessASide]] - `references` [EXTRACTED]
+- [[above()]] - `calls` [INFERRED]
+- [[alone()]] - `calls` [EXTRACTED]
+- [[area()]] - `calls` [INFERRED]
+- [[brute()]] - `calls` [EXTRACTED]
+- [[by_definition()]] - `calls` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
+- [[expect_body()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()_1]] - `calls` [EXTRACTED]
-- [[has()_2]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[nearest_face()]] - `calls` [INFERRED]
-- [[on_twin_surface()]] - `calls` [INFERRED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[solid_points()]] - `calls` [INFERRED]
-- [[surface_point()]] - `calls` [INFERRED]
-- [[to_boundary()]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [INFERRED]
-- [[winding()]] - `calls` [INFERRED]
+- [[height_1]] - `calls` [INFERRED]
+- [[patch_test.cpp]] - `contains` [EXTRACTED]
+- [[sheet()]] - `calls` [EXTRACTED]
+- [[wavy_block()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_354

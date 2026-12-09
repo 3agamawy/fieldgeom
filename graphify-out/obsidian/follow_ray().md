@@ -118,7 +118,7 @@ bool follow_ray(const FaceSet::Data& d, Scratch& s, const Vec3& p, bool turns, i
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[foot_6]] - `calls` [EXTRACTED]
 - [[for_edges()]] - `calls` [INFERRED]
-- [[nearest_on()_1]] - `calls` [INFERRED]
+- [[nearest_on()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [INFERRED]
 - [[sign_of()_1]] - `calls` [EXTRACTED]

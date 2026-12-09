@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 151"
+community: "Community 345"
 location: "L210"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_151
+  - community/Community_345
 ---
 
 # E8: an edge keeps its own reason and its face says "an edge of it ..."; the test on real files adds up the faces not evaluated by reason
@@ -39,4 +39,4 @@ Open in VS Code: [docs/DECISIONS.md:210](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[face_set_build.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_151
+#graphify/rationale #graphify/INFERRED #community/Community_345

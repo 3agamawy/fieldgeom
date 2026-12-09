@@ -2,7 +2,7 @@
 source_file: "docs/reports/VIEWER_FIXES.md"
 type: "document"
 community: "Community 348"
-location: "L27"
+location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -35,8 +35,9 @@ tags:
 > share the processor's points over the threads a few at a time (before, each thread took one
 > stretch and the others waited for the slowest). A picture is sent after a round once 1 s has gone
 > by since the start (then every 3 s), so that a part drawn in under a second is not slowed by it.
+>
 
-Open in VS Code: [docs/reports/VIEWER_FIXES.md:27](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:27)
+Open in VS Code: [docs/reports/VIEWER_FIXES.md:28](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:28)
 <!-- context:end -->
 
 ## Connections

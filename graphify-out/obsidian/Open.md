@@ -35,7 +35,7 @@ struct Open {
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[floor_1]] - `defines` [EXTRACTED]
 - [[gouging]] - `defines` [EXTRACTED]
-- [[pose_1]] - `defines` [EXTRACTED]
+- [[pose_2]] - `defines` [EXTRACTED]
 - [[score()]] - `references` [EXTRACTED]
 - [[settle()_1]] - `references` [EXTRACTED]
 - [[uint32_t_7]] - `references` [EXTRACTED]

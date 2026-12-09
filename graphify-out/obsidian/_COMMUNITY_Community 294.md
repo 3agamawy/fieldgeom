@@ -30,12 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 
 ## Top bridge nodes
-- [[Sheet]] - degree 11, connects to 4 communities
+- [[Sheet]] - degree 11, connects to 5 communities
 - [[meet()]] - degree 5, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 322"
 location: "L294"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_322
 ---
 
 # box_of()
@@ -40,10 +40,10 @@ Box3 box_of(const Stretch& st) {
 - [[extent()]] - `calls` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[start_of()]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_322

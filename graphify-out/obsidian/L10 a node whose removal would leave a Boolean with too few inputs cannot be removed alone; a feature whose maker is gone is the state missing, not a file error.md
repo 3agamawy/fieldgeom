@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 279"
+community: "Community 250"
 location: "L192"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_279
+  - community/Community_250
 ---
 
 # L10: a node whose removal would leave a Boolean with too few inputs cannot be removed alone; a feature whose maker is gone is the state "missing", not a file error
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:192](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[history.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_279
+#graphify/rationale #graphify/INFERRED #community/Community_250

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 239"
+community: "Community 230"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_230
 ---
 
 # Config
@@ -30,14 +30,14 @@ struct Config {
 ## Connections
 - [[dot-Impl()_1]] - `references` [EXTRACTED]
 - [[ServiceService()]] - `references` [EXTRACTED]
-- [[gpu]] - `defines` [EXTRACTED]
+- [[gpu_1]] - `defines` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
 - [[most_bytes]] - `defines` [EXTRACTED]
 - [[port_1]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[size_t_25]] - `references` [EXTRACTED]
-- [[string_42]] - `references` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
+- [[string_44]] - `references` [EXTRACTED]
 - [[threads_1]] - `defines` [EXTRACTED]
 - [[web_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_230

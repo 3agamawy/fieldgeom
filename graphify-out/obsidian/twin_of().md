@@ -103,8 +103,8 @@ inline Twin twin_of(const std::string& file) {
 
 ## Connections
 - [[TEST()_32]] - `calls` [INFERRED]
-- [[TEST()_22]] - `calls` [INFERRED]
-- [[TEST()]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_1]] - `calls` [INFERRED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[both()_1]] - `calls` [INFERRED]
 - [[box_between()]] - `calls` [EXTRACTED]
@@ -115,6 +115,6 @@ inline Twin twin_of(const std::string& file) {
 - [[loaded()_1]] - `calls` [INFERRED]
 - [[make_case()]] - `calls` [INFERRED]
 - [[moved()_2]] - `calls` [EXTRACTED]
-- [[string_103]] - `references` [EXTRACTED]
+- [[string_102]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_219

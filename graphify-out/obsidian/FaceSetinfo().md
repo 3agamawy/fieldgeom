@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set.cpp"
 type: "code"
-community: "Community 218"
+community: "Community 264"
 location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_264
 ---
 
 # FaceSet::info()
@@ -26,4 +26,4 @@ const FaceSetInfo& FaceSet::info() const { return data_->info; }
 - [[FaceSetInfo]] - `references` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_264

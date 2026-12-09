@@ -30,8 +30,8 @@ std::vector<Op> ops(const Program& p) {
 ## Connections
 - [[Op_3]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_16]] - `calls` [EXTRACTED]
 - [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

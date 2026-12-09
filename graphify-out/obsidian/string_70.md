@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[CodeCount]] - `references` [EXTRACTED]
-- [[Diagnostic]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [EXTRACTED]
+- [[Diagnosticsadd()]] - `references` [EXTRACTED]
+- [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

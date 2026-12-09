@@ -74,16 +74,17 @@ void expect_bricks(const std::string& name, const std::shared_ptr<const FaceSet>
 <!-- context:end -->
 
 ## Connections
+- [[dot-evaluate()]] - `calls` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[FaceSet_19]] - `references` [EXTRACTED]
-- [[TEST_P()_2]] - `calls` [EXTRACTED]
+- [[FaceSet_20]] - `references` [EXTRACTED]
+- [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
-- [[vector_89]] - `references` [EXTRACTED]
+- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
+- [[vector_88]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

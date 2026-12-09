@@ -21,7 +21,7 @@ tags:
             std::span<eval::Sample> out) const override;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:220](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:220):
+Defined at [src/api/gpu_evaluator.cpp:263](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:263):
 
 ```cpp
 void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -31,12 +31,14 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   if (n == 0) return;
   std::vector<brep::brick::Answer> answers(n);
   std::string why;
+  std::uint64_t* all_left = nullptr;  // one reason for every point
   if (!(options.within_mm > 0.0)) {
-    // the reference answers them all
+    all_left = &impl_->use.left_by.exact;  // the reference answers them all
   } else if (impl_->whole != nullptr) {
     by_parts(points.first(n), answers);
   } else if (gpu::BrickTimes times; !impl_->card->evaluate(points.first(n), answers, times, why)) {
     std::fill(answers.begin(), answers.end(), brep::brick::Answer{});
+    all_left = &impl_->use.left_by.failed;
     if (!why.empty()) impl_->use.why = why;  // the reference answers them all
   }
   // What the caller allows is on top of the gaps of the file, which the reference's own bound
@@ -64,12 +66,14 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
   };
   std::vector<std::size_t> left;
   for (std::size_t i = 0; i < n; ++i) {
-    if (good(answers[i])) {
+    if (all_left == nullptr && good(answers[i])) {
       take(i, answers[i]);
     } else {
       left.push_back(i);
+      if (all_left == nullptr) count_left(impl_->use.left_by, answers[i]);
     }
   }
+  if (all_left != nullptr) *all_left += left.size();
   impl_->use.points += n;
   impl_->use.left += left.size();
   if (left.empty()) return;
@@ -108,7 +112,8 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Sample_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[count_left()]] - `calls` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

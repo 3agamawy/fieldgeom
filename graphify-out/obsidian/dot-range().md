@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 123"
+community: "Community 319"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_319
 ---
 
 # .range()
@@ -20,7 +20,7 @@ tags:
   void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override;
 ```
 
-Defined at [src/api/formula_evaluator.cpp:144](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:144):
+Defined at [src/api/formula_evaluator.cpp:150](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp:150):
 
 ```cpp
 void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range> out) const {
@@ -33,8 +33,8 @@ void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range>
 - [[dot-range()_2]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[Range_4]] - `references` [EXTRACTED]
+- [[Range_7]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_319

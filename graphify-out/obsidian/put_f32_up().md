@@ -29,8 +29,8 @@ void put_f32_up(std::vector<unsigned char>& out, double v) {
 <!-- context:end -->
 
 ## Connections
-- [[put()_2]] - `calls` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
+- [[put()_1]] - `calls` [EXTRACTED]
+- [[vector_44]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 

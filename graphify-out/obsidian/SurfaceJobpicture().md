@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
-location: "L381"
+community: "Community 88"
+location: "L404"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_88
 ---
 
 # SurfaceJob::picture()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::picture` · in [[engine.cpp]] · [src/api/engine.cpp:381](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:381)
+`fg::api::SurfaceJob::picture` · in [[engine.cpp]] · [src/api/engine.cpp:404](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:404)
 
 ```cpp
 std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) const {
@@ -27,10 +27,10 @@ std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) 
 <!-- context:end -->
 
 ## Connections
-- [[Surface_3]] - `references` [EXTRACTED]
+- [[Surface_27]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -118,7 +118,7 @@ struct Builder {
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_18]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 344"
+community: "Community 124"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_124
 ---
 
 # .made()
@@ -20,7 +20,7 @@ tags:
   std::shared_ptr<GpuEvaluator> made() const;  // null: not yet
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:362](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:362):
+Defined at [src/api/gpu_evaluator.cpp:414](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:414):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> DesignBricks::made() const {
@@ -35,6 +35,6 @@ std::shared_ptr<GpuEvaluator> DesignBricks::made() const {
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_124

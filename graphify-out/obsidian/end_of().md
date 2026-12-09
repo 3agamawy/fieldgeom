@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 141"
+community: "Community 322"
 location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_322
 ---
 
 # end_of()
@@ -31,7 +31,7 @@ IVec3 end_of(const Stretch& st) {
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_1]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_322

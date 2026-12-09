@@ -113,10 +113,10 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[Model_10]] - `imports` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[is_exact()]] - `contains` [EXTRACTED]
 - [[is_freeform()]] - `contains` [EXTRACTED]
-- [[to_string()_1]] - `contains` [EXTRACTED]
+- [[to_string()_5]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_300

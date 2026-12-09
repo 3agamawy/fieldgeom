@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 88"
-location: "L196"
+community: "Community 354"
+location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_354
 ---
 
 # .evaluate()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::evaluate` · in [[engine.h]] · [include/fieldgeom/api/engine.h:196](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:196)
+`fg::api::Engine::evaluate` · in [[engine.h]] · [include/fieldgeom/api/engine.h:218](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:218)
 
 ```cpp
   // Starts evaluating the points on the scene's field and returns at once. The answers are those
@@ -27,5 +27,6 @@ tags:
 
 ## Connections
 - [[Engine_1]] - `method` [EXTRACTED]
+- [[expect_bricks()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_354

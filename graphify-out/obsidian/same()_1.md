@@ -29,6 +29,6 @@ bool same(std::string_view a, std::string_view b) {
 ## Connections
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_view_18]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 184
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-count()_2]] - code - src/graph/fingerprint.cpp
-- [[dot-gather()]] - code - src/graph/fingerprint.cpp
-- [[dot-leaf()]] - code - src/graph/fingerprint.cpp
-- [[Counter_1]] - code - src/graph/fingerprint.cpp
-- [[Kind_10]] - code
-- [[Numbers_1]] - code - src/graph/fingerprint.cpp
-- [[Term]] - code - src/graph/fingerprint.cpp
-- [[array_7]] - code
-- [[at_13]] - code - src/graph/fingerprint.cpp
-- [[by_2]] - code - src/graph/fingerprint.cpp
-- [[collect()]] - code - src/graph/fingerprint.cpp
-- [[frame_1]] - code - src/graph/fingerprint.cpp
-- [[in_5]] - code - src/graph/fingerprint.cpp
+- [[dot-centre()]] - code - src/mesh/surface.cpp
+- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
+- [[dot-grow()_1]] - code - src/mesh/surface.cpp
+- [[dot-locate()_1]] - code - src/mesh/surface.cpp
+- [[dot-look()_1]] - code - src/mesh/surface.cpp
+- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-picture()_1]] - code - src/mesh/surface.cpp
+- [[dot-place()_1]] - code - src/mesh/surface.cpp
+- [[dot-place_corners()]] - code - src/mesh/surface.cpp
+- [[dot-run()_5]] - code - src/mesh/surface.cpp
+- [[dot-split()]] - code - src/mesh/surface.cpp
+- [[dot-step()]] - code - src/mesh/surface.cpp
+- [[dot-write()_2]] - code - src/mesh/surface.cpp
+- [[Surface_10]] - code
 - [[int64_t_3]] - code
-- [[kind_11]] - code - src/graph/fingerprint.cpp
-- [[name_18]] - code - src/graph/fingerprint.cpp
-- [[op_4]] - code - src/graph/fingerprint.cpp
-- [[points_of()]] - code - src/graph/fingerprint.cpp
-- [[reach_3]] - code - src/graph/fingerprint.cpp
-- [[size_4]] - code - src/graph/fingerprint.cpp
-- [[solid_5]] - code - src/graph/fingerprint.cpp
-- [[steps()_1]] - code - src/graph/fingerprint.cpp
-- [[vector_42]] - code
+- [[part_of()]] - code - src/brep/bricks_build.cpp
+- [[size_3]] - code - src/mesh/surface.cpp
+- [[uint32_t_29]] - code
+- [[unit()_1]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,17 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 365]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 361]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 17 edges to [[_COMMUNITY_Community 179]]
+- 6 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 298]]
+- 2 edges to [[_COMMUNITY_Community 217]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
-- [[Term]] - degree 25, connects to 4 communities
-- [[collect()]] - degree 9, connects to 3 communities
-- [[Counter_1]] - degree 7, connects to 2 communities
-- [[points_of()]] - degree 6, connects to 2 communities
-- [[dot-leaf()]] - degree 7, connects to 1 community
+- [[uint32_t_29]] - degree 12, connects to 5 communities
+- [[dot-place_corners()]] - degree 7, connects to 3 communities
+- [[dot-write()_2]] - degree 6, connects to 3 communities
+- [[dot-run()_5]] - degree 12, connects to 2 communities
+- [[dot-grow()_1]] - degree 8, connects to 2 communities

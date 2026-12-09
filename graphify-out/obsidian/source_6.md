@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 21"
-location: "L151"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:151](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:151)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:180](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:180)
 
 ```cpp
+  bool closed = false;   // set by the topology check
+  bool is_void = false;  // bounds a cavity inside the solid
   SourceRef source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Edge_1]] - `defines` [EXTRACTED]
+- [[Shell]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

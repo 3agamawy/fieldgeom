@@ -33,7 +33,7 @@ struct SurfacePoint {
 - [[at_2]] - `defines` [EXTRACTED]
 - [[divided()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[point_at()_3]] - `references` [EXTRACTED]
+- [[point_at()_2]] - `references` [EXTRACTED]
 - [[u]] - `defines` [EXTRACTED]
 - [[uu]] - `defines` [EXTRACTED]
 - [[uv]] - `defines` [EXTRACTED]

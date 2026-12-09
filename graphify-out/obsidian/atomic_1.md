@@ -1,11 +1,11 @@
 ---
 source_file: ""
-type: "concept"
-community: "Community 345"
+type: "code"
+community: "Community 54"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_54
 ---
 
 # atomic
@@ -17,15 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[api_test.cpp]] - `imports` [EXTRACTED]
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
-- [[bricks_score.cpp]] - `imports` [EXTRACTED]
-- [[design_speed.cpp]] - `imports` [EXTRACTED]
-- [[engine.cpp]] - `imports` [EXTRACTED]
-- [[face_set_build.cpp]] - `imports` [EXTRACTED]
-- [[reference.cpp]] - `imports` [EXTRACTED]
-- [[score.cpp]] - `imports` [EXTRACTED]
-- [[simulator.cpp]] - `imports` [EXTRACTED]
-- [[table.cpp]] - `imports` [EXTRACTED]
+- [[JobCore]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_54

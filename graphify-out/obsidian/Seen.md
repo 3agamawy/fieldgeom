@@ -33,7 +33,7 @@ struct Seen {
 - [[distance_6]] - `defines` [EXTRACTED]
 - [[elements.h]] - `contains` [EXTRACTED]
 - [[normal_6]] - `defines` [EXTRACTED]
-- [[point_11]] - `defines` [EXTRACTED]
+- [[point_10]] - `defines` [EXTRACTED]
 - [[radius_7]] - `defines` [EXTRACTED]
 - [[toward]] - `defines` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 261"
-location: "L268"
+community: "Community 249"
+location: "L291"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_249
 ---
 
 # EvalJob::Impl
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:268](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:268)
+`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:291](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:291)
 
 ```cpp
 // ----------------------------------------------------------------------------- evaluate
@@ -66,19 +66,19 @@ struct EvalJob::Impl final : Job::Core {
 - [[Core]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse_3]] - `references` [EXTRACTED]
-- [[Sample_15]] - `references` [EXTRACTED]
-- [[Scene_3]] - `references` [EXTRACTED]
+- [[GpuUse_5]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper_1]] - `defines` [EXTRACTED]
-- [[options_2]] - `defines` [EXTRACTED]
-- [[points_8]] - `defines` [EXTRACTED]
-- [[samples_2]] - `defines` [EXTRACTED]
-- [[scene_16]] - `defines` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
+- [[keeper]] - `defines` [EXTRACTED]
+- [[options_1]] - `defines` [EXTRACTED]
+- [[points_10]] - `defines` [EXTRACTED]
+- [[samples_3]] - `defines` [EXTRACTED]
+- [[scene_15]] - `defines` [EXTRACTED]
+- [[shared_ptr_36]] - `references` [EXTRACTED]
 - [[threads_3]] - `defines` [EXTRACTED]
 - [[use_3]] - `defines` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[vector_115]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_249

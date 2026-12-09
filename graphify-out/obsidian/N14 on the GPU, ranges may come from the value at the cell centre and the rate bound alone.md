@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 2"
+community: "Community 168"
 location: "L107"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_168
 ---
 
 # N14: on the GPU, ranges may come from the value at the cell centre and the rate bound alone
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:107](vscode://file/C:/Users/3agamawy/fieldge
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 - [[P3 GPU evaluation]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_2
+#graphify/rationale #graphify/EXTRACTED #community/Community_168

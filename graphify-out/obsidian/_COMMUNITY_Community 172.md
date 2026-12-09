@@ -18,8 +18,8 @@ Where its members come from:
 - [[box_max]] - code - tests/reader_test.cpp
 - [[box_min]] - code - tests/reader_test.cpp
 - [[has_box]] - code - tests/reader_test.cpp
-- [[id_8]] - code - tests/reader_test.cpp
-- [[name_16]] - code - tests/reader_test.cpp
+- [[id_9]] - code - tests/reader_test.cpp
+- [[name_18]] - code - tests/reader_test.cpp
 - [[shells_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)

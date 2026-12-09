@@ -44,11 +44,45 @@ tags:
 > | F5 | Whole answers a second, GPU with the points left to the processor, against 8 threads: the part in the middle | at least 10 times |
 > | F6 | Parts without a freeform face | at most 5% slower than today |
 > | F7 | Building the bricks on the GPU, the part in the middle | at most 5 s |
+>
+> **Result, 2026-12-09 (viewer fixes, item 9)**
+>
+> Measured with `fg_speed_check --points 300000 --check 20000 --reference 20000 --threads 8 --near`,
+> one part at a time under `tools/gentle.ps1` (3.0 GB for everything), GTX 1080 against 8 threads of
+> an i7-8700K. One public part of each family of the trial; the trial did not record its files, so
+> these may be other members of the same families: `t2med_` where the family has one, else the first
+> `_gt` file by name (`slope_rect_frame_f130_gt`, `slope_hex_nut_f130_gt`,
+> `t3medplus_cotter_pin_rot_diag45_gt`, `t3medplus_worm_screw_compound_y90_z45_gt`). Each run asks
+> 300,000 points all around the part, 300,000 in slices through it and 300,000 near its faces, and
+> checks 20,000 of each against the processor's reference. The table gives "around" and "near".
+>
+> | Mark | Measured | Pass? |
+> |---|---|---|
+> | F1 | 0 wrong of 600,000 checked (30 runs of 20,000, on the 10 parts that have bricks) | yes |
+> | F2 | widest bound 0.000334 mm, plus the file's gaps (at most 0.0000334 mm) | yes |
+> | F3 | the bricks built on the card are the processor's bits on all 7 parts that went there, and 0 answers of 6.3 million differ | yes, on those 7 |
+> | F4 | to the processor, the part in the middle (11 parts, a part without a number counted as the worst): 0.092% around, 0.097% near | yes |
+> | F5 | whole answers a second against 8 threads, the part in the middle (counted the same way): 158 times around, 131 times near | yes |
+> | F6 | not measured: it needs the build from before the freeform pieces (commit `74dccfc78`), which this run did not make | open |
+> | F7 | building on the card: at most 0.495 s on the 7 parts that went there | yes, on those 7 |
+>
+> | Part | Faces | On the card | To the processor, around / near | Why (near) | Times the reference, around / near |
+> |---|---|---|---|---|---|
+> | Helical gear | 353 | built in 0.294 s | 0% / 0.0037% | no side | 227 / 131 |
+> | Torsion spring | 5 | 0.128 s | 0.092% / 0.097% | a box is near 0.091%, no side 0.006% | 206 / 282 |
+> | Bevel gear | 197 | out of memory | 0.105% / 0.166% (processor's bricks) | a box is near 0.105%, no side 0.060% | no number |
+> | Coil spring | 5 | no number: 4 solids, the first has no bricks (the coils overlap) | | | |
+> | Rivet | 3 | 0.002 s | 0% / 0% | | 167 / 203 |
+> | Sloped frame | 18 | 0.021 s | 0% / 0% | | 158 / 205 |
+> | Sloped nut | 17 | 0.023 s | 0% / 0% | | 217 / 277 |
+>
+> *… 11 more lines in the source.*
 
 Open in VS Code: [docs/specs/FREEFORM_GPU.md:82](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/FREEFORM_GPU.md:82)
 <!-- context:end -->
 
 ## Connections
 - [[Freeform faces on the GPU]] - `contains` [EXTRACTED]
+- [[Result, 2026-12-09 (viewer fixes, item 9)]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_351

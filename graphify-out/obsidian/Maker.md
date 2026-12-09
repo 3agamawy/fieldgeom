@@ -109,10 +109,10 @@ class Maker {
 - [[dot-open_cone()]] - `method` [EXTRACTED]
 - [[dot-open_faces()]] - `method` [EXTRACTED]
 - [[dot-put()]] - `method` [EXTRACTED]
-- [[Formula_10]] - `references` [EXTRACTED]
+- [[Formula_11]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[bounded_]] - `defines` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

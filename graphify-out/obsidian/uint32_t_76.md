@@ -17,8 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerbound()]] - `references` [EXTRACTED]
-- [[Readeredge()]] - `references` [EXTRACTED]
-- [[Readervertex()]] - `references` [EXTRACTED]
+- [[Readercurve()]] - `references` [EXTRACTED]
+- [[Readercurve_at()]] - `references` [EXTRACTED]
+- [[Readerplaceholder_curve()]] - `references` [EXTRACTED]
+- [[Readerplaceholder_surface()]] - `references` [EXTRACTED]
+- [[Readerspline()]] - `references` [EXTRACTED]
+- [[Readersurface()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

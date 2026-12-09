@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 13
 ---
 
 # Community 238
 
-**Members:** 24 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-patches()_2]] - code - apps/service/service.cpp
-- [[dot-picture()_2]] - code - apps/service/service.cpp
-- [[dot-scene()_1]] - code - apps/service/service.cpp
-- [[dot-solid()_2]] - code - apps/service/service.cpp
-- [[Model_2]] - code - apps/service/service.cpp
-- [[Scene_14]] - code
-- [[Work]] - code - apps/service/service.cpp
-- [[bytes_1]] - code - apps/service/service.cpp
-- [[eval_1]] - code - apps/service/service.cpp
-- [[id_11]] - code - apps/service/service.cpp
-- [[id_12]] - code - apps/service/service.cpp
-- [[kind_16]] - code - apps/service/service.cpp
-- [[load_1]] - code - apps/service/service.cpp
-- [[mesh]] - code - apps/service/service.cpp
-- [[model_16]] - code - apps/service/service.cpp
-- [[mutex_5]] - code
-- [[mutex_11]] - code - apps/service/service.cpp
-- [[mutex_12]] - code - apps/service/service.cpp
-- [[name_21]] - code - apps/service/service.cpp
-- [[name_22]] - code - apps/service/service.cpp
-- [[surface_15]] - code - apps/service/service.cpp
-- [[table_1]] - code - apps/service/service.cpp
-- [[unique_ptr_10]] - code
-- [[view_11]] - code - apps/service/service.cpp
+- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - concept - docs/ARCHITECTURE.md
+- [[Criterion 30 passes on both compilers with the same numbers 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure]] - concept - docs/reports/P2.md
+- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - concept - docs/reports/P2.md
+- [[Criterion 32 passes 20 models at 100,000 points each; the cross hole's bound is 6.16e-5 mm for a measured gap of 1.54e-5 mm, the cut cone's 1.87e-12 mm]] - concept - docs/reports/P2.md
+- [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - concept - docs/reports/P2.md
+- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - rationale - docs/DECISIONS.md
+- [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - rationale - docs/DECISIONS.md
+- [[E6 a torus face that is no rectangle in its two angles is tested with three rings; the rectangle reading is tried first]] - rationale - docs/DECISIONS.md
+- [[P2 criterion 30, the curve kernel the nearest point of such a curve and its crossings with a plane are enclosed, at 100,000 seeded points against a slow dense search]] - concept - docs/specs/P2.md
+- [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - concept - docs/specs/P2.md
+- [[P2 criterion 32, twins a cylinder with a cross hole and a cone cut by two planes give the same field as the same shapes made of primitives]] - concept - docs/specs/P2.md
+- [[P2 criterion 35, same everywhere the stored digests of the new models are equal on MSVC and clang-cl]] - concept - docs/specs/P2.md
+- [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - concept - docs/specs/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,18 +36,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 122]]
-- 6 edges to [[_COMMUNITY_Community 171]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 167]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 236]]
 
 ## Top bridge nodes
-- [[Work]] - degree 26, connects to 6 communities
-- [[Model_2]] - degree 30, connects to 5 communities
-- [[dot-patches()_2]] - degree 6, connects to 2 communities
-- [[dot-picture()_2]] - degree 6, connects to 2 communities
-- [[dot-scene()_1]] - degree 5, connects to 1 community
+- [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - degree 7, connects to 3 communities
+- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - degree 5, connects to 2 communities
+- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - degree 3, connects to 1 community
+- [[Criterion 30 passes on both compilers with the same numbers 100,000 points on 1,000 curves, widest distance interval 1.24e-9 mm; 104,072 certain crossings, 20.45% of planes with a place left unsure]] - degree 2, connects to 1 community
+- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - degree 2, connects to 1 community

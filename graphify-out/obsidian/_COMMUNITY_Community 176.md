@@ -21,7 +21,7 @@ Where its members come from:
 - [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-line_of()]] - code - tools/gen_step_fixtures.py
 - [[dot-placement()]] - code - tools/gen_step_fixtures.py
-- [[dot-point()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-point()_3]] - code - tools/gen_step_fixtures.py
 - [[dot-product()_3]] - code - tools/gen_step_fixtures.py
 - [[dot-reserve()]] - code - tools/gen_step_fixtures.py
 - [[dot-set()_2]] - code - tools/gen_step_fixtures.py
@@ -51,5 +51,5 @@ SORT file.name ASC
 - [[Writer_1]] - degree 17, connects to 2 communities
 - [[real()]] - degree 9, connects to 2 communities
 - [[dot-text()_2]] - degree 5, connects to 2 communities
-- [[dot-point()_2]] - degree 5, connects to 1 community
+- [[dot-point()_3]] - degree 5, connects to 1 community
 - [[extrusion()]] - degree 2, connects to 1 community

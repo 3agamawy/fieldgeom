@@ -56,7 +56,7 @@ __global__ __launch_bounds__(128, !kAgain && kField >= kDesigns ? 3 : 1) void sc
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Looks]] - `references` [EXTRACTED]
-- [[Poses_2]] - `references` [EXTRACTED]
+- [[Poses_5]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]

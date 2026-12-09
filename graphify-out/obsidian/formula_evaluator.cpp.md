@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp) · 153 lines
+File [src/api/formula_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.cpp) · 159 lines
 
 Recent commits:
 
+- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -28,7 +29,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (153 lines)
+> [!abstract]- Full source (159 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "formula_evaluator.h"
@@ -142,15 +143,21 @@ Opening comment:
 >     const std::shared_ptr<GpuEvaluator> bricks =
 >         waited_ > kMany ? faces_->get(why) : faces_->made();
 >     if (bricks != nullptr) {
->       const std::size_t before = bricks->use().left;
+>       const GpuUse before = bricks->use();
 >       bricks->eval(ask, options, said);
 >       for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
->       use_.left += bricks->use().left - before;
+>       const GpuUse after = bricks->use();
+>       use_.left += after.left - before.left;
+>       (use_.left_by += after.left_by) -= before.left_by;
 >       use_.asking += since(start);
 >       return;
 >     }
 >   }
 >   use_.left += left.size();
+>   // The formula's interval was too wide for what was allowed, nothing was allowed, or the card
+>   // failed.
+>   GpuUse::LeftBy& by = use_.left_by;
+>   (asked ? by.wide : (options.within_mm > 0.0 ? by.failed : by.exact)) += left.size();
 >   reference_->eval(ask, options, said);
 >   std::vector<std::size_t> open;
 >   ask.clear();
@@ -191,13 +198,13 @@ Opening comment:
 - [[dot-eval()]] - `contains` [EXTRACTED]
 - [[dot-load()_1]] - `contains` [EXTRACTED]
 - [[dot-range()]] - `contains` [EXTRACTED]
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock_6]] - `contains` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[since()_4]] - `contains` [EXTRACTED]
+- [[since()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 

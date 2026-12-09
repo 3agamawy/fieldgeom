@@ -126,7 +126,7 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_1]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[score()_1]] - `contains` [EXTRACTED]

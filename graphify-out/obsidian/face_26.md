@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "include/fieldgeom/brep/brick_kernel.h"
 type: "code"
-community: "Community 34"
-location: "L304"
+community: "Community 301"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_301
 ---
 
 # face
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:304](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:304)
+in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:107)
 
 ```cpp
-  Vec3 normal;         // of the surface there
-  std::uint32_t face;  // index into Model::faces
+  std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[Answer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_301

@@ -36,15 +36,16 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`Engine.ABatchIsEvaluatedAsAJobAndThreadsChangeNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:360)
 - [`Engine.AJobWithoutTheGraphicsCardSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:396): A job that the graphics card did not answer says why, so that the page can say it (plans/VIEWER_FIXES.md, item 3).
 - [`Engine.ACardWithLittleMemoryAnswersInGroupsWithTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:426): A card with too little memory for the bricks of a part takes them a part of the space at a time. The answers stay the same, bit for bit, and the card still gives most of them (plans/VIEWER_FIXES.md, item 4).
-- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:478): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
-- [`Engine.ABoundHoldsTheGapsOfThePlaceAndNoOthers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:569): plans/VIEWER_FIXES.md, item 5 (E1, E2): one corner of the box is 0.01 mm off its edges. Near the opposite corner a bound holds no gap at all, on the processor and on the card; near the loose corner it holds twice the gap. The file is read as a client reads it.
-- [`Engine.ADesignedPartRunsOnTheGraphicsCard`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:643): A part that was designed here runs on the GPU as a solid from a file does, and gives the distances of the STEP version of the same part. A pocket with a rounded floor has no such version: there the processor is asked.
-- [`Engine.TwoDesignsAtOnceKeepTheirOwnFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:700): The card holds the formula of one design at a time. Jobs on two designs that run at once must not get each other's.
-- [`Engine.AToolIsCoveredByItsBalls`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:737): The balls of a tool cover it as well as they say, and stick out of it no more than they say.
-- [`Engine.SimulationsKeepTheFixtureAndTryManyVersions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:784): A fixture beside a part with many versions, on the GPU and on the processor. The versions in one call score as each of them does alone, from a fresh start. The fixture is prepared once.
-- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:922)
-- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:942): ----------------------------------------------------------------------------- queries
-- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:973)
+- [`Engine.ThePointsLeftToTheProcessorAreCountedByReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:478): Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md, item 9). A bound tighter than float32 can give leaves the answers it had as "wider than allowed".
+- [`Engine.TheGraphicsCardAnswersWithinTheBoundThatWasAllowed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:524): With a graphics card the answers are the reference's within the bound that was allowed, and name the same faces. Without `within_mm` they are the reference's, bit for bit.
+- [`Engine.ABoundHoldsTheGapsOfThePlaceAndNoOthers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:615): plans/VIEWER_FIXES.md, item 5 (E1, E2): one corner of the box is 0.01 mm off its edges. Near the opposite corner a bound holds no gap at all, on the processor and on the card; near the loose corner it holds twice the gap. The file is read as a client reads it.
+- [`Engine.ADesignedPartRunsOnTheGraphicsCard`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:689): A part that was designed here runs on the GPU as a solid from a file does, and gives the distances of the STEP version of the same part. A pocket with a rounded floor has no such version: there the processor is asked.
+- [`Engine.TwoDesignsAtOnceKeepTheirOwnFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:746): The card holds the formula of one design at a time. Jobs on two designs that run at once must not get each other's.
+- [`Engine.AToolIsCoveredByItsBalls`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:783): The balls of a tool cover it as well as they say, and stick out of it no more than they say.
+- [`Engine.SimulationsKeepTheFixtureAndTryManyVersions`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:830): A fixture beside a part with many versions, on the GPU and on the processor. The versions in one call score as each of them does alone, from a fresh start. The fixture is prepared once.
+- [`Engine.AnEvaluationCanBeCancelledAndThenPublishesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:968)
+- [`Query.TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:988): ----------------------------------------------------------------------------- queries
+- [`Engine.StatesHaveNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:1019)
 <!-- context:end -->
 
 ## Connections
@@ -68,7 +69,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[AnImporterThatThrowsFailsItsJobOnly]] - `references` [EXTRACTED]
 - [[ContentThatNoImporterKnowsFails]] - `references` [EXTRACTED]
 - [[DestroyingAJobCancelsItAndWaits]] - `references` [EXTRACTED]
-- [[Engine_13]] - `references` [EXTRACTED]
+- [[Engine_12]] - `references` [EXTRACTED]
 - [[HasAVersionAndReadsStep]] - `references` [EXTRACTED]
 - [[JobsRunSideBySide]] - `references` [EXTRACTED]
 - [[LoadingGivesTheFieldOfTheFile]] - `references` [EXTRACTED]
@@ -78,6 +79,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[StatesHaveNames]] - `references` [EXTRACTED]
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - `references` [EXTRACTED]
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - `references` [EXTRACTED]
+- [[ThePointsLeftToTheProcessorAreCountedByReason]] - `references` [EXTRACTED]
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_2]] - `calls` [EXTRACTED]

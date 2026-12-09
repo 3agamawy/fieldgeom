@@ -25,11 +25,11 @@ FG_HOT Answer evaluate(const View& v, const Point& p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[run()_3]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

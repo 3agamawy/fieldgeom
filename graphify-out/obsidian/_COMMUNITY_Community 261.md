@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 261
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Chosen()]] - code - src/api/engine.cpp
-- [[dot-report()_1]] - code - src/api/engine.cpp
-- [[Chosen]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[GpuKeeper_2]] - code
-- [[GpuUse_3]] - code
-- [[SurfaceJobgpu()]] - code - src/api/engine.cpp
-- [[before_2]] - code - src/api/engine.cpp
-- [[card]] - code - src/api/engine.cpp
-- [[evaluator_2]] - code - src/api/engine.cpp
-- [[keeper_1]] - code - src/api/engine.cpp
-- [[options_2]] - code - src/api/engine.cpp
-- [[points_8]] - code - src/api/engine.cpp
-- [[samples_2]] - code - src/api/engine.cpp
-- [[scene_16]] - code - src/api/engine.cpp
-- [[threads_3]] - code - src/api/engine.cpp
-- [[use_3]] - code - src/api/engine.cpp
-- [[use_4]] - code - src/api/engine.cpp
+- [[Ran]] - code - tests/cli_test.cpp
+- [[code_3]] - code - tests/cli_test.cpp
+- [[count()]] - code - tests/cli_test.cpp
+- [[err_2]] - code - tests/cli_test.cpp
+- [[next_text()]] - code - tests/cli_test.cpp
+- [[number_at()]] - code - tests/cli_test.cpp
+- [[out_7]] - code - tests/cli_test.cpp
+- [[run()_4]] - code - tests/cli_test.cpp
+- [[size_t_31]] - code
+- [[string_view_15]] - code
+- [[unbase64()]] - code - tests/cli_test.cpp
+- [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,20 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 249]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 337]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 6 edges to [[_COMMUNITY_Community 169]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[EvalJobImpl]] - degree 18, connects to 5 communities
-- [[Chosen]] - degree 10, connects to 3 communities
-- [[dot-Chosen()]] - degree 8, connects to 3 communities
-- [[GpuUse_3]] - degree 7, connects to 2 communities
-- [[SurfaceJobgpu()]] - degree 3, connects to 1 community
+- [[count()]] - degree 5, connects to 3 communities
+- [[run()_4]] - degree 5, connects to 3 communities
+- [[Ran]] - degree 6, connects to 2 communities
+- [[next_text()]] - degree 4, connects to 2 communities
+- [[number_at()]] - degree 4, connects to 2 communities

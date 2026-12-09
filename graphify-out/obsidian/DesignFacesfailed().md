@@ -27,6 +27,6 @@ std::string DesignFaces::failed() const {
 ## Connections
 - [[DesignFaces]] - `method` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[string_101]] - `references` [EXTRACTED]
+- [[string_100]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 24"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_24
 ---
 
 # points_of()
@@ -60,6 +60,6 @@ void points_of(const Term& t, std::vector<Vec3>& out) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_24

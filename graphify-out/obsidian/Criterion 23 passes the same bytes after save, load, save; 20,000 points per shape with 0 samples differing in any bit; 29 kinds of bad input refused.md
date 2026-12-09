@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 31"
+community: "Community 40"
 location: "L143"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_40
 ---
 
 # Criterion 23 passes: the same bytes after save, load, save; 20,000 points per shape with 0 samples differing in any bit; 29 kinds of bad input refused
@@ -31,4 +31,4 @@ Open in VS Code: [docs/reports/P2.md:143](vscode://file/C:/Users/3agamawy/fieldg
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [EXTRACTED]
 - [[shape_test.cpp]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_31
+#graphify/concept #graphify/EXTRACTED #community/Community_40

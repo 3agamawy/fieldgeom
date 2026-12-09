@@ -105,7 +105,7 @@ void followed(const Carrier& a, const Carrier& b, const Box3& box, std::vector<C
 - [[dot-at()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_17]] - `references` [EXTRACTED]
+- [[Curve_18]] - `references` [EXTRACTED]
 - [[add_line()]] - `calls` [EXTRACTED]
 - [[add_round()]] - `calls` [EXTRACTED]
 - [[crossings()]] - `calls` [EXTRACTED]

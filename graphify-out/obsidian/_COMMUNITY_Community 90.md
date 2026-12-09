@@ -30,7 +30,7 @@ Where its members come from:
 - [[state_10]] - code - include/fieldgeom/feature/check.h
 - [[string_109]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_120]] - code
+- [[vector_118]] - code
 - [[what_3]] - code - include/fieldgeom/feature/check.h
 - [[where_1]] - code - include/fieldgeom/feature/check.h
 

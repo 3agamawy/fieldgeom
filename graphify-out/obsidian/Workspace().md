@@ -114,7 +114,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[app.tsx]] - `imports` [EXTRACTED]
 - [[click()_1]] - `contains` [EXTRACTED]
 - [[css()]] - `calls` [EXTRACTED]
-- [[draw()_1]] - `contains` [EXTRACTED]
+- [[draw()]] - `contains` [EXTRACTED]
 - [[dropMap()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
 - [[gpuLine()]] - `calls` [EXTRACTED]

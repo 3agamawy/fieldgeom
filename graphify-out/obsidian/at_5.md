@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 153"
-location: "L82"
+community: "Community 14"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_14
 ---
 
 # at
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:82)
+in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
 
 ```cpp
-  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
+  std::function<Vec3(double, double)> at;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[Patch]] - `defines` [EXTRACTED]
+- [[query_points()]] - `calls` [EXTRACTED]
+- [[sample_surface()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_14

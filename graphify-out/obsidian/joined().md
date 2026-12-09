@@ -27,8 +27,8 @@ std::string joined(std::string_view name) {
 
 ## Connections
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
-- [[string_view_29]] - `references` [EXTRACTED]
+- [[string_89]] - `references` [EXTRACTED]
+- [[string_view_28]] - `references` [EXTRACTED]
 - [[write_json()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

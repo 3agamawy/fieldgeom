@@ -43,11 +43,11 @@ std::vector<Vec3> points_around(const fg::boundary::Table& t, int count) {
 
 ## Connections
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Table]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

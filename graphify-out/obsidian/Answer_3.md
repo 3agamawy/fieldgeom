@@ -18,5 +18,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[dot-by_parts()]] - `references` [EXTRACTED]
+- [[count_left()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

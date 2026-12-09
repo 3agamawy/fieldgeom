@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 785 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 798 lines
 
 Recent commits:
 
+- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (785 lines)
+> [!abstract]- Full source (798 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -171,6 +172,19 @@ Recent commits:
 >   w.key("why").text(use.why);
 >   w.key("points").count(use.points);
 >   w.key("left").count(use.left);
+>   w.key("asking").number(use.asking);  // seconds the processor took for them
+>   // Why they were left, one reason each.
+>   const api::GpuUse::LeftBy& by = use.left_by;
+>   w.key("left_by").begin_object(true);
+>   for (const auto& [name, v] :
+>        {std::pair{"exact", by.exact}, std::pair{"failed", by.failed},
+>         std::pair{"outside", by.outside}, std::pair{"no_list", by.no_list},
+>         std::pair{"nothing", by.nothing}, std::pair{"dark", by.dark},
+>         std::pair{"unknown", by.unknown}, std::pair{"box", by.box}, std::pair{"trim", by.trim},
+>         std::pair{"side", by.side}, std::pair{"wide", by.wide}}) {
+>     w.key(name).count(v);
+>   }
+>   w.end_object();
 >   w.key("groups").count(use.groups);
 >   w.end_object();
 > }
@@ -820,7 +834,7 @@ Recent commits:
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
-- [[Fingerprint_7]] - `imports` [EXTRACTED]
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]

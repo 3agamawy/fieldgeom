@@ -110,8 +110,8 @@ class ExchangeFile {
 - [[text_3]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
 - [[uint32_t_17]] - `references` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[uint64_t_11]] - `references` [EXTRACTED]
 - [[values]] - `defines` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

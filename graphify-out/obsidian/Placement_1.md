@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Failed]] - `case_of` [EXTRACTED]
+- [[Failed_1]] - `case_of` [EXTRACTED]
 - [[Ok_2]] - `case_of` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[Unsupported_1]] - `case_of` [EXTRACTED]

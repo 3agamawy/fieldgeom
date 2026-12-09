@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L661"
+location: "L674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::drop` · in [[service.cpp]] · [apps/service/service.cpp:661](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:661)
+`fg::service::Service::Impl::drop` · in [[service.cpp]] · [apps/service/service.cpp:674](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:674)
 
 ```cpp
   std::string drop(const std::shared_ptr<Work>& work) {
@@ -30,7 +30,7 @@ tags:
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[shared_ptr_5]] - `references` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

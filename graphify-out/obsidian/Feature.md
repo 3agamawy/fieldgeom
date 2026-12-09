@@ -51,11 +51,11 @@ struct Feature {
 - [[inputs_1]] - `defines` [EXTRACTED]
 - [[kind_26]] - `defines` [EXTRACTED]
 - [[makers]] - `defines` [EXTRACTED]
-- [[name_33]] - `defines` [EXTRACTED]
+- [[name_34]] - `defines` [EXTRACTED]
 - [[note_3]] - `defines` [EXTRACTED]
 - [[relations]] - `defines` [EXTRACTED]
-- [[string_86]] - `references` [EXTRACTED]
+- [[string_85]] - `references` [EXTRACTED]
 - [[suppressed_1]] - `defines` [EXTRACTED]
-- [[vector_116]] - `references` [EXTRACTED]
+- [[vector_112]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

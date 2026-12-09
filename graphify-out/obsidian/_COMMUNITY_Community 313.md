@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[a_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[a_6]] - code - include/fieldgeom/brep/tessellate.h
 - [[b_4]] - code - include/fieldgeom/brep/tessellate.h
 - [[frame_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[t0_5]] - code - include/fieldgeom/brep/tessellate.h
+- [[t0_6]] - code - include/fieldgeom/brep/tessellate.h
 - [[t1_5]] - code - include/fieldgeom/brep/tessellate.h
 
 ## Live Query (requires Dataview plugin)

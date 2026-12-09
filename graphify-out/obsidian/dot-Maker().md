@@ -27,10 +27,10 @@ in [[formula.cpp]] · [src/compile/formula.cpp:350](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Formula_10]] - `references` [EXTRACTED]
+- [[Formula_11]] - `references` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[make_formula()]] - `calls` [EXTRACTED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 364"
+community: "Community 199"
 location: "L396"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_364
+  - community/Community_199
 ---
 
 # Slices: cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them
@@ -52,4 +52,4 @@ out vec4 colour;
 - [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - `references` [EXTRACTED]
 - [[plan_slices()]] - `shares_data_with` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_364
+#graphify/concept #graphify/INFERRED #community/Community_199

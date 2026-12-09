@@ -30,18 +30,18 @@ Where its members come from:
 - [[lost_]] - code - src/api/simulator.h
 - [[map_2]] - code
 - [[motions_]] - code - src/api/simulator.h
-- [[mutex]] - code
+- [[mutex_1]] - code
 - [[mutex_]] - code - src/api/simulator.h
-- [[program_3]] - code - src/api/simulator.h
+- [[program_2]] - code - src/api/simulator.h
+- [[set_1]] - code - src/api/simulator.h
 - [[set_2]] - code - src/api/simulator.h
-- [[set_3]] - code - src/api/simulator.h
-- [[shared_ptr_8]] - code
+- [[shared_ptr_5]] - code
 - [[slack]] - code - src/api/simulator.h
 - [[solids_]] - code - src/api/simulator.h
 - [[standing_]] - code - src/api/simulator.h
-- [[uint32_t_14]] - code
-- [[unique_ptr_4]] - code
-- [[vector_21]] - code
+- [[uint32_t_13]] - code
+- [[unique_ptr_3]] - code
+- [[vector_17]] - code
 - [[what]] - code - src/api/simulator.h
 
 ## Live Query (requires Dataview plugin)
@@ -52,14 +52,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 345]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 196]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[Simulator]] - degree 26, connects to 3 communities
-- [[Stands]] - degree 13, connects to 3 communities
+- [[Simulator]] - degree 26, connects to 4 communities
+- [[Stands]] - degree 13, connects to 4 communities
 - [[Solid_1]] - degree 10, connects to 2 communities

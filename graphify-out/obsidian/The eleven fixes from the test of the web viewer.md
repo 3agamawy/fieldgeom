@@ -40,6 +40,7 @@ tags:
 > | 6 | Fingerprint of a part with freeform faces: `FG1-PART-` and INCOMPLETE (the rule before) → a full `FG1-` code. Test parts with a B-spline surface or a surface of revolution or extrusion (3 files): 60 moves, the same code; 10 control points moved by 0.001 mm, none missed; read back, 3,000 points inside both stated bounds. First 10 public freeform parts (BenchCAD): 200 moves, the same code; 256 …
 > | 7 | In the browser test: the bracket left with a cut (z at 0.3, nearest face, outside too) and looked at along x, then the box shown and the bracket again. Before: the camera went back to the corner view and the cut was off (the page kept nothing per tab; the new check failed at its first step). After: camera position, target, up and zoom within 1e-9 of what they were, the cut, what it shows and …
 > | 8 | Bar, pictures, processors. With the card: the bar stood still up to 0.68 s and went 10% a round → it moves by the points answered in each round, named ("round N: step, n of m points"), stood still at most 0.59 s, never went back. First picture: none before the end → 1.38 s (exact) and 1.80 s (freeform) after the request; on screen in the browser the freeform part shows its first picture 3.02 …
+> | 9 | Points left to the processor, by reason: not counted → counted (section below). Public freeform drawing: 832 of 848,343, 823 "no side" and 9 "a box is near"; the processor took 0.122 s for them. The largest reason is not one the plan fixes on the GPU, and the points already go to the processor in one batch per question over the 8 allowed threads. F1 to F5 and F7 of `specs/FREEFORM_GPU.md` pa …
 >
 > **Where a drawing's time goes (item 8)**
 >
@@ -61,11 +62,27 @@ tags:
 > share the processor's points over the threads a few at a time (before, each thread took one
 > stretch and the others waited for the slowest). A picture is sent after a round once 1 s has gone
 > by since the start (then every 3 s), so that a part drawn in under a second is not slowed by it.
+>
+> **Item 9: why points go to the processor**
+>
+> Before, the service said how many points the card left to the processor, not why. Now each is
+> counted under one reason (`GpuUse::left_by`, `left_by` and `asking` in the service's answer): the
+> bricks' own seven (outside their cube, no list, nothing answers, a face that is not evaluated is
+> near, a box float32 cannot answer is near, a trim cannot be told, no side), and "unknown",
+> "answered with a bound wider than allowed", "exact answers asked for" and "the card failed or its
+> part of space did not go there". Drawings of the public parts, final build, card:
+>
+> | Part | Points asked | Left to the processor | Why | Processor's time for them |
+> |---|---|---|---|---|
+> | Exact | 563,079 | 0 | | 0 s |
+>
+> *… 9 more lines in the source.*
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->
 
 ## Connections
+- [[Item 9 why points go to the processor]] - `contains` [EXTRACTED]
 - [[The table after each item]] - `contains` [EXTRACTED]
 - [[Where a drawing's time goes (item 8)]] - `contains` [EXTRACTED]
 - [[reportsVIEWER_FIXES]] - `contains` [EXTRACTED]

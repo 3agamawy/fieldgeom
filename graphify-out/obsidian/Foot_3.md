@@ -27,9 +27,9 @@ struct Foot {
 
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[hi_8]] - `defines` [EXTRACTED]
-- [[lo_8]] - `defines` [EXTRACTED]
-- [[nearest()]] - `references` [EXTRACTED]
-- [[side_12]] - `defines` [EXTRACTED]
+- [[hi_7]] - `defines` [EXTRACTED]
+- [[lo_7]] - `defines` [EXTRACTED]
+- [[nearest()_1]] - `references` [EXTRACTED]
+- [[side_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_222

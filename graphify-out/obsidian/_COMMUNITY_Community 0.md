@@ -111,23 +111,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 149]]
+- 15 edges to [[_COMMUNITY_Community 149]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 78]]
 - 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Parser_1]] - degree 74, connects to 6 communities
-- [[part21.cpp]] - degree 52, connects to 6 communities
-- [[parse_exchange_file()]] - degree 8, connects to 4 communities
+- [[part21.cpp]] - degree 52, connects to 7 communities
+- [[Parser_1]] - degree 74, connects to 5 communities
+- [[parse_exchange_file()]] - degree 8, connects to 3 communities
 - [[dot-Parser()_1]] - degree 6, connects to 3 communities
 - [[ParseLimits]] - degree 6, connects to 2 communities

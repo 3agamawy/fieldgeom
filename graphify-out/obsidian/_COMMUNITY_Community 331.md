@@ -17,17 +17,17 @@ Where its members come from:
 - [[dot-version()]] - code - include/fieldgeom/api/engine.h
 - [[Answer_2]] - code - bench/freeform_trial.h
 - [[ApiVersion]] - code - include/fieldgeom/api/engine.h
-- [[hi_18]] - code - bench/freeform_trial.h
+- [[hi_19]] - code - bench/freeform_trial.h
 - [[int8_t]] - code
-- [[lo_19]] - code - bench/freeform_trial.h
+- [[lo_20]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
 - [[major_1]] - code - include/fieldgeom/api/engine.h
 - [[minor_1]] - code - include/fieldgeom/api/engine.h
 - [[open_5]] - code - bench/freeform_trial.h
-- [[patch_9]] - code - include/fieldgeom/api/engine.h
-- [[side_16]] - code - bench/freeform_trial.h
+- [[patch_8]] - code - include/fieldgeom/api/engine.h
+- [[side_17]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_6]] - code
+- [[uint8_t_5]] - code
 
 ## Live Query (requires Dataview plugin)
 

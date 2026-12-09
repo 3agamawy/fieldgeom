@@ -27,22 +27,22 @@ Where its members come from:
 - [[dot-transform_of()]] - code - src/compile/compile.cpp
 - [[dot-world_box()]] - code - src/compile/compile.cpp
 - [[Context_1]] - code - src/compile/compile.cpp
-- [[Leaf_13]] - code
+- [[Leaf_14]] - code
 - [[Lowering]] - code - src/compile/compile.cpp
 - [[Node_9]] - code
 - [[Op_7]] - code
-- [[Resources_1]] - code - include/fieldgeom/compile/program.h
+- [[Resources]] - code - include/fieldgeom/compile/program.h
 - [[Slot_1]] - code - src/compile/compile.cpp
-- [[at_20]] - code - src/compile/compile.cpp
-- [[box_14]] - code - src/compile/compile.cpp
+- [[at_21]] - code - src/compile/compile.cpp
+- [[box_16]] - code - src/compile/compile.cpp
 - [[describe()_1]] - code - src/compile/compile.cpp
-- [[identity_1]] - code - src/compile/compile.cpp
+- [[identity]] - code - src/compile/compile.cpp
 - [[intersection()]] - code - src/compile/compile.cpp
 - [[number()_6]] - code - src/compile/compile.cpp
-- [[path_8]] - code - src/compile/compile.cpp
+- [[path_7]] - code - src/compile/compile.cpp
 - [[scale_2]] - code - src/compile/compile.cpp
-- [[string_53]] - code
-- [[vector_67]] - code
+- [[string_54]] - code
+- [[vector_66]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,18 +53,18 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 330]]
-- 5 edges to [[_COMMUNITY_Community 200]]
-- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 219]]
+- 4 edges to [[_COMMUNITY_Community 255]]
+- 4 edges to [[_COMMUNITY_Community 151]]
 - 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 141]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 275]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 

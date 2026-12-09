@@ -22,7 +22,7 @@ Where its members come from:
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[GpuUse_1]] - code - apps/web/src/gpu.ts
 - [[HUE_GLSL]] - code - apps/web/src/look.ts
-- [[INSIDE_2]] - code - apps/web/src/look.ts
+- [[INSIDE_1]] - code - apps/web/src/look.ts
 - [[Instance_1]] - code - apps/web/src/data.ts
 - [[Kept_2]] - code - apps/web/src/workspace.tsx
 - [[LAYERS]] - code - apps/web/src/viewport.ts
@@ -30,7 +30,7 @@ Where its members come from:
 - [[LESS_1]] - code - apps/web/src/look.ts
 - [[Layer]] - code - apps/web/src/viewport.ts
 - [[MORE_1]] - code - apps/web/src/look.ts
-- [[OUTSIDE]] - code - apps/web/src/look.ts
+- [[OUTSIDE_1]] - code - apps/web/src/look.ts
 - [[PICKED]] - code - apps/web/src/look.ts
 - [[PLAIN_1]] - code - apps/web/src/look.ts
 - [[RIGHT]] - code - apps/web/src/look.ts
@@ -58,7 +58,7 @@ Where its members come from:
 - [[point()_2]] - code - apps/web/src/look.ts
 - [[readPoint()]] - code - apps/web/src/look.ts
 - [[timings_1]] - code - apps/web/src/workspace.tsx
-- [[unit()_5]] - code - apps/web/src/look.ts
+- [[unit()_6]] - code - apps/web/src/look.ts
 - [[viewport.ts]] - code - apps/web/src/viewport.ts
 - [[workspace.tsx]] - code - apps/web/src/workspace.tsx
 

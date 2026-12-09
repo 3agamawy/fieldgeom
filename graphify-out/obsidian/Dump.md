@@ -127,8 +127,8 @@ class Dump {
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
 - [[uint32_t_18]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

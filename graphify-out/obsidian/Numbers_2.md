@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 31"
+community: "Community 345"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_345
 ---
 
 # Numbers
@@ -18,9 +18,10 @@ A name the code uses that no scanned file defines (from outside the repository, 
 
 ## Connections
 - [[TEST()_27]] - `references` [EXTRACTED]
+- [[face.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[formula_edges.cpp]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_345

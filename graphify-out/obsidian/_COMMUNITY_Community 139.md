@@ -18,11 +18,11 @@ Where its members come from:
 - [[XOcc]] - code - tests/reader_test.cpp
 - [[array_4]] - code
 - [[frame]] - code - tests/reader_test.cpp
-- [[id_4]] - code - tests/reader_test.cpp
+- [[id_5]] - code - tests/reader_test.cpp
 - [[kind_7]] - code - tests/reader_test.cpp
-- [[o_2]] - code - tests/reader_test.cpp
+- [[o_3]] - code - tests/reader_test.cpp
 - [[params]] - code - tests/reader_test.cpp
-- [[part_9]] - code - tests/reader_test.cpp
+- [[part_7]] - code - tests/reader_test.cpp
 - [[path_4]] - code - tests/reader_test.cpp
 - [[x_6]] - code - tests/reader_test.cpp
 - [[y_5]] - code - tests/reader_test.cpp

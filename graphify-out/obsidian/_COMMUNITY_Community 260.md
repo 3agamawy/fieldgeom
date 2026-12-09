@@ -21,7 +21,7 @@ Where its members come from:
 - [[Piece_6]] - code
 - [[Pieces]] - code - src/brep/patch_pieces.h
 - [[all_1]] - code - src/brep/patch_pieces.h
-- [[box_13]] - code - src/brep/patch_pieces.h
+- [[box_14]] - code - src/brep/patch_pieces.h
 - [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
 - [[error_3]] - code - src/brep/patch_pieces.h
 - [[nodes_4]] - code - src/brep/patch_pieces.h
@@ -30,8 +30,8 @@ Where its members come from:
 - [[sides_2]] - code - src/brep/patch_pieces.h
 - [[tree_1]] - code - src/brep/patch_pieces.h
 - [[tree_2]] - code - src/brep/patch_pieces.h
-- [[uint32_t_48]] - code
-- [[vector_64]] - code
+- [[uint32_t_52]] - code
+- [[vector_62]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,13 +42,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 60]]
 - 2 edges to [[_COMMUNITY_Community 157]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 323]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
 - [[Pieces]] - degree 18, connects to 6 communities

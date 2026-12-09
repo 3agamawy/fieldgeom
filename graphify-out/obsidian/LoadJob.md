@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 83"
-location: "L108"
+community: "Community 88"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_88
 ---
 
 # LoadJob
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::LoadJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:108)
+`fg::api::LoadJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:130)
 
 ```cpp
 // Reading a model and turning it into its field.
@@ -43,4 +43,4 @@ class LoadJob final : public Job {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[load_model()]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_88

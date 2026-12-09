@@ -5,7 +5,7 @@ community: "Community 300"
 location: "L65"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_300
 ---
 
@@ -40,11 +40,17 @@ bool is_exact(const Model& m, const Face& f) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Face_23]] - `references` [EXTRACTED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[dot-edge()_4]] - `calls` [INFERRED]
+- [[dot-surface()_3]] - `calls` [INFERRED]
+- [[dot-surface()_4]] - `calls` [INFERRED]
+- [[Face_25]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
+- [[check()]] - `calls` [INFERRED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]
 - [[is_exact()]] - `calls` [EXTRACTED]
 - [[is_freeform()]] - `calls` [EXTRACTED]
+- [[make_stretch()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/INFERRED #community/Community_300

@@ -53,7 +53,7 @@ function drawingOf(model: number): Drawing {
 
 ## Connections
 - [[7. Tabs keep their view, and finished solids survive a reload]] - `references` [INFERRED]
-- [[draw()_1]] - `calls` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
 - [[drop()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
 - [[job()]] - `contains` [EXTRACTED]

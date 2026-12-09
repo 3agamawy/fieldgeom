@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 284"
+community: "Community 345"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_345
 ---
 
 # numeric
@@ -24,4 +24,4 @@ tags:
 - [[reader_assembly.cpp]] - `imports` [EXTRACTED]
 - [[table.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_284
+#graphify/concept #graphify/EXTRACTED #community/Community_345

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 221"
-location: "L85"
+community: "Community 141"
+location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_221
+  - community/Community_141
 ---
 
 # .range()
@@ -14,20 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:85](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:85)
+in [[reference.cpp]] · [src/eval/reference.cpp:287](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:287)
 
 ```cpp
-  void range(std::span<const Box3> boxes, std::span<eval::Range> out) const override {
-    (boxes_ && design_->whole() && known() ? faces_ : formula_)->range(boxes, out);
+  void range(std::span<const Box3> boxes, std::span<Range> out) const override {
+    const std::size_t n = std::min(boxes.size(), out.size());
+    for (std::size_t i = 0; i < n; ++i) {
+      const Interval r = field_range(*program_, IVec3(boxes[i]));
+      out[i] = {r.lo(), r.hi()};
+    }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-known()_2]] - `calls` [EXTRACTED]
+- [[dot-hi()]] - `calls` [INFERRED]
+- [[dot-lo()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[DesignEvaluator]] - `method` [EXTRACTED]
-- [[Range_8]] - `references` [EXTRACTED]
-- [[span_18]] - `references` [EXTRACTED]
+- [[Range_5]] - `references` [EXTRACTED]
+- [[Reference]] - `method` [EXTRACTED]
+- [[field_range()]] - `calls` [EXTRACTED]
+- [[span_30]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_221
+#graphify/code #graphify/EXTRACTED #community/Community_141

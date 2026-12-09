@@ -28,10 +28,10 @@ struct JsonLimits {
 - [[dot-Parser()]] - `references` [EXTRACTED]
 - [[Parser]] - `references` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
-- [[max_bytes_1]] - `defines` [EXTRACTED]
+- [[max_bytes]] - `defines` [EXTRACTED]
 - [[max_depth]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[size_t_37]] - `references` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_293

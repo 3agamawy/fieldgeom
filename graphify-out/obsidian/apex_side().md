@@ -105,7 +105,7 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[ApexSide]] - `references` [EXTRACTED]
 - [[Data_2]] - `references` [EXTRACTED]
-- [[Face_8]] - `references` [EXTRACTED]
+- [[Face_5]] - `references` [EXTRACTED]
 - [[Model_9]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
@@ -114,6 +114,6 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
 - [[uint32_t_18]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

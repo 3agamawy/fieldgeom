@@ -17,14 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Readerdiag()]] - `references` [EXTRACTED]
-- [[Readerenum_text()]] - `references` [EXTRACTED]
-- [[Readerfollow()]] - `references` [EXTRACTED]
-- [[Readerfollow_item()]] - `references` [EXTRACTED]
-- [[Readerfollow_optional()]] - `references` [EXTRACTED]
-- [[Readerrole()]] - `references` [EXTRACTED]
-- [[Readertext()]] - `references` [EXTRACTED]
-- [[Readerunusable()]] - `references` [EXTRACTED]
-- [[read()_1]] - `references` [EXTRACTED]
+- [[dot-operator()()]] - `references` [EXTRACTED]
+- [[Historyapply()]] - `references` [EXTRACTED]
+- [[type_of()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_250

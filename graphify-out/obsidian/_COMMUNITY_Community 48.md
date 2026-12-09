@@ -1,11 +1,11 @@
 ---
 type: community
-members: 46
+members: 47
 ---
 
 # Community 48
 
-**Members:** 46 nodes
+**Members:** 47 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -33,7 +33,8 @@ Where its members come from:
 - [[TheGraphicsCardGivesTheSameBits]] - code
 - [[TheSecondLookIsRight]] - code
 - [[any()_1]] - code - tests/fingerprint_test.cpp
-- [[at_29]] - code - tests/bricks_test.cpp
+- [[any_place()_2]] - code - tests/fingerprint_test.cpp
+- [[at_28]] - code - tests/bricks_test.cpp
 - [[body_4]] - code - tests/bricks_test.cpp
 - [[bricks_3]] - code - tests/bricks_test.cpp
 - [[bricks_of()]] - code - tests/bricks_test.cpp
@@ -43,14 +44,14 @@ Where its members come from:
 - [[most_left]] - code - tests/bricks_test.cpp
 - [[motion_of()]] - code - tests/bricks_test.cpp
 - [[mt19937_64_11]] - code
-- [[name_34]] - code - tests/bricks_test.cpp
+- [[name_35]] - code - tests/bricks_test.cpp
 - [[placed_7]] - code - tests/bricks_test.cpp
 - [[places]] - code - tests/bricks_test.cpp
 - [[points_16]] - code - tests/bricks_test.cpp
 - [[points_of()_1]] - code - tests/bricks_test.cpp
-- [[poses_4]] - code - tests/bricks_test.cpp
+- [[poses_3]] - code - tests/bricks_test.cpp
 - [[runs_4]] - code - tests/bricks_test.cpp
-- [[shared_ptr_33]] - code
+- [[shared_ptr_31]] - code
 - [[size_t_45]] - code
 - [[slack_5]] - code - tests/bricks_test.cpp
 - [[solids_8]] - code - tests/bricks_test.cpp
@@ -59,7 +60,7 @@ Where its members come from:
 - [[tool()]] - code - tests/bricks_test.cpp
 - [[turn_7]] - code - tests/bricks_test.cpp
 - [[uint64_t_33]] - code
-- [[vector_94]] - code
+- [[vector_93]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,14 +70,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 40]]
+- 13 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 217]]
 - 4 edges to [[_COMMUNITY_Community 216]]
 - 3 edges to [[_COMMUNITY_Community 29]]
 - 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Community 75]]

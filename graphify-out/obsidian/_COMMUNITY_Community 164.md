@@ -14,11 +14,11 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_7]] - code - include/fieldgeom/prim/primitive.h
+- [[Box_5]] - code - include/fieldgeom/prim/primitive.h
 - [[Capsule_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cone_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Cylinder_1]] - code - include/fieldgeom/prim/primitive.h
-- [[Plane_2]] - code - include/fieldgeom/prim/primitive.h
+- [[Plane_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Shape_2]] - code - include/fieldgeom/prim/primitive.h
 - [[Sphere_1]] - code - include/fieldgeom/prim/primitive.h
 - [[Torus_1]] - code - include/fieldgeom/prim/primitive.h

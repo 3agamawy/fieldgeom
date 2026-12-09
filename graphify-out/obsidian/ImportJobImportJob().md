@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
-location: "L249"
+community: "Community 88"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_88
 ---
 
 # ImportJob::ImportJob()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImportJob::ImportJob` · in [[engine.cpp]] · [src/api/engine.cpp:249](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:249)
+`fg::api::ImportJob::ImportJob` · in [[engine.cpp]] · [src/api/engine.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:272)
 
 ```cpp
 ImportJob::ImportJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
@@ -23,6 +23,6 @@ ImportJob::ImportJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
 
 ## Connections
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_88

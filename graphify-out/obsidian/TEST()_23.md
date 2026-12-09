@@ -42,7 +42,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[SolidLeaf]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[both()_1]] - `calls` [EXTRACTED]
-- [[code_of()_1]] - `calls` [INFERRED]
+- [[code_of()]] - `calls` [INFERRED]
 - [[compare()_1]] - `calls` [EXTRACTED]
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[full_tier()]] - `calls` [INFERRED]

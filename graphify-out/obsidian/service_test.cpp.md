@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 427 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 511 lines
 
 Recent commits:
 
@@ -29,7 +29,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (427 lines)
+> [!abstract]- Full source (511 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -368,6 +368,90 @@ Opening comment:
 >
 > // plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its
 > // edge, its faces and its gap, loosest first.
+> // The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision
+> // (plans/VIEWER_FIXES.md, item 10).
+> TEST_F(ServiceTest, APickedFaceGivesTheNumbersOfTheFile) {
+>   // The face a ray meets first, by its number in the results.
+>   const auto face_hit = [&](const std::string& id, const char* ray) {
+>     const JsonValue hit = parse(post("/models/" + id + "/pick", ray));
+>     EXPECT_TRUE(hit.get("hit")->flag) << ray;
+>     return parse(get("/models/" + id + "/face?patch=" + std::to_string(hit.get("patch")->count)));
+>   };
+>   const auto vec_of = [](const JsonValue* v) {
+>     return Vec3{v->items[0].number, v->items[1].number, v->items[2].number};
+>   };
+>   const auto same = [](const Vec3& a, const Vec3& b) {
+>     return a.x == b.x && a.y == b.y && a.z == b.z;
+>   };
+>
+>   // A cylinder of radius 7.5 and height 22 on (5, -3, 2), its seam a line.
+>   const std::string cylinder = load("cylinder_seam.stp");
+>   JsonValue f = face_hit(cylinder, R"({"origin":[30,-3,13],"direction":[-1,0,0]})");
+>   const JsonValue* s = f.get("surface");
+>   EXPECT_EQ(s->get("kind")->text, "cylinder");
+>   EXPECT_EQ(s->get("radius")->number, 7.5);
+>   EXPECT_EQ(s->get("diameter")->number, 15.0);
+>   EXPECT_TRUE(same(vec_of(s->get("axis")->get("point")), {5.0, -3.0, 2.0}));
+>   EXPECT_TRUE(same(vec_of(s->get("axis")->get("direction")), {0.0, 0.0, 1.0}));
+>   EXPECT_FALSE(f.get("placed")->flag);
+>   int circles = 0;
+>   int lines = 0;
+>   for (const JsonValue& e : f.get("edges")->items) {
+>     if (e.get("kind")->text == "circle") {
+>       ++circles;
+>       EXPECT_EQ(e.get("radius")->number, 7.5);
+>       EXPECT_DOUBLE_EQ(e.get("length")->number, 15.0 * 3.141592653589793);
+>     } else if (e.get("kind")->text == "line") {
+>       ++lines;
+>       EXPECT_EQ(e.get("length")->number, 22.0);
+>     }
+>   }
+>   EXPECT_EQ(circles, 2);
+>   EXPECT_EQ(lines, 1);
+>   ASSERT_EQ(f.get("neighbours")->items.size(), 2U);
+>   for (const JsonValue& n : f.get("neighbours")->items) EXPECT_EQ(n.get("surface")->text, "plane");
+>
+>   // A frustum from radius 6 at z = 0 to 11 at z = 15: its apex at z = -18.
+>   const std::string frustum = load("cone_frustum.stp");
+>   f = face_hit(frustum, R"({"origin":[50,0,7.5],"direction":[-1,0,0]})");
+>   s = f.get("surface");
+>   EXPECT_EQ(s->get("kind")->text, "cone");
+>   EXPECT_DOUBLE_EQ(s->get("half_angle")->number, std::atan(5.0 / 15.0));
+>   EXPECT_EQ(s->get("radii_at_ends")->items[0].number, 6.0);
+>   EXPECT_EQ(s->get("radii_at_ends")->items[1].number, 11.0);
+>   const Vec3 apex = vec_of(s->get("apex"));
+>   EXPECT_NEAR(norm(apex - Vec3{0.0, 0.0, -18.0}), 0.0, 1e-12);
+>
+>   // A torus of radii 20 and 6 about (0, 0, 5), and a sphere of radius 12.5 about (1, 2, 3).
+>   const std::string torus = load("torus.stp");
+>   f = face_hit(torus, R"({"origin":[20,0,100],"direction":[0,0,-1]})");
+>   s = f.get("surface");
+>   EXPECT_EQ(s->get("kind")->text, "torus");
+>   EXPECT_EQ(s->get("major_radius")->number, 20.0);
+>   EXPECT_EQ(s->get("minor_radius")->number, 6.0);
+>   EXPECT_TRUE(same(vec_of(s->get("axis")->get("point")), {0.0, 0.0, 5.0}));
+>   const std::string sphere = load("sphere_seam.stp");
+>   f = face_hit(sphere, R"({"origin":[1,2,100],"direction":[0,0,-1]})");
+>   s = f.get("surface");
+>   EXPECT_EQ(s->get("kind")->text, "sphere");
+>   EXPECT_EQ(s->get("radius")->number, 12.5);
+>   EXPECT_TRUE(same(vec_of(s->get("centre")), {1.0, 2.0, 3.0}));
+>
+>   // The top of the box, 12.7 high: it looks up.
+>   const std::string box = load("box.stp");
+>   f = face_hit(box, R"({"origin":[10,10,100],"direction":[0,0,-1]})");
+>   s = f.get("surface");
+>   EXPECT_EQ(s->get("kind")->text, "plane");
+>   EXPECT_EQ(vec_of(s->get("point")).z, 12.7);
+>   EXPECT_TRUE(same(vec_of(s->get("normal")), {0.0, 0.0, 1.0}));
+>   ASSERT_EQ(f.get("edges")->items.size(), 4U);
+>   EXPECT_EQ(f.get("neighbours")->items.size(), 4U);
+>
+>   get("/models/" + box + "/face?patch=0", 400);
+>   get("/models/" + box + "/face?patch=x", 400);
+>   get("/models/" + box + "/face?patch=999", 404);
+> }
+>
 > TEST_F(ServiceTest, TheLoosestSeamsAreListed) {
 >   const std::string id =
 >       id_of(post("/models?name=box_displaced_vertex.stp", step("box_displaced_vertex.stp")));
@@ -483,7 +567,7 @@ Opening comment:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[number()_7]] - `contains` [EXTRACTED]
+- [[number()_8]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]

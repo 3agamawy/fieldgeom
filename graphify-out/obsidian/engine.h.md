@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 217 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 239 lines
 
 Recent commits:
 
+- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -41,7 +42,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (217 lines)
+> [!abstract]- Full source (239 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -100,7 +101,29 @@ Opening comment:
 >   double preparing = 0.0;    // seconds to bring the solids there, when this job had to
 >   std::uint64_t points = 0;  // points it was asked about
 >   std::uint64_t left = 0;    // those the processor answered, because the card could not
->   double asking = 0.0;       // seconds that took
+>   // Why, for each of `left` one reason.
+>   struct LeftBy {
+>     std::uint64_t exact = 0;    // exact answers were asked for, which only the processor gives
+>     std::uint64_t failed = 0;   // the card failed, or their part of space could not go there
+>     std::uint64_t outside = 0;  // outside the space the bricks cover
+>     // Their brick has no list of faces: too many faces are near, or float32 is too coarse there.
+>     std::uint64_t no_list = 0;
+>     std::uint64_t nothing = 0;  // nothing in their brick's list answers
+>     std::uint64_t dark = 0;     // a face that is not evaluated is about as near as the nearest one
+>     std::uint64_t unknown = 0;  // a face that is not evaluated may be the nearest
+>     // Something float32 cannot answer is near: a piece of a freeform face that is not proven, or
+>     // a face known only by its box.
+>     std::uint64_t box = 0;
+>     // Whether the foot lies inside its face cannot be told, and the face is near: an edge or a
+>     // seam is near.
+>     std::uint64_t trim = 0;
+>     std::uint64_t side = 0;  // the nearest things do not agree on the side
+>     std::uint64_t wide = 0;  // answered, but with a bound wider than was allowed
+>     // Reason by reason.
+>     LeftBy& operator+=(const LeftBy& other);
+>     LeftBy& operator-=(const LeftBy& other);
+>   } left_by;
+>   double asking = 0.0;  // seconds that took
 >   // The parts of space the bricks were cut into, because the card could not hold them all at
 >   // once: 1 when it could. They go to the card one after the other.
 >   std::uint32_t groups = 0;

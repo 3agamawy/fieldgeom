@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 224"
-location: "L129"
+community: "Community 24"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_224
+  - community/Community_24
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:129)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:293)
 
 ```cpp
-  bool out = true;      // the surface's normal points out of the material
+  std::string out;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Use]] - `defines` [EXTRACTED]
+- [[Writer]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_224
+#graphify/code #graphify/EXTRACTED #community/Community_24

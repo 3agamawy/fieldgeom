@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 290"
+community: "Community 199"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_199
 ---
 
 # .list()
@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchTable]] - `method` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[vector_43]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_199

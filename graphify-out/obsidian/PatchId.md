@@ -41,12 +41,14 @@ struct PatchId {
 - [[Surface_2]] - `references` [EXTRACTED]
 - [[describe()_3]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
-- [[face_22]] - `defines` [EXTRACTED]
+- [[face_24]] - `defines` [EXTRACTED]
+- [[face_json()]] - `references` [EXTRACTED]
 - [[instance_3]] - `defines` [EXTRACTED]
 - [[node_11]] - `defines` [EXTRACTED]
 - [[patch_json()]] - `references` [EXTRACTED]
-- [[put()_1]] - `references` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
+- [[put()_2]] - `references` [EXTRACTED]
+- [[to_model()]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 - [[uint64_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_290

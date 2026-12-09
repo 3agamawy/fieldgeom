@@ -17,8 +17,8 @@ Where its members come from:
 - [[dot-add()_2]] - code - bench/harness.h
 - [[dot-metric()]] - code - bench/harness.h
 - [[dot-no_accuracy()]] - code - bench/harness.h
-- [[Context_4]] - code
-- [[function_6]] - code
+- [[Context_5]] - code
+- [[function_8]] - code
 - [[main()_5]] - code - bench/main.cpp
 - [[probe_model()]] - code - bench/main.cpp
 - [[string_view_24]] - code
@@ -31,9 +31,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 84]]
 - 3 edges to [[_COMMUNITY_Community 295]]
 - 2 edges to [[_COMMUNITY_Community 251]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 270]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 

@@ -67,7 +67,7 @@ struct PFace {
 - [[apex]] - `defines` [EXTRACTED]
 - [[apex_clear]] - `defines` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_6]] - `defines` [EXTRACTED]
+- [[box_4]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
@@ -94,7 +94,7 @@ struct PFace {
 - [[prepare_torus_rings()]] - `references` [EXTRACTED]
 - [[round_edges()]] - `references` [EXTRACTED]
 - [[sense]] - `defines` [EXTRACTED]
-- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[shared_ptr_1]] - `references` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
 - [[torus_along_ring()]] - `references` [EXTRACTED]
 - [[torus_to_ring()]] - `references` [EXTRACTED]
@@ -102,6 +102,6 @@ struct PFace {
 - [[try_edges()]] - `references` [EXTRACTED]
 - [[tube]] - `defines` [EXTRACTED]
 - [[uint32_t_82]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[vector_119]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

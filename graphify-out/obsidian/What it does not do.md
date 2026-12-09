@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FINGERPRINT.md` › The fingerprint of a part
+> [!quote] [[FINGERPRINT_6|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
 > **What it does not do**
 >
 > - The same shape with its faces cut up in another way gets another code. Two CAD systems may do

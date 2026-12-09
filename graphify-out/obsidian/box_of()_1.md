@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 155"
+community: "Community 56"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_56
 ---
 
 # box_of()
@@ -36,6 +36,6 @@ Box3 box_of(const Control* c, std::size_t size, double grow) {
 - [[PatchFacebuild()]] - `calls` [EXTRACTED]
 - [[PatchFacegrow()]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[size_t_13]] - `references` [EXTRACTED]
+- [[size_t_48]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_56

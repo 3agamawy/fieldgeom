@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 256"
+community: "Community 354"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_354
 ---
 
 # alone()
@@ -35,8 +35,8 @@ Model alone(const BSplineSurface& s) {
 
 ## Connections
 - [[BSplineSurface]] - `references` [EXTRACTED]
-- [[Model_11]] - `references` [EXTRACTED]
-- [[TEST()_15]] - `calls` [EXTRACTED]
+- [[Model_27]] - `references` [EXTRACTED]
+- [[TEST()_22]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_354

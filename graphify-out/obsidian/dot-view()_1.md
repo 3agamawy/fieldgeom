@@ -35,7 +35,6 @@ tags:
 ## Connections
 - [[dot-Quick()]] - `calls` [INFERRED]
 - [[dot-ask()_1]] - `calls` [INFERRED]
-- [[dot-load()_1]] - `calls` [INFERRED]
 - [[Formula]] - `method` [EXTRACTED]
 - [[View_12]] - `references` [EXTRACTED]
 - [[check()_4]] - `calls` [INFERRED]

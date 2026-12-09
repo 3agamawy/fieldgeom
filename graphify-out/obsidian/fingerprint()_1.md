@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/fingerprint.cpp"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 186"
-location: "L114"
+community: "Community 218"
+location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_218
 ---
 
 # fingerprint()
@@ -14,102 +14,50 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:114)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:467](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:467)
 
 ```cpp
-int fingerprint(const std::vector<std::string>& args, std::string& out, std::string& err) {
-  std::vector<std::string> files;
-  std::vector<std::string> sets;
-  bool equation = false;
-  bool checking = false;
-  for (std::size_t i = 1; i < args.size(); ++i) {
-    if (args[i] == "--equation") {
-      equation = true;
-    } else if (args[i] == "--check") {
-      checking = true;
-    } else if (args[i] == "--set" && i + 1 < args.size()) {
-      sets.push_back(args[++i]);
-    } else if (!args[i].starts_with("--")) {
-      files.push_back(args[i]);
-    } else {
-      err += "fg fingerprint: unexpected \"" + args[i] + "\"\n" + kUsage;
-      return 1;
-    }
+Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
+  Fingerprint out;
+  const Model alone = in_frame(model, solid, Frame3{});
+  std::size_t dark = 0;
+  for (const Face& f : alone.faces) {
+    dark += is_exact(alone, f) ? 0 : 1;  // exact or freeform, with every edge
   }
-  if (files.empty()) {
-    err += std::string("fg fingerprint: no file given\n") + kUsage;
-    return 1;
+  if (dark != 0) {
+    out.missing = std::to_string(dark) + " of " + std::to_string(alone.faces.size()) +
+                  " faces have no equation yet";
   }
-  const auto engine = api::Engine::create();
-  int code = 0;
-  for (const std::string& file : files) {
-    const Model model = load_model(*engine, file, sets, "fg fingerprint", err);
-    if (model.scene == nullptr) {
-      code = 1;
-      continue;
-    }
-    const bool is_shape = model.scene->import.file.format == "fieldgeom shape";
-    std::string why;
-    if (is_shape && model.scene->program == nullptr) {
-      why = "the shape has no field";
-      for (const Diagnostic& d : model.scene->diagnostics.items()) {
-        if (d.severity == Severity::Error) why = d.code + ": " + d.message;
-      }
-    } else if (!is_shape && model.scene->solids.empty()) {
-      why = "no solid was read";
-    }
-    if (!why.empty()) {
-      err += "fg fingerprint: " + file + ": " + why + "\n";
-      code = 1;
-      continue;
-    }
-    out += file + "\n";
-    for (const std::string& edit : model.edits) out += "  " + edit + "\n";
-    if (is_shape) {
-      const int got = shape(*model.scene, equation, checking, out);
-      code = got == 1 || code == 0 ? got : code;
-      continue;
-    }
-    for (const api::SceneSolid& s : model.scene->solids) {
-      const io::Part& part = model.scene->import.parts[s.part];
-      const brep::Fingerprint print = brep::fingerprint(part.model, s.solid);
-      out += "  " + print.code + "  " + (part.name.empty() ? "(no name)" : part.name);
-      if (part.model.solids.size() > 1) out += ", solid " + std::to_string(s.solid + 1);
-      if (!print.complete) {
-        out += "  INCOMPLETE: " + print.missing;
-        code = code == 0 ? 2 : code;
-      }
-      if (checking) {
-        double worst = 0.0;
-        const std::string bad = check(part.model, s.solid, *s.set, print, worst);
-        if (!bad.empty()) {
-          out += "  FAILED: " + bad;
-        } else if (print.complete) {
-          out += "  checked, " + short_number(worst) + " mm";
-        } else {
-          out += "  moves checked, the equation not";
-        }
-        code = bad.empty() ? code : 1;
-      }
-      out += "\n";
-      if (equation) out += "\n" + print.equation + "\n";
-    }
+  bool closed = !alone.faces.empty();
+  for (const Shell& s : alone.solids[0].shells) closed = closed && s.closed;
+  if (!closed) {
+    out.missing += dark != 0 ? ", and the solid is not closed" : "the solid is not closed";
   }
-  return code;
+  out.complete = out.missing.empty();
+  const std::vector<char> seam = seams_of(alone);
+  const OwnVectors own = pointers_of(alone, seam);
+  Counter counter(alone, seam, own.reach);
+  out.frame = own_frame(own, [&](const Frame3& f) { return seen_from(alone, counter, f); });
+  out.code = code_of(alone, counter, out.frame, out.complete);
+  out.equation = equation_text(in_frame(alone, 0, out.frame), out);
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[check()_1]] - `calls` [EXTRACTED]
-- [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
-- [[load_model()]] - `calls` [INFERRED]
-- [[run()_5]] - `calls` [INFERRED]
-- [[shape()_1]] - `calls` [EXTRACTED]
-- [[short_number()]] - `calls` [EXTRACTED]
-- [[string_29]] - `references` [EXTRACTED]
-- [[vector_43]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
+- [[TEST()_9]] - `calls` [INFERRED]
+- [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[code_of()_1]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [INFERRED]
+- [[equation_text()]] - `calls` [INFERRED]
+- [[in_frame()]] - `calls` [EXTRACTED]
+- [[is_exact()]] - `calls` [INFERRED]
+- [[own_frame()]] - `calls` [INFERRED]
+- [[pointers_of()]] - `calls` [EXTRACTED]
+- [[seams_of()]] - `calls` [EXTRACTED]
+- [[seen_from()]] - `calls` [EXTRACTED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Community_218

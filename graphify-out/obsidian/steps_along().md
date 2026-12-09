@@ -31,8 +31,8 @@ int steps_along(const Model& m, const Edge& e) noexcept {
 
 ## Connections
 - [[dot-freeform()_1]] - `calls` [INFERRED]
-- [[Edge_7]] - `references` [EXTRACTED]
-- [[Model_29]] - `references` [EXTRACTED]
+- [[Edge_8]] - `references` [EXTRACTED]
+- [[Model_30]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [INFERRED]
 - [[check()]] - `calls` [INFERRED]
 - [[is_conic()]] - `calls` [INFERRED]

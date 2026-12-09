@@ -28,7 +28,7 @@ struct KindInfo {
 <!-- context:end -->
 
 ## Connections
-- [[args_1]] - `defines` [EXTRACTED]
+- [[args]] - `defines` [EXTRACTED]
 - [[graph.cpp]] - `contains` [EXTRACTED]
 - [[info()]] - `references` [EXTRACTED]
 - [[max_inputs]] - `defines` [EXTRACTED]

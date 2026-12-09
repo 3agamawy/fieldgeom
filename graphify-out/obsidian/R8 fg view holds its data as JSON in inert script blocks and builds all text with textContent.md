@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 187"
+community: "Community 9"
 location: "L134"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_187
+  - community/Community_9
 ---
 
 # R8: fg view holds its data as JSON in inert script blocks and builds all text with textContent
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:134](vscode://file/C:/Users/3agamawy/fieldge
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [INFERRED]
 - [[view_page()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_187
+#graphify/rationale #graphify/INFERRED #community/Community_9

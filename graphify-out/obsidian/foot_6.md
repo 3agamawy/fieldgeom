@@ -28,6 +28,5 @@ in [[face_set.cpp]] · [src/brep/face_set.cpp:36](vscode://file/C:/Users/3agamaw
 - [[Hit]] - `defines` [EXTRACTED]
 - [[follow_ray()]] - `calls` [EXTRACTED]
 - [[hit_face()]] - `calls` [EXTRACTED]
-- [[prepare_torus_rings()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

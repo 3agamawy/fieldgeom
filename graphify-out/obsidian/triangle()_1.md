@@ -25,7 +25,7 @@ Triangle triangle(const Surface& s, std::size_t t) {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_24]] - `references` [EXTRACTED]
+- [[Surface_23]] - `references` [EXTRACTED]
 - [[TEST()_24]] - `calls` [EXTRACTED]
 - [[Triangle]] - `references` [EXTRACTED]
 - [[farthest_drawn_point()]] - `calls` [EXTRACTED]

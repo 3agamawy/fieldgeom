@@ -31,7 +31,7 @@ struct Walk {
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
-- [[points_13]] - `defines` [EXTRACTED]
+- [[points_14]] - `defines` [EXTRACTED]
 - [[vector_90]] - `references` [EXTRACTED]
 - [[ways_1]] - `defines` [EXTRACTED]
 

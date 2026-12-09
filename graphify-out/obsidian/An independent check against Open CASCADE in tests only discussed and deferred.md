@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "concept"
-community: "Community 133"
+community: "Community 9"
 location: "L44"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_9
 ---
 
 # An independent check against Open CASCADE in tests only: discussed and deferred
@@ -30,4 +30,4 @@ Open in VS Code: [docs/COST_PLAN.md:63](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[No B-rep modeling kernel and no OpenCascade; ask before using any external reader]] - `conceptually_related_to` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_133
+#graphify/concept #graphify/EXTRACTED #community/Community_9

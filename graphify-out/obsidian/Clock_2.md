@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 286"
-location: "L377"
+community: "Community 337"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_337
 ---
 
 # Clock
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:377](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:377)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:22)
 
-```text
+```cpp
 using Clock = std::chrono::steady_clock;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_337

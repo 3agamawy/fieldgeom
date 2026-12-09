@@ -38,7 +38,7 @@ bool is_freeform(const Model& m, const Surface& s) noexcept {
 ## Connections
 - [[dot-surface()_3]] - `calls` [INFERRED]
 - [[dot-surface()_4]] - `calls` [INFERRED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_24]] - `references` [EXTRACTED]
 - [[Surface_21]] - `references` [EXTRACTED]
 - [[brepmodel.cpp]] - `contains` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]

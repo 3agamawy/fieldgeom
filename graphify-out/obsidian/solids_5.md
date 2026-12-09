@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 21"
-location: "L198"
+community: "Community 24"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_24
 ---
 
 # solids
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:198](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:198)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:48)
 
 ```cpp
-  std::vector<Solid> solids;
+  std::size_t solids = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Model]] - `defines` [EXTRACTED]
+- [[Builder_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_24

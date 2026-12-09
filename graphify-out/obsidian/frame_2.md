@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 21"
-location: "L114"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:114)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:80)
 
 ```cpp
   Frame3 frame;
@@ -22,6 +22,6 @@ in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:114](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[Curve_1]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

@@ -23,7 +23,7 @@ Where its members come from:
 - [[length_name]] - code - include/fieldgeom/io/importer.h
 - [[length_to_mm]] - code - include/fieldgeom/io/importer.h
 - [[model_4]] - code - include/fieldgeom/io/importer.h
-- [[name_6]] - code - include/fieldgeom/io/importer.h
+- [[name_5]] - code - include/fieldgeom/io/importer.h
 - [[source]] - code - include/fieldgeom/io/importer.h
 - [[stated]] - code - include/fieldgeom/io/importer.h
 - [[stated_tolerance]] - code - include/fieldgeom/io/importer.h

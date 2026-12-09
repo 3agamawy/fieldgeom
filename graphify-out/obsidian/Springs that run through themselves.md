@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 297"
+community: "Community 262"
 location: "L97"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_262
 ---
 
 # Springs that run through themselves
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FREEFORM_1|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
+> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
 > **Springs that run through themselves**
 >
 > The judge first found 137 wrong answers, in two files: coil springs whose wire is thicker than the
@@ -32,4 +32,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:97](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_297
+#graphify/document #graphify/EXTRACTED #community/Community_262

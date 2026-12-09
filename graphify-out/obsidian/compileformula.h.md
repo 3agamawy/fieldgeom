@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 40"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_345
 ---
 
 # compile/formula.h
@@ -110,7 +110,6 @@ Opening comment:
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[formula.cpp]] - `imports` [EXTRACTED]
 - [[formula_edges.cpp]] - `imports` [EXTRACTED]
-- [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[primformula.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
@@ -118,4 +117,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_345

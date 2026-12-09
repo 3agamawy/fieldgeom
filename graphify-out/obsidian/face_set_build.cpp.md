@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 345"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_345
 ---
 
 # face_set_build.cpp
@@ -1624,7 +1624,7 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[apex_side()]] - `contains` [EXTRACTED]
 - [[arc_between()]] - `contains` [EXTRACTED]
-- [[atomic_1]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
@@ -1651,4 +1651,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_345

@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_10]] - code
+- [[Engine_9]] - code
 - [[Model_18]] - code
 - [[edited()]] - code - apps/fg/model.cpp
 - [[load_model()]] - code - apps/fg/model.cpp
-- [[string_54]] - code
+- [[string_56]] - code
 - [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_69]] - code
+- [[vector_68]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,15 +31,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 186]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 12, connects to 7 communities
+- [[load_model()]] - degree 12, connects to 6 communities
 - [[edited()]] - degree 7, connects to 3 communities
 - [[text_of()_2]] - degree 3, connects to 1 community

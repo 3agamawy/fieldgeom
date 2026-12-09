@@ -44,7 +44,7 @@ Where its members come from:
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
 - [[uint64_t_43]] - code
 - [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_116]] - code
+- [[vector_112]] - code
 - [[waiting_2]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -60,7 +60,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 13]]

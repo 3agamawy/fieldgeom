@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.h"
 type: "code"
-community: "Community 245"
+community: "Community 287"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_287
 ---
 
 # after
@@ -24,4 +24,4 @@ in [[freeform_trial.h]] · [bench/freeform_trial.h:48](vscode://file/C:/Users/3a
 ## Connections
 - [[Side]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_287

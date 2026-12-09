@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 351
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,6 +17,7 @@ Where its members come from:
 - [[FREEFORM_GPU]] - document - docs/specs/FREEFORM_GPU.md
 - [[Freeform faces on the GPU]] - document - docs/specs/FREEFORM_GPU.md
 - [[Result, 2026-12-08]] - document - docs/specs/FREEFORM_GPU.md
+- [[Result, 2026-12-09 (viewer fixes, item 9)]] - document - docs/specs/FREEFORM_GPU.md
 - [[The search in the engine]] - document - docs/specs/FREEFORM_GPU.md
 - [[The trial]] - document - docs/specs/FREEFORM_GPU.md
 

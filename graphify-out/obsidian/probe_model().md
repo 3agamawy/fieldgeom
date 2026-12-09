@@ -81,7 +81,7 @@ void probe_model(fg::bench::Context& ctx, const char* file) {
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[dot-metric()]] - `calls` [INFERRED]
 - [[dot-no_accuracy()]] - `calls` [INFERRED]
-- [[Context_4]] - `references` [EXTRACTED]
+- [[Context_5]] - `references` [EXTRACTED]
 - [[benchmain.cpp]] - `contains` [EXTRACTED]
 - [[main()_5]] - `calls` [EXTRACTED]
 

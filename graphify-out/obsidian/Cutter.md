@@ -128,6 +128,6 @@ class Cutter {
 - [[places__2]] - `defines` [EXTRACTED]
 - [[split_]] - `defines` [EXTRACTED]
 - [[uint32_t_16]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

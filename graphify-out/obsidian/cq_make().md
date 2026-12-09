@@ -40,6 +40,6 @@ def cq_make(kind, a, shapes):
 - [[cadquery]] - `calls` [EXTRACTED]
 - [[prep()]] - `indirect_call` [INFERRED]
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_8]] - `indirect_call` [INFERRED]
+- [[run()_7]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

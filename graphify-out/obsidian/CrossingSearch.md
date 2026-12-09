@@ -115,7 +115,7 @@ class CrossingSearch {
 - [[leaves_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
 - [[size_]] - `defines` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
+- [[vector_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

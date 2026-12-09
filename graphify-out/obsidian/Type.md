@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[dot-member()]] - `references` [EXTRACTED]
-- [[Array_14]] - `case_of` [EXTRACTED]
+- [[Array_13]] - `case_of` [EXTRACTED]
 - [[Bool]] - `case_of` [EXTRACTED]
 - [[JsonValue]] - `defines` [EXTRACTED]
 - [[Null]] - `case_of` [EXTRACTED]

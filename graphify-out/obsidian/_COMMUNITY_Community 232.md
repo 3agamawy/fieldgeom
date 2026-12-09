@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 14
 ---
 
 # Community 232
 
-**Members:** 20 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - code
-- [[ACreaseIsNotClaimedExact]] - code
-- [[Block]] - code - tests/eval_test.cpp
-- [[DeclaredClassesAreTrue]] - code
-- [[Eval]] - code
-- [[OffsetsScaleAndComplement]] - code
-- [[RangesContainTheFieldOverABox]] - code
-- [[TEST()_13]] - code - tests/eval_test.cpp
-- [[TheBlockWithAHole]] - code
-- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - code
-- [[TouchingPartsReportABoundOnly]] - code
-- [[UnionOfTwoSpheres]] - code
-- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - code
-- [[block_2]] - code - tests/eval_test.cpp
-- [[block_with_hole()_1]] - code - tests/eval_test.cpp
-- [[build()]] - code - tests/eval_test.cpp
-- [[g_3]] - code - tests/eval_test.cpp
-- [[hole_1]] - code - tests/eval_test.cpp
-- [[part_11]] - code - tests/eval_test.cpp
-- [[shared_ptr_20]] - code
+- [[Loaded]] - code - tests/face_set_test.cpp
+- [[at()_1]] - code - tests/face_set_test.cpp
+- [[box_12]] - code - tests/face_set_test.cpp
+- [[cloud_1]] - code - tests/face_set_test.cpp
+- [[diagnostics_2]] - code - tests/face_set_test.cpp
+- [[file]] - code - tests/face_set_test.cpp
+- [[model_16]] - code - tests/face_set_test.cpp
+- [[program_4]] - code - tests/face_set_test.cpp
+- [[result_2]] - code - tests/face_set_test.cpp
+- [[set_4]] - code - tests/face_set_test.cpp
+- [[shared_ptr_19]] - code
+- [[string_45]] - code
+- [[tolerance_2]] - code - tests/face_set_test.cpp
+- [[twin_1]] - code - tests/face_set_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,16 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 275]]
-- 1 edge to [[_COMMUNITY_Community 271]]
+- 4 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_13]] - degree 20, connects to 4 communities
-- [[build()]] - degree 7, connects to 4 communities
-- [[Block]] - degree 8, connects to 3 communities
-- [[block_with_hole()_1]] - degree 3, connects to 1 community
+- [[Loaded]] - degree 24, connects to 8 communities
+- [[at()_1]] - degree 5, connects to 3 communities

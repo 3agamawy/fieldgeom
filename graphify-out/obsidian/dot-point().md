@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 28"
-location: "L400"
+community: "Community 290"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_290
 ---
 
 # .point()
@@ -14,29 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:400](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:400)
-
-```cpp
-  void point(Vec3 c, Vec3 into, std::uint32_t step) {
-    if (clear_of(c, step, step, all_) > kStop) return;
-    Surface s{Surface::kCone, c, into, 0.0, 0.0, step, 0};
-    f::Edge e = blank(c, f::kLine, s, s);
-    set(e.axis, into);
-    set(e.into, into);
-    formula_.edges.push_back(e);
-  }
-```
+`apps/service/face.cpp` is not tracked by git, so nothing is copied from it.
 <!-- context:end -->
 
 ## Connections
-- [[dot-active()]] - `calls` [EXTRACTED]
-- [[dot-add()_10]] - `calls` [EXTRACTED]
-- [[dot-blank()]] - `calls` [EXTRACTED]
-- [[dot-clear_of()]] - `calls` [EXTRACTED]
-- [[dot-corner()_1]] - `calls` [EXTRACTED]
-- [[dot-find_pairs()]] - `calls` [EXTRACTED]
-- [[Finder]] - `method` [EXTRACTED]
+- [[dot-linear()]] - `calls` [EXTRACTED]
+- [[ToModel]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_290

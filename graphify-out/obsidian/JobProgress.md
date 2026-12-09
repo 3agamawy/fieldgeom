@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 54"
-location: "L68"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::JobProgress` · in [[engine.h]] · [include/fieldgeom/api/engine.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:68)
+`fg::api::JobProgress` · in [[engine.h]] · [include/fieldgeom/api/engine.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:90)
 
 ```cpp
 struct JobProgress {
@@ -34,6 +34,6 @@ struct JobProgress {
 - [[fraction]] - `defines` [EXTRACTED]
 - [[stage]] - `defines` [EXTRACTED]
 - [[state_9]] - `defines` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
+- [[string_90]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

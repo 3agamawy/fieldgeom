@@ -5,7 +5,7 @@ community: "Community 41"
 location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_41
 ---
 
@@ -34,8 +34,9 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 - [[eval()]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
+- [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[radial()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/INFERRED #community/Community_41

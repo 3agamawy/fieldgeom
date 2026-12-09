@@ -1,19 +1,19 @@
 ---
 type: community
-members: 35
+members: 33
 ---
 
 # Diagnostic Severity
 
-**Members:** 35 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 31
-- [[api_test.cpp|tests/api_test.cpp]]: 4
+- names from outside the repository: 30
+- [[api_test.cpp|tests/api_test.cpp]]: 3
 <!-- context:end -->
 
 ## Members
@@ -35,7 +35,7 @@ Where its members come from:
 - [[AnImporterThatThrowsFailsItsJobOnly]] - code
 - [[ContentThatNoImporterKnowsFails]] - code
 - [[DestroyingAJobCancelsItAndWaits]] - code
-- [[Engine_13]] - code
+- [[Engine_12]] - code
 - [[HasAVersionAndReadsStep]] - code
 - [[JobsRunSideBySide]] - code
 - [[LoadingGivesTheFieldOfTheFile]] - code
@@ -45,13 +45,11 @@ Where its members come from:
 - [[TEST()_28]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - code
+- [[ThePointsLeftToTheProcessorAreCountedByReason]] - code
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - code
 - [[data()_2]] - code - tests/api_test.cpp
 - [[report_of()]] - code - tests/api_test.cpp
-- [[some_points()]] - code - tests/api_test.cpp
-- [[string_96]] - code
-- [[uint64_t_39]] - code
-- [[vector_108]] - code
+- [[string_95]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,15 +59,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 308]]
 - 1 edge to [[_COMMUNITY_Community 274]]
 - 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 340]]
 
 ## Top bridge nodes
-- [[TEST()_28]] - degree 35, connects to 4 communities
-- [[some_points()]] - degree 5, connects to 2 communities
+- [[TEST()_28]] - degree 36, connects to 5 communities
 - [[report_of()]] - degree 4, connects to 2 communities
 - [[data()_2]] - degree 3, connects to 1 community

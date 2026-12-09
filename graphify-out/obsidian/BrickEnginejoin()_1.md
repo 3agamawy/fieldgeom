@@ -37,10 +37,10 @@ std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<Brick
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[Place_6]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[shared_ptr_7]] - `references` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
-- [[unique_ptr_3]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[span_3]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
+- [[unique_ptr_2]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

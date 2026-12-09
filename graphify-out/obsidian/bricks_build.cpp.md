@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 345"
+community: "Community 217"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_217
 ---
 
 # bricks_build.cpp
@@ -1094,7 +1094,7 @@ Opening comment:
 - [[Link]] - `contains` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_1]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
 - [[bend()]] - `contains` [EXTRACTED]
 - [[brick_tables()]] - `contains` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
@@ -1127,4 +1127,4 @@ Opening comment:
 - [[unordered_map_5]] - `imports` [EXTRACTED]
 - [[word_ends()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_217

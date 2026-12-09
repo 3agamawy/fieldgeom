@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 20
 ---
 
 # Community 152
 
-**Members:** 32 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,26 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-component_for_product()]] - code - src/step/reader_impl.h
 - [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-direction3()]] - code - src/step/reader_impl.h
-- [[dot-follow()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-not_a_representation()]] - code - src/step/reader_impl.h
 - [[dot-placement_frame()]] - code - src/step/reader_impl.h
+- [[dot-product_name()]] - code - src/step/reader_impl.h
+- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
 - [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-use()_6]] - code - src/step/reader_impl.h
-- [[Context_3]] - code
+- [[dot-src()]] - code - src/step/reader_impl.h
 - [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
 - [[Readeradopt()]] - code - src/step/reader_assembly.cpp
 - [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
 - [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
 - [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerframe()]] - code - src/step/reader_geometry.cpp
 - [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
 - [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
 - [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Readerproduct_name()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_mapped()]] - code - src/step/reader_assembly.cpp
-- [[Readerresolve_usage()]] - code - src/step/reader_assembly.cpp
-- [[Readerswept()]] - code - src/step/reader_geometry.cpp
-- [[Surface_9]] - code
 - [[Transform_2]] - code
 - [[int32_t_1]] - code
-- [[pair_key()]] - code - src/step/reader_assembly.cpp
+- [[inverse()]] - code - include/fieldgeom/core/vec.h
 - [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[string_19]] - code
 - [[uint32_t_19]] - code
-- [[uint64_t_13]] - code
-- [[vector_28]] - code
+- [[vector_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,24 +43,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 66 edges to [[_COMMUNITY_Community 7]]
-- 31 edges to [[_COMMUNITY_Community 8]]
-- 12 edges to [[_COMMUNITY_Community 250]]
-- 4 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 9]]
+- 40 edges to [[_COMMUNITY_Community 7]]
+- 18 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 320]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 289]]
 - 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 10 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 5 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 5 communities
-- [[Readerswept()]] - degree 18, connects to 4 communities
-- [[Readerframe()]] - degree 16, connects to 4 communities
+- [[reader_assembly.cpp]] - degree 25, connects to 11 communities
+- [[Readerplacement_from_relationship()]] - degree 18, connects to 4 communities
+- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
+- [[inverse()]] - degree 5, connects to 3 communities
+- [[dot-src()]] - degree 14, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/patch_test.cpp"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 175"
-location: "L48"
+community: "Community 252"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_252
 ---
 
 # draw()
@@ -14,24 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:48)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:169](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:169)
 
-```cpp
-double draw(std::mt19937_64& rng, double lo, double hi) {
-  return lo + (hi - lo) * static_cast<double>(rng() >> 11) * 0x1p-53;
-}
+```text
+  const draw = async () => {
+    const d = drawingOf(model);
+    d.watch = setDrawing;
+    // The triangles so far, while the drawing goes on.
+    d.show = (r) => {
+      if (!port.current) return;
+      port.current.setSolid(r);
+      setTimes(timings.mark(model, 'picture', performance.now()));
+      void learn();
+    };
+    if (d.picture && d.done === undefined) d.show(d.picture);
+    if (!d.done) setDrawing(d.progress);
+    try {
+      const r = await d.solid;
+      if (r && port.current) {
+        port.current.setSolid(r);
+        setSolid(r);
+        setTimes(timings.mark(model, 'solid', d.done!));
+        await learn();
+      }
+    } catch (e) {
+      if (port.current && !d.stop.signal.aborted) wrong(e);
+    } finally {
+      if (port.current) setDrawing(null);
+    }
+  };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_15]] - `calls` [EXTRACTED]
-- [[TEST_P()_2]] - `calls` [EXTRACTED]
-- [[expect_body()]] - `calls` [EXTRACTED]
-- [[mt19937_64]] - `references` [EXTRACTED]
-- [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[rewrite()]] - `calls` [EXTRACTED]
-- [[sheet()]] - `calls` [EXTRACTED]
-- [[some_knots()]] - `calls` [EXTRACTED]
-- [[wavy_block()]] - `calls` [EXTRACTED]
+- [[Workspace()]] - `contains` [EXTRACTED]
+- [[drawingOf()]] - `calls` [EXTRACTED]
+- [[learn()]] - `calls` [EXTRACTED]
+- [[wrong()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_252

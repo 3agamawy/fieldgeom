@@ -76,7 +76,7 @@ tags:
 > | Rivet | 0.10% / 4.6% | 16 / 3.4 |
 > | Sloped frame | 0.01% / 0.1% | 12 / 28 |
 >
-> *… 50 more lines in the source.*
+> *… 92 more lines in the source.*
 
 Open in VS Code: [docs/specs/FREEFORM_GPU.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/FREEFORM_GPU.md:1)
 <!-- context:end -->

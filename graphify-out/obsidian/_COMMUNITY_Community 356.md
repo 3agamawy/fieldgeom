@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 11
 ---
 
 # Community 356
 
-**Members:** 6 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,11 +15,16 @@ Where its members come from:
 
 ## Members
 - [[Json]] - code
+- [[One share of the points. The file is opened before the clock starts.]] - rationale - tools/race.py
 - [[What the reader makes of a set of model files, added up for the P1 report and…]] - rationale - tools/samples_census.py
+- [[ask()_4]] - code - tools/race.py
 - [[collections]] - concept
-- [[main()_6]] - code - tools/samples_census.py
+- [[main()_7]] - code - tools/samples_census.py
+- [[middle()]] - code - tools/race.py
 - [[samples_census.py]] - code - tools/samples_census.py
 - [[subprocess]] - concept
+- [[time]] - concept
+- [[worker()]] - code - tools/race.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,12 +34,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 143]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 81]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 
 ## Top bridge nodes
-- [[samples_census.py]] - degree 8, connects to 3 communities
 - [[Json]] - degree 4, connects to 3 communities
-- [[main()_6]] - degree 4, connects to 1 community
+- [[time]] - degree 9, connects to 2 communities
+- [[samples_census.py]] - degree 8, connects to 2 communities
+- [[worker()]] - degree 6, connects to 2 communities
+- [[ask()_4]] - degree 4, connects to 1 community

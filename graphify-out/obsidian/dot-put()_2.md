@@ -25,10 +25,10 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:76](vscode://file/C:/Use
 - [[dot-curve()_2]] - `calls` [EXTRACTED]
 - [[dot-edge()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_4]] - `calls` [EXTRACTED]
-- [[dot-length()]] - `calls` [EXTRACTED]
+- [[dot-length()_1]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[dot-swept()_1]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
+- [[int64_t_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

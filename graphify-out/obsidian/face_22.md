@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/eval/evaluator.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 290"
-location: "L43"
+community: "Community 288"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_288
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:43)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:132)
 
 ```cpp
-  std::uint32_t face = 0;
+  float gx, gy, gz;    // the way in which the distance grows
+  std::uint32_t step;  // whose shape is nearest
+  std::uint32_t face;  // as prim/primitive.h numbers them. kPlate: see foot()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchId]] - `defines` [EXTRACTED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_288

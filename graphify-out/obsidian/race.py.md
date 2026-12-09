@@ -375,7 +375,7 @@ middle one of three, except the distances, which are timed once. Results: <folde
 - [[parts_of()]] - `contains` [EXTRACTED]
 - [[prep()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_8]] - `contains` [EXTRACTED]
+- [[run()_7]] - `contains` [EXTRACTED]
 - [[struct]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 - [[time]] - `imports` [EXTRACTED]

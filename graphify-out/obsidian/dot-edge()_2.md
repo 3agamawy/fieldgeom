@@ -36,9 +36,9 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:174](vscode://file/C:/Us
 ## Connections
 - [[dot-curve()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_4]] - `calls` [EXTRACTED]
-- [[dot-point()_1]] - `calls` [EXTRACTED]
+- [[dot-point()_2]] - `calls` [EXTRACTED]
 - [[dot-put()_2]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Edge_16]] - `references` [EXTRACTED]
+- [[Edge_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

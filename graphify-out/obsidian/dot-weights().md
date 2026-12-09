@@ -29,9 +29,9 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:240](vscode://file/C:/Us
 
 ## Connections
 - [[dot-curve()_2]] - `calls` [EXTRACTED]
-- [[dot-length()]] - `calls` [EXTRACTED]
+- [[dot-length()_1]] - `calls` [EXTRACTED]
 - [[dot-surface()_4]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 344"
+community: "Community 124"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_344
+  - community/Community_124
 ---
 
 # .eval()
@@ -72,15 +72,21 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
     const std::shared_ptr<GpuEvaluator> bricks =
         waited_ > kMany ? faces_->get(why) : faces_->made();
     if (bricks != nullptr) {
-      const std::size_t before = bricks->use().left;
+      const GpuUse before = bricks->use();
       bricks->eval(ask, options, said);
       for (std::size_t k = 0; k < left.size(); ++k) out[left[k]] = said[k];
-      use_.left += bricks->use().left - before;
+      const GpuUse after = bricks->use();
+      use_.left += after.left - before.left;
+      (use_.left_by += after.left_by) -= before.left_by;
       use_.asking += since(start);
       return;
     }
   }
   use_.left += left.size();
+  // The formula's interval was too wide for what was allowed, nothing was allowed, or the card
+  // failed.
+  GpuUse::LeftBy& by = use_.left_by;
+  (asked ? by.wide : (options.within_mm > 0.0 ? by.failed : by.exact)) += left.size();
   reference_->eval(ask, options, said);
   std::vector<std::size_t> open;
   ask.clear();
@@ -98,10 +104,6 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
     exact_->eval(ask, options, said);
     for (std::size_t k = 0; k < open.size(); ++k) {
       if (said[k].status == eval::Status::Certified) out[open[k]] = said[k];
-    }
-  }
-  use_.asking += since(start);
-}
 ```
 <!-- context:end -->
 
@@ -113,14 +115,13 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[dot-load()_1]] - `calls` [INFERRED]
 - [[dot-made()]] - `calls` [INFERRED]
-- [[dot-source()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [INFERRED]
-- [[Sample_19]] - `references` [EXTRACTED]
+- [[Sample_5]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[since()_4]] - `calls` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[since()_3]] - `calls` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_344
+#graphify/code #graphify/INFERRED #community/Community_124

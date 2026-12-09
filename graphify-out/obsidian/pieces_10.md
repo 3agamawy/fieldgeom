@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 66"
-location: "L1063"
+community: "Community 91"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_91
 ---
 
 # pieces
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1063](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1063)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:57)
 
 ```cpp
-  // The freeform faces (brick_patch.h).
-  std::vector<Piece> pieces;
+  // An edge on a B-spline curve, a hyperbola or a parabola: its pieces in Data::curves. Then
+  // `st` says nothing.
+  std::uint32_t pieces = kNoIndex;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[PEdge]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_91

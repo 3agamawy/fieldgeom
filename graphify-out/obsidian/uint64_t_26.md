@@ -18,6 +18,6 @@ tags:
 
 ## Connections
 - [[peak_memory_bytes()]] - `references` [EXTRACTED]
-- [[to_json()_1]] - `references` [EXTRACTED]
+- [[to_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_295

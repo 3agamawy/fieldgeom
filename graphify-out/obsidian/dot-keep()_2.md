@@ -41,7 +41,7 @@ tags:
 - [[Pose]] - `references` [EXTRACTED]
 - [[Tables_2]] - `references` [EXTRACTED]
 - [[fine_of()]] - `calls` [INFERRED]
-- [[span_6]] - `references` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[span_3]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

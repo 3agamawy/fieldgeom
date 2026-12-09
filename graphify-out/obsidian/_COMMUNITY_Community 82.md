@@ -1,11 +1,11 @@
 ---
 type: community
-members: 56
+members: 57
 ---
 
 # Community 82
 
-**Members:** 56 nodes
+**Members:** 57 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,15 +15,15 @@ Where its members come from:
 
 ## Members
 - [[dot-add()_15]] - code - src/gpu/brick_engine.cu
+- [[dot-none_again()]] - code - src/gpu/brick_engine.cu
 - [[dot-solids()_1]] - code - src/gpu/brick_engine.cu
 - [[Again]] - code - src/gpu/brick_engine.cu
 - [[Answer_8]] - code
 - [[Board]] - code - src/gpu/brick_engine.cu
 - [[Clock_10]] - code - src/gpu/brick_engine.cu
-- [[Formula_16]] - code - src/gpu/brick_engine.cu
 - [[Looks]] - code - src/gpu/brick_engine.cu
 - [[Placed_9]] - code
-- [[Saved]] - code - src/gpu/brick_engine.cu
+- [[Poses_5]] - code
 - [[Score]] - code - include/fieldgeom/brep/brick_score.h
 - [[Solids]] - code - src/gpu/brick_engine.cu
 - [[View_18]] - code
@@ -39,8 +39,10 @@ Where its members come from:
 - [[count_15]] - code - src/gpu/brick_engine.cu
 - [[count_16]] - code - src/gpu/brick_engine.cu
 - [[count_17]] - code - src/gpu/brick_engine.cu
+- [[cuda_runtime]] - concept
 - [[designs_1]] - code - src/gpu/brick_engine.cu
-- [[face_36]] - code - include/fieldgeom/brep/brick_score.h
+- [[face_37]] - code - include/fieldgeom/brep/brick_score.h
+- [[free_memory()_1]] - code - src/gpu/brick_engine.cu
 - [[gouging_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[gouging_2]] - code - src/gpu/brick_engine.cu
 - [[gx_2]] - code - include/fieldgeom/brep/brick_score.h
@@ -48,21 +50,20 @@ Where its members come from:
 - [[gz_2]] - code - include/fieldgeom/brep/brick_score.h
 - [[keep_nearest()]] - code - src/gpu/brick_engine.cu
 - [[key()]] - code - src/gpu/brick_engine.cu
-- [[later_1]] - code - src/gpu/brick_engine.cu
 - [[list_4]] - code - src/gpu/brick_engine.cu
 - [[list_5]] - code - src/gpu/brick_engine.cu
 - [[list_6]] - code - src/gpu/brick_engine.cu
 - [[look_at_designs()]] - code - src/gpu/brick_engine.cu
 - [[low_1]] - code - src/gpu/brick_engine.cu
 - [[nearest_9]] - code - src/gpu/brick_engine.cu
-- [[o_4]] - code - src/gpu/brick_engine.cu
+- [[needs_look()]] - code - include/fieldgeom/brep/brick_score.h
 - [[only()_1]] - code - src/gpu/brick_engine.cu
 - [[open_9]] - code - src/gpu/brick_engine.cu
 - [[open_count]] - code - src/gpu/brick_engine.cu
 - [[open_room]] - code - src/gpu/brick_engine.cu
 - [[ordered()]] - code - src/gpu/brick_engine.cu
-- [[pose_2]] - code - include/fieldgeom/brep/brick_score.h
-- [[pose_3]] - code - src/gpu/brick_engine.cu
+- [[pinned()_1]] - code - src/gpu/brick_engine.cu
+- [[pose_3]] - code - include/fieldgeom/brep/brick_score.h
 - [[post()_2]] - code - src/gpu/brick_engine.cu
 - [[score_poses()]] - code - src/gpu/brick_engine.cu
 - [[solid_14]] - code - include/fieldgeom/brep/brick_score.h
@@ -79,26 +80,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 193]]
-- 11 edges to [[_COMMUNITY_Community 111]]
-- 9 edges to [[_COMMUNITY_Community 132]]
-- 8 edges to [[_COMMUNITY_Community 29]]
+- 20 edges to [[_COMMUNITY_Community 193]]
+- 16 edges to [[_COMMUNITY_Community 111]]
+- 8 edges to [[_COMMUNITY_Community 132]]
 - 8 edges to [[_COMMUNITY_Community 131]]
-- 3 edges to [[_COMMUNITY_Community 345]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 345]]
 - 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 194]]
 - 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 366]]
 - 1 edge to [[_COMMUNITY_Community 223]]
-- 1 edge to [[_COMMUNITY_Community 286]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[brick_engine.cu]] - degree 43, connects to 11 communities
-- [[Score]] - degree 29, connects to 6 communities
-- [[score_poses()]] - degree 13, connects to 3 communities
-- [[Formula_16]] - degree 6, connects to 3 communities
+- [[brick_engine.cu]] - degree 43, connects to 9 communities
+- [[Score]] - degree 29, connects to 7 communities
+- [[dot-none_again()]] - degree 6, connects to 3 communities
+- [[score_poses()]] - degree 13, connects to 2 communities
 - [[post()_2]] - degree 10, connects to 2 communities

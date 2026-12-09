@@ -26,7 +26,7 @@ double number_or(const JsonValue& in, const char* name, double otherwise) {
 
 ## Connections
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[number()_8]] - `calls` [EXTRACTED]
+- [[number()_7]] - `calls` [EXTRACTED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 239"
+community: "Community 230"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_230
 ---
 
 # .stop()
@@ -20,7 +20,7 @@ tags:
   void stop();
 ```
 
-Defined at [apps/service/service.cpp:778](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:778):
+Defined at [apps/service/service.cpp:791](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:791):
 
 ```cpp
 void Service::stop() { impl_->stop(); }
@@ -32,4 +32,4 @@ void Service::stop() { impl_->stop(); }
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_230

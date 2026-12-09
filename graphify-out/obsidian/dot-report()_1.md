@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 261"
-location: "L137"
+community: "Community 249"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_249
 ---
 
 # .report()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:137)
+in [[engine.cpp]] · [src/api/engine.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:159)
 
 ```cpp
   // What was used since.
@@ -24,6 +24,7 @@ in [[engine.cpp]] · [src/api/engine.cpp:137](vscode://file/C:/Users/3agamawy/fi
     use.preparing = before.points == 0 ? use.preparing : 0.0;
     use.points -= before.points;
     use.left -= before.left;
+    use.left_by -= before.left_by;
     use.asking -= before.asking;
   }
 ```
@@ -31,7 +32,7 @@ in [[engine.cpp]] · [src/api/engine.cpp:137](vscode://file/C:/Users/3agamawy/fi
 
 ## Connections
 - [[Chosen]] - `method` [EXTRACTED]
-- [[GpuUse_3]] - `references` [EXTRACTED]
+- [[GpuUse_5]] - `references` [EXTRACTED]
 - [[use_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_249

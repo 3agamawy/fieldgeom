@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 249"
-location: "L351"
+location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl::draw` · in [[engine.cpp]] · [src/api/engine.cpp:351](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:351)
+`fg::api::SurfaceJob::Impl::draw` · in [[engine.cpp]] · [src/api/engine.cpp:374](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:374)
 
 ```cpp
   void draw(Way way, const compile::Program& program) {

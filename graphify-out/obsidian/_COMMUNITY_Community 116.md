@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 33
 ---
 
 # Community 116
 
-**Members:** 31 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[Control]] - code - include/fieldgeom/brep/patch.h
 - [[Jet]] - code - src/brep/patch_math.h
+- [[PatchFacecut_into_leaves()]] - code - src/brep/patch_trim.cpp
 - [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
 - [[add()]] - code - src/brep/patch_math.h
 - [[at_2]] - code - include/fieldgeom/brep/patch.h
@@ -33,6 +34,7 @@ Where its members come from:
 - [[times()_2]] - code - src/brep/patch_math.h
 - [[u]] - code - include/fieldgeom/brep/patch.h
 - [[u_1]] - code - src/brep/patch_math.h
+- [[uneven()]] - code - src/brep/patch_trim.cpp
 - [[uu]] - code - include/fieldgeom/brep/patch.h
 - [[uu_1]] - code - src/brep/patch_math.h
 - [[uv]] - code - include/fieldgeom/brep/patch.h
@@ -54,19 +56,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 284]]
+- 14 edges to [[_COMMUNITY_Community 345]]
 - 7 edges to [[_COMMUNITY_Community 190]]
-- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 56]]
 - 4 edges to [[_COMMUNITY_Community 153]]
-- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 155]]
 
 ## Top bridge nodes
-- [[Control]] - degree 34, connects to 8 communities
+- [[Control]] - degree 34, connects to 7 communities
 - [[SurfacePoint]] - degree 10, connects to 3 communities
 - [[low_point()]] - degree 6, connects to 2 communities
 - [[one_low_point()]] - degree 5, connects to 2 communities
-- [[place()]] - degree 4, connects to 2 communities
+- [[PatchFacecut_into_leaves()]] - degree 4, connects to 2 communities

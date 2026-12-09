@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 284"
+community: "Community 87"
 location: "L147"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_284
+  - community/Community_87
 ---
 
 # F3: a solid names itself by a content id, the SHA-256 of a canonical dump of everything its answers depend on
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:155](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[face_set.h]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_284
+#graphify/rationale #graphify/INFERRED #community/Community_87

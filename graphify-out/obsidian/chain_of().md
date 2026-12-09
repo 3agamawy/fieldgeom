@@ -95,6 +95,6 @@ std::vector<Link> chain_of(const FaceSet::Data& d, const PEdge& e) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `calls` [INFERRED]
 - [[unit()]] - `calls` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[vector_116]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_349

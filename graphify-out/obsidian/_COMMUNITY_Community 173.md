@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Curve_8]] - code
-- [[Edge_7]] - code
+- [[Edge_8]] - code
 - [[conic_polyline()]] - code - src/brep/tessellate.cpp
 - [[cut()]] - code - src/brep/tessellate.cpp
 - [[distance_to_chord()]] - code - src/brep/tessellate.cpp
@@ -24,14 +24,14 @@ Where its members come from:
 - [[is_closed()]] - code - src/brep/tessellate.cpp
 - [[low()]] - code - src/brep/tessellate.cpp
 - [[parameter_of()_1]] - code - src/brep/tessellate.cpp
-- [[point_at()_2]] - code - src/brep/tessellate.cpp
+- [[point_at()_1]] - code - src/brep/tessellate.cpp
 - [[point_on()]] - code - src/brep/tessellate.cpp
 - [[spline_polyline()]] - code - src/brep/tessellate.cpp
 - [[steps_along()]] - code - src/brep/tessellate.cpp
 - [[stretch()]] - code - src/brep/tessellate.cpp
 - [[tessellate.cpp]] - code - src/brep/tessellate.cpp
 - [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_39]] - code
+- [[vector_35]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,20 +43,21 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 55]]
 - 8 edges to [[_COMMUNITY_Community 70]]
-- 8 edges to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 117]]
 - 2 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 190]]
 - 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 347]]
 
 ## Top bridge nodes
 - [[point_on()]] - degree 14, connects to 7 communities
-- [[tessellate.cpp]] - degree 25, connects to 5 communities
+- [[tessellate.cpp]] - degree 25, connects to 6 communities
 - [[steps_along()]] - degree 9, connects to 5 communities
-- [[point_at()_2]] - degree 13, connects to 2 communities
+- [[point_at()_1]] - degree 13, connects to 2 communities
 - [[edge_polyline()]] - degree 11, connects to 2 communities

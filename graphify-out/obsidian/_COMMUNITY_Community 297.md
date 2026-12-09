@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 6
 ---
 
 # Community 297
 
-**Members:** 9 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,15 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FREEFORM_1]] - document - docs/reports/FREEFORM.md
-- [[Freeform faces (item 3, P5)]] - document - docs/reports/FREEFORM.md
-- [[Later the same day]] - document - docs/reports/FREEFORM.md
-- [[Speed]] - document - docs/reports/FREEFORM.md
-- [[Springs that run through themselves]] - document - docs/reports/FREEFORM.md
-- [[The checks]] - document - docs/reports/FREEFORM.md
-- [[The three marks]] - document - docs/reports/FREEFORM.md
-- [[The top of a dome]] - document - docs/reports/FREEFORM.md
-- [[What is refused, with a reason]] - document - docs/reports/FREEFORM.md
+- [[Arc_1]] - code - src/mesh/elements.h
+- [[Blob]] - code - src/mesh/elements.h
+- [[BoxPart]] - code - src/mesh/elements.h
+- [[Kind_4]] - code - src/mesh/elements.h
+- [[Plane_4]] - code - src/mesh/elements.h
+- [[Segment]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[FREEFORM_1]] - degree 2, connects to 1 community
+- [[Kind_4]] - degree 6, connects to 1 community

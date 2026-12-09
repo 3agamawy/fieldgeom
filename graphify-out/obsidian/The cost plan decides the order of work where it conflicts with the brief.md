@@ -1,12 +1,12 @@
 ---
 source_file: "docs/COST_PLAN.md"
 type: "rationale"
-community: "Community 133"
+community: "Community 9"
 location: "L5"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_9
 ---
 
 # The cost plan decides the order of work where it conflicts with the brief
@@ -29,4 +29,4 @@ Open in VS Code: [docs/COST_PLAN.md:5](vscode://file/C:/Users/3agamawy/fieldgeom
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_133
+#graphify/rationale #graphify/EXTRACTED #community/Community_9

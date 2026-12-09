@@ -20,7 +20,7 @@ tags:
   void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:297](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:297):
+Defined at [src/api/gpu_evaluator.cpp:344](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:344):
 
 ```cpp
 // The points of each part through the card, the part on the card first. A part that does not go
@@ -35,6 +35,9 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
   }
   std::vector<Vec3> ask;
   std::vector<brep::brick::Answer> said;
+  const auto not_there = [&](std::size_t k) {
+    for (const std::size_t i : of[k]) out[i].face = kNotThere;
+  };
   for (std::size_t step = 0; step < o.parts; ++step) {
     const std::size_t k = (o.shown < o.parts ? o.shown + step : step) % o.parts;
     if (of[k].empty()) continue;
@@ -50,6 +53,7 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
     o.shown = o.card != nullptr ? k : o.parts;
     if (o.card == nullptr) {
       o.use.why = why;
+      not_there(k);
       continue;
     }
     ask.resize(of[k].size());
@@ -60,6 +64,7 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
       o.use.why = why;
       o.card = nullptr;
       o.shown = o.parts;
+      not_there(k);
       continue;
     }
     for (std::size_t j = 0; j < of[k].size(); ++j) out[of[k][j]] = said[j];
@@ -74,6 +79,6 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_5]] - `references` [EXTRACTED]
+- [[span_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

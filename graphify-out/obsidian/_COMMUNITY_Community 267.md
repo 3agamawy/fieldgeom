@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 11
 ---
 
 # Community 267
 
-**Members:** 8 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CuttingTrianglesKeepsTheSurface]] - code
-- [[ReadsTextAndBinaryTheSame]] - code
-- [[RefusesWhatItIsNot]] - code
-- [[Stl]] - code
-- [[TEST()_17]] - code - tests/stl_test.cpp
-- [[area()]] - code - tests/stl_test.cpp
-- [[binary()]] - code - tests/stl_test.cpp
-- [[string_51]] - code
+- [[Determinism]] - code
+- [[Status_7]] - code
+- [[TEST()_15]] - code - tests/determinism_test.cpp
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[points_around()_1]] - code - tests/determinism_test.cpp
+- [[put()_2]] - code - tests/determinism_test.cpp
+- [[string_53]] - code
+- [[uint64_t_23]] - code
+- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[vector_65]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 104]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 290]]
 - 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
-- [[area()]] - degree 4, connects to 3 communities
-- [[binary()]] - degree 4, connects to 2 communities
-- [[TEST()_17]] - degree 7, connects to 1 community
+- [[put()_2]] - degree 10, connects to 5 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()_1]] - degree 6, connects to 3 communities
+- [[TEST()_15]] - degree 5, connects to 1 community
+- [[update_wanted()]] - degree 2, connects to 1 community

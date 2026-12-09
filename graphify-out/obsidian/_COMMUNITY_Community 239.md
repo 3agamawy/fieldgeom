@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Impl()_1]] - code - apps/service/service.cpp
-- [[dot-stop()]] - code - apps/service/service.h
-- [[dot-stop()_1]] - code - apps/service/service.cpp
-- [[Config]] - code - apps/service/service.h
-- [[ServiceService()]] - code - apps/service/service.cpp
-- [[gpu]] - code - apps/service/service.h
-- [[most_bytes]] - code - apps/service/service.h
-- [[port_1]] - code - apps/service/service.h
-- [[size_t_25]] - code
-- [[string_42]] - code
-- [[threads_1]] - code - apps/service/service.h
-- [[web_1]] - code - apps/service/service.h
+- [[Face_16]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_6]] - code
+- [[Part_10]] - code
+- [[face_17]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info]] - code - apps/fg/probe.cpp
+- [[node_7]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_11]] - code - apps/fg/probe.cpp
+- [[surface_14]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 230]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Config]] - degree 11, connects to 2 communities
-- [[dot-stop()]] - degree 3, connects to 2 communities
-- [[dot-Impl()_1]] - degree 3, connects to 1 community
-- [[dot-stop()_1]] - degree 3, connects to 1 community
-- [[ServiceService()]] - degree 3, connects to 1 community
+- [[Named]] - degree 17, connects to 4 communities

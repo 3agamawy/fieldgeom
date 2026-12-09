@@ -24,7 +24,7 @@ Where its members come from:
 - [[ioImporter]] - code
 - [[promise]] - code
 - [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_23]] - code
+- [[shared_ptr_21]] - code
 - [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -35,14 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 345]]
 - 2 edges to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
 - [[TestImporter]] - degree 9, connects to 2 communities
 - [[dot-info()_2]] - degree 3, connects to 2 communities
 - [[Seen_1]] - degree 8, connects to 1 community
-- [[atomic]] - degree 2, connects to 1 community

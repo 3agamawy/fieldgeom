@@ -22,7 +22,7 @@ Where its members come from:
 - [[Reader_2]] - code
 - [[Surface_7]] - code
 - [[SweptSurfacesAreReadWithTheirCurveAndWay]] - code
-- [[TEST()_1]] - code - tests/reader_test.cpp
+- [[TEST()_2]] - code - tests/reader_test.cpp
 - [[TestParamInfo]] - code
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
@@ -49,7 +49,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[TEST()_1]] - degree 16, connects to 3 communities
+- [[TEST()_2]] - degree 16, connects to 3 communities
 - [[import()]] - degree 6, connects to 3 communities
 - [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities

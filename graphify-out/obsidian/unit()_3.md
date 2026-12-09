@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/mesh/elements.cpp"
 type: "code"
-community: "Community 37"
-location: "L58"
+community: "Community 28"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_28
 ---
 
 # unit()
@@ -14,24 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:58](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:58)
+in [[elements.cpp]] · [src/mesh/elements.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:15)
 
-```python
-def unit(a):
-    return div(a, norm(a))
+```cpp
+Vec3 unit(const Vec3& v, const Vec3& otherwise) {
+  const double l = norm(v);
+  return l > 0.0 && std::isfinite(l) ? v / l : otherwise;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_10]] - `calls` [EXTRACTED]
-- [[dot-seg()]] - `calls` [EXTRACTED]
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[curve_tangent()]] - `calls` [EXTRACTED]
-- [[div()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[dot-see()]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[elements.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_28

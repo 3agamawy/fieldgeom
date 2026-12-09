@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 284"
+community: "Community 345"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_345
 ---
 
 # limits
@@ -24,6 +24,7 @@ tags:
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[elements.cpp]] - `imports` [EXTRACTED]
+- [[face.cpp]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
@@ -48,4 +49,4 @@ tags:
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_284
+#graphify/concept #graphify/EXTRACTED #community/Community_345

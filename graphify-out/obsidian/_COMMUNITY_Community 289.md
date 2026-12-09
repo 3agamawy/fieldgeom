@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 289
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[main()_3]] - code - apps/service/main.cpp
-- [[open_browser()]] - code - apps/service/main.cpp
-- [[service.h]] - code - apps/service/service.h
-- [[servicemain.cpp]] - code - apps/service/main.cpp
-- [[shellapi]] - concept
-- [[string_58]] - code
-- [[windows]] - concept
+- [[dot-frame()]] - code - src/step/reader_impl.h
+- [[Context_3]] - code
+- [[Context_4]] - code
+- [[Placement_3]] - code
+- [[Placement_4]] - code
+- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 230]]
-- 1 edge to [[_COMMUNITY_Community 345]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
-- [[service.h]] - degree 8, connects to 5 communities
-- [[servicemain.cpp]] - degree 11, connects to 4 communities
-- [[windows]] - degree 2, connects to 1 community
+- [[Readerplacement_frame()]] - degree 13, connects to 4 communities
+- [[dot-frame()]] - degree 4, connects to 2 communities

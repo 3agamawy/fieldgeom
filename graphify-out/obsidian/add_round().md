@@ -31,7 +31,7 @@ void add_round(CurveKind kind, const Frame3& f, double a, double b, const Box3& 
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[Curve_17]] - `references` [EXTRACTED]
+- [[Curve_18]] - `references` [EXTRACTED]
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]

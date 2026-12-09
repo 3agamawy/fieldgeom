@@ -36,7 +36,7 @@ Where its members come from:
 - [[places__2]] - code - src/mesh/faces.cpp
 - [[split_]] - code - src/mesh/faces.cpp
 - [[uint32_t_16]] - code
-- [[vector_24]] - code
+- [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,7 +46,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 345]]
 - 3 edges to [[_COMMUNITY_Community 123]]
 - 1 edge to [[_COMMUNITY_Community 290]]

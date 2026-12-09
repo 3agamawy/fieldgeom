@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 24"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_24
 ---
 
 # collect()
@@ -39,6 +39,6 @@ void collect(const Term& t, OwnVectors& own, std::vector<Vec3>& points, double& 
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[points_of()]] - `calls` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_24

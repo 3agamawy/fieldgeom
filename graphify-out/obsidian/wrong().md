@@ -24,6 +24,6 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:167](vscode://file/C:/Users/
 ## Connections
 - [[Workspace()]] - `contains` [EXTRACTED]
 - [[click()_1]] - `calls` [EXTRACTED]
-- [[draw()_1]] - `calls` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

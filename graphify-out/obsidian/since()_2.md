@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 193"
-location: "L33"
+community: "Community 308"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_308
 ---
 
 # since()
@@ -14,21 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:33)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:378](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:378)
 
 ```text
-inline double since(Clock::time_point from) {
+double since(Clock::time_point from) {
   return std::chrono::duration<double>(Clock::now() - from).count();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
-- [[dot-make()]] - `calls` [EXTRACTED]
-- [[dot-operator=()_4]] - `calls` [EXTRACTED]
-- [[dot-score()_1]] - `calls` [EXTRACTED]
-- [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[time_point]] - `references` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[search()]] - `calls` [EXTRACTED]
+- [[time_point_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_308

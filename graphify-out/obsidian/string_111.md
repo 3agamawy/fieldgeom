@@ -19,7 +19,7 @@ tags:
 ## Connections
 - [[Wrong]] - `references` [EXTRACTED]
 - [[add_motion()]] - `references` [EXTRACTED]
-- [[number()_8]] - `references` [EXTRACTED]
+- [[number()_7]] - `references` [EXTRACTED]
 - [[numbers()]] - `references` [EXTRACTED]
 - [[place_of()]] - `references` [EXTRACTED]
 - [[simulate()_1]] - `references` [EXTRACTED]

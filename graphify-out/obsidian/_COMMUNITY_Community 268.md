@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 11
 ---
 
 # Community 268
 
-**Members:** 18 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Brute_1]] - code - tests/bezier_test.cpp
-- [[Ref]] - code - tests/bezier_test.cpp
-- [[at_19]] - code - tests/bezier_test.cpp
-- [[brute_nearest()]] - code - tests/bezier_test.cpp
-- [[distance]] - code - tests/bezier_test.cpp
-- [[first_7]] - code - tests/bezier_test.cpp
-- [[function_4]] - code
-- [[pair_6]] - code
-- [[pieces_4]] - code - tests/bezier_test.cpp
-- [[pts]] - code - tests/bezier_test.cpp
-- [[size_t_33]] - code
-- [[spans]] - code - tests/bezier_test.cpp
-- [[string_52]] - code
-- [[t_3]] - code - tests/bezier_test.cpp
-- [[to_ref]] - code - tests/bezier_test.cpp
-- [[ts]] - code - tests/bezier_test.cpp
-- [[vector_66]] - code
-- [[what_2]] - code - tests/bezier_test.cpp
+- [[Box_15]] - code - include/fieldgeom/compile/program.h
+- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
+- [[Cone_2]] - code - include/fieldgeom/compile/program.h
+- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
+- [[FaceSet_13]] - code - include/fieldgeom/compile/program.h
+- [[LeafKind]] - code - include/fieldgeom/compile/program.h
+- [[Plane_3]] - code - include/fieldgeom/compile/program.h
+- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
+- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
+- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
+- [[Torus_2]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +34,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 275]]
-- 3 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 334]]
+- 2 edges to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Ref]] - degree 24, connects to 4 communities
-- [[brute_nearest()]] - degree 5, connects to 3 communities
-- [[Brute_1]] - degree 4, connects to 1 community
-- [[at_19]] - degree 2, connects to 1 community
+- [[LeafKind]] - degree 17, connects to 4 communities

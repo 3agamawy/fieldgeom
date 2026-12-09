@@ -372,10 +372,9 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - `rationale_for` [INFERRED]
+- [[Model_10]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]

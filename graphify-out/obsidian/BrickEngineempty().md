@@ -27,7 +27,7 @@ std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int) {
 ## Connections
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[unique_ptr_8]] - `references` [EXTRACTED]
+- [[string_35]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

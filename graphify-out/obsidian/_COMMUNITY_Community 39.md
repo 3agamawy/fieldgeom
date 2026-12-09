@@ -17,7 +17,7 @@ Where its members come from:
 - [[Batch]] - code - include/fieldgeom/brep/brick_tree.h
 - [[OnPatch]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cell_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[exact_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[exact_7]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face_29]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[far_2]] - code - include/fieldgeom/brep/brick_tree.h
@@ -53,7 +53,7 @@ Where its members come from:
 - [[use0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_19]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_20]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 

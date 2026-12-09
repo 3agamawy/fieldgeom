@@ -72,11 +72,11 @@ Refused ask_refused(const fg::brep::Model& model, const Twin& twin, const std::s
 - [[dot-items()]] - `calls` [INFERRED]
 - [[Model_26]] - `references` [EXTRACTED]
 - [[Refused_1]] - `references` [EXTRACTED]
-- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Twin]] - `references` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[plain_field()]] - `calls` [INFERRED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

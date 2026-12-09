@@ -24,7 +24,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_4]] - `calls` [INFERRED]
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 376"
+community: "Community 217"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_376
+  - community/Community_217
 ---
 
 # Corner
@@ -31,4 +31,4 @@ struct Corner {
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[left_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_376
+#graphify/code #graphify/EXTRACTED #community/Community_217

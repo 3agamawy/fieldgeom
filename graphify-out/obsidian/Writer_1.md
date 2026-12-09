@@ -109,7 +109,7 @@ class Writer:
 - [[dot-direction()_1]] - `method` [EXTRACTED]
 - [[dot-line_of()]] - `method` [EXTRACTED]
 - [[dot-placement()]] - `method` [EXTRACTED]
-- [[dot-point()_2]] - `method` [EXTRACTED]
+- [[dot-point()_3]] - `method` [EXTRACTED]
 - [[dot-product()_3]] - `method` [EXTRACTED]
 - [[dot-reserve()]] - `method` [EXTRACTED]
 - [[dot-set()_2]] - `method` [EXTRACTED]

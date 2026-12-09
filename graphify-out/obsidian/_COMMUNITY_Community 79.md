@@ -23,21 +23,21 @@ Where its members come from:
 - [[Classifier]] - code - src/graph/graph.cpp
 - [[DistanceClass]] - code - include/fieldgeom/core/distance_class.h
 - [[DistanceKind]] - code - include/fieldgeom/core/distance_class.h
-- [[Exact_7]] - code - include/fieldgeom/core/distance_class.h
+- [[Exact_8]] - code - include/fieldgeom/core/distance_class.h
 - [[LowerBound]] - code - include/fieldgeom/core/distance_class.h
-- [[Unknown_6]] - code - include/fieldgeom/core/distance_class.h
+- [[Unknown_7]] - code - include/fieldgeom/core/distance_class.h
 - [[bound_at_best()]] - code - include/fieldgeom/core/distance_class.h
 - [[complete_6]] - code - include/fieldgeom/core/distance_class.h
 - [[distance_class.h]] - code - include/fieldgeom/core/distance_class.h
-- [[inside_3]] - code - include/fieldgeom/core/distance_class.h
+- [[inside_2]] - code - include/fieldgeom/core/distance_class.h
 - [[lipschitz]] - code - include/fieldgeom/core/distance_class.h
 - [[map_9]] - code
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
-- [[outside_1]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_52]] - code
-- [[to_string()_5]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_41]] - code
+- [[outside_2]] - code - include/fieldgeom/core/distance_class.h
+- [[size_t_53]] - code
+- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
+- [[uint64_t_40]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -48,15 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 219]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 219]]
 - 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[DistanceClass]] - degree 16, connects to 2 communities
+- [[Classifier]] - degree 13, connects to 2 communities
 - [[distance_class.h]] - degree 8, connects to 2 communities
 - [[dot-of()]] - degree 7, connects to 2 communities
-- [[Classifier]] - degree 13, connects to 1 community
 - [[DistanceKind]] - degree 10, connects to 1 community

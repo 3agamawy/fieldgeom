@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 50
 ---
 
 # Community 56
 
-**Members:** 52 nodes
+**Members:** 50 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-PatchSolver()]] - code - src/brep/patch.cpp
 - [[dot-PatchTracer()]] - code - src/brep/patch_trim.cpp
 - [[dot-box()_4]] - code - include/fieldgeom/brep/patch.h
 - [[dot-boxes()]] - code - include/fieldgeom/brep/patch.h
@@ -35,16 +34,15 @@ Where its members come from:
 - [[dot-size()_1]] - code - include/fieldgeom/brep/patch.h
 - [[dot-surface()_5]] - code - include/fieldgeom/brep/patch.h
 - [[PatchFace]] - code - include/fieldgeom/brep/patch.h
+- [[PatchFaceboxes()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacebuild()]] - code - src/brep/patch_trim.cpp
-- [[PatchFacecut_into_leaves()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacefinish()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacegrow()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacegrow_sides()]] - code - src/brep/patch_trim.cpp
 - [[PatchFacemeets()]] - code - src/brep/patch_trim.cpp
-- [[PatchFacenearest()]] - code - src/brep/patch.cpp
-- [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
 - [[PatchFacenormal_near()]] - code - src/brep/patch.cpp
 - [[PatchSurface]] - code - include/fieldgeom/brep/patch.h
+- [[box_of()_1]] - code - src/brep/patch_trim.cpp
 - [[du]] - code - include/fieldgeom/brep/patch.h
 - [[dv]] - code - include/fieldgeom/brep/patch.h
 - [[ends_]] - code - include/fieldgeom/brep/patch.h
@@ -62,10 +60,10 @@ Where its members come from:
 - [[side_order_]] - code - include/fieldgeom/brep/patch.h
 - [[sides_]] - code - include/fieldgeom/brep/patch.h
 - [[size_t_47]] - code
-- [[uint32_t_71]] - code
-- [[uint8_t_8]] - code
-- [[uneven()]] - code - src/brep/patch_trim.cpp
-- [[vector_101]] - code
+- [[size_t_48]] - code
+- [[uint32_t_72]] - code
+- [[uint8_t_7]] - code
+- [[vector_100]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,31 +73,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 190]]
 - 11 edges to [[_COMMUNITY_Community 155]]
-- 10 edges to [[_COMMUNITY_Community 284]]
+- 10 edges to [[_COMMUNITY_Community 190]]
+- 8 edges to [[_COMMUNITY_Community 345]]
 - 6 edges to [[_COMMUNITY_Community 153]]
 - 6 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 116]]
 - 5 edges to [[_COMMUNITY_Community 188]]
+- 4 edges to [[_COMMUNITY_Community 255]]
 - 4 edges to [[_COMMUNITY_Community 158]]
-- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 140]]
 - 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 222]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 260]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 286]]
+- 1 edge to [[_COMMUNITY_Community 222]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[PatchFace]] - degree 76, connects to 17 communities
+- [[PatchFace]] - degree 76, connects to 18 communities
 - [[PatchSurface]] - degree 26, connects to 7 communities
 - [[PatchFacenormal_near()]] - degree 7, connects to 4 communities
 - [[PatchFacebuild()]] - degree 13, connects to 3 communities
-- [[PatchFacenearest()]] - degree 5, connects to 3 communities
+- [[box_of()_1]] - degree 6, connects to 3 communities

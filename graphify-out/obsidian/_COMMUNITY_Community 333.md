@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Both methods, 2026-12-08]] - document - docs/reports/FORMULA.md
-- [[FORMULA_13]] - document - docs/reports/FORMULA.md
+- [[FORMULA_14]] - document - docs/reports/FORMULA.md
 - [[How it works]] - document - docs/reports/FORMULA.md
 - [[Simulated toolpaths]] - document - docs/reports/FORMULA.md
 - [[Single distances]] - document - docs/reports/FORMULA.md
@@ -35,4 +35,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[FORMULA_13]] - degree 2, connects to 1 community
+- [[FORMULA_14]] - degree 2, connects to 1 community

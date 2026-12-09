@@ -24,7 +24,7 @@ Where its members come from:
 - [[describe()]] - code - tools/express_attrs.py
 - [[express_attrs.py]] - code - tools/express_attrs.py
 - [[full_order()]] - code - tools/express_attrs.py
-- [[main()_2]] - code - tools/express_attrs.py
+- [[main()_4]] - code - tools/express_attrs.py
 - [[parse_schema()]] - code - tools/express_attrs.py
 - [[re]] - concept
 - [[strip_comments()]] - code - tools/express_attrs.py
@@ -38,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes

@@ -30,7 +30,7 @@ Where its members come from:
 - [[gen_step_fixtures.py]] - code - tools/gen_step_fixtures.py
 - [[hx()]] - code - tools/gen_step_fixtures.py
 - [[inverse()_1]] - code - tools/gen_step_fixtures.py
-- [[main()_12]] - code - tools/gen_step_fixtures.py
+- [[main()_11]] - code - tools/gen_step_fixtures.py
 - [[os]] - concept
 - [[place()_4]] - code - tools/gen_step_fixtures.py
 - [[rotate()_1]] - code - tools/gen_step_fixtures.py
@@ -51,18 +51,17 @@ SORT file.name ASC
 - 8 edges to [[_COMMUNITY_Community 272]]
 - 7 edges to [[_COMMUNITY_Community 248]]
 - 4 edges to [[_COMMUNITY_Community 176]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 356]]
-- 1 edge to [[_COMMUNITY_Community 363]]
+- 2 edges to [[_COMMUNITY_Community 356]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 133]]
 
 ## Top bridge nodes
-- [[gen_step_fixtures.py]] - degree 75, connects to 10 communities
+- [[gen_step_fixtures.py]] - degree 75, connects to 9 communities
 - [[write_assembly()_1]] - degree 14, connects to 4 communities
 - [[os]] - degree 7, connects to 3 communities
-- [[main()_12]] - degree 7, connects to 2 communities
+- [[main()_11]] - degree 7, connects to 2 communities
 - [[place()_4]] - degree 5, connects to 2 communities

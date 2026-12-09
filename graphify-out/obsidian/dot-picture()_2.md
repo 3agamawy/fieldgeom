@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 238"
-location: "L653"
+community: "Community 122"
+location: "L666"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_122
 ---
 
 # .picture()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::picture` · in [[service.cpp]] · [apps/service/service.cpp:653](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:653)
+`fg::service::Service::Impl::picture` · in [[service.cpp]] · [apps/service/service.cpp:666](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:666)
 
 ```cpp
   // The latest picture of a drawing that goes on.
@@ -36,4 +36,4 @@ tags:
 - [[string_7]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_122

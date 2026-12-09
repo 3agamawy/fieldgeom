@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Piece_1]] - code - bench/freeform_trial.h
-- [[c_7]] - code - bench/freeform_trial.h
+- [[c_6]] - code - bench/freeform_trial.h
 - [[centre_7]] - code - bench/freeform_trial.h
 - [[ends_3]] - code - bench/freeform_trial.h
 - [[err_4]] - code - bench/freeform_trial.h
 - [[loss]] - code - bench/freeform_trial.h
-- [[root_5]] - code - bench/freeform_trial.h
+- [[root_6]] - code - bench/freeform_trial.h
 - [[uv_3]] - code - bench/freeform_trial.h
 - [[vary]] - code - bench/freeform_trial.h
 

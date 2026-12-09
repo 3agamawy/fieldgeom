@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L201"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:201](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:201)
+`fg::api::Engine::surface` · in [[engine.h]] · [include/fieldgeom/api/engine.h:223](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:223)
 
 ```cpp
   // Starts drawing the scene's surface and returns at once. The triangles do not depend on the

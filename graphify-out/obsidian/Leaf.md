@@ -48,9 +48,9 @@ struct Leaf {
 - [[place_11]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[resource]] - `defines` [EXTRACTED]
-- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 - [[source_13]] - `defines` [EXTRACTED]
 - [[uint32_t_86]] - `references` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

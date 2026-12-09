@@ -20,7 +20,7 @@ Where its members come from:
 - [[SolidCheck]] - code - include/fieldgeom/brep/check.h
 - [[boundary_edges]] - code - include/fieldgeom/brep/check.h
 - [[closed_7]] - code - include/fieldgeom/brep/check.h
-- [[edge_18]] - code - include/fieldgeom/brep/check.h
+- [[edge_20]] - code - include/fieldgeom/brep/check.h
 - [[edge_gap]] - code - include/fieldgeom/brep/check.h
 - [[edges_6]] - code - include/fieldgeom/brep/check.h
 - [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
@@ -41,14 +41,14 @@ Where its members come from:
 - [[misoriented_edges]] - code - include/fieldgeom/brep/check.h
 - [[nonmanifold_edges]] - code - include/fieldgeom/brep/check.h
 - [[open_loops_1]] - code - include/fieldgeom/brep/check.h
-- [[pieces_9]] - code - include/fieldgeom/brep/check.h
+- [[pieces_8]] - code - include/fieldgeom/brep/check.h
 - [[shared_edges]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
 - [[solids_11]] - code - include/fieldgeom/brep/check.h
 - [[turned_loops]] - code - include/fieldgeom/brep/check.h
-- [[uint32_t_74]] - code
+- [[uint32_t_75]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_107]] - code
+- [[vector_105]] - code
 - [[vertex_gap]] - code - include/fieldgeom/brep/check.h
 - [[vertices_3]] - code - include/fieldgeom/brep/check.h
 
@@ -65,9 +65,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
 - [[ModelCheck]] - degree 16, connects to 5 communities

@@ -46,6 +46,5 @@ Vec3 point_at(const Curve& c, double t) noexcept {
 - [[Curve_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
-- [[middle_of()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

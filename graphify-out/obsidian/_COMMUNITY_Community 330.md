@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[dot-transposed()]] - code - include/fieldgeom/core/ivec.h
-- [[Kind_23]] - code
+- [[Kind_22]] - code
 - [[LeafRange]] - code - include/fieldgeom/compile/program.h
-- [[Placement_2]] - code
+- [[Placement_5]] - code
 - [[Shape_17]] - code
 - [[Size]] - code - src/compile/compile.cpp
 - [[compile.cpp]] - code - src/compile/compile.cpp
@@ -33,9 +33,9 @@ Where its members come from:
 - [[string_view_22]] - code
 - [[to_own()]] - code - src/compile/compile.cpp
 - [[to_world()_1]] - code - src/compile/compile.cpp
-- [[uint32_t_63]] - code
+- [[uint32_t_64]] - code
 - [[upper_ok_1]] - code - include/fieldgeom/compile/program.h
-- [[value_7]] - code - include/fieldgeom/compile/program.h
+- [[value_8]] - code - include/fieldgeom/compile/program.h
 - [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -47,25 +47,25 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 15 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 22]]
 - 5 edges to [[_COMMUNITY_Community 141]]
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 322]]
 - 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 345]]
 - 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 200]]
-- 2 edges to [[_COMMUNITY_Community 334]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 268]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[leaf_eval()]] - degree 13, connects to 6 communities
-- [[compile.cpp]] - degree 24, connects to 5 communities
-- [[to_world()_1]] - degree 9, connects to 5 communities
-- [[leaf_range()]] - degree 12, connects to 4 communities
+- [[compile.cpp]] - degree 24, connects to 6 communities
+- [[leaf_eval()]] - degree 13, connects to 5 communities
+- [[leaf_range()]] - degree 12, connects to 5 communities
+- [[to_world()_1]] - degree 8, connects to 4 communities
 - [[LeafRange]] - degree 6, connects to 2 communities

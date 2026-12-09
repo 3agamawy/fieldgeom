@@ -982,10 +982,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder]] - `contains` [EXTRACTED]
 - [[Cell_1]] - `contains` [EXTRACTED]
-- [[Clock_6]] - `contains` [EXTRACTED]
+- [[Clock_8]] - `contains` [EXTRACTED]
 - [[Crossing_1]] - `contains` [EXTRACTED]
 - [[Field]] - `contains` [EXTRACTED]
 - [[Sheet]] - `contains` [EXTRACTED]
@@ -1000,7 +1000,7 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[meet()]] - `contains` [EXTRACTED]
-- [[since()]] - `contains` [EXTRACTED]
+- [[since()_4]] - `contains` [EXTRACTED]
 - [[span_34]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]

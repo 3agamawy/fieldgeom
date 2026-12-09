@@ -22,7 +22,7 @@ tags:
                                                 std::size_t limit, std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:86):
+Defined at [src/api/gpu_evaluator.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:129):
 
 ```cpp
 // The bricks of one solid where it was read, built here and taken to the card a part of space at a
@@ -83,9 +83,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
-- [[size_t_42]] - `references` [EXTRACTED]
-- [[string_77]] - `references` [EXTRACTED]
+- [[shared_ptr_25]] - `references` [EXTRACTED]
+- [[size_t_40]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
 - [[table_bytes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

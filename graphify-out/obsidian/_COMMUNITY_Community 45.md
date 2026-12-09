@@ -33,7 +33,7 @@ Where its members come from:
 - [[kind_26]] - code - include/fieldgeom/graph/feature.h
 - [[kind_27]] - code - include/fieldgeom/graph/feature.h
 - [[makers]] - code - include/fieldgeom/graph/feature.h
-- [[name_33]] - code - include/fieldgeom/graph/feature.h
+- [[name_34]] - code - include/fieldgeom/graph/feature.h
 - [[node_17]] - code - include/fieldgeom/graph/feature.h
 - [[note_3]] - code - include/fieldgeom/graph/feature.h
 - [[number_1]] - code - include/fieldgeom/graph/feature.h
@@ -45,10 +45,10 @@ Where its members come from:
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
 - [[role_7]] - code - include/fieldgeom/graph/feature.h
-- [[string_86]] - code
+- [[string_85]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
 - [[to_6]] - code - include/fieldgeom/graph/feature.h
-- [[uint32_t_67]] - code
+- [[uint32_t_68]] - code
 - [[v_12]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -66,7 +66,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 219]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 239]]
 - 2 edges to [[_COMMUNITY_Community 334]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 18]]

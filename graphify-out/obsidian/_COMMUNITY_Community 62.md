@@ -21,7 +21,7 @@ Where its members come from:
 - [[P1.9 census, accounting, diagnostics]] - concept - docs/TASKS.md
 - [[Read]] - code - include/fieldgeom/io/importer.h
 - [[Treatment]] - code - include/fieldgeom/io/importer.h
-- [[Unknown_5]] - code - include/fieldgeom/io/importer.h
+- [[Unknown_6]] - code - include/fieldgeom/io/importer.h
 - [[Unsupported_2]] - code - include/fieldgeom/io/importer.h
 - [[count_14]] - code - include/fieldgeom/io/importer.h
 - [[ignored_2]] - code - include/fieldgeom/io/importer.h
@@ -46,11 +46,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 50]]
 - 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
 - [[CensusEntry]] - degree 14, connects to 4 communities

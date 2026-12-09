@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 249"
-location: "L317"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:317](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:317)
+`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:340](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:340)
 
 ```cpp
 // ------------------------------------------------------------------------------ surface
@@ -85,22 +85,22 @@ struct SurfaceJob::Impl final : Job::Core {
 - [[dot-simple()]] - `method` [EXTRACTED]
 - [[Core]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse_3]] - `references` [EXTRACTED]
-- [[Scene_3]] - `references` [EXTRACTED]
-- [[Surface_3]] - `references` [EXTRACTED]
+- [[GpuUse_5]] - `references` [EXTRACTED]
+- [[Scene_28]] - `references` [EXTRACTED]
+- [[Surface_27]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper]] - `defines` [EXTRACTED]
-- [[mutex_4]] - `references` [EXTRACTED]
-- [[options_1]] - `defines` [EXTRACTED]
+- [[keeper_1]] - `defines` [EXTRACTED]
+- [[mutex_5]] - `references` [EXTRACTED]
+- [[options_2]] - `defines` [EXTRACTED]
 - [[picture]] - `defines` [EXTRACTED]
 - [[picture_mutex]] - `defines` [EXTRACTED]
 - [[pictures]] - `defines` [EXTRACTED]
-- [[scene_15]] - `defines` [EXTRACTED]
-- [[shared_ptr]] - `references` [EXTRACTED]
-- [[surface_17]] - `defines` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[scene_16]] - `defines` [EXTRACTED]
+- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[surface_16]] - `defines` [EXTRACTED]
+- [[threads_4]] - `defines` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 - [[use_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_249

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 238"
-location: "L478"
+community: "Community 122"
+location: "L491"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_122
 ---
 
 # .patches()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::patches` · in [[service.cpp]] · [apps/service/service.cpp:478](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:478)
+`fg::service::Service::Impl::patches` · in [[service.cpp]] · [apps/service/service.cpp:491](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:491)
 
 ```cpp
   static std::string patches(Model& m, const Request& q) {
@@ -48,4 +48,4 @@ tags:
 - [[impl_]] - `method` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_122

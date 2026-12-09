@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 261"
-location: "L270"
+community: "Community 197"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_261
+  - community/Community_197
 ---
 
 # points
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:270](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:270)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:56)
 
 ```cpp
-  std::vector<Vec3> points;
+  std::string device;        // its name
+  double preparing = 0.0;    // seconds to bring the solids there, when this job had to
+  std::uint64_t points = 0;  // points it was asked about
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[GpuUse]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_261
+#graphify/code #graphify/EXTRACTED #community/Community_197

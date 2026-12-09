@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 247
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,22 +17,19 @@ Where its members come from:
 - [[dot-Quick()]] - code - tests/boundary_test.cpp
 - [[dot-ask()_1]] - code - tests/boundary_test.cpp
 - [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
-- [[Formula_7]] - code
+- [[Formula_8]] - code
 - [[Quick]] - code - tests/boundary_test.cpp
-- [[Sample_16]] - code
+- [[Sample_17]] - code
 - [[View_12]] - code
 - [[asked]] - code - tests/boundary_test.cpp
-- [[design()]] - code - tests/boundary_test.cpp
 - [[exact_3]] - code - tests/boundary_test.cpp
 - [[exact_by_edges]] - code - tests/boundary_test.cpp
-- [[formula_8]] - code - tests/boundary_test.cpp
+- [[formula_9]] - code - tests/boundary_test.cpp
 - [[map_11]] - code - tests/boundary_test.cpp
 - [[most]] - code - tests/boundary_test.cpp
 - [[other_bits]] - code - tests/boundary_test.cpp
-- [[shared_ptr_22]] - code
-- [[side_13]] - code - tests/boundary_test.cpp
-- [[size_t_27]] - code
-- [[string_45]] - code
+- [[side_14]] - code - tests/boundary_test.cpp
+- [[size_t_26]] - code
 - [[with_edges]] - code - tests/boundary_test.cpp
 - [[wrong_2]] - code - tests/boundary_test.cpp
 
@@ -44,20 +41,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 189]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 189]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 357]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 367]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
-- [[dot-view()_1]] - degree 7, connects to 4 communities
 - [[Quick]] - degree 17, connects to 3 communities
-- [[design()]] - degree 5, connects to 3 communities
+- [[dot-view()_1]] - degree 6, connects to 3 communities
+- [[dot-ask()_1]] - degree 5, connects to 2 communities
 - [[dot-Quick()]] - degree 4, connects to 2 communities
-- [[dot-ask()_1]] - degree 5, connects to 1 community

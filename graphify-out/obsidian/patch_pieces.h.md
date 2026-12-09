@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_pieces.h"
 type: "code"
-community: "Community 284"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_87
 ---
 
 # patch_pieces.h
@@ -82,4 +82,4 @@ Opening comment:
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_87

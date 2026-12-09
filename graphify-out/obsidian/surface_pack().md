@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 171"
-location: "L181"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:181](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:181)
+in [[service.cpp]] · [apps/service/service.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:194)
 
 ```cpp
 std::string surface_pack(const mesh::Surface& s, const api::GpuUse& use, Model& model) {
@@ -69,10 +69,10 @@ std::string surface_pack(const mesh::Surface& s, const api::GpuUse& use, Model& 
 - [[dot-picture()_2]] - `calls` [EXTRACTED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [INFERRED]
-- [[GpuUse_2]] - `references` [EXTRACTED]
+- [[GpuUse_4]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
-- [[Surface_10]] - `references` [EXTRACTED]
+- [[Surface_8]] - `references` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]

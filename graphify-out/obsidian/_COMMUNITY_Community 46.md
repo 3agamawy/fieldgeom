@@ -20,11 +20,11 @@ Where its members come from:
 - [[AShapeWithoutAnEndHasNoSurfaceAndSaysWhy]] - code
 - [[ATriangleCarriesTheFaceItLiesOn]] - code
 - [[Drawn]] - code - tests/mesh_test.cpp
-- [[Engine_11]] - code
+- [[Engine_10]] - code
 - [[Mesh_1]] - code
 - [[NormalsPointOutOfTheMaterial]] - code
 - [[Scene_22]] - code
-- [[Surface_24]] - code
+- [[Surface_23]] - code
 - [[TEST()_24]] - code - tests/mesh_test.cpp
 - [[TheBarNeverGoesBackAndPicturesChangeNothing]] - code
 - [[TheDemoBlockEnclosesItsVolume]] - code
@@ -32,13 +32,13 @@ Where its members come from:
 - [[TheSameWhateverTheNumberOfThreads]] - code
 - [[Triangle]] - code - tests/mesh_test.cpp
 - [[Watched]] - code - tests/mesh_test.cpp
-- [[a_7]] - code - tests/mesh_test.cpp
+- [[a_8]] - code - tests/mesh_test.cpp
 - [[b_7]] - code - tests/mesh_test.cpp
-- [[c_8]] - code - tests/mesh_test.cpp
+- [[c_7]] - code - tests/mesh_test.cpp
 - [[distance_to_triangle()]] - code - tests/mesh_test.cpp
 - [[distance_to_true()]] - code - tests/mesh_test.cpp
 - [[draw()_2]] - code - tests/mesh_test.cpp
-- [[engine_12]] - code - tests/mesh_test.cpp
+- [[engine_11]] - code - tests/mesh_test.cpp
 - [[farthest_drawn_point()]] - code - tests/mesh_test.cpp
 - [[farthest_true_point()]] - code - tests/mesh_test.cpp
 - [[open_sides()]] - code - tests/mesh_test.cpp
@@ -46,14 +46,14 @@ Where its members come from:
 - [[said_1]] - code - tests/mesh_test.cpp
 - [[scene_23]] - code - tests/mesh_test.cpp
 - [[shape()_2]] - code - tests/mesh_test.cpp
-- [[shared_ptr_32]] - code
+- [[shared_ptr_30]] - code
 - [[size_t_44]] - code
-- [[string_87]] - code
-- [[string_view_26]] - code
-- [[surface_25]] - code - tests/mesh_test.cpp
+- [[string_86]] - code
+- [[string_view_25]] - code
+- [[surface_24]] - code - tests/mesh_test.cpp
 - [[triangle()_1]] - code - tests/mesh_test.cpp
-- [[unique_ptr_17]] - code
-- [[vector_93]] - code
+- [[unique_ptr_15]] - code
+- [[vector_92]] - code
 - [[volume()]] - code - tests/mesh_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -64,8 +64,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 44]]
+- 14 edges to [[_COMMUNITY_Community 345]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 17]]

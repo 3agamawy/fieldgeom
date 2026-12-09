@@ -1,12 +1,12 @@
 ---
-source_file: "tests/compile_test.cpp"
+source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 271"
-location: "L55"
+community: "Community 315"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_271
+  - community/Community_315
 ---
 
 # TEST()
@@ -14,40 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile_test.cpp]] · [tests/compile_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
+in [[ray_test.cpp]] · [tests/ray_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Compile.TheBlockWithAHoleBecomesTwoLeavesAndAShortTape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:55)
-- [`Compile.RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:89)
-- [`Compile.RefusesAFrameThatIsNotRigid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:118)
-- [`Compile.AMovedSphereAnswersInWorldCoordinates`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:132)
-- [`Compile.LeavesUnderTheSameTransformsShareAnInstance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:150)
-- [`Compile.SuppressedInputsOfABooleanAreLeftOut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:169)
-- [`Compile.AScaleAboveAnOffsetScalesItsDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:182)
-- [`Compile.PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:198): One randomly placed and scaled part per scene, so that leaf 0 is the whole shape.
-- [`Compile.LeafRangesContainEveryValueAndNarrowWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/compile_test.cpp:235)
+- [`Ray.AClickLandsOnTheSurfaceAndNeverGoesThroughAWall`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
+- [`Ray.StartsInsideAndInAHollow`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:136)
+- [`Ray.AlongAFaceAndNonsense`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:152)
 <!-- context:end -->
 
 ## Connections
-- [[AMovedSphereAnswersInWorldCoordinates]] - `references` [EXTRACTED]
-- [[AScaleAboveAnOffsetScalesItsDistance]] - `references` [EXTRACTED]
-- [[Compile]] - `references` [EXTRACTED]
-- [[LeafRangesContainEveryValueAndNarrowWithTheBox]] - `references` [EXTRACTED]
-- [[LeavesUnderTheSameTransformsShareAnInstance]] - `references` [EXTRACTED]
-- [[PlacedLeavesAgreeWithThePlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
-- [[RefusesAFrameThatIsNotRigid]] - `references` [EXTRACTED]
-- [[RefusesSizesThatDescribeNoShapeInTheGraphsOwnWords]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[SuppressedInputsOfABooleanAreLeftOut_1]] - `references` [EXTRACTED]
-- [[TheBlockWithAHoleBecomesTwoLeavesAndAShortTape]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[codes()]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[compile_test.cpp]] - `contains` [EXTRACTED]
-- [[ops()]] - `calls` [EXTRACTED]
-- [[plain_field()]] - `calls` [INFERRED]
-- [[random_part()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
+- [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - `references` [EXTRACTED]
+- [[AlongAFaceAndNonsense]] - `references` [EXTRACTED]
+- [[Ray_1]] - `references` [EXTRACTED]
+- [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
+- [[box()_2]] - `calls` [EXTRACTED]
+- [[formula_13]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
+- [[load()_1]] - `calls` [EXTRACTED]
+- [[normal_5]] - `calls` [INFERRED]
+- [[ray_test.cpp]] - `contains` [EXTRACTED]
+- [[walk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_271
+#graphify/code #graphify/EXTRACTED #community/Community_315

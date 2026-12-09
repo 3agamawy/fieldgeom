@@ -59,22 +59,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 87]]
+- 9 edges to [[_COMMUNITY_Community 169]]
 - 8 edges to [[_COMMUNITY_Community 173]]
 - 7 edges to [[_COMMUNITY_Community 144]]
-- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 6]]
 - 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 207]]
 - 3 edges to [[_COMMUNITY_Community 291]]
 - 3 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 275]]
-- 1 edge to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[BSplineCurve]] - degree 34, connects to 11 communities
+- [[BSplineCurve]] - degree 34, connects to 10 communities
 - [[TEST()_30]] - degree 41, connects to 5 communities
 - [[by_definition()_1]] - degree 7, connects to 3 communities
 - [[distance_to_polyline()]] - degree 5, connects to 3 communities

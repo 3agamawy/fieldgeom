@@ -98,12 +98,12 @@ struct Program {
 - [[program.h]] - `contains` [EXTRACTED]
 - [[ray_cast()]] - `references` [EXTRACTED]
 - [[root_class]] - `defines` [EXTRACTED]
-- [[run()_7]] - `references` [EXTRACTED]
+- [[run()_6]] - `references` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
-- [[shared_ptr_1]] - `references` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 - [[slice()]] - `references` [EXTRACTED]
 - [[tape]] - `defines` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_114

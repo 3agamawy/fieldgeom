@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 101"
+community: "Community 219"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_219
 ---
 
 # .next_node_id()
@@ -24,7 +24,7 @@ tags:
 
 ## Connections
 - [[Graph]] - `method` [EXTRACTED]
-- [[to_json()]] - `calls` [INFERRED]
-- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `calls` [INFERRED]
+- [[uint64_t_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_219

@@ -45,11 +45,11 @@ Where its members come from:
 - [[grows_at()]] - code - src/brep/bricks_build.cpp
 - [[left_of()]] - code - src/brep/bricks_build.cpp
 - [[mid_]] - code - src/brep/bricks_build.cpp
-- [[name_14]] - code - src/brep/bricks_build.cpp
+- [[name_16]] - code - src/brep/bricks_build.cpp
 - [[normal_2]] - code - src/brep/bricks_build.cpp
 - [[pieces__2]] - code - src/brep/bricks_build.cpp
 - [[plain()]] - code - src/brep/bricks_build.cpp
-- [[uint32_t_21]] - code
+- [[uint32_t_20]] - code
 - [[unit()]] - code - src/brep/bricks_build.cpp
 - [[x_9]] - code - src/brep/bricks_build.cpp
 
@@ -61,28 +61,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 44]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 345]]
+- 11 edges to [[_COMMUNITY_Community 217]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 12]]
 - 6 edges to [[_COMMUNITY_Community 89]]
 - 4 edges to [[_COMMUNITY_Community 349]]
 - 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 217]]
+- 3 edges to [[_COMMUNITY_Community 322]]
+- 3 edges to [[_COMMUNITY_Community 91]]
 - 3 edges to [[_COMMUNITY_Community 234]]
-- 2 edges to [[_COMMUNITY_Community 322]]
 - 2 edges to [[_COMMUNITY_Community 260]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 255]]
 - 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 376]]
-- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[Filler]] - degree 31, connects to 7 communities
-- [[corners_of()]] - degree 12, connects to 6 communities
+- [[corners_of()]] - degree 12, connects to 5 communities
 - [[left_of()]] - degree 8, connects to 5 communities
 - [[flat()]] - degree 10, connects to 4 communities
 - [[unit()]] - degree 11, connects to 3 communities

@@ -1,0 +1,28 @@
+---
+source_file: "include/fieldgeom/api/engine.h"
+type: "code"
+community: "Community 197"
+location: "L77"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_197
+---
+
+# .operator+=()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`fg::api::GpuUse::LeftBy::operator-=` · in [[engine.h]] · [include/fieldgeom/api/engine.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:77)
+
+```cpp
+    // Reason by reason.
+    LeftBy& operator+=(const LeftBy& other);
+```
+<!-- context:end -->
+
+## Connections
+- [[LeftBy]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_197

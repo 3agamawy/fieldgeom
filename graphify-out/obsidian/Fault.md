@@ -27,11 +27,11 @@ struct Fault {
 <!-- context:end -->
 
 ## Connections
-- [[at_28]] - `defines` [EXTRACTED]
+- [[at_27]] - `defines` [EXTRACTED]
 - [[code_7]] - `defines` [EXTRACTED]
 - [[name_32]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_10]] - `references` [EXTRACTED]
+- [[uint64_t_9]] - `references` [EXTRACTED]
 - [[written_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_359

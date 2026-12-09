@@ -40,7 +40,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[BuildingTwiceGivesTheSameField]] - `references` [EXTRACTED]
 - [[ClearPointsAreCertifiedAndContactsAreBoundOnly]] - `references` [EXTRACTED]
 - [[EachSolidIsStoredOnceAndPlacedByItsOccurrences]] - `references` [EXTRACTED]
-- [[Scene_26]] - `references` [EXTRACTED]
+- [[Scene_25]] - `references` [EXTRACTED]
 - [[TheCycleFileGivesTheAssemblyWithoutTheCycle]] - `references` [EXTRACTED]
 - [[WhatASolidCannotAnswerIsInTheDiagnostics]] - `references` [EXTRACTED]
 - [[assembly_points()]] - `calls` [EXTRACTED]

@@ -32,6 +32,6 @@ std::string read_file(const std::string& name) {
 - [[dot-Ring()]] - `calls` [EXTRACTED]
 - [[TEST()_30]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_144

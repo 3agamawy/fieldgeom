@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 49
 ---
 
 # Community 109
 
-**Members:** 37 nodes
+**Members:** 49 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,43 +14,55 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-gpu()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-picture()]] - code - include/fieldgeom/api/engine.h
-- [[dot-result()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-surface()_1]] - code - include/fieldgeom/api/engine.h
-- [[Core]] - code
-- [[Engine_3]] - code
-- [[Enginecreate()]] - code - src/api/engine.cpp
-- [[Engineevaluate()]] - code - src/api/engine.cpp
-- [[Enginesimulate()]] - code - src/api/engine.cpp
-- [[Enginesurface()]] - code - src/api/engine.cpp
-- [[EvalJobEvalJob()]] - code - src/api/engine.cpp
-- [[ImportJobImpl]] - code - src/api/engine.cpp
-- [[ImportJobImportJob()]] - code - src/api/engine.cpp
-- [[ImporterRegistryadd()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
-- [[JobJob()]] - code - src/api/engine.cpp
-- [[LoadJobImpl]] - code - src/api/engine.cpp
-- [[LoadJobLoadJob()]] - code - src/api/engine.cpp
-- [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Scene_3]] - code
-- [[SimulateJob]] - code - include/fieldgeom/api/engine.h
-- [[SimulateJobSimulateJob()]] - code - src/api/engine.cpp
-- [[SimulateJobresult()]] - code - src/api/engine.cpp
-- [[Surface_3]] - code
-- [[SurfaceJob]] - code - include/fieldgeom/api/engine.h
-- [[SurfaceJobSurfaceJob()]] - code - src/api/engine.cpp
-- [[SurfaceJobpicture()]] - code - src/api/engine.cpp
-- [[SurfaceJobsurface()]] - code - src/api/engine.cpp
-- [[engine.cpp]] - code - src/api/engine.cpp
-- [[formula_17]] - concept
-- [[result_2]] - code - src/api/engine.cpp
-- [[scene_4]] - code - src/api/engine.cpp
-- [[shared_ptr]] - code
-- [[source_1]] - code - src/api/engine.cpp
-- [[source_2]] - code - src/api/engine.cpp
-- [[unique_ptr]] - code
-- [[vector_7]] - code
+- [[An honest limit generated files prove agreement with my reading of the format, not with real CAD systems]] - rationale - docs/specs/P1.md
+- [[D1 the text of the ISO STEP standards was not obtained; what could not be verified]] - concept - docs/OPEN_QUESTIONS.md
+- [[Entity groups and their treatment read, recognized for P5, unsupported, ignored by design]] - concept - docs/specs/P1.md
+- [[Explain in plain language before asking for a confirmation]] - rationale - docs/PROJECT_BRIEF.md
+- [[Keep DECISIONS, OPEN_QUESTIONS and TASKS current]] - rationale - docs/PROJECT_BRIEF.md
+- [[Koch et al. 2019 ABC, a big CAD model dataset]] - paper - docs/refs/READING_LIST.md
+- [[Layer 1 the exchange file (ISO 10303-21) read into a table of instances]] - concept - docs/specs/P1.md
+- [[Layer 2 what the entities mean, a table of entity types and attribute orders]] - concept - docs/specs/P1.md
+- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - concept - docs/specs/P1.md
+- [[Legal and licensing rules (brief section 7)]] - concept - docs/PROJECT_BRIEF.md
+- [[Legal and patent concerns do not steer design and stay out of the repo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
+- [[Not in P1 distance, sign, B-spline evaluation, display, face matching, writing STEP]] - concept - docs/specs/P1.md
+- [[P1 criterion 12 every real file under samples loads]] - concept - docs/specs/P1.md
+- [[P2 test models the P1 models with Boolean twins, a cylinder on a slab, a B-spline-face bracket, perturbed copies, plate and bolts]] - concept - docs/specs/P2.md
+- [[Plan first; ask about forks that are expensive to undo]] - rationale - docs/PROJECT_BRIEF.md
+- [[Process P2 the git author identity is set for this repository only]] - rationale - docs/DECISIONS.md
+- [[Process P3 legal and patent observations are reported in chat only]] - rationale - docs/DECISIONS.md
+- [[Process P4 sample CAD files from outside our generator stay in samples, which git ignores]] - rationale - docs/DECISIONS.md
+- [[Process P5 each plan item gets a spec with pass criteria before it starts and a report with measured numbers when it ends]] - rationale - docs/DECISIONS.md
+- [[Process P6 entity names and attribute orders come from the public EXPRESS schema files (AP203, AP203e2, AP214e3, AP242)]] - rationale - docs/DECISIONS.md
+- [[Process P7 the exchange-file syntax follows a publicly hosted committee draft of the format's third edition]] - rationale - docs/DECISIONS.md
+- [[Process P8 assembly placement follows the PDM Schema Usage Guide, release 4.3]] - rationale - docs/DECISIONS.md
+- [[Process P9 the public sample files are 33 NIST PMI test cases and files from the implementor forum's test rounds]] - rationale - docs/DECISIONS.md
+- [[Process decisions (P1 to P9)]] - concept - docs/DECISIONS.md
+- [[R9 the reader stops after a fixed amount of work per file and says so]] - rationale - docs/DECISIONS.md
+- [[Rule 1 tests before implementation]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 2 every tolerance is derived, not chosen]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 4 everything random is seeded]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 6 generated STEP files are committed; files from elsewhere stay in samples and their tests are skipped when absent]] - rationale - docs/specs/TEST_PLAN.md
+- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - rationale - docs/specs/TEST_PLAN.md
+- [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - concept - docs/interactives/README.md
+- [[Small commits, one concern each]] - rationale - docs/PROJECT_BRIEF.md
+- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - concept - docs/specs/P1.md
+- [[T10 test STEP files are generated by our own Python script and committed under testsdatastep]] - rationale - docs/DECISIONS.md
+- [[Test files from our own Python script box, cylinder, sphere, torus, cone, bracket, assembly, unit variants, damaged copies]] - concept - docs/specs/P1.md
+- [[Test rules (seven)]] - concept - docs/specs/TEST_PLAN.md
+- [[Tests before implementation; every claim comes from a test or benchmark that was run]] - rationale - docs/PROJECT_BRIEF.md
+- [[The ISO STEP standards are paywalled do not copy their text]] - rationale - docs/PROJECT_BRIEF.md
+- [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - rationale - docs/specs/P1.md
+- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
+- [[The tests are told where samples and the test data live]] - concept - tests/CMakeLists.txt
+- [[Verify the licence of sample STEP files and keep them out of git]] - rationale - docs/PROJECT_BRIEF.md
+- [[What an item's report contains]] - concept - docs/specs/TEST_PLAN.md
+- [[Working agreements (brief section 8)]] - concept - docs/PROJECT_BRIEF.md
+- [[entity_table.inc]] - code - src/step/entity_table.inc
+- [[interactivesREADME]] - document - docs/interactives/README.md
+- [[specsP1]] - document - docs/specs/P1.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,36 +72,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 88]]
-- 11 edges to [[_COMMUNITY_Community 261]]
-- 8 edges to [[_COMMUNITY_Community 266]]
-- 7 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 345]]
-- 6 edges to [[_COMMUNITY_Community 249]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 221]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 353]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 357]]
+- 6 edges to [[_COMMUNITY_Community 169]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 133]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 204]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 241]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 296]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 311]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 55, connects to 17 communities
-- [[SurfaceJob]] - degree 11, connects to 5 communities
-- [[shared_ptr]] - degree 11, connects to 4 communities
-- [[Engineevaluate()]] - degree 9, connects to 4 communities
-- [[Scene_3]] - degree 8, connects to 3 communities
+- [[specsP1]] - degree 13, connects to 7 communities
+- [[Entity groups and their treatment read, recognized for P5, unsupported, ignored by design]] - degree 4, connects to 3 communities
+- [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - degree 4, connects to 3 communities
+- [[Process decisions (P1 to P9)]] - degree 10, connects to 2 communities
+- [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - degree 8, connects to 2 communities

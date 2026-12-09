@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 239"
-location: "L739"
+community: "Community 230"
+location: "L752"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_230
 ---
 
 # .stop()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::stop` · in [[service.cpp]] · [apps/service/service.cpp:739](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:739)
+`fg::service::Service::Impl::stop` · in [[service.cpp]] · [apps/service/service.cpp:752](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:752)
 
 ```cpp
   void stop() {
@@ -33,4 +33,4 @@ tags:
 - [[ServiceService()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_230

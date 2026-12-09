@@ -123,7 +123,7 @@ class Finder {
 - [[dot-normal()]] - `method` [EXTRACTED]
 - [[dot-off_face()]] - `method` [EXTRACTED]
 - [[dot-plate()]] - `method` [EXTRACTED]
-- [[dot-point()]] - `method` [EXTRACTED]
+- [[dot-point()_1]] - `method` [EXTRACTED]
 - [[dot-run()_7]] - `method` [EXTRACTED]
 - [[dot-set()]] - `method` [EXTRACTED]
 - [[dot-walk()_1]] - `method` [EXTRACTED]
@@ -142,7 +142,7 @@ class Finder {
 - [[near__2]] - `defines` [EXTRACTED]
 - [[size__4]] - `defines` [EXTRACTED]
 - [[surfaces_]] - `defines` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 - [[view__1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

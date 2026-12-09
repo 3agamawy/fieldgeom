@@ -107,7 +107,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:945](vscode://file/C:/
 - [[dot-everything()]] - `calls` [EXTRACTED]
 - [[dot-freeform()_1]] - `calls` [EXTRACTED]
 - [[dot-hierarchies()]] - `calls` [EXTRACTED]
-- [[dot-in_trim()]] - `calls` [INFERRED]
 - [[dot-inner_uses()]] - `calls` [EXTRACTED]
 - [[dot-prepare()]] - `calls` [INFERRED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]

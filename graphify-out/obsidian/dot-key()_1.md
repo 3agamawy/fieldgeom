@@ -20,7 +20,7 @@ tags:
   const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
 ```
 
-Defined at [apps/service/service.cpp:780](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:780):
+Defined at [apps/service/service.cpp:793](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:793):
 
 ```cpp
 const std::string& Service::key() const { return impl_->key; }

@@ -32,6 +32,6 @@ Interval horner(std::span<const Interval> c, const Interval& x) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
-- [[span_7]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

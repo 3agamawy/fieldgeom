@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 221"
-location: "L91"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:91)
+in [[engine.cpp]] · [src/api/engine.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:113)
 
 ```cpp
   // Works out the faces when they are needed for the first time.
@@ -30,7 +30,7 @@ in [[engine.cpp]] · [src/api/engine.cpp:91](vscode://file/C:/Users/3agamawy/fie
 
 ## Connections
 - [[dot-eval()_6]] - `calls` [EXTRACTED]
-- [[dot-range()_4]] - `calls` [EXTRACTED]
+- [[dot-range()_3]] - `calls` [EXTRACTED]
 - [[DesignEvaluator]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

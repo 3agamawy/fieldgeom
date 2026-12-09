@@ -27,7 +27,7 @@ std::vector<double> numbers(const JsonValue* v, const std::string& what) {
 
 ## Connections
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[number()_8]] - `calls` [EXTRACTED]
+- [[number()_7]] - `calls` [EXTRACTED]
 - [[place_of()]] - `calls` [EXTRACTED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 345"
+community: "Community 337"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_337
 ---
 
 # gpu_evaluator.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 391 lines
+File [src/api/gpu_evaluator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp) · 443 lines
 
 Recent commits:
 
+- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -32,7 +33,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (391 lines)
+> [!abstract]- Full source (443 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "gpu_evaluator.h"
@@ -109,6 +110,49 @@ Opening comment:
 >          sizeof(brep::brick::TrimSide) * t.trim_sides.size() +
 >          sizeof(brep::brick::TrimNode) * t.trim_nodes.size() + sizeof(brep::brick::Fine) +
 >          (std::size_t{64} << 10);
+> }
+>
+> // In an answer that asks the reference, besides the bricks' own reasons: its part of space did not
+> // go to the card.
+> constexpr std::uint32_t kNotThere = brep::brick::kWhys;
+>
+> // Why the card left an answer to the processor.
+> void count_left(GpuUse::LeftBy& by, const brep::brick::Answer& a) {
+>   namespace brick = brep::brick;
+>   if (a.state == brick::kCertified) {
+>     ++by.wide;
+>     return;
+>   }
+>   if (a.state == brick::kUnknown) {
+>     ++by.unknown;
+>     return;
+>   }
+>   switch (a.face) {
+>     case brick::kOutsideCube:
+>       ++by.outside;
+>       break;
+>     case brick::kNoList:
+>       ++by.no_list;
+>       break;
+>     case brick::kNothing:
+>       ++by.nothing;
+>       break;
+>     case brick::kDarkNear:
+>       ++by.dark;
+>       break;
+>     case brick::kBoxNear:
+>       ++by.box;
+>       break;
+>     case brick::kTrimUnsure:
+>       ++by.trim;
+>       break;
+>     case brick::kNoSide:
+>       ++by.side;
+>       break;
+>     default:
+>       ++by.failed;
+>       break;  // kNotThere
+>   }
 > }
 >
 > }  // namespace
@@ -260,12 +304,14 @@ Opening comment:
 >   if (n == 0) return;
 >   std::vector<brep::brick::Answer> answers(n);
 >   std::string why;
+>   std::uint64_t* all_left = nullptr;  // one reason for every point
 >   if (!(options.within_mm > 0.0)) {
->     // the reference answers them all
+>     all_left = &impl_->use.left_by.exact;  // the reference answers them all
 >   } else if (impl_->whole != nullptr) {
 >     by_parts(points.first(n), answers);
 >   } else if (gpu::BrickTimes times; !impl_->card->evaluate(points.first(n), answers, times, why)) {
 >     std::fill(answers.begin(), answers.end(), brep::brick::Answer{});
+>     all_left = &impl_->use.left_by.failed;
 >     if (!why.empty()) impl_->use.why = why;  // the reference answers them all
 >   }
 >   // What the caller allows is on top of the gaps of the file, which the reference's own bound
@@ -293,12 +339,14 @@ Opening comment:
 >   };
 >   std::vector<std::size_t> left;
 >   for (std::size_t i = 0; i < n; ++i) {
->     if (good(answers[i])) {
+>     if (all_left == nullptr && good(answers[i])) {
 >       take(i, answers[i]);
 >     } else {
 >       left.push_back(i);
+>       if (all_left == nullptr) count_left(impl_->use.left_by, answers[i]);
 >     }
 >   }
+>   if (all_left != nullptr) *all_left += left.size();
 >   impl_->use.points += n;
 >   impl_->use.left += left.size();
 >   if (left.empty()) return;
@@ -340,6 +388,9 @@ Opening comment:
 >   }
 >   std::vector<Vec3> ask;
 >   std::vector<brep::brick::Answer> said;
+>   const auto not_there = [&](std::size_t k) {
+>     for (const std::size_t i : of[k]) out[i].face = kNotThere;
+>   };
 >   for (std::size_t step = 0; step < o.parts; ++step) {
 >     const std::size_t k = (o.shown < o.parts ? o.shown + step : step) % o.parts;
 >     if (of[k].empty()) continue;
@@ -355,6 +406,7 @@ Opening comment:
 >     o.shown = o.card != nullptr ? k : o.parts;
 >     if (o.card == nullptr) {
 >       o.use.why = why;
+>       not_there(k);
 >       continue;
 >     }
 >     ask.resize(of[k].size());
@@ -365,6 +417,7 @@ Opening comment:
 >       o.use.why = why;
 >       o.card = nullptr;
 >       o.shown = o.parts;
+>       not_there(k);
 >       continue;
 >     }
 >     for (std::size_t j = 0; j < of[k].size(); ++j) out[of[k][j]] = said[j];
@@ -437,7 +490,7 @@ Opening comment:
 - [[dot-in_parts()]] - `contains` [EXTRACTED]
 - [[dot-made()]] - `contains` [EXTRACTED]
 - [[dot-range()_1]] - `contains` [EXTRACTED]
-- [[Clock_4]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorGpuEvaluator()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `contains` [EXTRACTED]
 - [[GpuEvaluatoruse()]] - `contains` [EXTRACTED]
@@ -447,6 +500,7 @@ Opening comment:
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[count_left()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
@@ -458,4 +512,4 @@ Opening comment:
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_337

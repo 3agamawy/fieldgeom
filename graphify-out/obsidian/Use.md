@@ -33,9 +33,9 @@ struct Use {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[carrier_3]] - `defines` [EXTRACTED]
 - [[forward_1]] - `defines` [EXTRACTED]
-- [[out_6]] - `defines` [EXTRACTED]
+- [[out_5]] - `defines` [EXTRACTED]
 - [[probe_2]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_224

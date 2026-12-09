@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 109"
+community: "Community 88"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_88
 ---
 
 # engine.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 550 lines
+File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp) · 573 lines
 
 Recent commits:
 
+- 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
@@ -27,10 +28,9 @@ Recent commits:
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
-- and 1 earlier
+- and 2 earlier
 
-> [!abstract]- Full source (550 lines)
+> [!abstract]- Full source (573 lines)
 > ```cpp
 > #include "fieldgeom/api/engine.h"
 >
@@ -65,6 +65,28 @@ Recent commits:
 >       return "cancelled";
 >   }
 >   return "unknown";
+> }
+>
+> namespace {
+>
+> template <class Step>
+> GpuUse::LeftBy& each(GpuUse::LeftBy& a, const GpuUse::LeftBy& b, Step step) {
+>   for (auto field : {&GpuUse::LeftBy::exact, &GpuUse::LeftBy::failed, &GpuUse::LeftBy::outside,
+>                      &GpuUse::LeftBy::no_list, &GpuUse::LeftBy::nothing, &GpuUse::LeftBy::dark,
+>                      &GpuUse::LeftBy::unknown, &GpuUse::LeftBy::box, &GpuUse::LeftBy::trim,
+>                      &GpuUse::LeftBy::side, &GpuUse::LeftBy::wide}) {
+>     a.*field = step(a.*field, b.*field);
+>   }
+>   return a;
+> }
+>
+> }  // namespace
+>
+> GpuUse::LeftBy& GpuUse::LeftBy::operator+=(const LeftBy& other) {
+>   return each(*this, other, [](std::uint64_t x, std::uint64_t y) { return x + y; });
+> }
+> GpuUse::LeftBy& GpuUse::LeftBy::operator-=(const LeftBy& other) {
+>   return each(*this, other, [](std::uint64_t x, std::uint64_t y) { return x - y; });
 > }
 >
 > namespace {
@@ -174,6 +196,7 @@ Recent commits:
 >     use.preparing = before.points == 0 ? use.preparing : 0.0;
 >     use.points -= before.points;
 >     use.left -= before.left;
+>     use.left_by -= before.left_by;
 >     use.asking -= before.asking;
 >   }
 > };
@@ -601,6 +624,8 @@ Recent commits:
 - [[EvalJobImpl]] - `contains` [EXTRACTED]
 - [[EvalJobgpu()]] - `contains` [EXTRACTED]
 - [[EvalJobsamples()]] - `contains` [EXTRACTED]
+- [[Formula_6]] - `imports` [EXTRACTED]
+- [[GpuUseLeftByoperator+=()]] - `contains` [EXTRACTED]
 - [[ImportJobImpl]] - `contains` [EXTRACTED]
 - [[ImportJobImportJob()]] - `contains` [EXTRACTED]
 - [[ImportJobresult()]] - `contains` [EXTRACTED]
@@ -627,11 +652,11 @@ Recent commits:
 - [[SurfaceJobpicture()]] - `contains` [EXTRACTED]
 - [[SurfaceJobsurface()]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[atomic_1]] - `imports` [EXTRACTED]
+- [[atomic_2]] - `imports` [EXTRACTED]
 - [[cctype]] - `imports` [EXTRACTED]
+- [[each()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
-- [[formula_17]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[mutex_16]] - `imports` [EXTRACTED]
@@ -639,7 +664,7 @@ Recent commits:
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
-- [[to_string()_4]] - `contains` [EXTRACTED]
+- [[to_string()_3]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_88

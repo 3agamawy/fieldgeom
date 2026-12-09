@@ -40,6 +40,6 @@ struct TriangleMesh {
 - [[triangle()]] - `references` [EXTRACTED]
 - [[triangles]] - `defines` [EXTRACTED]
 - [[uint32_t_3]] - `references` [EXTRACTED]
-- [[vector_6]] - `references` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_104

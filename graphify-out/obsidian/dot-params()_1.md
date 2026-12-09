@@ -29,7 +29,7 @@ tags:
 - [[Readerget()]] - `calls` [INFERRED]
 - [[Record]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_149

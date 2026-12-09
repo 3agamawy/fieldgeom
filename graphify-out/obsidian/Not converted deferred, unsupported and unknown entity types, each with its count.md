@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 187"
+community: "Community 3"
 location: "L543"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_187
+  - community/Community_3
 ---
 
 # Not converted: deferred, unsupported and unknown entity types, each with its count
@@ -51,4 +51,4 @@ function drawSurface(m, cut) {
 - [[S8 an importer cannot skip an entity silently used + ignored + reported must add up]] - `references` [INFERRED]
 - [[fgview_page.html]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_187
+#graphify/concept #graphify/INFERRED #community/Community_3

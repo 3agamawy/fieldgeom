@@ -38,7 +38,7 @@ bool PatchFace::middle(std::size_t leaf, Vec3& at, Vec3& normal) const {
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[size_t_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

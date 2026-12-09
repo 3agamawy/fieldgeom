@@ -104,8 +104,8 @@ void Reader::set_range(brep::Edge& e, Inst inst) {
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-label()]] - `calls` [EXTRACTED]
-- [[Edge_19]] - `references` [EXTRACTED]
-- [[Inst]] - `references` [EXTRACTED]
+- [[Edge_21]] - `references` [EXTRACTED]
+- [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
 

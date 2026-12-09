@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.cpp"
+source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 44"
-location: "L13"
+community: "Community 34"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_34
 ---
 
 # at()
@@ -14,16 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.cpp]] · [src/mesh/elements.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:13)
+in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:165](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:165)
 
 ```cpp
-double& at(Vec3& v, int k) { return k == 0 ? v.x : k == 1 ? v.y : v.z; }
+std::string at(const Case& c, Vec3 p) {
+  char text[200];
+  std::snprintf(text, sizeof text, " %s at (%.17g, %.17g, %.17g)", c.name.c_str(), p.x, p.y, p.z);
+  return text;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `calls` [EXTRACTED]
+- [[Case_1]] - `references` [EXTRACTED]
+- [[TEST()_20]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[elements.cpp]] - `contains` [EXTRACTED]
+- [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_34

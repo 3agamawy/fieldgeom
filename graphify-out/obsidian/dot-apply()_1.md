@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 200"
+community: "Community 99"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_99
 ---
 
 # .apply()
@@ -22,10 +22,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-linear()]] - `calls` [EXTRACTED]
+- [[dot-linear()_1]] - `calls` [EXTRACTED]
 - [[IAffine]] - `method` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[to_own()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_200
+#graphify/code #graphify/EXTRACTED #community/Community_99

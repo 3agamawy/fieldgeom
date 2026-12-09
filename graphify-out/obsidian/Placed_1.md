@@ -38,7 +38,7 @@ struct Placed {
 - [[k_4]] - `defines` [EXTRACTED]
 - [[node_16]] - `defines` [EXTRACTED]
 - [[placed_primitives()]] - `references` [EXTRACTED]
-- [[scale_3]] - `defines` [EXTRACTED]
+- [[scale_4]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[shape_20]] - `defines` [EXTRACTED]
 
