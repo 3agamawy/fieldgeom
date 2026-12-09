@@ -195,6 +195,11 @@ None of these blocks P1 or P2.
 - [x] P3. GPU evaluation: bricks, whole scenes, designs by their formula, simulations
   (`reports/STEP5.md`, `reports/SIMULATE.md`). Open: several GPUs, and memory for the largest parts
 - [~] P4. The web viewer (`specs/P4.md`), started 2026-12-08
+  - [x] The eleven fixes from your test of the viewer (`plans/VIEWER_FIXES.md`), run unattended on
+    the night of 2026-12-08 to 2026-12-09: committed on this computer, nothing pushed. Results and
+    what was not verified: `reports/VIEWER_FIXES.md`
+  - [ ] Your questions from that night (top of `reports/VIEWER_FIXES.md`): your two parts, the bar
+    without the card, the test assembly's points outside the bricks, F6
 - [ ] Right after P4, by your word of 2026-12-08: freeform faces on the GPU. First a trial of about $5
   that measures the gain, then the search itself, then solids that run through themselves. Guess: $20
   to $45 together

@@ -1,7 +1,22 @@
 # The eleven fixes from the test of the web viewer
 
 Plan: `docs/plans/VIEWER_FIXES.md`. Run unattended on the night of 2026-12-08 to 2026-12-09.
-(Summary to come at the end of the run.)
+
+- **Done:** all eleven items, each with its test, committed on this computer; nothing pushed.
+- **Checkpoints, full suites:** after item 2, 470 of 470 with both compilers. After item 5 (run
+  before its commit): MSVC 476 of 477, the one failure an `fg view` test that expected the old
+  processor line, fixed in its own commit and passed alone, the full MSVC run not repeated then;
+  clang-cl 477 of 477. After item 11: MSVC 488 of 488, clang-cl 488 of 488.
+- **Not met:** the bar on private part A drawn without the card still stands still up to 7.7 s
+  inside one step (mark: 5 s). The public parts meet it.
+- **Not verified:** F6 of `specs/FREEFORM_GPU.md` (needs an old build); item 1's "bit for bit" after
+  the change to where an apex is decided (section below); `--listen` from a second computer through
+  the firewall rule; private part B (does not fit under the memory cap, 3 GB tonight).
+- **Questions:** (1) private part A: the card refuses it ("a solid is not closed, or has a face
+  without a box") and the processor is slow: look into its model?
+  (2) More memory for the night runs, so that part B and the loose-corner box (over 3 GB) can be
+  drawn? (3) The test assembly leaves 7.9% of its points outside its bricks: should the bricks
+  cover more (item 9 section)? (4) Build the old version once to measure F6?
 
 ## The table after each item
 
@@ -26,6 +41,24 @@ owner's own files were measured too; their rows stay on this computer.
 | 9 | Points left to the processor, by reason: not counted → counted (section below). Public freeform drawing: 832 of 848,343, 823 "no side" and 9 "a box is near"; the processor took 0.122 s for them. The largest reason is not one the plan fixes on the GPU, and the points already go to the processor in one batch per question over the 8 allowed threads. F1 to F5 and F7 of `specs/FREEFORM_GPU.md` pass on the 11 trial families; F6 not measured | 2.170 s, 100%, 0% (counting only; the drawing is unchanged) | 3.201 s, 99.902%, 0.098% |
 | 10 | What a click says about a face: its entity and kind → its numbers in the model's frame (new request `GET models/:id/face?patch=N`, shown under "The face" in the panel). On the generated test models, against `tools/gen_step_fixtures.py`: cylinder radius 7.5 and diameter 15 mm, axis through (5, -3, 2) along (0, 0, 1), both circles 7.5 mm, the seam 22 mm, 2 plane neighbours; frustum end radii 6 and 11 mm; torus radii 20 and 6 mm; sphere 12.5 mm about (1, 2, 3); the box's top through z = 12.7 facing (0, 0, 1), 4 edges, 4 neighbours: all bit for bit. The cone's half angle (atan(5/15)) and the circles' length (15 pi) agree within 4 units in the last place, the apex (0, 0, -18) within 1e-12 mm. In the browser a click on the cylinder shows "Cylinder, radius 7.5 mm, diameter 15 mm" | page and service only, drawing unchanged | page and service only, drawing unchanged |
 | 11 | Sharing on the network: a separate bridge program → `--listen ADDRESS`. Unit tests with 127.0.0.2 standing for the network address: with the key 200 (key, cookie, start link 303); without the key, with another Host (3 kinds) or from another Origin (3 kinds) 403; nothing answers at 127.0.0.1 on that port. Without the option: the link still names 127.0.0.1, Host 127.0.0.2 is refused, nothing answers at 127.0.0.2, mark 46 passes as before. 0.0.0.0, ::, [::] and IPv6 addresses are refused, by the program with a reason. The program printed the link and the line "Everyone with the link sees every open file."; `start_viewer.bat --listen 0.0.0.0` reached the program. Not tried: a second computer and the firewall rule (needs an administrator) | service only, drawing unchanged | service only, drawing unchanged |
+
+## Why `tests/data/determinism/field.txt` changed (items 1 and 5)
+
+The plan asks for answers to stay bit for bit the same. The determinism file is not a list of
+answers: it is a digest of the face set's identity, of samples at 1,500 points drawn from the solid's
+box plus 20%, and of closest points. So it changes when the box or the identity changes, even where
+every answer at a fixed point is the same.
+
+- Item 1 made the faces' boxes tight. The solid's box shrank, so the 1,500 points moved, and the
+  face set's identity holds the boxes. Answers at fixed points, old code against new, 2,000 points
+  on each of the six frustum test solids: identical on the three upright ones; on the two tilted
+  ones and the one up to its apex, the middles, the gradient, the face and the side identical, the
+  ends of the stated bound moved by at most 3.98e-13 mm (the rounding allowance follows the reach,
+  which comes from the boxes). The change to where an apex is decided came after this comparison,
+  and the comparison was not repeated: "bit for bit" is only partly checked for item 1.
+- Item 5 made the bound local on purpose (decision G50): the identity now holds each face's gap,
+  and the bounds near tight faces are narrower. What the plan asks to stay the same there is the
+  bricks (mark E5); the brick and GPU tests, which compare bits, passed at the checkpoints.
 
 ## Where a drawing's time goes (item 8)
 
@@ -61,6 +94,12 @@ part of space did not go there". Drawings of the public parts, final build, card
 |---|---|---|---|---|
 | Exact | 563,079 | 0 | | 0 s |
 | Freeform | 848,343 | 832 (0.098%) | no side 823, a box is near 9 | 0.122 s of the field's 0.234 s |
+| Test assembly (`tests/data/step/assembly_nauo.stp`) | 866,714 | 68,155 (7.9%) | outside the bricks' cube, all of them | 1.81 s of the field's 1.96 s; time to the solid 5.47 s |
+
+The assembly's left points lie outside the cube its bricks were built over, and they take 92% of the
+field's time. Why the drawing asks there for this file was not found tonight. The plan names no fix
+for this reason, so it stays with the processor; whether the bricks should cover more is a question
+for the owner.
 
 The largest reason is "no side", which is neither of the two the plan names for a fix on the GPU
 (a freeform piece not proven, near a seam). So the rule "otherwise batch them and answer them on
