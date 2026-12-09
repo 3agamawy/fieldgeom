@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
+> [!quote] [[FREEFORM|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
 > **What is refused, with a reason**
 >
 > Degrees above 16, weights that are not positive, hyperbolas and parabolas as the profile of a swept

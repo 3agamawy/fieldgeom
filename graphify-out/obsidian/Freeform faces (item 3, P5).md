@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FREEFORM.md`
+> [!quote] [[FREEFORM|docs/reports/FREEFORM.md]]
 > **Freeform faces (item 3, P5)**
 >
 > Built on 2026-12-08, on the processor. Faces on B-spline surfaces, surfaces of revolution and

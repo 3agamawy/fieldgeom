@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
+> [!quote] [[FREEFORM|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
 > **Later the same day**
 >
 > You decided both, and they are built (`DECISIONS.md`, G44 to G48). All 1,493 files of the set were

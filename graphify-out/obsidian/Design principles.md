@@ -14,14 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[README|README.md]] › fieldgeom › Step 2, done: files and shapes as fields
-> [Every pass criterion and what it measured](https://3agamawy.github.io/fieldgeom/interactives/#tests),
-> and [why some answers are bound-only](https://3agamawy.github.io/fieldgeom/interactives/#witness)
-> (a field written as block minus cutters is only a lower bound next to an opening; the engine says
-> so and never calls it exact).
+> [!quote] [[README|README.md]] › fieldgeom › The web viewer
+> To start it, build the engine and the page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, then
+> double-click `start_viewer.bat`.
 >
 
-Open in VS Code: [README.md:178](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:178)
+Open in VS Code: [README.md:222](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:222)
 <!-- context:end -->
 
 ## Connections

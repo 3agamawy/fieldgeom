@@ -15,17 +15,14 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom › Step 1, done: reading and viewing STEP
-> - **`fg inspect model.stp`** reads a STEP file (AP203, AP214 or AP242) and reports its units, its
->   parts and assembly tree, its faces and edges by kind, whether each solid is a closed shell,
->   bounding boxes in millimetres, the tolerance the file states beside the gaps actually measured,
->   and every entity that was not converted. `--json` gives the same report in a fixed layout.
-> - **`fg view model.stp`** writes a self-contained HTML page: a 3D outline of the model's edges
->   beside that report, with picking and colouring by face, instance or curve kind. The page needs no
->   server and loads nothing from the network.
-> - **The engine API** (`fg::api::Engine`) runs an import as a cancellable job with progress. `fg` is
->   a client of it, as every later UI will be.
+> Measured in December 2026, with details in [[reportsP1|`docs/reports/P1.md`]]: 184 tests
+> pass with MSVC and with clang-cl. The reader loads 37 public sample files (NIST and STEPcode test
+> files, which are not part of this repository) with 0 errors and 2,606 warnings: 42 solids, all
+> closed, 7,987 faces and 19,265 edges, the slowest file in 0.12 s. One of the files holds only
+> tessellated geometry, which is reported and not converted. 18.5% of the faces are not exact yet,
+> because they lie on a B-spline surface or have a B-spline edge.
 
-Open in VS Code: [README.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:103)
+Open in VS Code: [README.md:126](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:126)
 <!-- context:end -->
 
 ## Connections

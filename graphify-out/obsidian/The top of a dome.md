@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
+> [!quote] [[FREEFORM|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
 > **The top of a dome**
 >
 > One of the 61 files, a rivet, showed a fault of this report's first version. Where a turned surface

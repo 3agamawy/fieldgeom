@@ -15,12 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom › Trying it
-> Open the written page in a browser. `fg view` takes several files at once and then also writes an
-> index page. `fg inspect` ends with exit code 0 when the model was read, 2 when it was read and has
-> errors, and 1 when it could not be read at all.
+> The web viewer: build its page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, double-click
+> `start_viewer.bat`, and drop a STEP file on the page that opens.
 >
 
-Open in VS Code: [README.md:297](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:297)
+Open in VS Code: [README.md:356](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:356)
 <!-- context:end -->
 
 ## Connections

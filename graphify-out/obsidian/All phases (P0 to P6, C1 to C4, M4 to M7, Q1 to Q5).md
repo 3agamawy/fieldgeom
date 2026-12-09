@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[README|README.md]] › fieldgeom › Phase 1 build plan (current order)
-> Next, on the owner's word: the web viewer (P4) and hardening on real files (P6).
+> Next: the fixes from the test of the viewer, then hardening on real files (P6) and the review of
+> Phase 1 (Gate 1).
 >
 
-Open in VS Code: [README.md:213](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:213)
+Open in VS Code: [README.md:260](vscode://file/C:/Users/3agamawy/fieldgeom/README.md:260)
 <!-- context:end -->
 
 ## Connections

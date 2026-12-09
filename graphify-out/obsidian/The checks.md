@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
+> [!quote] [[FREEFORM|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
 > **The checks**
 >
 > - **Sheets against brute force:** 24,000 points on 60 freeform sheets. No answer is more than 1.5e-12
