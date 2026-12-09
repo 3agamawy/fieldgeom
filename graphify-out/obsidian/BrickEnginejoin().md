@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine_none.cpp"
 type: "code"
 community: "Community 202"
-location: "L19"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::join` · in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:19)
+`fg::gpu::BrickEngine::join` · in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:20)
 
 ```cpp
 std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<BrickEngine>>,
@@ -29,10 +29,10 @@ std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<Brick
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[Place_7]] - `references` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_15]] - `references` [EXTRACTED]
-- [[span_12]] - `references` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
+- [[vector_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

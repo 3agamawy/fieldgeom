@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 27"
+community: "Community 330"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_330
 ---
 
 # to_world()
@@ -36,11 +36,11 @@ IVec3 to_world(const Placement& place, const IVec3& q) {
 - [[dot-transposed()]] - `calls` [INFERRED]
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Placement_4]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[extent_of()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
-- [[inside()_2]] - `calls` [INFERRED]
+- [[inside()]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_330

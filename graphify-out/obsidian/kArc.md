@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 159"
+community: "Community 299"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_299
 ---
 
 # kArc
@@ -25,4 +25,4 @@ in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:18](vscode://f
 ## Connections
 - [[EdgeKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_299

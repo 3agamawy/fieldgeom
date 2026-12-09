@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 268
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Status_6]] - code
-- [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()]] - code - tests/determinism_test.cpp
-- [[put()_2]] - code - tests/determinism_test.cpp
-- [[string_52]] - code
-- [[uint64_t_19]] - code
-- [[vector_63]] - code
+- [[Hand]] - code - tests/prim_test.cpp
+- [[Shape_15]] - code
+- [[k_3]] - code - tests/prim_test.cpp
+- [[p_3]] - code - tests/prim_test.cpp
+- [[shape_16]] - code - tests/prim_test.cpp
+- [[value_4]] - code - tests/prim_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 236]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[put()_2]] - degree 10, connects to 5 communities
-- [[digest_of()]] - degree 7, connects to 3 communities
-- [[points_around()]] - degree 6, connects to 3 communities
+- [[Hand]] - degree 8, connects to 3 communities

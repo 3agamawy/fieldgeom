@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 150"
+community: "Community 0"
 location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_0
 ---
 
 # .shown()
@@ -35,6 +35,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:180](vscode://file/C:/Users/3agamawy/f
 - [[dot-read_keyword()]] - `calls` [EXTRACTED]
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -27,7 +27,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:793](vscode://file/C:/Users/3agamawy
 
 ## Connections
 - [[Builder_1]] - `contains` [EXTRACTED]
-- [[array_9]] - `references` [EXTRACTED]
+- [[array_10]] - `references` [EXTRACTED]
 - [[c_6]] - `defines` [EXTRACTED]
 - [[crossing_3]] - `defines` [EXTRACTED]
 - [[suspect_1]] - `defines` [EXTRACTED]

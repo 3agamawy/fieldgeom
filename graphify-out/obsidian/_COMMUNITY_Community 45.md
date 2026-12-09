@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 41
 ---
 
 # Community 45
 
-**Members:** 36 nodes
+**Members:** 41 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[AdjacentTo]] - code - include/fieldgeom/graph/feature.h
+- [[DependsOn]] - code - include/fieldgeom/graph/feature.h
 - [[Face_2]] - code - include/fieldgeom/feature/check.h
 - [[FaceName]] - code - include/fieldgeom/graph/feature.h
 - [[FaceOrigin]] - code - include/fieldgeom/graph/feature.h
@@ -22,7 +24,10 @@ Where its members come from:
 - [[FeatureId]] - code - include/fieldgeom/graph/feature.h
 - [[Featuresfind()]] - code - src/graph/feature.cpp
 - [[Owner]] - code - include/fieldgeom/graph/feature.h
+- [[Owns]] - code - include/fieldgeom/graph/feature.h
+- [[PatternOf]] - code - include/fieldgeom/graph/feature.h
 - [[Relation]] - code - include/fieldgeom/graph/feature.h
+- [[RelationKind]] - code - include/fieldgeom/graph/feature.h
 - [[face_28]] - code - include/fieldgeom/feature/check.h
 - [[face_29]] - code - include/fieldgeom/graph/feature.h
 - [[faces_12]] - code - include/fieldgeom/graph/feature.h
@@ -42,13 +47,13 @@ Where its members come from:
 - [[origin_2]] - code - include/fieldgeom/graph/feature.h
 - [[owner_3]] - code - include/fieldgeom/feature/check.h
 - [[relations]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
 - [[role_5]] - code - include/fieldgeom/graph/feature.h
 - [[role_6]] - code - include/fieldgeom/graph/feature.h
-- [[role_7]] - code - include/fieldgeom/graph/feature.h
-- [[string_83]] - code
+- [[string_85]] - code
 - [[suppressed_1]] - code - include/fieldgeom/graph/feature.h
 - [[to_6]] - code - include/fieldgeom/graph/feature.h
-- [[uint32_t_63]] - code
+- [[uint32_t_64]] - code
 - [[v_12]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -59,20 +64,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 53]]
 - 2 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 256]]
 - 2 edges to [[_COMMUNITY_Community 334]]
 - 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Fixture Part Writers]]
-- 1 edge to [[_COMMUNITY_Community 323]]
-- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
 - [[Feature]] - degree 24, connects to 7 communities

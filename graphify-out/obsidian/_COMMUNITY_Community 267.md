@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 267
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case_3]] - code - tests/oracle_test.cpp
-- [[OutsideCheck]] - code
-- [[TEST()_14]] - code - tests/oracle_test.cpp
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_12]] - code - tests/oracle_test.cpp
-- [[id_10]] - code - tests/oracle_test.cpp
-- [[lo_13]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_3]] - code - tests/oracle_test.cpp
-- [[string_51]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[Seen]] - code - src/mesh/elements.h
+- [[distance_2]] - code - src/mesh/elements.h
+- [[normal_4]] - code - src/mesh/elements.h
+- [[point_7]] - code - src/mesh/elements.h
+- [[radius_6]] - code - src/mesh/elements.h
+- [[toward]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Case_3]] - degree 6, connects to 1 community
-- [[TEST()_14]] - degree 6, connects to 1 community
-- [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_3]] - degree 4, connects to 1 community
+- [[Seen]] - degree 7, connects to 2 communities

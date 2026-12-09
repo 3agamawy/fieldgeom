@@ -19,9 +19,9 @@ Where its members come from:
 - [[closed]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_4]] - code - tests/reader_test.cpp
+- [[faces_5]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
+- [[id_3]] - code - tests/reader_test.cpp
 - [[is_void]] - code - tests/reader_test.cpp
 - [[l]] - code - tests/reader_test.cpp
 - [[misoriented]] - code - tests/reader_test.cpp

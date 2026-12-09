@@ -1,12 +1,12 @@
 ---
-source_file: "tests/scene_support.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 184"
-location: "L138"
+community: "Community 211"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_211
 ---
 
 # grown
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene_support.h]] · [tests/scene_support.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:138)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:95)
 
 ```cpp
-  bool grown = false;  // true when an Offset is in the graph: the cloud is then not the surface
+  std::uint32_t spaces = 0;            // it has edges that are kSpace
+  std::uint32_t grown = 0;             // it has a kOffset
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceCloud]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_211

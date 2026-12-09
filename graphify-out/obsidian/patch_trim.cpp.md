@@ -968,7 +968,7 @@ Opening comment:
 - [[PatchFacemeets()]] - `contains` [EXTRACTED]
 - [[PatchTracer]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box_of()_1]] - `contains` [EXTRACTED]
+- [[box_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cross2()]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]

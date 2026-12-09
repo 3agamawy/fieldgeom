@@ -25,7 +25,7 @@ inline Nearest nearest_on(const FaceSet::Data& d, const PEdge& e, const Vec3& p)
 <!-- context:end -->
 
 ## Connections
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[Nearest_9]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

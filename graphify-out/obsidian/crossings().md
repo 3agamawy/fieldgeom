@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 278"
 location: "L737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_278
 ---
 
 # crossings()
@@ -109,13 +109,13 @@ void crossings(const Curve& k, double lo, double hi, const Carrier& c, std::vect
 - [[dot-split()_1]] - `calls` [INFERRED]
 - [[dot-stretches()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_17]] - `references` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
 - [[Split]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[value()_1]] - `calls` [EXTRACTED]
-- [[vector_87]] - `references` [EXTRACTED]
+- [[vector_85]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_278

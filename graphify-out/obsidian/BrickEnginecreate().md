@@ -17,7 +17,8 @@ tags:
 `fg::gpu::BrickEngine::create` · in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:6](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:6)
 
 ```cpp
-std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::string& why, int) {
+std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::string& why, int,
+                                                 std::size_t) {
   why = "built without the CUDA toolkit";
   return nullptr;
 }
@@ -28,7 +29,8 @@ std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks&, std::strin
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
-- [[string_30]] - `references` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[size_t_21]] - `references` [EXTRACTED]
+- [[string_39]] - `references` [EXTRACTED]
+- [[unique_ptr_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_202

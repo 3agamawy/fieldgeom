@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 255"
+community: "Community 24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_24
 ---
 
 # array
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Edge_3]] - `references` [EXTRACTED]
+- [[Term]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 222"
+community: "Community 17"
 location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_17
 ---
 
 # measure()
@@ -88,7 +88,7 @@ bool measure(const fg::brep::FaceSet& set, const fg::trial::Part& part,
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_8]] - `references` [EXTRACTED]
+- [[FaceSet_7]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Part_8]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
@@ -98,6 +98,6 @@ bool measure(const fg::brep::FaceSet& set, const fg::trial::Part& part,
 - [[nearest()_1]] - `calls` [EXTRACTED]
 - [[run()_4]] - `calls` [EXTRACTED]
 - [[timed()_1]] - `calls` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_23]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 218"
+community: "Community 176"
 location: "L1686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_176
 ---
 
 # no_part()
@@ -26,4 +26,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1686](vscode://file/C
 ## Connections
 - [[write_parts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_176

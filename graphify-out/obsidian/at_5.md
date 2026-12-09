@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 153"
-location: "L82"
+community: "Community 150"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_150
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:82)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:30)
 
 ```cpp
-  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
+  Frame3 at;  // its own frame in the world
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[PlacedScene]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_150

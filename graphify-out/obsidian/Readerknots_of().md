@@ -110,10 +110,10 @@ bool Reader::knots_of(Inst c, Attr multiplicities, Attr knot_list, std::size_t n
 - [[Attr]] - `references` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
-- [[int64_t_8]] - `references` [EXTRACTED]
+- [[int64_t_9]] - `references` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
 - [[size_t_47]] - `references` [EXTRACTED]
-- [[string_view_33]] - `references` [EXTRACTED]
+- [[string_view_32]] - `references` [EXTRACTED]
 - [[vector_108]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

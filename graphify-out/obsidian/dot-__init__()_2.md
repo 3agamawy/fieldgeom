@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 218"
-location: "L952"
+community: "Community 23"
+location: "L270"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_23
 ---
 
 # .__init__()
@@ -14,17 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:952](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:952)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:270](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:270)
 
 ```python
-    def __init__(self, length='mm', angle='rad'):
-        self.length, self.angle = length, angle
-        self.len = {'mm': 1.0, 'inch': 25.4, 'm': 1000.0}[length]
-        self.ang = {'rad': 1.0, 'deg': 0.017453292519943295}[angle]
+    def __init__(self, name, twin):
+        self.name, self.twin = name, twin
+        self.verts, self.curves, self.surfs = [], [], []
+        self.edges = []   # [curve, v0, v1, same_sense]
+        self.faces = []   # [surface, same_sense, loops]; a loop: [(edge, forward)...] or ('v', vertex)
+        self.shells = []  # (faces, is_void). Empty: one outer shell with every face
+        self.wrap = {}    # edge -> how its curve is wrapped in the file
+        self.bound_reversed = set()  # (face, loop): written the other way round with orientation .F.
+        self.dangling_face = None    # this face's surface reference is written as #99999
+        self.tips = []    # points a face reaches with no vertex or edge there: they count for the box
+        self.ranges = {}  # edge -> (t0, t1) on a B-spline curve, where the model says it
+        self.gap = 1e-9   # how far an edge may lie from its faces: more for a fitted curve
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Units_1]] - `method` [EXTRACTED]
+- [[Solid_3]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_23

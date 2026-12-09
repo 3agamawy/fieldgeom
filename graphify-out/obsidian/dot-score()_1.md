@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L648"
+location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:648](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:648)
+`fg::gpu::Engine::score` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:698](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:698)
 
 ```text
   bool score(std::span<const Ball> body, const Poses& poses, float tolerance,
@@ -98,7 +98,7 @@ tags:
                                                  again, looks, from, n_again,
                                                  static_cast<unsigned>(first), tolerance, board,
 ```
-*… 28 more lines: [src/gpu/brick_engine.cu:648-755](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:648)*
+*… 28 more lines: [src/gpu/brick_engine.cu:698-805](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:698)*
 <!-- context:end -->
 
 ## Connections
@@ -122,9 +122,9 @@ tags:
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [INFERRED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[unordered()]] - `calls` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

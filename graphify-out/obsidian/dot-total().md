@@ -26,9 +26,9 @@ tags:
 - [[dot-has_errors()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
 - [[report_text()]] - `calls` [INFERRED]
-- [[uint64_t_39]] - `references` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
 - [[view()]] - `calls` [INFERRED]
 - [[write_summary()]] - `calls` [INFERRED]
 

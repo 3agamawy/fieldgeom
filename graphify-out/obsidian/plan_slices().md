@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 299"
+community: "Community 199"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_299
+  - community/Community_199
 ---
 
 # plan_slices()
@@ -76,4 +76,4 @@ Slices plan_slices(const api::Scene& scene, unsigned per_axis, unsigned points) 
 - [[view()]] - `calls` [INFERRED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_299
+#graphify/code #graphify/EXTRACTED #community/Community_199

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 136"
+community: "Community 3"
 location: "L1421"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_136
+  - community/Community_3
 ---
 
 # Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1577](vscode://file/C:/Users/3agamawy/fie
 - [[Q5 CMM inspection]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_136
+#graphify/concept #graphify/INFERRED #community/Community_3

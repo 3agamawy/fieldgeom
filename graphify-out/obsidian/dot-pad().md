@@ -30,6 +30,7 @@ tags:
 - [[dot-vote_stays()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

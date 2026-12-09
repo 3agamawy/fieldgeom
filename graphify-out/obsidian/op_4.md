@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 24"
-location: "L22"
+community: "Community 214"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_214
 ---
 
 # op
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:22)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:71)
 
 ```cpp
-  Op op = Op::Leaf;
+  std::uint16_t shape;    // prim::Shape or kPlate
+  std::uint16_t upright;  // own axes and world axes are the same
+  std::uint16_t op;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_214

@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Simulator::Simulator` · in [[simulator.h]] · [src/api/simulator.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:24)
+`fg::api::Simulator::Simulator` · [src/api/simulator.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:24)
 
 ```cpp
   explicit Simulator(bool gpu) : gpu_(gpu) {}

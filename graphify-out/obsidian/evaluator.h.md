@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 46"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_310
 ---
 
 # evaluator.h
@@ -175,7 +175,7 @@ Opening comment:
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[interval.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
-- [[memory_6]] - `imports` [EXTRACTED]
+- [[memory_7]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
@@ -185,10 +185,10 @@ Opening comment:
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[to_string()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_310

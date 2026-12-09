@@ -20,16 +20,16 @@ Where its members come from:
 - [[count_9]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[first_8]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_13]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_12]] - code - include/fieldgeom/brep/brick_parts.h
 - [[kind_15]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_14]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_22]] - code - include/fieldgeom/brep/brick_parts.h
-- [[o_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_13]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_23]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[r_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[s1_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[sense_2]] - code - include/fieldgeom/brep/brick_parts.h
+- [[sense_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[tip]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z_14]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_13]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,7 +41,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 193]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 95]]
 

@@ -17,9 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[count_references()]] - `references` [EXTRACTED]
-- [[owner_of()]] - `references` [EXTRACTED]
-- [[resolve()]] - `references` [EXTRACTED]
-- [[validate()]] - `references` [EXTRACTED]
+- [[Shape]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_33

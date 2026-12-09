@@ -34,10 +34,10 @@ Ref curve(std::mt19937_64& rng, int i) {
 
 ## Connections
 - [[Ref]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[parabola_ref()]] - `calls` [EXTRACTED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 

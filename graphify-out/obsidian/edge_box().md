@@ -70,10 +70,10 @@ bool edge_box(const Model& m, const Edge& e, const PieceCurve* pieces, Box3& out
 ## Connections
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Edge_7]] - `references` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Edge_5]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[box_of()]] - `calls` [INFERRED]
+- [[box_of()_1]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[inside_its_points()]] - `calls` [INFERRED]

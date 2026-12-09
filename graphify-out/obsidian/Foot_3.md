@@ -27,8 +27,8 @@ struct Foot {
 
 ## Connections
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[hi_6]] - `defines` [EXTRACTED]
-- [[lo_6]] - `defines` [EXTRACTED]
+- [[hi_8]] - `defines` [EXTRACTED]
+- [[lo_8]] - `defines` [EXTRACTED]
 - [[nearest()_1]] - `references` [EXTRACTED]
 - [[side_12]] - `defines` [EXTRACTED]
 

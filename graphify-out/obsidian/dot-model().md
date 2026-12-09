@@ -107,6 +107,6 @@ in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1238](vscode://file/C:/User
 - [[dot-r0()]] - `calls` [EXTRACTED]
 - [[dot-r1()]] - `calls` [EXTRACTED]
 - [[Frustum]] - `method` [EXTRACTED]
-- [[Model_28]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_242

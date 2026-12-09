@@ -51,9 +51,9 @@ struct Diagnostic {
 - [[line_6]] - `defines` [EXTRACTED]
 - [[message_1]] - `defines` [EXTRACTED]
 - [[severity_1]] - `defines` [EXTRACTED]
-- [[string_101]] - `references` [EXTRACTED]
-- [[uint32_t_76]] - `references` [EXTRACTED]
-- [[uint64_t_39]] - `references` [EXTRACTED]
+- [[string_103]] - `references` [EXTRACTED]
+- [[uint32_t_77]] - `references` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
 - [[validate()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_84

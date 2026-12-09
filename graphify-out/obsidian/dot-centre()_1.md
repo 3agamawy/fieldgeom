@@ -27,6 +27,7 @@ tags:
 - [[dot-on_patch()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[low()_2]] - `calls` [EXTRACTED]

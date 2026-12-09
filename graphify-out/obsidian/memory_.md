@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 20"
-location: "L988"
+community: "Community 142"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_142
 ---
 
 # memory_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:988](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:988)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:73)
 
 ```cpp
-  Memory::Impl* memory_;  // may be null
+  std::uint64_t memory_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `defines` [EXTRACTED]
+- [[DesignBricks]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_142

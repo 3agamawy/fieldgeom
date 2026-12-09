@@ -27,6 +27,6 @@ bool fail(const std::string& what, const std::string& why) {
 ## Connections
 - [[check()_4]] - `calls` [EXTRACTED]
 - [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[string_94]] - `references` [EXTRACTED]
+- [[string_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

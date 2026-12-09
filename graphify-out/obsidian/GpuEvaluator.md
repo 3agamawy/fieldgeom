@@ -22,8 +22,10 @@ tags:
 class GpuEvaluator final : public CardEvaluator {
  public:
   // Null, with `why`: there is no card, or the field is not made of closed solids in their places.
+  // `memory`: the bytes the card may take (EngineConfig::gpu_memory), 0 for what it has free.
   static std::shared_ptr<GpuEvaluator> create(std::shared_ptr<const compile::Program> program,
-                                              unsigned threads, std::string& why);
+                                              unsigned threads, std::string& why,
+                                              std::uint64_t memory = 0);
   ~GpuEvaluator() override;
 
   void eval(std::span<const Vec3> points, const eval::EvalOptions& options,
@@ -34,6 +36,10 @@ class GpuEvaluator final : public CardEvaluator {
   GpuUse use() const override;
 
  private:
+  static std::shared_ptr<GpuEvaluator> in_parts(std::shared_ptr<const compile::Program> program,
+                                                const brep::BrickOptions& options,
+                                                std::size_t limit, std::string& why);
+  void by_parts(std::span<const Vec3> points, std::span<brep::brick::Answer> out) const;
   GpuEvaluator();
   struct Impl;
   std::unique_ptr<Impl> impl_;
@@ -43,10 +49,12 @@ class GpuEvaluator final : public CardEvaluator {
 
 ## Connections
 - [[dot-batch()]] - `method` [EXTRACTED]
+- [[dot-by_parts()]] - `method` [EXTRACTED]
 - [[dot-create()_2]] - `method` [EXTRACTED]
 - [[dot-eval()_1]] - `method` [EXTRACTED]
 - [[dot-eval()]] - `references` [INFERRED]
 - [[dot-get()_1]] - `references` [EXTRACTED]
+- [[dot-in_parts()]] - `method` [EXTRACTED]
 - [[dot-made()]] - `references` [EXTRACTED]
 - [[dot-range()_1]] - `method` [EXTRACTED]
 - [[dot-use()_2]] - `method` [EXTRACTED]

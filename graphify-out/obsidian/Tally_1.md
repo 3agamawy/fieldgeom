@@ -29,9 +29,9 @@ struct Tally {
 
 ## Connections
 - [[certified_2]] - `defines` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
 - [[failures]] - `defines` [EXTRACTED]
-- [[points_12]] - `defines` [EXTRACTED]
+- [[points_14]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_certified]] - `defines` [EXTRACTED]
 - [[widest]] - `defines` [EXTRACTED]

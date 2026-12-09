@@ -29,7 +29,7 @@ struct View {
 
 ## Connections
 - [[Node_13]] - `references` [EXTRACTED]
-- [[Piece_9]] - `references` [EXTRACTED]
+- [[Piece_8]] - `references` [EXTRACTED]
 - [[Side_14]] - `references` [EXTRACTED]
 - [[SideNode]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
@@ -39,7 +39,7 @@ struct View {
 - [[inside()_3]] - `references` [EXTRACTED]
 - [[look()]] - `references` [EXTRACTED]
 - [[nodes_4]] - `defines` [EXTRACTED]
-- [[pieces_5]] - `defines` [EXTRACTED]
+- [[pieces_4]] - `defines` [EXTRACTED]
 - [[side_nodes_1]] - `defines` [EXTRACTED]
 - [[sides_3]] - `defines` [EXTRACTED]
 

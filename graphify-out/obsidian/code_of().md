@@ -1,12 +1,12 @@
 ---
 source_file: "tests/fingerprint_test.cpp"
 type: "code"
-community: "Community 243"
+community: "Community 178"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_243
+  - community/Community_178
 ---
 
 # code_of()
@@ -22,10 +22,10 @@ std::string code_of(const std::string& file) { return fingerprint(model_of(file)
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_11]] - `calls` [EXTRACTED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[model_of()]] - `calls` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[string_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_243
+#graphify/code #graphify/EXTRACTED #community/Community_178

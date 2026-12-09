@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 76
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,6 @@ Where its members come from:
 
 ## Members
 - [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
-- [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
 - [[Transform_5]] - code
 - [[ViewStats]] - code - apps/fg/view.h
 - [[chord_tolerance_1]] - code - apps/fg/view.h
@@ -26,7 +25,7 @@ Where its members come from:
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[segments]] - code - apps/fg/view.h
-- [[string_100]] - code
+- [[string_102]] - code
 - [[string_view_34]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
@@ -39,18 +38,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 310]]
+- 5 edges to [[_COMMUNITY_Community 133]]
 - 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 67]]
 - 2 edges to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 5 communities
+- [[view_page()]] - degree 12, connects to 4 communities
+- [[ViewStats]] - degree 11, connects to 3 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
-- [[ViewStats]] - degree 11, connects to 2 communities
 - [[matrix()]] - degree 4, connects to 2 communities
 - [[html_text()_1]] - degree 4, connects to 1 community

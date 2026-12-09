@@ -266,7 +266,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[BSplineCurve]] - `contains` [EXTRACTED]
 - [[BSplineSurface]] - `contains` [EXTRACTED]
 - [[CoEdge]] - `contains` [EXTRACTED]

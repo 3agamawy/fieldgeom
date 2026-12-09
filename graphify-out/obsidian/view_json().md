@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 122"
-location: "L256"
+community: "Community 32"
+location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_32
 ---
 
 # view_json()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:256](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:256)
+in [[service.cpp]] · [apps/service/service.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:257)
 
 ```cpp
 std::string view_json(const api::Scene& scene) {
@@ -64,9 +64,10 @@ std::string view_json(const api::Scene& scene) {
 - [[dot-items()]] - `calls` [INFERRED]
 - [[dot-view()_2]] - `calls` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
-- [[Scene_6]] - `references` [EXTRACTED]
-- [[put()]] - `calls` [EXTRACTED]
+- [[Scene_20]] - `references` [EXTRACTED]
+- [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
+- [[to_string()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_32

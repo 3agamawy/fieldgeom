@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 175"
 location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_175
 ---
 
 # expect_body()
@@ -98,12 +98,12 @@ void expect_body(const char* name, const FaceSet& set, const Body& body, bool po
 
 ## Connections
 - [[Body]] - `references` [EXTRACTED]
-- [[FaceSet_10]] - `references` [EXTRACTED]
-- [[TEST()_5]] - `calls` [EXTRACTED]
+- [[FaceSet_8]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
+- [[mt19937_64]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[to_points()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_175

@@ -48,7 +48,7 @@ bool fit(const Carrier& a, const Carrier& b, const Walk& w, Curve& k) {
 ## Connections
 - [[dot-at()]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_17]] - `references` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
 - [[Walk]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]

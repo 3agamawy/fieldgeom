@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L404"
+community: "Community 247"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_247
 ---
 
 # wrong
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:404](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:404)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:57)
 
 ```cpp
-  int wrong = 0;
+  std::size_t side = 0;  // of the others, those that know the side
+  std::size_t wrong = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Refused_1]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_247

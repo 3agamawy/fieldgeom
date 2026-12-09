@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 115"
 location: "L644"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_115
 ---
 
 # expect_honest()
@@ -85,15 +85,15 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[FaceSet_20]] - `references` [EXTRACTED]
+- [[FaceSet_3]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
-- [[Model_28]] - `references` [EXTRACTED]
-- [[TEST()_30]] - `calls` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
+- [[TEST()_31]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[magnitude()]] - `calls` [EXTRACTED]
 - [[solid_points()]] - `calls` [INFERRED]
-- [[uint64_t_34]] - `references` [EXTRACTED]
-- [[vector_110]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_115

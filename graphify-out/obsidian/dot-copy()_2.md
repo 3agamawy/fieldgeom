@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
+community: "Community 89"
 location: "L709"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_89
 ---
 
 # .copy()
@@ -26,7 +26,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:709](vscode://file/C:/User
 
 ## Connections
 - [[OnThreads]] - `method` [EXTRACTED]
-- [[size_t_18]] - `references` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[size_t_24]] - `references` [EXTRACTED]
+- [[vector_116]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_89

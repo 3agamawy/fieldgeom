@@ -20,7 +20,7 @@ in [[service.h]] · [apps/service/service.h:58](vscode://file/C:/Users/3agamawy/
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [apps/service/service.cpp:299](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:299):
+Defined at [apps/service/service.cpp:300](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:300):
 
 ```cpp
 struct Service::Impl {
@@ -138,15 +138,15 @@ struct Service::Impl {
 - [[key]] - `defines` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
 - [[models]] - `defines` [EXTRACTED]
-- [[mutex_8]] - `defines` [EXTRACTED]
+- [[mutex_9]] - `defines` [EXTRACTED]
 - [[mutex_6]] - `references` [EXTRACTED]
 - [[next]] - `defines` [EXTRACTED]
 - [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
-- [[thread_2]] - `defines` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
+- [[thread_3]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 - [[uint64_t_5]] - `references` [EXTRACTED]
 - [[unique_ptr_12]] - `references` [EXTRACTED]

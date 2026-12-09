@@ -493,7 +493,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_2]] - `contains` [EXTRACTED]
 - [[In]] - `contains` [EXTRACTED]
 - [[Memory_2]] - `contains` [EXTRACTED]
 - [[Spot]] - `contains` [EXTRACTED]
@@ -504,15 +504,15 @@ Opening comment:
 - [[ask()_2]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()_2]] - `contains` [EXTRACTED]
+- [[cross()_1]] - `contains` [EXTRACTED]
 - [[cross2()_1]] - `contains` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
-- [[evaluate()_2]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `contains` [EXTRACTED]
+- [[evaluate()_3]] - `contains` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
 - [[inside()_3]] - `contains` [EXTRACTED]
 - [[look()]] - `contains` [EXTRACTED]
-- [[operator-()]] - `contains` [EXTRACTED]
+- [[operator-()_1]] - `contains` [EXTRACTED]
 - [[search()]] - `contains` [EXTRACTED]
 - [[since()_3]] - `contains` [EXTRACTED]
 

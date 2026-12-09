@@ -70,10 +70,10 @@ BSplineCurve random_spline(std::mt19937_64& rng, int degree, bool rational) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[between()]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
-- [[mt19937_64_3]] - `references` [EXTRACTED]
+- [[mt19937_64_5]] - `references` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[spline_ref()]] - `calls` [EXTRACTED]
 

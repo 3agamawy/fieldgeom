@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 12"
 location: "L183"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_12
 ---
 
 # possibly_less()
@@ -26,7 +26,7 @@ constexpr bool possibly_less(const Interval& a, const Interval& b) { return a.lo
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_27]] - `calls` [INFERRED]
+- [[TEST()_28]] - `calls` [INFERRED]
 - [[interval.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_12

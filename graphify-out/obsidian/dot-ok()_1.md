@@ -35,6 +35,7 @@ tags:
 - [[dot-put()_4]] - `calls` [EXTRACTED]
 - [[dot-ready()]] - `calls` [INFERRED]
 - [[dot-score()_1]] - `calls` [INFERRED]
+- [[dot-swap()_1]] - `calls` [INFERRED]
 - [[dot-take()_4]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
 

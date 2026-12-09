@@ -31,6 +31,7 @@ FG_HD P<double> centre_of(const Plan& plan, const Place& at) {
 - [[dot-pieces_of()]] - `calls` [EXTRACTED]
 - [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[Place_1]] - `references` [EXTRACTED]
 - [[Plan]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]

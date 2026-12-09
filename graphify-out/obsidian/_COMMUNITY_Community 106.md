@@ -31,13 +31,13 @@ Where its members come from:
 - [[fat]] - code - include/fieldgeom/brep/brick_parts.h
 - [[flags]] - code - include/fieldgeom/brep/brick_parts.h
 - [[hi]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_5]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_6]] - code - include/fieldgeom/brep/brick_parts.h
 - [[len]] - code - include/fieldgeom/brep/brick_parts.h
 - [[lo]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_4]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_5]] - code - include/fieldgeom/brep/brick_parts.h
 - [[o]] - code - include/fieldgeom/brep/brick_parts.h
 - [[off]] - code - include/fieldgeom/brep/brick_parts.h
 - [[radius]] - code - include/fieldgeom/brep/brick_parts.h
@@ -58,17 +58,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 18 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 66]]
 - 4 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 193]]
 - 2 edges to [[_COMMUNITY_Community 132]]
 - 2 edges to [[_COMMUNITY_Community 269]]
 - 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[PartsT]] - degree 15, connects to 7 communities
+- [[PartsT]] - degree 15, connects to 6 communities
 - [[CurveT]] - degree 25, connects to 4 communities
 - [[UseT]] - degree 16, connects to 4 communities
 - [[uint32_t_4]] - degree 9, connects to 2 communities

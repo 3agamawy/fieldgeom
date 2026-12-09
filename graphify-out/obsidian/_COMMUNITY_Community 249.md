@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Outline]] - code - src/boundary/curves.cpp
-- [[dp]] - code - src/boundary/curves.cpp
-- [[dz]] - code - src/boundary/curves.cpp
-- [[p_3]] - code - src/boundary/curves.cpp
-- [[r]] - code - src/boundary/curves.cpp
-- [[round_1]] - code - src/boundary/curves.cpp
-- [[z_13]] - code - src/boundary/curves.cpp
+- [[Trace]] - code - src/compile/formula_edges.cpp
+- [[dr]] - code - src/compile/formula_edges.cpp
+- [[dz]] - code - src/compile/formula_edges.cpp
+- [[r]] - code - src/compile/formula_edges.cpp
+- [[radius_5]] - code - src/compile/formula_edges.cpp
+- [[round_1]] - code - src/compile/formula_edges.cpp
+- [[z_12]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,7 +30,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[Outline]] - degree 9, connects to 1 community
+- [[Trace]] - degree 9, connects to 2 communities

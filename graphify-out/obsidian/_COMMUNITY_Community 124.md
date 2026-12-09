@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 124
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,19 +15,20 @@ Where its members come from:
 
 ## Members
 - [[dot-batch()]] - code - src/api/gpu_evaluator.h
+- [[dot-by_parts()]] - code - src/api/gpu_evaluator.h
+- [[dot-eval()]] - code - src/api/formula_evaluator.h
 - [[dot-eval()_1]] - code - src/api/gpu_evaluator.h
+- [[dot-evaluate()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-made()]] - code - src/api/gpu_evaluator.h
 - [[dot-range()_1]] - code - src/api/gpu_evaluator.h
-- [[dot-use()]] - code - src/api/gpu_evaluator.h
 - [[dot-use()_2]] - code - src/api/gpu_evaluator.h
-- [[CardEvaluator]] - code - src/api/gpu_evaluator.h
+- [[Answer_3]] - code
 - [[GpuEvaluator]] - code - src/api/gpu_evaluator.h
-- [[GpuEvaluatorbatch()]] - code - src/api/gpu_evaluator.cpp
-- [[GpuEvaluatoruse()]] - code - src/api/gpu_evaluator.cpp
 - [[Impl]] - code
-- [[Range_4]] - code
+- [[Range_5]] - code
 - [[Sample_6]] - code
-- [[size_t_4]] - code
-- [[span_3]] - code
+- [[Sample_7]] - code
+- [[span_5]] - code
 - [[unique_ptr_2]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -38,22 +39,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 337]]
-- 3 edges to [[_COMMUNITY_Community 353]]
+- 7 edges to [[_COMMUNITY_Community 337]]
+- 5 edges to [[_COMMUNITY_Community 310]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 148]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 325]]
 - 2 edges to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
-- [[CardEvaluator]] - degree 8, connects to 6 communities
-- [[GpuEvaluator]] - degree 16, connects to 5 communities
-- [[dot-eval()_1]] - degree 7, connects to 4 communities
-- [[dot-range()_1]] - degree 5, connects to 2 communities
-- [[GpuEvaluatoruse()]] - degree 3, connects to 2 communities
+- [[dot-eval()]] - degree 16, connects to 9 communities
+- [[GpuEvaluator]] - degree 18, connects to 4 communities
+- [[dot-eval()_1]] - degree 8, connects to 3 communities
+- [[dot-made()]] - degree 5, connects to 3 communities
+- [[dot-by_parts()]] - degree 6, connects to 2 communities

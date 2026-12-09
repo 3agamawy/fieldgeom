@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 235"
-location: "L166"
+community: "Community 258"
+location: "L260"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_258
 ---
 
 # .__init__()
@@ -14,37 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:166](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:166)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:260](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:260)
 
 ```python
-    def __init__(self, tool: Tool, places, axes=None):
-        places = _doubles(places, None, None, 3)
-        self.runs, self.steps = places.shape[:2]
-        self.tool = tool
-        turns = None
-        if axes is not None:
-            turns = _doubles(turns_to(axes), self.runs, self.steps, 4)
+    def __init__(self, threads: int | None = None, gpu: bool = True):
         why = c.create_string_buffer(_ROOM)
-        self._handle = _lib.fg_motions(
-            tool.balls.ctypes.data,
-            len(tool.balls),
-            places.ctypes.data,
-            None if turns is None else turns.ctypes.data,
-            self.runs,
-            self.steps,
-            why,
-            _ROOM,
-        )
+        self._handle = _lib.fg_engine(threads or min(8, os.cpu_count() or 1), gpu, why, _ROOM)
         if not self._handle:
             raise Error(_said(why))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions_1]] - `method` [EXTRACTED]
-- [[Tool]] - `references` [EXTRACTED]
-- [[_doubles()]] - `calls` [EXTRACTED]
+- [[Engine_2]] - `method` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
-- [[turns_to()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_258

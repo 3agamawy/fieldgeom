@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 322"
+community: "Community 12"
 location: "L38"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_322
+  - community/Community_12
 ---
 
 # .hi()
@@ -35,7 +35,7 @@ tags:
 - [[FaceSeteval()]] - `calls` [INFERRED]
 - [[FaceSeton_crossing_surface()]] - `calls` [INFERRED]
 - [[Interval]] - `method` [EXTRACTED]
-- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[above()]] - `calls` [INFERRED]
 - [[arc_between()]] - `calls` [INFERRED]
 - [[certainly_less()]] - `calls` [INFERRED]
@@ -48,7 +48,7 @@ tags:
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_box()]] - `calls` [INFERRED]
 - [[foot()_3]] - `calls` [INFERRED]
-- [[hull()_1]] - `calls` [INFERRED]
+- [[hull()]] - `calls` [INFERRED]
 - [[in_trim()]] - `calls` [INFERRED]
 - [[intersect()]] - `calls` [INFERRED]
 - [[is()]] - `calls` [INFERRED]
@@ -70,11 +70,11 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[side_by_nearest()]] - `calls` [INFERRED]
-- [[sign_of()_1]] - `calls` [INFERRED]
 - [[sign_of()]] - `calls` [INFERRED]
+- [[sign_of()_1]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_322
+#graphify/code #graphify/INFERRED #community/Community_12

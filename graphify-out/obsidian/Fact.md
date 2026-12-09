@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 287"
+community: "Community 253"
 location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/Community_253
 ---
 
 # Fact
@@ -26,4 +26,4 @@ enum Fact : std::uint32_t { kLower = 1, kUpper = 2 };
 - [[kUpper]] - `case_of` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_287
+#graphify/code #graphify/EXTRACTED #community/Community_253

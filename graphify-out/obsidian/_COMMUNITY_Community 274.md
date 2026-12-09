@@ -24,7 +24,7 @@ Where its members come from:
 - [[ioImporter]] - code
 - [[promise]] - code
 - [[seen__1]] - code - tests/api_test.cpp
-- [[shared_ptr_20]] - code
+- [[shared_ptr_22]] - code
 - [[started]] - code - tests/api_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -35,7 +35,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 296]]

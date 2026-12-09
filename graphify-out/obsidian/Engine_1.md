@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L163"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:163)
+`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:170](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:170)
 
 ```cpp
 class Engine {
@@ -98,7 +98,7 @@ class Engine {
 - [[evaluate_slices()]] - `references` [INFERRED]
 - [[keeper_]] - `defines` [EXTRACTED]
 - [[load_model()]] - `references` [INFERRED]
-- [[shared_ptr_36]] - `references` [EXTRACTED]
+- [[shared_ptr_35]] - `references` [EXTRACTED]
 - [[simulator_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

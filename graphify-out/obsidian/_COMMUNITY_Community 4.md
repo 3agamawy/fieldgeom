@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[AXES]] - code - apps/web/src/workspace.tsx
-- [[BOUND_2]] - code - apps/web/src/look.ts
+- [[BOUND_3]] - code - apps/web/src/look.ts
 - [[CAP]] - code - apps/web/src/look.ts
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[HUE_GLSL]] - code - apps/web/src/look.ts

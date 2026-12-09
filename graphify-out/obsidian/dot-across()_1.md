@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 286"
+community: "Community 140"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_140
 ---
 
 # .across()
@@ -33,6 +33,6 @@ tags:
 - [[dot-cut()]] - `calls` [EXTRACTED]
 - [[Cubic]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
-- [[dot()_2]] - `calls` [INFERRED]
+- [[dot()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_140

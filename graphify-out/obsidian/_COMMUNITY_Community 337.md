@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 15
 ---
 
 # Community 337
 
-**Members:** 6 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,9 +17,18 @@ Where its members come from:
 - [[dot-create()_2]] - code - src/api/gpu_evaluator.h
 - [[dot-get()_1]] - code - src/api/gpu_evaluator.h
 - [[dot-get()_3]] - code - src/api/gpu_evaluator.h
-- [[Scene_20]] - code
-- [[shared_ptr_25]] - code
-- [[string_72]] - code
+- [[dot-in_parts()]] - code - src/api/gpu_evaluator.h
+- [[dot-use()]] - code - src/api/gpu_evaluator.h
+- [[CardEvaluator]] - code - src/api/gpu_evaluator.h
+- [[GpuEvaluatorbatch()]] - code - src/api/gpu_evaluator.cpp
+- [[Scene_21]] - code
+- [[Tables_6]] - code
+- [[room_on_card()]] - code - src/api/gpu_evaluator.cpp
+- [[shared_ptr_28]] - code
+- [[size_t_39]] - code
+- [[string_77]] - code
+- [[table_bytes()]] - code - src/api/gpu_evaluator.cpp
+- [[uint64_t_28]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,21 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 353]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 310]]
+- 7 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 142]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 325]]
 
 ## Top bridge nodes
-- [[dot-get()_3]] - degree 10, connects to 6 communities
-- [[dot-get()_1]] - degree 9, connects to 5 communities
-- [[dot-create()_2]] - degree 7, connects to 4 communities
-- [[shared_ptr_25]] - degree 5, connects to 2 communities
+- [[CardEvaluator]] - degree 8, connects to 6 communities
+- [[dot-get()_3]] - degree 10, connects to 4 communities
+- [[dot-get()_1]] - degree 9, connects to 4 communities
+- [[dot-in_parts()]] - degree 9, connects to 4 communities
+- [[dot-create()_2]] - degree 9, connects to 3 communities

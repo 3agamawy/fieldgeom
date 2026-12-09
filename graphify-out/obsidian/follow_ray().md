@@ -104,7 +104,7 @@ bool follow_ray(const FaceSet::Data& d, Scratch& s, const Vec3& p, bool turns, i
 ## Connections
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[dot-mid()]] - `calls` [INFERRED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[FaceSeteval()]] - `calls` [EXTRACTED]
 - [[FaceSeton_crossing_surface()]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
@@ -120,6 +120,6 @@ bool follow_ray(const FaceSet::Data& d, Scratch& s, const Vec3& p, bool turns, i
 - [[in_trim()]] - `calls` [INFERRED]
 - [[ray_hits()]] - `calls` [INFERRED]
 - [[ray_may_meet()]] - `calls` [INFERRED]
-- [[sign_of()]] - `calls` [EXTRACTED]
+- [[sign_of()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

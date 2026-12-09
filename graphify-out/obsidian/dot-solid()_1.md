@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 96"
 location: "L1178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_96
 ---
 
 # .solid()
@@ -57,6 +57,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1178](vscode://file/C:
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[FaceSetbuild()]] - `calls` [EXTRACTED]
-- [[Solid_4]] - `references` [EXTRACTED]
+- [[Solid_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_96

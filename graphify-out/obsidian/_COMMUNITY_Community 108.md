@@ -1,11 +1,11 @@
 ---
 type: community
-members: 37
+members: 38
 ---
 
 # Community 108
 
-**Members:** 37 nodes
+**Members:** 38 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,43 +14,44 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-attr_name()]] - code - src/step/schema.h
-- [[dot-curve()]] - code - src/step/reader_impl.h
-- [[dot-diag()]] - code - src/step/reader_impl.h
-- [[dot-follow_optional()]] - code - src/step/reader_impl.h
-- [[dot-get()_4]] - code - src/step/reader_impl.h
-- [[dot-label()]] - code - src/step/reader_impl.h
-- [[dot-reported()]] - code - src/step/reader_impl.h
-- [[dot-set_range()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-target()]] - code - src/step/reader_impl.h
-- [[dot-vertex()]] - code - src/step/reader_impl.h
-- [[Context_3]] - code
-- [[Context_4]] - code
-- [[Edge_4]] - code
-- [[Face_3]] - code
-- [[Inst]] - code - src/step/reader_impl.h
-- [[Placement_2]] - code
-- [[Readerbound()]] - code - src/step/reader_topology.cpp
-- [[Readerdirection3()]] - code - src/step/reader_geometry.cpp
-- [[Readeredge()]] - code - src/step/reader_topology.cpp
-- [[Readerfollow()]] - code - src/step/reader.cpp
-- [[Readerfollow_item()]] - code - src/step/reader.cpp
-- [[Readerfollow_optional()]] - code - src/step/reader.cpp
-- [[Readerframe()]] - code - src/step/reader_geometry.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readernot_a_representation()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
-- [[Readerpoint3()]] - code - src/step/reader_geometry.cpp
-- [[Readerremove_cycles()]] - code - src/step/reader_assembly.cpp
-- [[Readerrep_has_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerscan_items()]] - code - src/step/reader_assembly.cpp
-- [[Readerset_range()]] - code - src/step/reader_topology.cpp
-- [[Readerunusable()]] - code - src/step/reader.cpp
-- [[int32_t]] - code
-- [[string_view_3]] - code
-- [[uint32_t_5]] - code
-- [[vector_6]] - code
+- [[dot-Chosen()]] - code - src/api/engine.cpp
+- [[dot-cancelled()_4]] - code - src/api/engine.cpp
+- [[dot-draw()]] - code - src/api/engine.cpp
+- [[dot-end()]] - code - src/api/engine.cpp
+- [[dot-eval()_3]] - code - include/fieldgeom/eval/evaluator.h
+- [[dot-report()_1]] - code - src/api/engine.cpp
+- [[dot-report()_2]] - code - src/api/engine.cpp
+- [[dot-report()_5]] - code - src/api/engine.cpp
+- [[dot-run()_9]] - code - src/api/engine.cpp
+- [[dot-run()_11]] - code - src/api/engine.cpp
+- [[dot-simple()]] - code - src/api/engine.cpp
+- [[Chosen]] - code - src/api/engine.cpp
+- [[EvalJobImpl]] - code - src/api/engine.cpp
+- [[Exact_1]] - code - src/api/gpu_evaluator.h
+- [[Faces_1]] - code - src/api/gpu_evaluator.h
+- [[Formula_2]] - code - src/api/gpu_evaluator.h
+- [[GpuKeeper_2]] - code
+- [[GpuUse_2]] - code
+- [[SurfaceJobImpl]] - code - src/api/engine.cpp
+- [[SurfaceJobgpu()]] - code - src/api/engine.cpp
+- [[Way]] - code - src/api/gpu_evaluator.h
+- [[before]] - code - src/api/engine.cpp
+- [[card]] - code - src/api/engine.cpp
+- [[evaluator_1]] - code - src/api/engine.cpp
+- [[keeper]] - code - src/api/engine.cpp
+- [[keeper_1]] - code - src/api/engine.cpp
+- [[options_1]] - code - src/api/engine.cpp
+- [[options_2]] - code - src/api/engine.cpp
+- [[points_2]] - code - src/api/engine.cpp
+- [[samples_1]] - code - src/api/engine.cpp
+- [[scene_3]] - code - src/api/engine.cpp
+- [[scene_4]] - code - src/api/engine.cpp
+- [[string_view_4]] - code
+- [[surface_3]] - code - src/api/engine.cpp
+- [[threads]] - code - src/api/engine.cpp
+- [[threads_1]] - code - src/api/engine.cpp
+- [[use_1]] - code - src/api/engine.cpp
+- [[use_2]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,22 +61,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 75 edges to [[_COMMUNITY_Community 7]]
-- 33 edges to [[_COMMUNITY_Community 8]]
-- 32 edges to [[_COMMUNITY_Community 152]]
-- 20 edges to [[_COMMUNITY_Community 14]]
-- 11 edges to [[_COMMUNITY_Community 10]]
-- 10 edges to [[_COMMUNITY_Community 197]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 14 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 337]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 296]]
+- 1 edge to [[_COMMUNITY_Community 221]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Inst]] - degree 55, connects to 8 communities
-- [[dot-diag()]] - degree 32, connects to 5 communities
-- [[Readerscan_items()]] - degree 10, connects to 5 communities
-- [[dot-label()]] - degree 30, connects to 4 communities
-- [[dot-reported()]] - degree 26, connects to 4 communities
+- [[EvalJobImpl]] - degree 18, connects to 4 communities
+- [[SurfaceJobImpl]] - degree 18, connects to 3 communities
+- [[Chosen]] - degree 10, connects to 3 communities
+- [[dot-Chosen()]] - degree 8, connects to 2 communities
+- [[Way]] - degree 7, connects to 2 communities

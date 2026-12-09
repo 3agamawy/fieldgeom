@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 6
 ---
 
 # Community 261
 
-**Members:** 11 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_12]] - code
-- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
-- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
-- [[child_5]] - code - include/fieldgeom/api/scene.h
-- [[node_10]] - code - include/fieldgeom/api/scene.h
-- [[node_11]] - code - include/fieldgeom/api/scene.h
-- [[parent_1]] - code - include/fieldgeom/api/scene.h
-- [[part_12]] - code - include/fieldgeom/api/scene.h
-- [[set_3]] - code - include/fieldgeom/api/scene.h
-- [[solid_7]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_52]] - code
+- [[EngineEngine()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
+- [[gpu_1]] - code - include/fieldgeom/api/engine.h
+- [[gpu_memory]] - code - include/fieldgeom/api/engine.h
+- [[threads_6]] - code - include/fieldgeom/api/engine.h
+- [[uint64_t_21]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,13 +29,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 290]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[SceneSolid]] - degree 10, connects to 4 communities
-- [[SceneOccurrence]] - degree 7, connects to 3 communities
-- [[uint32_t_52]] - degree 3, connects to 1 community
+- [[EngineConfig]] - degree 8, connects to 3 communities
+- [[EngineEngine()]] - degree 2, connects to 1 community
+- [[uint64_t_21]] - degree 2, connects to 1 community

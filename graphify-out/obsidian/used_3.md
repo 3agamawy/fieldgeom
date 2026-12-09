@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 62"
-location: "L110"
+community: "Community 25"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_25
 ---
 
 # used
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:110](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:110)
+in [[formula.cpp]] · [src/compile/formula.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:79)
 
 ```cpp
-  std::uint64_t used = 0;
+  bool used = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Accounting]] - `defines` [EXTRACTED]
+- [[Group_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_25

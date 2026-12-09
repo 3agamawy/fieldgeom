@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 20"
 location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_20
 ---
 
 # value()
@@ -53,7 +53,7 @@ double value(const Carrier& c, const Vec3& p) {
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
 - [[settle()_2]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_20

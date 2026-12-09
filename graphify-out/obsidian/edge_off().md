@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 159"
+community: "Community 147"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_147
 ---
 
 # edge_off()
@@ -26,10 +26,10 @@ FG_HOT float edge_off(const Edge& e, V d) {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [INFERRED]
 - [[close_look()]] - `calls` [INFERRED]
 - [[formula_edges.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_147

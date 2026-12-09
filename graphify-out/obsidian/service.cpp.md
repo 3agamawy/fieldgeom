@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_310
 ---
 
 # service.cpp
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 726 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 727 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (726 lines)
+> [!abstract]- Full source (727 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -168,6 +169,7 @@ Recent commits:
 >   w.key("why").text(use.why);
 >   w.key("points").count(use.points);
 >   w.key("left").count(use.left);
+>   w.key("groups").count(use.groups);
 >   w.end_object();
 > }
 >
@@ -770,8 +772,8 @@ Recent commits:
 - [[cookie()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
+- [[fingerprint_7]] - `imports` [EXTRACTED]
 - [[gpu_json()]] - `contains` [EXTRACTED]
-- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[http.h]] - `imports` [EXTRACTED]
 - [[id_json()]] - `contains` [EXTRACTED]
 - [[impl_]] - `contains` [EXTRACTED]
@@ -779,13 +781,13 @@ Recent commits:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[map_pack()]] - `contains` [EXTRACTED]
-- [[mutex_15]] - `imports` [EXTRACTED]
+- [[mutex_16]] - `imports` [EXTRACTED]
 - [[new_key()]] - `contains` [EXTRACTED]
 - [[number()_1]] - `contains` [EXTRACTED]
 - [[optional_2]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
-- [[put()]] - `contains` [EXTRACTED]
+- [[put()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
@@ -793,15 +795,15 @@ Recent commits:
 - [[service.h]] - `imports` [EXTRACTED]
 - [[singles()]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface_pack()]] - `contains` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec()]] - `contains` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_310

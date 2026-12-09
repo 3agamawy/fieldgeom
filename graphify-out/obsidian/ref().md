@@ -29,7 +29,7 @@ std::string ref(const SourceRef& s) {
 - [[check()]] - `calls` [EXTRACTED]
 - [[check_shell()]] - `calls` [EXTRACTED]
 - [[join_vertices()]] - `calls` [EXTRACTED]
-- [[string_2]] - `references` [EXTRACTED]
+- [[string_6]] - `references` [EXTRACTED]
 - [[turn_loops()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

@@ -31,7 +31,7 @@ struct Benchmark {
 - [[function_5]] - `references` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `references` [EXTRACTED]
-- [[name_23]] - `defines` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[name_24]] - `defines` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_270

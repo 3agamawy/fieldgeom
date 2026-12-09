@@ -29,7 +29,7 @@ struct Part {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[everything()]] - `references` [EXTRACTED]
 - [[graph_2]] - `defines` [EXTRACTED]
-- [[part_of()]] - `references` [EXTRACTED]
+- [[part_of()_1]] - `references` [EXTRACTED]
 - [[parts()]] - `references` [EXTRACTED]
 - [[root_3]] - `defines` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]

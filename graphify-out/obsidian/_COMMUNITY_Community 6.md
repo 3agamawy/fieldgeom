@@ -1,11 +1,11 @@
 ---
 type: community
-members: 62
+members: 60
 ---
 
 # Community 6
 
-**Members:** 62 nodes
+**Members:** 60 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,13 +22,12 @@ Where its members come from:
 - [[dot-operator()()_5]] - code - src/brep/bezier.cpp
 - [[dot-undo()]] - code - include/fieldgeom/graph/history.h
 - [[Crossing_4]] - code
-- [[E2 a hyperbola is one rational piece of degree 2 in s = tanh(u  2), a parabola one polynomial piece of degree 2; only add, subtract, multiply, divide and square root]] - rationale - docs/DECISIONS.md
-- [[Edge_19]] - code
+- [[Edge_16]] - code
 - [[Isolator]] - code - src/brep/bezier.cpp
-- [[Model_26]] - code
-- [[Nearest_6]] - code
+- [[Model_28]] - code
+- [[Nearest_5]] - code
 - [[Pascal]] - code - src/brep/bezier.cpp
-- [[Piece_10]] - code
+- [[Piece_9]] - code
 - [[PieceCurve]] - code - include/fieldgeom/brep/bezier.h
 - [[Undo]] - code - src/brep/bezier.cpp
 - [[Zero]] - code - src/brep/bezier.cpp
@@ -40,10 +39,9 @@ Where its members come from:
 - [[add_spline()]] - code - src/brep/bezier.cpp
 - [[append()]] - code - src/brep/bezier.cpp
 - [[bezier.cpp]] - code - src/brep/bezier.cpp
-- [[bound_3]] - code - src/brep/bezier.cpp
+- [[bound_4]] - code - src/brep/bezier.cpp
 - [[box_17]] - code - include/fieldgeom/brep/bezier.h
 - [[box_18]] - code - src/brep/bezier.cpp
-- [[box_lower()]] - code - src/brep/bezier.cpp
 - [[budget__3]] - code - src/brep/bezier.cpp
 - [[c_9]] - code - src/brep/bezier.cpp
 - [[crossings()_1]] - code - src/brep/bezier.cpp
@@ -56,11 +54,11 @@ Where its members come from:
 - [[lo_22]] - code - src/brep/bezier.cpp
 - [[multiply()]] - code - src/brep/bezier.cpp
 - [[nearest_on()_1]] - code - src/brep/bezier.cpp
-- [[pieces_6]] - code - include/fieldgeom/brep/bezier.h
-- [[pieces_7]] - code - src/brep/bezier.cpp
+- [[pieces_5]] - code - include/fieldgeom/brep/bezier.h
+- [[pieces_6]] - code - src/brep/bezier.cpp
 - [[pieces_of()]] - code - src/brep/bezier.cpp
 - [[point_at()_4]] - code - src/brep/bezier.cpp
-- [[points_17]] - code - src/brep/bezier.cpp
+- [[points_18]] - code - src/brep/bezier.cpp
 - [[refuse()]] - code - src/brep/bezier.cpp
 - [[restricted()]] - code - src/brep/bezier.cpp
 - [[short_arc()]] - code - src/brep/bezier.cpp
@@ -71,8 +69,8 @@ Where its members come from:
 - [[stationary()]] - code - src/brep/bezier.cpp
 - [[travel_at()]] - code - src/brep/bezier.cpp
 - [[uint32_t_69]] - code
+- [[vector_102]] - code
 - [[vector_103]] - code
-- [[vector_104]] - code
 - [[w_3]] - code - include/fieldgeom/brep/bezier.h
 - [[way_at()]] - code - src/brep/bezier.cpp
 - [[xyz]] - code - include/fieldgeom/brep/bezier.h
@@ -85,29 +83,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 322]]
-- 12 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 207]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 151]]
+- 25 edges to [[_COMMUNITY_Community 12]]
+- 13 edges to [[_COMMUNITY_Community 322]]
+- 7 edges to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 141]]
 - 4 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 207]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 151]]
 - 3 edges to [[_COMMUNITY_Community 284]]
 - 3 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 320]]
 - 3 edges to [[_COMMUNITY_Community 189]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 283]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 316]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
 - [[PieceCurve]] - degree 31, connects to 8 communities
-- [[bezier.cpp]] - degree 38, connects to 4 communities
+- [[bezier.cpp]] - degree 38, connects to 6 communities
+- [[short_arc()]] - degree 14, connects to 5 communities
+- [[add_ellipse()]] - degree 10, connects to 5 communities
 - [[nearest_on()_1]] - degree 18, connects to 4 communities
-- [[short_arc()]] - degree 14, connects to 4 communities
-- [[add_ellipse()]] - degree 10, connects to 4 communities

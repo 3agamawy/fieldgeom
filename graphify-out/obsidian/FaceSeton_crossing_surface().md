@@ -77,7 +77,7 @@ void FaceSet::on_crossing_surface(const Vec3& p, double off, const FaceSetQuery&
 - [[FaceSetQuery]] - `references` [EXTRACTED]
 - [[FaceSetSample]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[beside()_1]] - `calls` [EXTRACTED]
+- [[beside()]] - `calls` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[follow_ray()]] - `calls` [EXTRACTED]
 - [[scratch_for()]] - `calls` [EXTRACTED]

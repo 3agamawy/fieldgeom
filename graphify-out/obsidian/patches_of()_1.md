@@ -31,7 +31,7 @@ brick::Patches patches_of(const brick::Tables& t) {
 ## Connections
 - [[Bricksview()]] - `calls` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
-- [[Tables_4]] - `references` [EXTRACTED]
+- [[Tables_5]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [EXTRACTED]
 

@@ -104,7 +104,7 @@ bool cross_edge(const FaceSet::Data& d, const PEdge& e, const Path& path, int& c
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Data_1]] - `references` [EXTRACTED]
+- [[Data_2]] - `references` [EXTRACTED]
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Path]] - `references` [EXTRACTED]
 - [[clamp()]] - `calls` [INFERRED]

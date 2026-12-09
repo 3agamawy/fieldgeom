@@ -25,11 +25,10 @@ IVec3 end_of(const Stretch& st) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-end_point()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[apex_side()]] - `calls` [INFERRED]
-- [[box_of()]] - `calls` [EXTRACTED]
+- [[box_of()_1]] - `calls` [EXTRACTED]
 - [[cross_edge()]] - `calls` [INFERRED]
 - [[ends_of()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]

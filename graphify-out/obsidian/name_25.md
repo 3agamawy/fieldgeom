@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 32"
-location: "L105"
+community: "Community 290"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_290
 ---
 
 # name
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:105)
+in [[scene.h]] · [include/fieldgeom/api/scene.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:131)
 
 ```cpp
   std::string name;
@@ -22,6 +22,6 @@ in [[service.cpp]] · [apps/service/service.cpp:105](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[Model_2]] - `defines` [EXTRACTED]
+- [[NewSize]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_290

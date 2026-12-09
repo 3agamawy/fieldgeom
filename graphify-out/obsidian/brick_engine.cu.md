@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 924 lines
+File [src/gpu/brick_engine.cu](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu) · 987 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -37,7 +38,7 @@ Opening comment:
 // answer is in brick_kernel.h, brick_parts.h and brick_tree.h.
 ```
 
-> [!abstract]- Full source (924 lines)
+> [!abstract]- Full source (987 lines)
 > ```text
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -197,7 +198,8 @@ Opening comment:
 >   }
 >
 >   // Taking memory from the card is slow, so small pieces are kept for the next one who asks.
->   // `bytes`: what is wanted, and then what was given. `least`: what will do.
+>   // `bytes`: what is wanted, and then what was given. `least`: what will do. Never more in all than
+>   // the limit: the pieces that are kept count too.
 >   void* take(std::size_t& bytes, std::size_t least) {
 >     if (!ok()) {
 >       return nullptr;
@@ -210,13 +212,22 @@ Opening comment:
 >       return p;
 >     }
 >     void* p = nullptr;
->     if (cudaMalloc(&p, bytes) == cudaSuccess) {
+>     if (bytes <= room() && cudaMalloc(&p, bytes) == cudaSuccess) {
+>       live_ += bytes;
 >       return p;
 >     }
 >     empty();
 >     bytes = rounded(least);
+>     if (bytes > room()) {
+>       fail(kUsedUp);
+>       return nullptr;
+>     }
 >     check(cudaMalloc(&p, bytes));
->     return ok() ? p : nullptr;
+>     if (!ok()) {
+>       return nullptr;
+>     }
+>     live_ += bytes;
+>     return p;
 >   }
 >   void give_back(void* p, std::size_t bytes) {
 >     if (p == nullptr) {
@@ -226,14 +237,24 @@ Opening comment:
 >       kept_.emplace(rounded(bytes), p);
 >     } else {
 >       cudaFree(p);
+>       live_ -= rounded(bytes);
 >     }
 >   }
 >   void empty() {
 >     for (const auto& [bytes, p] : kept_) {
 >       cudaFree(p);
+>       live_ -= bytes;
 >     }
 >     kept_.clear();
 >   }
+>
+>   // What may be taken in all, what is taken now, and what is left of the limit.
+>   void limit(std::size_t bytes) { limit_ = bytes; }
+>   std::size_t limit() const { return limit_; }
+>   std::size_t live() const { return live_; }
+>   std::size_t room() const { return live_ < limit_ ? limit_ - live_ : 0; }
+>
+>   static constexpr const char* kUsedUp = "the bytes allowed on the graphics card are used up";
 >
 >  private:
 >   static constexpr std::size_t kKept = std::size_t{1} << 28;
@@ -249,6 +270,8 @@ Opening comment:
 >   }
 >   std::multimap<std::size_t, void*> kept_;
 >   std::string why_;
+>   std::size_t limit_ = kNoLimit;
+>   std::size_t live_ = 0;
 > };
 >
 > // The solids of a kernel, and the designs or null. One that is where it was read comes with the call, which is quicker
@@ -448,7 +471,7 @@ Opening comment:
 >
 > class Engine final : public BrickEngine {
 >  public:
->   explicit Engine(int device)
+>   explicit Engine(int device, std::size_t limit = kNoLimit)
 >       : device_(device),
 >         tree_(run_),
 >         faces_(run_),
@@ -479,6 +502,7 @@ Opening comment:
 >         map_(run_),
 >         designs_(run_),
 >         said_design_(run_) {
+>     run_.limit(limit);
 >     use();
 >   }
 >   ~Engine() override { use(); }
@@ -621,6 +645,25 @@ Opening comment:
 >
 >   std::string device() const override { return name_; }
 >   const std::string& why() const { return run_.why(); }
+>   std::size_t bytes() const override { return run_.live(); }
+>
+>   bool swap(const brep::Bricks& part, std::string& why) override {
+>     use();
+>     if (!alone_ || places_ != 1 || !solids_.empty()) {
+>       why = "only the bricks of one solid where it was read can be swapped";
+>       return false;
+>     }
+>     view_.grid_level = part.shape.grid_level;
+>     view_.grid = run_.put(tree_.grid, part.grid);
+>     view_.nodes = run_.put(tree_.nodes, part.nodes);
+>     view_.cells = run_.put(tree_.cells, part.cells);
+>     view_.words = run_.put(tree_.words, part.words);
+>     tree_.blocks = static_cast<unsigned>(part.nodes.size() / 8);
+>     tree_.cell_count = static_cast<unsigned>(part.cells.size());
+>     tree_.word_count = static_cast<unsigned>(part.words.size());
+>     why = run_.why();
+>     return run_.ok();
+>   }
 >
 >   bool copy(brep::Bricks& out, std::string& why) override {
 >     use();
@@ -641,7 +684,15 @@ Opening comment:
 >     const Clock::time_point start = Clock::now();
 >     times = {};
 >     const std::size_t n = std::min(points.size(), out.size());
->     const std::size_t most = kBatch / (1 + places_ / 4);
+>     std::size_t most = kBatch / (1 + places_ / 4);
+>     if (run_.limit() != kNoLimit) {
+>       // The points, their answers and the list of those asked again must fit in what is left,
+>       // twice over for the rounding up of every piece of memory.
+>       constexpr std::size_t kEach = 2 * (sizeof(Vec3) + sizeof(Answer) + sizeof(unsigned));
+>       const std::size_t held = points_.room() * sizeof(Vec3) + answers_.room() * sizeof(Answer) +
+>                                again_.room() * sizeof(unsigned);
+>       most = std::clamp<std::size_t>((run_.room() + held) / kEach, 4096, most);
+>     }
 >     points_.resize(std::min(most, n));
 >     answers_.resize(std::min(most, n));
 >     for (std::size_t at = 0, count = 0; at < n && run_.ok(); at += count) {
@@ -912,23 +963,36 @@ Opening comment:
 >   return true;
 > }
 >
+> std::size_t free_memory(int device) {
+>   std::size_t free = 0;
+>   std::size_t total = 0;
+>   if (cudaSetDevice(device) != cudaSuccess || cudaMemGetInfo(&free, &total) != cudaSuccess) {
+>     return 0;
+>   }
+>   return free;
+> }
+>
+> bool short_of_memory(const std::string& why) {
+>   return why == OnCard::kUsedUp || why == cudaGetErrorString(cudaErrorMemoryAllocation);
+> }
+>
 > std::unique_ptr<BrickEngine> BrickEngine::create(const brep::Bricks& bricks, std::string& why,
->                                                  int device) {
+>                                                  int device, std::size_t limit) {
 >   if (!card_there(device, why)) {
 >     return nullptr;
 >   }
->   auto engine = std::make_unique<Engine>(device);
+>   auto engine = std::make_unique<Engine>(device, limit);
 >   const bool good = engine->load(bricks);
 >   why = engine->why();
 >   return good ? std::move(engine) : nullptr;
 > }
 >
 > std::unique_ptr<BrickEngine> BrickEngine::build(const brep::brick::Tables& tables, double& seconds,
->                                                 std::string& why, int device) {
+>                                                 std::string& why, int device, std::size_t limit) {
 >   if (!card_there(device, why)) {
 >     return nullptr;
 >   }
->   auto engine = std::make_unique<Engine>(device);
+>   auto engine = std::make_unique<Engine>(device, limit);
 >   const bool good = engine->make(tables, seconds);
 >   why = engine->why();
 >   return good ? std::move(engine) : nullptr;
@@ -976,7 +1040,7 @@ Opening comment:
 - [[Clock_9]] - `contains` [EXTRACTED]
 - [[Engine]] - `contains` [EXTRACTED]
 - [[Field_1]] - `contains` [EXTRACTED]
-- [[Formula_16]] - `contains` [EXTRACTED]
+- [[Formula_4]] - `contains` [EXTRACTED]
 - [[Looks]] - `contains` [EXTRACTED]
 - [[OnCard]] - `contains` [EXTRACTED]
 - [[Saved]] - `contains` [EXTRACTED]
@@ -990,8 +1054,9 @@ Opening comment:
 - [[card_there()]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cuda_runtime]] - `imports` [EXTRACTED]
-- [[devices()_1]] - `contains` [EXTRACTED]
+- [[devices()]] - `contains` [EXTRACTED]
 - [[follow()]] - `contains` [EXTRACTED]
+- [[free_memory()_1]] - `contains` [EXTRACTED]
 - [[keep_nearest()]] - `contains` [EXTRACTED]
 - [[key()]] - `contains` [EXTRACTED]
 - [[look_at_designs()]] - `contains` [EXTRACTED]
@@ -1002,6 +1067,7 @@ Opening comment:
 - [[pinned()_1]] - `contains` [EXTRACTED]
 - [[post()_2]] - `contains` [EXTRACTED]
 - [[score_poses()]] - `contains` [EXTRACTED]
+- [[short_of_memory()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
 - [[step()_1]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]

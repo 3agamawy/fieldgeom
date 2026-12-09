@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_topology.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 7"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_7
 ---
 
 # Reader::bound()
@@ -114,10 +114,10 @@ bool Reader::bound(Inst b, Inst face_inst, bool flip, brep::Face& face, std::uin
 - [[dot-stopped()]] - `calls` [EXTRACTED]
 - [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[dot-vertex()]] - `calls` [EXTRACTED]
-- [[Face_3]] - `references` [EXTRACTED]
+- [[Face_31]] - `references` [EXTRACTED]
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_topology.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_72]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_7

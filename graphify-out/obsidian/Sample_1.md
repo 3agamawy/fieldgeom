@@ -37,7 +37,7 @@ struct Sample {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[gradient]] - `defines` [EXTRACTED]
 - [[patch_2]] - `defines` [EXTRACTED]
-- [[status_3]] - `defines` [EXTRACTED]
+- [[status_2]] - `defines` [EXTRACTED]
 - [[value_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 240"
+community: "Community 175"
 location: "L29"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_240
+  - community/Community_175
 ---
 
 # full_tier()
@@ -34,18 +34,18 @@ inline bool full_tier() {
 <!-- context:end -->
 
 ## Connections
+- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
+- [[TEST()_24]] - `calls` [INFERRED]
+- [[TEST()_20]] - `calls` [INFERRED]
 - [[TEST()_31]] - `calls` [INFERRED]
 - [[TEST()_8]] - `calls` [INFERRED]
-- [[TEST()_23]] - `calls` [INFERRED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_30]] - `calls` [INFERRED]
-- [[TEST()_11]] - `calls` [INFERRED]
-- [[TEST()_5]] - `calls` [INFERRED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
+- [[TEST()_22]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[expect_body()]] - `calls` [INFERRED]
 - [[expect_distance()]] - `calls` [INFERRED]
 - [[expect_honest()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_240
+#graphify/code #graphify/INFERRED #community/Community_175

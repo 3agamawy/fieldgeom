@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.h]] · [src/api/simulator.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:40)
+[src/api/simulator.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:40)
 
 ```cpp
     std::uint32_t leaf = 0;

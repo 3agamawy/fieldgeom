@@ -40,8 +40,8 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 
 ## Connections
 - [[dot-freeform()_1]] - `calls` [INFERRED]
-- [[Edge_9]] - `references` [EXTRACTED]
-- [[Model_25]] - `references` [EXTRACTED]
+- [[Edge_6]] - `references` [EXTRACTED]
+- [[Model_27]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [INFERRED]
 - [[check()]] - `calls` [INFERRED]

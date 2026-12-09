@@ -38,14 +38,14 @@ Where its members come from:
 - [[i_]] - code - tests/shape_fingerprint_test.cpp
 - [[p__3]] - code - tests/shape_fingerprint_test.cpp
 - [[pair_5]] - code
-- [[part_of()]] - code - tests/shape_fingerprint_test.cpp
+- [[part_of()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[parts()]] - code - tests/shape_fingerprint_test.cpp
 - [[placed()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[root_3]] - code - tests/shape_fingerprint_test.cpp
-- [[size_t_27]] - code
-- [[string_49]] - code
+- [[size_t_31]] - code
+- [[string_57]] - code
 - [[text__1]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_57]] - code
+- [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,15 +55,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 187]]
-- 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[placed()_1]] - degree 5, connects to 4 communities
 - [[TEST()_13]] - degree 14, connects to 3 communities
-- [[Part_4]] - degree 8, connects to 3 communities
+- [[placed()_1]] - degree 5, connects to 3 communities
 - [[Formula_1]] - degree 16, connects to 2 communities
+- [[Part_4]] - degree 8, connects to 2 communities
 - [[parts()]] - degree 8, connects to 1 community

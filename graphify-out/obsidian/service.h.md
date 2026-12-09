@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 40"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_310
 ---
 
 # service.h
@@ -119,10 +119,10 @@ Opening comment:
 - [[Config]] - `contains` [EXTRACTED]
 - [[Service]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
-- [[memory_6]] - `imports` [EXTRACTED]
+- [[memory_7]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[servicemain.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_310

@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 222"
+community: "Community 17"
 location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_17
 ---
 
 # run()
@@ -91,7 +91,7 @@ bool run(const std::string& file, const Settings& settings) {
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[main()_1]] - `calls` [EXTRACTED]
 - [[measure()]] - `calls` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 - [[timed()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_17

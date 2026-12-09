@@ -1,12 +1,12 @@
 ---
-source_file: "docs/specs/STEP4.md"
+source_file: "docs/reports/STEP4.md"
 type: "document"
-community: "Community 220"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_220
+  - community/Community_47
 ---
 
 # Step 4: the GPU speed check
@@ -14,55 +14,75 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[specsSTEP4|docs/specs/STEP4.md]]
+> [!quote] [[reportsSTEP4|docs/reports/STEP4.md]]
 > **Step 4: the GPU speed check**
 >
-> Started 2026-12-06 (`DECISIONS.md`, U24). Scope: `COST_PLAN.md`, step 4. Results:
-> `reports/STEP4.md`.
+> 2026-12-07. Pass marks: `specs/STEP4.md`. Both compilers pass 378 of 378 tests.
 >
-> **Question.** At the same error bound, how much faster does the graphics card answer "how far is
-> this point from the part, and is it inside" than all cores of the processor?
->
-> **Pass marks**
->
-> | # | Mark | Pass |
+> | # | Mark | Result |
 > |---|---|---|
-> | 40 | Correct | At every test point the card and the CPU reference agree within the error the card states. One miss fails the step |
-> | 41 | Precise | That error is at most 0.001 mm, on top of any gaps in the file itself. Points the card cannot promise go back to the CPU reference, and that time counts against the card |
-> | 42 | Speed | Measured, no pass or fail. The brief asks for about 10x later, at gate G1. Below about 3x the plan is rethought before the web viewer is built |
+> | 40 | Correct | pass: 0 wrong in 2,000,000 checked points of five large public parts. The card and the processor gave the same bits at all 160 million points |
+> | 41 | Precise | pass: the largest stated error is 0.00065 mm. The largest difference from the reference was 0.00005 mm |
+> | 42 | Speed, everything counted | scattered points 1.9x to 3.6x, slices 1.7x to 27.8x, against all 12 threads |
 >
-> **What is compared**
+> On scattered points four of the five parts are below the 3x line of mark 42.
 >
-> - **The reference:** the float64 interval evaluator (`brep::FaceSet`). It is the truth, not the
->   rival: its bounds are much tighter, so its speed is not a comparison at equal error.
-> - **The rival:** the same bricks and the same kernel (`brep/brick_kernel.h`) on all 12 threads of
->   the i7-8700K. The same arithmetic gives the same bits, so the error bound is equal by
->   construction.
-> - **The card:** GeForce GTX 1080. Its time is given three ways: the card only, with both
->   transfers, and with the points that go back to the reference.
+> **The numbers**
 >
-> **Points and parts**
+> Million points a second, GTX 1080 against i7-8700K (12 threads), 16 million points a run. Each
+> cell: scattered / slices.
 >
-> - 16 million points for each run, in two patterns: scattered at random in the part's box and a
->   fifth of its size around it, and slices of 1024 x 1024 through the same space.
-> - 200,000 points of each run are checked against the reference.
-> - Five large public parts. Your own files are not used.
-> - A test holds the bricks to their bound on 19 of our own small parts, and another holds the card
->   to the processor's bits (`tests/bricks_test.cpp`).
+> | Part (faces) | Reference | Bricks on the CPU | Card only | With transfers | With everything | Card against CPU, everything counted |
+> |---|---|---|---|---|---|---|
+> | `nist_ctc_04_asme1_rd` (517) | 0.165 / 0.175 | 27.3 / 40.8 | 97.8 / 577.8 | 69.9 / 171.6 | 61.6 / 129.4 | 2.4x / 3.4x |
+> | `nist_ctc_02_asme1_rc` (663) | 0.098 / 0.100 | 14.9 / 25.7 | 59.6 / 479.0 | 48.0 / 162.0 | 18.9 / 22.0 | 1.9x / 1.7x |
+> | `t5hard_sprocket_U_a_orig` (2,924) | 0.198 / 0.201 | 25.1 / 38.7 | 91.8 / 567.8 | 66.8 / 170.0 | 66.4 / 167.2 | 2.7x / 4.3x |
+> | `t3med_double_simplex_sprocket_gt` (1,626) | 0.105 / 0.106 | 30.6 / 49.8 | 114.7 / 832.7 | 78.1 / 188.4 | 77.5 / 185.0 | 2.5x / 3.7x |
+> | `grooved_shaft` (753) | 0.051 / 0.050 | 4.46 / 5.02 | 17.3 / 330.4 | 16.2 / 141.0 | 16.2 / 139.4 | 3.6x / 27.8x |
 >
-> **Not in this step**
+> "Bricks on the CPU" is without the points that go back. The last column counts them on both sides.
 >
-> The card is not yet used by `fg view`, `fg probe` or the engine API. Only the first solid of a
-> file is covered. The bricks are built on the processor.
+> The build times below are those of step 4. Step 5 replaced the builder (`STEP5.md`).
+>
+> | Part | Build | Memory | Back to the reference | Largest stated error | Gaps in the file |
+> |---|---|---|---|---|---|
+> | `nist_ctc_04_asme1_rd` | 9.9 s | 334 MB | 0.009% / 0.012% | 6.5e-4 mm | 2.9e-4 mm |
+> | `nist_ctc_02_asme1_rc` | 20.5 s | 1,254 MB | 0.30% / 0.38% | 5.3e-4 mm | 7.7e-2 mm |
+> | `t5hard_sprocket_U_a_orig` | 8.2 s | 232 MB | 0 / 0 | 2.0e-4 mm | 6.1e-5 mm |
+> | `t3med_double_simplex_sprocket_gt` | 7.0 s | 216 MB | 0 / 0 | 2.3e-4 mm | 2.6e-3 mm |
+> | `grooved_shaft` | 63.0 s | 2,582 MB | 0 / 0 | 2.5e-4 mm | 7.4e-12 mm |
+>
+> **What it tells us**
+>
+> - **Most of the gain is the bricks, not the card.** On the same processor they answer 87 to 470
+>   times as many points a second as the reference, at a wider but stated error.
+> - **The card itself is fast, and moving the data is not.** Alone it is 3.6x to 4.0x the processor
+>   on scattered points and 14x to 66x on slices. On slices the transfers take most of the time:
+>   24 bytes go up for each point and 28 come back.
+> - **A few hard points cost a lot.** On `nist_ctc_02_asme1_rc` 0.3% of the points go back, and they
+>   take more than half of the time. Nearly all of them lie beside spline and ellipse edges, which
+>   give a distance in the bricks but do not tell the side.
+>
+> **Limits**
+>
+> - 34 faces of `nist_ctc_02_asme1_rc` are not evaluated yet (P5), and 9% of its points are unknown.
+> - Memory and build time are high on two parts, and the bricks are built on the processor.
+> - The processor code is not hand-vectorised. If it were, the card's lead would shrink.
+> - The constants of the error bound were derived by hand and are checked by tests, not proven by a
+>   tool.
+> - Near the axis of a cylinder, cone or torus points still go back. On small parts that share can
+>   be large: 24.5% on the fixture `wedge`.
+> - One card, of 2016. Nothing here says what a newer one does.
+>
+> How it is built: `DECISIONS.md`, G1 to G9.
 
-Open in VS Code: [docs/specs/STEP4.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEP4.md:1)
+Open in VS Code: [docs/reports/STEP4.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEP4.md:1)
 <!-- context:end -->
 
 ## Connections
-- [[Not in this step]] - `contains` [EXTRACTED]
-- [[Pass marks]] - `contains` [EXTRACTED]
-- [[Points and parts]] - `contains` [EXTRACTED]
-- [[What is compared]] - `contains` [EXTRACTED]
-- [[specsSTEP4]] - `contains` [EXTRACTED]
+- [[Limits]] - `contains` [EXTRACTED]
+- [[The numbers]] - `contains` [EXTRACTED]
+- [[What it tells us]] - `contains` [EXTRACTED]
+- [[reportsSTEP4]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_220
+#graphify/document #graphify/EXTRACTED #community/Community_47

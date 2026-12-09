@@ -134,7 +134,6 @@ Opening comment:
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
-- [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]

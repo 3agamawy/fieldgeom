@@ -28,9 +28,9 @@ inline LoopPoints face_loops(const brep::Model& m, const brep::Face& face, int p
 <!-- context:end -->
 
 ## Connections
-- [[Face_32]] - `references` [EXTRACTED]
+- [[Face_33]] - `references` [EXTRACTED]
 - [[LoopPoints]] - `references` [EXTRACTED]
-- [[Model_27]] - `references` [EXTRACTED]
+- [[Model_29]] - `references` [EXTRACTED]
 - [[TEST()_20]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[loop_points()]] - `calls` [EXTRACTED]

@@ -22,7 +22,7 @@ Where its members come from:
 - [[Reader_2]] - code
 - [[Surface_6]] - code
 - [[SweptSurfacesAreReadWithTheirCurveAndWay]] - code
-- [[TEST()]] - code - tests/reader_test.cpp
+- [[TEST()_1]] - code - tests/reader_test.cpp
 - [[TestParamInfo]] - code
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
@@ -31,7 +31,7 @@ Where its members come from:
 - [[read_file()]] - code - tests/reader_test.cpp
 - [[size_t_6]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_5]] - code
+- [[string_9]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -49,8 +49,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[TEST()]] - degree 16, connects to 3 communities
+- [[TEST()_1]] - degree 16, connects to 3 communities
 - [[import()]] - degree 6, connects to 3 communities
 - [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[string_5]] - degree 6, connects to 1 community
+- [[string_9]] - degree 6, connects to 1 community

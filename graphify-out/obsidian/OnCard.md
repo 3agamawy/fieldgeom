@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
+community: "Community 136"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_136
 ---
 
 # OnCard
@@ -98,7 +98,7 @@ class OnCard {
   T read(const T* at) {
     return copy(at, 1)[0];
 ```
-*… 77 more lines: [src/gpu/brick_engine.cu:55-211](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:55)*
+*… 99 more lines: [src/gpu/brick_engine.cu:55-233](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:55)*
 <!-- context:end -->
 
 ## Connections
@@ -109,10 +109,13 @@ class OnCard {
 - [[dot-empty()_1]] - `method` [EXTRACTED]
 - [[dot-fail()_6]] - `method` [EXTRACTED]
 - [[dot-give_back()]] - `method` [EXTRACTED]
+- [[dot-limit()]] - `method` [EXTRACTED]
+- [[dot-live()]] - `method` [EXTRACTED]
 - [[dot-ok()_1]] - `method` [EXTRACTED]
 - [[dot-operator=()_4]] - `method` [EXTRACTED]
 - [[dot-put()_4]] - `method` [EXTRACTED]
 - [[dot-read()_4]] - `method` [EXTRACTED]
+- [[dot-room()_4]] - `method` [EXTRACTED]
 - [[dot-rounded()_1]] - `method` [EXTRACTED]
 - [[dot-take()_4]] - `method` [EXTRACTED]
 - [[dot-why()_1]] - `method` [EXTRACTED]
@@ -122,9 +125,10 @@ class OnCard {
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[in_portions]] - `defines` [EXTRACTED]
 - [[kKept]] - `defines` [EXTRACTED]
-- [[kept_]] - `defines` [EXTRACTED]
+- [[kUsedUp]] - `defines` [EXTRACTED]
+- [[kept__1]] - `defines` [EXTRACTED]
 - [[multimap]] - `references` [EXTRACTED]
 - [[size_t_7]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_136

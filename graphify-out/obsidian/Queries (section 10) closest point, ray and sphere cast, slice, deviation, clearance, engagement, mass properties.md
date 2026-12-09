@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 136"
+community: "Community 3"
 location: "L921"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_3
 ---
 
 # Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:95](vscode://file/C:/Users/3agamawy/field
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_136
+#graphify/concept #graphify/EXTRACTED #community/Community_3

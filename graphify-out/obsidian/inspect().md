@@ -60,7 +60,7 @@ int inspect(const std::vector<std::string>& args, std::string& out, std::string&
 - [[What exists after P1 the reader, fg inspect, fg view, the engine facade]] - `references` [INFERRED]
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[run()_1]] - `calls` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
-- [[vector_18]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
+- [[vector_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_133

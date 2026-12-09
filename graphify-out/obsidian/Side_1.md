@@ -35,6 +35,6 @@ tags:
 - [[b_1]] - `defines` [EXTRACTED]
 - [[band_1]] - `defines` [EXTRACTED]
 - [[before_1]] - `defines` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

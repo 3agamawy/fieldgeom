@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 868 lines
+File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 1,019 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
@@ -61,7 +62,7 @@ Opening comment:
 // line for D. tests/bricks_test.cpp measures how much of that is used.
 ```
 
-> [!abstract]- Full source (868 lines)
+> [!abstract]- Full source (1,019 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -888,6 +889,157 @@ Opening comment:
 >   return out;
 > }
 >
+> namespace {
+>
+> // Where the words of each brick end. They are laid out in the order of the bricks, which
+> // build_tree() keeps. Empty when they are not.
+> std::vector<std::uint32_t> word_ends(const Bricks& whole) {
+>   std::vector<std::uint32_t> end(whole.cells.size(), 0);
+>   auto next = static_cast<std::uint32_t>(whole.words.size());
+>   for (std::size_t c = whole.cells.size(); c-- > 0;) {
+>     const brick::Cell& cell = whole.cells[c];
+>     if (cell.side == brick::kAllRedo) {
+>       continue;  // it has none: `first` is a reason
+>     }
+>     if (cell.first > next) {
+>       return {};
+>     }
+>     end[c] = next;
+>     next = cell.first;
+>   }
+>   return end;
+> }
+>
+> bool can_split(const Bricks& whole, int level) {
+>   const int grid = whole.shape.grid_level;
+>   return level >= 1 && level <= grid && whole.nodes.size() >= 8 &&
+>          whole.grid.size() == (std::size_t{1} << (3 * grid));
+> }
+>
+> // The entry of the octree for a part: the eight of the whole cube are the first of the nodes.
+> std::uint32_t entry_of(const Bricks& whole, int level, std::size_t part) {
+>   const auto mask = static_cast<std::uint32_t>((1U << level) - 1U);
+>   const auto px = static_cast<std::uint32_t>(part) & mask;
+>   const auto py = static_cast<std::uint32_t>(part >> level) & mask;
+>   const auto pz = static_cast<std::uint32_t>(part >> (2 * level)) & mask;
+>   std::uint32_t at = 0;
+>   for (int shift = level - 1; shift >= 0; --shift) {
+>     at = whole.nodes[at + (((pz >> shift) & 1U) << 2 | ((py >> shift) & 1U) << 1 |
+>                            ((px >> shift) & 1U))];
+>     if ((at & brick::kLeafBit) != 0U) {
+>       break;  // a brick larger than the part
+>     }
+>   }
+>   return at;
+> }
+>
+> }  // namespace
+>
+> std::int64_t part_of(const Bricks& whole, int level, const Vec3& p) {
+>   const brick::View& v = whole.shape;
+>   const double fx = (p.x - v.x) * v.scale;
+>   const double fy = (p.y - v.y) * v.scale;
+>   const double fz = (p.z - v.z) * v.scale;
+>   const double top = static_cast<double>(1U << brick::kLevels);
+>   if (!(fx >= 0.0 && fy >= 0.0 && fz >= 0.0 && fx < top && fy < top && fz < top)) {
+>     return -1;
+>   }
+>   const int shift = brick::kLevels - level;
+>   const auto x = static_cast<std::int64_t>(static_cast<std::uint32_t>(fx) >> shift);
+>   const auto y = static_cast<std::int64_t>(static_cast<std::uint32_t>(fy) >> shift);
+>   const auto z = static_cast<std::int64_t>(static_cast<std::uint32_t>(fz) >> shift);
+>   return (((z << level) | y) << level) | x;
+> }
+>
+> Bricks part_bricks(const Bricks& whole, int level, std::size_t part) {
+>   Bricks b;
+>   const std::vector<std::uint32_t> end = word_ends(whole);
+>   if (!can_split(whole, level) || part >= (std::size_t{1} << (3 * level)) ||
+>       (end.empty() && !whole.cells.empty())) {
+>     return b;
+>   }
+>   b.shape = whole.shape;
+>   b.shape.grid_level = level;  // the part's own entry, and the octree of the whole below it
+>   b.slack = whole.slack;
+>   b.set = whole.set;
+>   b.tables = whole.tables;
+>   b.fine = whole.fine;
+>   // Everywhere else a brick without a list: a point there is left to the whole.
+>   brick::Cell none{};
+>   none.first = brick::kTooLong;
+>   none.side = brick::kAllRedo;
+>   b.cells.push_back(none);
+>   b.grid.assign(std::size_t{1} << (3 * level), brick::kLeafBit);
+>   constexpr std::uint32_t kNotYet = 0xFFFFFFFFU;
+>   std::vector<std::uint32_t> moved(whole.cells.size(), kNotYet);
+>   const auto copy = [&](const auto& self, std::uint32_t entry) -> std::uint32_t {
+>     if ((entry & brick::kLeafBit) != 0U) {
+>       const std::uint32_t c = entry & ~brick::kLeafBit;
+>       if (moved[c] == kNotYet) {
+>         brick::Cell cell = whole.cells[c];
+>         if (cell.side != brick::kAllRedo) {
+>           const auto first = static_cast<std::uint32_t>(b.words.size());
+>           b.words.insert(b.words.end(), whole.words.begin() + cell.first,
+>                          whole.words.begin() + end[c]);
+>           cell.first = first;
+>         }
+>         moved[c] = static_cast<std::uint32_t>(b.cells.size());
+>         b.cells.push_back(cell);
+>       }
+>       return brick::kLeafBit | moved[c];
+>     }
+>     const auto at = static_cast<std::uint32_t>(b.nodes.size());
+>     b.nodes.resize(b.nodes.size() + 8);
+>     for (std::uint32_t i = 0; i < 8; ++i) {
+>       const std::uint32_t to = self(self, whole.nodes[entry + i]);
+>       b.nodes[at + i] = to;
+>     }
+>     return at;
+>   };
+>   // A part is numbered as the grid of its level is laid out.
+>   b.grid[part] = copy(copy, entry_of(whole, level, part));
+>   return b;
+> }
+>
+> std::vector<Bricks> split_bricks(const Bricks& whole, int level) {
+>   std::vector<Bricks> out;
+>   if (!can_split(whole, level) || (word_ends(whole).empty() && !whole.cells.empty())) {
+>     return out;
+>   }
+>   for (std::size_t k = 0; k < (std::size_t{1} << (3 * level)); ++k) {
+>     out.push_back(part_bricks(whole, level, k));
+>   }
+>   return out;
+> }
+>
+> std::vector<std::size_t> part_bytes(const Bricks& whole, int level) {
+>   std::vector<std::size_t> out;
+>   const std::vector<std::uint32_t> end = word_ends(whole);
+>   if (!can_split(whole, level) || (end.empty() && !whole.cells.empty())) {
+>     return out;
+>   }
+>   // A brick that more entries reach is counted for each: so this is at most.
+>   const auto bytes = [&](const auto& self, std::uint32_t entry) -> std::size_t {
+>     if ((entry & brick::kLeafBit) != 0U) {
+>       const brick::Cell& cell = whole.cells[entry & ~brick::kLeafBit];
+>       const std::size_t words =
+>           cell.side == brick::kAllRedo ? 0 : end[entry & ~brick::kLeafBit] - cell.first;
+>       return sizeof(brick::Cell) + 4 * words;
+>     }
+>     std::size_t sum = 4 * 8;
+>     for (std::uint32_t i = 0; i < 8; ++i) {
+>       sum += self(self, whole.nodes[entry + i]);
+>     }
+>     return sum;
+>   };
+>   out.assign(std::size_t{1} << (3 * level),
+>              4 * (std::size_t{1} << (3 * level)) + sizeof(brick::Cell));
+>   for (std::size_t k = 0; k < out.size(); ++k) {
+>     out[k] += bytes(bytes, entry_of(whole, level, k));
+>   }
+>   return out;
+> }
+>
 > brick::View Bricks::view() const {
 >   brick::View v = shape;
 >   v.grid = grid.data();
@@ -948,24 +1100,31 @@ Opening comment:
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[build_bricks()]] - `contains` [EXTRACTED]
+- [[can_split()]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[condition_variable_1]] - `imports` [EXTRACTED]
 - [[corners_of()]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `contains` [EXTRACTED]
-- [[evaluate()_3]] - `contains` [EXTRACTED]
+- [[entry_of()]] - `contains` [EXTRACTED]
+- [[evaluate()_2]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[flat()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[grows_at()]] - `contains` [EXTRACTED]
 - [[left_of()]] - `contains` [EXTRACTED]
-- [[mutex_15]] - `imports` [EXTRACTED]
+- [[mutex_16]] - `imports` [EXTRACTED]
+- [[part_bricks()]] - `contains` [EXTRACTED]
+- [[part_bytes()]] - `contains` [EXTRACTED]
+- [[part_of()]] - `contains` [EXTRACTED]
 - [[patch_pieces.h]] - `imports` [EXTRACTED]
 - [[patches_of()_1]] - `contains` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
+- [[split_bricks()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[unit()_1]] - `contains` [EXTRACTED]
 - [[unordered_map_6]] - `imports` [EXTRACTED]
+- [[word_ends()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_189

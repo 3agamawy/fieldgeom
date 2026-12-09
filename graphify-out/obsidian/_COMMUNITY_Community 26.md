@@ -39,7 +39,7 @@ Where its members come from:
 - [[at_v_]] - code - src/brep/patch_pieces.cpp
 - [[boxes__1]] - code - src/brep/patch_pieces.cpp
 - [[budget__2]] - code - src/brep/patch_pieces.cpp
-- [[c_3]] - code - src/brep/patch_pieces.cpp
+- [[c_4]] - code - src/brep/patch_pieces.cpp
 - [[control_]] - code - src/brep/patch_pieces.cpp
 - [[errors_]] - code - src/brep/patch_pieces.cpp
 - [[first__1]] - code - src/brep/patch_pieces.cpp
@@ -58,7 +58,7 @@ Where its members come from:
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
 - [[middle_1]] - code - src/brep/patch_pieces.cpp
-- [[off_6]] - code - src/brep/patch_pieces.cpp
+- [[off_5]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
 - [[power_]] - code - src/brep/patch_pieces.cpp
@@ -68,9 +68,9 @@ Where its members come from:
 - [[sense__1]] - code - src/brep/patch_pieces.cpp
 - [[size__3]] - code - src/brep/patch_pieces.cpp
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
-- [[size_t_28]] - code
+- [[size_t_32]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
-- [[span_15]] - code
+- [[span_19]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
 - [[u0_3]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
@@ -78,8 +78,8 @@ Where its members come from:
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
 - [[v0_5]] - code - src/brep/patch_pieces.cpp
 - [[v1_5]] - code - src/brep/patch_pieces.cpp
-- [[vector_58]] - code
-- [[with_1]] - code - src/brep/patch_pieces.cpp
+- [[vector_62]] - code
+- [[with]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,15 +89,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 320]]
 - 4 edges to [[_COMMUNITY_Community 260]]
-- 4 edges to [[_COMMUNITY_Community 320]]
 - 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[PatchExport]] - degree 64, connects to 5 communities
+- [[PatchExport]] - degree 64, connects to 4 communities
 - [[dot-cut()_1]] - degree 16, connects to 2 communities
 - [[dot-fit()_1]] - degree 6, connects to 2 communities
 - [[Cubic_1]] - degree 8, connects to 1 community

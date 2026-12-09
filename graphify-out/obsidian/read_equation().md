@@ -73,12 +73,12 @@ bool read_equation(std::string_view text, Model& out, std::string& why) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_10]] - `references` [EXTRACTED]
-- [[TEST()_11]] - `calls` [INFERRED]
+- [[Model_13]] - `references` [EXTRACTED]
+- [[TEST()_8]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 - [[read_face()]] - `calls` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
+- [[string_52]] - `references` [EXTRACTED]
 - [[string_view_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

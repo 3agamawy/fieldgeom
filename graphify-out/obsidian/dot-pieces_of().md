@@ -32,6 +32,7 @@ tags:
 - [[dot-patch_near()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[UseT]] - `references` [EXTRACTED]
 - [[centre_of()]] - `calls` [EXTRACTED]
 - [[each_piece()]] - `calls` [INFERRED]

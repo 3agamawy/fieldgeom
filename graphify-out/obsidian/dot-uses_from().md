@@ -27,6 +27,7 @@ tags:
 - [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 

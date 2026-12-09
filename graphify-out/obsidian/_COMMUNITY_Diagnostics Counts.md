@@ -1,47 +1,62 @@
 ---
 type: community
-members: 26
+members: 41
 ---
 
 # Diagnostics Counts
 
-**Members:** 26 nodes
+**Members:** 41 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- [[solid_leaf_test.cpp|tests/solid_leaf_test.cpp]]: 21
-- names from outside the repository: 5
+- [[solid_leaf_test.cpp|tests/solid_leaf_test.cpp]]: 25
+- names from outside the repository: 16
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_18]] - code
-- [[Model_23]] - code
+- [[AShearedPlacementIsRefused]] - code
+- [[ASolidThatIsNotExactMustSaySo]] - code
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - code
+- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - code
+- [[AloneItAnswersAsItsFaceSet]] - code
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - code
+- [[CompileSaysWhatIsWrongWithAResource]] - code
+- [[FaceSet_20]] - code
+- [[InsideBooleansItBehavesLikeItsTwin]] - code
+- [[Model_24]] - code
 - [[Pair]] - code - tests/solid_leaf_test.cpp
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - code
 - [[Solid_2]] - code - tests/solid_leaf_test.cpp
+- [[SolidLeaf]] - code
+- [[TEST()_22]] - code - tests/solid_leaf_test.cpp
 - [[Tally_1]] - code - tests/solid_leaf_test.cpp
 - [[Wrap]] - code - tests/solid_leaf_test.cpp
 - [[both()_1]] - code - tests/solid_leaf_test.cpp
 - [[certified_2]] - code - tests/solid_leaf_test.cpp
-- [[cloud_2]] - code - tests/solid_leaf_test.cpp
-- [[compare()]] - code - tests/solid_leaf_test.cpp
-- [[diagnostics_4]] - code - tests/solid_leaf_test.cpp
+- [[cloud_3]] - code - tests/solid_leaf_test.cpp
+- [[compare()_1]] - code - tests/solid_leaf_test.cpp
+- [[diagnostics_5]] - code - tests/solid_leaf_test.cpp
 - [[failures]] - code - tests/solid_leaf_test.cpp
-- [[file_2]] - code - tests/solid_leaf_test.cpp
+- [[file_3]] - code - tests/solid_leaf_test.cpp
 - [[leaf_17]] - code - tests/solid_leaf_test.cpp
-- [[model_24]] - code - tests/solid_leaf_test.cpp
+- [[load()_2]] - code - tests/solid_leaf_test.cpp
+- [[model_25]] - code - tests/solid_leaf_test.cpp
 - [[only()]] - code - tests/solid_leaf_test.cpp
-- [[points_12]] - code - tests/solid_leaf_test.cpp
-- [[result_5]] - code - tests/solid_leaf_test.cpp
-- [[set_6]] - code - tests/solid_leaf_test.cpp
-- [[shared_ptr_29]] - code
+- [[place()_4]] - code - tests/solid_leaf_test.cpp
+- [[placed()_2]] - code - tests/solid_leaf_test.cpp
+- [[points_14]] - code - tests/solid_leaf_test.cpp
+- [[result_6]] - code - tests/solid_leaf_test.cpp
+- [[set_8]] - code - tests/solid_leaf_test.cpp
+- [[shared_ptr_31]] - code
 - [[solid_10]] - code - tests/solid_leaf_test.cpp
-- [[string_79]] - code
-- [[twin_2]] - code - tests/solid_leaf_test.cpp
+- [[string_83]] - code
+- [[twin_3]] - code - tests/solid_leaf_test.cpp
 - [[twin_certified]] - code - tests/solid_leaf_test.cpp
-- [[vector_89]] - code
+- [[unique_ptr_15]] - code
+- [[vector_87]] - code
 - [[widest]] - code - tests/solid_leaf_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -52,19 +67,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 75]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 187]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[Solid_2]] - degree 16, connects to 5 communities
+- [[TEST()_22]] - degree 26, connects to 7 communities
+- [[Solid_2]] - degree 16, connects to 4 communities
 - [[Pair]] - degree 9, connects to 3 communities
-- [[compare()]] - degree 7, connects to 3 communities
-- [[only()]] - degree 6, connects to 3 communities
-- [[both()_1]] - degree 7, connects to 2 communities
+- [[load()_2]] - degree 8, connects to 3 communities
+- [[place()_4]] - degree 5, connects to 3 communities

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 29"
-location: "L81"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::ScoreReport` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:81)
+`fg::gpu::ScoreReport` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:95)
 
 ```cpp
 struct ScoreReport {
@@ -33,6 +33,6 @@ struct ScoreReport {
 - [[score()_1]] - `references` [EXTRACTED]
 - [[seconds_1]] - `defines` [EXTRACTED]
 - [[settling]] - `defines` [EXTRACTED]
-- [[size_t_34]] - `references` [EXTRACTED]
+- [[size_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

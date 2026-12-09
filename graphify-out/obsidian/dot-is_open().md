@@ -46,6 +46,7 @@ tags:
 - [[dot-uses_from()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[grow()_3]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]
 - [[post()_2]] - `calls` [INFERRED]

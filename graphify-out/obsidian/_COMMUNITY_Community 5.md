@@ -1,11 +1,11 @@
 ---
 type: community
-members: 68
+members: 72
 ---
 
 # Community 5
 
-**Members:** 68 nodes
+**Members:** 72 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -37,12 +37,14 @@ Where its members come from:
 - [[Jobs a 1080p frame, inspecting 1M points, building a 2563 brick cache; certified bounds double the work]] - concept - docs/interactives/w09-gpu-generations.html
 - [[Modelled race of an i7-8700K (6 cores, 8 SIMD lanes) and a GTX 1080 (2,560 lanes) rendering one field, from peak specs]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 - [[Moving a B-rep kernel onto the GPU does not shorten the chain of Booleans and adds copies]] - rationale - docs/interactives/w07-brep-pipeline.html
+- [[Never state a number you did not measure; say what could not be verified]] - rationale - docs/PROJECT_BRIEF.md
 - [[Node kinds primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep]] - concept - docs/ARCHITECTURE.md
 - [[One kernel serves CAD, CAM, CNC and CMM through the same field graph]] - rationale - docs/PROJECT_BRIEF.md
 - [[Part one B-rep versus field (w01 to w05)]] - concept - docs/interactives/index.html
 - [[Part three fields through the whole stack (w11)]] - concept - docs/interactives/index.html
 - [[Part two CPU versus GPU (w06 to w10)]] - concept - docs/interactives/index.html
 - [[Race any two of five chips on the same field, with precision, resolution and face count]] - concept - docs/interactives/w10-two-chip-race.html
+- [[Rule 5 a number in a document comes from a test or benchmark that was run]] - rationale - docs/specs/TEST_PLAN.md
 - [[Served by GitHub Pages from docs on main (docs.nojekyll)]] - concept - docs/interactives/README.md
 - [[Step 4 GPU speed check at equal error bound]] - concept - docs/COST_PLAN.md
 - [[The API is batch-first arrays in, arrays out]] - rationale - docs/ARCHITECTURE.md
@@ -50,6 +52,7 @@ Where its members come from:
 - [[The field graph is the design model parametric, editable, serializable, diffable]] - rationale - docs/PROJECT_BRIEF.md
 - [[The field side is one function, f(p) = max(box(p), -hole(p)); moving the hole changes one number]] - concept - docs/interactives/w02-plate-2d.html
 - [[The outward normal at the closest point decides inside or outside; at a corner the two faces' normals are added]] - concept - docs/interactives/w03-face-set.html
+- [[The pages are modelled illustrations, not measurements]] - rationale - docs/interactives/README.md
 - [[The pictures in img are what the top README shows, taken from the pages in a headless browser]] - concept - docs/interactives/README.md
 - [[Three timelines for drilling holes, tessellating and drawing all on CPU, the usual split, and the kernel pushed onto the GPU]] - concept - docs/interactives/w07-brep-pipeline.html
 - [[Too little work leaves most warp slots of a big chip idle]] - concept - docs/interactives/w10-two-chip-race.html
@@ -57,6 +60,7 @@ Where its members come from:
 - [[Warps of 32 points move in lockstep, so lanes wait for the slowest ray]] - concept - docs/interactives/w06-cpu-gpu-fields.html
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - concept - README.md
 - [[Why fields, and why on the GPU seven interactives (modelled, not measured)]] - concept - README.md
+- [[fg probe (planned) distance, sign, face and instance id, bound and status at a point]] - concept - docs/COST_PLAN.md
 - [[imgbrep-pipeline.png]] - image - docs/interactives/img/brep-pipeline.png
 - [[imgbrep-vs-field.png]] - image - docs/interactives/img/brep-vs-field.png
 - [[imgbvh.png]] - image - docs/interactives/img/bvh.png
@@ -91,21 +95,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 168]]
-- 9 edges to [[_COMMUNITY_Community 204]]
+- 10 edges to [[_COMMUNITY_Community 204]]
+- 9 edges to [[_COMMUNITY_Community 168]]
+- 8 edges to [[_COMMUNITY_Community 3]]
 - 5 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 16]]
 - 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
 - [[Step 4 GPU speed check at equal error bound]] - degree 7, connects to 3 communities
-- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 3 communities
 - [[interactivesw03-face-set.html]] - degree 8, connects to 2 communities
 - [[Where the imported solid goes next the face-set leaf and its BVH (not built yet)]] - degree 7, connects to 2 communities
 - [[interactivesw04-bvh.html]] - degree 7, connects to 2 communities
+- [[The field graph is the design model parametric, editable, serializable, diffable]] - degree 7, connects to 2 communities

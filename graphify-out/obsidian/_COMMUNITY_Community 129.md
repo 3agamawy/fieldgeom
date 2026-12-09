@@ -19,7 +19,7 @@ Where its members come from:
 - [[Place_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[block_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cells]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[level_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_5]] - code - include/fieldgeom/brep/brick_tree.h
@@ -28,7 +28,7 @@ Where its members come from:
 - [[use0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[x_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[y_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[z_4]] - code - include/fieldgeom/brep/brick_tree.h
 
@@ -40,10 +40,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Level]] - degree 17, connects to 3 communities

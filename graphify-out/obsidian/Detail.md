@@ -42,6 +42,6 @@ struct Detail {
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_2]] - `defines` [EXTRACTED]
 - [[has_closest_1]] - `defines` [EXTRACTED]
-- [[sample_19]] - `defines` [EXTRACTED]
+- [[sample_20]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

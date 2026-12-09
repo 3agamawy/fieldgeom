@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 132"
-location: "L408"
+location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,12 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:408](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:408)
+`fg::gpu::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:430](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:430)
 
 ```text
 class Engine final : public BrickEngine {
  public:
-  explicit Engine(int device)
+  explicit Engine(int device, std::size_t limit = kNoLimit)
       : device_(device),
         tree_(run_),
         faces_(run_),
@@ -50,6 +50,7 @@ class Engine final : public BrickEngine {
         map_(run_),
         designs_(run_),
         said_design_(run_) {
+    run_.limit(limit);
     use();
   }
   ~Engine() override { use(); }
@@ -96,13 +97,13 @@ class Engine final : public BrickEngine {
       freeform_ = freeform_ || from->freeform_;
       all.push_back(brep::brick::placed(from->view_, p.at, p.box));
     }
-    if (all.empty()) {
 ```
-*… 320 more lines: [src/gpu/brick_engine.cu:408-807](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:408)*
+*… 320 more lines: [src/gpu/brick_engine.cu:430-829](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:430)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Engine()]] - `method` [EXTRACTED]
+- [[dot-bytes()_2]] - `method` [EXTRACTED]
 - [[dot-card()]] - `method` [EXTRACTED]
 - [[dot-copy()_3]] - `method` [EXTRACTED]
 - [[dot-designs()_1]] - `method` [EXTRACTED]
@@ -119,19 +120,20 @@ class Engine final : public BrickEngine {
 - [[dot-score()_1]] - `method` [EXTRACTED]
 - [[dot-solids()_1]] - `method` [EXTRACTED]
 - [[dot-stand()]] - `method` [EXTRACTED]
+- [[dot-swap()_1]] - `method` [EXTRACTED]
 - [[dot-use()_5]] - `method` [EXTRACTED]
 - [[dot-why()]] - `method` [EXTRACTED]
 - [[dot-~Engine()]] - `method` [EXTRACTED]
 - [[Active]] - `references` [EXTRACTED]
-- [[Answer_7]] - `references` [EXTRACTED]
+- [[Answer_8]] - `references` [EXTRACTED]
 - [[Array]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[BrickEngine]] - `inherits` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
-- [[Edge_6]] - `references` [EXTRACTED]
+- [[Edge_5]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]
 - [[Fine_2]] - `references` [EXTRACTED]
-- [[Formula_16]] - `references` [EXTRACTED]
+- [[Formula_4]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[Open]] - `references` [EXTRACTED]
 - [[Piece_5]] - `references` [EXTRACTED]
@@ -163,7 +165,7 @@ class Engine final : public BrickEngine {
 - [[freeform_]] - `defines` [EXTRACTED]
 - [[kBatch]] - `defines` [EXTRACTED]
 - [[kOpenRoom]] - `defines` [EXTRACTED]
-- [[kept__1]] - `defines` [EXTRACTED]
+- [[kept_]] - `defines` [EXTRACTED]
 - [[kept_poses_]] - `defines` [EXTRACTED]
 - [[map_]] - `defines` [EXTRACTED]
 - [[most_steps_]] - `defines` [EXTRACTED]
@@ -179,21 +181,21 @@ class Engine final : public BrickEngine {
 - [[poses_]] - `defines` [EXTRACTED]
 - [[poses_at_once_]] - `defines` [EXTRACTED]
 - [[rims_]] - `defines` [EXTRACTED]
-- [[run__1]] - `defines` [EXTRACTED]
+- [[run_]] - `defines` [EXTRACTED]
 - [[said_]] - `defines` [EXTRACTED]
 - [[said_design_]] - `defines` [EXTRACTED]
 - [[saved_]] - `defines` [EXTRACTED]
 - [[shared_ptr_6]] - `references` [EXTRACTED]
 - [[size_t_7]] - `references` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
 - [[step()_1]] - `references` [EXTRACTED]
 - [[steps_]] - `defines` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[tree_]] - `defines` [EXTRACTED]
 - [[trim_nodes_]] - `defines` [EXTRACTED]
 - [[trim_sides_]] - `defines` [EXTRACTED]
 - [[uses_]] - `defines` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 - [[view_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_132

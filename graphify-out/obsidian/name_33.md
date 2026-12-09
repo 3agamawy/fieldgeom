@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 44"
-location: "L131"
+community: "Community 342"
+location: "L694"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_342
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:131](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:131)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:694](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:694)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NewSize]] - `defines` [EXTRACTED]
+- [[Fault]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_342

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L477"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::pick` · in [[service.cpp]] · [apps/service/service.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:477)
+`fg::service::Service::Impl::pick` · in [[service.cpp]] · [apps/service/service.cpp:478](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:478)
 
 ```cpp
   static std::string pick(Model& m, const Request& q) {
@@ -78,7 +78,7 @@ tags:
 - [[Request]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

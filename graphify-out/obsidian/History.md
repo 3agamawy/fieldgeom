@@ -53,13 +53,13 @@ class History {
 - [[Historyapply()]] - `method` [EXTRACTED]
 - [[Historyredo()]] - `method` [EXTRACTED]
 - [[Historyundo()]] - `method` [EXTRACTED]
-- [[Shape_15]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `references` [EXTRACTED]
+- [[Shape_17]] - `references` [EXTRACTED]
+- [[TEST()_2]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 - [[labels__1]] - `defines` [EXTRACTED]
 - [[revisions_]] - `defines` [EXTRACTED]
-- [[size_t_31]] - `references` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[size_t_34]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
+- [[vector_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_279

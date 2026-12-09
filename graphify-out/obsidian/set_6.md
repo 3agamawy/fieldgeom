@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Diagnostics Counts"
-location: "L43"
+community: "Community 29"
+location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_29
 ---
 
 # set
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:43)
+in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:505](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:505)
 
 ```cpp
-  std::shared_ptr<const FaceSet> set;
+  const FaceSet* set = nullptr;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Solid_2]] - `defines` [EXTRACTED]
+- [[Stand]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_29

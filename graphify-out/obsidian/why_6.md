@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 72"
-location: "L50"
+community: "Community 284"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_284
 ---
 
 # why
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:50)
+in [[curves.h]] · [src/boundary/curves.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:25)
 
 ```cpp
-  std::string why;           // not used, or it failed on the way: why
+  std::string why;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Refused]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_284

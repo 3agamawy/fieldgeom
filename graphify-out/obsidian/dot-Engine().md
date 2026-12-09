@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 132"
-location: "L410"
+community: "Community 136"
+location: "L432"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_136
 ---
 
 # .Engine()
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:410](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:410)
+`fg::gpu::Engine::Engine` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:432](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:432)
 
 ```text
-  explicit Engine(int device)
+  explicit Engine(int device, std::size_t limit = kNoLimit)
 ```
 <!-- context:end -->
 
 ## Connections
+- [[dot-limit()]] - `calls` [INFERRED]
 - [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_136

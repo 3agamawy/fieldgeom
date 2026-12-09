@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.h]] · [src/api/simulator.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:62)
+[src/api/simulator.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:62)
 
 ```cpp
   std::vector<Stands> standing_;

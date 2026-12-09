@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 17
 ---
 
 # Community 193
 
-**Members:** 20 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fine_5]] - code
-- [[Piece_6]] - code
-- [[Tables]] - code - include/fieldgeom/brep/brick_tree.h
-- [[curves_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[curves32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[ends_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[entries_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_at_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[faces_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[faces32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[fine_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[piece_tree]] - code - include/fieldgeom/brep/brick_tree.h
-- [[pieces_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[trim_nodes]] - code - include/fieldgeom/brep/brick_tree.h
-- [[trim_sides]] - code - include/fieldgeom/brep/brick_tree.h
-- [[uses_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[uses32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vector_40]] - code
-- [[view_8]] - code - include/fieldgeom/brep/brick_tree.h
+- [[Runs]] - code - bench/speed_check.cpp
+- [[Score]] - code - include/fieldgeom/brep/brick_score.h
+- [[at_least]] - code - include/fieldgeom/brep/brick_score.h
+- [[ball_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[body_1]] - code - bench/speed_check.cpp
+- [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[clearance]] - code - include/fieldgeom/brep/brick_score.h
+- [[face_10]] - code - include/fieldgeom/brep/brick_score.h
+- [[gouging]] - code - include/fieldgeom/brep/brick_score.h
+- [[gx]] - code - include/fieldgeom/brep/brick_score.h
+- [[gy]] - code - include/fieldgeom/brep/brick_score.h
+- [[gz]] - code - include/fieldgeom/brep/brick_score.h
+- [[pose_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[poses]] - code - bench/speed_check.cpp
+- [[scores]] - code - bench/speed_check.cpp
+- [[solid_5]] - code - include/fieldgeom/brep/brick_score.h
+- [[unsure_1]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +40,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 303]]
-- 1 edge to [[_COMMUNITY_Community 269]]
+- 6 edges to [[_COMMUNITY_Community 111]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 194]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[Tables]] - degree 29, connects to 6 communities
-- [[fine_of()]] - degree 7, connects to 4 communities
+- [[Score]] - degree 29, connects to 7 communities
+- [[Runs]] - degree 9, connects to 4 communities

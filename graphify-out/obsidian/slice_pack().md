@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 171"
-location: "L214"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:214](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:214)
+in [[service.cpp]] · [apps/service/service.cpp:215](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:215)
 
 ```cpp
 std::string slice_pack(std::span<const eval::Sample> samples, const api::GpuUse& use,
@@ -33,14 +33,14 @@ std::string slice_pack(std::span<const eval::Sample> samples, const api::GpuUse&
 ## Connections
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-take()_5]] - `calls` [INFERRED]
-- [[GpuUse]] - `references` [EXTRACTED]
+- [[GpuUse_3]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
+- [[Sample_11]] - `references` [EXTRACTED]
 - [[add_samples()]] - `calls` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[span_11]] - `references` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

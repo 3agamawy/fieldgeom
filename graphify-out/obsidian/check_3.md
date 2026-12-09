@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 30"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_40
 ---
 
 # check
@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_30
+#graphify/concept #graphify/EXTRACTED #community/Community_40

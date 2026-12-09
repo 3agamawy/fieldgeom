@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 46"
-location: "L42"
+community: "Community 310"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_310
 ---
 
 # GpuEvaluator::GpuEvaluator()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:42)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:76](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:76)
 
 ```cpp
 GpuEvaluator::GpuEvaluator() : impl_(std::make_unique<Impl>()) {}
@@ -24,4 +24,4 @@ GpuEvaluator::GpuEvaluator() : impl_(std::make_unique<Impl>()) {}
 ## Connections
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_310

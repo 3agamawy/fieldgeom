@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 69"
-location: "L55"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::empty` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:55)
+`fg::gpu::BrickEngine::empty` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:64)
 
 ```cpp
   // No solids: for designs alone.

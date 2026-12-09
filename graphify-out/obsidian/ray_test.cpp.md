@@ -1,12 +1,12 @@
 ---
 source_file: "tests/ray_test.cpp"
 type: "code"
-community: "Community 315"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_40
 ---
 
 # ray_test.cpp
@@ -210,7 +210,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Formula_10]] - `contains` [EXTRACTED]
+- [[Formula_12]] - `contains` [EXTRACTED]
 - [[Known]] - `contains` [EXTRACTED]
 - [[TEST()_19]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -228,4 +228,4 @@ Opening comment:
 - [[vector_122]] - `imports` [EXTRACTED]
 - [[walk()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_40

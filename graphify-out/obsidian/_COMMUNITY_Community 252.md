@@ -24,7 +24,7 @@ Where its members come from:
 - [[Patch_1]] - code - apps/web/src/data.ts
 - [[Places()]] - code - apps/web/src/panels.tsx
 - [[Print()]] - code - apps/web/src/panels.tsx
-- [[Report()]] - code - apps/web/src/panels.tsx
+- [[Report()_1]] - code - apps/web/src/panels.tsx
 - [[Tree()]] - code - apps/web/src/panels.tsx
 - [[View_3]] - code - apps/web/src/data.ts
 - [[panels.tsx]] - code - apps/web/src/panels.tsx
@@ -45,7 +45,7 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[panels.tsx]] - degree 20, connects to 3 communities
-- [[Report()]] - degree 8, connects to 2 communities
+- [[Report()_1]] - degree 8, connects to 2 communities
 - [[Tree()]] - degree 6, connects to 2 communities
 - [[View_3]] - degree 3, connects to 2 communities
 - [[Patch_1]] - degree 3, connects to 2 communities

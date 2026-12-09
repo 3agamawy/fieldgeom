@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 245"
-location: "L58"
+community: "Community 235"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_245
+  - community/Community_235
 ---
 
 # centre
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:58)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:98)
 
 ```cpp
-  double centre[3];
+  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  double radius = 0.0;  // 0: a segment
+  Vec3 centre;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part_1]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_245
+#graphify/code #graphify/EXTRACTED #community/Community_235

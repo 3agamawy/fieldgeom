@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 339"
+community: "Community 175"
 location: "L670"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_339
+  - community/Community_175
 ---
 
 # Body
@@ -31,13 +31,13 @@ struct Body {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[around_2]] - `defines` [EXTRACTED]
-- [[boundary_2]] - `defines` [EXTRACTED]
-- [[cover_2]] - `defines` [EXTRACTED]
+- [[around_1]] - `defines` [EXTRACTED]
+- [[boundary_1]] - `defines` [EXTRACTED]
+- [[cover]] - `defines` [EXTRACTED]
 - [[expect_body()]] - `references` [EXTRACTED]
-- [[function_7]] - `references` [EXTRACTED]
+- [[function_2]] - `references` [EXTRACTED]
 - [[inner]] - `defines` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_339
+#graphify/code #graphify/EXTRACTED #community/Community_175

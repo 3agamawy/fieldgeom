@@ -79,6 +79,7 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
+- [[simulator.h_1]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
 - [[string_view_37]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]

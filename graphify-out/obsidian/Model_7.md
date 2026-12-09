@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 190"
+community: "Community 151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_151
 ---
 
 # Model
@@ -17,12 +17,13 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[boundary_corners()]] - `references` [EXTRACTED]
-- [[boundary_points()]] - `references` [EXTRACTED]
-- [[from_extrusion()]] - `references` [EXTRACTED]
-- [[from_revolution()]] - `references` [EXTRACTED]
-- [[keep_one_stretch()]] - `references` [EXTRACTED]
-- [[patches_of()]] - `references` [EXTRACTED]
-- [[profile_of()]] - `references` [EXTRACTED]
+- [[dot-Dump()]] - `references` [EXTRACTED]
+- [[Builder_2]] - `references` [EXTRACTED]
+- [[Dump]] - `references` [EXTRACTED]
+- [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[apex_side()]] - `references` [EXTRACTED]
+- [[edge_box()]] - `references` [EXTRACTED]
+- [[face_box()]] - `references` [EXTRACTED]
+- [[make_stretch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_151

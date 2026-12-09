@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 96"
 location: "L1136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_96
 ---
 
 # Dump
@@ -118,17 +118,17 @@ class Dump {
 - [[dot-u8()]] - `method` [EXTRACTED]
 - [[dot-vec()]] - `method` [EXTRACTED]
 - [[dot-vertex()_1]] - `method` [EXTRACTED]
-- [[Model_5]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[Sha256]] - `references` [EXTRACTED]
-- [[bytes_]] - `defines` [EXTRACTED]
+- [[bytes__2]] - `defines` [EXTRACTED]
 - [[edge_numbers_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[hash_]] - `defines` [EXTRACTED]
 - [[next_edge_]] - `defines` [EXTRACTED]
 - [[next_vertex_]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[uint32_t_19]] - `references` [EXTRACTED]
+- [[uint8_t_10]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 - [[vertex_numbers_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_96

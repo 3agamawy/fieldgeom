@@ -30,7 +30,7 @@ tags:
 
 ## Connections
 - [[Formula]] - `contains` [EXTRACTED]
-- [[at_21]] - `defines` [EXTRACTED]
+- [[at_22]] - `defines` [EXTRACTED]
 - [[k_2]] - `defines` [EXTRACTED]
 - [[kind_14]] - `defines` [EXTRACTED]
 - [[round_2]] - `defines` [EXTRACTED]

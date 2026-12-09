@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 3
 ---
 
 # Community 309
 
-**Members:** 8 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[CuttingTrianglesKeepsTheSurface]] - code
-- [[ReadsTextAndBinaryTheSame]] - code
-- [[RefusesWhatItIsNot]] - code
-- [[Stl]] - code
-- [[TEST()_18]] - code - tests/stl_test.cpp
-- [[area()]] - code - tests/stl_test.cpp
-- [[binary()]] - code - tests/stl_test.cpp
-- [[string_65]] - code
+- [[Range]] - code - include/fieldgeom/eval/evaluator.h
+- [[hi_15]] - code - include/fieldgeom/eval/evaluator.h
+- [[lo_16]] - code - include/fieldgeom/eval/evaluator.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[area()]] - degree 4, connects to 3 communities
-- [[binary()]] - degree 4, connects to 2 communities
-- [[TEST()_18]] - degree 7, connects to 1 community
+- [[Range]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 150
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-at_end()]] - code - src/step/part21.cpp
-- [[dot-bump()]] - code - src/step/part21.cpp
-- [[dot-cur()]] - code - src/step/part21.cpp
-- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
-- [[dot-fail_eof()]] - code - src/step/part21.cpp
-- [[dot-fail_expected()]] - code - src/step/part21.cpp
-- [[dot-parse_data_section()]] - code - src/step/part21.cpp
-- [[dot-parse_header()]] - code - src/step/part21.cpp
-- [[dot-parse_instance()]] - code - src/step/part21.cpp
-- [[dot-parse_list_body()]] - code - src/step/part21.cpp
-- [[dot-parse_record()]] - code - src/step/part21.cpp
-- [[dot-read_word()]] - code - src/step/part21.cpp
-- [[dot-report_failure()]] - code - src/step/part21.cpp
-- [[dot-resync()]] - code - src/step/part21.cpp
-- [[dot-run()]] - code - src/step/part21.cpp
-- [[dot-shown()]] - code - src/step/part21.cpp
-- [[dot-skip_comment()]] - code - src/step/part21.cpp
-- [[dot-skip_section()]] - code - src/step/part21.cpp
-- [[dot-skip_signature()]] - code - src/step/part21.cpp
-- [[dot-skip_space()]] - code - src/step/part21.cpp
+- [[Formula_6]] - code
+- [[PlacedScene]] - code - include/fieldgeom/api/simulate.h
+- [[Scene_11]] - code
+- [[Simulation]] - code - include/fieldgeom/api/simulate.h
+- [[Version_1]] - code - src/api/simulator.cpp
+- [[around]] - code - include/fieldgeom/api/simulate.h
+- [[at_5]] - code - include/fieldgeom/api/simulate.h
+- [[by_faces]] - code - include/fieldgeom/api/simulate.h
+- [[formula_7]] - code - src/api/simulator.cpp
+- [[make_version()]] - code - src/api/simulator.cpp
+- [[motions_4]] - code - include/fieldgeom/api/simulate.h
+- [[part_9]] - code - include/fieldgeom/api/simulate.h
+- [[program_4]] - code - src/api/simulator.cpp
+- [[scene_12]] - code - include/fieldgeom/api/simulate.h
+- [[shared_ptr_10]] - code
+- [[shared_ptr_11]] - code
+- [[size_t_9]] - code
+- [[sizes]] - code - include/fieldgeom/api/simulate.h
+- [[string_19]] - code
+- [[tolerance_2]] - code - include/fieldgeom/api/simulate.h
+- [[values_1]] - code - include/fieldgeom/api/simulate.h
+- [[why_2]] - code - src/api/simulator.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 62 edges to [[_COMMUNITY_Community 141]]
-- 32 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 328]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 296]]
+- 3 edges to [[_COMMUNITY_Community 194]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 290]]
 
 ## Top bridge nodes
-- [[dot-run()]] - degree 20, connects to 3 communities
-- [[dot-resync()]] - degree 14, connects to 3 communities
-- [[dot-read_word()]] - degree 12, connects to 3 communities
-- [[dot-skip_section()]] - degree 11, connects to 3 communities
-- [[dot-expect_semicolon()]] - degree 11, connects to 3 communities
+- [[Simulation]] - degree 19, connects to 4 communities
+- [[Version_1]] - degree 9, connects to 3 communities
+- [[make_version()]] - degree 6, connects to 3 communities
+- [[PlacedScene]] - degree 7, connects to 2 communities
+- [[string_19]] - degree 2, connects to 1 community

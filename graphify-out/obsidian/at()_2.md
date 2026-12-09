@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.cpp"
+source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 320"
-location: "L13"
+community: "Community 30"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_30
 ---
 
 # at()
@@ -14,16 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.cpp]] · [src/mesh/elements.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.cpp:13)
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:74](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:74)
 
 ```cpp
-double& at(Vec3& v, int k) { return k == 0 ? v.x : k == 1 ? v.y : v.z; }
+Vec3 at(const Stretch& st, double t) {
+  if (st.kind == CurveKind::Line) {
+    return st.frame.origin + t * st.frame.x;
+  }
+  return st.frame.origin + st.a * std::cos(t) * st.frame.x + st.b * std::sin(t) * st.frame.y;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-see()]] - `calls` [EXTRACTED]
+- [[Stretch]] - `references` [EXTRACTED]
+- [[TEST()_16]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[elements.cpp]] - `contains` [EXTRACTED]
+- [[brute_nearest()_1]] - `calls` [EXTRACTED]
+- [[expect_nearest()]] - `calls` [EXTRACTED]
+- [[kernel_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_30

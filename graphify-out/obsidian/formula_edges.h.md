@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula_edges.h"
 type: "code"
-community: "Community 159"
+community: "Community 147"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_147
 ---
 
 # formula_edges.h
@@ -330,7 +330,7 @@ Opening comment:
 ## Connections
 - [[Edge]] - `contains` [EXTRACTED]
 - [[EdgeKind]] - `contains` [EXTRACTED]
-- [[dot()_1]] - `contains` [EXTRACTED]
+- [[dot()_2]] - `contains` [EXTRACTED]
 - [[edge_at()]] - `contains` [EXTRACTED]
 - [[edge_off()]] - `contains` [EXTRACTED]
 - [[foot_on()]] - `contains` [EXTRACTED]
@@ -341,4 +341,4 @@ Opening comment:
 - [[stduint32_t face_count()]] - `contains` [EXTRACTED]
 - [[to_edge()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_147

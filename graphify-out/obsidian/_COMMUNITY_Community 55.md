@@ -16,10 +16,10 @@ Where its members come from:
 ## Members
 - [[Extent]] - code - include/fieldgeom/brep/tessellate.h
 - [[Face_30]] - code
-- [[Model_25]] - code
+- [[Model_27]] - code
 - [[Reach]] - code - include/fieldgeom/brep/tessellate.h
 - [[Solid_12]] - code
-- [[Surface_20]] - code
+- [[Surface_19]] - code
 - [[Transform_4]] - code
 - [[arcs]] - code - include/fieldgeom/brep/tessellate.h
 - [[edges_not_measured_1]] - code - include/fieldgeom/brep/tessellate.h
@@ -30,13 +30,13 @@ Where its members come from:
 - [[grow()_2]] - code - src/brep/tessellate.cpp
 - [[holds_apex()]] - code - src/brep/tessellate.cpp
 - [[max_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[merge()]] - code - src/brep/tessellate.cpp
+- [[merge()_1]] - code - src/brep/tessellate.cpp
 - [[min_1]] - code - include/fieldgeom/brep/tessellate.h
-- [[points_15]] - code - include/fieldgeom/brep/tessellate.h
+- [[points_16]] - code - include/fieldgeom/brep/tessellate.h
 - [[reach_of()_1]] - code - src/brep/tessellate.cpp
 - [[uint32_t_67]] - code
 - [[valid_2]] - code - include/fieldgeom/brep/tessellate.h
-- [[vector_99]] - code
+- [[vector_97]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,8 +54,8 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 313]]
 - 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 

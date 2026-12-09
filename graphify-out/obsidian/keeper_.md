@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 88"
-location: "L202"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:202](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:202)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:209](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:209)
 
 ```cpp
   std::shared_ptr<GpuKeeper> keeper_;  // null: no graphics card

@@ -44,8 +44,8 @@ struct Settings {
 - [[run()_2]] - `references` [EXTRACTED]
 - [[runs_1]] - `defines` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
+- [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

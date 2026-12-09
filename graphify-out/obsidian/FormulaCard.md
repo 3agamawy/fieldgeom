@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 248"
-location: "L74"
+community: "Community 142"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_142
 ---
 
 # FormulaCard
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::FormulaCard` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:74)
+`fg::api::FormulaCard` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:81)
 
 ```cpp
 // The card with the formula of one design at a time, for every evaluator that uses one.
@@ -32,13 +32,13 @@ struct FormulaCard {
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `references` [EXTRACTED]
-- [[engine_9]] - `defines` [EXTRACTED]
+- [[engine_6]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[loaded_2]] - `defines` [EXTRACTED]
-- [[mutex_9]] - `defines` [EXTRACTED]
-- [[mutex_3]] - `references` [EXTRACTED]
+- [[mutex_10]] - `defines` [EXTRACTED]
+- [[mutex_1]] - `references` [EXTRACTED]
 - [[next_1]] - `defines` [EXTRACTED]
 - [[shared_ptr_8]] - `references` [EXTRACTED]
-- [[uint64_t_18]] - `references` [EXTRACTED]
+- [[uint64_t_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_142

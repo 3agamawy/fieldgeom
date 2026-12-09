@@ -51,9 +51,9 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:35](vscode://file/C:/Users/3agamawy/
 - [[dot-upper()]] - `calls` [EXTRACTED]
 - [[Certify]] - `references` [EXTRACTED]
 - [[Field]] - `method` [EXTRACTED]
-- [[Sample_16]] - `references` [EXTRACTED]
+- [[Sample_19]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[span_16]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[span_20]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_263

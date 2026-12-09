@@ -47,7 +47,7 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_22]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[code_of()_1]] - `calls` [EXTRACTED]
 - [[equation_text()]] - `calls` [INFERRED]
@@ -57,6 +57,6 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 - [[pointers_of()]] - `calls` [EXTRACTED]
 - [[seams_of()]] - `calls` [EXTRACTED]
 - [[seen_from()]] - `calls` [EXTRACTED]
-- [[uint32_t_62]] - `references` [EXTRACTED]
+- [[uint32_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

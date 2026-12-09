@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_units.cpp"
 type: "code"
-community: "Community 197"
+community: "Community 7"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_7
 ---
 
 # Reader::unit_factor()
@@ -107,6 +107,6 @@ bool Reader::unit_factor(Inst unit, bool length, double& factor, std::string& na
 - [[lower()]] - `calls` [EXTRACTED]
 - [[reader_units.cpp]] - `contains` [EXTRACTED]
 - [[si_exponent()]] - `calls` [EXTRACTED]
-- [[string_28]] - `references` [EXTRACTED]
+- [[string_98]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_7

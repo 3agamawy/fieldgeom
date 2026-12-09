@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[dot-add()_6]] - code - src/brep/patch.cpp
 - [[Range_1]] - code - src/brep/patch.cpp
-- [[hi_18]] - code - src/brep/patch.cpp
-- [[lo_19]] - code - src/brep/patch.cpp
+- [[hi_20]] - code - src/brep/patch.cpp
+- [[lo_21]] - code - src/brep/patch.cpp
 
 ## Live Query (requires Dataview plugin)
 

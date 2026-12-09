@@ -32,11 +32,11 @@ std::string without_a_box(const fs::path& dir) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_2]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
 - [[data()_1]] - `calls` [EXTRACTED]
 - [[path_6]] - `references` [EXTRACTED]
 - [[read_file()_2]] - `calls` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
+- [[string_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

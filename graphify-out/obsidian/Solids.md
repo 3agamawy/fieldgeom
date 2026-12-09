@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 82"
-location: "L215"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:215](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:215)
+`fg::gpu::Solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:237](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:237)
 
 ```text
 // The solids of a kernel, and the designs or null. One that is where it was read comes with the call, which is quicker
@@ -30,7 +30,7 @@ struct Solids {
 
 ## Connections
 - [[dot-solids()_1]] - `references` [EXTRACTED]
-- [[Formula_16]] - `references` [EXTRACTED]
+- [[Formula_4]] - `references` [EXTRACTED]
 - [[Placed_9]] - `references` [EXTRACTED]
 - [[View_18]] - `references` [EXTRACTED]
 - [[alone]] - `defines` [EXTRACTED]

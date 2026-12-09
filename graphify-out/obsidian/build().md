@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 282"
+community: "Community 262"
 location: "L1002"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_282
+  - community/Community_262
 ---
 
 # build()
@@ -47,4 +47,4 @@ Table build(const compile::Program& design, unsigned threads, Memory* memory) {
 - [[Table]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_282
+#graphify/code #graphify/EXTRACTED #community/Community_262

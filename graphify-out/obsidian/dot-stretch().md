@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 38"
+community: "Community 278"
 location: "L472"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_38
+  - community/Community_278
 ---
 
 # .stretch()
@@ -112,10 +112,10 @@ in [[table.cpp]] · [src/boundary/table.cpp:472](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[frame_about()]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [INFERRED]
-- [[place()_2]] - `calls` [INFERRED]
+- [[place()_3]] - `calls` [INFERRED]
 - [[roundness()]] - `calls` [INFERRED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[uint32_t_35]] - `references` [EXTRACTED]
 - [[unit()_5]] - `calls` [INFERRED]
 - [[value()_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_38
+#graphify/code #graphify/INFERRED #community/Community_278

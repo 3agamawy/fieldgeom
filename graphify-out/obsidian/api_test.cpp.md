@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # api_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 854 lines
+File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp) · 907 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `814fc2aec` · api, query: load and evaluation jobs, probe and closest point
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -37,7 +37,7 @@ Opening comment:
 // unless they succeed (docs/ARCHITECTURE.md, section 12).
 ```
 
-> [!abstract]- Full source (854 lines)
+> [!abstract]- Full source (907 lines)
 > ```cpp
 > // The engine facade: imports run as jobs, report progress, can be cancelled, and publish nothing
 > // unless they succeed (docs/ARCHITECTURE.md, section 12).
@@ -459,6 +459,59 @@ Opening comment:
 >   ASSERT_EQ(exact->wait(), JobState::Succeeded);
 >   EXPECT_FALSE(exact->gpu().used);
 >   EXPECT_NE(exact->gpu().why.find("exact"), std::string::npos) << exact->gpu().why;
+> }
+>
+> // A card with too little memory for the bricks of a part takes them a part of the space at a time.
+> // The answers stay the same, bit for bit, and the card still gives most of them
+> // (plans/VIEWER_FIXES.md, item 4).
+> TEST(Engine, ACardWithLittleMemoryAnswersInGroupsWithTheSameBits) {
+>   const auto plain = fg::api::Engine::create();
+>   const auto load = plain->load_file(data("bracket.stp"));
+>   ASSERT_EQ(load->wait(), JobState::Succeeded);
+>   const auto scene = load->scene();
+>   const fg::Box3 box = scene->program->bounds;
+>   std::mt19937_64 rng(0x5eed'9a0b);
+>   const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+>   std::vector<fg::Vec3> points(20000);
+>   for (fg::Vec3& p : points) {
+>     const fg::Vec3 size = box.hi - box.lo;
+>     p = box.lo + fg::Vec3{unit() * size.x, unit() * size.y, unit() * size.z};
+>   }
+>   fg::eval::EvalOptions quick;
+>   quick.within_mm = 1e-3;
+>   fg::api::EngineConfig with;
+>   with.threads = 4;
+>   with.gpu = true;
+>   const auto all = fg::api::Engine::create(with)->evaluate(scene, points, quick);
+>   ASSERT_EQ(all->wait(), JobState::Succeeded);
+>   if (!all->gpu().used) GTEST_SKIP() << all->gpu().why;
+>   EXPECT_EQ(all->gpu().groups, 1U);
+>   const std::uint64_t need = all->gpu().memory;
+>   ASSERT_GT(need, 0U);
+>   with.gpu_memory = need / 4;
+>   const auto some = fg::api::Engine::create(with)->evaluate(scene, points, quick);
+>   ASSERT_EQ(some->wait(), JobState::Succeeded);
+>   ASSERT_TRUE(some->gpu().used) << some->gpu().why;
+>   EXPECT_GE(some->gpu().groups, 4U);
+>   EXPECT_EQ(some->gpu().points, points.size());
+>   EXPECT_GE(10 * (some->gpu().points - some->gpu().left), 9 * some->gpu().points);
+>   std::size_t different = 0;
+>   for (std::size_t i = 0; i < points.size(); ++i) {
+>     const fg::eval::Sample& a = all->samples()[i];
+>     const fg::eval::Sample& b = some->samples()[i];
+>     const bool same = std::memcmp(&a.value, &b.value, sizeof a.value) == 0 &&
+>                       std::memcmp(&a.error_bound, &b.error_bound, sizeof a.error_bound) == 0 &&
+>                       std::memcmp(&a.gradient, &b.gradient, sizeof a.gradient) == 0 &&
+>                       a.patch == b.patch && a.status == b.status;
+>     different += same ? 0 : 1;
+>   }
+>   EXPECT_EQ(different, 0U);
+>   std::cout << "[ measured ] the bricks take " << need << " bytes on the card; with " << need / 4
+>             << " allowed they went in " << some->gpu().groups << " groups, the card answered "
+>             << some->gpu().points - some->gpu().left << " of " << some->gpu().points
+>             << " points (all of them " << all->gpu().points - all->gpu().left
+>             << " with no limit), and " << different << " answers differ. " << some->gpu().why
+>             << "\n";
 > }
 >
 > // With a graphics card the answers are the reference's within the bound that was allowed, and name
@@ -897,10 +950,10 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Seen_1]] - `contains` [EXTRACTED]
-- [[TEST()_26]] - `contains` [EXTRACTED]
+- [[TEST()_27]] - `contains` [EXTRACTED]
 - [[TestImporter]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -917,7 +970,7 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[memory_6]] - `imports` [EXTRACTED]
+- [[memory_7]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
@@ -925,10 +978,10 @@ Opening comment:
 - [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[some_points()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

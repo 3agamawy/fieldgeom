@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 284"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_111
 ---
 
 # brick_score.h
@@ -592,9 +592,9 @@ Opening comment:
 - [[full_score()]] - `contains` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[is_open()]] - `contains` [EXTRACTED]
-- [[least()_2]] - `contains` [EXTRACTED]
+- [[least()_1]] - `contains` [EXTRACTED]
 - [[look_closer()]] - `contains` [EXTRACTED]
-- [[merge()_1]] - `contains` [EXTRACTED]
+- [[merge()]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
 - [[needs_look()]] - `contains` [EXTRACTED]
 - [[operator()]] - `contains` [EXTRACTED]
@@ -603,9 +603,9 @@ Opening comment:
 - [[score_design()]] - `contains` [EXTRACTED]
 - [[score_pose()]] - `contains` [EXTRACTED]
 - [[score_solid()]] - `contains` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[turn_of()]] - `contains` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_111

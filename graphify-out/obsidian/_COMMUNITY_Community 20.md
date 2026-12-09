@@ -1,11 +1,11 @@
 ---
 type: community
-members: 64
+members: 63
 ---
 
 # Community 20
 
-**Members:** 64 nodes
+**Members:** 63 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,6 @@ Where its members come from:
 
 ## Members
 - [[dot-Builder()]] - code - src/boundary/table.cpp
-- [[dot-corner()]] - code - src/boundary/table.cpp
 - [[dot-curves()]] - code - src/boundary/table.cpp
 - [[dot-faces()]] - code - src/boundary/table.cpp
 - [[dot-finish()_2]] - code - src/boundary/table.cpp
@@ -34,15 +33,14 @@ Where its members come from:
 - [[dot-run()_3]] - code - src/boundary/table.cpp
 - [[dot-side()]] - code - src/boundary/table.cpp
 - [[dot-split()_1]] - code - src/boundary/table.cpp
-- [[dot-stretches()]] - code - src/boundary/table.cpp
 - [[dot-take_apart()]] - code - src/boundary/table.cpp
 - [[dot-to()]] - code - src/boundary/table.cpp
 - [[dot-use_of()]] - code - src/boundary/table.cpp
 - [[dot-users()]] - code - src/boundary/table.cpp
 - [[Builder]] - code - src/boundary/table.cpp
-- [[Curve_10]] - code
+- [[Curve_9]] - code
 - [[Face_1]] - code - src/boundary/table.cpp
-- [[FaceSet_7]] - code
+- [[FaceSet_11]] - code
 - [[Half]] - code - src/boundary/table.cpp
 - [[Impl_1]] - code
 - [[Leaf_7]] - code
@@ -56,17 +54,17 @@ Where its members come from:
 - [[carriers_]] - code - src/boundary/table.cpp
 - [[cells__1]] - code - src/boundary/table.cpp
 - [[corners__1]] - code - src/boundary/table.cpp
-- [[edge_10]] - code - src/boundary/table.cpp
+- [[edge_7]] - code - src/boundary/table.cpp
 - [[edges__1]] - code - src/boundary/table.cpp
-- [[face_10]] - code - src/boundary/table.cpp
-- [[grown()_1]] - code - src/boundary/table.cpp
+- [[face_11]] - code - src/boundary/table.cpp
+- [[grown()_2]] - code - src/boundary/table.cpp
 - [[halves]] - code - src/boundary/table.cpp
 - [[holds()]] - code - src/boundary/table.cpp
 - [[int64_t_4]] - code
 - [[loops_1]] - code - src/boundary/table.cpp
 - [[map_5]] - code
-- [[memory_]] - code - src/boundary/table.cpp
-- [[out_3]] - code - src/boundary/table.cpp
+- [[memory__2]] - code - src/boundary/table.cpp
+- [[out_4]] - code - src/boundary/table.cpp
 - [[overlap()]] - code - src/boundary/table.cpp
 - [[pieces__3]] - code - src/boundary/table.cpp
 - [[probe_1]] - code - src/boundary/table.cpp
@@ -76,8 +74,9 @@ Where its members come from:
 - [[threads__3]] - code - src/boundary/table.cpp
 - [[truth_]] - code - src/boundary/table.cpp
 - [[tuple]] - code
-- [[uint32_t_36]] - code
-- [[vector_43]] - code
+- [[uint32_t_35]] - code
+- [[value()_1]] - code - src/boundary/curves.cpp
+- [[vector_47]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,22 +86,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 38]]
-- 9 edges to [[_COMMUNITY_Community 320]]
-- 7 edges to [[_COMMUNITY_Community 46]]
-- 7 edges to [[_COMMUNITY_Community 278]]
+- 25 edges to [[_COMMUNITY_Community 38]]
+- 20 edges to [[_COMMUNITY_Community 278]]
+- 14 edges to [[_COMMUNITY_Community 320]]
+- 7 edges to [[_COMMUNITY_Community 225]]
 - 4 edges to [[_COMMUNITY_Community 255]]
-- 3 edges to [[_COMMUNITY_Community 282]]
 - 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 282]]
 - 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 262]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[Builder]] - degree 49, connects to 5 communities
+- [[Builder]] - degree 49, connects to 6 communities
+- [[value()_1]] - degree 17, connects to 3 communities
 - [[dot-hold_against_the_formula()]] - degree 15, connects to 3 communities
 - [[dot-take_apart()]] - degree 9, connects to 3 communities
-- [[holds()]] - degree 5, connects to 3 communities
-- [[uint32_t_36]] - degree 15, connects to 2 communities
+- [[dot-meeting()]] - degree 8, connects to 3 communities

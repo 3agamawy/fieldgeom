@@ -26,7 +26,7 @@ struct Refused {
 
 ## Connections
 - [[curves.h]] - `contains` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
-- [[why_4]] - `defines` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
+- [[why_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

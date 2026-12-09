@@ -22,7 +22,7 @@ FG_HOT V times(float s, V a) { return {s * a.x, s * a.y, s * a.z}; }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]

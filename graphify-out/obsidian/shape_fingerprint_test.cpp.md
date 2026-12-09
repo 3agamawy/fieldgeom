@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 87"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_40
 ---
 
 # shape_fingerprint_test.cpp
@@ -379,7 +379,7 @@ Opening comment:
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
-- [[part_of()]] - `contains` [EXTRACTED]
+- [[part_of()_1]] - `contains` [EXTRACTED]
 - [[parts()]] - `contains` [EXTRACTED]
 - [[placed()_1]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
@@ -389,4 +389,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -31,6 +31,6 @@ const JsonValue* JsonValue::get(std::string_view name) const {
 ## Connections
 - [[JsonValue]] - `method` [EXTRACTED]
 - [[json_value.cpp]] - `contains` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_16]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

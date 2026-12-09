@@ -39,7 +39,7 @@ bool same_cycle(const fg::brep::Model& m, const fg::brep::Loop& loop, const XLoo
 
 ## Connections
 - [[Loop_2]] - `references` [EXTRACTED]
-- [[Model_4]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
 - [[XLoop]] - `references` [EXTRACTED]
 - [[expect_part()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]

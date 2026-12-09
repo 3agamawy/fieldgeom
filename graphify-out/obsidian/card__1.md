@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 248"
-location: "L97"
+community: "Community 148"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_148
 ---
 
 # card_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:97)
+in [[formula_evaluator.h]] · [src/api/formula_evaluator.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/formula_evaluator.h:42)
 
 ```cpp
-  std::shared_ptr<FormulaCard> card_ = std::make_shared<FormulaCard>();
+  std::shared_ptr<FormulaCard> card_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuKeeper]] - `defines` [EXTRACTED]
+- [[FormulaEvaluator]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_148

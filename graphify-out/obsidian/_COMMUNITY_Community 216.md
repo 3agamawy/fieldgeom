@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 12
 ---
 
 # Community 216
 
-**Members:** 17 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As]] - code - tests/patch_test.cpp
-- [[Face_13]] - code
-- [[Model_9]] - code
-- [[Splines_1]] - code - tests/patch_test.cpp
-- [[Swept]] - code - tests/patch_test.cpp
-- [[basis()_1]] - code - tests/patch_test.cpp
-- [[draw()]] - code - tests/patch_test.cpp
-- [[expect_body()]] - code - tests/patch_test.cpp
-- [[mt19937_64_5]] - code
-- [[rewrite()]] - code - tests/patch_test.cpp
-- [[sheet()]] - code - tests/patch_test.cpp
-- [[size_t_17]] - code
-- [[some_knots()]] - code - tests/patch_test.cpp
-- [[to_points()]] - code - tests/patch_test.cpp
-- [[uint32_t_39]] - code
-- [[vector_47]] - code
-- [[wavy_block()]] - code - tests/patch_test.cpp
+- [[Tally_2]] - code - tests/bricks_test.cpp
+- [[compare()]] - code - tests/bricks_test.cpp
+- [[in_gaps]] - code - tests/bricks_test.cpp
+- [[points_11]] - code - tests/bricks_test.cpp
+- [[redone]] - code - tests/bricks_test.cpp
+- [[report()]] - code - tests/bricks_test.cpp
+- [[string_44]] - code
+- [[unknown_3]] - code - tests/bricks_test.cpp
+- [[used_2]] - code - tests/bricks_test.cpp
+- [[worst_bound]] - code - tests/bricks_test.cpp
+- [[worst_error]] - code - tests/bricks_test.cpp
+- [[wrong_1]] - code - tests/bricks_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,16 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 175]]
-- 5 edges to [[_COMMUNITY_Community 240]]
-- 2 edges to [[_COMMUNITY_Community 339]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 173]]
 
 ## Top bridge nodes
-- [[expect_body()]] - degree 8, connects to 4 communities
-- [[draw()]] - degree 9, connects to 3 communities
-- [[rewrite()]] - degree 8, connects to 3 communities
-- [[vector_47]] - degree 6, connects to 3 communities
-- [[sheet()]] - degree 8, connects to 2 communities
+- [[compare()]] - degree 7, connects to 4 communities
+- [[report()]] - degree 5, connects to 3 communities
+- [[Tally_2]] - degree 12, connects to 2 communities

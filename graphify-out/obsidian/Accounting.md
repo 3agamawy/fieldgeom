@@ -35,7 +35,7 @@ struct Accounting {
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[instances_3]] - `defines` [EXTRACTED]
 - [[reported_1]] - `defines` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
-- [[used_3]] - `defines` [EXTRACTED]
+- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[used_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_62

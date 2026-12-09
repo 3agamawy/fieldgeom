@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 207"
-location: "L96"
+community: "Community 214"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_214
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:96)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:77)
 
 ```cpp
-  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  float turn[12];  // world to own axes, by rows of four. Only where it is not upright
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_214

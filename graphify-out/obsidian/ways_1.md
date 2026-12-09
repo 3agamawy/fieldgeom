@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 38"
-location: "L246"
+community: "Community 91"
+location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_91
 ---
 
 # ways
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:246](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:246)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:452](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:452)
 
 ```cpp
-  std::vector<Vec3> ways;
+  std::vector<PieceTangent> ways;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Walk]] - `defines` [EXTRACTED]
+- [[NearEdges]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_91

@@ -32,12 +32,12 @@ Where its members come from:
 - [[detail_1]] - code - include/fieldgeom/io/importer.h
 - [[extensions]] - code - include/fieldgeom/io/importer.h
 - [[format]] - code - include/fieldgeom/io/importer.h
-- [[int32_t_1]] - code
+- [[int32_t]] - code
 - [[lines]] - code - include/fieldgeom/io/importer.h
-- [[name_7]] - code - include/fieldgeom/io/importer.h
 - [[name_8]] - code - include/fieldgeom/io/importer.h
 - [[name_9]] - code - include/fieldgeom/io/importer.h
 - [[name_10]] - code - include/fieldgeom/io/importer.h
+- [[name_11]] - code - include/fieldgeom/io/importer.h
 - [[originating_system]] - code - include/fieldgeom/io/importer.h
 - [[part_5]] - code - include/fieldgeom/io/importer.h
 - [[path_3]] - code - include/fieldgeom/io/importer.h
@@ -47,12 +47,12 @@ Where its members come from:
 - [[schemas]] - code - include/fieldgeom/io/importer.h
 - [[source_2]] - code - include/fieldgeom/io/importer.h
 - [[source_3]] - code - include/fieldgeom/io/importer.h
-- [[string_10]] - code
+- [[string_14]] - code
 - [[time_stamp]] - code - include/fieldgeom/io/importer.h
 - [[to_parent]] - code - include/fieldgeom/io/importer.h
 - [[to_root]] - code - include/fieldgeom/io/importer.h
-- [[uint32_t_12]] - code
-- [[vector_19]] - code
+- [[uint32_t_11]] - code
+- [[vector_20]] - code
 - [[version_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
@@ -65,13 +65,13 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 87]]
 - 6 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 266]]
 - 3 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 300]]
-- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 266]]
 - 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 274]]

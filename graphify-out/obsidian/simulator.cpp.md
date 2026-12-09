@@ -474,7 +474,7 @@ Opening comment:
 - [[dot-prepare()]] - `contains` [EXTRACTED]
 - [[dot-run()_1]] - `contains` [EXTRACTED]
 - [[dot-simulate()_1]] - `contains` [EXTRACTED]
-- [[Clock_7]] - `contains` [EXTRACTED]
+- [[Clock_8]] - `contains` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Version_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -488,9 +488,9 @@ Opening comment:
 - [[fill()]] - `contains` [EXTRACTED]
 - [[frame_of()]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
-- [[simulator.h]] - `imports` [EXTRACTED]
+- [[simulator.h_1]] - `imports` [EXTRACTED]
 - [[since()_2]] - `contains` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

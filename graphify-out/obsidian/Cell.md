@@ -35,8 +35,8 @@ struct Cell {
 - [[evaluate()_5]] - `references` [EXTRACTED]
 - [[first_2]] - `defines` [EXTRACTED]
 - [[side_10]] - `defines` [EXTRACTED]
-- [[uint32_t_79]] - `references` [EXTRACTED]
-- [[x_10]] - `defines` [EXTRACTED]
+- [[uint32_t_80]] - `references` [EXTRACTED]
+- [[x_11]] - `defines` [EXTRACTED]
 - [[y_7]] - `defines` [EXTRACTED]
 - [[z_8]] - `defines` [EXTRACTED]
 

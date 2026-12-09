@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 337"
-location: "L61"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignBricks::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:61)
+`fg::api::DesignBricks::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:67)
 
 ```cpp
   std::shared_ptr<GpuEvaluator> get(std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:159):
+Defined at [src/api/gpu_evaluator.cpp:333](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:333):
 
 ```cpp
 std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
@@ -28,7 +28,7 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
   if (!tried_) {
     tried_ = true;
     try {
-      made_ = GpuEvaluator::create(scene_->field(), threads_, why_);
+      made_ = GpuEvaluator::create(scene_->field(), threads_, why_, memory_);
     } catch (const std::bad_alloc&) {
       why_ = "there is not enough memory for it";  // the reference needs far less
     }
@@ -47,7 +47,7 @@ std::shared_ptr<GpuEvaluator> DesignBricks::get(std::string& why) {
 - [[DesignBricks]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_72]] - `references` [EXTRACTED]
+- [[shared_ptr_28]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

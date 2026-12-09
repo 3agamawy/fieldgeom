@@ -36,14 +36,14 @@ struct PatchInfo {
 - [[describe()_3]] - `references` [EXTRACTED]
 - [[face_27]] - `defines` [EXTRACTED]
 - [[has_face]] - `defines` [EXTRACTED]
-- [[known_4]] - `defines` [EXTRACTED]
+- [[known_3]] - `defines` [EXTRACTED]
 - [[part_16]] - `defines` [EXTRACTED]
 - [[path_8]] - `defines` [EXTRACTED]
 - [[path_text()]] - `references` [EXTRACTED]
 - [[root_6]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
 - [[solid_11]] - `defines` [EXTRACTED]
-- [[uint32_t_52]] - `references` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[vector_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

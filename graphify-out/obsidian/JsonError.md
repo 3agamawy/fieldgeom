@@ -33,7 +33,7 @@ struct JsonError {
 - [[line_3]] - `defines` [EXTRACTED]
 - [[message]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_39]] - `references` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
+- [[uint32_t_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

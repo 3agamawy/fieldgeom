@@ -17,10 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Checker]] - `references` [EXTRACTED]
-- [[Tally]] - `references` [EXTRACTED]
-- [[face_count()_1]] - `references` [EXTRACTED]
-- [[face_exists()]] - `references` [EXTRACTED]
-- [[sample_leaf()]] - `references` [EXTRACTED]
+- [[CheckOptions]] - `references` [EXTRACTED]
+- [[FaceCheck]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

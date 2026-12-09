@@ -32,7 +32,7 @@ function Print({ print, name }: { print: Fingerprint; name?: string }) {
 
 ## Connections
 - [[Fold()]] - `calls` [EXTRACTED]
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Report()_1]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

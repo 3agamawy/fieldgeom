@@ -116,6 +116,6 @@ bool Reader::surface_box(Inst s, std::string_view face_text, brep::BSplineSurfac
 - [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_view_33]] - `references` [EXTRACTED]
+- [[string_view_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

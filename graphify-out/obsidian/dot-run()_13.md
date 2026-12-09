@@ -51,6 +51,6 @@ tags:
 - [[PatchCrossing]] - `references` [EXTRACTED]
 - [[PatchRay]] - `method` [EXTRACTED]
 - [[ray_may_meet()]] - `calls` [INFERRED]
-- [[vector_29]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

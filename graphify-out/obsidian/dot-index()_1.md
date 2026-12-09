@@ -32,7 +32,7 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:160](vscode://file
 - [[dot-need()]] - `calls` [EXTRACTED]
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[size_t_28]] - `references` [EXTRACTED]
 - [[string_view_17]] - `references` [EXTRACTED]
 - [[uint32_t_46]] - `references` [EXTRACTED]
 

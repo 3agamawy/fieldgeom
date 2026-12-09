@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 284"
+source_file: "tests/kernel_test.cpp"
+type: "code"
+community: "Community 30"
+location: "L125"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_30
 ---
 
 # span
@@ -13,37 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::span` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[kernel_test.cpp]] · [tests/kernel_test.cpp:125](vscode://file/C:/Users/3agamawy/fieldgeom/tests/kernel_test.cpp:125)
+
+```cpp
+  double span = 0.0;
+```
 <!-- context:end -->
 
 ## Connections
-- [[api_test.cpp]] - `imports` [EXTRACTED]
-- [[benchmain.cpp]] - `imports` [EXTRACTED]
-- [[brick_engine.h]] - `imports` [EXTRACTED]
-- [[brick_score.h]] - `imports` [EXTRACTED]
-- [[bricks.h]] - `imports` [EXTRACTED]
-- [[core_test.cpp]] - `imports` [EXTRACTED]
-- [[determinism_test.cpp]] - `imports` [EXTRACTED]
-- [[engine.h]] - `imports` [EXTRACTED]
-- [[evaluator.h]] - `imports` [EXTRACTED]
-- [[feature.h]] - `imports` [EXTRACTED]
-- [[freeform_trial.cpp]] - `imports` [EXTRACTED]
-- [[graph.h]] - `imports` [EXTRACTED]
-- [[history.h]] - `imports` [EXTRACTED]
-- [[kernel.h]] - `imports` [EXTRACTED]
-- [[oracle_test.cpp]] - `imports` [EXTRACTED]
-- [[own_frame.h]] - `imports` [EXTRACTED]
-- [[pack.h]] - `imports` [EXTRACTED]
-- [[part21.h]] - `imports` [EXTRACTED]
-- [[patch.h]] - `imports` [EXTRACTED]
-- [[patch_pieces.cpp]] - `imports` [EXTRACTED]
-- [[query.h]] - `imports` [EXTRACTED]
-- [[reader_impl.h]] - `imports` [EXTRACTED]
-- [[scene.cpp]] - `imports` [EXTRACTED]
-- [[scene.h]] - `imports` [EXTRACTED]
-- [[service.cpp]] - `imports` [EXTRACTED]
-- [[sha256.h]] - `imports` [EXTRACTED]
-- [[source.h]] - `imports` [EXTRACTED]
-- [[surface.cpp]] - `imports` [EXTRACTED]
+- [[Case_4]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -37,7 +37,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
 - [[any_place()_2]] - `calls` [EXTRACTED]
 - [[everything()]] - `calls` [EXTRACTED]
-- [[part_of()]] - `calls` [EXTRACTED]
+- [[part_of()_1]] - `calls` [EXTRACTED]
 - [[parts()]] - `calls` [EXTRACTED]
 - [[placed()_1]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]

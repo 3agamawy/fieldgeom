@@ -1,11 +1,11 @@
 ---
 type: community
-members: 9
+members: 14
 ---
 
 # Community 331
 
-**Members:** 9 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-version()]] - code - include/fieldgeom/api/engine.h
 - [[Answer_2]] - code - bench/freeform_trial.h
-- [[hi_16]] - code - bench/freeform_trial.h
+- [[ApiVersion]] - code - include/fieldgeom/api/engine.h
+- [[hi_18]] - code - bench/freeform_trial.h
 - [[int8_t]] - code
-- [[lo_17]] - code - bench/freeform_trial.h
+- [[lo_19]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
+- [[major_1]] - code - include/fieldgeom/api/engine.h
+- [[minor_1]] - code - include/fieldgeom/api/engine.h
 - [[open_5]] - code - bench/freeform_trial.h
+- [[patch_9]] - code - include/fieldgeom/api/engine.h
 - [[side_16]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
 - [[uint8_t_3]] - code
@@ -33,6 +38,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
+- [[ApiVersion]] - degree 7, connects to 2 communities
 - [[Answer_2]] - degree 9, connects to 1 community
+- [[dot-version()]] - degree 2, connects to 1 community

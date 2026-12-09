@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 109"
-location: "L132"
+community: "Community 83"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_83
 ---
 
 # .gpu()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::gpu` · in [[engine.h]] · [include/fieldgeom/api/engine.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:132)
+`fg::api::SurfaceJob::gpu` · in [[engine.h]] · [include/fieldgeom/api/engine.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:139)
 
 ```cpp
   const GpuUse& gpu() const;  // after wait()
@@ -24,4 +24,4 @@ tags:
 ## Connections
 - [[SurfaceJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_83

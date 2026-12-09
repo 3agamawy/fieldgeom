@@ -28,9 +28,9 @@ struct Case {
 ## Connections
 - [[Params_3]] - `references` [EXTRACTED]
 - [[Shape_8]] - `references` [EXTRACTED]
-- [[at()]] - `references` [EXTRACTED]
+- [[at()_1]] - `references` [EXTRACTED]
 - [[cases()]] - `references` [EXTRACTED]
-- [[inside()_1]] - `references` [EXTRACTED]
+- [[inside()_2]] - `references` [EXTRACTED]
 - [[k]] - `defines` [EXTRACTED]
 - [[label()]] - `references` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]

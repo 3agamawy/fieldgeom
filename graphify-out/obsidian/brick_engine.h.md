@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
-community: "Community 284"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_310
 ---
 
 # brick_engine.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 101 lines
+File [include/fieldgeom/gpu/brick_engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h) · 115 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `793ac57d4` · Toolpaths can stay on the GPU, and a test of the GPU alone
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
@@ -36,7 +37,7 @@ Opening comment:
 // use it, and without the toolkit it still builds: create() then returns null and says why.
 ```
 
-> [!abstract]- Full source (101 lines)
+> [!abstract]- Full source (115 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -70,6 +71,13 @@ Opening comment:
 >
 > // How many graphics cards there are.
 > int devices();
+> // The bytes free on a card now. 0 when that cannot be told.
+> std::size_t free_memory(int device = 0);
+> // No limit on the bytes an engine may take on its card.
+> inline constexpr std::size_t kNoLimit = ~std::size_t{0};
+> // Did an engine fail because its card, or the bytes it was allowed, had no more room? Then a
+> // smaller piece of work may still go.
+> bool short_of_memory(const std::string& why);
 >
 > // Solid number `solid` of a list, in a place: `at` is its own frame in the world, `box` its box in
 > // that frame. The same solid may stand in many places.
@@ -81,12 +89,14 @@ Opening comment:
 >
 > class BrickEngine {
 >  public:
->   // Takes over bricks that the processor has built. `device` is below devices().
+>   // Takes over bricks that the processor has built. `device` is below devices(). `limit`: the
+>   // bytes the engine may take on the card, for everything it keeps there, or kNoLimit.
 >   static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why,
->                                              int device = 0);
+>                                              int device = 0, std::size_t limit = kNoLimit);
 >   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
 >   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
->                                             std::string& why, int device = 0);
+>                                             std::string& why, int device = 0,
+>                                             std::size_t limit = kNoLimit);
 >   // Several solids on one card, answered as one (brep/brick_scene.h). Answer::solid and
 >   // Score::solid are then numbers of places.
 >   static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
@@ -95,6 +105,11 @@ Opening comment:
 >   static std::unique_ptr<BrickEngine> empty(std::string& why, int device = 0);
 >   virtual ~BrickEngine() = default;
 >   virtual std::string device() const = 0;
+>   // The bytes it takes on the card now.
+>   virtual std::size_t bytes() const = 0;
+>   // In place of its bricks, another part of the same bricks (brep::split_bricks()). The tables
+>   // stay. Only for an engine of one solid where it was read, made by create().
+>   virtual bool swap(const brep::Bricks& part, std::string& why) = 0;
 >   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
 >   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
 >                         BrickTimes& times, std::string& why) = 0;
@@ -156,20 +171,21 @@ Opening comment:
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
+- [[formula_17]] - `imports` [EXTRACTED]
 - [[formula_evaluator.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
-- [[memory_6]] - `imports` [EXTRACTED]
+- [[memory_7]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
-- [[primformula.h]] - `imports` [EXTRACTED]
 - [[score.cpp]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[simulator.h_1]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_310

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 57
+members: 53
 ---
 
 # Community 28
 
-**Members:** 57 nodes
+**Members:** 53 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -36,41 +36,37 @@ Where its members come from:
 - [[dot-plate()]] - code - src/compile/formula_edges.cpp
 - [[dot-point()]] - code - src/compile/formula_edges.cpp
 - [[dot-run()_7]] - code - src/compile/formula_edges.cpp
+- [[dot-set()]] - code - src/compile/formula_edges.cpp
 - [[dot-walk()_1]] - code - src/compile/formula_edges.cpp
-- [[Active]] - code - include/fieldgeom/prim/formula.h
-- [[Edge_15]] - code
+- [[Edge_12]] - code
 - [[Finder]] - code - src/compile/formula_edges.cpp
+- [[Kind]] - code - src/compile/formula_edges.cpp
 - [[Piece_4]] - code - src/compile/formula_edges.cpp
-- [[Shape_16]] - code
+- [[Shape_18]] - code
 - [[Surface_2]] - code - src/compile/formula_edges.cpp
-- [[Trace]] - code - src/compile/formula_edges.cpp
 - [[View_13]] - code
 - [[all_]] - code - src/compile/formula_edges.cpp
 - [[box__1]] - code - src/compile/formula_edges.cpp
 - [[c_5]] - code - src/compile/formula_edges.cpp
-- [[dr]] - code - src/compile/formula_edges.cpp
-- [[dz_1]] - code - src/compile/formula_edges.cpp
-- [[face_21]] - code - src/compile/formula_edges.cpp
+- [[face_20]] - code - src/compile/formula_edges.cpp
 - [[from_3]] - code - src/compile/formula_edges.cpp
-- [[load]] - code - include/fieldgeom/prim/formula.h
+- [[kBall]] - code - src/compile/formula_edges.cpp
+- [[kCone_1]] - code - src/compile/formula_edges.cpp
+- [[kCylinder_1]] - code - src/compile/formula_edges.cpp
+- [[kPlane_1]] - code - src/compile/formula_edges.cpp
+- [[kRing]] - code - src/compile/formula_edges.cpp
 - [[middle_]] - code - src/compile/formula_edges.cpp
-- [[n_3]] - code - src/compile/formula_edges.cpp
+- [[n_4]] - code - src/compile/formula_edges.cpp
 - [[near__2]] - code - src/compile/formula_edges.cpp
 - [[r_2]] - code - src/compile/formula_edges.cpp
-- [[r_3]] - code - src/compile/formula_edges.cpp
-- [[radius_5]] - code - src/compile/formula_edges.cpp
-- [[round_3]] - code - src/compile/formula_edges.cpp
-- [[run_1]] - code - include/fieldgeom/prim/formula.h
 - [[size__4]] - code - src/compile/formula_edges.cpp
 - [[step_4]] - code - src/compile/formula_edges.cpp
 - [[surfaces_]] - code - src/compile/formula_edges.cpp
 - [[to_5]] - code - src/compile/formula_edges.cpp
-- [[tube_1]] - code - src/compile/formula_edges.cpp
-- [[uint32_t_55]] - code
-- [[uint64_t_20]] - code
-- [[vector_69]] - code
+- [[tube]] - code - src/compile/formula_edges.cpp
+- [[uint32_t_54]] - code
+- [[vector_71]] - code
 - [[view__1]] - code - src/compile/formula_edges.cpp
-- [[z_15]] - code - src/compile/formula_edges.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,24 +77,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 19 edges to [[_COMMUNITY_Community 320]]
-- 2 edges to [[_COMMUNITY_Community 163]]
+- 6 edges to [[_COMMUNITY_Community 211]]
 - 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 249]]
 - 1 edge to [[_COMMUNITY_Community 214]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 253]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 338]]
-- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 299]]
 - 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
-- [[Active]] - degree 16, connects to 6 communities
-- [[Finder]] - degree 42, connects to 4 communities
+- [[Finder]] - degree 42, connects to 5 communities
 - [[Surface_2]] - degree 25, connects to 3 communities
 - [[dot-plate()]] - degree 7, connects to 3 communities
-- [[dot-blank()]] - degree 9, connects to 2 communities
+- [[dot-find_pairs()]] - degree 10, connects to 2 communities
+- [[dot-clear_around()]] - degree 9, connects to 2 communities

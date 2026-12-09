@@ -106,7 +106,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[dot-setRange()]] - `calls` [EXTRACTED]
 - [[App()]] - `calls` [EXTRACTED]
 - [[Readout()_1]] - `calls` [EXTRACTED]
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Report()_1]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
 - [[Tree()]] - `calls` [EXTRACTED]

@@ -30,7 +30,7 @@ function Issues({ list }: { list: Issue[] }) {
 <!-- context:end -->
 
 ## Connections
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Report()_1]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

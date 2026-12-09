@@ -50,7 +50,7 @@ FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::ui
 - [[ended_well()]] - `calls` [EXTRACTED]
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_41]] - `references` [EXTRACTED]
-- [[uint8_t_8]] - `references` [EXTRACTED]
+- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[uint8_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

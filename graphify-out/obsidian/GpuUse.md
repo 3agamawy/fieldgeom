@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 72"
-location: "L48"
+community: "Community 197"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_197
 ---
 
 # GpuUse
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:48)
+`fg::api::GpuUse` · in [[engine.h]] · [include/fieldgeom/api/engine.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:51)
 
 ```cpp
 // What the graphics card did for a job.
@@ -24,8 +24,12 @@ struct GpuUse {
   std::string device;        // its name
   double preparing = 0.0;    // seconds to bring the solids there, when this job had to
   std::uint64_t points = 0;  // points it was asked about
-  std::uint64_t left = 0;    // those the reference answered, because the card could not
+  std::uint64_t left = 0;    // those the processor answered, because the card could not
   double asking = 0.0;       // seconds that took
+  // The parts of space the bricks were cut into, because the card could not hold them all at
+  // once: 1 when it could. They go to the card one after the other.
+  std::uint32_t groups = 0;
+  std::uint64_t memory = 0;  // bytes the bricks and their tables take there, all parts together
 };
 ```
 <!-- context:end -->
@@ -35,20 +39,18 @@ struct GpuUse {
 - [[4 (B). A part never loses the whole GPU for lack of memory]] - `references` [INFERRED]
 - [[FormulaEvaluator]] - `references` [EXTRACTED]
 - [[FormulaEvaluatoruse()]] - `references` [EXTRACTED]
-- [[GpuEvaluatoruse()]] - `references` [EXTRACTED]
 - [[asking]] - `defines` [EXTRACTED]
 - [[device_1]] - `defines` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
-- [[gpu_json()]] - `references` [EXTRACTED]
-- [[impl__1]] - `references` [EXTRACTED]
-- [[left_3]] - `defines` [EXTRACTED]
-- [[points_19]] - `defines` [EXTRACTED]
+- [[groups]] - `defines` [EXTRACTED]
+- [[left_2]] - `defines` [EXTRACTED]
+- [[memory_4]] - `defines` [EXTRACTED]
+- [[points_10]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
-- [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_89]] - `references` [EXTRACTED]
-- [[surface_pack()]] - `references` [EXTRACTED]
-- [[uint64_t_35]] - `references` [EXTRACTED]
-- [[used_5]] - `defines` [EXTRACTED]
-- [[why_6]] - `defines` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
+- [[used_1]] - `defines` [EXTRACTED]
+- [[why_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_197

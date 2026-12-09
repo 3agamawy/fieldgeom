@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 162"
-location: "L57"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine::device` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:57)
+`fg::gpu::BrickEngine::device` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:66)
 
 ```cpp
   virtual std::string device() const = 0;

@@ -27,7 +27,7 @@ double to_segment(const Vec3& a, const Vec3& b, const Vec3& p) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_8]] - `calls` [EXTRACTED]
+- [[TEST()_10]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[to_stand_in()]] - `calls` [EXTRACTED]

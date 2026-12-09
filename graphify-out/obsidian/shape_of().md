@@ -50,7 +50,7 @@ Shape shape_of(const Leaf& leaf) {
 - [[dot-join()_1]] - `calls` [EXTRACTED]
 - [[dot-mid()_1]] - `calls` [INFERRED]
 - [[Leaf_11]] - `references` [EXTRACTED]
-- [[Shape_11]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

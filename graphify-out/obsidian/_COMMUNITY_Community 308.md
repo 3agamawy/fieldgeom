@@ -23,8 +23,8 @@ Where its members come from:
 - [[bad]] - code - bench/freeform_trial.cu
 - [[search()]] - code - bench/freeform_trial.cu
 - [[since()_3]] - code - bench/freeform_trial.cu
-- [[size_t_37]] - code
-- [[string_64]] - code
+- [[size_t_38]] - code
+- [[string_70]] - code
 - [[time_point_3]] - code
 - [[vector_76]] - code
 

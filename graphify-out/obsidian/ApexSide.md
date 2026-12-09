@@ -38,7 +38,7 @@ struct ApexSide {
 ## Connections
 - [[Tri]] - `references` [EXTRACTED]
 - [[apex_side()]] - `references` [EXTRACTED]
-- [[clear]] - `defines` [EXTRACTED]
+- [[clear_1]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[in_2]] - `defines` [EXTRACTED]
 

@@ -48,8 +48,8 @@ in [[shape.cpp]] · [src/graph/shape.cpp:386](vscode://file/C:/Users/3agamawy/fi
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Reader_1]] - `method` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_32]] - `references` [EXTRACTED]
 - [[type_name()]] - `calls` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

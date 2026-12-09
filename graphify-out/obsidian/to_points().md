@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 175"
 location: "L677"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_175
 ---
 
 # to_points()
@@ -31,6 +31,6 @@ double to_points(const std::vector<Vec3>& points, Vec3 p) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_175

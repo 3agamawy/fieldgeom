@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 131"
-location: "L800"
+community: "Community 82"
+location: "L850"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_82
 ---
 
 # .solids()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:800](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:800)
+`fg::gpu::Engine::solids` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:850](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:850)
 
 ```text
   Solids solids() const { return {view_, placed_.data(), places_, designs_.data()}; }
@@ -27,4 +27,4 @@ tags:
 - [[Engine]] - `method` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_82

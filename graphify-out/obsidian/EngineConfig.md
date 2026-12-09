@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 88"
+community: "Community 261"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_261
 ---
 
 # EngineConfig
@@ -24,6 +24,9 @@ struct EngineConfig {
   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
   bool gpu = false;
+  // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
+  // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+  std::uint64_t gpu_memory = 0;
 };
 ```
 <!-- context:end -->
@@ -34,6 +37,8 @@ struct EngineConfig {
 - [[Enginecreate()]] - `references` [EXTRACTED]
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[gpu_1]] - `defines` [EXTRACTED]
+- [[gpu_memory]] - `defines` [EXTRACTED]
 - [[threads_6]] - `defines` [EXTRACTED]
+- [[uint64_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_261

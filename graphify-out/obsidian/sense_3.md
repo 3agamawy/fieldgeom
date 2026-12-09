@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 60"
-location: "L34"
+community: "Community 91"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_91
 ---
 
 # sense
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:34)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:95)
 
 ```cpp
-  float stretch;       // a step of 1 in the plane of the parameters is at most this long
-  float sense;         // +1: the cross product of the derivatives points out of the solid
+  std::vector<Box3> parts;  // freeform: boxes that together hold the face
+  double sense = 1.0;       // +1: the face's normal is its surface's normal. -1: the opposite
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_2]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_91

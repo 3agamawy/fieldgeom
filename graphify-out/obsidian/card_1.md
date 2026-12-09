@@ -17,7 +17,7 @@ tags:
 in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:35)
 
 ```cpp
-  std::unique_ptr<gpu::BrickEngine> card;
+  mutable std::unique_ptr<gpu::BrickEngine> card;
 ```
 <!-- context:end -->
 

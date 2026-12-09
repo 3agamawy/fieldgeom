@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 40"
+community: "Community 310"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_310
 ---
 
 # engine.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 207 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 214 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
@@ -39,7 +40,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (207 lines)
+> [!abstract]- Full source (214 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -85,6 +86,9 @@ Opening comment:
 >   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
 >   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
 >   bool gpu = false;
+>   // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
+>   // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+>   std::uint64_t gpu_memory = 0;
 > };
 >
 > // What the graphics card did for a job.
@@ -94,8 +98,12 @@ Opening comment:
 >   std::string device;        // its name
 >   double preparing = 0.0;    // seconds to bring the solids there, when this job had to
 >   std::uint64_t points = 0;  // points it was asked about
->   std::uint64_t left = 0;    // those the reference answered, because the card could not
+>   std::uint64_t left = 0;    // those the processor answered, because the card could not
 >   double asking = 0.0;       // seconds that took
+>   // The parts of space the bricks were cut into, because the card could not hold them all at
+>   // once: 1 when it could. They go to the card one after the other.
+>   std::uint32_t groups = 0;
+>   std::uint64_t memory = 0;  // bytes the bricks and their tables take there, all parts together
 > };
 >
 > enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
@@ -268,7 +276,6 @@ Opening comment:
 - [[SimulateJob]] - `contains` [EXTRACTED]
 - [[Simulator_1]] - `contains` [EXTRACTED]
 - [[SurfaceJob]] - `contains` [EXTRACTED]
-- [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
@@ -286,7 +293,7 @@ Opening comment:
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
-- [[memory_6]] - `imports` [EXTRACTED]
+- [[memory_7]] - `imports` [EXTRACTED]
 - [[mesh_test.cpp]] - `imports` [EXTRACTED]
 - [[native.cpp]] - `imports` [EXTRACTED]
 - [[oracle_test.cpp]] - `imports` [EXTRACTED]
@@ -296,9 +303,10 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
+- [[simulate_1]] - `imports` [EXTRACTED]
 - [[simulate.cpp]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_33]] - `imports` [EXTRACTED]
+- [[span_34]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
@@ -306,4 +314,4 @@ Opening comment:
 - [[vector_122]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_310

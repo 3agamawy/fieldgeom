@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 262"
+community: "Community 239"
 location: "L77"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_262
+  - community/Community_239
 ---
 
 # .SetUp()
@@ -36,4 +36,4 @@ in [[service_test.cpp]] · [tests/service_test.cpp:77](vscode://file/C:/Users/3a
 - [[dot-start()]] - `calls` [INFERRED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_262
+#graphify/code #graphify/INFERRED #community/Community_239

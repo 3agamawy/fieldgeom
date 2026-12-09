@@ -29,7 +29,7 @@ inline std::size_t cell(const std::vector<double>& cuts, double t, double& in) {
 
 ## Connections
 - [[patch_math.h]] - `contains` [EXTRACTED]
-- [[size_t_33]] - `references` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[size_t_35]] - `references` [EXTRACTED]
+- [[vector_72]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

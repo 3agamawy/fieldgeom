@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 14
 ---
 
 # Community 196
 
-**Members:** 19 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ACornerWrittenTwiceIsOneCorner]] - code
-- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - code
-- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - code
-- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - code
-- [[ASlitInsideAFaceBoundsNothing]] - code
-- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - code
-- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - code
-- [[Loop_3]] - code
-- [[Model_8]] - code
-- [[TEST()_7]] - code - tests/shell_test.cpp
-- [[Touching]] - code - tests/shell_test.cpp
-- [[at_14]] - code - tests/shell_test.cpp
-- [[in_box()]] - code - tests/shell_test.cpp
-- [[in_disc()]] - code - tests/shell_test.cpp
-- [[name_14]] - code - tests/shell_test.cpp
-- [[profile_3]] - code - tests/shell_test.cpp
-- [[same()]] - code - tests/shell_test.cpp
-- [[touching()]] - code - tests/shell_test.cpp
-- [[turn()_1]] - code - tests/shell_test.cpp
+- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
+- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
+- [[IAffine]] - code - include/fieldgeom/core/ivec.h
+- [[Placement]] - code - include/fieldgeom/compile/program.h
+- [[back]] - code - include/fieldgeom/compile/program.h
+- [[c_2]] - code - include/fieldgeom/core/ivec.h
+- [[g_1]] - code - include/fieldgeom/compile/program.h
+- [[identity]] - code - include/fieldgeom/compile/program.h
+- [[m_2]] - code - include/fieldgeom/core/ivec.h
+- [[stretch_4]] - code - include/fieldgeom/compile/program.h
+- [[then()]] - code - include/fieldgeom/core/ivec.h
+- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
+- [[to_local]] - code - include/fieldgeom/compile/program.h
+- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,16 +37,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 177]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 322]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 334]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 18, connects to 5 communities
-- [[Touching]] - degree 7, connects to 3 communities
-- [[touching()]] - degree 6, connects to 2 communities
-- [[in_box()]] - degree 3, connects to 1 community
-- [[in_disc()]] - degree 3, connects to 1 community
+- [[IAffine]] - degree 14, connects to 5 communities
+- [[world_to_frame()]] - degree 6, connects to 4 communities
+- [[Placement]] - degree 9, connects to 3 communities
+- [[dot-apply()_1]] - degree 5, connects to 3 communities
+- [[then()]] - degree 4, connects to 2 communities

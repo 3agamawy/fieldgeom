@@ -18,6 +18,7 @@ File [src/api/engine.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engi
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
@@ -180,7 +181,7 @@ Recent commits:
 >
 > Engine::Engine(const EngineConfig& config)
 >     : config_(config),
->       keeper_(config.gpu ? std::make_shared<GpuKeeper>() : nullptr),
+>       keeper_(config.gpu ? std::make_shared<GpuKeeper>(config.gpu_memory) : nullptr),
 >       simulator_(std::make_shared<Simulator>(config.gpu)) {}
 >
 > // What every job has: its progress, its cancel flag, its failure and its thread.
@@ -610,11 +611,11 @@ Recent commits:
 - [[formula_17]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
 - [[job.h]] - `imports` [EXTRACTED]
-- [[mutex_15]] - `imports` [EXTRACTED]
+- [[mutex_16]] - `imports` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[to_string()_2]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 

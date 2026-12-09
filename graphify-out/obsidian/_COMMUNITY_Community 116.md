@@ -57,14 +57,15 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_Community 284]]
 - 7 edges to [[_COMMUNITY_Community 190]]
 - 5 edges to [[_COMMUNITY_Community 320]]
-- 4 edges to [[_COMMUNITY_Community 56]]
 - 4 edges to [[_COMMUNITY_Community 153]]
+- 3 edges to [[_COMMUNITY_Community 56]]
 - 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 158]]
 - 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 155]]
 
 ## Top bridge nodes
-- [[Control]] - degree 34, connects to 7 communities
+- [[Control]] - degree 34, connects to 8 communities
 - [[SurfacePoint]] - degree 10, connects to 3 communities
 - [[low_point()]] - degree 6, connects to 2 communities
 - [[one_low_point()]] - degree 5, connects to 2 communities

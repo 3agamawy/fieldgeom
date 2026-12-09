@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 111"
-location: "L316"
+community: "Community 82"
+location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_82
 ---
 
 # later
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:316](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:316)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:338](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:338)
 
 ```text
   Later later;
@@ -24,4 +24,4 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:316](vscode://file/C:/Users/3
 ## Connections
 - [[Saved]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_82

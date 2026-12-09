@@ -41,6 +41,7 @@ struct Program {
 - [[dot-draw()]] - `references` [EXTRACTED]
 - [[dot-exact()_1]] - `references` [EXTRACTED]
 - [[dot-field()_1]] - `references` [EXTRACTED]
+- [[dot-in_parts()]] - `references` [EXTRACTED]
 - [[dot-simple()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Builder]] - `references` [EXTRACTED]

@@ -15,20 +15,20 @@ Where its members come from:
 
 ## Members
 - [[RayHit]] - code - include/fieldgeom/query/query.h
-- [[Sample_11]] - code
+- [[Sample_12]] - code
 - [[SliceRequest]] - code - include/fieldgeom/query/query.h
 - [[certain]] - code - include/fieldgeom/query/query.h
 - [[height]] - code - include/fieldgeom/query/query.h
 - [[hit_1]] - code - include/fieldgeom/query/query.h
 - [[nx]] - code - include/fieldgeom/query/query.h
 - [[ny]] - code - include/fieldgeom/query/query.h
-- [[plane_2]] - code - include/fieldgeom/query/query.h
-- [[point_3]] - code - include/fieldgeom/query/query.h
-- [[sample_12]] - code - include/fieldgeom/query/query.h
+- [[plane_3]] - code - include/fieldgeom/query/query.h
+- [[point_4]] - code - include/fieldgeom/query/query.h
+- [[sample_13]] - code - include/fieldgeom/query/query.h
 - [[started_inside]] - code - include/fieldgeom/query/query.h
 - [[steps_1]] - code - include/fieldgeom/query/query.h
 - [[t_2]] - code - include/fieldgeom/query/query.h
-- [[uint32_t_30]] - code
+- [[uint32_t_28]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 - [[within]] - code - include/fieldgeom/query/query.h
 
@@ -40,9 +40,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 310]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 322]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 187]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 262"
+community: "Community 239"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_239
 ---
 
 # .url()
@@ -21,7 +21,7 @@ tags:
   std::string url() const;         // for the browser, with the key
 ```
 
-Defined at [apps/service/service.cpp:722](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:722):
+Defined at [apps/service/service.cpp:723](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:723):
 
 ```cpp
 std::string Service::url() const {
@@ -33,6 +33,6 @@ std::string Service::url() const {
 ## Connections
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_239

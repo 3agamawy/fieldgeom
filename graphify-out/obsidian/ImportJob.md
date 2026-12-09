@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 83"
-location: "L89"
+community: "Community 88"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_88
 ---
 
 # ImportJob
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImportJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:89)
+`fg::api::ImportJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:96)
 
 ```cpp
 // Reading a model.
@@ -42,4 +42,4 @@ class ImportJob final : public Job {
 - [[R7 an import job runs on its own thread, polls for cancel and publishes its result only on success]] - `rationale_for` [INFERRED]
 - [[engine.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -65,6 +65,7 @@ tags:
 - [[dot-write()_3]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
 - [[FG_HD_7]] - `references` [EXTRACTED]
+- [[FG_HD_8]] - `references` [EXTRACTED]
 - [[corner_of()]] - `calls` [EXTRACTED]
 - [[distance_error()]] - `calls` [INFERRED]
 - [[grow()_3]] - `calls` [INFERRED]

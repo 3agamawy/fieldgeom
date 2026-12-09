@@ -28,7 +28,7 @@ inline Scene random_scene(std::mt19937_64& rng, const SceneOptions& options = {}
 ## Connections
 - [[Scene_1]] - `references` [EXTRACTED]
 - [[TEST()_21]] - `calls` [INFERRED]
-- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[mt19937_64_8]] - `references` [EXTRACTED]
 - [[random_tree()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 

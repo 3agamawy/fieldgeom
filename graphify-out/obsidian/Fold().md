@@ -27,7 +27,7 @@ function Fold({ title, open = false, children, className }: { title: ReactNode; 
 ## Connections
 - [[Places()]] - `calls` [EXTRACTED]
 - [[Print()]] - `calls` [EXTRACTED]
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Report()_1]] - `calls` [EXTRACTED]
 - [[Tree()]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 

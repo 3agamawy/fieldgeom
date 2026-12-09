@@ -2,7 +2,7 @@
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
 community: "Community 337"
-location: "L84"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:84)
+`fg::api::GpuKeeper::get` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:92](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:92)
 
 ```cpp
   std::shared_ptr<CardEvaluator> get(const std::shared_ptr<const Scene>& scene, Way way,
                                      unsigned threads, std::string& why);
 ```
 
-Defined at [src/api/gpu_evaluator.cpp:177](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:177):
+Defined at [src/api/gpu_evaluator.cpp:351](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:351):
 
 ```cpp
 std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>& scene, Way way,
@@ -29,7 +29,7 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
   const std::lock_guard<std::mutex> lock(mutex_);
   if (program_ != scene->program) {
     kept_ = {};  // the room on the card first
-    bricks_ = std::make_shared<DesignBricks>(scene, threads);
+    bricks_ = std::make_shared<DesignBricks>(scene, threads, memory_);
     program_ = scene->program;
   }
   const bool design = scene->faces != nullptr;
@@ -56,10 +56,10 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
-- [[Scene_20]] - `references` [EXTRACTED]
+- [[Scene_21]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_72]] - `references` [EXTRACTED]
+- [[shared_ptr_28]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

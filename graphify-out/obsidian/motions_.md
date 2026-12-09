@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.h]] · [src/api/simulator.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:64)
+[src/api/simulator.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:64)
 
 ```cpp
   std::vector<std::unique_ptr<gpu::BrickEngine>> cards_;  // each with everything that stands

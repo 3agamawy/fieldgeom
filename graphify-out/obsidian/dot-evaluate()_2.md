@@ -2,7 +2,7 @@
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
 community: "Community 131"
-location: "L546"
+location: "L569"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:546](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:546)
+`fg::gpu::Engine::evaluate` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:569](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:569)
 
 ```text
   bool evaluate(std::uint32_t design, std::span<const Vec3> points,
@@ -58,19 +58,21 @@ tags:
 - [[dot-check()]] - `calls` [INFERRED]
 - [[dot-data()_2]] - `calls` [EXTRACTED]
 - [[dot-in_pieces()]] - `calls` [EXTRACTED]
+- [[dot-limit()]] - `calls` [INFERRED]
 - [[dot-none_again()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
+- [[dot-room()_4]] - `calls` [INFERRED]
 - [[dot-solids()_1]] - `calls` [EXTRACTED]
 - [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[dot-why()_1]] - `calls` [INFERRED]
-- [[Answer_7]] - `references` [EXTRACTED]
+- [[Answer_8]] - `references` [EXTRACTED]
 - [[BrickTimes]] - `references` [EXTRACTED]
 - [[Engine]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 - [[since()]] - `calls` [EXTRACTED]
-- [[span_4]] - `references` [EXTRACTED]
-- [[string_8]] - `references` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
+- [[uint32_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

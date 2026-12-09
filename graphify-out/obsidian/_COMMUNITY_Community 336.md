@@ -15,11 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_13]] - code - include/fieldgeom/brep/brick_tree.h
+- [[count_12]] - code - include/fieldgeom/brep/brick_tree.h
 - [[error_5]] - code - include/fieldgeom/brep/brick_tree.h
 - [[side_18]] - code - include/fieldgeom/brep/brick_tree.h
 - [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +29,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[Fate]] - degree 8, connects to 2 communities
+- [[Fate]] - degree 8, connects to 3 communities

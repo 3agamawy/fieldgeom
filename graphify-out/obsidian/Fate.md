@@ -28,11 +28,11 @@ struct Fate {
 ## Connections
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
-- [[count_13]] - `defines` [EXTRACTED]
+- [[count_12]] - `defines` [EXTRACTED]
 - [[error_5]] - `defines` [EXTRACTED]
 - [[side_18]] - `defines` [EXTRACTED]
 - [[split_1]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[words_1]] - `defines` [EXTRACTED]
+- [[words_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_336

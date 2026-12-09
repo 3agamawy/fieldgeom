@@ -40,7 +40,7 @@ tags:
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_2]] - `calls` [INFERRED]
+- [[cross()_1]] - `calls` [INFERRED]
 - [[point_at()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

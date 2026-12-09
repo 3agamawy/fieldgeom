@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Simulator::Solid` · in [[simulator.h]] · [src/api/simulator.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:31)
+`fg::api::Simulator::Solid` · [src/api/simulator.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:31)
 
 ```cpp
   // A solid that is ready.
@@ -30,13 +30,13 @@ tags:
 ## Connections
 - [[BrickEngine]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[FaceSet_3]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[Simulator]] - `contains` [EXTRACTED]
 - [[bricks_1]] - `defines` [EXTRACTED]
 - [[cards]] - `defines` [EXTRACTED]
-- [[set_1]] - `defines` [EXTRACTED]
+- [[set_2]] - `defines` [EXTRACTED]
 - [[shared_ptr_7]] - `references` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[vector_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

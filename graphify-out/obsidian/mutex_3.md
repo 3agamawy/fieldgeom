@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 248"
+community: "Community 221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_221
 ---
 
 # mutex
@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[DesignBricks]] - `references` [EXTRACTED]
-- [[FormulaCard]] - `references` [EXTRACTED]
-- [[GpuKeeper]] - `references` [EXTRACTED]
+- [[DesignEvaluator]] - `references` [EXTRACTED]
+- [[JobCore]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_221

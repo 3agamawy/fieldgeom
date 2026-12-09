@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 705 lines
+File [tests/bricks_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp) · 760 lines
 
 Recent commits:
 
+- 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `0d12a35c9` · Tests: a file with gaps goes through the GPU tests
 - 2026-12-07 · `ff1c3f2cb` · Tests: a limit on leftover points, and a solid inside another
@@ -34,7 +35,7 @@ Opening comment:
 // brute force and rays.
 ```
 
-> [!abstract]- Full source (705 lines)
+> [!abstract]- Full source (760 lines)
 > ```cpp
 > // Tests for the bricks of an imported solid (docs/specs/STEP4.md). The float32 answers are held
 > // against the float64 reference, which the tests of face_set_test.cpp hold against formulas,
@@ -270,6 +271,61 @@ Opening comment:
 >   }
 >   std::cout << "[ measured ] the graphics card and the processor give the same bits at "
 >             << points_in_all << " points of " << std::size(kModels) << " parts\n";
+> }
+>
+> // A card that cannot hold all the bricks takes them a part of the cube at a time
+> // (plans/VIEWER_FIXES.md, item 4). A part answers its points with the bits of the whole. A point
+> // whose walk to a known side leaves the part is left to the whole: never answered otherwise.
+> TEST(Bricks, APartOfTheCubeAnswersWithTheBitsOfTheWhole) {
+>   const unsigned threads = std::max(1U, std::thread::hardware_concurrency());
+>   std::size_t points = 0;
+>   std::size_t same = 0;
+>   std::size_t left = 0;
+>   for (const char* file : {"bracket.stp", "cylinder_cut.stp", "bracket_bspline.stp", "torus.stp",
+>                            "box_void.stp", "cone_apex.stp", "box_displaced_vertex.stp"}) {
+>     const auto whole = bricks_of(file);
+>     ASSERT_NE(whole, nullptr) << file;
+>     std::mt19937_64 rng(kSeed + 9);
+>     const std::vector<Vec3> at = points_of(*whole, rng, full_tier() ? 100000 : 10000);
+>     std::vector<brick::Answer> want(at.size());
+>     evaluate(*whole, at, want, threads);
+>     for (int level = 1; level <= 2; ++level) {
+>       const std::vector<Bricks> parts = fg::brep::split_bricks(*whole, level);
+>       ASSERT_EQ(parts.size(), std::size_t{1} << (3 * level)) << file;
+>       std::vector<std::vector<std::size_t>> of(parts.size());
+>       for (std::size_t i = 0; i < at.size(); ++i) {
+>         const std::int64_t k = fg::brep::part_of(*whole, level, at[i]);
+>         if (k < 0) {
+>           EXPECT_EQ(want[i].state, brick::kAskReference) << file << ": outside the cube";
+>           continue;
+>         }
+>         of[static_cast<std::size_t>(k)].push_back(i);
+>       }
+>       for (std::size_t k = 0; k < parts.size(); ++k) {
+>         std::vector<Vec3> here;
+>         for (const std::size_t i : of[k]) {
+>           here.push_back(at[i]);
+>         }
+>         std::vector<brick::Answer> got(here.size());
+>         evaluate(parts[k], here, got, threads);
+>         for (std::size_t j = 0; j < here.size(); ++j) {
+>           const brick::Answer& w = want[of[k][j]];
+>           ++points;
+>           if (std::memcmp(&got[j], &w, sizeof(brick::Answer)) == 0) {
+>             ++same;
+>             continue;
+>           }
+>           ++left;
+>           EXPECT_EQ(got[j].state, brick::kAskReference)
+>               << file << ", level " << level << ", part " << k << ": " << got[j].value << " +- "
+>               << got[j].bound << " against " << w.value << " +- " << w.bound;
+>         }
+>       }
+>     }
+>   }
+>   std::cout << "[ measured ] parts of the cube gave the bits of the whole at " << same << " of "
+>             << points << " points, and left " << left << " to the whole\n";
+>   EXPECT_GT(same, 0U);
 > }
 >
 > // The card also builds the bricks, with the same steps and the same bits.
@@ -748,17 +804,17 @@ Opening comment:
 - [[Group_2]] - `contains` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
-- [[TEST()_23]] - `contains` [EXTRACTED]
+- [[TEST()_24]] - `contains` [EXTRACTED]
 - [[Tally_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_of()]] - `contains` [EXTRACTED]
+- [[check_3]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compare()_1]] - `contains` [EXTRACTED]
+- [[compare()]] - `contains` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[frame()]] - `contains` [EXTRACTED]
@@ -766,14 +822,14 @@ Opening comment:
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
-- [[memory_6]] - `imports` [EXTRACTED]
+- [[memory_7]] - `imports` [EXTRACTED]
 - [[motion_of()]] - `contains` [EXTRACTED]
 - [[points_of()_1]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[report()_1]] - `contains` [EXTRACTED]
+- [[report()]] - `contains` [EXTRACTED]
 - [[stand()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[tool()]] - `contains` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 

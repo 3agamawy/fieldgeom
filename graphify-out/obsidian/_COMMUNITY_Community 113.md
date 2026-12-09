@@ -19,7 +19,7 @@ Where its members come from:
 - [[edges]] - code - src/io/report.cpp
 - [[edges_by_kind]] - code - src/io/report.cpp
 - [[edges_not_measured]] - code - src/io/report.cpp
-- [[faces_1]] - code - src/io/report.cpp
+- [[faces_2]] - code - src/io/report.cpp
 - [[faces_beyond_edges]] - code - src/io/report.cpp
 - [[faces_by_kind]] - code - src/io/report.cpp
 - [[faces_not_exact]] - code - src/io/report.cpp

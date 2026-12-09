@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 262"
+community: "Community 239"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_239
 ---
 
 # .wait()
@@ -21,7 +21,7 @@ tags:
   void wait();   // until somebody calls stop()
 ```
 
-Defined at [apps/service/service.cpp:716](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:716):
+Defined at [apps/service/service.cpp:717](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:717):
 
 ```cpp
 void Service::wait() {
@@ -34,4 +34,4 @@ void Service::wait() {
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_239

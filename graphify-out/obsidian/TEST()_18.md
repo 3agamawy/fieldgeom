@@ -1,12 +1,12 @@
 ---
-source_file: "tests/stl_test.cpp"
+source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 309"
-location: "L53"
+community: "Community 310"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_310
 ---
 
 # TEST()
@@ -14,22 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[stl_test.cpp]] · [tests/stl_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
+in [[determinism_test.cpp]] · [tests/determinism_test.cpp:173](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Stl.ReadsTextAndBinaryTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
-- [`Stl.RefusesWhatItIsNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:70)
-- [`Stl.CuttingTrianglesKeepsTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:91)
+- [`Determinism.TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp:173)
 <!-- context:end -->
 
 ## Connections
-- [[CuttingTrianglesKeepsTheSurface]] - `references` [EXTRACTED]
-- [[ReadsTextAndBinaryTheSame]] - `references` [EXTRACTED]
-- [[RefusesWhatItIsNot]] - `references` [EXTRACTED]
-- [[Stl]] - `references` [EXTRACTED]
-- [[area()]] - `calls` [EXTRACTED]
-- [[binary()]] - `calls` [EXTRACTED]
-- [[stl_test.cpp]] - `contains` [EXTRACTED]
+- [[Determinism]] - `references` [EXTRACTED]
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - `references` [EXTRACTED]
+- [[determinism_test.cpp]] - `contains` [EXTRACTED]
+- [[digest_of()]] - `calls` [EXTRACTED]
+- [[update_wanted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_310

@@ -36,14 +36,14 @@ struct Path {
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Kind]] - `defines` [EXTRACTED]
+- [[Kind_1]] - `defines` [EXTRACTED]
 - [[a]] - `defines` [EXTRACTED]
 - [[big]] - `defines` [EXTRACTED]
 - [[cross_edge()]] - `references` [EXTRACTED]
 - [[cross_pieces()]] - `references` [EXTRACTED]
 - [[d]] - `defines` [EXTRACTED]
 - [[m_1]] - `defines` [EXTRACTED]
-- [[o_2]] - `defines` [EXTRACTED]
+- [[o_1]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
 - [[on_arc()]] - `references` [EXTRACTED]
 - [[on_path()]] - `references` [EXTRACTED]

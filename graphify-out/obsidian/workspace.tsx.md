@@ -447,7 +447,7 @@ Opening comment:
 
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
-- [[BOUND_2]] - `imports` [EXTRACTED]
+- [[BOUND_3]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
@@ -462,7 +462,7 @@ Opening comment:
 - [[Progress]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `imports` [EXTRACTED]
 - [[Readout()_1]] - `contains` [EXTRACTED]
-- [[Report()]] - `imports` [EXTRACTED]
+- [[Report()_1]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]
 - [[Sample_3]] - `imports` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]

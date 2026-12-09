@@ -29,11 +29,11 @@ struct Pair {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[both()_1]] - `references` [EXTRACTED]
-- [[compare()]] - `references` [EXTRACTED]
+- [[compare()_1]] - `references` [EXTRACTED]
 - [[leaf_17]] - `defines` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
+- [[shared_ptr_31]] - `references` [EXTRACTED]
 - [[solid_10]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[twin_2]] - `defines` [EXTRACTED]
+- [[twin_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

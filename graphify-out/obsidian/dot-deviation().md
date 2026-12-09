@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L574"
+location: "L575"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::deviation` · in [[service.cpp]] · [apps/service/service.cpp:574](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:574)
+`fg::service::Service::Impl::deviation` · in [[service.cpp]] · [apps/service/service.cpp:575](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:575)
 
 ```cpp
   std::string deviation(const std::shared_ptr<Model>& m, const Request& q) {
@@ -46,6 +46,6 @@ tags:
 - [[Request]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 - [[shared_ptr_4]] - `references` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

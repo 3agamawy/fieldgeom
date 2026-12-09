@@ -32,7 +32,7 @@ struct PieceNode {
 - [[Tables]] - `references` [EXTRACTED]
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
-- [[child_8]] - `defines` [EXTRACTED]
+- [[child_7]] - `defines` [EXTRACTED]
 - [[hi_22]] - `defines` [EXTRACTED]
 - [[lo_23]] - `defines` [EXTRACTED]
 - [[uint32_t_70]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
-location: "L271"
+community: "Community 131"
+location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_131
 ---
 
 # map_designs()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:271](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:271)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:293)
 
 ```text
 __global__ void map_designs(const Formula* designs, prim::formula::Active* out, unsigned from,
@@ -33,8 +33,8 @@ __global__ void map_designs(const Formula* designs, prim::formula::Active* out, 
 
 ## Connections
 - [[Active]] - `references` [EXTRACTED]
-- [[Formula_16]] - `references` [EXTRACTED]
+- [[Formula_4]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[map_cell()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_131

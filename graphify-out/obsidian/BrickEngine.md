@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/gpu/brick_engine.h"
 type: "code"
 community: "Community 69"
-location: "L42"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,17 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:42)
+`fg::gpu::BrickEngine` · in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:49)
 
 ```cpp
 class BrickEngine {
  public:
-  // Takes over bricks that the processor has built. `device` is below devices().
+  // Takes over bricks that the processor has built. `device` is below devices(). `limit`: the
+  // bytes the engine may take on the card, for everything it keeps there, or kNoLimit.
   static std::unique_ptr<BrickEngine> create(const brep::Bricks& bricks, std::string& why,
-                                             int device = 0);
+                                             int device = 0, std::size_t limit = kNoLimit);
   // Builds them on the card, from brep::brick_tables(). The bits are those of brep::build_bricks().
   static std::unique_ptr<BrickEngine> build(const brep::brick::Tables& tables, double& seconds,
-                                            std::string& why, int device = 0);
+                                            std::string& why, int device = 0,
+                                            std::size_t limit = kNoLimit);
   // Several solids on one card, answered as one (brep/brick_scene.h). Answer::solid and
   // Score::solid are then numbers of places.
   static std::unique_ptr<BrickEngine> join(std::vector<std::shared_ptr<BrickEngine>> solids,
@@ -33,6 +35,11 @@ class BrickEngine {
   static std::unique_ptr<BrickEngine> empty(std::string& why, int device = 0);
   virtual ~BrickEngine() = default;
   virtual std::string device() const = 0;
+  // The bytes it takes on the card now.
+  virtual std::size_t bytes() const = 0;
+  // In place of its bricks, another part of the same bricks (brep::split_bricks()). The tables
+  // stay. Only for an engine of one solid where it was read, made by create().
+  virtual bool swap(const brep::Bricks& part, std::string& why) = 0;
   // As brep::evaluate. False: the card failed, and `why` says how. Then `out` means nothing.
   virtual bool evaluate(std::span<const Vec3> points, std::span<brep::brick::Answer> out,
                         BrickTimes& times, std::string& why) = 0;
@@ -60,6 +67,7 @@ class BrickEngine {
 
 ## Connections
 - [[dot-build()_2]] - `method` [EXTRACTED]
+- [[dot-bytes()_1]] - `method` [EXTRACTED]
 - [[dot-copy()]] - `method` [EXTRACTED]
 - [[dot-create()_3]] - `method` [EXTRACTED]
 - [[dot-designs()]] - `method` [EXTRACTED]
@@ -70,6 +78,7 @@ class BrickEngine {
 - [[dot-keep()]] - `method` [EXTRACTED]
 - [[dot-score()]] - `method` [EXTRACTED]
 - [[dot-stand()]] - `references` [EXTRACTED]
+- [[dot-swap()]] - `method` [EXTRACTED]
 - [[dot-~BrickEngine()]] - `method` [EXTRACTED]
 - [[BrickEnginebuild()_1]] - `method` [EXTRACTED]
 - [[BrickEnginebuild()]] - `method` [EXTRACTED]
@@ -87,7 +96,7 @@ class BrickEngine {
 - [[check()_4]] - `references` [EXTRACTED]
 - [[compare()_2]] - `references` [EXTRACTED]
 - [[impl__1]] - `references` [EXTRACTED]
-- [[load()_2]] - `references` [EXTRACTED]
+- [[load()_3]] - `references` [EXTRACTED]
 - [[on_gpu()]] - `references` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]
 - [[steady()]] - `references` [EXTRACTED]

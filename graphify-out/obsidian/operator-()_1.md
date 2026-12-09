@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/interval.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 322"
-location: "L67"
+community: "Community 286"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_286
 ---
 
 # operator-()
@@ -14,22 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:67)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:29](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:29)
 
-```cpp
-constexpr Interval operator-(const Interval& a) { return {-a.hi(), -a.lo()}; }
+```text
+__device__ float3 operator-(float3 a, float3 b) {
+  return make_float3(a.x - b.x, a.y - b.y, a.z - b.z);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Interval()]] - `calls` [EXTRACTED]
-- [[dot-entire()]] - `calls` [EXTRACTED]
-- [[dot-invalid()]] - `calls` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[down()]] - `calls` [EXTRACTED]
-- [[interval.h]] - `contains` [EXTRACTED]
-- [[is()]] - `calls` [EXTRACTED]
-- [[product()]] - `calls` [EXTRACTED]
-- [[up()_1]] - `calls` [EXTRACTED]
+- [[float3]] - `references` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_286

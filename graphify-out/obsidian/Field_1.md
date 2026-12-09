@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
-location: "L312"
+community: "Community 287"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_287
 ---
 
 # Field
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::Field` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:312](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:312)
+`fg::gpu::Field` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:334](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:334)
 
 ```text
 // What the tool is tried in. The code for everything else falls away: what a lane could need takes
@@ -30,4 +30,4 @@ enum Field { kAloneSolid, kSolids, kDesigns, kSolidsAndDesigns };
 - [[kSolids]] - `case_of` [EXTRACTED]
 - [[kSolidsAndDesigns]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_287

@@ -104,7 +104,7 @@ Nearest nearest_on(const PieceCurve& c, const Vec3& p, PieceTangent* tangent) {
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[Nearest_6]] - `references` [EXTRACTED]
+- [[Nearest_5]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

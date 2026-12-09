@@ -44,7 +44,7 @@ Vec3 travel_at(const PieceCurve& c, bool at_end) {
 
 ## Connections
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_10]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [INFERRED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 141
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,30 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
-- [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
-- [[dot-parse_enum()]] - code - src/step/part21.cpp
-- [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
-- [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
-- [[append_utf8()]] - code - src/step/part21.cpp
-- [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t_1]] - code
-- [[is_digit()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
-- [[is_lower()]] - code - src/step/part21.cpp
-- [[is_upper()]] - code - src/step/part21.cpp
-- [[part21.cpp]] - code - src/step/part21.cpp
-- [[to_upper()]] - code - src/step/part21.cpp
-- [[uint32_t_17]] - code
-- [[uint64_t_7]] - code
-- [[utf8_sequence()]] - code - src/step/part21.cpp
+- [[dot-Interval()]] - code - include/fieldgeom/core/interval.h
+- [[dot-invalid()]] - code - include/fieldgeom/core/interval.h
+- [[abs()]] - code - include/fieldgeom/core/interval.h
+- [[box_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[capsule_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[cone_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[cylinder_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[down()]] - code - include/fieldgeom/core/interval.h
+- [[interval.h]] - code - include/fieldgeom/core/interval.h
+- [[is()]] - code - include/fieldgeom/core/interval.h
+- [[kernels.h]] - code - include/fieldgeom/prim/kernels.h
+- [[max()]] - code - include/fieldgeom/core/interval.h
+- [[min()]] - code - include/fieldgeom/core/interval.h
+- [[operator-()]] - code - include/fieldgeom/core/interval.h
+- [[plane_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[product()]] - code - include/fieldgeom/core/interval.h
+- [[rad()]] - code - include/fieldgeom/core/ivec.h
+- [[range()]] - code - src/prim/primitive.cpp
+- [[sphere_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[sqr()]] - code - include/fieldgeom/core/interval.h
+- [[sqrt()]] - code - include/fieldgeom/core/interval.h
+- [[torus_value()]] - code - include/fieldgeom/prim/kernels.h
+- [[up()]] - code - include/fieldgeom/core/interval.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,19 +46,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 62 edges to [[_COMMUNITY_Community 150]]
-- 24 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 149]]
-- 4 edges to [[_COMMUNITY_Community 328]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 31 edges to [[_COMMUNITY_Community 12]]
+- 20 edges to [[_COMMUNITY_Community 322]]
+- 11 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 284]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_B-spline Forms]]
+- 2 edges to [[_COMMUNITY_Community 330]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 310]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 9 communities
-- [[dot-lenient()]] - degree 8, connects to 4 communities
-- [[dot-fail()]] - degree 12, connects to 3 communities
-- [[dot-parse_param()]] - degree 24, connects to 2 communities
-- [[dot-read_keyword()]] - degree 15, connects to 2 communities
+- [[sqr()]] - degree 41, connects to 6 communities
+- [[sqrt()]] - degree 34, connects to 6 communities
+- [[interval.h]] - degree 27, connects to 5 communities
+- [[rad()]] - degree 6, connects to 4 communities
+- [[range()]] - degree 13, connects to 3 communities

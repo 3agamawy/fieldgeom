@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 334"
+community: "Community 40"
 location: "L187"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_334
+  - community/Community_40
 ---
 
 # L5: "not checked" is a state of its own and is never reported as ok
@@ -42,4 +42,4 @@ Open in VS Code: [docs/DECISIONS.md:188](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[featurecheck.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_334
+#graphify/rationale #graphify/INFERRED #community/Community_40

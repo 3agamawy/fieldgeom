@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 26
 ---
 
 # Community 232
 
-**Members:** 14 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,18 +16,30 @@ Where its members come from:
 ## Members
 - [[As built in step 2 an import becomes one field, apiScene]] - concept - docs/ARCHITECTURE.md
 - [[F7 an import becomes one field (apiScene) a FaceSet node per solid, unions for parts and components, a Transform per use]] - rationale - docs/DECISIONS.md
+- [[FaceSet_13]] - code
 - [[Features_2]] - code
 - [[Scene]] - code - include/fieldgeom/api/scene.h
+- [[Sceneno_faces()]] - code - src/api/scene.cpp
+- [[SceneOccurrence]] - code - include/fieldgeom/api/scene.h
+- [[SceneSolid]] - code - include/fieldgeom/api/scene.h
+- [[child_2]] - code - include/fieldgeom/api/scene.h
 - [[components_1]] - code - include/fieldgeom/api/scene.h
-- [[diagnostics_2]] - code - include/fieldgeom/api/scene.h
+- [[diagnostics_3]] - code - include/fieldgeom/api/scene.h
 - [[faces_8]] - code - include/fieldgeom/api/scene.h
 - [[features_3]] - code - include/fieldgeom/api/scene.h
 - [[graph_1]] - code - include/fieldgeom/api/scene.h
 - [[import]] - code - include/fieldgeom/api/scene.h
+- [[node_8]] - code - include/fieldgeom/api/scene.h
+- [[node_9]] - code - include/fieldgeom/api/scene.h
 - [[occurrences_1]] - code - include/fieldgeom/api/scene.h
-- [[program_3]] - code - include/fieldgeom/api/scene.h
-- [[root_1]] - code - include/fieldgeom/api/scene.h
-- [[solids_6]] - code - include/fieldgeom/api/scene.h
+- [[parent_1]] - code - include/fieldgeom/api/scene.h
+- [[part_10]] - code - include/fieldgeom/api/scene.h
+- [[program_5]] - code - include/fieldgeom/api/scene.h
+- [[root_2]] - code - include/fieldgeom/api/scene.h
+- [[set_5]] - code - include/fieldgeom/api/scene.h
+- [[solid_6]] - code - include/fieldgeom/api/scene.h
+- [[solids_7]] - code - include/fieldgeom/api/scene.h
+- [[uint32_t_44]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +49,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 290]]
-- 2 edges to [[_COMMUNITY_Community 261]]
+- 5 edges to [[_COMMUNITY_Community 290]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 310]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Scene]] - degree 30, connects to 13 communities
+- [[Scene]] - degree 30, connects to 11 communities
+- [[SceneSolid]] - degree 10, connects to 3 communities
+- [[Sceneno_faces()]] - degree 4, connects to 3 communities
+- [[SceneOccurrence]] - degree 7, connects to 2 communities
+- [[uint32_t_44]] - degree 3, connects to 1 community

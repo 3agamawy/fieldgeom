@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Simulator::lose` · in [[simulator.h]] · [src/api/simulator.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:53)
+`fg::api::Simulator::lose` · [src/api/simulator.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:53)
 
 ```cpp
   bool lose() {

@@ -20,7 +20,7 @@ tags:
   void stop();
 ```
 
-Defined at [apps/service/service.cpp:719](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:719):
+Defined at [apps/service/service.cpp:720](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:720):
 
 ```cpp
 void Service::stop() { impl_->stop(); }
