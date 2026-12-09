@@ -18,6 +18,7 @@ File [include/fieldgeom/brep/check.h](vscode://file/C:/Users/3agamawy/fieldgeom/
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-06 · `4be2b1e89` · step, brep: read hyperbolas and parabolas, read B-spline edge curves as known geometry
 - 2026-12-03 · `db82070d0` · P1 (in progress): STEP reader, B-rep checks and importer interface

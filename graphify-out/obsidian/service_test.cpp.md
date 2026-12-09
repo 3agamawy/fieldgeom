@@ -18,6 +18,7 @@ File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/se
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
 Opening comment:

@@ -18,6 +18,7 @@ File [docs/reports/VIEWER_FIXES.md](vscode://file/C:/Users/3agamawy/fieldgeom/do
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once

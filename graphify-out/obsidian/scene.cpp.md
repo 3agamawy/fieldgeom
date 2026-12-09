@@ -18,6 +18,7 @@ File [src/api/scene.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/scene
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed

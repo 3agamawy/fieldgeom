@@ -18,6 +18,7 @@ File [include/fieldgeom/brep/face_set.h](vscode://file/C:/Users/3agamawy/fieldge
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least

@@ -18,6 +18,7 @@ File [src/brep/bricks_score.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/b
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64

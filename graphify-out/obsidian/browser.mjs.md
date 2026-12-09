@@ -18,6 +18,7 @@ File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown

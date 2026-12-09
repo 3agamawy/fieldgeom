@@ -18,6 +18,7 @@ File [tests/api_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_te
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `5f9bd6a38` · GPU answers state the full allowance for a file's gaps
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- and 2 earlier
+- and 3 earlier
 
 Opening comment:
 

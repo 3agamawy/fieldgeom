@@ -18,6 +18,7 @@ File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/f
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `dd8be2a65` · brep: a face set carries the content id of its solid
 - 2026-12-05 · `e9e2cf010` · brep: a face on a B-spline surface is bounded by the surface's box
-- 2026-12-05 · `72ee32b51` · brep: the face set, the field of an imported solid (P2 steps 3 to 8, 10)
+- and 1 earlier
 
 Opening comment:
 

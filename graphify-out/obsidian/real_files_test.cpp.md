@@ -18,6 +18,7 @@ File [tests/real_files_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-06 · `321c07f86` · tests: real files report why faces are not evaluated and a second widest bound
 - 2026-12-05 · `2a15449e4` · tests: real files in two tiers, and one failure for each file where the signs disagree
 - 2026-12-05 · `002511fa1` · tests: real files, the sign against rays and the statuses measured

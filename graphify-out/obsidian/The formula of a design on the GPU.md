@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] `docs/reports/FORMULA.md`
+> [!quote] [[FORMULA_12|docs/reports/FORMULA.md]]
 > **The formula of a design on the GPU**
 >
 > 2026-12-07, GTX 1080 and i7-8700K (8 threads). First part of "small changes, with a fixture"

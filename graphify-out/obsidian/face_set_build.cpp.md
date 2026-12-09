@@ -18,6 +18,7 @@ File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src
 
 Recent commits:
 
+- 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
-- 2026-12-05 · `dd8be2a65` · brep: a face set carries the content id of its solid
-- and 2 earlier
+- and 3 earlier
 
 Opening comment:
 
