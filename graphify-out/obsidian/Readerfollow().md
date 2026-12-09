@@ -41,6 +41,6 @@ Inst Reader::follow(Inst from, Attr a, std::string_view effect) {
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_7]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

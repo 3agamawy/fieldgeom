@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 330"
+community: "Fixture Part Writers"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_330
+  - community/Fixture_Part_Writers
 ---
 
 # span
@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[sizes_of()]] - `references` [EXTRACTED]
+- [[catalogue()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_330
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

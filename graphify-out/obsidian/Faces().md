@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/panels.tsx"
 type: "code"
-community: "Community 317"
+community: "Community 107"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_107
 ---
 
 # Faces()
@@ -36,4 +36,4 @@ function Faces({ view, part, instance, chosen, choose }: { view: View; part: num
 - [[Places()]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_107

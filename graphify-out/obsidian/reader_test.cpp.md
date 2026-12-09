@@ -811,7 +811,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_12]] - `imports` [EXTRACTED]
+- [[Array_13]] - `imports` [EXTRACTED]
 - [[E14 the table of what the test files must read as is one statement for each file; as one initializer it ran MSVC out of heap space (C1060) at the 51st file]] - `rationale_for` [INFERRED]
 - [[GeneratedFile]] - `contains` [EXTRACTED]
 - [[P1 criterion 3 geometry within one unit in the last place]] - `implements` [INFERRED]
@@ -821,7 +821,7 @@ Opening comment:
 - [[P1 criterion 7 nothing skipped silently (instances = used + ignored + reported)]] - `implements` [INFERRED]
 - [[P1 criterion 8 the measured tolerance equals the constructed displacement]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
-- [[TEST()_2]] - `contains` [EXTRACTED]
+- [[TEST()_1]] - `contains` [EXTRACTED]
 - [[TEST_P()]] - `contains` [EXTRACTED]
 - [[XCoEdge]] - `contains` [EXTRACTED]
 - [[XDiag]] - `contains` [EXTRACTED]

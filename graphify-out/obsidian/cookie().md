@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 305"
-location: "L66"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:66)
+in [[service.cpp]] · [apps/service/service.cpp:67](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:67)
 
 ```cpp
 // The value of one cookie of a Cookie header.
@@ -36,6 +36,6 @@ std::string_view cookie(std::string_view header, std::string_view name) {
 ## Connections
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_view_19]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

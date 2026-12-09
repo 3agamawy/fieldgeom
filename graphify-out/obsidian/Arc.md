@@ -27,8 +27,8 @@ tags:
 ## Connections
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Reach]] - `contains` [EXTRACTED]
-- [[a_6]] - `defines` [EXTRACTED]
-- [[b_4]] - `defines` [EXTRACTED]
+- [[a_4]] - `defines` [EXTRACTED]
+- [[b_3]] - `defines` [EXTRACTED]
 - [[frame_5]] - `defines` [EXTRACTED]
 - [[t0_6]] - `defines` [EXTRACTED]
 - [[t1_5]] - `defines` [EXTRACTED]

@@ -29,6 +29,6 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:645](vscode://file/C:/User
 ## Connections
 - [[dot-resize()]] - `calls` [EXTRACTED]
 - [[Array_1]] - `method` [EXTRACTED]
-- [[size_t_22]] - `references` [EXTRACTED]
+- [[size_t_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

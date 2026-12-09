@@ -43,7 +43,7 @@ Surface extract(const compile::Program& program, const eval::Evaluator& evaluato
 - [[Surface_10]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[cut_at_faces()]] - `calls` [INFERRED]
-- [[since()_4]] - `calls` [EXTRACTED]
+- [[since()]] - `calls` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

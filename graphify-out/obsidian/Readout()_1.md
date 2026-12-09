@@ -36,6 +36,8 @@ function Readout({ spot }: { spot: Spot }) {
       {s.part && <tr><th>Part</th><td>{s.part}{s.occurrence && <span className="dim"> at {s.occurrence}</span>}</td></tr>}
       {s.node && <tr><th>Made by</th><td>{s.node.name || s.node.kind} <span className="dim">({s.node.kind}, node {s.node.id})</span></td></tr>}
       {s.feature && <tr><th>Feature</th><td>{s.feature.name || s.feature.kind} {s.feature.role}</td></tr>}
+      {spot.numbers && <tr><th>The face</th>
+        <td id="face-numbers">{faceLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
       {s.closest && <tr><th>Nearest surface point</th><td className="mono">{point(s.closest)}</td></tr>}
       {step && <tr><th>From the spot before</th>
         <td className="mono">{mm(Math.hypot(...step))} mm<div className="dim">{point(step)}</div></td></tr>}
@@ -48,6 +50,7 @@ function Readout({ spot }: { spot: Spot }) {
 ## Connections
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[bound()]] - `calls` [EXTRACTED]
+- [[faceLines()]] - `calls` [EXTRACTED]
 - [[mm()_1]] - `calls` [EXTRACTED]
 - [[point()_2]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `contains` [EXTRACTED]

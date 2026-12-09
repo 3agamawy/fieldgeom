@@ -14,7 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`apps/service/face.cpp` is not tracked by git, so nothing is copied from it.
+in [[face.cpp]] · [apps/service/face.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:80)
+
+```cpp
+void put(JsonWriter& w, const Vec3& v) {
+  w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
+}
+```
 <!-- context:end -->
 
 ## Connections

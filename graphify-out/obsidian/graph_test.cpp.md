@@ -1,12 +1,12 @@
 ---
 source_file: "tests/graph_test.cpp"
 type: "code"
-community: "Community 345"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_40
 ---
 
 # graph_test.cpp
@@ -324,4 +324,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_40

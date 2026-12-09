@@ -88,7 +88,7 @@ void expect_honest(const Loaded& full, const FaceSet& set, const fg::brep::Model
 - [[FaceSet_3]] - `references` [EXTRACTED]
 - [[Loaded]] - `references` [EXTRACTED]
 - [[Model_5]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
 - [[magnitude()]] - `calls` [EXTRACTED]

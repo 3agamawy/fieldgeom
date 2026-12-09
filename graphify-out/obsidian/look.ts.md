@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 115 lines
+File [apps/web/src/look.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts) · 165 lines
 
 Recent commits:
 
+- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
@@ -27,10 +28,10 @@ Opening comment:
 // Colours, numbers and the tree: everything that can be tested without a screen.
 ```
 
-> [!abstract]- Full source (115 lines)
+> [!abstract]- Full source (165 lines)
 > ```text
 > // Colours, numbers and the tree: everything that can be tested without a screen.
-> import type { Instance, Seam, Vec } from './data.ts';
+> import type { FaceNumbers, Instance, Seam, Vec } from './data.ts';
 >
 > export type Rgb = [number, number, number];  // each from 0 to 1
 >
@@ -103,6 +104,56 @@ Opening comment:
 >   return `${part ? part + ': ' : ''}edge #${s.edge}${faces}: ${gap} mm`;
 > }
 >
+> // The numbers of a picked face as lines for the panel (plans/VIEWER_FIXES.md, item 10): its
+> // surface, its edges and its neighbours. Read only: nothing here names a chamfer or a round.
+> export function faceLines(f: FaceNumbers): string[] {
+>   const s = f.surface;
+>   const len = (v: number | undefined) => mm(v) + ' mm';
+>   const axis = s.axis ? `Axis through ${point(s.axis.point)} along ${point(s.axis.direction)}` : '';
+>   const out: string[] = [];
+>   switch (s.kind) {
+>     case 'plane':
+>       out.push(`Plane through ${point(s.point!)}, facing ${point(s.normal!)}`);
+>       break;
+>     case 'cylinder':
+>       out.push(`Cylinder, radius ${len(s.radius)}, diameter ${len(s.diameter)}`, axis);
+>       break;
+>     case 'cone': {
+>       const ends = s.radii_at_ends ? `, radii ${len(s.radii_at_ends[0])} and ${len(s.radii_at_ends[1])} at its ends` : '';
+>       out.push(`Cone, half angle ${mm(s.half_angle_degrees)}°${ends}`, axis + (s.apex ? `, apex at ${point(s.apex)}` : ''));
+>       break;
+>     }
+>     case 'sphere':
+>       out.push(`Sphere, radius ${len(s.radius)}, diameter ${len(s.diameter)}, centre ${point(s.centre!)}`);
+>       break;
+>     case 'torus':
+>       out.push(`Torus, radii ${len(s.major_radius)} and ${len(s.minor_radius)}`, axis);
+>       break;
+>     case 'b_spline':
+>       out.push(`B-spline surface${s.degrees ? `, degrees ${s.degrees[0]} and ${s.degrees[1]}` : ''}` +
+>         `${s.counts ? `, ${s.counts[0]} by ${s.counts[1]} control points` : ''}${s.rational ? ', with weights' : ''}`);
+>       break;
+>     case 'revolution':
+>       out.push(`Surface of revolution${s.curve ? ` of a ${s.curve}` : ''}`, axis);
+>       break;
+>     case 'extrusion':
+>       out.push(`Extruded${s.curve ? ` ${s.curve}` : ' curve'}${s.direction ? `, along ${point(s.direction)}` : ''}`);
+>       break;
+>     default:
+>       out.push(`A ${s.kind} surface`);
+>   }
+>   if (f.edges.length) {
+>     out.push('Edges: ' + f.edges.map((e) => {
+>       const size = e.radius !== undefined ? ` radius ${len(e.radius)} (${len(e.length)} long)`
+>         : e.length === undefined ? '' : e.measured_within !== undefined ? ` about ${len(e.length)} long` : ` ${len(e.length)} long`;
+>       return `${e.kind} #${e.id}${size}`;
+>     }).join(', '));
+>   }
+>   if (f.neighbours.length) out.push('Next to faces ' + f.neighbours.map((n) => `#${n.id} (${n.surface})`).join(', '));
+>   if (f.placed) out.push("Moved from the part's own frame to the model's");
+>   return out;
+> }
+>
 > // Three numbers typed by a person, or null.
 > export function readPoint(text: string): Vec | null {
 >   const parts = text.trim().split(/[\s,;]+/);
@@ -151,6 +202,7 @@ Opening comment:
 - [[BOUND_2]] - `contains` [EXTRACTED]
 - [[Branch]] - `contains` [EXTRACTED]
 - [[CAP]] - `contains` [EXTRACTED]
+- [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]
 - [[INSIDE_1]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
@@ -167,6 +219,7 @@ Opening comment:
 - [[bound()]] - `contains` [EXTRACTED]
 - [[css()]] - `contains` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
+- [[faceLines()]] - `contains` [EXTRACTED]
 - [[glsl()]] - `contains` [EXTRACTED]
 - [[hex()]] - `contains` [EXTRACTED]
 - [[hue()]] - `contains` [EXTRACTED]

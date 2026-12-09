@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 14"
-location: "L108"
+community: "Community 150"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_150
 ---
 
 # at
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
+in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:24)
 
 ```cpp
-  std::function<Vec3(double, double)> at;
+    double at[3] = {0.0, 0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patch]] - `defines` [EXTRACTED]
-- [[query_points()]] - `calls` [EXTRACTED]
-- [[sample_surface()]] - `calls` [EXTRACTED]
+- [[Shape_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_150

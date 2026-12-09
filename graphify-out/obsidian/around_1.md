@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 296"
-location: "L38"
+community: "Community 318"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_318
 ---
 
 # around
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:38)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:103)
 
 ```cpp
-  // The fixture, and whatever else stands there. It is the same for all versions of the part. A
-  // design here is held by its faces, so it needs them (Scene::exact).
-  std::vector<PlacedScene> around;
+  // Torus: the face as a rectangle in the two angles. `around` is its part of the turn about
+  // the axis, `tube` its part of the turn about the tube's centre circle.
+  Stretch around;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Simulation]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_318

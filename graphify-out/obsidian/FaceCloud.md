@@ -30,10 +30,10 @@ struct FaceCloud {
 - [[Loaded]] - `references` [EXTRACTED]
 - [[Solid_2]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
-- [[cover_1]] - `defines` [EXTRACTED]
+- [[cover]] - `defines` [EXTRACTED]
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[nearest_face()]] - `references` [EXTRACTED]
-- [[points_6]] - `defines` [EXTRACTED]
+- [[points_5]] - `defines` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]
 - [[vector_36]] - `references` [EXTRACTED]
 

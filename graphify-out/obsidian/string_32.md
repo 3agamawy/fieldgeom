@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 193"
+community: "Community 18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_18
 ---
 
 # string
@@ -17,23 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-copy()_3]] - `references` [EXTRACTED]
-- [[dot-designs()_1]] - `references` [EXTRACTED]
-- [[dot-device()_1]] - `references` [EXTRACTED]
-- [[dot-evaluate()_2]] - `references` [EXTRACTED]
-- [[dot-fail()_6]] - `references` [EXTRACTED]
-- [[dot-keep()_2]] - `references` [EXTRACTED]
-- [[dot-score()_1]] - `references` [EXTRACTED]
-- [[dot-swap()_1]] - `references` [EXTRACTED]
-- [[dot-why()]] - `references` [EXTRACTED]
-- [[dot-why()_1]] - `references` [EXTRACTED]
-- [[BrickEnginebuild()_1]] - `references` [EXTRACTED]
-- [[BrickEnginecreate()_1]] - `references` [EXTRACTED]
-- [[BrickEngineempty()_1]] - `references` [EXTRACTED]
-- [[BrickEnginejoin()_1]] - `references` [EXTRACTED]
-- [[Engine]] - `references` [EXTRACTED]
-- [[OnCard]] - `references` [EXTRACTED]
-- [[card_there()]] - `references` [EXTRACTED]
-- [[short_of_memory()]] - `references` [EXTRACTED]
+- [[dot-fail()_1]] - `references` [EXTRACTED]
+- [[dot-id()]] - `references` [EXTRACTED]
+- [[dot-known()_1]] - `references` [EXTRACTED]
+- [[dot-member()]] - `references` [EXTRACTED]
+- [[dot-scalars()]] - `references` [EXTRACTED]
+- [[dot-small()]] - `references` [EXTRACTED]
+- [[hex_of()]] - `references` [EXTRACTED]
+- [[known_kinds()]] - `references` [EXTRACTED]
+- [[to_json()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_18

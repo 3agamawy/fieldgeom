@@ -1,0 +1,27 @@
+---
+source_file: "tests/patch_test.cpp"
+type: "code"
+community: "Community 354"
+location: "L932"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_354
+---
+
+# Splines
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[patch_test.cpp]] · [tests/patch_test.cpp:932](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:932)
+
+```cpp
+enum class As { Swept, Splines };
+```
+<!-- context:end -->
+
+## Connections
+- [[As]] - `case_of` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_354

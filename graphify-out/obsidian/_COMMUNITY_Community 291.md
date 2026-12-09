@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_16]] - code
-- [[Edge_15]] - code
+- [[Curve_14]] - code
+- [[Edge_16]] - code
 - [[Found_1]] - code - tests/spline_test.cpp
-- [[Model_22]] - code
-- [[curve_17]] - code - tests/spline_test.cpp
-- [[edge_16]] - code - tests/spline_test.cpp
-- [[model_23]] - code - tests/spline_test.cpp
+- [[Model_21]] - code
+- [[curve_15]] - code - tests/spline_test.cpp
+- [[edge_17]] - code - tests/spline_test.cpp
+- [[model_22]] - code - tests/spline_test.cpp
 - [[one_edge()]] - code - tests/spline_test.cpp
 - [[one_spline_edge()]] - code - tests/spline_test.cpp
 
@@ -33,11 +33,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 169]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 144]]
 
 ## Top bridge nodes
 - [[Found_1]] - degree 8, connects to 2 communities
 - [[one_edge()]] - degree 5, connects to 2 communities
 - [[one_spline_edge()]] - degree 5, connects to 2 communities
-- [[Curve_16]] - degree 3, connects to 1 community
+- [[Curve_14]] - degree 3, connects to 1 community

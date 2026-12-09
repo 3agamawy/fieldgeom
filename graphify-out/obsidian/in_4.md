@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 17"
-location: "L37"
+community: "Community 24"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_24
 ---
 
 # in
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:37)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:29)
 
 ```cpp
-  double reach = 0.0;      // a lower bound of the distance to the face's box
-  Foot foot;               // the nearest point of the whole surface
-  Tri in = Tri::No;        // is it inside the face. Not asked when the surface is out of reach
+  std::vector<Term> in;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_24

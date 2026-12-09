@@ -98,7 +98,7 @@ void expect_body(const char* name, const FaceSet& set, const Body& body, bool po
 
 ## Connections
 - [[Body]] - `references` [EXTRACTED]
-- [[FaceSet_20]] - `references` [EXTRACTED]
+- [[FaceSet_19]] - `references` [EXTRACTED]
 - [[TEST()_22]] - `calls` [EXTRACTED]
 - [[draw()_1]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]

@@ -46,11 +46,11 @@ part is what gets machined, simulated and measured.
 **Status:** early development. The engine reads STEP files and its own shape files, turns each part
 into a distance field with a certified error bound, and answers on the processor or on an NVIDIA GPU:
 `fg probe` at any point, slices and surfaces in `fg view`. Freeform faces (B-spline surfaces and
-surfaces of revolution and extrusion) are read too (`docs/reports/FREEFORM.md`). So are solids that
+surfaces of revolution and extrusion) are [[FREEFORM_1|read too]]. So are solids that
 touch themselves along an edge, and coil springs whose turns overlap, which count as one body.
 `fg simulate` and a Python package [[SIMULATE|run many toolpaths]] against a part and
 its fixture. `fg fingerprint` writes a part's field as an
-[[FINGERPRINT_6|equation and a short code]] that stay the same when the part is moved
+equation and a short code (`docs/reports/FINGERPRINT.md`) that stay the same when the part is moved
 or turned.
 
 **The web viewer** runs on your own computer: drop a STEP file on the page, turn the solid, click
@@ -284,7 +284,7 @@ at each step, it is being built in this order (details in
 | **2. P2 (slimmed), with slices** | `fg probe` gives distance, inside/outside, face and instance id, and error bound at any point. The view gains slices through the field. Added to it: the shape file, the feature layer and edges on B-spline curves | done ([[reportsP2\|report]]) |
 | **3. Finish the view** | Legend, layout, and speed on the largest file. Added to it: a shaded 3D surface for shape files, traced from the field and checked against it, that a slice cuts open | done ([[STEP3\|report]]) |
 | **4. GPU speed check** | GPU against CPU at equal error bound on an imported part's field | done ([[reportsSTEP4\|report]]) |
-| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]], freeform faces (`docs/reports/FREEFORM.md`)) |
+| **5. The engine on the GPU** | Whole scenes, designs by their formula, simulations of a tool against part and fixture from Python, freeform faces | done ([[STEP5\|GPU]], formula (`docs/reports/FORMULA.md`), [[DESIGNS\|designed parts exact]], [[SIMULATE\|simulations]], [[FREEFORM_1\|freeform faces]]) |
 | **P4. The web viewer** | Open a STEP file in the browser, see it as a solid, probe it with a click, cut it open, compare an STL scan with it | built, being tested on real files ([[P4\|what it must do]], [[RUNBOOK\|how to start it]]) |
 | **Freeform faces on the GPU** | Near a freeform face the GPU gives the whole answer itself (distance, nearest face, side) and no longer asks the processor | trial passed, engine work in progress ([[FREEFORM_GPU\|plan and trial result]]) |
 
@@ -302,7 +302,7 @@ Phase 1 (Gate 1).
 | P2 | B-rep to field: the CPU float64 reference with error bounds | done in its slimmed form, as step 2 ([[reportsP2\|report]]) |
 | P3 | GPU evaluation: face hierarchy with lower-bound culling, brick cache, GPU matching the CPU within the bound | done ([[STEP5\|report]]) |
 | P4 | Upload and viewer, the first client of the engine API: face and instance tree, 3D view, sections coloured by distance, click-to-probe, error-bound heat map | built, being tested on real files ([[P4\|what it must do]], [[RUNBOOK\|runbook]]) |
-| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU (report (`docs/reports/FREEFORM.md`)). Near such faces the GPU still asks the CPU: the search on the GPU passed its trial and is in progress ([[FREEFORM_GPU\|plan and trial result]]) |
+| P5 | Freeform faces: trimmed B-spline surfaces with certified bounds; surfaces of revolution and extrusion | done on the CPU ([[FREEFORM_1\|report]]). Near such faces the GPU still asks the CPU: the search on the GPU passed its trial and is in progress ([[FREEFORM_GPU\|plan and trial result]]) |
 | P6 | Hardening on real files and larger assemblies | |
 | Gate 1 | Review of Phase 1 | |
 
@@ -420,8 +420,8 @@ The web viewer: build its page as [[RUNBOOK|`docs/RUNBOOK.md`]] says, double-cli
 - [[All phases (P0 to P6, C1 to C4, M4 to M7, Q1 to Q5)]] - `references` [EXTRACTED]
 - [[Building on Windows with toolsbuild.ps1]] - `references` [EXTRACTED]
 - [[Design principles]] - `references` [EXTRACTED]
-- [[FORMULA_14]] - `references` [EXTRACTED]
-- [[FREEFORM]] - `references` [EXTRACTED]
+- [[FORMULA_13]] - `references` [EXTRACTED]
+- [[FREEFORM_1]] - `references` [EXTRACTED]
 - [[Phase 1 build plan in the current order (steps 1 to 4, Gate S1)]] - `references` [EXTRACTED]
 - [[RACE]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]

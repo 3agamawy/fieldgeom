@@ -1,11 +1,11 @@
 ---
 type: community
-members: 88
+members: 83
 ---
 
 # Community 0
 
-**Members:** 88 nodes
+**Members:** 83 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
 - [[dot-at_end()]] - code - src/step/part21.cpp
 - [[dot-bump()]] - code - src/step/part21.cpp
 - [[dot-cur()]] - code - src/step/part21.cpp
@@ -57,12 +56,10 @@ Where its members come from:
 - [[dot-skip_signature()]] - code - src/step/part21.cpp
 - [[dot-skip_space()]] - code - src/step/part21.cpp
 - [[dot-string_param()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
 - [[Header_1]] - code - src/step/part21.cpp
 - [[Mode]] - code - src/step/part21.cpp
 - [[NameEq]] - code - src/step/part21.cpp
 - [[NameHash]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
 - [[Parser_1]] - code - src/step/part21.cpp
 - [[append_real()]] - code - src/step/part21.cpp
 - [[append_utf8()]] - code - src/step/part21.cpp
@@ -73,7 +70,6 @@ Where its members come from:
 - [[error_line_]] - code - src/step/part21.cpp
 - [[failed_]] - code - src/step/part21.cpp
 - [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t]] - code
 - [[is_digit()]] - code - src/step/part21.cpp
 - [[is_ignored()]] - code - src/step/part21.cpp
 - [[is_letter()]] - code - src/step/part21.cpp
@@ -82,7 +78,6 @@ Where its members come from:
 - [[limits_]] - code - src/step/part21.cpp
 - [[line_]] - code - src/step/part21.cpp
 - [[line_start_]] - code - src/step/part21.cpp
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
 - [[name_index_]] - code - src/step/part21.cpp
 - [[p_]] - code - src/step/part21.cpp
 - [[parse_exchange_file()]] - code - src/step/part21.cpp
@@ -111,22 +106,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 345]]
+- 19 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 248]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 7 communities
+- [[part21.cpp]] - degree 52, connects to 6 communities
 - [[Parser_1]] - degree 74, connects to 5 communities
 - [[parse_exchange_file()]] - degree 8, connects to 3 communities
-- [[dot-Parser()_1]] - degree 6, connects to 3 communities
-- [[ParseLimits]] - degree 6, connects to 2 communities
+- [[dot-resync()]] - degree 14, connects to 1 community
+- [[string]] - degree 12, connects to 1 community

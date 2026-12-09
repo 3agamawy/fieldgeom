@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 319"
+community: "Community 145"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_319
+  - community/Community_145
 ---
 
 # .range()
@@ -33,8 +33,8 @@ void FormulaEvaluator::range(std::span<const Box3> boxes, std::span<eval::Range>
 - [[dot-range()_2]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
-- [[Range_7]] - `references` [EXTRACTED]
+- [[Range_6]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_26]] - `references` [EXTRACTED]
+- [[span_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_319
+#graphify/code #graphify/EXTRACTED #community/Community_145

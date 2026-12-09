@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L281"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:281](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:281)
+in [[service.cpp]] · [apps/service/service.cpp:282](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:282)
 
 ```cpp
 std::string view_json(const api::Scene& scene) {
@@ -97,6 +97,6 @@ std::string view_json(const api::Scene& scene) {
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

@@ -14,13 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`apps/service/face.cpp` is not tracked by git, so nothing is copied from it.
+in [[face.cpp]] · [apps/service/face.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:84)
+
+```cpp
+const brep::Curve* curve_of(const brep::Model& m, const brep::Edge& e) {
+  return e.curve < m.curves.size() ? &m.curves[e.curve] : nullptr;
+}
+```
 <!-- context:end -->
 
 ## Connections
-- [[Curve_15]] - `references` [EXTRACTED]
-- [[Edge_14]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
+- [[Curve_13]] - `references` [EXTRACTED]
+- [[Edge_15]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[cone_ends()]] - `calls` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]

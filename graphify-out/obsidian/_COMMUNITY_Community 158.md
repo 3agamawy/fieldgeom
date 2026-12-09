@@ -20,7 +20,7 @@ Where its members come from:
 - [[dot-run()_13]] - code - src/brep/patch_ray.cpp
 - [[Cut_2]] - code - src/brep/patch_ray.cpp
 - [[Found_4]] - code - src/brep/patch_ray.cpp
-- [[Leaf_6]] - code
+- [[Leaf_7]] - code
 - [[Look]] - code - src/brep/patch_ray.cpp
 - [[Nothing]] - code - src/brep/patch_ray.cpp
 - [[Part_3]] - code - src/brep/patch_ray.cpp
@@ -28,11 +28,11 @@ Where its members come from:
 - [[PatchFacecrossings()]] - code - src/brep/patch_ray.cpp
 - [[PatchRay]] - code - src/brep/patch_ray.cpp
 - [[Unsure]] - code - src/brep/patch_ray.cpp
-- [[at_10]] - code - include/fieldgeom/brep/patch.h
+- [[at_11]] - code - include/fieldgeom/brep/patch.h
 - [[budget__1]] - code - src/brep/patch_ray.cpp
 - [[depth_1]] - code - src/brep/patch_ray.cpp
 - [[err__1]] - code - src/brep/patch_ray.cpp
-- [[in_3]] - code - include/fieldgeom/brep/patch.h
+- [[in_2]] - code - include/fieldgeom/brep/patch.h
 - [[kDeepest_2]] - code - src/brep/patch_ray.cpp
 - [[kMostParts_1]] - code - src/brep/patch_ray.cpp
 - [[margin_]] - code - src/brep/patch_ray.cpp
@@ -58,15 +58,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 345]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 255]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 
 ## Top bridge nodes
 - [[PatchCrossing]] - degree 12, connects to 4 communities

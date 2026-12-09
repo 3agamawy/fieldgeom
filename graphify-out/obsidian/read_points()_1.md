@@ -31,8 +31,8 @@ std::vector<fg::Vec3> read_points(const std::string& path) {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine_race.cpp]] - `contains` [EXTRACTED]
-- [[main()_3]] - `calls` [EXTRACTED]
-- [[string_43]] - `references` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
+- [[string_48]] - `references` [EXTRACTED]
 - [[vector_53]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_228

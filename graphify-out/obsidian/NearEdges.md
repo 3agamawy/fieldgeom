@@ -29,9 +29,9 @@ struct NearEdges {
 - [[Nearest_5]] - `references` [EXTRACTED]
 - [[PieceTangent]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[near_6]] - `defines` [EXTRACTED]
+- [[near_7]] - `defines` [EXTRACTED]
 - [[side_by_nearest()]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_25]] - `references` [EXTRACTED]
 - [[ways]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_318

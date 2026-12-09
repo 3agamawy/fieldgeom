@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 179
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,8 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-begin()]] - code - src/mesh/surface.cpp
-- [[dot-say()_1]] - code - src/mesh/surface.cpp
 - [[Builder]] - code - src/mesh/surface.cpp
 - [[asks_]] - code - src/mesh/surface.cpp
 - [[cell_of_]] - code - src/mesh/surface.cpp
@@ -52,19 +50,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 184]]
-- 5 edges to [[_COMMUNITY_Community 263]]
-- 3 edges to [[_COMMUNITY_Community 123]]
+- 16 edges to [[_COMMUNITY_Community 184]]
+- 5 edges to [[_COMMUNITY_Community 123]]
+- 4 edges to [[_COMMUNITY_Community 263]]
 - 2 edges to [[_COMMUNITY_Community 298]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Builder]] - degree 59, connects to 11 communities
-- [[dot-say()_1]] - degree 4, connects to 2 communities
-- [[dot-begin()]] - degree 3, connects to 1 community
+- [[Builder]] - degree 59, connects to 10 communities

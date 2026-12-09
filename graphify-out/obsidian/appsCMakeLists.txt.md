@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "Community 9"
+community: "Community 78"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_78
 ---
 
 # apps/CMakeLists.txt
@@ -17,6 +17,7 @@ File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeL
 
 Recent commits:
 
+- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `8a876e348` · fg fingerprint
@@ -73,7 +74,7 @@ Opening comment:
 > FetchContent_MakeAvailable(httplib)
 > find_package(Threads REQUIRED)
 >
-> add_library(fg_service_lib STATIC service/service.cpp)
+> add_library(fg_service_lib STATIC service/service.cpp service/face.cpp)
 > target_include_directories(fg_service_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/service)
 > target_include_directories(fg_service_lib SYSTEM PUBLIC ${httplib_SOURCE_DIR})
 > target_link_libraries(fg_service_lib PUBLIC fg_cli Threads::Threads)
@@ -97,4 +98,4 @@ Opening comment:
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_78

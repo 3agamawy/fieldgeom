@@ -95,7 +95,7 @@ def bracket_solid(name):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A bent plate two legs joined by a bend, one hole through each leg. Genus 2.]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[cross()_5]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]

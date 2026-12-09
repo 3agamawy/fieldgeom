@@ -30,9 +30,9 @@ struct BoundaryRun {
 - [[dot-run()_15]] - `references` [EXTRACTED]
 - [[dot-walk()_2]] - `references` [EXTRACTED]
 - [[PatchFacebuild()]] - `references` [EXTRACTED]
-- [[at_7]] - `defines` [EXTRACTED]
+- [[at_8]] - `defines` [EXTRACTED]
 - [[function_3]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[steps]] - `defines` [EXTRACTED]
+- [[steps_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

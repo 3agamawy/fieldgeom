@@ -16,16 +16,16 @@ Where its members come from:
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
 - [[Leaf_18]] - code - include/fieldgeom/compile/program.h
-- [[Max_2]] - code - include/fieldgeom/compile/program.h
+- [[Max_3]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_2]] - code - include/fieldgeom/compile/program.h
+- [[Min_3]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
 - [[Op_1]] - code - include/fieldgeom/compile/program.h
 - [[a_10]] - code - include/fieldgeom/compile/program.h
 - [[b_9]] - code - include/fieldgeom/compile/program.h
-- [[c_10]] - code - include/fieldgeom/compile/program.h
+- [[c_11]] - code - include/fieldgeom/compile/program.h
 - [[op_8]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)

@@ -44,11 +44,11 @@ struct FileInfo {
 - [[originating_system]] - `defines` [EXTRACTED]
 - [[preprocessor]] - `defines` [EXTRACTED]
 - [[schemas]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 - [[time_stamp]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
 - [[uint64_t_38]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 - [[write_file()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

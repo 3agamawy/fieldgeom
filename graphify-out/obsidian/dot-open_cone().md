@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 218"
 location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_218
 ---
 
 # .open_cone()
@@ -34,6 +34,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:430](vscode://file/C:/Users/3agam
 - [[dot-open_faces()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[Shape_11]] - `references` [EXTRACTED]
-- [[uint32_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_218

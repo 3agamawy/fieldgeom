@@ -14,8 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_8]] - code
-- [[Edge_8]] - code
+- [[Curve_7]] - code
+- [[Edge_9]] - code
 - [[conic_polyline()]] - code - src/brep/tessellate.cpp
 - [[cut()]] - code - src/brep/tessellate.cpp
 - [[distance_to_chord()]] - code - src/brep/tessellate.cpp
@@ -43,21 +43,20 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 55]]
 - 8 edges to [[_COMMUNITY_Community 70]]
-- 8 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 151]]
 - 2 edges to [[_COMMUNITY_Community 190]]
 - 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 347]]
 
 ## Top bridge nodes
 - [[point_on()]] - degree 14, connects to 7 communities
-- [[tessellate.cpp]] - degree 25, connects to 6 communities
+- [[tessellate.cpp]] - degree 25, connects to 5 communities
 - [[steps_along()]] - degree 9, connects to 5 communities
 - [[point_at()_1]] - degree 13, connects to 2 communities
 - [[edge_polyline()]] - degree 11, connects to 2 communities

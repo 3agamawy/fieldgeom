@@ -40,7 +40,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 135]]
 - 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes

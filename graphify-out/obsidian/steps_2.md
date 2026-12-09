@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/query/query.h"
 type: "code"
-community: "Community 211"
-location: "L89"
+community: "Community 180"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_180
 ---
 
 # steps
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:89)
+in [[query.h]] · [include/fieldgeom/query/query.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/query.h:50)
 
 ```cpp
-  const Step* steps = nullptr;
+  double within = 0.0;  // the surface is no farther from `point` than this, mm
+  eval::Sample sample;  // the field there
+  std::uint32_t steps = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_1]] - `defines` [EXTRACTED]
+- [[RayHit]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_180

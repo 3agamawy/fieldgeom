@@ -72,7 +72,7 @@ Fingerprint fingerprint(const Graph& graph, NodeId root) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
-- [[frame_of()_1]] - `calls` [EXTRACTED]
+- [[frame_of()_2]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[inside()_2]] - `calls` [EXTRACTED]
 - [[mixed()]] - `calls` [INFERRED]

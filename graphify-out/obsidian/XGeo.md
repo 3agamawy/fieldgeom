@@ -33,12 +33,12 @@ struct XGeo {
 - [[expect_geometry()]] - `references` [EXTRACTED]
 - [[id_5]] - `defines` [EXTRACTED]
 - [[kind_7]] - `defines` [EXTRACTED]
-- [[o_3]] - `defines` [EXTRACTED]
+- [[o_2]] - `defines` [EXTRACTED]
 - [[params]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_7]] - `references` [EXTRACTED]
-- [[x_6]] - `defines` [EXTRACTED]
-- [[y_5]] - `defines` [EXTRACTED]
-- [[z_6]] - `defines` [EXTRACTED]
+- [[x_7]] - `defines` [EXTRACTED]
+- [[y_6]] - `defines` [EXTRACTED]
+- [[z_7]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_139

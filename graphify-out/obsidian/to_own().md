@@ -27,7 +27,7 @@ IVec3 to_own(const Placement& place, const IVec3& world) {
 ## Connections
 - [[dot-apply()_1]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
-- [[Placement_5]] - `references` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `calls` [EXTRACTED]
 - [[leaf_range()]] - `calls` [EXTRACTED]

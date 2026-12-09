@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Diagnostics Counts"
+community: "Community 75"
 location: "L50"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Diagnostics_Counts
+  - community/Community_75
 ---
 
 # with_unevaluated_splines()
@@ -32,10 +32,10 @@ inline fg::brep::Model with_unevaluated_splines(fg::brep::Model m) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_10]] - `references` [EXTRACTED]
+- [[Model_12]] - `references` [EXTRACTED]
 - [[TEST()_32]] - `calls` [INFERRED]
-- [[TEST()_1]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
 - [[TEST()_23]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Diagnostics_Counts
+#graphify/code #graphify/INFERRED #community/Community_75

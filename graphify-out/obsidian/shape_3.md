@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 248"
+community: "Community 176"
 location: "L1285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_176
 ---
 
 # Shape
@@ -67,6 +67,6 @@ class Shape:
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[single()]] - `calls` [EXTRACTED]
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
-- [[write_assembly()_1]] - `calls` [EXTRACTED]
+- [[write_assembly()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_176

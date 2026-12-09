@@ -20,12 +20,12 @@ Where its members come from:
 - [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
 - [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
 - [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_17]] - code - tests/oracle_test.cpp
+- [[hi_15]] - code - tests/oracle_test.cpp
 - [[id_12]] - code - tests/oracle_test.cpp
-- [[lo_18]] - code - tests/oracle_test.cpp
+- [[lo_16]] - code - tests/oracle_test.cpp
 - [[path_1]] - code
-- [[read_file()_4]] - code - tests/oracle_test.cpp
-- [[string_68]] - code
+- [[read_file()_5]] - code - tests/oracle_test.cpp
+- [[string_71]] - code
 - [[volume]] - code - tests/oracle_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -42,4 +42,4 @@ SORT file.name ASC
 - [[Case_3]] - degree 6, connects to 1 community
 - [[TEST()_19]] - degree 6, connects to 1 community
 - [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_4]] - degree 4, connects to 1 community
+- [[read_file()_5]] - degree 4, connects to 1 community

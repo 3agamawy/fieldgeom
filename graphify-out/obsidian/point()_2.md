@@ -24,6 +24,7 @@ export const point = (p: Vec, digits = 6) => p.map((x) => mm(Math.abs(x) < 5e-13
 ## Connections
 - [[Readout()_1]] - `calls` [EXTRACTED]
 - [[Workspace()]] - `calls` [EXTRACTED]
+- [[faceLines()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[mm()_1]] - `calls` [EXTRACTED]

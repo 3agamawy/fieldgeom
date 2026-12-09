@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[TrimNode]] - code - include/fieldgeom/brep/brick_patch.h
-- [[band_4]] - code - include/fieldgeom/brep/brick_patch.h
-- [[child_5]] - code - include/fieldgeom/brep/brick_patch.h
-- [[count_11]] - code - include/fieldgeom/brep/brick_patch.h
-- [[first_10]] - code - include/fieldgeom/brep/brick_patch.h
-- [[hi_18]] - code - include/fieldgeom/brep/brick_patch.h
-- [[lo_19]] - code - include/fieldgeom/brep/brick_patch.h
+- [[band_2]] - code - include/fieldgeom/brep/brick_patch.h
+- [[child_3]] - code - include/fieldgeom/brep/brick_patch.h
+- [[count_9]] - code - include/fieldgeom/brep/brick_patch.h
+- [[first_8]] - code - include/fieldgeom/brep/brick_patch.h
+- [[hi_17]] - code - include/fieldgeom/brep/brick_patch.h
+- [[lo_18]] - code - include/fieldgeom/brep/brick_patch.h
 
 ## Live Query (requires Dataview plugin)
 

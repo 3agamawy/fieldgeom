@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 200"
+community: "Community 67"
 location: "L120"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_67
 ---
 
 # Part 2b: fields without STEP, the shape file; 321 of 321 tests pass on both compilers
@@ -81,4 +81,4 @@ Open in VS Code: [docs/reports/P2.md:120](vscode://file/C:/Users/3agamawy/fieldg
 - [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - `references` [EXTRACTED]
 - [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_200
+#graphify/concept #graphify/EXTRACTED #community/Community_67

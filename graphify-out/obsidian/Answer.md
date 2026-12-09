@@ -40,9 +40,9 @@ struct Answer {
 - [[gz_1]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[solid_8]] - `defines` [EXTRACTED]
+- [[solid_6]] - `defines` [EXTRACTED]
 - [[state_7]] - `defines` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
-- [[value_5]] - `defines` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[value_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_301

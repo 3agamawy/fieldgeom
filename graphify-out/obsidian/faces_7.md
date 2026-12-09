@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 25"
-location: "L89"
+community: "Community 262"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_262
 ---
 
 # faces
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:89)
+in [[cli.cpp]] · [apps/fg/cli.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:104)
 
 ```cpp
-    std::vector<Formula::From> faces;
+  std::string note;    // what was left out, or why it failed
+  std::uint64_t parts = 0, solids = 0, faces = 0, edges = 0, not_drawn = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plate]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_262

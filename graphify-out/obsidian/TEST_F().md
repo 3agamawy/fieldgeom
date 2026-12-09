@@ -24,9 +24,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [`ServiceTest.TheMapFindsAStepOfATenthOfAMillimetre`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:288): Mark 47.
 - [`ServiceTest.WhatWasNotReadIsSaid`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:312): Mark 48: what the reader did not convert is in what the page is given, with the reason.
 - [`ServiceTest.APickedFaceGivesTheNumbersOfTheFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:340): plans/VIEWER_FIXES.md, item 5, E4: the page is given the loosest seams of the file, each with its edge, its faces and its gap, loosest first. The numbers of a picked face are the generator's (tools/gen_step_fixtures.py), at full precision (plans/VIEWER_FIXES.md, item 10).
-- [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:422)
-- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:450): Mark 45.
-- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:472): Mark 46.
+- [`ServiceTest.TheLoosestSeamsAreListed`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:427)
+- [`ServiceTest.AClosedModelLeavesNothingBehind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:455): Mark 45.
+- [`ServiceTest.OnlyItsOwnPageMayAsk`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:477): Mark 46.
 <!-- context:end -->
 
 ## Connections
@@ -48,12 +48,11 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[TheLoosestSeamsAreListed]] - `references` [EXTRACTED]
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - `references` [EXTRACTED]
 - [[WhatWasNotReadIsSaid]] - `references` [EXTRACTED]
-- [[bits()]] - `calls` [EXTRACTED]
-- [[number()_8]] - `calls` [EXTRACTED]
+- [[bits()_1]] - `calls` [EXTRACTED]
+- [[number()_7]] - `calls` [EXTRACTED]
 - [[parse()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
 - [[step()]] - `calls` [EXTRACTED]
 - [[stl()]] - `calls` [EXTRACTED]
-- [[u_4]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

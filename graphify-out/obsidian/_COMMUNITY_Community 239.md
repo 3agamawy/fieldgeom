@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 239
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_16]] - code
-- [[Named]] - code - apps/fg/probe.cpp
-- [[Node_6]] - code
-- [[Part_10]] - code
-- [[face_17]] - code - apps/fg/probe.cpp
-- [[feature_1]] - code - apps/fg/probe.cpp
-- [[info]] - code - apps/fg/probe.cpp
-- [[node_7]] - code - apps/fg/probe.cpp
-- [[occurrence_1]] - code - apps/fg/probe.cpp
-- [[owner_2]] - code - apps/fg/probe.cpp
-- [[part_11]] - code - apps/fg/probe.cpp
-- [[surface_14]] - code - apps/fg/probe.cpp
+- [[Scene_1]] - code - tests/scene_support.h
+- [[SceneOptions]] - code - tests/scene_support.h
+- [[complements]] - code - tests/scene_support.h
+- [[graph_1]] - code - tests/scene_support.h
+- [[mt19937_64_5]] - code
+- [[offsets]] - code - tests/scene_support.h
+- [[planes]] - code - tests/scene_support.h
+- [[random_frame()_1]] - code - tests/scene_support.h
+- [[random_part()]] - code - tests/scene_support.h
+- [[random_scene()]] - code - tests/scene_support.h
+- [[random_tree()]] - code - tests/scene_support.h
+- [[root_1]] - code - tests/scene_support.h
+- [[scales]] - code - tests/scene_support.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,10 +36,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 207]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 271]]
 
 ## Top bridge nodes
-- [[Named]] - degree 17, connects to 4 communities
+- [[random_part()]] - degree 10, connects to 5 communities
+- [[random_tree()]] - degree 10, connects to 4 communities
+- [[Scene_1]] - degree 6, connects to 3 communities
+- [[random_frame()_1]] - degree 6, connects to 3 communities
+- [[random_scene()]] - degree 5, connects to 2 communities

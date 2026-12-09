@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[Loop_2]] - code
-- [[Model_8]] - code
+- [[Model_9]] - code
 - [[XCoEdge]] - code - tests/reader_test.cpp
 - [[XFace]] - code - tests/reader_test.cpp
 - [[XLoop]] - code - tests/reader_test.cpp
@@ -26,7 +26,7 @@ Where its members come from:
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
-- [[surface_6]] - code - tests/reader_test.cpp
+- [[surface_5]] - code - tests/reader_test.cpp
 - [[uint64_t_7]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 

@@ -26,9 +26,9 @@ Where its members come from:
 - [[point_5]] - code - include/fieldgeom/query/query.h
 - [[sample_13]] - code - include/fieldgeom/query/query.h
 - [[started_inside]] - code - include/fieldgeom/query/query.h
-- [[steps_1]] - code - include/fieldgeom/query/query.h
+- [[steps_2]] - code - include/fieldgeom/query/query.h
 - [[t_2]] - code - include/fieldgeom/query/query.h
-- [[uint32_t_27]] - code
+- [[uint32_t_28]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 - [[within]] - code - include/fieldgeom/query/query.h
 
@@ -40,8 +40,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 

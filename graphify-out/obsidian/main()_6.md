@@ -1,12 +1,12 @@
 ---
-source_file: "bench/formula_gaps.cpp"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 345"
-location: "L122"
+community: "Community 241"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_241
 ---
 
 # main()
@@ -14,25 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
+in [[express_attrs.py]] · [tools/express_attrs.py:216](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:216)
 
-```cpp
-int main(int argc, char** argv) {
-  std::size_t count = 20000;
-  for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
-      count = static_cast<std::size_t>(std::atoll(argv[++i]));
-    } else {
-      look(argv[i], count);
-    }
-  }
-  return 0;
-}
+```python
+def main():
+    if len(sys.argv) < 3 or sys.argv[1] not in ('show', 'check'):
+        print(__doc__)
+        return 2
+    return cmd_show(sys.argv[2:]) if sys.argv[1] == 'show' else cmd_check(sys.argv[2:])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[cmd_check()]] - `calls` [EXTRACTED]
+- [[cmd_show()]] - `calls` [EXTRACTED]
+- [[express_attrs.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_241

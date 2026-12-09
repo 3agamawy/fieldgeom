@@ -39,6 +39,6 @@ void collect(const Term& t, OwnVectors& own, std::vector<Vec3>& points, double& 
 - [[fingerprint()_2]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[points_of()]] - `calls` [EXTRACTED]
-- [[vector_54]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

@@ -44,10 +44,10 @@ struct SurfaceGeom {
 - [[implicit()]] - `references` [EXTRACTED]
 - [[k_3]] - `defines` [EXTRACTED]
 - [[kernel.h]] - `contains` [EXTRACTED]
-- [[kind_19]] - `defines` [EXTRACTED]
+- [[kind_16]] - `defines` [EXTRACTED]
 - [[normal_at()]] - `references` [EXTRACTED]
 - [[prepare()]] - `references` [EXTRACTED]
-- [[r_2]] - `defines` [EXTRACTED]
+- [[r_3]] - `defines` [EXTRACTED]
 - [[ray_hits()]] - `references` [EXTRACTED]
 - [[ring_point()]] - `references` [EXTRACTED]
 

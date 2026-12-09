@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 109"
+community: "Community 149"
 location: "L29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_149
 ---
 
 # Layer 1: the exchange file (ISO 10303-21) read into a table of instances
@@ -49,4 +49,4 @@ Groups it belongs to:
 - [[The file is untrusted input diagnostics, never a crash, a hang or unbounded memory]] - `references` [EXTRACTED]
 - [[specsP1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_109
+#graphify/concept #graphify/EXTRACTED #community/Community_149

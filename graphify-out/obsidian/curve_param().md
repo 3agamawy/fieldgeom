@@ -36,7 +36,7 @@ def curve_param(c, p):
 
 ## Connections
 - [[The parameter of the curve point nearest to p, by the conventions of…]] - `rationale_for` [EXTRACTED]
-- [[dot()_6]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]

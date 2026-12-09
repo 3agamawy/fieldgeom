@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 104
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -35,8 +35,6 @@ Where its members come from:
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
 - [[size_t_2]] - code
-- [[stl.cpp]] - code - src/io/stl.cpp
-- [[stl_test.cpp]] - code - tests/stl_test.cpp
 - [[string_1]] - code
 - [[string_2]] - code
 - [[string_view_3]] - code
@@ -54,17 +52,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 345]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[stl.cpp]] - degree 15, connects to 4 communities
 - [[TriangleMesh]] - degree 16, connects to 3 communities
-- [[stl_test.cpp]] - degree 9, connects to 3 communities
-- [[triangle()]] - degree 6, connects to 1 community
-- [[area()]] - degree 4, connects to 1 community
+- [[triangle()]] - degree 6, connects to 2 communities
+- [[area()]] - degree 4, connects to 2 communities
+- [[finite()]] - degree 3, connects to 2 communities
+- [[Corners_1]] - degree 9, connects to 1 community

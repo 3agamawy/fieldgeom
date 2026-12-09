@@ -32,18 +32,18 @@ struct Standing {
 ## Connections
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Place_10]] - `references` [EXTRACTED]
-- [[Placed_6]] - `references` [EXTRACTED]
+- [[Placed_7]] - `references` [EXTRACTED]
 - [[Stand]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_3]] - `defines` [EXTRACTED]
 - [[bricks_test.cpp]] - `contains` [EXTRACTED]
-- [[placed_7]] - `defines` [EXTRACTED]
+- [[placed_8]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
 - [[points_16]] - `defines` [EXTRACTED]
-- [[shared_ptr_31]] - `references` [EXTRACTED]
+- [[shared_ptr_33]] - `references` [EXTRACTED]
 - [[slack_5]] - `defines` [EXTRACTED]
 - [[stand()]] - `references` [EXTRACTED]
 - [[stands_1]] - `defines` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[vector_97]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

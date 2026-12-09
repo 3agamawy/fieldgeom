@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[Crossing_1]] - code - src/mesh/surface.cpp
 - [[Triangle_1]] - code - src/mesh/surface.cpp
-- [[array_9]] - code
-- [[c_4]] - code - src/mesh/surface.cpp
+- [[array_10]] - code
+- [[c_5]] - code - src/mesh/surface.cpp
 - [[cells_4]] - code - src/mesh/surface.cpp
 - [[crossing_3]] - code - src/mesh/surface.cpp
 - [[n_5]] - code - src/mesh/surface.cpp
@@ -35,9 +35,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Crossing_1]] - degree 10, connects to 5 communities

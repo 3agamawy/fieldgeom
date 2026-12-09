@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 37
 ---
 
 # Community 43
 
-**Members:** 31 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-array()_1]] - code - tests/service_test.cpp
 - [[dot-drop()]] - code - tests/service_test.cpp
 - [[dot-ended()]] - code - tests/service_test.cpp
 - [[dot-get()_6]] - code - tests/service_test.cpp
@@ -32,19 +33,24 @@ Where its members come from:
 - [[TEST_F()]] - code - tests/service_test.cpp
 - [[TheLoosestSeamsAreListed]] - code
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - code
+- [[Unpacked]] - code - tests/service_test.cpp
 - [[WhatWasNotReadIsSaid]] - code
-- [[bits()]] - code - tests/service_test.cpp
+- [[bits()_1]] - code - tests/service_test.cpp
+- [[data_3]] - code - tests/service_test.cpp
+- [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
+- [[number()_7]] - code - tests/service_test.cpp
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[slurp()]] - code - tests/service_test.cpp
 - [[step()]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_84]] - code
+- [[string_85]] - code
 - [[testingTest]] - code
 - [[uint64_t_32]] - code
-- [[unique_ptr_14]] - code
+- [[unique_ptr_15]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
+- [[vector_93]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,16 +60,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
+- 10 edges to [[_COMMUNITY_Community 169]]
+- 4 edges to [[_COMMUNITY_Community 97]]
 - 3 edges to [[_COMMUNITY_Community 230]]
-- 3 edges to [[_COMMUNITY_Community 299]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[TEST_F()]] - degree 25, connects to 4 communities
+- [[TEST_F()]] - degree 24, connects to 2 communities
 - [[ServiceTest]] - degree 16, connects to 2 communities
+- [[Unpacked]] - degree 9, connects to 2 communities
 - [[parse()]] - degree 7, connects to 2 communities
-- [[unpack()_1]] - degree 5, connects to 2 communities
-- [[string_84]] - degree 13, connects to 1 community
+- [[number()_7]] - degree 3, connects to 2 communities

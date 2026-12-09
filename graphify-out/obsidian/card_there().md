@@ -34,6 +34,6 @@ static bool card_there(int device, std::string& why) {
 - [[BrickEngineempty()_1]] - `calls` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[devices()]] - `calls` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_131

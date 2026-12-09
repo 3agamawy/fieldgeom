@@ -44,7 +44,7 @@ struct Undo {
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[box_20]] - `defines` [EXTRACTED]
 - [[pieces_6]] - `defines` [EXTRACTED]
-- [[points_19]] - `defines` [EXTRACTED]
-- [[size_t_49]] - `references` [EXTRACTED]
+- [[points_18]] - `defines` [EXTRACTED]
+- [[size_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

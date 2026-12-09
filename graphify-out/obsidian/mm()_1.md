@@ -28,8 +28,10 @@ export function mm(v: number | null | undefined, digits = 6): string {
 
 ## Connections
 - [[Readout()_1]] - `calls` [EXTRACTED]
-- [[Report()_1]] - `calls` [EXTRACTED]
+- [[Report()]] - `calls` [EXTRACTED]
 - [[Workspace()]] - `calls` [EXTRACTED]
+- [[faceLines()]] - `calls` [EXTRACTED]
+- [[len()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]

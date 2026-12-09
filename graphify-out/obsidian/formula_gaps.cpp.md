@@ -1,12 +1,12 @@
 ---
 source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 345"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_345
+  - community/Community_169
 ---
 
 # formula_gaps.cpp
@@ -169,7 +169,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_3]] - `contains` [EXTRACTED]
+- [[Clock_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -180,8 +180,8 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
-- [[look()_1]] - `contains` [EXTRACTED]
-- [[main()_6]] - `contains` [EXTRACTED]
+- [[look()]] - `contains` [EXTRACTED]
+- [[main()_3]] - `contains` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
@@ -189,4 +189,4 @@ Opening comment:
 - [[table.h]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_345
+#graphify/code #graphify/EXTRACTED #community/Community_169

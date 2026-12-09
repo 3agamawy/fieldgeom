@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 152"
 location: "L1453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_152
 ---
 
 # face_gap()
@@ -48,9 +48,9 @@ double face_gap(const Model& m, const ModelCheck& c, std::uint32_t face) {
 
 ## Connections
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_80]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_152

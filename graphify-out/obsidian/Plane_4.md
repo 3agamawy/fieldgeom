@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 297"
-location: "L21"
+community: "Community 334"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_297
+  - community/Community_334
 ---
 
 # Plane
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:21)
+in [[program.h]] · [include/fieldgeom/compile/program.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:29)
 
 ```cpp
-    Plane,    // v = the plane's four numbers, with its distance moved by the offset
+  Plane,
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_4]] - `case_of` [EXTRACTED]
+- [[LeafKind]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_297
+#graphify/code #graphify/EXTRACTED #community/Community_334

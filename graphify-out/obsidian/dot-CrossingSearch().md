@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 152"
 location: "L1334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_152
 ---
 
 # .CrossingSearch()
@@ -28,4 +28,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1334](vscode://file/C:
 - [[FaceSet_5]] - `references` [EXTRACTED]
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_152

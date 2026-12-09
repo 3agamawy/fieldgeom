@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 326"
-location: "L348"
+community: "Community 325"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_325
 ---
 
 # reference
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:348](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:348)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:34)
 
 ```cpp
-  std::size_t reference = 200'000;  // points that time the reference
+  std::unique_ptr<eval::Evaluator> reference;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_326
+#graphify/code #graphify/EXTRACTED #community/Community_325

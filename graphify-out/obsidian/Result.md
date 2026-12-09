@@ -38,10 +38,10 @@ struct Result {
 - [[name_25]] - `defines` [EXTRACTED]
 - [[no_accuracy_reason]] - `defines` [EXTRACTED]
 - [[optional_1]] - `references` [EXTRACTED]
-- [[repetitions]] - `defines` [EXTRACTED]
+- [[repetitions_1]] - `defines` [EXTRACTED]
 - [[seconds_median]] - `defines` [EXTRACTED]
 - [[seconds_min]] - `defines` [EXTRACTED]
-- [[string_50]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[string_56]] - `references` [EXTRACTED]
+- [[vector_61]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_251

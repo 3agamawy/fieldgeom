@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 253"
+community: "Community 163"
 location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_163
 ---
 
 # wedge()
@@ -39,7 +39,7 @@ FG_HOT void wedge(V a, V b, float e, float most, float& lo, V& line) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[greatest()]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
@@ -47,4 +47,4 @@ FG_HOT void wedge(V a, V b, float e, float most, float& lo, V& line) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[times()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_163

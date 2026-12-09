@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P2.md"
 type: "concept"
-community: "Community 236"
+community: "Community 133"
 location: "L406"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_133
 ---
 
 # Criterion 34 passes: four spoiled files leave two faces bound-only with the reason named; on a flat face a curve without sound numbers leaves the whole solid unanswered
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/P2.md:406](vscode://file/C:/Users/3agamawy/fieldg
 - [[E7 a refused curve with sound numbers is boxed by its control points and its faces answer bound-only; one without has no box, and on a plane, cylinder or cone the whole solid is left unanswered]] - `references` [EXTRACTED]
 - [[P2 criterion 34, refusals a negative weight, decreasing knots, a degree above the limit or missing data leave the faces bound-only with the reason named]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_236
+#graphify/concept #graphify/EXTRACTED #community/Community_133

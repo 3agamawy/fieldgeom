@@ -21,7 +21,7 @@ Where its members come from:
 - [[samples_5]] - code - src/feature/check.cpp
 - [[shown_1]] - code - src/feature/check.cpp
 - [[shows_1]] - code - src/feature/check.cpp
-- [[uint8_t_2]] - code
+- [[uint8_t_3]] - code
 - [[unknown_5]] - code - src/feature/check.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -32,7 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 334]]
+- 3 edges to [[_COMMUNITY_Community 334]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Tally]] - degree 12, connects to 1 community
+- [[Tally]] - degree 12, connects to 2 communities

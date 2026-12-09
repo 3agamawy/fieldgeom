@@ -32,7 +32,7 @@ struct Instr {
 - [[Program]] - `references` [EXTRACTED]
 - [[a_10]] - `defines` [EXTRACTED]
 - [[b_9]] - `defines` [EXTRACTED]
-- [[c_10]] - `defines` [EXTRACTED]
+- [[c_11]] - `defines` [EXTRACTED]
 - [[op_8]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[uint32_t_86]] - `references` [EXTRACTED]

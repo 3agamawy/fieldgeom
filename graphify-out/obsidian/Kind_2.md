@@ -39,7 +39,7 @@ enum Kind : std::uint32_t {
 - [[kCone]] - `case_of` [EXTRACTED]
 - [[kCylinder]] - `case_of` [EXTRACTED]
 - [[kDark]] - `case_of` [EXTRACTED]
-- [[kLine_1]] - `case_of` [EXTRACTED]
+- [[kLine]] - `case_of` [EXTRACTED]
 - [[kPatch]] - `case_of` [EXTRACTED]
 - [[kPlane]] - `case_of` [EXTRACTED]
 - [[kPoint]] - `case_of` [EXTRACTED]

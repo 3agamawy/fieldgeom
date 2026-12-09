@@ -101,7 +101,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Simulator]] - `contains` [EXTRACTED]
 - [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]

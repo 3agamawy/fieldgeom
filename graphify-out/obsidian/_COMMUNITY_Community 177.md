@@ -21,18 +21,18 @@ Where its members come from:
 - [[ASlitInsideAFaceBoundsNothing]] - code
 - [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - code
 - [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - code
-- [[FaceSet_8]] - code
+- [[FaceSet_7]] - code
 - [[Loop_4]] - code
-- [[Model_11]] - code
+- [[Model_13]] - code
 - [[Profile]] - code - tests/shell_test.cpp
 - [[Side_3]] - code - tests/shell_test.cpp
 - [[TEST()_8]] - code - tests/shell_test.cpp
 - [[Touching]] - code - tests/shell_test.cpp
 - [[along()]] - code - tests/shell_test.cpp
 - [[arc_frame()]] - code - tests/shell_test.cpp
-- [[at_12]] - code - tests/shell_test.cpp
-- [[centre]] - code - tests/shell_test.cpp
-- [[corners_3]] - code - tests/shell_test.cpp
+- [[at_13]] - code - tests/shell_test.cpp
+- [[centre_1]] - code - tests/shell_test.cpp
+- [[corners_2]] - code - tests/shell_test.cpp
 - [[draw_out()]] - code - tests/shell_test.cpp
 - [[drawn_out()]] - code - tests/shell_test.cpp
 - [[expect_distance()]] - code - tests/shell_test.cpp
@@ -44,7 +44,7 @@ Where its members come from:
 - [[inside]] - code - tests/shell_test.cpp
 - [[left]] - code - tests/shell_test.cpp
 - [[mt19937_64_1]] - code
-- [[name_19]] - code - tests/shell_test.cpp
+- [[name_18]] - code - tests/shell_test.cpp
 - [[profile_3]] - code - tests/shell_test.cpp
 - [[radius_3]] - code - tests/shell_test.cpp
 - [[regions]] - code - tests/shell_test.cpp
@@ -55,7 +55,7 @@ Where its members come from:
 - [[to_1]] - code - tests/shell_test.cpp
 - [[touching()]] - code - tests/shell_test.cpp
 - [[turn()]] - code - tests/shell_test.cpp
-- [[uint32_t_25]] - code
+- [[uint32_t_26]] - code
 - [[vector_37]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -66,15 +66,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 345]]
-- 2 edges to [[_COMMUNITY_Community 271]]
+- 2 edges to [[_COMMUNITY_Community 207]]
 - 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes

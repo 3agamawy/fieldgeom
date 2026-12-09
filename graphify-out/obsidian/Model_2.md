@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L103"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:103)
+in [[service.cpp]] · [apps/service/service.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:104)
 
 ```cpp
 struct Model {
@@ -44,6 +44,7 @@ struct Model {
 ## Connections
 - [[dot-close()_1]] - `references` [EXTRACTED]
 - [[dot-deviation()]] - `references` [EXTRACTED]
+- [[dot-face()_5]] - `references` [EXTRACTED]
 - [[dot-look()_2]] - `references` [EXTRACTED]
 - [[dot-patches()_2]] - `references` [EXTRACTED]
 - [[dot-pick()]] - `references` [EXTRACTED]
@@ -66,11 +67,11 @@ struct Model {
 - [[name_6]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
 - [[table_1]] - `defines` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 - [[view_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

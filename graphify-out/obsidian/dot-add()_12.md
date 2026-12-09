@@ -68,10 +68,10 @@ tags:
 - [[dot-part()]] - `calls` [EXTRACTED]
 - [[dot-up()_1]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
-- [[Part_8]] - `references` [EXTRACTED]
+- [[Part_11]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_19]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_140

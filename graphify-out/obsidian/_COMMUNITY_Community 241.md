@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_4]] - code - tools/express_attrs.py
+- [[dot-__init__()_8]] - code - tools/express_attrs.py
 - [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
 - [[Entity]] - code - tools/express_attrs.py
 - [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
@@ -24,7 +24,7 @@ Where its members come from:
 - [[describe()]] - code - tools/express_attrs.py
 - [[express_attrs.py]] - code - tools/express_attrs.py
 - [[full_order()]] - code - tools/express_attrs.py
-- [[main()_4]] - code - tools/express_attrs.py
+- [[main()_6]] - code - tools/express_attrs.py
 - [[parse_schema()]] - code - tools/express_attrs.py
 - [[re]] - concept
 - [[strip_comments()]] - code - tools/express_attrs.py

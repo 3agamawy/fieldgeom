@@ -53,7 +53,7 @@ struct Scratch {
 - [[uint32_t_8]] - `references` [EXTRACTED]
 - [[uint8_t]] - `references` [EXTRACTED]
 - [[uses_1]] - `defines` [EXTRACTED]
-- [[vector_9]] - `references` [EXTRACTED]
+- [[vector_10]] - `references` [EXTRACTED]
 - [[vertex_seen]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_117

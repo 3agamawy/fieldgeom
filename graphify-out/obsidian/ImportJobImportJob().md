@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 88"
+community: "Community 249"
 location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_249
 ---
 
 # ImportJob::ImportJob()
@@ -23,6 +23,6 @@ ImportJob::ImportJob(std::unique_ptr<Impl> impl) : Job(std::move(impl)) {}
 
 ## Connections
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
+- [[unique_ptr_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_249

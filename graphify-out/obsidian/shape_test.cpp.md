@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_169
 ---
 
 # shape_test.cpp
@@ -512,7 +512,7 @@ Opening comment:
 - [[P2 criterion 23 a saved shape reads back as the same shape]] - `references` [INFERRED]
 - [[TEST()_26]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
-- [[bits()_1]] - `contains` [EXTRACTED]
+- [[bits()]] - `contains` [EXTRACTED]
 - [[block_with_hole()_2]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -535,4 +535,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_169

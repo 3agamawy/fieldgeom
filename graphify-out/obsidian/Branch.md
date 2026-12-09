@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 4"
-location: "L101"
+community: "Community 107"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_107
 ---
 
 # Branch
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[look.ts]] · [apps/web/src/look.ts:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:101)
+in [[look.ts]] · [apps/web/src/look.ts:151](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/look.ts:151)
 
 ```text
 // The places of the parts as a tree. The file gives each place a path: "frame / bolt".
@@ -26,4 +26,4 @@ export interface Branch { name: string; branches: Branch[]; places: { instance: 
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_107

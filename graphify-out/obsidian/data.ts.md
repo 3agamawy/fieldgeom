@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 201 lines
+File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 215 lines
 
 Recent commits:
 
+- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -29,7 +30,7 @@ Opening comment:
 // What the service answers (apps/service/service.h) and how it is asked.
 ```
 
-> [!abstract]- Full source (201 lines)
+> [!abstract]- Full source (215 lines)
 > ```text
 > // What the service answers (apps/service/service.h) and how it is asked.
 >
@@ -119,6 +120,18 @@ Opening comment:
 > export interface Pick {
 >   hit: boolean; certain: boolean; cut: boolean; within?: number; patch?: number; sample?: Sample;
 > }
+> // The numbers of a face of a file, in the model's frame and mm (apps/service/face.h).
+> export interface FaceNumbers {
+>   id: number; name: string; part: string; path: string; placed: boolean;
+>   surface: {
+>     kind: string; point?: Vec; normal?: Vec; axis?: { point: Vec; direction: Vec }; radius?: number;
+>     diameter?: number; half_angle?: number; half_angle_degrees?: number; radius_at_axis_point?: number;
+>     apex?: Vec; radii_at_ends?: number[]; centre?: Vec; major_radius?: number; minor_radius?: number;
+>     degrees?: number[]; counts?: number[]; rational?: boolean; direction?: Vec; curve?: string;
+>   };
+>   edges: { id: number; kind: string; length?: number; radius?: number; diameter?: number; radii?: number[]; measured_within?: number }[];
+>   neighbours: { id: number; surface: string }[];
+> }
 >
 > // ---------------------------------------------------------------------------- binary results
 > type Numbers = Float64Array | Float32Array | Uint32Array | Uint8Array | Int8Array;
@@ -172,6 +185,8 @@ Opening comment:
 >     (await post<{ points: Sample[] }>(`models/${model}/probe`, { points: [point] })).points[0]!,
 >   pick: (model: number, ray: { origin: Vec; direction: Vec; keep?: { point: Vec; normal: Vec } }) =>
 >     post<Pick>(`models/${model}/pick`, ray),
+>   // A face by its number in the results.
+>   face: (model: number, patch: number) => json<FaceNumbers>(`models/${model}/face?patch=${patch}`),
 >   surface: (model: number) => post<{ id: number }>(`models/${model}/surface`, {}),
 >   slice: (model: number, s: SliceRequest) => post<{ id: number }>(`models/${model}/slice`, s),
 >   deviation: (model: number, file: File) =>
@@ -236,7 +251,8 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[CLOSED]] - `contains` [EXTRACTED]
+- [[CLOSED_6]] - `contains` [EXTRACTED]
+- [[FaceNumbers]] - `contains` [EXTRACTED]
 - [[Fingerprint_2]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `contains` [EXTRACTED]
 - [[Issue]] - `contains` [EXTRACTED]
@@ -261,7 +277,7 @@ Opening comment:
 - [[ask()]] - `contains` [EXTRACTED]
 - [[finished()]] - `contains` [EXTRACTED]
 - [[json()]] - `contains` [EXTRACTED]
-- [[loaded()]] - `contains` [EXTRACTED]
+- [[loaded()_1]] - `contains` [EXTRACTED]
 - [[look.test.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]

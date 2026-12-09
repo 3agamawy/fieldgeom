@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 286"
-location: "L167"
+community: "Community 169"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_169
 ---
 
 # look()
@@ -14,103 +14,98 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:167](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:167)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:33)
 
-```text
-__device__ void look(const View& v, const Piece& piece, const double3& at, State& state,
-                     float& open_at) {
-  const float3 p = make_float3(float(at.x - piece.centre[0]), float(at.y - piece.centre[1]),
-                               float(at.z - piece.centre[2]));
-  float3 c[4][4];
-  for (int i = 0; i < 4; ++i) {
-    for (int j = 0; j < 4; ++j) {
-      c[i][j] = make_float3(piece.c[i][j][0], piece.c[i][j][1], piece.c[i][j][2]);
+```cpp
+void look(const std::string& file, std::size_t count) {
+  std::ifstream in(file, std::ios::binary);
+  const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+  fg::graph::Shape shape;
+  fg::Diagnostics diagnostics;
+  std::string why = "not a design";
+  fg::compile::Formula formula;
+  const bool read = fg::graph::from_json(text, shape, diagnostics);
+  const auto program = read ? fg::compile::compile(shape.graph, shape.root).program : nullptr;
+  if (program == nullptr || !fg::compile::make_formula(*program, formula, why)) {
+    std::printf("%s: %s\n", file.c_str(), why.c_str());
+    return;
+  }
+  const Clock::time_point start = Clock::now();
+  bool edges = false;
+  for (int round = 0; round < 20; ++round) {
+    edges = fg::compile::make_edges(*program, formula);
+  }
+  const double took = std::chrono::duration<double>(Clock::now() - start).count() / 20.0;
+  std::size_t space = 0;
+  for (const f::Edge& e : formula.edges) {
+    space += e.kind == f::kSpace ? 1 : 0;
+  }
+  std::printf("%zu edges%s, %zu pieces of other curves, %.3f ms\n", formula.edges.size() - space,
+              edges ? "" : " (none)", space, 1e3 * took);
+  const fg::boundary::Table table = fg::boundary::build(*program, 4);
+  if (table.program == nullptr) {
+    std::printf("%s: %s\n", file.c_str(), table.why.c_str());
+    return;
+  }
+  const f::View view = formula.view();
+  std::mt19937_64 rng(0x5eed'4ace);  // the points of engine_race.cpp
+  const auto unit = [&rng] { return 1.4 * static_cast<double>(rng() >> 11) * 0x1.0p-53 - 0.2; };
+  const fg::Box3 box = program->bounds;
+  struct Kind {
+    std::size_t times = 0;
+    std::string example;
+  };
+  std::map<std::string, Kind> kinds;
+  std::size_t exact = 0;
+  std::size_t wrong = 0;
+  for (std::size_t i = 0; i < count; ++i) {
+    const fg::Vec3 p{box.lo.x + unit() * (box.hi.x - box.lo.x),
+                     box.lo.y + unit() * (box.hi.y - box.lo.y),
+                     box.lo.z + unit() * (box.hi.z - box.lo.z)};
+    const f::Answer a = f::evaluate(view, f::point(view, p.x, p.y, p.z));
+    const bool sure = a.state == f::kExact;
+    exact += sure ? 1 : 0;
+    if (sure && i % 16 != 0) {
+      continue;
+    }
+    const fg::eval::Sample s = fg::eval::evaluate(*table.program, p).sample;
+    const double slack = s.error_bound + 1e-6;
+    if (s.status == fg::eval::Status::Certified &&
+        (a.lo > s.value + slack || a.hi < s.value - slack)) {
+      ++wrong;
+    }
+    if (sure) {
+      continue;
+    }
+    const f::Step& step = formula.steps[a.step];
+    const bool air = s.value > 0.0;
+    char what[200];
+    std::snprintf(what, sizeof what, "%s, %s missing, %s %s %u decides, face %u",
+                  air ? "air" : "metal", a.hi == f::kFar ? "far end" : "near end",
+                  step.flip != 0 ? "cut" : "solid", kShapes[step.shape], a.step, a.face);
+    Kind& k = kinds[what];
+    if (++k.times == 1) {
+      char at[200];
+      std::snprintf(at, sizeof at, "(%.3f, %.3f, %.3f) true %.5f, formula %.5f to %.5f", p.x, p.y,
+                    p.z, s.value, static_cast<double>(a.lo), static_cast<double>(a.hi));
+      k.example = at;
     }
   }
-  // Start at the foot on the tangent plane of the middle.
-  const float3 w = p - c[0][0];
-  const float e0 = dot(c[1][0], c[1][0]);
-  const float f0 = dot(c[1][0], c[0][1]);
-  const float g0 = dot(c[0][1], c[0][1]);
-  const float det0 = e0 * g0 - f0 * f0;
-  const float x0 = dot(w, c[1][0]);
-  const float y0 = dot(w, c[0][1]);
-  const auto clamp = [](float x) { return fminf(fmaxf(x, -0.5F), 0.5F); };
-  float s = det0 > 0.0F ? clamp((x0 * g0 - y0 * f0) / det0) : 0.0F;
-  float t = det0 > 0.0F ? clamp((y0 * e0 - x0 * f0) / det0) : 0.0F;
-  Spot q = evaluate(c, s, t);
-  float3 d = q.at - p;
-  float gu = dot(d, q.u);
-  float gv = dot(d, q.v);
-  for (int round = 0; round < 12; ++round) {
-    const float e = dot(q.u, q.u);
-    const float f = dot(q.u, q.v);
-    const float g = dot(q.v, q.v);
-    const bool stay_u = (s <= -0.5F && gu >= 0.0F) || (s >= 0.5F && gu <= 0.0F);
-    const bool stay_v = (t <= -0.5F && gv >= 0.0F) || (t >= 0.5F && gv <= 0.0F);
-    float a = e + dot(d, q.uu);
-    float m = f + dot(d, q.uv);
-    float b = g + dot(d, q.vv);
-    if (!(a > 0.0F && b > 0.0F && a * b - m * m > 1e-3F * e * g)) {
-      a = e;
-      m = f;
-      b = g;
-    }
-    float ds = 0.0F;
-    float dt = 0.0F;
-    if (!stay_u && !stay_v) {
-      const float det = a * b - m * m;
-      ds = (m * gv - b * gu) / det;
-      dt = (m * gu - a * gv) / det;
-      // Where the step leaves the piece, go along its side to the lowest place there.
-      const float s1 = clamp(s + ds);
-      const float t1 = clamp(t + dt);
-      if (s1 != s + ds) {
-        ds = s1 - s;
-        dt = -(gv + m * ds) / b;
-      } else if (t1 != t + dt) {
-        dt = t1 - t;
-        ds = -(gu + m * dt) / a;
-      }
-    } else if (!stay_u) {
-      ds = -gu / a;
-    } else if (!stay_v) {
-      dt = -gv / b;
-    }
-    const float s1 = clamp(s + ds);
-    const float t1 = clamp(t + dt);
-    const float moved = fabsf(s1 - s) + fabsf(t1 - t);
-    if (!(moved > 1e-7F)) {
-      break;
-    }
-    s = s1;
-    t = t1;
-    q = evaluate(c, s, t);
-    d = q.at - p;
-    gu = dot(d, q.u);
-    gv = dot(d, q.v);
-    if (moved < 2e-4F) {
-      break;  // the next step would be below rounding
-    }
-  }
-  const float r = sqrtf(dot(d, d));
-  const float err = piece.err + 4.0F * kEps * (fabsf(p.x) + fabsf(p.y) + fabsf(p.z));
-  // What the slope that is left can still mean, up to the sides of the piece.
-  const float drop = fminf(fminf((-0.5F - s) * gu, (0.5F - s) * gu), 0.0F) +
+  std::printf("%s: %zu shapes, %zu of %zu exact (%.2f%%), %zu wrong\n", file.c_str(),
+              formula.steps.size(), exact, count,
+              100.0 * static_cast<double>(exact) / static_cast<double>(count), wrong);
+  std::vector<std::pair<std::size_t, std::string>> most;
+  for (const auto& [what, k] : kinds) {
+    most.emplace_back(k.times, what + ": " + k.example);
 ```
-*… 53 more lines: [bench/freeform_trial.cu:167-299](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:167)*
+*… 6 more lines: [bench/formula_gaps.cpp:33-118](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:33)*
 <!-- context:end -->
 
 ## Connections
-- [[Piece_8]] - `references` [EXTRACTED]
-- [[State]] - `references` [EXTRACTED]
-- [[View_2]] - `references` [EXTRACTED]
-- [[answer()]] - `calls` [EXTRACTED]
-- [[cross()_1]] - `calls` [EXTRACTED]
-- [[dot()_1]] - `calls` [EXTRACTED]
-- [[double3]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_3]] - `calls` [EXTRACTED]
+- [[dot-view()_1]] - `calls` [INFERRED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_169

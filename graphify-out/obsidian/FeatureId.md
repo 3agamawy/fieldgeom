@@ -35,7 +35,7 @@ struct FeatureId {
 - [[Status]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[feature_text()]] - `references` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
-- [[v_12]] - `defines` [EXTRACTED]
+- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[v_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

@@ -29,6 +29,6 @@ in [[race.py]] · [tools/race.py:68](vscode://file/C:/Users/3agamawy/fieldgeom/t
 
 ## Connections
 - [[build()_2]] - `calls` [EXTRACTED]
-- [[walk()_1]] - `contains` [EXTRACTED]
+- [[walk()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

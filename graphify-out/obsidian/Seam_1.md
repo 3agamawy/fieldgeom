@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 4"
+community: "Community 107"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_107
 ---
 
 # Seam
@@ -25,4 +25,4 @@ export interface Seam { part: number; edge: number; faces: number[]; gap: number
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_107

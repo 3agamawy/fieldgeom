@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 256
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - src/boundary/curves.h
-- [[a_3]] - code - src/boundary/curves.h
-- [[b_2]] - code - src/boundary/curves.h
-- [[bezier_1]] - code - src/boundary/curves.h
-- [[closed_3]] - code - src/boundary/curves.h
-- [[f_2]] - code - src/boundary/curves.h
-- [[hi_14]] - code - src/boundary/curves.h
-- [[kind_17]] - code - src/boundary/curves.h
-- [[lo_15]] - code - src/boundary/curves.h
-- [[on_1]] - code - src/boundary/curves.h
-- [[uint32_t_50]] - code
-- [[vector_60]] - code
+- [[Sample_17]] - code
+- [[Slice]] - code - apps/fg/view.h
+- [[SliceRequest_3]] - code
+- [[Slices]] - code - apps/fg/view.h
+- [[at_21]] - code - apps/fg/view.h
+- [[axis_3]] - code - apps/fg/view.h
+- [[list_2]] - code - apps/fg/view.h
+- [[note_1]] - code - apps/fg/view.h
+- [[request_1]] - code - apps/fg/view.h
+- [[samples_3]] - code - apps/fg/view.h
+- [[string_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +34,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 224]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 19, connects to 5 communities
+- [[Slices]] - degree 10, connects to 5 communities
+- [[Slice]] - degree 9, connects to 2 communities

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L46"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:46)
+in [[service.cpp]] · [apps/service/service.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:47)
 
 ```cpp
   Refused(int status_, const std::string& why) : std::runtime_error(why), status(status_) {}
@@ -24,6 +24,7 @@ in [[service.cpp]] · [apps/service/service.cpp:46](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-add()_17]] - `calls` [EXTRACTED]
 - [[dot-deviation()]] - `calls` [EXTRACTED]
+- [[dot-face()_5]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
 - [[dot-open()]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
@@ -36,7 +37,7 @@ in [[service.cpp]] · [apps/service/service.cpp:46](vscode://file/C:/Users/3agam
 - [[Refused_2]] - `method` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[number()_1]] - `calls` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

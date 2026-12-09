@@ -35,9 +35,9 @@ struct Assembly {
 - [[components]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
 - [[roots]] - `defines` [EXTRACTED]
-- [[uint32_t_11]] - `references` [EXTRACTED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[uint32_t_12]] - `references` [EXTRACTED]
+- [[vector_18]] - `references` [EXTRACTED]
 - [[visit()]] - `references` [EXTRACTED]
-- [[write_assembly()]] - `references` [EXTRACTED]
+- [[write_assembly()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

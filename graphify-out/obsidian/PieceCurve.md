@@ -55,7 +55,7 @@ struct PieceCurve {
 - [[short_arc()]] - `references` [EXTRACTED]
 - [[start_of()_1]] - `references` [EXTRACTED]
 - [[travel_at()]] - `references` [EXTRACTED]
-- [[vector_103]] - `references` [EXTRACTED]
+- [[vector_106]] - `references` [EXTRACTED]
 - [[w_3]] - `defines` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[xyz]] - `defines` [EXTRACTED]

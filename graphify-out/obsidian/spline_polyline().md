@@ -40,7 +40,7 @@ bool spline_polyline(const BSplineCurve& s, const Edge& e, double tol, std::vect
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Edge_8]] - `references` [EXTRACTED]
+- [[Edge_9]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[edge_polyline()]] - `calls` [EXTRACTED]
 - [[high()]] - `calls` [EXTRACTED]

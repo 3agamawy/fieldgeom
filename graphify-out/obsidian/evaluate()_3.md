@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 217"
+community: "Community 349"
 location: "L993"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_217
+  - community/Community_349
 ---
 
 # evaluate()
@@ -26,12 +26,12 @@ void evaluate(const Bricks& bricks, std::span<const Vec3> points, std::span<bric
 <!-- context:end -->
 
 ## Connections
-- [[Answer_5]] - `references` [EXTRACTED]
+- [[Answer_7]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
-- [[Placed_4]] - `references` [EXTRACTED]
+- [[Placed_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[evaluate()_3]] - `calls` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_217
+#graphify/code #graphify/EXTRACTED #community/Community_349

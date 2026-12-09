@@ -77,8 +77,8 @@ std::string digest_of(const std::string& file, unsigned threads) {
 - [[Sha256]] - `references` [INFERRED]
 - [[TEST()_15]] - `calls` [EXTRACTED]
 - [[determinism_test.cpp]] - `contains` [EXTRACTED]
-- [[points_around()_1]] - `calls` [EXTRACTED]
+- [[points_around()]] - `calls` [EXTRACTED]
 - [[put()_2]] - `calls` [EXTRACTED]
-- [[string_53]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_267

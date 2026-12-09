@@ -39,9 +39,9 @@ struct Tally {
 - [[samples_5]] - `defines` [EXTRACTED]
 - [[shown_1]] - `defines` [EXTRACTED]
 - [[shows_1]] - `defines` [EXTRACTED]
-- [[uint32_t_65]] - `references` [EXTRACTED]
-- [[uint8_t_2]] - `references` [EXTRACTED]
+- [[uint32_t_61]] - `references` [EXTRACTED]
+- [[uint8_t_3]] - `references` [EXTRACTED]
 - [[unknown_5]] - `defines` [EXTRACTED]
-- [[vector_83]] - `references` [EXTRACTED]
+- [[vector_85]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_265

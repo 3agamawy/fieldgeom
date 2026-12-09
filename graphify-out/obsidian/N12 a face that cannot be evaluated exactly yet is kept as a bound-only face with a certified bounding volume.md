@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 204"
+community: "Community 133"
 location: "L105"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_204
+  - community/Community_133
 ---
 
 # N12: a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume
@@ -47,4 +47,4 @@ Groups it belongs to:
 - [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - `semantically_similar_to` [INFERRED]
 - [[Numerics decisions (N1 to N14)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_204
+#graphify/rationale #graphify/INFERRED #community/Community_133

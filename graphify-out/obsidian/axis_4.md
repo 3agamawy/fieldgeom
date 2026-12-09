@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 242"
-location: "L1374"
+community: "Community 258"
+location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_242
+  - community/Community_258
 ---
 
 # axis
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1374](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1374)
+in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:99](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:99)
 
 ```cpp
-  Vec3 base;      // the centre of the base
-  Vec3 axis;      // unit, from the base to the top
+  Vec3 axis;  // the arc runs counterclockwise about it, through at most a sixth of a turn
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frustum]] - `defines` [EXTRACTED]
+- [[ShortArc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_242
+#graphify/code #graphify/EXTRACTED #community/Community_258

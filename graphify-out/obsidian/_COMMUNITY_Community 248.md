@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 12
 ---
 
 # Community 248
 
-**Members:** 20 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_5]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_3]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[charconv]] - concept
+- [[cli.cpp]] - code - apps/fg/cli.cpp
+- [[compare]] - concept
+- [[features.h]] - code - apps/fg/features.h
+- [[fgfingerprint.cpp]] - code - apps/fg/fingerprint.cpp
+- [[fgfingerprint.h]] - code - apps/fg/fingerprint.h
+- [[fgsimulate.h]] - code - apps/fg/simulate.h
+- [[graph.h]] - code - include/fieldgeom/graph/graph.h
+- [[graphfingerprint.h]] - code - include/fieldgeom/graph/fingerprint.h
+- [[json_value.cpp]] - code - src/core/json_value.cpp
+- [[system_error]] - concept
+- [[variant]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +35,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 176]]
-- 5 edges to [[_COMMUNITY_Community 272]]
+- 17 edges to [[_COMMUNITY_Community 87]]
+- 14 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 225]]
+- 9 edges to [[_COMMUNITY_Community 169]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 186]]
+- 5 edges to [[_COMMUNITY_Community 236]]
+- 2 edges to [[_COMMUNITY_Community 293]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 251]]
+- 2 edges to [[_COMMUNITY_Community 199]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 233]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[write_parts()]] - degree 46, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_3]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
-- [[Units_1]] - degree 6, connects to 1 community
+- [[graph.h]] - degree 29, connects to 11 communities
+- [[charconv]] - degree 14, connects to 10 communities
+- [[cli.cpp]] - degree 24, connects to 7 communities
+- [[graphfingerprint.h]] - degree 7, connects to 5 communities
+- [[fgfingerprint.cpp]] - degree 17, connects to 4 communities

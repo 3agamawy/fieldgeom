@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 30
 ---
 
 # Community 74
 
-**Members:** 14 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[face_36]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known_4]] - code - include/fieldgeom/api/scene.h
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_17]] - code - include/fieldgeom/api/scene.h
-- [[path_8]] - code - include/fieldgeom/api/scene.h
-- [[path_text()]] - code - src/api/scene.cpp
-- [[root_9]] - code - include/fieldgeom/api/scene.h
-- [[solid_13]] - code - include/fieldgeom/api/scene.h
-- [[string_100]] - code
-- [[vector_109]] - code
+- [[AXES]] - code - apps/web/src/workspace.tsx
+- [[App()]] - code - apps/web/src/app.tsx
+- [[CLOSED_6]] - code - apps/web/src/data.ts
+- [[Camera]] - code - apps/web/src/viewport.ts
+- [[Chosen_1]] - code - apps/web/src/viewport.ts
+- [[Drawing]] - code - apps/web/src/workspace.tsx
+- [[FaceNumbers]] - code - apps/web/src/data.ts
+- [[GpuUse_1]] - code - apps/web/src/gpu.ts
+- [[JobStatus]] - code - apps/web/src/data.ts
+- [[Kept_2]] - code - apps/web/src/workspace.tsx
+- [[LAYER_NAMES]] - code - apps/web/src/workspace.tsx
+- [[Layer]] - code - apps/web/src/viewport.ts
+- [[ModelState]] - code - apps/web/src/data.ts
+- [[Pick]] - code - apps/web/src/data.ts
+- [[Progress]] - code - apps/web/src/data.ts
+- [[Sample_3]] - code - apps/web/src/data.ts
+- [[Spot_1]] - code - apps/web/src/workspace.tsx
+- [[api]] - code - apps/web/src/data.ts
+- [[app.tsx]] - code - apps/web/src/app.tsx
+- [[close()]] - code - apps/web/src/app.tsx
+- [[closed_7]] - code - apps/web/src/workspace.tsx
+- [[drawings]] - code - apps/web/src/workspace.tsx
+- [[forget()]] - code - apps/web/src/workspace.tsx
+- [[gpu.ts]] - code - apps/web/src/gpu.ts
+- [[gpuLine()]] - code - apps/web/src/gpu.ts
+- [[kept_5]] - code - apps/web/src/workspace.tsx
+- [[loaded()_1]] - code - apps/web/src/data.ts
+- [[opened()]] - code - apps/web/src/workspace.tsx
+- [[timings_1]] - code - apps/web/src/workspace.tsx
+- [[workspace.tsx]] - code - apps/web/src/workspace.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +53,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 329]]
-- 1 edge to [[_COMMUNITY_Community 196]]
-- 1 edge to [[_COMMUNITY_Community 239]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 21 edges to [[_COMMUNITY_Community 4]]
+- 18 edges to [[_COMMUNITY_Community 107]]
+- 9 edges to [[_COMMUNITY_Community 252]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 277]]
+- 3 edges to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 4 communities
-- [[string_100]] - degree 5, connects to 3 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[DesignFacesfailed()]] - degree 3, connects to 2 communities
-- [[occurrence()]] - degree 2, connects to 1 community
+- [[workspace.tsx]] - degree 61, connects to 6 communities
+- [[app.tsx]] - degree 11, connects to 3 communities
+- [[FaceNumbers]] - degree 4, connects to 2 communities
+- [[gpuLine()]] - degree 4, connects to 2 communities
+- [[Progress]] - degree 5, connects to 1 community

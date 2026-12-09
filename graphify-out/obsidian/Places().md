@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/panels.tsx"
 type: "code"
-community: "Community 317"
+community: "Community 107"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_107
 ---
 
 # Places()
@@ -44,4 +44,4 @@ function Places({ branch, ...rest }: { branch: Branch; view: View; chosen: Choic
 - [[panels.tsx]] - `contains` [EXTRACTED]
 - [[plural()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_107

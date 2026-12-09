@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 151"
-location: "L288"
+community: "Community 264"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_264
 ---
 
 # clear
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:288](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:288)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:67)
 
 ```cpp
-  double clear = 0.0;  // no point of the boundary is nearer to the apex
+  double clear =
+      0.0;        // no surface is nearer than this, and neither is a face that is not evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-flush()]] - `calls` [EXTRACTED]
-- [[ApexSide]] - `defines` [EXTRACTED]
+- [[FaceSetSample]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_264

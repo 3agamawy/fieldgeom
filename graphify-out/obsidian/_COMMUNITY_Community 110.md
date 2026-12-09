@@ -48,7 +48,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 293]]
 - 5 edges to [[_COMMUNITY_Community 97]]
 - 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 248]]
 
 ## Top bridge nodes
 - [[Parser]] - degree 25, connects to 2 communities

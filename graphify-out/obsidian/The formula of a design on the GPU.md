@@ -82,12 +82,12 @@ Open in VS Code: [docs/reports/FORMULA.md:1](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[FORMULA_14]] - `contains` [EXTRACTED]
+- [[FORMULA_13]] - `contains` [EXTRACTED]
 - [[How it works]] - `contains` [EXTRACTED]
 - [[Simulated toolpaths]] - `contains` [EXTRACTED]
 - [[Single distances]] - `contains` [EXTRACTED]
 - [[The last 1%, 2026-12-08]] - `contains` [EXTRACTED]
 - [[The same test on an RTX 5070]] - `contains` [EXTRACTED]
-- [[What it does not do_1]] - `contains` [EXTRACTED]
+- [[What it does not do_3]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_333

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 218"
+community: "Community 154"
 location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_218
+  - community/Community_154
 ---
 
 # seen_from()
@@ -35,10 +35,10 @@ std::uint64_t seen_from(const Model& m, Counter& counter, const Frame3& frame) {
 ## Connections
 - [[Counter]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_15]] - `references` [EXTRACTED]
+- [[Model_11]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()]] - `calls` [EXTRACTED]
 - [[mixed()]] - `calls` [INFERRED]
-- [[uint64_t_19]] - `references` [EXTRACTED]
+- [[uint64_t_12]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_218
+#graphify/code #graphify/EXTRACTED #community/Community_154

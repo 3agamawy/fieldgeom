@@ -56,8 +56,8 @@ void corrupt(std::string& text, std::mt19937_64& rng) {
 ## Connections
 - [[TEST()_14]] - `calls` [EXTRACTED]
 - [[below()]] - `calls` [EXTRACTED]
-- [[mt19937_64_5]] - `references` [EXTRACTED]
+- [[mt19937_64_6]] - `references` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
-- [[string_52]] - `references` [EXTRACTED]
+- [[string_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_259

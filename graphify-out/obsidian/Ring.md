@@ -73,11 +73,11 @@ struct Ring {
 
 ## Connections
 - [[dot-Ring()]] - `method` [EXTRACTED]
-- [[Curve_16]] - `references` [EXTRACTED]
+- [[Curve_14]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curve_5]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_14]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[text_2]] - `defines` [EXTRACTED]
 - [[uint64_t_9]] - `references` [EXTRACTED]
 - [[vertex_2]] - `defines` [EXTRACTED]

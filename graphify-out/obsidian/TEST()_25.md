@@ -54,9 +54,9 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[groups()]] - `calls` [EXTRACTED]
 - [[may_look_again()]] - `calls` [INFERRED]
 - [[motion_of()]] - `calls` [EXTRACTED]
-- [[placed_7]] - `calls` [EXTRACTED]
+- [[placed_8]] - `calls` [EXTRACTED]
 - [[points_of()_1]] - `calls` [EXTRACTED]
-- [[report()]] - `calls` [EXTRACTED]
+- [[report()_1]] - `calls` [EXTRACTED]
 - [[stand()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

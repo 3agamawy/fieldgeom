@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 80"
+community: "Community 45"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_45
 ---
 
 # how
@@ -23,6 +23,6 @@ in [[feature.h]] · [include/fieldgeom/graph/feature.h:167](vscode://file/C:/Use
 
 ## Connections
 - [[Resolved]] - `defines` [EXTRACTED]
-- [[TEST()_3]] - `calls` [INFERRED]
+- [[TEST()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_45

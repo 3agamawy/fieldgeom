@@ -37,7 +37,7 @@ tags:
 - [[Engine]] - `references` [EXTRACTED]
 - [[OnCard]] - `references` [EXTRACTED]
 - [[follow()]] - `references` [EXTRACTED]
-- [[free_memory()_1]] - `references` [EXTRACTED]
-- [[pinned()_1]] - `references` [EXTRACTED]
+- [[free_memory()]] - `references` [EXTRACTED]
+- [[pinned()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_193

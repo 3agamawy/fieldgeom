@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_9]] - code
-- [[Model_18]] - code
-- [[edited()]] - code - apps/fg/model.cpp
-- [[load_model()]] - code - apps/fg/model.cpp
-- [[string_56]] - code
-- [[text_of()_2]] - code - apps/fg/model.cpp
-- [[vector_68]] - code
+- [[A changed design without starting over]] - document - docs/reports/SIMULATE.md
+- [[Doubtful spots]] - document - docs/reports/SIMULATE.md
+- [[SIMULATE]] - document - docs/reports/SIMULATE.md
+- [[Small changes with a fixture, and simulations an AI can call]] - document - docs/reports/SIMULATE.md
+- [[Three ways in]] - document - docs/reports/SIMULATE.md
+- [[Versions and simulations a second]] - document - docs/reports/SIMULATE.md
+- [[What it does not do_2]] - document - docs/reports/SIMULATE.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[load_model()]] - degree 12, connects to 6 communities
-- [[edited()]] - degree 7, connects to 3 communities
-- [[text_of()_2]] - degree 3, connects to 1 community
+- [[SIMULATE]] - degree 2, connects to 1 community

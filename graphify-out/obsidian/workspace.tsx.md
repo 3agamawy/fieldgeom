@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 74"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_74
 ---
 
 # workspace.tsx
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 454 lines
+File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 461 lines
 
 Recent commits:
 
+- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
@@ -31,15 +32,15 @@ Opening comment:
 // One model on the screen: the picture, its controls, and what the engine says about a spot.
 ```
 
-> [!abstract]- Full source (454 lines)
+> [!abstract]- Full source (461 lines)
 > ```text
 > // One model on the screen: the picture, its controls, and what the engine says about a spot.
 > import { useEffect, useMemo, useRef, useState } from 'react';
 > import type { ReactNode, RefObject } from 'react';
 >
 > import { CLOSED, api, finished } from './data.ts';
-> import type { JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
-> import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
+> import type { FaceNumbers, JobStatus, Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
+> import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, faceLines, mm, niceStep, plane, point, readPoint } from './look.ts';
 > import { gpuLine } from './gpu.ts';
 > import type { GpuUse } from './gpu.ts';
 > import { Report, Tree } from './panels.tsx';
@@ -128,7 +129,7 @@ Opening comment:
 > }
 >
 > // The engine's answer about one place.
-> interface Spot { sample: Sample; what: string; from?: Vec; certain: boolean; within?: number }
+> interface Spot { sample: Sample; what: string; from?: Vec; certain: boolean; within?: number; numbers?: FaceNumbers }
 >
 > function Readout({ spot }: { spot: Spot }) {
 >   const s = spot.sample;
@@ -149,6 +150,8 @@ Opening comment:
 >       {s.part && <tr><th>Part</th><td>{s.part}{s.occurrence && <span className="dim"> at {s.occurrence}</span>}</td></tr>}
 >       {s.node && <tr><th>Made by</th><td>{s.node.name || s.node.kind} <span className="dim">({s.node.kind}, node {s.node.id})</span></td></tr>}
 >       {s.feature && <tr><th>Feature</th><td>{s.feature.name || s.feature.kind} {s.feature.role}</td></tr>}
+>       {spot.numbers && <tr><th>The face</th>
+>         <td id="face-numbers">{faceLines(spot.numbers).map((line, i) => <div key={i}>{line}</div>)}</td></tr>}
 >       {s.closest && <tr><th>Nearest surface point</th><td className="mono">{point(s.closest)}</td></tr>}
 >       {step && <tr><th>From the spot before</th>
 >         <td className="mono">{mm(Math.hypot(...step))} mm<div className="dim">{point(step)}</div></td></tr>}
@@ -381,6 +384,11 @@ Opening comment:
 >       const s = p.sample!;
 >       setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
 >       say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
+>       // The numbers of a face of the file, when they come, while this spot is still shown.
+>       if (!p.cut && s.face && p.patch) {
+>         const numbers = await api.face(model, p.patch);
+>         setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
+>       }
 >     } catch (e) {
 >       wrong(e);
 >     } finally {
@@ -493,10 +501,11 @@ Opening comment:
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
 - [[BOUND_2]] - `imports` [EXTRACTED]
-- [[CLOSED]] - `imports` [EXTRACTED]
+- [[CLOSED_6]] - `imports` [EXTRACTED]
 - [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
+- [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
 - [[INSIDE_1]] - `imports` [EXTRACTED]
 - [[JobStatus]] - `imports` [EXTRACTED]
@@ -511,7 +520,7 @@ Opening comment:
 - [[Progress]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `imports` [EXTRACTED]
 - [[Readout()_1]] - `contains` [EXTRACTED]
-- [[Report()_1]] - `imports` [EXTRACTED]
+- [[Report()]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]
 - [[Sample_3]] - `imports` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]
@@ -527,11 +536,12 @@ Opening comment:
 - [[api]] - `imports` [EXTRACTED]
 - [[app.tsx]] - `imports_from` [EXTRACTED]
 - [[bound()]] - `imports` [EXTRACTED]
-- [[closed_6]] - `contains` [EXTRACTED]
+- [[closed_7]] - `contains` [EXTRACTED]
 - [[css()]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[drawingOf()]] - `contains` [EXTRACTED]
 - [[drawings]] - `contains` [EXTRACTED]
+- [[faceLines()]] - `imports` [EXTRACTED]
 - [[finished()]] - `imports` [EXTRACTED]
 - [[forget()]] - `contains` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
@@ -551,4 +561,4 @@ Opening comment:
 - [[timings_1]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_74

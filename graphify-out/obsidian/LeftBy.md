@@ -56,8 +56,8 @@ tags:
 - [[nothing_1]] - `defines` [EXTRACTED]
 - [[outside]] - `defines` [EXTRACTED]
 - [[side_11]] - `defines` [EXTRACTED]
-- [[trim_1]] - `defines` [EXTRACTED]
-- [[uint64_t_15]] - `references` [EXTRACTED]
+- [[trim]] - `defines` [EXTRACTED]
+- [[uint64_t_41]] - `references` [EXTRACTED]
 - [[unknown_3]] - `defines` [EXTRACTED]
 - [[wide_1]] - `defines` [EXTRACTED]
 

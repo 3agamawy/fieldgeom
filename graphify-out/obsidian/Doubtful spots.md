@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/SIMULATE.md"
 type: "document"
-community: "Community 9"
+community: "Community 276"
 location: "L52"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_276
 ---
 
 # Doubtful spots
@@ -38,4 +38,4 @@ Open in VS Code: [docs/reports/SIMULATE.md:52](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_9
+#graphify/document #graphify/EXTRACTED #community/Community_276

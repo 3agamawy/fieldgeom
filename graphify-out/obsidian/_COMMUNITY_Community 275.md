@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 275
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-block()]] - code - include/fieldgeom/core/sha256.h
-- [[Digest]] - code - include/fieldgeom/core/sha256.h
-- [[Sha256block()]] - code - src/core/sha256.cpp
-- [[Sha256finish()]] - code - src/core/sha256.cpp
-- [[Sha256update()]] - code - src/core/sha256.cpp
-- [[sha256()]] - code - src/core/sha256.cpp
-- [[span_22]] - code
-- [[string_55]] - code
-- [[to_hex()]] - code - src/core/sha256.cpp
-- [[uint8_t_3]] - code
+- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
+- [[DESIGNS]] - document - docs/reports/DESIGNS.md
+- [[How a design is answered]] - document - docs/reports/DESIGNS.md
+- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
+- [[Result_6]] - document - docs/reports/DESIGNS.md
+- [[What it does not do_1]] - document - docs/reports/DESIGNS.md
+- [[one_of_everything()]] - code - tests/shape_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +30,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 264]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 329]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
-- [[Digest]] - degree 6, connects to 3 communities
-- [[to_hex()]] - degree 5, connects to 3 communities
-- [[Sha256update()]] - degree 5, connects to 2 communities
-- [[sha256()]] - degree 5, connects to 2 communities
-- [[Sha256finish()]] - degree 4, connects to 2 communities
+- [[one_of_everything()]] - degree 6, connects to 3 communities
+- [[dot-no_faces()]] - degree 2, connects to 1 community

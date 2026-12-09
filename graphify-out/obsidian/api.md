@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 107"
-location: "L131"
+community: "Community 74"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_74
 ---
 
 # api
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:131](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:131)
+in [[data.ts]] · [apps/web/src/data.ts:143](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:143)
 
 ```text
 export const api = {
@@ -28,6 +28,8 @@ export const api = {
     (await post<{ points: Sample[] }>(`models/${model}/probe`, { points: [point] })).points[0]!,
   pick: (model: number, ray: { origin: Vec; direction: Vec; keep?: { point: Vec; normal: Vec } }) =>
     post<Pick>(`models/${model}/pick`, ray),
+  // A face by its number in the results.
+  face: (model: number, patch: number) => json<FaceNumbers>(`models/${model}/face?patch=${patch}`),
   surface: (model: number) => post<{ id: number }>(`models/${model}/surface`, {}),
   slice: (model: number, s: SliceRequest) => post<{ id: number }>(`models/${model}/slice`, s),
   deviation: (model: number, file: File) =>
@@ -44,4 +46,4 @@ export const api = {
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_74

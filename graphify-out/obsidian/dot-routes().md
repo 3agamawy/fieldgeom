@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L682"
+location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:682](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:682)
+`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:703](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:703)
 
 ```cpp
   // ------------------------------------------------------------------ the table of requests
@@ -68,6 +68,8 @@ tags:
     server.Get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
     server.Get(model + "/patches",
                json([this](const Request& q) { return patches(*find(models, q), q); }));
+    server.Get(model + "/face",
+               json([this](const Request& q) { return face(*find(models, q), q); }));
     server.Post(model + "/probe",
                 json([this](const Request& q) { return probe(*find(models, q), q); }));
     server.Post(model + "/pick",
@@ -95,6 +97,7 @@ tags:
 - [[dot-close()_1]] - `calls` [EXTRACTED]
 - [[dot-deviation()]] - `calls` [EXTRACTED]
 - [[dot-drop()_1]] - `calls` [EXTRACTED]
+- [[dot-face()_5]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[dot-patches()_2]] - `calls` [EXTRACTED]

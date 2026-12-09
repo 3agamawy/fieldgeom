@@ -45,7 +45,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[between()]] - `calls` [INFERRED]
 - [[boundary_test.cpp]] - `contains` [EXTRACTED]
 - [[design()]] - `calls` [EXTRACTED]
-- [[points_around()]] - `calls` [EXTRACTED]
+- [[points_around()_1]] - `calls` [EXTRACTED]
 - [[put()_2]] - `calls` [INFERRED]
 - [[random_design()]] - `calls` [EXTRACTED]
 

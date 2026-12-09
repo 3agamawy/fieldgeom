@@ -55,13 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[react]] - degree 5, connects to 3 communities
+- [[react]] - degree 5, connects to 2 communities
 - [[react-dom]] - degree 3, connects to 1 community
 - [[three]] - degree 3, connects to 1 community
 - [[ref_node_fs]] - degree 2, connects to 1 community

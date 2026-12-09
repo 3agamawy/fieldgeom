@@ -1,12 +1,12 @@
 ---
 source_file: "tests/api_test.cpp"
 type: "code"
-community: "Community 340"
+community: "Diagnostic Severity"
 location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_340
+  - community/Diagnostic_Severity
 ---
 
 # some_points()
@@ -34,7 +34,7 @@ std::vector<fg::Vec3> some_points(int count, std::uint64_t seed) {
 - [[TEST()_28]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[api_test.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
-- [[vector_85]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
+- [[vector_109]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_340
+#graphify/code #graphify/EXTRACTED #community/Diagnostic_Severity

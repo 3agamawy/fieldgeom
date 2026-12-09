@@ -30,14 +30,14 @@ struct Config {
 ## Connections
 - [[dot-Impl()_1]] - `references` [EXTRACTED]
 - [[ServiceService()]] - `references` [EXTRACTED]
-- [[gpu_1]] - `defines` [EXTRACTED]
+- [[gpu]] - `defines` [EXTRACTED]
 - [[impl_]] - `references` [EXTRACTED]
 - [[most_bytes]] - `defines` [EXTRACTED]
 - [[port_1]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
-- [[string_44]] - `references` [EXTRACTED]
-- [[threads_1]] - `defines` [EXTRACTED]
+- [[size_t_26]] - `references` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
+- [[threads_2]] - `defines` [EXTRACTED]
 - [[web_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

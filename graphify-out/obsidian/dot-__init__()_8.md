@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 258"
-location: "L207"
+community: "Community 241"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_241
 ---
 
 # .__init__()
@@ -14,47 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:207](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:207)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self, handle, motions: Motions):
-        try:
-            numbers = np.zeros(6, dtype=np.uint64)
-            seconds = np.zeros(3)
-            device = c.create_string_buffer(_ROOM)
-            _lib.fg_result_about(handle, numbers.ctypes.data, seconds.ctypes.data, device, _ROOM)
-            versions, runs, self.solids, self.prepared, copied, self.devices = map(int, numbers)
-            self.copied = bool(copied)
-            self.preparing, self.building, self.scoring = map(float, seconds)
-            self.device = _said(device)
-            floats = np.zeros((versions, runs, 6), dtype=np.float32)
-            counts = np.zeros((versions, runs, 6), dtype=np.uint32)
-            self.node = np.zeros((versions, runs), dtype=np.uint64)
-            _lib.fg_result_read(
-                handle, floats.ctypes.data, counts.ctypes.data, self.node.ctypes.data
-            )
-            self.clearance, self.bound, self.at_least = (floats[..., k] for k in range(3))
-            self.way_out = floats[..., 3:]
-            pose, self.ball, self.what, self.face, self.cuts, self.unsure = (
-                counts[..., k] for k in range(6)
-            )
-            self.step = pose % motions.steps
-            self.miss = motions.tool.miss
-            self.problems = {}
-            # Only a version that cannot be built is unsure at every step of every motion.
-            for v in np.flatnonzero((self.unsure == motions.steps).all(axis=1)):
-                text = c.create_string_buffer(_ROOM)
-                _lib.fg_result_problem(handle, int(v), text, _ROOM)
-                if text.value:
-                    self.problems[int(v)] = _said(text)
-        finally:
-            _lib.fg_result_free(handle)
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions_1]] - `references` [EXTRACTED]
-- [[Result_1]] - `method` [EXTRACTED]
-- [[_said()]] - `calls` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_241

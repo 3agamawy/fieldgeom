@@ -83,9 +83,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[size_t_40]] - `references` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[size_t_42]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
 - [[table_bytes()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Side]] - code - bench/freeform_trial.h
-- [[a_4]] - code - bench/freeform_trial.h
-- [[after_1]] - code - bench/freeform_trial.h
-- [[b_3]] - code - bench/freeform_trial.h
-- [[band_3]] - code - bench/freeform_trial.h
-- [[before_3]] - code - bench/freeform_trial.h
+- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
+- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
+- [[Rules for the run]] - document - docs/plans/VIEWER_FIXES.md
+- [[The table after each item]] - document - docs/plans/VIEWER_FIXES.md
+- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
+- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Side]] - degree 8, connects to 2 communities
+- [[Plan the eleven fixes from the test of the web viewer]] - degree 4, connects to 1 community

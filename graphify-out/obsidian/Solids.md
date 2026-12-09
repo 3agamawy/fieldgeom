@@ -30,8 +30,8 @@ struct Solids {
 
 ## Connections
 - [[dot-solids()_1]] - `references` [EXTRACTED]
-- [[Formula_5]] - `references` [EXTRACTED]
-- [[Placed_9]] - `references` [EXTRACTED]
+- [[Formula_3]] - `references` [EXTRACTED]
+- [[Placed_10]] - `references` [EXTRACTED]
 - [[View_18]] - `references` [EXTRACTED]
 - [[alone_1]] - `defines` [EXTRACTED]
 - [[ask()_5]] - `references` [EXTRACTED]

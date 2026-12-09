@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 107
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,34 +14,36 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[App()]] - code - apps/web/src/app.tsx
-- [[CLOSED]] - code - apps/web/src/data.ts
-- [[Drawing]] - code - apps/web/src/workspace.tsx
+- [[Branch]] - code - apps/web/src/look.ts
+- [[Choice]] - code - apps/web/src/panels.tsx
+- [[Faces()]] - code - apps/web/src/panels.tsx
 - [[Fingerprint_2]] - code - apps/web/src/data.ts
+- [[Fold()]] - code - apps/web/src/panels.tsx
 - [[Issue]] - code - apps/web/src/data.ts
-- [[JobStatus]] - code - apps/web/src/data.ts
-- [[ModelState]] - code - apps/web/src/data.ts
+- [[Issues()]] - code - apps/web/src/panels.tsx
 - [[Numbers]] - code - apps/web/src/data.ts
 - [[OutlineEdge]] - code - apps/web/src/data.ts
 - [[OutlinePart]] - code - apps/web/src/data.ts
 - [[Patch_1]] - code - apps/web/src/data.ts
-- [[Pick]] - code - apps/web/src/data.ts
-- [[Progress]] - code - apps/web/src/data.ts
+- [[Places()]] - code - apps/web/src/panels.tsx
+- [[Print()]] - code - apps/web/src/panels.tsx
+- [[Report()]] - code - apps/web/src/panels.tsx
+- [[Seam_1]] - code - apps/web/src/data.ts
+- [[SliceRequest_1]] - code - apps/web/src/data.ts
 - [[State_5]] - code - apps/web/src/data.ts
 - [[TYPES]] - code - apps/web/src/data.ts
+- [[Tree()_1]] - code - apps/web/src/panels.tsx
 - [[View_3]] - code - apps/web/src/data.ts
-- [[api]] - code - apps/web/src/data.ts
-- [[app.tsx]] - code - apps/web/src/app.tsx
 - [[ask()]] - code - apps/web/src/data.ts
-- [[close()]] - code - apps/web/src/app.tsx
 - [[data.ts]] - code - apps/web/src/data.ts
 - [[finished()]] - code - apps/web/src/data.ts
-- [[forget()]] - code - apps/web/src/workspace.tsx
 - [[json()]] - code - apps/web/src/data.ts
-- [[loaded()]] - code - apps/web/src/data.ts
-- [[opened()]] - code - apps/web/src/workspace.tsx
+- [[panels.tsx]] - code - apps/web/src/panels.tsx
 - [[pause()]] - code - apps/web/src/data.ts
+- [[plural()]] - code - apps/web/src/panels.tsx
 - [[post()]] - code - apps/web/src/data.ts
+- [[seamLine()]] - code - apps/web/src/look.ts
+- [[tree()]] - code - apps/web/src/look.ts
 - [[unpack()]] - code - apps/web/src/data.ts
 
 ## Live Query (requires Dataview plugin)
@@ -52,15 +54,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 317]]
+- 18 edges to [[_COMMUNITY_Community 74]]
+- 16 edges to [[_COMMUNITY_Community 4]]
 - 4 edges to [[_COMMUNITY_Community 98]]
 - 4 edges to [[_COMMUNITY_Community 252]]
-- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[data.ts]] - degree 34, connects to 3 communities
-- [[app.tsx]] - degree 11, connects to 3 communities
+- [[data.ts]] - degree 35, connects to 3 communities
+- [[panels.tsx]] - degree 21, connects to 3 communities
+- [[Report()]] - degree 9, connects to 3 communities
 - [[finished()]] - degree 7, connects to 2 communities
-- [[View_3]] - degree 3, connects to 2 communities
-- [[Drawing]] - degree 3, connects to 2 communities
+- [[Tree()_1]] - degree 6, connects to 2 communities

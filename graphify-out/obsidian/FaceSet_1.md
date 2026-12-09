@@ -111,7 +111,7 @@ class FaceSet {
 - [[make_runs()]] - `references` [INFERRED]
 - [[measure()]] - `references` [INFERRED]
 - [[passes()]] - `references` [INFERRED]
-- [[points_around()]] - `references` [INFERRED]
+- [[points_around()_1]] - `references` [INFERRED]
 - [[run()_3]] - `references` [INFERRED]
 - [[unique_ptr_5]] - `references` [EXTRACTED]
 

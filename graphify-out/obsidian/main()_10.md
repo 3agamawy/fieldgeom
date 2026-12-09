@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "tools/samples_census.py"
 type: "code"
-community: "Community 69"
-location: "L571"
+community: "Community 68"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_68
 ---
 
 # main()
@@ -14,45 +14,70 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:571)
+in [[samples_census.py]] · [tools/samples_census.py:18](vscode://file/C:/Users/3agamawy/fieldgeom/tools/samples_census.py:18)
 
-```cpp
-int main(int argc, char** argv) {
-  std::size_t runs = 2000;
-  double seconds = 0.0;
-  std::vector<std::string> files;
-  for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--runs") == 0 && i + 1 < argc) {
-      runs = std::max<std::size_t>(1, std::strtoul(argv[++i], nullptr, 10));
-    } else if (std::strcmp(argv[i], "--gpu") == 0 && i + 1 < argc) {
-      seconds = std::strtod(argv[++i], nullptr);
-    } else {
-      files.emplace_back(argv[i]);
-    }
-  }
-  std::string why;
-  const auto engine = fg::gpu::BrickEngine::empty(why);
-  if (engine == nullptr || files.empty()) {
-    std::printf("%s\n", engine == nullptr ? why.c_str() : "which designs?");
-    return 2;
-  }
-  const unsigned threads = std::min(8U, std::max(1U, std::thread::hardware_concurrency()));
-  if (seconds > 0.0) {
-    return compare(files, runs, seconds, *engine, threads);
-  }
-  std::printf("%s\n", engine->device().c_str());
-  bool good = true;
-  for (const std::string& f : files) {
-    good = check(f, runs, *engine, threads) && good;
-  }
-  return good ? 0 : 1;
-}
+```python
+def main(argv):
+    if len(argv) < 3:
+        print(__doc__)
+        return 1
+    fg, files = os.path.abspath(argv[1]), argv[2:]
+    faces, edges = collections.Counter(), collections.Counter()
+    types = collections.Counter()      # type -> instances reported
+    in_files = collections.Counter()   # type -> files it was reported in
+    codes = collections.Counter()
+    code_files = collections.Counter()
+    totals = collections.Counter()
+    slowest = (0.0, '')
+    for path in files:
+        start = time.perf_counter()
+        run = subprocess.run([fg, 'inspect', path, '--json'], capture_output=True)
+        took = time.perf_counter() - start
+        slowest = max(slowest, (took, path))
+        if run.returncode not in (0, 2):
+            print('FAILED (exit %d): %s: %s' % (run.returncode, path,
+                                               run.stderr.decode('utf-8', 'replace').strip()))
+            totals['files that could not be read'] += 1
+            continue
+        report = json.loads(run.stdout.decode('utf-8'))
+        s = report['summary']
+        totals['files'] += 1
+        for key in ('parts', 'solids', 'solids_closed', 'faces', 'edges', 'faces_not_exact',
+                    'errors', 'warnings'):
+            totals[key] += s[key]
+        totals['files without a solid'] += 1 if s['solids'] == 0 else 0
+        totals['edges not measured'] += s['box']['edges_not_measured']
+        faces.update(s['faces_by_kind'])
+        edges.update(s['edges_by_kind'])
+        for c in report['census']:
+            if c['treatment'] in ('unsupported', 'unknown', 'deferred') and c['reported']:
+                name = '%s (%s)' % (c['type'], c['treatment'])
+                types[name] += c['reported']
+                in_files[name] += 1
+        for c in report['diagnostics']['by_code']:
+            codes[c['code']] += c['count']
+            code_files[c['code']] += 1
+
+    print('totals: ' + ', '.join('%d %s' % (v, k) for k, v in totals.items()))
+    for title, kinds in (('faces', faces), ('edges', edges)):
+        n = sum(kinds.values()) or 1
+        print('%s by kind: ' % title + ', '.join(
+            '%s %d (%.1f%%)' % (k, v, 100.0 * v / n) for k, v in kinds.most_common() if v))
+    print('slowest file: %.2f s for %s (the whole tool run, starting the program included)' % slowest)
+    print('reported instead of converted (instances, files):')
+    for name, n in types.most_common():
+        print('  %7d  %3d  %s' % (n, in_files[name], name))
+    print('diagnostics (count, files):')
+    for code, n in codes.most_common():
+        print('  %7d  %3d  %s' % (n, code_files[code], code))
+    return 0
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check()_4]] - `calls` [EXTRACTED]
-- [[compare()_2]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
+- [[collections]] - `calls` [EXTRACTED]
+- [[samples_census.py]] - `contains` [EXTRACTED]
+- [[subprocess]] - `calls` [EXTRACTED]
+- [[time]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_68

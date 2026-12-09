@@ -48,8 +48,8 @@ void read_spline(Line& line, Model& m, Curve& c, Edge* e) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_14]] - `references` [EXTRACTED]
-- [[Edge_11]] - `references` [EXTRACTED]
+- [[Curve_12]] - `references` [EXTRACTED]
+- [[Edge_13]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
 - [[Model_17]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]

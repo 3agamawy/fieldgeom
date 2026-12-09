@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 25"
-location: "L39"
+community: "Community 255"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_255
 ---
 
 # cell
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:39)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:96)
 
 ```cpp
-  bool grown = false;                  // something in it is grown or shrunk
-  float cell[3] = {0.0F, 0.0F, 0.0F};  // prim::formula::View
+  std::uint32_t spaces = 0;            // it has edges that are kSpace
+  std::uint32_t grown = 0;             // it has a kOffset
+  float cell[3] = {0.0F, 0.0F, 0.0F};  // of the map, see cell_of(). 0: there can be no map
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_255

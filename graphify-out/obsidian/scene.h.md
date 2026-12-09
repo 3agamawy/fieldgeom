@@ -206,7 +206,7 @@ Opening comment:
 
 ## Connections
 - [[DesignFaces]] - `contains` [EXTRACTED]
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[Memory_1]] - `contains` [EXTRACTED]
 - [[NewSize]] - `contains` [EXTRACTED]
 - [[PatchInfo]] - `contains` [EXTRACTED]
@@ -241,7 +241,7 @@ Opening comment:
 - [[program.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.cpp]] - `imports` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_33]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[string_view_38]] - `imports` [EXTRACTED]

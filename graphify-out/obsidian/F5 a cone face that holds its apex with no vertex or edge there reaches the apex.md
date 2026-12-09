@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 55"
+community: "Community 151"
 location: "L149"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_55
+  - community/Community_151
 ---
 
 # F5: a cone face that holds its apex with no vertex or edge there reaches the apex
@@ -47,4 +47,4 @@ Open in VS Code: [docs/DECISIONS.md:150](vscode://file/C:/Users/3agamawy/fieldge
 - [[Two defects were found by the check on real files and fixed, each with a test of its own]] - `references` [EXTRACTED]
 - [[holds_apex()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_55
+#graphify/rationale #graphify/INFERRED #community/Community_151

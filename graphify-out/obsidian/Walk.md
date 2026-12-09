@@ -27,11 +27,11 @@ struct Walk {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[closed_5]] - `defines` [EXTRACTED]
+- [[closed_4]] - `defines` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[fit()]] - `references` [EXTRACTED]
 - [[follow()_1]] - `references` [EXTRACTED]
-- [[points_14]] - `defines` [EXTRACTED]
+- [[points_13]] - `defines` [EXTRACTED]
 - [[vector_90]] - `references` [EXTRACTED]
 - [[ways_1]] - `defines` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 218
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Counter()]] - code - src/brep/fingerprint.cpp
-- [[Model_15]] - code
-- [[brepfingerprint.cpp]] - code - src/brep/fingerprint.cpp
-- [[code_of()_1]] - code - src/brep/fingerprint.cpp
-- [[fingerprint()_1]] - code - src/brep/fingerprint.cpp
-- [[in_frame()]] - code - src/brep/fingerprint.cpp
-- [[pointers_of()]] - code - src/brep/fingerprint.cpp
-- [[seams_of()]] - code - src/brep/fingerprint.cpp
-- [[seen_from()]] - code - src/brep/fingerprint.cpp
-- [[string_40]] - code
-- [[uint32_t_40]] - code
-- [[uint64_t_19]] - code
-- [[upper_half()]] - code - src/brep/fingerprint.cpp
-- [[vector_50]] - code
+- [[dot-Maker()]] - code - src/compile/formula.cpp
+- [[dot-add()_9]] - code - src/compile/formula.cpp
+- [[dot-join()_1]] - code - src/compile/formula.cpp
+- [[dot-leaf()_2]] - code - src/compile/formula.cpp
+- [[dot-open_cone()]] - code - src/compile/formula.cpp
+- [[dot-open_faces()]] - code - src/compile/formula.cpp
+- [[dot-put()]] - code - src/compile/formula.cpp
+- [[Formula_4]] - code
+- [[Leaf_9]] - code
+- [[Maker]] - code - src/compile/formula.cpp
+- [[Op_5]] - code
+- [[bounded_]] - code - src/compile/formula.cpp
+- [[make_formula()]] - code - src/compile/formula.cpp
+- [[shape_of()]] - code - src/compile/formula.cpp
+- [[string_45]] - code
+- [[uint32_t_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,20 +39,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 154]]
-- 3 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 178]]
-- 3 edges to [[_COMMUNITY_Community 345]]
-- 2 edges to [[_COMMUNITY_Community 300]]
-- 2 edges to [[_COMMUNITY_Community 169]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 243]]
+- 9 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 309]]
+- 1 edge to [[_COMMUNITY_Community 214]]
 
 ## Top bridge nodes
-- [[brepfingerprint.cpp]] - degree 17, connects to 4 communities
-- [[fingerprint()_1]] - degree 13, connects to 4 communities
-- [[pointers_of()]] - degree 9, connects to 3 communities
-- [[code_of()_1]] - degree 7, connects to 3 communities
-- [[seen_from()]] - degree 7, connects to 3 communities
+- [[shape_of()]] - degree 6, connects to 3 communities
+- [[Maker]] - degree 12, connects to 2 communities
+- [[uint32_t_38]] - degree 10, connects to 2 communities
+- [[make_formula()]] - degree 5, connects to 2 communities
+- [[dot-add()_9]] - degree 10, connects to 1 community

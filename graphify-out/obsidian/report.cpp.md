@@ -651,7 +651,7 @@ Recent commits:
 - [[surface_name()]] - `contains` [EXTRACTED]
 - [[totals_of()]] - `contains` [EXTRACTED]
 - [[vec()_1]] - `contains` [EXTRACTED]
-- [[write_assembly()]] - `contains` [EXTRACTED]
+- [[write_assembly()_1]] - `contains` [EXTRACTED]
 - [[write_census()]] - `contains` [EXTRACTED]
 - [[write_diagnostics()]] - `contains` [EXTRACTED]
 - [[write_file()]] - `contains` [EXTRACTED]

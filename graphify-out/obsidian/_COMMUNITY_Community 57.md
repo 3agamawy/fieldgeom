@@ -32,17 +32,17 @@ Where its members come from:
 - [[datum_1]] - code - include/fieldgeom/graph/history.h
 - [[feature_4]] - code - include/fieldgeom/graph/history.h
 - [[feature_5]] - code - include/fieldgeom/graph/history.h
-- [[id_16]] - code - include/fieldgeom/graph/history.h
 - [[id_17]] - code - include/fieldgeom/graph/history.h
 - [[id_18]] - code - include/fieldgeom/graph/history.h
+- [[id_19]] - code - include/fieldgeom/graph/history.h
 - [[node_18]] - code - include/fieldgeom/graph/history.h
 - [[node_20]] - code - include/fieldgeom/graph/history.h
 - [[node_21]] - code - include/fieldgeom/graph/history.h
 - [[node_22]] - code - include/fieldgeom/graph/history.h
 - [[root_7]] - code - include/fieldgeom/graph/history.h
-- [[string_92]] - code
+- [[string_93]] - code
 - [[suppressed_2]] - code - include/fieldgeom/graph/history.h
-- [[value_11]] - code - include/fieldgeom/graph/history.h
+- [[value_10]] - code - include/fieldgeom/graph/history.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,11 +52,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 219]]
+- 11 edges to [[_COMMUNITY_Community 169]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 250]]
-- 2 edges to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes

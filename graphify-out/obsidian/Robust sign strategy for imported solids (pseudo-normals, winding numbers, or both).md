@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 204"
+community: "Community 2"
 location: "L34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_2
 ---
 
 # Robust sign strategy for imported solids (pseudo-normals, winding numbers, or both)
@@ -26,4 +26,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:34](vscode://file/C:/Users/3agamawy/fiel
 - [[P2 B-rep to field, CPU float64 reference]] - `references` [EXTRACTED]
 - [[Sign from the nearest face, edge or vertex (angle-weighted pseudo-normals)]] - `references` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_2

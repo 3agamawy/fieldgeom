@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 23
 ---
 
 # Community 152
 
-**Members:** 20 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-context_of()]] - code - src/step/reader_impl.h
-- [[dot-placement_frame()]] - code - src/step/reader_impl.h
-- [[dot-product_name()]] - code - src/step/reader_impl.h
-- [[dot-rep_has_item()]] - code - src/step/reader_impl.h
-- [[dot-solid()]] - code - src/step/reader_impl.h
-- [[dot-src()]] - code - src/step/reader_impl.h
-- [[Readeradd_occurrence()]] - code - src/step/reader_assembly.cpp
-- [[Readeradopt()]] - code - src/step/reader_assembly.cpp
-- [[Readerbuild_part()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_group()]] - code - src/step/reader_assembly.cpp
-- [[Readercomponent_for_product()]] - code - src/step/reader_assembly.cpp
-- [[Readerloose_solids()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_mapped_item()]] - code - src/step/reader_assembly.cpp
-- [[Readerplacement_from_relationship()]] - code - src/step/reader_assembly.cpp
-- [[Transform_2]] - code
-- [[int32_t_1]] - code
-- [[inverse()]] - code - include/fieldgeom/core/vec.h
-- [[reader_assembly.cpp]] - code - src/step/reader_assembly.cpp
-- [[uint32_t_19]] - code
-- [[vector_25]] - code
+- [[dot-CrossingSearch()]] - code - src/brep/face_set_build.cpp
+- [[dot-build_with()]] - code - include/fieldgeom/brep/face_set.h
+- [[dot-look()]] - code - src/brep/face_set_build.cpp
+- [[CrossingSearch]] - code - src/brep/face_set_build.cpp
+- [[FaceSet_5]] - code
+- [[FaceSetbuild()]] - code - src/brep/face_set_build.cpp
+- [[FaceSetbuild_with()]] - code - src/brep/face_set_build.cpp
+- [[ModelCheck]] - code - include/fieldgeom/brep/check.h
+- [[box_]] - code - src/brep/face_set_build.cpp
+- [[edge_gap]] - code - include/fieldgeom/brep/check.h
+- [[extent_max]] - code - include/fieldgeom/brep/check.h
+- [[extent_min]] - code - include/fieldgeom/brep/check.h
+- [[face_gap()]] - code - src/brep/face_set_build.cpp
+- [[faces__2]] - code - src/brep/face_set_build.cpp
+- [[has_extent]] - code - include/fieldgeom/brep/check.h
+- [[leaves_]] - code - src/brep/face_set_build.cpp
+- [[measured_tolerance_1]] - code - include/fieldgeom/brep/check.h
+- [[on_faces_]] - code - src/brep/face_set_build.cpp
+- [[shared_ptr_10]] - code
+- [[size_]] - code - src/brep/face_set_build.cpp
+- [[size_t_11]] - code
+- [[solids_3]] - code - include/fieldgeom/brep/check.h
+- [[vertex_gap]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,23 +46,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 7]]
-- 18 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 320]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 289]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 151]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 153]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 158]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[reader_assembly.cpp]] - degree 25, connects to 11 communities
-- [[Readerplacement_from_relationship()]] - degree 18, connects to 4 communities
-- [[Readerplacement_from_mapped_item()]] - degree 11, connects to 4 communities
-- [[inverse()]] - degree 5, connects to 3 communities
-- [[dot-src()]] - degree 14, connects to 2 communities
+- [[FaceSetbuild_with()]] - degree 16, connects to 8 communities
+- [[CrossingSearch]] - degree 15, connects to 6 communities
+- [[ModelCheck]] - degree 16, connects to 5 communities
+- [[dot-look()]] - degree 7, connects to 5 communities
+- [[FaceSetbuild()]] - degree 8, connects to 4 communities

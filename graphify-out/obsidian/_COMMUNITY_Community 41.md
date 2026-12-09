@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 41
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,6 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-Counter()]] - code - src/brep/fingerprint.cpp
 - [[dot-curve()_2]] - code - src/brep/fingerprint.cpp
 - [[dot-direction()]] - code - src/brep/fingerprint.cpp
 - [[dot-edge()_2]] - code - src/brep/fingerprint.cpp
@@ -30,7 +31,7 @@ Where its members come from:
 - [[dot-vector()_1]] - code - src/brep/fingerprint.cpp
 - [[dot-weights()]] - code - src/brep/fingerprint.cpp
 - [[Counter]] - code - src/brep/fingerprint.cpp
-- [[Curve_19]] - code
+- [[Curve_18]] - code
 - [[Edge_18]] - code
 - [[Face_30]] - code
 - [[Numbers_3]] - code - src/brep/fingerprint.cpp
@@ -40,7 +41,9 @@ Where its members come from:
 - [[has_data()]] - code - src/brep/fingerprint.cpp
 - [[is_conic()]] - code - include/fieldgeom/brep/model.h
 - [[reach_]] - code - src/brep/fingerprint.cpp
-- [[to_]] - code - src/brep/fingerprint.cpp
+- [[to__1]] - code - src/brep/fingerprint.cpp
+- [[upper_half()]] - code - src/brep/fingerprint.cpp
+- [[vector_91]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,8 +53,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 218]]
-- 6 edges to [[_COMMUNITY_Community 28]]
+- 13 edges to [[_COMMUNITY_Community 154]]
+- 7 edges to [[_COMMUNITY_Community 44]]
 - 6 edges to [[_COMMUNITY_Community 22]]
 - 3 edges to [[_COMMUNITY_Community 243]]
 - 3 edges to [[_COMMUNITY_Community 300]]
@@ -59,7 +62,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 173]]
 - 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 318]]
 - 1 edge to [[_COMMUNITY_Community 330]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 

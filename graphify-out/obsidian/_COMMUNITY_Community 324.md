@@ -19,23 +19,23 @@ Where its members come from:
 - [[PatchFootF]] - code - include/fieldgeom/brep/brick_patch.h
 - [[V3]] - code - include/fieldgeom/brep/brick_math.h
 - [[brick_math.h]] - code - include/fieldgeom/brep/brick_math.h
-- [[cross()_4]] - code - include/fieldgeom/brep/brick_math.h
+- [[cross()_3]] - code - include/fieldgeom/brep/brick_math.h
 - [[dist_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[dot()_5]] - code - include/fieldgeom/brep/brick_math.h
+- [[dot()_4]] - code - include/fieldgeom/brep/brick_math.h
 - [[far_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[low]] - code - include/fieldgeom/brep/brick_patch.h
 - [[n_6]] - code - include/fieldgeom/brep/brick_patch.h
-- [[norm()_3]] - code - include/fieldgeom/brep/brick_math.h
-- [[operator+()_3]] - code - include/fieldgeom/brep/brick_math.h
+- [[norm()_2]] - code - include/fieldgeom/brep/brick_math.h
+- [[operator+()_2]] - code - include/fieldgeom/brep/brick_math.h
 - [[root()_1]] - code - include/fieldgeom/brep/brick_math.h
 - [[size()]] - code - include/fieldgeom/brep/brick_math.h
 - [[stduint32_t word()]] - code - include/fieldgeom/brep/brick_math.h
 - [[told_2]] - code - include/fieldgeom/brep/brick_patch.h
 - [[w_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[x_19]] - code - include/fieldgeom/brep/brick_math.h
-- [[y_14]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[y_15]] - code - include/fieldgeom/brep/brick_math.h
-- [[y_16]] - code - include/fieldgeom/brep/brick_patch.h
+- [[x_18]] - code - include/fieldgeom/brep/brick_math.h
+- [[y_13]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[y_14]] - code - include/fieldgeom/brep/brick_math.h
+- [[y_15]] - code - include/fieldgeom/brep/brick_patch.h
 - [[z_16]] - code - include/fieldgeom/brep/brick_math.h
 
 ## Live Query (requires Dataview plugin)
@@ -51,9 +51,9 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 341]]
 - 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 169]]
 
 ## Top bridge nodes
 - [[V3]] - degree 24, connects to 5 communities

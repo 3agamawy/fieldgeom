@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 75"
-location: "L63"
+community: "Community 74"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_74
 ---
 
 # loaded()
@@ -14,42 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:63)
+in [[data.ts]] · [apps/web/src/data.ts:172](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:172)
 
-```cpp
-const Loaded& loaded(const std::string& file) {
-  static std::map<std::string, std::unique_ptr<Loaded>> cache;
-  auto it = cache.find(file);
-  if (it != cache.end()) {
-    return *it->second;
+```text
+// Follows a model while it loads. False: it was closed.
+export async function loaded(model: number, report: (p: Progress) => void): Promise<boolean> {
+  for (;;) {
+    const m = (await api.state()).models.find((x) => x.id === model);
+    if (!m) return false;
+    report(m);
+    if (m.state === 'succeeded') return true;
+    if (m.state === 'failed' || m.state === 'cancelled') throw new Error(m.failure || 'cancelled');
+    await pause(60);
   }
-  auto l = std::make_unique<Loaded>();
-  l->file = file;
-  l->result = import_step(file);
-  EXPECT_EQ(l->result.parts.size(), 1U) << file;
-  if (l->result.parts.empty()) {
-    return *(cache[file] = std::move(l));
-  }
-  const fg::io::Part& part = l->result.parts[0];
-  l->model = &part.model;
-  l->tolerance = part.check.solids.at(0).measured_tolerance;
-  l->set = FaceSet::build(part.model, 0, l->tolerance, l->diagnostics);
-  l->twin = twin_of(file);
-  EXPECT_NE(l->twin.root.v, 0U) << file << " has no twin";
-  l->program = fg::compile::compile(l->twin.g, l->twin.root).program;
-  l->cloud = face_cloud(part.model, 0, l->twin, 36);
-  l->box = l->set->info().bounds;
-  return *(cache[file] = std::move(l));
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
-- [[face_cloud()]] - `calls` [INFERRED]
-- [[face_set_test.cpp]] - `contains` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[twin_of()]] - `calls` [INFERRED]
+- [[App()]] - `calls` [EXTRACTED]
+- [[app.tsx]] - `imports` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_74

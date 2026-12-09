@@ -15,6 +15,7 @@ Where its members come from:
 
 ## Members
 - [[dot-get()]] - code - include/fieldgeom/core/json_value.h
+- [[dot-meta()]] - code - tests/service_test.cpp
 - [[JsonValue]] - code - include/fieldgeom/core/json_value.h
 - [[Motions_6]] - code
 - [[Place_2]] - code - apps/fg/simulate.cpp
@@ -30,8 +31,7 @@ Where its members come from:
 - [[list()]] - code - apps/fg/simulate.cpp
 - [[members]] - code - include/fieldgeom/core/json_value.h
 - [[number_4]] - code - include/fieldgeom/core/json_value.h
-- [[number()_7]] - code - apps/fg/simulate.cpp
-- [[number()_8]] - code - tests/service_test.cpp
+- [[number()_8]] - code - apps/fg/simulate.cpp
 - [[number_or()]] - code - apps/fg/simulate.cpp
 - [[numbers()]] - code - apps/fg/simulate.cpp
 - [[pair_7]] - code
@@ -55,26 +55,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 169]]
+- 11 edges to [[_COMMUNITY_Community 225]]
 - 10 edges to [[_COMMUNITY_Community 18]]
 - 7 edges to [[_COMMUNITY_Community 122]]
 - 5 edges to [[_COMMUNITY_Community 293]]
 - 5 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 299]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 276]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[JsonValue]] - degree 52, connects to 9 communities
+- [[JsonValue]] - degree 52, connects to 8 communities
 - [[simulate()_1]] - degree 15, connects to 5 communities
 - [[pose_of()]] - degree 5, connects to 3 communities
 - [[Place_2]] - degree 5, connects to 2 communities
-- [[number()_8]] - degree 3, connects to 2 communities
+- [[add_motion()]] - degree 7, connects to 1 community

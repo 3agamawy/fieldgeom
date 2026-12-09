@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Part_6]] - code
+- [[Part_8]] - code
 - [[XV3]] - code - tests/reader_test.cpp
 - [[by_entity()]] - code - tests/reader_test.cpp
 - [[expect_geometry()]] - code - tests/reader_test.cpp
@@ -23,11 +23,11 @@ Where its members come from:
 - [[is_zero()]] - code - tests/reader_test.cpp
 - [[map_3]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_14]] - code
+- [[uint32_t_16]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_5]] - code - tests/reader_test.cpp
-- [[y_4]] - code - tests/reader_test.cpp
-- [[z_5]] - code - tests/reader_test.cpp
+- [[x_6]] - code - tests/reader_test.cpp
+- [[y_5]] - code - tests/reader_test.cpp
+- [[z_6]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,7 +43,7 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 139]]
 - 2 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 172]]
 - 1 edge to [[_COMMUNITY_Community 237]]

@@ -20,7 +20,7 @@ in [[service.h]] · [apps/service/service.h:58](vscode://file/C:/Users/3agamawy/
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [apps/service/service.cpp:354](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:354):
+Defined at [apps/service/service.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:355):
 
 ```cpp
 struct Service::Impl {
@@ -112,6 +112,7 @@ struct Service::Impl {
 - [[dot-close()_1]] - `method` [EXTRACTED]
 - [[dot-deviation()]] - `method` [EXTRACTED]
 - [[dot-drop()_1]] - `method` [EXTRACTED]
+- [[dot-face()_5]] - `method` [EXTRACTED]
 - [[dot-find()_8]] - `method` [EXTRACTED]
 - [[dot-guard()]] - `method` [EXTRACTED]
 - [[dot-look()_2]] - `method` [EXTRACTED]
@@ -129,13 +130,13 @@ struct Service::Impl {
 - [[dot-surface()_6]] - `method` [EXTRACTED]
 - [[dot-view()_2]] - `method` [EXTRACTED]
 - [[Config]] - `references` [EXTRACTED]
-- [[Engine_3]] - `references` [EXTRACTED]
+- [[Engine_4]] - `references` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Server_1]] - `references` [EXTRACTED]
 - [[Service]] - `defines` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[config_1]] - `defines` [EXTRACTED]
-- [[engine_4]] - `defines` [EXTRACTED]
+- [[engine_3]] - `defines` [EXTRACTED]
 - [[key]] - `defines` [EXTRACTED]
 - [[map_1]] - `references` [EXTRACTED]
 - [[models]] - `defines` [EXTRACTED]
@@ -145,12 +146,12 @@ struct Service::Impl {
 - [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[thread_3]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 - [[works]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

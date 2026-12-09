@@ -28,12 +28,12 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[AlongAFaceAndNonsense]] - `references` [EXTRACTED]
 - [[Ray_1]] - `references` [EXTRACTED]
 - [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
-- [[box()_2]] - `calls` [EXTRACTED]
-- [[formula_13]] - `calls` [EXTRACTED]
+- [[box()_1]] - `calls` [EXTRACTED]
+- [[formula_10]] - `calls` [EXTRACTED]
 - [[known()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[load()_2]] - `calls` [EXTRACTED]
 - [[normal_5]] - `calls` [INFERRED]
 - [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[walk()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_315

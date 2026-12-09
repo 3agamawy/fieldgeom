@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 24"
-location: "L24"
+community: "Community 242"
+location: "L1379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_242
 ---
 
 # name
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:24)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1379](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1379)
 
 ```cpp
-  std::string name;
+  const char* name;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Term]] - `defines` [EXTRACTED]
+- [[Frustum]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_242

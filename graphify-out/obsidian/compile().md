@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 114"
+community: "Community 35"
 location: "L430"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_35
 ---
 
 # compile()
@@ -43,7 +43,7 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Resources]] - `references` [EXTRACTED]
 - [[TEST()_16]] - `calls` [INFERRED]
-- [[build()]] - `calls` [INFERRED]
+- [[build()_1]] - `calls` [INFERRED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_35

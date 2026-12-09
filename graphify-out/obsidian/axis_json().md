@@ -14,7 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`apps/service/face.cpp` is not tracked by git, so nothing is copied from it.
+in [[face.cpp]] · [apps/service/face.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:166)
+
+```cpp
+void axis_json(JsonWriter& w, const brep::Surface& s, const ToModel& to) {
+  w.key("axis").begin_object(true);
+  w.key("point");
+  put(w, to.point(s.frame.origin));
+  w.key("direction");
+  put(w, to.way(s.frame.z));
+  w.end_object();
+}
+```
 <!-- context:end -->
 
 ## Connections

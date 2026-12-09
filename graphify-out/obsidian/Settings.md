@@ -1,12 +1,12 @@
 ---
 source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 326"
+community: "Community 162"
 location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_326
+  - community/Community_162
 ---
 
 # Settings
@@ -35,17 +35,17 @@ struct Settings {
 ## Connections
 - [[BrickOptions]] - `references` [EXTRACTED]
 - [[bricks_2]] - `defines` [EXTRACTED]
-- [[check_3]] - `defines` [EXTRACTED]
-- [[near_7]] - `defines` [EXTRACTED]
+- [[check_1]] - `defines` [EXTRACTED]
+- [[near_4]] - `defines` [EXTRACTED]
 - [[only_build]] - `defines` [EXTRACTED]
-- [[points_12]] - `defines` [EXTRACTED]
+- [[points_4]] - `defines` [EXTRACTED]
 - [[raster]] - `defines` [EXTRACTED]
-- [[reference_2]] - `defines` [EXTRACTED]
+- [[reference_1]] - `defines` [EXTRACTED]
 - [[run()_1]] - `references` [EXTRACTED]
-- [[runs_3]] - `defines` [EXTRACTED]
+- [[runs_1]] - `defines` [EXTRACTED]
 - [[show_gaps]] - `defines` [EXTRACTED]
 - [[size_t_13]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[threads_6]] - `defines` [EXTRACTED]
+- [[threads]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_326
+#graphify/code #graphify/EXTRACTED #community/Community_162

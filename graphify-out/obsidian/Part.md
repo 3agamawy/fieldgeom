@@ -40,7 +40,7 @@ struct Part {
 - [[name_5]] - `defines` [EXTRACTED]
 - [[source]] - `defines` [EXTRACTED]
 - [[stated_tolerance]] - `defines` [EXTRACTED]
-- [[string_11]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 - [[units_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 365"
+community: "Community 18"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_365
+  - community/Community_18
 ---
 
 # ResourceId
@@ -29,11 +29,11 @@ struct ResourceId {
 - [[Graphadd_face_set()]] - `references` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
-- [[array_10]] - `references` [EXTRACTED]
+- [[array_6]] - `references` [EXTRACTED]
 - [[graph.h]] - `contains` [EXTRACTED]
 - [[hash_1]] - `defines` [EXTRACTED]
 - [[hex_of()]] - `references` [EXTRACTED]
 - [[hex_to()]] - `references` [EXTRACTED]
-- [[uint8_t_6]] - `references` [EXTRACTED]
+- [[uint8_t_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_365
+#graphify/code #graphify/EXTRACTED #community/Community_18

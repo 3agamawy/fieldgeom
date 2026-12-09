@@ -29,8 +29,8 @@ struct Radial {
 ## Connections
 - [[V3]] - `references` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
-- [[m_2]] - `defines` [EXTRACTED]
-- [[r_3]] - `defines` [EXTRACTED]
+- [[m_3]] - `defines` [EXTRACTED]
+- [[r_4]] - `defines` [EXTRACTED]
 - [[rho_2]] - `defines` [EXTRACTED]
 - [[unit_of()]] - `references` [EXTRACTED]
 - [[up_1]] - `defines` [EXTRACTED]

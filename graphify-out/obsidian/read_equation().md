@@ -78,7 +78,7 @@ bool read_equation(std::string_view text, Model& out, std::string& why) {
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]
 - [[read_face()]] - `calls` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[string_53]] - `references` [EXTRACTED]
 - [[string_view_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

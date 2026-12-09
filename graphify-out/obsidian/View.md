@@ -47,7 +47,7 @@ struct View {
 - [[grid]] - `defines` [EXTRACTED]
 - [[grid_level]] - `defines` [EXTRACTED]
 - [[lookup()_1]] - `references` [EXTRACTED]
-- [[nodes_1]] - `defines` [EXTRACTED]
+- [[nodes]] - `defines` [EXTRACTED]
 - [[patches_2]] - `defines` [EXTRACTED]
 - [[scale_1]] - `defines` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
@@ -55,10 +55,10 @@ struct View {
 - [[slack_1]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_81]] - `references` [EXTRACTED]
+- [[uint32_t_82]] - `references` [EXTRACTED]
 - [[words]] - `defines` [EXTRACTED]
 - [[x_12]] - `defines` [EXTRACTED]
-- [[y_8]] - `defines` [EXTRACTED]
-- [[z_9]] - `defines` [EXTRACTED]
+- [[y_9]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_170

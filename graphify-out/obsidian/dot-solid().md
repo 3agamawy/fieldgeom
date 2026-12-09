@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 152"
+community: "Community 7"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_7
 ---
 
 # .solid()
@@ -26,4 +26,4 @@ tags:
 - [[Readerbuild_part()]] - `calls` [EXTRACTED]
 - [[Readerloose_solids()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_7

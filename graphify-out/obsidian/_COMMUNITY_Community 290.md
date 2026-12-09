@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 24
 ---
 
 # Community 290
 
-**Members:** 31 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -18,33 +18,26 @@ Where its members come from:
 - [[dot-linear()]] - code - apps/service/face.cpp
 - [[dot-point()]] - code - apps/service/face.cpp
 - [[dot-way()]] - code - apps/service/face.cpp
-- [[Curve_15]] - code
-- [[Edge_14]] - code
-- [[Face_23]] - code
-- [[Model_21]] - code
-- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
-- [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
-- [[Scene_17]] - code
+- [[Curve_13]] - code
+- [[Edge_15]] - code
+- [[Face_24]] - code
+- [[Model_20]] - code
+- [[Scene_20]] - code
 - [[Surface_18]] - code
 - [[ToModel]] - code - apps/service/face.cpp
-- [[a_5]] - code - apps/service/face.cpp
+- [[a_3]] - code - apps/service/face.cpp
 - [[axis_json()]] - code - apps/service/face.cpp
 - [[cone_ends()]] - code - apps/service/face.cpp
 - [[curve_of()]] - code - apps/service/face.cpp
 - [[edge_json()]] - code - apps/service/face.cpp
-- [[face_24]] - code - include/fieldgeom/eval/evaluator.h
 - [[face_json()]] - code - apps/service/face.cpp
-- [[identity_1]] - code - apps/service/face.cpp
-- [[instance_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[node_11]] - code - include/fieldgeom/eval/evaluator.h
+- [[identity_2]] - code - apps/service/face.cpp
 - [[put()_3]] - code - apps/service/face.cpp
 - [[scale_3]] - code - apps/service/face.cpp
 - [[surface_json()]] - code - apps/service/face.cpp
 - [[sweep()]] - code - apps/service/face.cpp
 - [[t_5]] - code - apps/service/face.cpp
 - [[to_model()]] - code - apps/service/face.cpp
-- [[uint32_t_57]] - code
-- [[uint64_t_25]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,24 +47,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 345]]
+- 10 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 199]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 298]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 267]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[PatchId]] - degree 21, connects to 12 communities
+- [[face_json()]] - degree 8, connects to 4 communities
 - [[put()_3]] - degree 5, connects to 3 communities
 - [[ToModel]] - degree 14, connects to 2 communities
 - [[surface_json()]] - degree 9, connects to 2 communities

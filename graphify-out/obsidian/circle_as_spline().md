@@ -47,7 +47,7 @@ def circle_as_spline(c, r, elevate=0):
 
 ## Connections
 - [[The circle of radius r about c, level, as a closed B-spline curve with weights…]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]

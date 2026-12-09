@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 323"
-location: "L49"
+community: "Community 56"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_323
+  - community/Community_56
 ---
 
 # band
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:49)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:149](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:149)
 
 ```cpp
-  float band;              // the widest of the sides below it
+    double band = 0.0;  // the true boundary is within this of it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TrimNode]] - `defines` [EXTRACTED]
+- [[Side_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_323
+#graphify/code #graphify/EXTRACTED #community/Community_56

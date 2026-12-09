@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 309"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_309
 ---
 
 # .Plates()
@@ -25,6 +25,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:91](vscode://file/C:/Users/3agama
 - [[dot-join()_1]] - `calls` [EXTRACTED]
 - [[Group_1]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[vector_59]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_309

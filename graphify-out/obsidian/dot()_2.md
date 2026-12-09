@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula_edges.h"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 159"
-location: "L46"
+community: "Community 140"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_159
+  - community/Community_140
 ---
 
 # dot()
@@ -14,18 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.h]] · [include/fieldgeom/prim/formula_edges.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula_edges.h:46)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:36)
 
-```cpp
-FG_HOT float dot(V a, V b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+```text
+__device__ float dot(float3 a, float3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT_1]] - `references` [EXTRACTED]
-- [[V]] - `references` [EXTRACTED]
-- [[formula_edges.h]] - `contains` [EXTRACTED]
-- [[from_afar()]] - `calls` [EXTRACTED]
-- [[to_edge()]] - `calls` [EXTRACTED]
+- [[dot-across()_1]] - `calls` [INFERRED]
+- [[dot-product()_1]] - `calls` [INFERRED]
+- [[float3]] - `references` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_159
+#graphify/code #graphify/EXTRACTED #community/Community_140

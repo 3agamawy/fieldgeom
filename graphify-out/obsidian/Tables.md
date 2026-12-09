@@ -57,7 +57,7 @@ struct Tables {
 - [[ends_5]] - `defines` [EXTRACTED]
 - [[entries_2]] - `defines` [EXTRACTED]
 - [[face_at_1]] - `defines` [EXTRACTED]
-- [[faces_15]] - `defines` [EXTRACTED]
+- [[faces_16]] - `defines` [EXTRACTED]
 - [[faces32]] - `defines` [EXTRACTED]
 - [[fine_of()]] - `references` [EXTRACTED]
 - [[piece_tree]] - `defines` [EXTRACTED]
@@ -68,7 +68,7 @@ struct Tables {
 - [[u32]] - `references` [EXTRACTED]
 - [[uses_3]] - `defines` [EXTRACTED]
 - [[uses32]] - `defines` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[vector_110]] - `references` [EXTRACTED]
 - [[view_17]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

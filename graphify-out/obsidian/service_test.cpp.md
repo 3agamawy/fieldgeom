@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 169"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_169
 ---
 
 # service_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 511 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 516 lines
 
 Recent commits:
 
+- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
@@ -29,7 +30,7 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (511 lines)
+> [!abstract]- Full source (516 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
@@ -388,6 +389,7 @@ Opening comment:
 >   const std::string cylinder = load("cylinder_seam.stp");
 >   JsonValue f = face_hit(cylinder, R"({"origin":[30,-3,13],"direction":[-1,0,0]})");
 >   const JsonValue* s = f.get("surface");
+>   ASSERT_NE(s, nullptr);
 >   EXPECT_EQ(s->get("kind")->text, "cylinder");
 >   EXPECT_EQ(s->get("radius")->number, 7.5);
 >   EXPECT_EQ(s->get("diameter")->number, 15.0);
@@ -415,6 +417,7 @@ Opening comment:
 >   const std::string frustum = load("cone_frustum.stp");
 >   f = face_hit(frustum, R"({"origin":[50,0,7.5],"direction":[-1,0,0]})");
 >   s = f.get("surface");
+>   ASSERT_NE(s, nullptr);
 >   EXPECT_EQ(s->get("kind")->text, "cone");
 >   EXPECT_DOUBLE_EQ(s->get("half_angle")->number, std::atan(5.0 / 15.0));
 >   EXPECT_EQ(s->get("radii_at_ends")->items[0].number, 6.0);
@@ -426,6 +429,7 @@ Opening comment:
 >   const std::string torus = load("torus.stp");
 >   f = face_hit(torus, R"({"origin":[20,0,100],"direction":[0,0,-1]})");
 >   s = f.get("surface");
+>   ASSERT_NE(s, nullptr);
 >   EXPECT_EQ(s->get("kind")->text, "torus");
 >   EXPECT_EQ(s->get("major_radius")->number, 20.0);
 >   EXPECT_EQ(s->get("minor_radius")->number, 6.0);
@@ -433,6 +437,7 @@ Opening comment:
 >   const std::string sphere = load("sphere_seam.stp");
 >   f = face_hit(sphere, R"({"origin":[1,2,100],"direction":[0,0,-1]})");
 >   s = f.get("surface");
+>   ASSERT_NE(s, nullptr);
 >   EXPECT_EQ(s->get("kind")->text, "sphere");
 >   EXPECT_EQ(s->get("radius")->number, 12.5);
 >   EXPECT_TRUE(same(vec_of(s->get("centre")), {1.0, 2.0, 3.0}));
@@ -441,6 +446,7 @@ Opening comment:
 >   const std::string box = load("box.stp");
 >   f = face_hit(box, R"({"origin":[10,10,100],"direction":[0,0,-1]})");
 >   s = f.get("surface");
+>   ASSERT_NE(s, nullptr);
 >   EXPECT_EQ(s->get("kind")->text, "plane");
 >   EXPECT_EQ(vec_of(s->get("point")).z, 12.7);
 >   EXPECT_TRUE(same(vec_of(s->get("normal")), {0.0, 0.0, 1.0}));
@@ -546,12 +552,12 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_5]] - `imports` [EXTRACTED]
+- [[Memory_4]] - `imports` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
 - [[TEST_F()]] - `contains` [EXTRACTED]
 - [[Unpacked]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
-- [[bits()]] - `contains` [EXTRACTED]
+- [[bits()_1]] - `contains` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -567,7 +573,7 @@ Opening comment:
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
-- [[number()_8]] - `contains` [EXTRACTED]
+- [[number()_7]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
@@ -580,4 +586,4 @@ Opening comment:
 - [[unpack()_1]] - `contains` [EXTRACTED]
 - [[vector_123]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_169

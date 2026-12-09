@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 54
 ---
 
 # Community 175
 
-**Members:** 32 nodes
+**Members:** 54 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,44 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Face_9]] - code
+- [[ABSplineFaceOfTooHighADegreeIsKeptAsTheBoxOfItsControlPoints]] - code
+- [[AFaceThatIsNotEvaluatedNeverGivesAConfidentWrongAnswer]] - code
+- [[AFaceWithManyEdgesGivesTheSameAnswers]] - code
+- [[AFaceWithoutABoxMakesTheWholeSolidUnknown]] - code
+- [[AFileWithGapsGetsAWiderBoundThatHolds]] - code
+- [[ALooseSeamWidensTheBoundOnlyNearIt]] - code
+- [[ARayNeverSlipsThroughTheStepBetweenTwoFaces]] - code
+- [[AnOpenShellIsNeverCertified]] - code
+- [[BSplineEdgesAndSurfacesAllGetBoxes]] - code
+- [[DistanceSignAndFaceAgreeWithTheReferences]] - code
+- [[EveryTestModelIsPreparedInFull]] - code
+- [[Face_12]] - code
 - [[FaceCloud]] - code - tests/brep_support.h
 - [[FacePoint]] - code - tests/brep_support.h
+- [[InTrimAgreesWithTheSlowTest]] - code
 - [[Loop_3]] - code
 - [[LoopPoints]] - code - tests/brep_support.h
-- [[Model_10]] - code
+- [[Model_12]] - code
 - [[NearestFace]] - code - tests/brep_support.h
+- [[RaysAgreeWithTheNearestFeatureAndWithTheTwin]] - code
+- [[SpecialPositionsKeepEveryPromise]] - code
 - [[Surface_9]] - code
-- [[Twin]] - code - tests/brep_support.h
+- [[TEST()_7]] - code - tests/face_set_test.cpp
+- [[TheBoxOfASolidReachesNoFartherThanTheSolid]] - code
+- [[TheContentIdNamesTheSolidAndNothingElse]] - code
+- [[TheFoldOfTheWedgeFallsBackToRays]] - code
+- [[TheHierarchyChangesNothing]] - code
 - [[chart()]] - code - tests/brep_support.h
-- [[cover_1]] - code - tests/brep_support.h
+- [[cover]] - code - tests/brep_support.h
 - [[distance_1]] - code - tests/brep_support.h
-- [[face_8]] - code - tests/brep_support.h
-- [[face_10]] - code - tests/brep_support.h
+- [[face_11]] - code - tests/brep_support.h
+- [[face_13]] - code - tests/brep_support.h
 - [[face_cloud()]] - code - tests/brep_support.h
 - [[face_loops()]] - code - tests/brep_support.h
-- [[g_2]] - code - tests/brep_support.h
+- [[half_width()]] - code - tests/face_set_test.cpp
+- [[import_step()]] - code - tests/brep_support.h
+- [[load()]] - code - tests/solid_leaf_test.cpp
+- [[loaded()]] - code - tests/face_set_test.cpp
 - [[loop_points()]] - code - tests/brep_support.h
 - [[mt19937_64]] - code
 - [[nearest_face()]] - code - tests/brep_support.h
@@ -38,12 +59,13 @@ Where its members come from:
 - [[on_twin_surface()]] - code - tests/brep_support.h
 - [[other_1]] - code - tests/brep_support.h
 - [[point_4]] - code - tests/brep_support.h
-- [[points_6]] - code - tests/brep_support.h
-- [[root_1]] - code - tests/brep_support.h
+- [[points_5]] - code - tests/brep_support.h
 - [[solid_points()]] - code - tests/brep_support.h
+- [[string_30]] - code
 - [[surface_point()]] - code - tests/brep_support.h
 - [[to_boundary()]] - code - tests/brep_support.h
-- [[uint32_t_24]] - code
+- [[uint32_t_25]] - code
+- [[unique_ptr_6]] - code
 - [[vector_36]] - code
 - [[winding()]] - code - tests/brep_support.h
 
@@ -55,26 +77,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 40]]
-- 11 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 115]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 2 edges to [[_COMMUNITY_Community 271]]
+- 21 edges to [[_COMMUNITY_Community 40]]
+- 13 edges to [[_COMMUNITY_Community 34]]
+- 8 edges to [[_COMMUNITY_Community 115]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Diagnostics Counts]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 207]]
+- 2 edges to [[_COMMUNITY_Community 178]]
+- 2 edges to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 315]]
-- 1 edge to [[_COMMUNITY_Community 255]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 177]]
+- 1 edge to [[_COMMUNITY_Community 329]]
 - 1 edge to [[_COMMUNITY_Community 300]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
+- [[TEST()_7]] - degree 44, connects to 9 communities
+- [[import_step()]] - degree 17, connects to 9 communities
 - [[solid_points()]] - degree 14, connects to 8 communities
-- [[Model_10]] - degree 12, connects to 6 communities
-- [[face_cloud()]] - degree 14, connects to 5 communities
-- [[on_twin_surface()]] - degree 7, connects to 5 communities
-- [[winding()]] - degree 13, connects to 4 communities
+- [[Model_12]] - degree 12, connects to 5 communities
+- [[FaceCloud]] - degree 11, connects to 4 communities

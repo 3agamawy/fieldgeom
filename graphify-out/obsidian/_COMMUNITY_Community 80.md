@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 25
 ---
 
 # Community 80
 
-**Members:** 32 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-empty()_2]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find()_1]] - code - include/fieldgeom/graph/feature.h
-- [[dot-find_datum()]] - code - include/fieldgeom/graph/feature.h
-- [[dot-total()_1]] - code - include/fieldgeom/graph/feature.h
-- [[ByName]] - code - include/fieldgeom/graph/feature.h
-- [[Datum]] - code - include/fieldgeom/graph/feature.h
-- [[DatumId]] - code - include/fieldgeom/graph/feature.h
-- [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Featuresfind_datum()]] - code - src/graph/feature.cpp
-- [[Found_2]] - code - include/fieldgeom/graph/feature.h
-- [[Missing_2]] - code - include/fieldgeom/graph/feature.h
-- [[NotFound]] - code - include/fieldgeom/graph/feature.h
-- [[ReferenceCount]] - code - include/fieldgeom/graph/feature.h
-- [[Resolved]] - code - include/fieldgeom/graph/feature.h
-- [[Waiting_1]] - code - include/fieldgeom/graph/feature.h
-- [[args_2]] - code - include/fieldgeom/graph/feature.h
-- [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[datums]] - code - include/fieldgeom/graph/feature.h
-- [[faces_16]] - code - include/fieldgeom/graph/feature.h
-- [[how]] - code - include/fieldgeom/graph/feature.h
-- [[id_19]] - code - include/fieldgeom/graph/feature.h
-- [[kind_29]] - code - include/fieldgeom/graph/feature.h
-- [[list_3]] - code - include/fieldgeom/graph/feature.h
-- [[missing_3]] - code - include/fieldgeom/graph/feature.h
-- [[name_37]] - code - include/fieldgeom/graph/feature.h
-- [[next_datum]] - code - include/fieldgeom/graph/feature.h
-- [[next_feature]] - code - include/fieldgeom/graph/feature.h
-- [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[uint64_t_43]] - code
-- [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_112]] - code
-- [[waiting_2]] - code - include/fieldgeom/graph/feature.h
+- [[dot-Dump()]] - code - src/brep/face_set_build.cpp
+- [[dot-curve()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-edge()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-f64()]] - code - src/brep/face_set_build.cpp
+- [[dot-first()]] - code - src/brep/face_set_build.cpp
+- [[dot-flag()_2]] - code - src/brep/face_set_build.cpp
+- [[dot-frame()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-known()]] - code - src/brep/face_set_build.cpp
+- [[dot-solid()_1]] - code - src/brep/face_set_build.cpp
+- [[dot-surface()_3]] - code - src/brep/face_set_build.cpp
+- [[dot-u32()]] - code - src/brep/face_set_build.cpp
+- [[dot-u8()]] - code - src/brep/face_set_build.cpp
+- [[dot-vec()]] - code - src/brep/face_set_build.cpp
+- [[dot-vertex()_1]] - code - src/brep/face_set_build.cpp
+- [[Curve_19]] - code
+- [[Dump]] - code - src/brep/face_set_build.cpp
+- [[Solid_13]] - code
+- [[bytes__1]] - code - src/brep/face_set_build.cpp
+- [[edge_numbers_]] - code - src/brep/face_set_build.cpp
+- [[hash_]] - code - src/brep/face_set_build.cpp
+- [[next_edge_]] - code - src/brep/face_set_build.cpp
+- [[next_vertex_]] - code - src/brep/face_set_build.cpp
+- [[uint32_t_80]] - code
+- [[uint8_t_7]] - code
+- [[vertex_numbers_]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,19 +48,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 11 edges to [[_COMMUNITY_Community 151]]
+- 5 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 299]]
+- 2 edges to [[_COMMUNITY_Community 300]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[Datum]] - degree 14, connects to 6 communities
-- [[Features]] - degree 18, connects to 5 communities
-- [[ReferenceCount]] - degree 9, connects to 3 communities
-- [[Resolved]] - degree 7, connects to 3 communities
-- [[DatumId]] - degree 6, connects to 2 communities
+- [[Dump]] - degree 28, connects to 4 communities
+- [[uint32_t_80]] - degree 16, connects to 2 communities
+- [[dot-surface()_3]] - degree 13, connects to 1 community
+- [[dot-u8()]] - degree 9, connects to 1 community
+- [[dot-solid()_1]] - degree 9, connects to 1 community

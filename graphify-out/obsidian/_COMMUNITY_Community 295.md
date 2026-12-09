@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 6
 ---
 
 # Community 295
 
-**Members:** 10 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Result_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()_1]] - code - bench/harness.cpp
-- [[int64_t_6]] - code
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[string_64]] - code
-- [[to_json()]] - code - bench/harness.cpp
-- [[uint64_t_26]] - code
-- [[vector_73]] - code
+- [[Sample_19]] - code
+- [[bits()]] - code - tests/shape_test.cpp
+- [[points()]] - code - tests/shape_test.cpp
+- [[same_bits()_1]] - code - tests/shape_test.cpp
+- [[uint64_t_27]] - code
+- [[vector_74]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 270]]
-- 3 edges to [[_COMMUNITY_Community 342]]
-- 2 edges to [[_COMMUNITY_Community 292]]
-- 1 edge to [[_COMMUNITY_Community 343]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[to_json()]] - degree 12, connects to 4 communities
-- [[string_64]] - degree 6, connects to 2 communities
-- [[append_key()]] - degree 5, connects to 2 communities
-- [[append_string()_1]] - degree 5, connects to 2 communities
-- [[peak_memory_bytes()]] - degree 3, connects to 2 communities
+- [[points()]] - degree 5, connects to 3 communities
+- [[bits()]] - degree 4, connects to 2 communities
+- [[same_bits()_1]] - degree 4, connects to 2 communities

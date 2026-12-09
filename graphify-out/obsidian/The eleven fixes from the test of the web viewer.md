@@ -41,6 +41,7 @@ tags:
 > | 7 | In the browser test: the bracket left with a cut (z at 0.3, nearest face, outside too) and looked at along x, then the box shown and the bracket again. Before: the camera went back to the corner view and the cut was off (the page kept nothing per tab; the new check failed at its first step). After: camera position, target, up and zoom within 1e-9 of what they were, the cut, what it shows and …
 > | 8 | Bar, pictures, processors. With the card: the bar stood still up to 0.68 s and went 10% a round → it moves by the points answered in each round, named ("round N: step, n of m points"), stood still at most 0.59 s, never went back. First picture: none before the end → 1.38 s (exact) and 1.80 s (freeform) after the request; on screen in the browser the freeform part shows its first picture 3.02 …
 > | 9 | Points left to the processor, by reason: not counted → counted (section below). Public freeform drawing: 832 of 848,343, 823 "no side" and 9 "a box is near"; the processor took 0.122 s for them. The largest reason is not one the plan fixes on the GPU, and the points already go to the processor in one batch per question over the 8 allowed threads. F1 to F5 and F7 of `specs/FREEFORM_GPU.md` pa …
+> | 10 | What a click says about a face: its entity and kind → its numbers in the model's frame (new request `GET models/:id/face?patch=N`, shown under "The face" in the panel). On the generated test models, against `tools/gen_step_fixtures.py`: cylinder radius 7.5 and diameter 15 mm, axis through (5, -3, 2) along (0, 0, 1), both circles 7.5 mm, the seam 22 mm, 2 plane neighbours; frustum end radii  …
 >
 > **Where a drawing's time goes (item 8)**
 >
@@ -74,16 +75,15 @@ tags:
 >
 > | Part | Points asked | Left to the processor | Why | Processor's time for them |
 > |---|---|---|---|---|
-> | Exact | 563,079 | 0 | | 0 s |
 >
-> *… 9 more lines in the source.*
+> *… 10 more lines in the source.*
 
 Open in VS Code: [docs/reports/VIEWER_FIXES.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/VIEWER_FIXES.md:1)
 <!-- context:end -->
 
 ## Connections
 - [[Item 9 why points go to the processor]] - `contains` [EXTRACTED]
-- [[The table after each item]] - `contains` [EXTRACTED]
+- [[The table after each item_1]] - `contains` [EXTRACTED]
 - [[Where a drawing's time goes (item 8)]] - `contains` [EXTRACTED]
 - [[reportsVIEWER_FIXES]] - `contains` [EXTRACTED]
 

@@ -14,7 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`apps/service/face.cpp` is not tracked by git, so nothing is copied from it.
+in [[face.cpp]] · [apps/service/face.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:35)
+
+```cpp
+  Vec3 point(const Vec3& p) const { return identity ? p : linear(p) + t; }
+```
 <!-- context:end -->
 
 ## Connections

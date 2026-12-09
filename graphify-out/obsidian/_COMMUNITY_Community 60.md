@@ -25,7 +25,7 @@ Where its members come from:
 - [[band_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[before_4]] - code - include/fieldgeom/brep/brick_patch.h
 - [[brick_patch.h]] - code - include/fieldgeom/brep/brick_patch.h
-- [[c_9]] - code - include/fieldgeom/brep/brick_patch.h
+- [[c_10]] - code - include/fieldgeom/brep/brick_patch.h
 - [[child_8]] - code - include/fieldgeom/brep/brick_patch.h
 - [[cross2()_2]] - code - include/fieldgeom/brep/brick_patch.h
 - [[each_piece()]] - code - include/fieldgeom/brep/brick_patch.h
@@ -46,9 +46,9 @@ Where its members come from:
 - [[sides_4]] - code - include/fieldgeom/brep/brick_patch.h
 - [[smaller()]] - code - include/fieldgeom/brep/brick_math.h
 - [[spot_at()]] - code - include/fieldgeom/brep/brick_patch.h
-- [[stretch_4]] - code - include/fieldgeom/brep/brick_patch.h
+- [[stretch_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[tree_3]] - code - include/fieldgeom/brep/brick_patch.h
-- [[uint32_t_74]] - code
+- [[uint32_t_72]] - code
 - [[uv_5]] - code - include/fieldgeom/brep/brick_patch.h
 - [[vary_1]] - code - include/fieldgeom/brep/brick_patch.h
 - [[x_21]] - code - include/fieldgeom/brep/brick_patch.h

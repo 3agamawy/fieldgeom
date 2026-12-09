@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L124"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:124](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:124)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:126](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:126)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -98,7 +98,7 @@ export function Workspace({ model, addMap, fail }: {
       fail('This browser cannot draw in 3D (WebGL 2): ' + (e as Error).message);
       return;
 ```
-*… 251 more lines: [apps/web/src/workspace.tsx:124-454](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:124)*
+*… 256 more lines: [apps/web/src/workspace.tsx:126-461](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:126)*
 <!-- context:end -->
 
 ## Connections
@@ -106,7 +106,7 @@ export function Workspace({ model, addMap, fail }: {
 - [[dot-setRange()]] - `calls` [EXTRACTED]
 - [[App()]] - `calls` [EXTRACTED]
 - [[Readout()_1]] - `calls` [EXTRACTED]
-- [[Report()_1]] - `calls` [EXTRACTED]
+- [[Report()]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
 - [[Tree()_1]] - `calls` [EXTRACTED]

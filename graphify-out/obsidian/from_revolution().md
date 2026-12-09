@@ -99,8 +99,8 @@ const char* from_revolution(const Model& m, const Surface& s, const Face& face, 
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Face_14]] - `references` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[Surface_11]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]

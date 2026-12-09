@@ -32,7 +32,7 @@ struct XFace {
 - [[loops]] - `defines` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same]] - `defines` [EXTRACTED]
-- [[surface_6]] - `defines` [EXTRACTED]
+- [[surface_5]] - `defines` [EXTRACTED]
 - [[uint64_t_7]] - `references` [EXTRACTED]
 - [[vector_3]] - `references` [EXTRACTED]
 

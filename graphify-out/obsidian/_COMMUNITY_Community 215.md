@@ -27,11 +27,11 @@ Where its members come from:
 - [[FileSourceread_at()]] - code - src/io/source.cpp
 - [[MemorySource]] - code - include/fieldgeom/io/source.h
 - [[MemorySourceread_at()]] - code - src/io/source.cpp
-- [[bytes__1]] - code - include/fieldgeom/io/source.h
+- [[bytes_]] - code - include/fieldgeom/io/source.h
 - [[file_]] - code - include/fieldgeom/io/source.h
-- [[size_t_21]] - code
-- [[span_16]] - code
-- [[string_38]] - code
+- [[size_t_23]] - code
+- [[span_13]] - code
+- [[string_43]] - code
 - [[uint64_t_17]] - code
 - [[uint64_t_18]] - code
 
@@ -43,10 +43,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 266]]
+- 3 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 71]]
 - 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 327]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
 - [[FileSource]] - degree 13, connects to 3 communities

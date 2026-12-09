@@ -41,15 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 4]]
 - 4 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 317]]
 - 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
 - [[Workspace()]] - degree 28, connects to 4 communities
 - [[drawingOf()]] - degree 7, connects to 2 communities
-- [[css()]] - degree 3, connects to 1 community
+- [[css()]] - degree 3, connects to 2 communities
 - [[reason()]] - degree 2, connects to 1 community
 - [[Scale()]] - degree 2, connects to 1 community

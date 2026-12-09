@@ -25,7 +25,7 @@ double draw(std::mt19937_64& rng, double lo, double hi) {
 
 ## Connections
 - [[TEST()_22]] - `calls` [EXTRACTED]
-- [[TEST_P()_1]] - `calls` [EXTRACTED]
+- [[TEST_P()_2]] - `calls` [EXTRACTED]
 - [[expect_body()]] - `calls` [EXTRACTED]
 - [[mt19937_64_10]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]

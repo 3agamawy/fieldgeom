@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_87
 ---
 
 # service.cpp
@@ -14,17 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 798 lines
+File [apps/service/service.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp) · 821 lines
 
 Recent commits:
 
+- 2026-12-09 · `70abaecd8` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-09 · `05d848b8b` · Count the points the card leaves to the processor by reason
 - 2026-12-09 · `f29172108` · Drawing: time each step, an honest bar, a picture on the way
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `a59d23999` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 
-> [!abstract]- Full source (798 lines)
+> [!abstract]- Full source (821 lines)
 > ```cpp
 > #include "service.h"
 >
@@ -42,6 +43,7 @@ Recent commits:
 > #include <utility>
 > #include <vector>
 >
+> #include "face.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/core/json.h"
 > #include "fieldgeom/core/json_value.h"
@@ -537,6 +539,26 @@ Recent commits:
 >     return w.take();
 >   }
 >
+>   // The numbers of a face that results name, by its number there (plans/VIEWER_FIXES.md, item 10).
+>   static std::string face(Model& m, const Request& q) {
+>     const std::shared_ptr<const api::Scene> scene = m.solid();
+>     std::size_t number = 0;
+>     const std::string text = q.get_param_value("patch");
+>     const auto [end, error] = std::from_chars(text.data(), text.data() + text.size(), number);
+>     if (error != std::errc{} || end != text.data() + text.size() || number == 0) {
+>       throw Refused(400, "patch is not the number of a face");
+>     }
+>     eval::PatchId patch;
+>     {
+>       const std::lock_guard<std::mutex> lock(m.mutex);
+>       if (number > m.table.list().size()) throw Refused(404, "no result has named that face yet");
+>       patch = m.table.list()[number - 1];
+>     }
+>     JsonWriter w;
+>     if (!face_json(*scene, patch, w)) throw Refused(404, "that face is not a face of the file");
+>     return w.take();
+>   }
+>
 >   std::string probe(Model& m, const Request& q) {
 >     const std::shared_ptr<const api::Scene> scene = m.solid();
 >     const JsonValue in = body_of(q);
@@ -757,6 +779,8 @@ Recent commits:
 >     server.Get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
 >     server.Get(model + "/patches",
 >                json([this](const Request& q) { return patches(*find(models, q), q); }));
+>     server.Get(model + "/face",
+>                json([this](const Request& q) { return face(*find(models, q), q); }));
 >     server.Post(model + "/probe",
 >                 json([this](const Request& q) { return probe(*find(models, q), q); }));
 >     server.Post(model + "/pick",
@@ -834,7 +858,7 @@ Recent commits:
 - [[dot-stop()]] - `contains` [EXTRACTED]
 - [[dot-url()]] - `contains` [EXTRACTED]
 - [[dot-wait()_1]] - `contains` [EXTRACTED]
-- [[Fingerprint_3]] - `imports` [EXTRACTED]
+- [[Fingerprint_6]] - `imports` [EXTRACTED]
 - [[Model_2]] - `contains` [EXTRACTED]
 - [[Refused_2]] - `contains` [EXTRACTED]
 - [[ServiceService()]] - `contains` [EXTRACTED]
@@ -847,6 +871,7 @@ Recent commits:
 - [[cookie()]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
+- [[face.h]] - `imports` [EXTRACTED]
 - [[gpu_json()]] - `contains` [EXTRACTED]
 - [[http.h]] - `imports` [EXTRACTED]
 - [[id_json()]] - `contains` [EXTRACTED]
@@ -869,7 +894,7 @@ Recent commits:
 - [[service.h]] - `imports` [EXTRACTED]
 - [[singles()]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `contains` [EXTRACTED]
-- [[span_34]] - `imports` [EXTRACTED]
+- [[span_33]] - `imports` [EXTRACTED]
 - [[stdexcept]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
 - [[surface_pack()]] - `contains` [EXTRACTED]
@@ -880,4 +905,4 @@ Recent commits:
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_json()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_87

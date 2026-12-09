@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/check.h"
 type: "code"
-community: "Community 61"
+community: "Community 152"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_152
 ---
 
 # extent_max
@@ -26,4 +26,4 @@ in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:95](vscode://file/C:/Users
 ## Connections
 - [[ModelCheck]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_152

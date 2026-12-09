@@ -19,7 +19,7 @@ Where its members come from:
 - [[edits]] - code - apps/fg/model.h
 - [[scene_9]] - code - apps/fg/model.h
 - [[shared_ptr_12]] - code
-- [[string_23]] - code
+- [[string_25]] - code
 - [[vector_32]] - code
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 197"
-location: "L52"
+community: "Community 309"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_197
+  - community/Community_309
 ---
 
 # used
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:52)
+in [[formula.cpp]] · [src/compile/formula.cpp:79](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:79)
 
 ```cpp
   bool used = false;
@@ -22,6 +22,6 @@ in [[engine.h]] · [include/fieldgeom/api/engine.h:52](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Group_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_197
+#graphify/code #graphify/EXTRACTED #community/Community_309

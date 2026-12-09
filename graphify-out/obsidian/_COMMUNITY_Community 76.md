@@ -16,18 +16,18 @@ Where its members come from:
 ## Members
 - [[Placeholders for the title, the report and the model that fg view fills in]] - concept - apps/fg/view_page.html
 - [[The page writes its counts and status into data attributes of the body for checks from outside]] - concept - apps/fg/view_page.html
-- [[Transform_4]] - code
+- [[Transform_5]] - code
 - [[ViewStats]] - code - apps/fg/view.h
 - [[chord_tolerance_1]] - code - apps/fg/view.h
 - [[edges_7]] - code - apps/fg/view.h
 - [[edges_not_drawn]] - code - apps/fg/view.h
-- [[html_text()]] - code - apps/fg/view.cpp
+- [[html_text()_1]] - code - apps/fg/view.cpp
 - [[instances_4]] - code - apps/fg/view.h
 - [[instances_complete]] - code - apps/fg/view.h
 - [[matrix()]] - code - apps/fg/view.cpp
 - [[segments]] - code - apps/fg/view.h
 - [[string_103]] - code
-- [[string_view_33]] - code
+- [[string_view_36]] - code
 - [[view_model_json()]] - code - apps/fg/view.cpp
 - [[view_page()]] - code - apps/fg/view.cpp
 
@@ -39,15 +39,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 87]]
 - 4 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 236]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[view_page()]] - degree 12, connects to 4 communities
+- [[view_page()]] - degree 12, connects to 5 communities
 - [[view_model_json()]] - degree 9, connects to 3 communities
 - [[ViewStats]] - degree 11, connects to 2 communities
 - [[matrix()]] - degree 4, connects to 2 communities
-- [[html_text()]] - degree 4, connects to 1 community
+- [[html_text()_1]] - degree 4, connects to 1 community

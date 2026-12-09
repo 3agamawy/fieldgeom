@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 248"
+community: "Community 176"
 location: "L1288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_176
 ---
 
 # .__init__()
@@ -42,4 +42,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1288](vscode://file/C
 - [[Shape_3]] - `method` [EXTRACTED]
 - [[emit_solid()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_176

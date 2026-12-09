@@ -31,6 +31,6 @@ in [[graph.cpp]] · [src/graph/graph.cpp:174](vscode://file/C:/Users/3agamawy/fi
 - [[DistanceClass]] - `references` [EXTRACTED]
 - [[Node_14]] - `references` [EXTRACTED]
 - [[no_promise()]] - `calls` [EXTRACTED]
-- [[size_t_53]] - `references` [EXTRACTED]
+- [[size_t_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_79

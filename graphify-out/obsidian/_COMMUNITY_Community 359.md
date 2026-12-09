@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Fault]] - code - tests/spline_test.cpp
-- [[at_27]] - code - tests/spline_test.cpp
+- [[at_28]] - code - tests/spline_test.cpp
 - [[code_7]] - code - tests/spline_test.cpp
-- [[name_32]] - code - tests/spline_test.cpp
+- [[name_33]] - code - tests/spline_test.cpp
 - [[written_1]] - code - tests/spline_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 169]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[Fault]] - degree 6, connects to 2 communities

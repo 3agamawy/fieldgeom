@@ -51,6 +51,6 @@ bool outline(const Carrier& c, const Frame3& axis, Outline& out) {
 - [[meet()_1]] - `calls` [EXTRACTED]
 - [[parallel()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

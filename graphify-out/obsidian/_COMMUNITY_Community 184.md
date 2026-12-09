@@ -32,8 +32,8 @@ Where its members come from:
 - [[int64_t_3]] - code
 - [[part_of()]] - code - src/brep/bricks_build.cpp
 - [[size_3]] - code - src/mesh/surface.cpp
-- [[uint32_t_29]] - code
-- [[unit()_1]] - code - src/mesh/surface.cpp
+- [[uint32_t_30]] - code
+- [[unit()]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,21 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 179]]
+- 16 edges to [[_COMMUNITY_Community 179]]
 - 6 edges to [[_COMMUNITY_Community 263]]
-- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 44]]
 - 3 edges to [[_COMMUNITY_Community 298]]
-- 2 edges to [[_COMMUNITY_Community 217]]
+- 3 edges to [[_COMMUNITY_Community 123]]
 - 2 edges to [[_COMMUNITY_Community 246]]
 - 2 edges to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 217]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 349]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[uint32_t_29]] - degree 12, connects to 5 communities
+- [[uint32_t_30]] - degree 12, connects to 5 communities
 - [[dot-place_corners()]] - degree 7, connects to 3 communities
 - [[dot-write()_2]] - degree 6, connects to 3 communities
+- [[part_of()]] - degree 4, connects to 3 communities
 - [[dot-run()_5]] - degree 12, connects to 2 communities
-- [[dot-grow()_1]] - degree 8, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 286"
-location: "L24"
+community: "Community 318"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_286
+  - community/Community_318
 ---
 
 # nodes
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:24](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:24)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:113)
 
-```text
-  const Node* nodes;
+```cpp
+  // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
+  // by one. nodes[0] is the root, and `order` holds positions in `trim`.
+  std::vector<Node> nodes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_2]] - `defines` [EXTRACTED]
+- [[PFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_286
+#graphify/code #graphify/EXTRACTED #community/Community_318

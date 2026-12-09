@@ -92,8 +92,8 @@ struct Builder {
 - [[Graph]] - `references` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[pieces_2]] - `defines` [EXTRACTED]
-- [[size_t_25]] - `references` [EXTRACTED]
-- [[solids_5]] - `defines` [EXTRACTED]
+- [[size_t_27]] - `references` [EXTRACTED]
+- [[solids_6]] - `defines` [EXTRACTED]
 - [[too_many]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

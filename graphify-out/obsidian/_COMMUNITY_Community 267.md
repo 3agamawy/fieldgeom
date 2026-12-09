@@ -19,12 +19,12 @@ Where its members come from:
 - [[TEST()_15]] - code - tests/determinism_test.cpp
 - [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
 - [[digest_of()]] - code - tests/determinism_test.cpp
-- [[points_around()_1]] - code - tests/determinism_test.cpp
+- [[points_around()]] - code - tests/determinism_test.cpp
 - [[put()_2]] - code - tests/determinism_test.cpp
-- [[string_53]] - code
-- [[uint64_t_23]] - code
+- [[string_60]] - code
+- [[uint64_t_24]] - code
 - [[update_wanted()]] - code - tests/determinism_test.cpp
-- [[vector_65]] - code
+- [[vector_67]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,17 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 169]]
 - 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
 - [[put()_2]] - degree 10, connects to 5 communities
 - [[digest_of()]] - degree 7, connects to 3 communities
-- [[points_around()_1]] - degree 6, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities
 - [[TEST()_15]] - degree 5, connects to 1 community
 - [[update_wanted()]] - degree 2, connects to 1 community

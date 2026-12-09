@@ -70,9 +70,9 @@ tags:
 - [[Engine]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
-- [[since()_1]] - `calls` [EXTRACTED]
-- [[span_3]] - `references` [EXTRACTED]
-- [[string_32]] - `references` [EXTRACTED]
+- [[since()_3]] - `calls` [EXTRACTED]
+- [[span_4]] - `references` [EXTRACTED]
+- [[string_12]] - `references` [EXTRACTED]
 - [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_193

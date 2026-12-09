@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 133"
+community: "Community 47"
 location: "L23"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # U12: naming of faces that an edit splits or merges is done in M7
@@ -29,4 +29,4 @@ Open in VS Code: [docs/DECISIONS.md:23](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[M7 CAD modeling layer]] - `references` [EXTRACTED]
 - [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_133
+#graphify/rationale #graphify/INFERRED #community/Community_47

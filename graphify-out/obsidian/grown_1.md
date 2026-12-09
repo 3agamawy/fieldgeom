@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 25"
-location: "L38"
+community: "Community 255"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_255
 ---
 
 # grown
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:38)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:95)
 
 ```cpp
-  bool grown = false;                  // something in it is grown or shrunk
+  std::uint32_t spaces = 0;            // it has edges that are kSpace
+  std::uint32_t grown = 0;             // it has a kOffset
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Formula]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_255

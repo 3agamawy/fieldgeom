@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-frame()]] - code - src/step/reader_impl.h
-- [[Context_3]] - code
-- [[Context_4]] - code
-- [[Placement_3]] - code
-- [[Placement_4]] - code
-- [[Readerplacement_frame()]] - code - src/step/reader_assembly.cpp
+- [[ScoreReport]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[asked_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[open_5]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[size_t_36]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,11 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Readerplacement_frame()]] - degree 13, connects to 4 communities
-- [[dot-frame()]] - degree 4, connects to 2 communities
+- [[ScoreReport]] - degree 7, connects to 2 communities

@@ -79,6 +79,6 @@ void GpuEvaluator::by_parts(std::span<const Vec3> points,
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[span_2]] - `references` [EXTRACTED]
+- [[span_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_124

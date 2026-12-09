@@ -36,6 +36,6 @@ FG_OUT void fg_result_about(void* result, std::uint64_t* numbers, double* second
 ## Connections
 - [[FG_OUT]] - `references` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_44]] - `references` [EXTRACTED]
+- [[uint64_t_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

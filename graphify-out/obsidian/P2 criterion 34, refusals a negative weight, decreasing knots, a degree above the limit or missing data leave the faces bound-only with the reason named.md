@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 236"
+community: "Community 133"
 location: "L287"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_236
+  - community/Community_133
 ---
 
 # P2 criterion 34, refusals: a negative weight, decreasing knots, a degree above the limit or missing data leave the faces bound-only with the reason named
@@ -28,4 +28,4 @@ Open in VS Code: [docs/specs/P2.md:287](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[E7 a refused curve with sound numbers is boxed by its control points and its faces answer bound-only; one without has no box, and on a plane, cylinder or cone the whole solid is left unanswered]] - `references` [EXTRACTED]
 - [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_236
+#graphify/concept #graphify/EXTRACTED #community/Community_133

@@ -36,9 +36,9 @@ Where its members come from:
 - [[bytes_of()]] - code - tests/core_test.cpp
 - [[mt19937_64_13]] - code
 - [[random_vec()]] - code - tests/core_test.cpp
-- [[span_32]] - code
-- [[string_99]] - code
-- [[uint8_t_8]] - code
+- [[span_30]] - code
+- [[string_101]] - code
+- [[uint8_t_6]] - code
 - [[uniform()_1]] - code - tests/core_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -51,12 +51,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 215]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 266]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes

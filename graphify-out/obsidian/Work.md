@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L126"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:126](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:126)
+in [[service.cpp]] · [apps/service/service.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:127)
 
 ```cpp
 // A job whose result the page fetches.
@@ -52,15 +52,15 @@ struct Work {
 - [[kind_6]] - `defines` [EXTRACTED]
 - [[map_pack()]] - `references` [EXTRACTED]
 - [[mesh]] - `defines` [EXTRACTED]
-- [[model_7]] - `defines` [EXTRACTED]
+- [[model_8]] - `defines` [EXTRACTED]
 - [[mutex_11]] - `defines` [EXTRACTED]
 - [[mutex]] - `references` [EXTRACTED]
 - [[name_7]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
+- [[shared_ptr_3]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[surface_4]] - `defines` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122
