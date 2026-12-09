@@ -52,7 +52,7 @@ std::string surface_text(const Model& m, const Face& f) {
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[mm()]] - `calls` [EXTRACTED]
 - [[place()_1]] - `calls` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 - [[to_string()_5]] - `calls` [INFERRED]
 - [[way()]] - `calls` [EXTRACTED]
 

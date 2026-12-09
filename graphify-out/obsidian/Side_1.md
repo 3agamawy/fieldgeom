@@ -32,9 +32,9 @@ tags:
 - [[PatchFace]] - `contains` [EXTRACTED]
 - [[a_3]] - `defines` [EXTRACTED]
 - [[after]] - `defines` [EXTRACTED]
-- [[b_2]] - `defines` [EXTRACTED]
+- [[b_3]] - `defines` [EXTRACTED]
 - [[band_1]] - `defines` [EXTRACTED]
-- [[before]] - `defines` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
+- [[before_1]] - `defines` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

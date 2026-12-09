@@ -80,8 +80,8 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[faces__3]] - `defines` [EXTRACTED]
 - [[formula__1]] - `defines` [EXTRACTED]
-- [[mutex_3]] - `references` [EXTRACTED]
-- [[mutex__4]] - `defines` [EXTRACTED]
+- [[mutex_2]] - `references` [EXTRACTED]
+- [[mutex__3]] - `defines` [EXTRACTED]
 - [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads__4]] - `defines` [EXTRACTED]
 

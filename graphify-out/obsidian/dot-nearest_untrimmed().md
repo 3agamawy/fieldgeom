@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 151"
+community: "Community 56"
 location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_56
 ---
 
 # .nearest_untrimmed()
@@ -26,4 +26,4 @@ tags:
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[PatchFacenormal_near()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 315"
+community: "Community 169"
 location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_169
 ---
 
 # normal
@@ -23,6 +23,6 @@ in [[brep_support.h]] · [tests/brep_support.h:303](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[FacePoint]] - `defines` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
+- [[TEST()_17]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_169

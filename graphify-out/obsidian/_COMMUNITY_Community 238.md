@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 16
 ---
 
 # Community 238
 
-**Members:** 11 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - rationale - docs/specs/M0.md
-- [[CMakeLists.txt]] - document - CMakeLists.txt
-- [[Project version 0.0.1, passed to the library as definitions]] - concept - CMakeLists.txt
-- [[T5 benchmarks use an in-house harness with JSON output]] - rationale - docs/DECISIONS.md
-- [[The bench folder comes before the tests, because the harness has unit tests of its own]] - concept - CMakeLists.txt
-- [[The benchmark harness is a library so that it can be unit tested]] - rationale - bench/CMakeLists.txt
-- [[The harness records the compiler and the build type with every run]] - concept - bench/CMakeLists.txt
-- [[benchCMakeLists.txt]] - document - bench/CMakeLists.txt
-- [[version()]] - code - src/version.cpp
-- [[version.cpp]] - code - src/version.cpp
-- [[version_string()]] - code - src/version.cpp
+- [[dot-Checker()]] - code - src/feature/check.cpp
+- [[CheckOptions]] - code - include/fieldgeom/feature/check.h
+- [[Checker]] - code - src/feature/check.cpp
+- [[Shape_11]] - code
+- [[imported_samples]] - code - include/fieldgeom/feature/check.h
+- [[leaves__1]] - code - src/feature/check.cpp
+- [[map_6]] - code
+- [[options__1]] - code - src/feature/check.cpp
+- [[program__1]] - code - src/feature/check.cpp
+- [[samples_3]] - code - include/fieldgeom/feature/check.h
+- [[sectors_1]] - code - include/fieldgeom/feature/check.h
+- [[seed]] - code - include/fieldgeom/feature/check.h
+- [[shape_of()]] - code - src/feature/check.cpp
+- [[tallies_]] - code - src/feature/check.cpp
+- [[uint32_t_46]] - code
+- [[uint64_t_19]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,18 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 327]]
-- 3 edges to [[_COMMUNITY_Community 262]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 197]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 265]]
+- 4 edges to [[_COMMUNITY_Community 216]]
+- 3 edges to [[_COMMUNITY_Community 334]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 272]]
 
 ## Top bridge nodes
-- [[CMakeLists.txt]] - degree 7, connects to 4 communities
-- [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
-- [[version.cpp]] - degree 5, connects to 2 communities
-- [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities
-- [[version_string()]] - degree 3, connects to 2 communities
+- [[Checker]] - degree 17, connects to 5 communities
+- [[CheckOptions]] - degree 11, connects to 3 communities
+- [[shape_of()]] - degree 4, connects to 3 communities
+- [[Shape_11]] - degree 5, connects to 2 communities
+- [[dot-Checker()]] - degree 4, connects to 1 community

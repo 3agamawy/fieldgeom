@@ -805,7 +805,7 @@ Opening comment:
 - [[brick_kernel.h]] - `imports` [EXTRACTED]
 - [[brick_tree.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross()]] - `contains` [EXTRACTED]
+- [[cross()_1]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve()]] - `contains` [EXTRACTED]
 - [[distance_error()]] - `contains` [EXTRACTED]

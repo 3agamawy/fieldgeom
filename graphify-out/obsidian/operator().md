@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 40"
+community: "Community 91"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_91
 ---
 
 # operator[]()
@@ -51,6 +51,6 @@ struct Poses {
 
 ## Connections
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[size_t_39]] - `references` [EXTRACTED]
+- [[size_t_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_91

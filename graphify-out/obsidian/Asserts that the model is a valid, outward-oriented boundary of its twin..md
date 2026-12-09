@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Diagnostics Test Helpers"
+community: "Community 37"
 location: "L407"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_37
 ---
 
 # Asserts that the model is a valid, outward-oriented boundary of its twin.
@@ -48,4 +48,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[check_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_37

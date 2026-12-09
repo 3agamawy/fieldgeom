@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_math.h"
 type: "code"
-community: "Community 284"
+community: "Community 116"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_116
 ---
 
 # Basis
@@ -62,7 +62,7 @@ struct Basis {
 
 ## Connections
 - [[dot-Basis()]] - `method` [EXTRACTED]
-- [[b_5]] - `defines` [EXTRACTED]
+- [[b_1]] - `defines` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_116

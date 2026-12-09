@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 265"
+community: "Community 218"
 location: "L1069"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_218
 ---
 
 # Writes a B-spline curve. The keywords replace what the curve really has, for…
@@ -46,4 +46,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[write_spline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_265
+#graphify/rationale #graphify/EXTRACTED #community/Community_218

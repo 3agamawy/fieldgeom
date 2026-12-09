@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 289
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered]] - concept - apps/fg/view_page.html
-- [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - concept - apps/fg/view_page.html
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
-- [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
-- [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - rationale - docs/DECISIONS.md
-- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
-- [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
-- [[plan_slices()]] - code - apps/fg/view_slices.cpp
+- [[IsWhatInspectPrints]] - code
+- [[TEST_P()_2]] - code - tests/report_test.cpp
+- [[model_names()]] - code - tests/report_test.cpp
+- [[path_9]] - code
+- [[read_file()_3]] - code - tests/report_test.cpp
+- [[read_model()]] - code - tests/report_test.cpp
+- [[string_64]] - code
+- [[update_wanted()_1]] - code - tests/report_test.cpp
+- [[vector_78]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +32,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 199]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 330]]
 
 ## Top bridge nodes
-- [[plan_slices()]] - degree 6, connects to 3 communities
-- [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - degree 3, connects to 2 communities
-- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - degree 5, connects to 1 community
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - degree 2, connects to 1 community
+- [[TEST_P()_2]] - degree 7, connects to 3 communities
+- [[read_model()]] - degree 6, connects to 3 communities
+- [[model_names()]] - degree 4, connects to 2 communities
+- [[read_file()_3]] - degree 5, connects to 1 community
+- [[update_wanted()_1]] - degree 2, connects to 1 community

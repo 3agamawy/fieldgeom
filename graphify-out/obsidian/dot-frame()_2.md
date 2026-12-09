@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 176"
-location: "L996"
+community: "Community 242"
+location: "L1228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_176
+  - community/Community_242
 ---
 
 # .frame()
@@ -14,23 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:996](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:996)
+in [[face_set_test.cpp]] · [tests/face_set_test.cpp:1228](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:1228)
 
 ```cpp
-  void frame(const Frame3& f) {
-    vec(f.origin);
-    vec(f.x);
-    vec(f.y);
-    vec(f.z);
+  fg::Frame3 frame(Vec3 o) const {
+    fg::Frame3 f;
+    f.origin = o;
+    f.z = axis;
+    f.x = fg::any_perpendicular(axis);
+    f.x = f.x / fg::norm(f.x);
+    f.y = fg::cross(f.z, f.x);
+    return f;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-curve()_1]] - `calls` [EXTRACTED]
-- [[dot-surface()_3]] - `calls` [EXTRACTED]
-- [[dot-vec()]] - `calls` [EXTRACTED]
-- [[Dump]] - `method` [EXTRACTED]
+- [[dot-model()]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
+- [[Frustum]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_176
+#graphify/code #graphify/EXTRACTED #community/Community_242

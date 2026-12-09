@@ -33,6 +33,8 @@ struct GpuUse {
 ## Connections
 - [[dot-Chosen()]] - `references` [EXTRACTED]
 - [[dot-report()_1]] - `references` [EXTRACTED]
+- [[3 (A). The page says what the GPU did]] - `references` [INFERRED]
+- [[4 (B). A part never loses the whole GPU for lack of memory]] - `references` [INFERRED]
 - [[Chosen]] - `references` [EXTRACTED]
 - [[EvalJobImpl]] - `references` [EXTRACTED]
 - [[EvalJobgpu()]] - `references` [EXTRACTED]
@@ -50,9 +52,9 @@ struct GpuUse {
 - [[points_20]] - `defines` [EXTRACTED]
 - [[preparing_1]] - `defines` [EXTRACTED]
 - [[slice_pack()]] - `references` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
+- [[string_93]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `references` [EXTRACTED]
-- [[uint64_t_35]] - `references` [EXTRACTED]
+- [[uint64_t_36]] - `references` [EXTRACTED]
 - [[used_5]] - `defines` [EXTRACTED]
 - [[why_6]] - `defines` [EXTRACTED]
 

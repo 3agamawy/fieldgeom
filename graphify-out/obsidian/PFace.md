@@ -35,6 +35,11 @@ struct PFace {
   // the axis, `tube` its part of the turn about the tube's centre circle.
   Stretch around;
   Stretch tube;
+  // Cone: whether the apex belongs to the face, decided once from how often the boundary goes
+  // around the axis, and how near the boundary comes to the apex. A point of the surface nearer
+  // to the apex than `apex_clear` is on the apex's side.
+  Tri apex = Tri::Maybe;
+  double apex_clear = 0.0;
   Box3 box;
   // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
   // by one. nodes[0] is the root, and `order` holds positions in `trim`.
@@ -57,13 +62,16 @@ struct PFace {
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
+- [[Tri]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
+- [[apex]] - `defines` [EXTRACTED]
+- [[apex_clear]] - `defines` [EXTRACTED]
 - [[around]] - `defines` [EXTRACTED]
-- [[box_4]] - `defines` [EXTRACTED]
+- [[box_6]] - `defines` [EXTRACTED]
 - [[boxed]] - `defines` [EXTRACTED]
 - [[corners_of()]] - `references` [EXTRACTED]
 - [[cusp_side()]] - `references` [EXTRACTED]
-- [[exact_1]] - `defines` [EXTRACTED]
+- [[exact_2]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[for_edges()]] - `references` [EXTRACTED]
@@ -77,9 +85,9 @@ struct PFace {
 - [[known_3]] - `defines` [EXTRACTED]
 - [[left_of()]] - `references` [EXTRACTED]
 - [[model_face]] - `defines` [EXTRACTED]
-- [[nodes]] - `defines` [EXTRACTED]
+- [[nodes_1]] - `defines` [EXTRACTED]
 - [[odd()]] - `references` [EXTRACTED]
-- [[order]] - `defines` [EXTRACTED]
+- [[order_1]] - `defines` [EXTRACTED]
 - [[parts_2]] - `defines` [EXTRACTED]
 - [[prepare_sphere()]] - `references` [EXTRACTED]
 - [[prepare_torus()]] - `references` [EXTRACTED]

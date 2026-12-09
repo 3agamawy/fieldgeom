@@ -2,7 +2,7 @@
 source_file: "src/brep/kernel.cpp"
 type: "code"
 community: "Community 108"
-location: "L382"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:382](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:382)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:408](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:408)
 
 ```cpp
 Foot foot(const SurfaceGeom& g, const Vec3& p) {

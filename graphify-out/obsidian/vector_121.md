@@ -17,6 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[JsonValue]] - `references` [EXTRACTED]
+- [[numbers()]] - `references` [EXTRACTED]
+- [[simulate()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

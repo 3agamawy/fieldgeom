@@ -31,7 +31,7 @@ struct Case {
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[random_case()]] - `references` [EXTRACTED]
 - [[span_33]] - `defines` [EXTRACTED]
-- [[st_2]] - `defines` [EXTRACTED]
-- [[t0_7]] - `defines` [EXTRACTED]
+- [[st_1]] - `defines` [EXTRACTED]
+- [[t0_6]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

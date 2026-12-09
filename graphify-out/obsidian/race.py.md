@@ -379,7 +379,7 @@ middle one of three, except the distances, which are timed once. Results: <folde
 - [[struct]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 - [[time]] - `imports` [EXTRACTED]
-- [[walk()_1]] - `contains` [EXTRACTED]
+- [[walk()_2]] - `contains` [EXTRACTED]
 - [[worker()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_68

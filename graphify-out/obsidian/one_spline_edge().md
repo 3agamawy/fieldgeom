@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 70"
+community: "Community 291"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_291
 ---
 
 # one_spline_edge()
@@ -30,9 +30,9 @@ fg::brep::Model one_spline_edge(const BSplineCurve& s, double t0, double t1) {
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[Model_26]] - `references` [EXTRACTED]
-- [[TEST()_30]] - `calls` [EXTRACTED]
+- [[Model_16]] - `references` [EXTRACTED]
+- [[TEST()_28]] - `calls` [EXTRACTED]
 - [[one_edge()]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_291

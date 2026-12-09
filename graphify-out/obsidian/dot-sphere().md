@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
+community: "Community 150"
 location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_150
 ---
 
 # .sphere()
@@ -30,4 +30,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:329](vscode://file/C:
 - [[sphere_cap_solid()]] - `calls` [INFERRED]
 - [[sphere_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_150

@@ -26,16 +26,16 @@ Where its members come from:
 - [[Hash]] - code - src/mesh/surface.cpp
 - [[Memory_3]] - code - src/mesh/surface.cpp
 - [[None_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[Sample_19]] - code
+- [[Sample_20]] - code
 - [[Witness]] - code - include/fieldgeom/eval/evaluator.h
 - [[certified_]] - code - src/mesh/surface.cpp
 - [[index_1]] - code - src/mesh/surface.cpp
 - [[plain_]] - code - src/mesh/surface.cpp
 - [[samples_4]] - code - src/mesh/surface.cpp
 - [[size_t_30]] - code
-- [[span_21]] - code
+- [[span_19]] - code
 - [[unordered_map_3]] - code
-- [[vector_66]] - code
+- [[vector_72]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,14 +48,15 @@ SORT file.name ASC
 - 9 edges to [[_COMMUNITY_Community 179]]
 - 5 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 294]]
 
 ## Top bridge nodes
 - [[Field]] - degree 13, connects to 4 communities
 - [[Memory_3]] - degree 9, connects to 2 communities
-- [[vector_66]] - degree 9, connects to 2 communities
+- [[vector_72]] - degree 9, connects to 2 communities
 - [[Certify]] - degree 6, connects to 2 communities
 - [[dot-ask()]] - degree 8, connects to 1 community

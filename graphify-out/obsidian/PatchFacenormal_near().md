@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 56"
 location: "L901"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_56
 ---
 
 # PatchFace::normal_near()
@@ -52,6 +52,6 @@ bool PatchFace::normal_near(const Vec3& x, double off, IVec3& normal) const {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_56

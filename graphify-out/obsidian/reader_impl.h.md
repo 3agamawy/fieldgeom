@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 87"
+community: "Community 284"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_284
 ---
 
 # reader_impl.h
@@ -345,7 +345,7 @@ Opening comment:
 ## Connections
 - [[dot-for_each_ref()]] - `contains` [EXTRACTED]
 - [[Attrs]] - `contains` [EXTRACTED]
-- [[Inst_1]] - `contains` [EXTRACTED]
+- [[Inst]] - `contains` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
@@ -367,4 +367,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_284

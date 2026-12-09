@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Diagnostics Test Helpers"
+community: "Community 150"
 location: "L124"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_150
 ---
 
 # De Boor's scheme. A parameter beyond the range continues from the curve's other…
@@ -47,4 +47,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[spline_point()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_150

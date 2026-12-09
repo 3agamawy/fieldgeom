@@ -29,7 +29,7 @@ struct Query {
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_18]] - `defines` [EXTRACTED]
-- [[edge_10]] - `defines` [EXTRACTED]
+- [[edge_11]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
 - [[measure()]] - `references` [EXTRACTED]
 - [[nearest()_1]] - `references` [EXTRACTED]

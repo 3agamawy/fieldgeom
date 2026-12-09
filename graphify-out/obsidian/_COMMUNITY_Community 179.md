@@ -43,10 +43,10 @@ Where its members come from:
 - [[origin_]] - code - src/mesh/surface.cpp
 - [[out_]] - code - src/mesh/surface.cpp
 - [[sheets_]] - code - src/mesh/surface.cpp
-- [[size_3]] - code - src/mesh/surface.cpp
+- [[size_2]] - code - src/mesh/surface.cpp
 - [[triangles_]] - code - src/mesh/surface.cpp
-- [[uint32_t_30]] - code
-- [[unit()_2]] - code - src/mesh/surface.cpp
+- [[uint32_t_27]] - code
+- [[unit()_1]] - code - src/mesh/surface.cpp
 - [[unit_]] - code - src/mesh/surface.cpp
 - [[units_]] - code - src/mesh/surface.cpp
 
@@ -64,13 +64,13 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 298]]
 - 3 edges to [[_COMMUNITY_Community 246]]
 - 3 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
 - [[Builder_1]] - degree 46, connects to 9 communities
-- [[uint32_t_30]] - degree 12, connects to 4 communities
+- [[uint32_t_27]] - degree 12, connects to 4 communities
 - [[dot-place_corners()]] - degree 7, connects to 2 communities
-- [[unit()_2]] - degree 4, connects to 2 communities
+- [[unit()_1]] - degree 4, connects to 2 communities
 - [[dot-run()_5]] - degree 9, connects to 1 community

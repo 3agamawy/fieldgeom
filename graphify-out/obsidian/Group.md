@@ -30,7 +30,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
 - [[component_3]] - `defines` [EXTRACTED]
 - [[int32_t_2]] - `references` [EXTRACTED]
@@ -39,6 +39,6 @@ tags:
 - [[reps]] - `defines` [EXTRACTED]
 - [[uint32_t_69]] - `references` [EXTRACTED]
 - [[usage_only]] - `defines` [EXTRACTED]
-- [[vector_94]] - `references` [EXTRACTED]
+- [[vector_99]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

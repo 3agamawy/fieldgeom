@@ -43,7 +43,7 @@ Where its members come from:
 - [[slack_7]] - code - include/fieldgeom/brep/brick_tree.h
 - [[tolerance_4]] - code - include/fieldgeom/brep/brick_tree.h
 - [[word_count]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[worth_1]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
@@ -61,7 +61,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 131]]
 - 1 edge to [[_COMMUNITY_Community 234]]

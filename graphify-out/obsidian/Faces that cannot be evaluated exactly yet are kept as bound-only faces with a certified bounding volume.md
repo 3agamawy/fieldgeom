@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 204"
+community: "Community 78"
 location: "L453"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_78
 ---
 
 # Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume
@@ -17,13 +17,13 @@ tags:
 **Why:** A model with a few unsupported faces loads and says unknown only near them
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> **Checks at import.** A shell is accepted as closed and oriented when every edge is used exactly
-> twice, once in each direction. The Euler characteristic is computed and reported. Whether the
-> normals point outward is checked by evaluating the sign at a point outside the bounding box. An
-> outer shell that turns out to be inside out is reported and read as the bounded solid. Void shells
-> of a solid with cavities are expected to face the other way.
+> **The walk (since the freeform faces, 4.10).** A ray is also given up when it may meet a freeform
+> face, because such a face has no ray test. The leaf then walks from `p` along a straight line: every
+> step is 0.9 times the distance that is certainly clear of the surface, so no step can cross it and
+> every place on the way has the same side as `p`. The walk ends at the first place whose side is
+> certain from its nearest face. When no direction ends at such a place, the side stays open.
 
-Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
+Open in VS Code: [docs/ARCHITECTURE.md:454](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:454)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fiel
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What each status promises certified, bound-only, unknown]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_204
+#graphify/rationale #graphify/EXTRACTED #community/Community_78

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 17"
-location: "L175"
+location: "L180"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:175](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:175)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:180](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:180)
 
 ```cpp
 // The normal of the face's surface at its point nearest to x, for every x in the box. False where

@@ -24,8 +24,8 @@ bool has(const std::string& text, const std::string& part) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
-- [[string_79]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

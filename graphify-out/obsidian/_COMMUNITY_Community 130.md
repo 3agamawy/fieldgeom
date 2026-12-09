@@ -16,15 +16,15 @@ Where its members come from:
 ## Members
 - [[Closest]] - code - include/fieldgeom/query/query.h
 - [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[Sample_9]] - code
+- [[Sample_10]] - code
 - [[Scene_6]] - code
 - [[Status_6]] - code
 - [[closest_point()]] - code - src/query/query.cpp
-- [[distance]] - code - include/fieldgeom/query/query.h
+- [[distance_1]] - code - include/fieldgeom/query/query.h
 - [[error_bound_1]] - code - include/fieldgeom/query/query.h
 - [[found_3]] - code - include/fieldgeom/query/query.h
 - [[name()]] - code - apps/fg/probe.cpp
-- [[number()_1]] - code - apps/fg/probe.cpp
+- [[number()_2]] - code - apps/fg/probe.cpp
 - [[optional]] - code
 - [[patch_4]] - code - include/fieldgeom/query/query.h
 - [[point_4]] - code - include/fieldgeom/query/query.h
@@ -34,8 +34,8 @@ Where its members come from:
 - [[sample_json()]] - code - apps/fg/probe.cpp
 - [[side_of()]] - code - apps/fg/probe.cpp
 - [[status_5]] - code - include/fieldgeom/query/query.h
-- [[string_8]] - code
-- [[string_view_4]] - code
+- [[string_11]] - code
+- [[string_view_6]] - code
 - [[text_of()_1]] - code - apps/fg/probe.cpp
 - [[vector_16]] - code
 - [[vector()]] - code - apps/fg/probe.cpp
@@ -53,16 +53,16 @@ SORT file.name ASC
 - 7 edges to [[_COMMUNITY_Community 320]]
 - 3 edges to [[_COMMUNITY_Community 19]]
 - 2 edges to [[_COMMUNITY_Community 290]]
-- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 256]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 330]]
 - 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 338]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes

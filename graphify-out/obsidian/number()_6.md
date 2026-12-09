@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 32"
-location: "L86"
+community: "Community 27"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_27
 ---
 
 # number()
@@ -14,24 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:86)
+in [[compile.cpp]] · [src/compile/compile.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:30)
 
 ```cpp
-double number(const JsonValue* v, const char* what) {
-  if (v == nullptr || v->type != JsonValue::Type::Number || !std::isfinite(v->number)) {
-    throw Refused(400, std::string(what) + " is not a number");
-  }
-  return v->number;
+std::string number(double x) {
+  char buffer[40];
+  std::snprintf(buffer, sizeof buffer, "%.17g", x);
+  return buffer;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-slice()]] - `calls` [EXTRACTED]
-- [[dot-surface()_6]] - `calls` [EXTRACTED]
-- [[JsonValue]] - `references` [EXTRACTED]
-- [[service.cpp]] - `contains` [EXTRACTED]
-- [[vec()]] - `calls` [EXTRACTED]
+- [[dot-sizes()]] - `calls` [EXTRACTED]
+- [[dot-transform_of()]] - `calls` [EXTRACTED]
+- [[compile.cpp]] - `contains` [EXTRACTED]
+- [[string_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_27

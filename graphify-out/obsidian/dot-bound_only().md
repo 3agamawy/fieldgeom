@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L658"
+location: "L825"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:658](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:658)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:825](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:825)
 
 ```cpp
   void bound_only(const Face& face, const std::string& why) {
@@ -31,6 +31,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:658](vscode://file/C:/
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `rationale_for` [INFERRED]
 - [[Face_6]] - `references` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

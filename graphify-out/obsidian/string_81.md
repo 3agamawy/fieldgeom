@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 38"
+community: "Community 40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_40
 ---
 
 # string
@@ -17,6 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[place()_2]] - `references` [EXTRACTED]
+- [[FileSourceFileSource()]] - `references` [EXTRACTED]
+- [[MemorySourceMemorySource()]] - `references` [EXTRACTED]
+- [[read_all()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -18,8 +18,8 @@ Where its members come from:
 - [[As built in step 2 probe, closest_point, slice_points and slice, all taking the compiled program]] - concept - docs/ARCHITECTURE.md
 - [[EvalOptions]] - code - include/fieldgeom/eval/evaluator.h
 - [[F10 queries take the compiled program, not a scene object]] - rationale - docs/DECISIONS.md
-- [[Sample_4]] - code
 - [[Sample_5]] - code
+- [[Sample_6]] - code
 - [[SliceRequest_2]] - code
 - [[certify_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[exact_budget]] - code - include/fieldgeom/eval/evaluator.h
@@ -50,9 +50,9 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 322]]
 
 ## Top bridge nodes
 - [[EvalOptions]] - degree 17, connects to 6 communities

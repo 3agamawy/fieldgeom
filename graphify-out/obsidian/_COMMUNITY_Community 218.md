@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 42
 ---
 
 # Community 218
 
-**Members:** 20 nodes
+**Members:** 42 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
+- [[dot-__init__()]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-__init__()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-add()_18]] - code - tools/gen_step_fixtures.py
 - [[dot-close()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-context()]] - code - tools/gen_step_fixtures.py
+- [[dot-data_lines()]] - code - tools/gen_step_fixtures.py
+- [[dot-direction()_1]] - code - tools/gen_step_fixtures.py
 - [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[dot-line_of()]] - code - tools/gen_step_fixtures.py
+- [[dot-placement()]] - code - tools/gen_step_fixtures.py
+- [[dot-point()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-product()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-reserve()]] - code - tools/gen_step_fixtures.py
+- [[dot-set()_2]] - code - tools/gen_step_fixtures.py
+- [[dot-text()_2]] - code - tools/gen_step_fixtures.py
+- [[A number as the exchange format writes a REAL digits, a full stop, optional…]] - rationale - tools/gen_step_fixtures.py
 - [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Collects the instances of one file. One instance per line, so lines are known.]] - rationale - tools/gen_step_fixtures.py
+- [[PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape).]] - rationale - tools/gen_step_fixtures.py
 - [[Shape_3]] - code - tools/gen_step_fixtures.py
 - [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[Writer_1]] - code - tools/gen_step_fixtures.py
+- [[Writes a B-spline curve. The keywords replace what the curve really has, for…]] - rationale - tools/gen_step_fixtures.py
 - [[bspline_curve()]] - code - tools/gen_step_fixtures.py
 - [[drop_context()]] - code - tools/gen_step_fixtures.py
 - [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[extrusion()]] - code - tools/gen_step_fixtures.py
 - [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[rational_curve()]] - code - tools/gen_step_fixtures.py
+- [[real()]] - code - tools/gen_step_fixtures.py
 - [[revolution()]] - code - tools/gen_step_fixtures.py
 - [[saved_views()]] - code - tools/gen_step_fixtures.py
 - [[single()]] - code - tools/gen_step_fixtures.py
@@ -33,7 +53,9 @@ Where its members come from:
 - [[unbalance()]] - code - tools/gen_step_fixtures.py
 - [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
 - [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_assembly()]] - code - tools/gen_step_fixtures.py
 - [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[write_spline()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +65,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Diagnostics Test Helpers]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 232]]
-- 5 edges to [[_COMMUNITY_Community 265]]
+- 22 edges to [[_COMMUNITY_Community 37]]
+- 18 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[write_parts()]] - degree 46, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_3]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
-- [[Units_1]] - degree 6, connects to 1 community
+- [[write_parts()]] - degree 46, connects to 4 communities
+- [[write_assembly()]] - degree 14, connects to 4 communities
+- [[Writer_1]] - degree 17, connects to 1 community
+- [[real()]] - degree 9, connects to 1 community
+- [[single()]] - degree 9, connects to 1 community

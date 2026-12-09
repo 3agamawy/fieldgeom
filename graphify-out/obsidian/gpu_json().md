@@ -29,6 +29,7 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
 <!-- context:end -->
 
 ## Connections
+- [[3 (A). The page says what the GPU did]] - `references` [INFERRED]
 - [[GpuUse]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]

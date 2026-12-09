@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L666"
+location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:666](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:666)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:833](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:833)
 
 ```cpp
   // Prepares a freeform face. Returns why it cannot be evaluated, or nothing. The box is set as
@@ -65,10 +65,9 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:666](vscode://file/C:/
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[Face_6]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[patches_of()_1]] - `calls` [INFERRED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

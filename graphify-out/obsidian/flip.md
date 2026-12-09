@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 122"
-location: "L163"
+community: "Community 12"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_12
 ---
 
 # flip
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:163](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:163)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:168)
 
 ```cpp
   double flip = 1.0;   // -1: the solid is written inside out
@@ -24,4 +24,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:163](vscode://file/C:/Users/
 ## Connections
 - [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_12

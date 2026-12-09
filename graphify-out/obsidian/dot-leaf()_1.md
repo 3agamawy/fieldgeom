@@ -61,12 +61,12 @@ in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:303](vscode://file/C:/
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[Term]] - `references` [EXTRACTED]
 - [[Writer]] - `method` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
+- [[along()_1]] - `calls` [EXTRACTED]
 - [[from_axis()]] - `calls` [EXTRACTED]
 - [[most()_1]] - `calls` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
 - [[plus()]] - `calls` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 12
 ---
 
 # Community 267
 
-**Members:** 7 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Array_12]] - code - include/fieldgeom/core/json_value.h
-- [[Bool]] - code - include/fieldgeom/core/json_value.h
-- [[Null]] - code - include/fieldgeom/core/json_value.h
-- [[Number]] - code - include/fieldgeom/core/json_value.h
-- [[Object]] - code - include/fieldgeom/core/json_value.h
-- [[String_113]] - code - include/fieldgeom/core/json_value.h
-- [[Type]] - code - include/fieldgeom/core/json_value.h
+- [[Tally_2]] - code - tests/bricks_test.cpp
+- [[compare()]] - code - tests/bricks_test.cpp
+- [[in_gaps]] - code - tests/bricks_test.cpp
+- [[points_10]] - code - tests/bricks_test.cpp
+- [[redone]] - code - tests/bricks_test.cpp
+- [[report()_1]] - code - tests/bricks_test.cpp
+- [[string_55]] - code
+- [[unknown_3]] - code - tests/bricks_test.cpp
+- [[used_2]] - code - tests/bricks_test.cpp
+- [[worst_bound]] - code - tests/bricks_test.cpp
+- [[worst_error]] - code - tests/bricks_test.cpp
+- [[wrong_2]] - code - tests/bricks_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +35,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
-- [[Type]] - degree 9, connects to 2 communities
+- [[compare()]] - degree 7, connects to 4 communities
+- [[report()_1]] - degree 5, connects to 3 communities
+- [[Tally_2]] - degree 12, connects to 2 communities

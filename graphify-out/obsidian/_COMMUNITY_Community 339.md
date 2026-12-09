@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[SideNode]] - code - bench/freeform_trial.h
-- [[band_3]] - code - bench/freeform_trial.h
-- [[child_6]] - code - bench/freeform_trial.h
-- [[count_12]] - code - bench/freeform_trial.h
-- [[first_10]] - code - bench/freeform_trial.h
-- [[hi_19]] - code - bench/freeform_trial.h
-- [[lo_20]] - code - bench/freeform_trial.h
+- [[band_4]] - code - bench/freeform_trial.h
+- [[child_7]] - code - bench/freeform_trial.h
+- [[count_14]] - code - bench/freeform_trial.h
+- [[first_11]] - code - bench/freeform_trial.h
+- [[hi_18]] - code - bench/freeform_trial.h
+- [[lo_19]] - code - bench/freeform_trial.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 314]]
+- 1 edge to [[_COMMUNITY_Community 286]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes

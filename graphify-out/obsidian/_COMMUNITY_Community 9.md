@@ -20,13 +20,13 @@ Where its members come from:
 - [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
 - [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Surface_23]] - code
 - [[Surface_24]] - code
+- [[Surface_25]] - code
 - [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
 - [[cut_at_faces()]] - code - src/mesh/faces.cpp
 - [[extract()]] - code - src/mesh/surface.cpp
 - [[max_cells]] - code - include/fieldgeom/mesh/surface.h
-- [[size_t_53]] - code
+- [[size_t_52]] - code
 - [[tolerance_6]] - code - include/fieldgeom/mesh/surface.h
 - [[uint32_t_82]] - code
 
@@ -38,23 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 150]]
+- 5 edges to [[_COMMUNITY_Community 137]]
 - 4 edges to [[_COMMUNITY_Community 114]]
 - 4 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 284]]
+- 3 edges to [[_COMMUNITY_Community 46]]
 - 3 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 109]]
 - 2 edges to [[_COMMUNITY_Community 263]]
 - 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 221]]
 - 1 edge to [[_COMMUNITY_Community 337]]
-- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 353]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[Evaluator]] - degree 19, connects to 11 communities

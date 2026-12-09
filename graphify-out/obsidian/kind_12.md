@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/graph.h"
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 240"
-location: "L89"
+community: "Community 24"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_240
+  - community/Community_24
 ---
 
 # kind
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:89)
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:23)
 
 ```cpp
   Kind kind = Kind::Union;
@@ -22,6 +22,6 @@ in [[graph.h]] · [include/fieldgeom/graph/graph.h:89](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
-- [[Node]] - `defines` [EXTRACTED]
+- [[Term]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_240
+#graphify/code #graphify/EXTRACTED #community/Community_24

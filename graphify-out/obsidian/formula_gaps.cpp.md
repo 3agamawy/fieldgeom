@@ -169,7 +169,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_5]] - `contains` [EXTRACTED]
+- [[Clock_4]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -180,8 +180,8 @@ Opening comment:
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
-- [[look()]] - `contains` [EXTRACTED]
-- [[main()_1]] - `contains` [EXTRACTED]
+- [[look()_1]] - `contains` [EXTRACTED]
+- [[main()_8]] - `contains` [EXTRACTED]
 - [[map_13]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]

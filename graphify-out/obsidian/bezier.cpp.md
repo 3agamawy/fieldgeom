@@ -1075,12 +1075,12 @@ Opening comment:
 - [[refuse()]] - `contains` [EXTRACTED]
 - [[restricted()]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `contains` [EXTRACTED]
-- [[sign_of()]] - `contains` [EXTRACTED]
+- [[sign_of()_1]] - `contains` [EXTRACTED]
 - [[split()]] - `contains` [EXTRACTED]
 - [[start_of()_1]] - `contains` [EXTRACTED]
 - [[stationary()]] - `contains` [EXTRACTED]
 - [[travel_at()]] - `contains` [EXTRACTED]
-- [[value()_1]] - `contains` [EXTRACTED]
+- [[value()]] - `contains` [EXTRACTED]
 - [[way_at()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

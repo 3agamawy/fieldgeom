@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "tools/race.py"
 type: "code"
-community: "Community 78"
-location: "L41"
+community: "Community 68"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_68
 ---
 
 # build()
@@ -14,27 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:41)
+in [[race.py]] · [tools/race.py:68](vscode://file/C:/Users/3agamawy/fieldgeom/tools/race.py:68)
 
-```cpp
-std::shared_ptr<const Program> build(const Graph& g, NodeId root) {
-  const Compiled c = compile(g, root);
-  EXPECT_NE(c.program, nullptr);
-  for (const fg::Diagnostic& d : c.diagnostics) {
-    ADD_FAILURE() << d.code << ": " << d.message;
-  }
-  return c.program;
-}
+```python
+    def build(i):
+        n = nodes[i]
+        a = [params[x["param"]] if isinstance(x, dict) else x for x in n.get("args", [])]
+        shapes = [build(j) for j in n.get("inputs", [])]
+        if n["kind"] in ("union", "difference", "intersection"):
+            return join(n["kind"], shapes)
+        return make(n["kind"], a, shapes)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
+- [[build()_2]] - `calls` [EXTRACTED]
+- [[walk()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_68

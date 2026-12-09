@@ -14,12 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.3 Ranges
-> Barbier 2025 reports that the second enclosure alone prunes about as well as interval or affine
-> arithmetic for trees of distance primitives. The CPU reference keeps both. The GPU backend may use
-> only the second, with a rounding margin, wherever a rate bound exists (section 7.5).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.5 GPU bricks and local frames (P3)
+> Each leaf cell (brick) has an origin kept in float64 on the CPU. Before upload, everything the
+> brick needs is re-expressed relative to that origin in float64 and then rounded to FP32: primitive
+> parameters, and for a face set the surface frames, edge curves and vertex data of the faces on the
+> brick's list. Where a formula would subtract two large nearly equal numbers (for example a point's
+> distance from the axis of a large cylinder minus its radius), the item is uploaded in a rearranged
+> form whose large constant part was cancelled in float64. Each brick carries an error budget,
+> computed in float64 when the brick is built, which the GPU adds to every `error_bound` it returns.
 
-Open in VS Code: [docs/ARCHITECTURE.md:828](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:828)
+Open in VS Code: [docs/ARCHITECTURE.md:939](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:939)
 <!-- context:end -->
 
 ## Connections

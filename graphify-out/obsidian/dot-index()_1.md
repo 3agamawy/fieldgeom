@@ -33,7 +33,7 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:160](vscode://file
 - [[dot-read()]] - `calls` [EXTRACTED]
 - [[Line]] - `method` [EXTRACTED]
 - [[size_t_26]] - `references` [EXTRACTED]
-- [[string_view_15]] - `references` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 266"
-location: "L126"
+community: "Community 110"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_266
+  - community/Community_110
 ---
 
 # max_bytes
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:126](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:126)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:41)
 
 ```cpp
-  std::uint64_t max_bytes = std::uint64_t{2} << 30;  // a larger file is refused
+  std::size_t max_bytes = std::size_t{64} << 20;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ImportOptions]] - `defines` [EXTRACTED]
+- [[JsonLimits]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_266
+#graphify/code #graphify/EXTRACTED #community/Community_110

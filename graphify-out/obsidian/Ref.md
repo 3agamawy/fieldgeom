@@ -38,7 +38,7 @@ struct Ref {
 ## Connections
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_5]] - `defines` [EXTRACTED]
+- [[at_4]] - `defines` [EXTRACTED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[brute_nearest()]] - `references` [EXTRACTED]
 - [[curve()_1]] - `references` [EXTRACTED]
@@ -51,14 +51,14 @@ struct Ref {
 - [[pts]] - `defines` [EXTRACTED]
 - [[query_point()]] - `references` [EXTRACTED]
 - [[sample()]] - `references` [EXTRACTED]
-- [[size_2]] - `defines` [EXTRACTED]
-- [[size_t_9]] - `references` [EXTRACTED]
+- [[size_4]] - `defines` [EXTRACTED]
+- [[size_t_11]] - `references` [EXTRACTED]
 - [[spans]] - `defines` [EXTRACTED]
 - [[spline_ref()]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 - [[to_ref]] - `defines` [EXTRACTED]
 - [[ts]] - `defines` [EXTRACTED]
-- [[vector_21]] - `references` [EXTRACTED]
+- [[vector_22]] - `references` [EXTRACTED]
 - [[what_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

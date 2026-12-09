@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 259"
-location: "L29"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:29](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:29)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:30](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:30)
 
 ```text
 function drawingOf(model: number): Drawing {
@@ -40,6 +40,7 @@ function drawingOf(model: number): Drawing {
 <!-- context:end -->
 
 ## Connections
+- [[7. Tabs keep their view, and finished solids survive a reload]] - `references` [INFERRED]
 - [[draw()_1]] - `calls` [EXTRACTED]
 - [[drop()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]

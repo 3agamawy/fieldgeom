@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 37"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_37
 ---
 
 # make_frame()
@@ -38,7 +38,7 @@ def make_frame(o, axis, ref):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 - [[norm()_4]] - `calls` [EXTRACTED]
-- [[place()_4]] - `calls` [EXTRACTED]
+- [[place()_2]] - `calls` [EXTRACTED]
 - [[sub()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_37

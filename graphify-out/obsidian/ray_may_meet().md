@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 320"
-location: "L713"
+community: "Community 158"
+location: "L739"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_158
 ---
 
 # ray_may_meet()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:713](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:713)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:739](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:739)
 
 ```cpp
 bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad) {
@@ -47,4 +47,4 @@ bool ray_may_meet(const Box3& b, const Vec3& p, const Vec3& d, double pad) {
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_158

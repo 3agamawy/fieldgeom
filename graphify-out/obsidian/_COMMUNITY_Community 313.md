@@ -1,11 +1,11 @@
 ---
 type: community
-members: 13
+members: 6
 ---
 
 # Community 313
 
-**Members:** 13 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,19 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Case_3]] - code - tests/oracle_test.cpp
-- [[OutsideCheck]] - code
-- [[TEST()_19]] - code - tests/oracle_test.cpp
-- [[TheStoredShapeFilesAreThePartsBuiltHere]] - code
-- [[VolumesAgreeWithSolidCraftsWithinFourStandardErrors]] - code
-- [[file_of()]] - code - tests/oracle_test.cpp
-- [[hi_15]] - code - tests/oracle_test.cpp
-- [[id_11]] - code - tests/oracle_test.cpp
-- [[lo_16]] - code - tests/oracle_test.cpp
-- [[path_1]] - code
-- [[read_file()_2]] - code - tests/oracle_test.cpp
-- [[string_67]] - code
-- [[volume]] - code - tests/oracle_test.cpp
+- [[Arc]] - code - include/fieldgeom/brep/tessellate.h
+- [[a_6]] - code - include/fieldgeom/brep/tessellate.h
+- [[b_6]] - code - include/fieldgeom/brep/tessellate.h
+- [[frame_7]] - code - include/fieldgeom/brep/tessellate.h
+- [[t0_7]] - code - include/fieldgeom/brep/tessellate.h
+- [[t1_6]] - code - include/fieldgeom/brep/tessellate.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,10 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 187]]
 
 ## Top bridge nodes
-- [[Case_3]] - degree 6, connects to 1 community
-- [[TEST()_19]] - degree 6, connects to 1 community
-- [[file_of()]] - degree 4, connects to 1 community
-- [[read_file()_2]] - degree 4, connects to 1 community
+- [[Arc]] - degree 7, connects to 2 communities

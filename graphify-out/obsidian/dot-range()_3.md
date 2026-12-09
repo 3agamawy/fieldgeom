@@ -1,12 +1,12 @@
 ---
 source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 12"
+community: "Community 322"
 location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_322
 ---
 
 # .range()
@@ -31,9 +31,9 @@ in [[reference.cpp]] · [src/eval/reference.cpp:280](vscode://file/C:/Users/3aga
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Range_4]] - `references` [EXTRACTED]
+- [[Range_6]] - `references` [EXTRACTED]
 - [[Reference]] - `method` [EXTRACTED]
 - [[field_range()]] - `calls` [EXTRACTED]
 - [[span_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_322

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 310
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,10 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BuildInfo]] - code - bench/harness.h
-- [[build_type]] - code - bench/harness.h
-- [[compiler]] - code - bench/harness.h
-- [[library_version]] - code - bench/harness.h
+- [[Shape_18]] - code
+- [[block_with_hole()_1]] - code - tests/feature_test.cpp
+- [[compiled()]] - code - tests/feature_test.cpp
+- [[must()]] - code - tests/feature_test.cpp
+- [[plate_with_two_holes()]] - code - tests/feature_test.cpp
+- [[shared_ptr_22]] - code
+- [[vector_83]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,9 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 251]]
-- 1 edge to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 327]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[BuildInfo]] - degree 6, connects to 3 communities
+- [[must()]] - degree 8, connects to 4 communities
+- [[block_with_hole()_1]] - degree 7, connects to 3 communities
+- [[compiled()]] - degree 5, connects to 3 communities
+- [[plate_with_two_holes()]] - degree 5, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 125
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,13 +21,14 @@ Where its members come from:
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges]] - code - tests/reader_test.cpp
 - [[edge_5]] - code - tests/reader_test.cpp
-- [[id]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
 - [[loops]] - code - tests/reader_test.cpp
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
 - [[same_cycle()]] - code - tests/reader_test.cpp
-- [[surface_4]] - code - tests/reader_test.cpp
+- [[surface_5]] - code - tests/reader_test.cpp
 - [[uint64_t_5]] - code
+- [[vector_14]] - code
 - [[vertex_1]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -38,19 +39,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 126]]
+- 8 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 237]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 172]]
 - 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 237]]
 - 1 edge to [[_COMMUNITY_Community 165]]
 - 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[uint64_t_5]] - degree 11, connects to 8 communities
-- [[XFace]] - degree 9, connects to 3 communities
-- [[XLoop]] - degree 8, connects to 2 communities
+- [[uint64_t_5]] - degree 11, connects to 7 communities
+- [[vector_14]] - degree 10, connects to 6 communities
+- [[XFace]] - degree 9, connects to 2 communities
 - [[same_cycle()]] - degree 5, connects to 2 communities
-- [[XCoEdge]] - degree 5, connects to 1 community
+- [[XLoop]] - degree 8, connects to 1 community

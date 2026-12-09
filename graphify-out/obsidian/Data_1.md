@@ -28,6 +28,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:110](vscode://file/C:/Users/3agamawy/f
 - [[FaceSet_1]] - `references` [EXTRACTED]
 - [[Filler]] - `references` [EXTRACTED]
 - [[Mode]] - `case_of` [EXTRACTED]
+- [[apex_side()]] - `references` [EXTRACTED]
 - [[beside()_1]] - `references` [EXTRACTED]
 - [[boundary_at()]] - `references` [EXTRACTED]
 - [[by_rays()]] - `references` [EXTRACTED]

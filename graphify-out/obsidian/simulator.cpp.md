@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 150"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_40
 ---
 
 # simulator.cpp
@@ -474,8 +474,8 @@ Opening comment:
 - [[dot-prepare()]] - `contains` [EXTRACTED]
 - [[dot-run()_1]] - `contains` [EXTRACTED]
 - [[dot-simulate()_1]] - `contains` [EXTRACTED]
-- [[Clock]] - `contains` [EXTRACTED]
-- [[Numbers_3]] - `imports` [EXTRACTED]
+- [[Clock_7]] - `contains` [EXTRACTED]
+- [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Version_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
@@ -486,11 +486,11 @@ Opening comment:
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fill()]] - `contains` [EXTRACTED]
-- [[frame_of()]] - `contains` [EXTRACTED]
+- [[frame_of()_1]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
 - [[since()_1]] - `contains` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_40

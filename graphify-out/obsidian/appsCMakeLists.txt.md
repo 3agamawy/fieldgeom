@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "Community 67"
+community: "Community 225"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_225
 ---
 
 # apps/CMakeLists.txt
@@ -97,4 +97,4 @@ Opening comment:
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_67
+#graphify/document #graphify/EXTRACTED #community/Community_225

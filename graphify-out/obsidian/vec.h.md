@@ -143,7 +143,7 @@ Opening comment:
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
 - [[operator+()_1]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]

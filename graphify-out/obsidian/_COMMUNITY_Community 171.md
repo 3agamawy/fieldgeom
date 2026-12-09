@@ -19,8 +19,8 @@ Where its members come from:
 - [[dot-result()_3]] - code - apps/service/service.cpp
 - [[dot-take()_5]] - code - apps/service/pack.h
 - [[Pack]] - code - apps/service/pack.h
-- [[Sample_11]] - code
-- [[Surface_7]] - code
+- [[Sample_12]] - code
+- [[Surface_8]] - code
 - [[add_samples()]] - code - apps/service/service.cpp
 - [[arrays_]] - code - apps/service/pack.h
 - [[data_]] - code - apps/service/pack.h
@@ -30,11 +30,11 @@ Where its members come from:
 - [[slice_pack()]] - code - apps/service/service.cpp
 - [[span_11]] - code
 - [[span_12]] - code
-- [[string_21]] - code
-- [[string_view_8]] - code
+- [[string_28]] - code
+- [[string_view_13]] - code
 - [[surface_pack()]] - code - apps/service/service.cpp
-- [[up()_1]] - code - apps/service/pack.h
-- [[vector_36]] - code
+- [[up()]] - code - apps/service/pack.h
+- [[vector_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,16 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 32]]
 - 8 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 32]]
 - 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 72]]
 - 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 239]]
 
 ## Top bridge nodes
-- [[slice_pack()]] - degree 11, connects to 4 communities
-- [[surface_pack()]] - degree 11, connects to 4 communities
-- [[map_pack()]] - degree 13, connects to 3 communities
-- [[gpu_json()]] - degree 6, connects to 3 communities
-- [[Pack]] - degree 9, connects to 2 communities
+- [[slice_pack()]] - degree 11, connects to 5 communities
+- [[surface_pack()]] - degree 11, connects to 5 communities
+- [[map_pack()]] - degree 13, connects to 4 communities
+- [[dot-result()_3]] - degree 8, connects to 3 communities
+- [[gpu_json()]] - degree 7, connects to 3 communities

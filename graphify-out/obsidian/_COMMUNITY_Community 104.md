@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 104
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,7 +24,7 @@ Where its members come from:
 - [[TEST()]] - code - tests/stl_test.cpp
 - [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
 - [[area()]] - code - tests/stl_test.cpp
-- [[array_3]] - code
+- [[array_4]] - code
 - [[binary()]] - code - tests/stl_test.cpp
 - [[finite()]] - code - src/io/stl.cpp
 - [[map]] - code
@@ -34,13 +34,12 @@ Where its members come from:
 - [[read_text()]] - code - src/io/stl.cpp
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
-- [[size_t_2]] - code
+- [[size_t_3]] - code
 - [[stl.cpp]] - code - src/io/stl.cpp
-- [[stl.h]] - code - include/fieldgeom/io/stl.h
 - [[stl_test.cpp]] - code - tests/stl_test.cpp
-- [[string]] - code
 - [[string_1]] - code
-- [[string_view_2]] - code
+- [[string_2]] - code
+- [[string_view_3]] - code
 - [[triangle()]] - code - src/io/stl.cpp
 - [[triangles]] - code - include/fieldgeom/io/stl.h
 - [[uint32_t_2]] - code
@@ -55,17 +54,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 284]]
 - 4 edges to [[_COMMUNITY_Community 320]]
-- 4 edges to [[_COMMUNITY_Community 284]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[stl.h]] - degree 9, connects to 4 communities
-- [[stl.cpp]] - degree 15, connects to 3 communities
-- [[stl_test.cpp]] - degree 9, connects to 3 communities
-- [[TriangleMesh]] - degree 16, connects to 2 communities
+- [[stl.cpp]] - degree 15, connects to 5 communities
+- [[stl_test.cpp]] - degree 9, connects to 4 communities
+- [[TriangleMesh]] - degree 16, connects to 3 communities
 - [[triangle()]] - degree 6, connects to 1 community
+- [[area()]] - degree 4, connects to 1 community

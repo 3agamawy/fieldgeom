@@ -43,9 +43,9 @@ struct Hit {
 - [[first_3]] - `defines` [EXTRACTED]
 - [[foot_6]] - `defines` [EXTRACTED]
 - [[hit_face()]] - `references` [EXTRACTED]
-- [[in_3]] - `defines` [EXTRACTED]
+- [[in_4]] - `defines` [EXTRACTED]
 - [[interior]] - `defines` [EXTRACTED]
 - [[reach_3]] - `defines` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

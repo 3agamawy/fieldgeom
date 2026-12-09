@@ -30,7 +30,7 @@ Where its members come from:
 - [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
 - [[dot-up()]] - code - src/brep/patch_pieces.cpp
 - [[Cubic_1]] - code - src/brep/patch_pieces.cpp
-- [[Leaf_12]] - code
+- [[Leaf_13]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
 - [[Range_3]] - code - src/brep/patch_pieces.cpp
 - [[Stretch2]] - code - src/brep/patch_pieces.cpp
@@ -57,7 +57,7 @@ Where its members come from:
 - [[kUneven_1]] - code - src/brep/patch_pieces.cpp
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
-- [[middle_2]] - code - src/brep/patch_pieces.cpp
+- [[middle_1]] - code - src/brep/patch_pieces.cpp
 - [[off_6]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
@@ -70,15 +70,15 @@ Where its members come from:
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
 - [[size_t_29]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
-- [[span_20]] - code
+- [[span_18]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
-- [[u0_3]] - code - src/brep/patch_pieces.cpp
+- [[u0_2]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
-- [[uint32_t_54]] - code
+- [[uint32_t_51]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
 - [[v0_6]] - code - src/brep/patch_pieces.cpp
 - [[v1_6]] - code - src/brep/patch_pieces.cpp
-- [[vector_63]] - code
+- [[vector_69]] - code
 - [[with_1]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -94,7 +94,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 56]]
 - 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[PatchExport]] - degree 64, connects to 5 communities

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 259"
-location: "L95"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:95](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:95)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:96](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:96)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -27,7 +27,7 @@ export function Workspace({ model, addMap, fail }: {
   const [patches, setPatches] = useState<(Patch | null)[]>([null]);  // by number. 0 is none
   const [solid, setSolid] = useState<Unpacked | null>(null);
   const [drawing, setDrawing] = useState<Progress | null>(null);
-  const [times, setTimes] = useState<{ outline?: number; solid?: number }>({});
+  const [times, setTimes] = useState(() => timings.get(model));
   const [chosen, setChosen] = useState<Omit<Chosen, 'patches'> & { patch?: number; node?: number }>({});
   const [spot, setSpot] = useState<Spot | null>(null);
   const [busy, setBusy] = useState(false);
@@ -68,8 +68,7 @@ export function Workspace({ model, addMap, fail }: {
       if (r && port.current) {
         port.current.setSolid(r);
         setSolid(r);
-        const at = openedAt.get(model);
-        if (at !== undefined) setTimes((t) => ({ ...t, solid: d.done! - at }));
+        setTimes(timings.mark(model, 'solid', d.done!));
         await learn();
       }
     } catch (e) {
@@ -93,12 +92,13 @@ export function Workspace({ model, addMap, fail }: {
       if (b) port.current!.setBox(b);
       port.current!.setOutline(v.outline.parts, v.outline.instances);
       setView(v);
-      const at = openedAt.get(model);
-      if (at !== undefined) requestAnimationFrame(() => setTimes((t) => ({ ...t, outline: performance.now() - at })));
+      requestAnimationFrame(() => { if (!gone) setTimes(timings.mark(model, 'outline', performance.now())); });
       if (v.field.solid) void draw();
     }, wrong);
+    return () => {
+      gone = true;
 ```
-*… 230 more lines: [apps/web/src/workspace.tsx:95-404](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:95)*
+*… 228 more lines: [apps/web/src/workspace.tsx:96-403](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:96)*
 <!-- context:end -->
 
 ## Connections

@@ -33,10 +33,10 @@ struct Zero {
 - [[dot-Isolator()]] - `references` [EXTRACTED]
 - [[Isolator]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[bound_4]] - `defines` [EXTRACTED]
-- [[hi_21]] - `defines` [EXTRACTED]
+- [[bound_3]] - `defines` [EXTRACTED]
+- [[hi_20]] - `defines` [EXTRACTED]
 - [[isolate()]] - `references` [EXTRACTED]
-- [[lo_22]] - `defines` [EXTRACTED]
+- [[lo_21]] - `defines` [EXTRACTED]
 - [[simple_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

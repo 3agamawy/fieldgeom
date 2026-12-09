@@ -1,11 +1,11 @@
 ---
 type: community
-members: 56
+members: 52
 ---
 
 # Community 131
 
-**Members:** 56 nodes
+**Members:** 52 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -30,7 +30,6 @@ Where its members come from:
 - [[dot-keep()_2]] - code - src/gpu/brick_engine.cu
 - [[dot-load()_3]] - code - src/gpu/brick_engine.cu
 - [[dot-make()]] - code - src/gpu/brick_engine.cu
-- [[dot-no_solids()]] - code - src/gpu/brick_engine.cu
 - [[dot-none_again()]] - code - src/gpu/brick_engine.cu
 - [[dot-ok()_1]] - code - src/gpu/brick_engine.cu
 - [[dot-operator=()_3]] - code - src/gpu/brick_engine.cu
@@ -51,7 +50,6 @@ Where its members come from:
 - [[dot-~Array()]] - code - src/gpu/brick_engine.cu
 - [[dot-~OnCard()]] - code - src/gpu/brick_engine.cu
 - [[Array]] - code - src/gpu/brick_engine.cu
-- [[BrickTimes]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[OnCard]] - code - src/gpu/brick_engine.cu
 - [[Tables_2]] - code
 - [[TakePoses]] - code - include/fieldgeom/gpu/brick_engine.h
@@ -60,14 +58,12 @@ Where its members come from:
 - [[in_portions]] - code - src/gpu/brick_engine.cu
 - [[kKept]] - code - src/gpu/brick_engine.cu
 - [[kept_]] - code - src/gpu/brick_engine.cu
-- [[kernel]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[multimap]] - code
 - [[run_]] - code - src/gpu/brick_engine.cu
 - [[since()]] - code - src/gpu/brick_engine.cu
-- [[size_t_7]] - code
+- [[size_t_9]] - code
 - [[span_6]] - code
 - [[time_point]] - code
-- [[total]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[uint32_t_12]] - code
 - [[vector_17]] - code
 
@@ -79,23 +75,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 132]]
-- 19 edges to [[_COMMUNITY_Community 318]]
-- 12 edges to [[_COMMUNITY_Community 82]]
+- 26 edges to [[_COMMUNITY_Community 318]]
+- 20 edges to [[_COMMUNITY_Community 132]]
+- 6 edges to [[_COMMUNITY_Community 82]]
 - 2 edges to [[_COMMUNITY_Community 224]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 277]]
 - 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 349]]
 - 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 193]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[dot-score()_1]] - degree 24, connects to 6 communities
+- [[dot-score()_1]] - degree 24, connects to 5 communities
 - [[dot-evaluate()_2]] - degree 17, connects to 4 communities
 - [[dot-keep()_2]] - degree 12, connects to 4 communities
-- [[OnCard]] - degree 24, connects to 3 communities
 - [[dot-ready()]] - degree 12, connects to 3 communities
+- [[dot-make()]] - degree 10, connects to 3 communities

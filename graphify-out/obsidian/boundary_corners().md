@@ -48,6 +48,6 @@ std::vector<Vec3> boundary_corners(const Model& m, const Face& face) {
 - [[from_extrusion()]] - `calls` [EXTRACTED]
 - [[from_revolution()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[vector_42]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_190

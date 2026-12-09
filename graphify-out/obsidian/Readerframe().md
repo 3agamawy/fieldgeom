@@ -77,7 +77,7 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[dot-use()_6]] - `calls` [EXTRACTED]
 - [[Context_5]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[make_frame()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]

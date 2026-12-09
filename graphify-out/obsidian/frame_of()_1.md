@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 178"
-location: "L34"
+community: "Community 337"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_337
 ---
 
 # frame_of()
@@ -14,23 +14,31 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:34)
+in [[simulator.cpp]] · [src/api/simulator.cpp:59](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:59)
 
 ```cpp
-Frame3 frame_of(const Graph& g, const Node& n) {
-  std::array<double, 12> v{0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1};
-  for (std::size_t i = 0; i < std::min(n.args.size(), v.size()); ++i) v[i] = g.value(n.args[i]);
-  return {{v[0], v[1], v[2]}, {v[3], v[4], v[5]}, {v[6], v[7], v[8]}, {v[9], v[10], v[11]}};
+bool frame_of(const compile::Placement& place, Frame3& out) {
+  out = {};
+  if (place.identity) return true;
+  if (std::fabs(place.stretch.mid() - 1.0) > 1e-9) return false;
+  const IAffine& a = place.to_local;
+  const auto row = [&a](int i) { return Vec3{a.m[i][0].mid(), a.m[i][1].mid(), a.m[i][2].mid()}; };
+  out.x = row(0);
+  out.y = row(1);
+  out.z = row(2);
+  const Vec3 c{a.c.x.mid(), a.c.y.mid(), a.c.z.mid()};
+  out.origin = -(c.x * out.x + c.y * out.y + c.z * out.z);
+  return true;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-build()_3]] - `calls` [EXTRACTED]
+- [[dot-create()_2]] - `calls` [INFERRED]
+- [[dot-mid()_1]] - `calls` [INFERRED]
+- [[dot-place()]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[Node_5]] - `references` [EXTRACTED]
-- [[fingerprint()]] - `calls` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
+- [[Placement_3]] - `references` [EXTRACTED]
+- [[simulator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_337

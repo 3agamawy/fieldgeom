@@ -19,17 +19,17 @@ Where its members come from:
 - [[Diagnosticsadd()]] - code - src/core/diagnostic.cpp
 - [[Diagnosticsadd_once()]] - code - src/core/diagnostic.cpp
 - [[Diagnosticscount()]] - code - src/core/diagnostic.cpp
-- [[Error_5]] - code - include/fieldgeom/core/diagnostic.h
-- [[Info_1]] - code - include/fieldgeom/core/diagnostic.h
+- [[Error_4]] - code - include/fieldgeom/core/diagnostic.h
+- [[Info_2]] - code - include/fieldgeom/core/diagnostic.h
 - [[Severity]] - code - include/fieldgeom/core/diagnostic.h
 - [[Warning]] - code - include/fieldgeom/core/diagnostic.h
 - [[diagnostic.cpp]] - code - src/core/diagnostic.cpp
 - [[size_t_31]] - code
-- [[string_55]] - code
-- [[string_view_17]] - code
+- [[string_59]] - code
+- [[string_view_23]] - code
 - [[to_string()_1]] - code - src/core/diagnostic.cpp
-- [[uint32_t_60]] - code
-- [[uint64_t_21]] - code
+- [[uint32_t_58]] - code
+- [[uint64_t_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,11 +40,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 274]]
+- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes

@@ -19,7 +19,7 @@ Where its members come from:
 - [[dot-view()_1]] - code - include/fieldgeom/compile/formula.h
 - [[Formula_5]] - code
 - [[Quick]] - code - tests/boundary_test.cpp
-- [[Sample_18]] - code
+- [[Sample_19]] - code
 - [[View_13]] - code
 - [[asked]] - code - tests/boundary_test.cpp
 - [[exact_3]] - code - tests/boundary_test.cpp
@@ -46,12 +46,12 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 250]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
 - [[dot-view()_1]] - degree 7, connects to 4 communities

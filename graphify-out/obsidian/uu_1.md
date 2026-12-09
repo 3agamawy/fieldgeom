@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_math.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 116"
-location: "L39"
+community: "Community 304"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_304
 ---
 
 # uu
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_math.h]] · [src/brep/patch_math.h:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_math.h:39)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:69)
 
 ```cpp
-  Control at, u, v, uu, uv, vv;
+  Vec3 uu;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Jet]] - `defines` [EXTRACTED]
+- [[SurfacePoint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_304

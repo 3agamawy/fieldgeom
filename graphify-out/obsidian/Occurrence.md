@@ -36,10 +36,10 @@ struct Occurrence {
 - [[Transform_1]] - `references` [EXTRACTED]
 - [[component_1]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[name_10]] - `defines` [EXTRACTED]
+- [[name_11]] - `defines` [EXTRACTED]
 - [[names()]] - `references` [EXTRACTED]
 - [[source_3]] - `defines` [EXTRACTED]
-- [[string_9]] - `references` [EXTRACTED]
+- [[string_13]] - `references` [EXTRACTED]
 - [[to_parent]] - `defines` [EXTRACTED]
 - [[uint32_t_13]] - `references` [EXTRACTED]
 

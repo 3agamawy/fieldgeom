@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 12"
-location: "L89"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:89](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:89)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:164](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:164)
 
 ```cpp
-  bool exact = false;  // evaluated. Otherwise only the box counts
+  std::vector<PFace> faces;             // in the order of the solid's shells
+  std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
+  std::vector<std::uint32_t> exact;     // the faces that are evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PFace]] - `defines` [EXTRACTED]
+- [[FaceSetData]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

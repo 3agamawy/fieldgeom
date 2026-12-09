@@ -15,10 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
-> So a model with a few unsupported faces loads, is exact and certified everywhere those faces
-> cannot matter, and says "unknown" in the regions near them. The API reports every such face with
-> its STEP entity id and type, and the UI lists them and can show the affected regions. Nothing is
-> dropped and nothing is guessed.
+> For a query at `p`, let `u` be the distance to the nearest exact-kind face and `l` the smallest
+> distance from `p` to the bounding volume of any bound-only face.
 
 Open in VS Code: [docs/ARCHITECTURE.md:498](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:498)
 <!-- context:end -->

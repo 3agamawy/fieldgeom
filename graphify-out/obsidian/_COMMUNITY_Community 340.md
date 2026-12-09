@@ -19,7 +19,7 @@ Where its members come from:
 - [[u_5]] - code - bench/freeform_trial.cu
 - [[uu_2]] - code - bench/freeform_trial.cu
 - [[uv_3]] - code - bench/freeform_trial.cu
-- [[v_9]] - code - bench/freeform_trial.cu
+- [[v_11]] - code - bench/freeform_trial.cu
 - [[vv_2]] - code - bench/freeform_trial.cu
 
 ## Live Query (requires Dataview plugin)

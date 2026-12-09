@@ -19,7 +19,7 @@ tags:
 >   the true distance. The sign cannot be certified, so the status is `unknown` and the error bound
 >   is infinite.
 
-Open in VS Code: [docs/ARCHITECTURE.md:491](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:491)
+Open in VS Code: [docs/ARCHITECTURE.md:502](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:502)
 
 Groups it belongs to:
 

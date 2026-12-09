@@ -21,11 +21,8 @@ tags:
 > with the base circle as its only boundary: the face runs to the tip, and no vertex or edge marks
 > it. Plane, cylinder and cone faces otherwise stay within the hull of their edges, and this is the
 > one exception. At the apex every straight line of the cone starts, so the in-trim test follows one
-> of three fixed ones and takes the first that can be decided. The face's box takes in the apex
-> unless that test says for certain that the
-> apex is outside, and the box that `fg inspect` reports adds the apex when the face's loops go
-> around the axis an odd number of times. The check against real files found this case (fixture
-> `cone_bare_apex.stp`).
+> of three fixed ones and takes the first that can be decided. The check against real files found
+> this case (fixture `cone_bare_apex.stp`).
 
 Open in VS Code: [docs/ARCHITECTURE.md:372](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:372)
 

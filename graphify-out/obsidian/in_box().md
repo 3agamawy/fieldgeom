@@ -24,7 +24,7 @@ bool in_box(double x, double y, double x0, double y0, double x1, double y1) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[touching()]] - `calls` [EXTRACTED]
 

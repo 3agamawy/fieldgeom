@@ -24,7 +24,7 @@ Interval magnitude(const Interval& v) { return fg::abs(v); }
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [EXTRACTED]
+- [[TEST()_30]] - `calls` [EXTRACTED]
 - [[expect_honest()]] - `calls` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 

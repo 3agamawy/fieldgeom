@@ -348,7 +348,7 @@ Opening comment:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[model_names()]] - `contains` [EXTRACTED]
-- [[read_file()_5]] - `contains` [EXTRACTED]
+- [[read_file()_3]] - `contains` [EXTRACTED]
 - [[read_model()]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
@@ -357,6 +357,6 @@ Opening comment:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[update_wanted()_1]] - `contains` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
-- [[walk()_2]] - `contains` [EXTRACTED]
+- [[walk()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

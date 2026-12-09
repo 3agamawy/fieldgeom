@@ -20,16 +20,16 @@ Where its members come from:
 - [[evaluate()_1]] - code - include/fieldgeom/prim/formula.h
 - [[exact_sum()]] - code - include/fieldgeom/prim/formula.h
 - [[finish()]] - code - include/fieldgeom/prim/formula.h
-- [[hi_3]] - code - include/fieldgeom/prim/formula.h
+- [[hi_4]] - code - include/fieldgeom/prim/formula.h
 - [[inside()]] - code - include/fieldgeom/prim/formula.h
-- [[lo_3]] - code - include/fieldgeom/prim/formula.h
+- [[lo_4]] - code - include/fieldgeom/prim/formula.h
 - [[most_of()]] - code - include/fieldgeom/prim/formula.h
-- [[moved()_1]] - code - include/fieldgeom/prim/formula.h
+- [[moved()]] - code - include/fieldgeom/prim/formula.h
 - [[off_surface()]] - code - include/fieldgeom/prim/formula.h
 - [[outside()]] - code - include/fieldgeom/prim/formula.h
 - [[primformula.h]] - code - include/fieldgeom/prim/formula.h
 - [[rim_look()]] - code - include/fieldgeom/prim/formula.h
-- [[run()_2]] - code - include/fieldgeom/prim/formula.h
+- [[run()_4]] - code - include/fieldgeom/prim/formula.h
 - [[stduint32_t cell_of()_1]] - code - include/fieldgeom/prim/formula.h
 - [[step_at()]] - code - include/fieldgeom/prim/formula.h
 - [[times()_3]] - code - include/fieldgeom/prim/formula.h
@@ -47,18 +47,20 @@ SORT file.name ASC
 - 17 edges to [[_COMMUNITY_Community 211]]
 - 16 edges to [[_COMMUNITY_Community 214]]
 - 7 edges to [[_COMMUNITY_Community 159]]
-- 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 288]]
 - 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 302]]
 - 1 edge to [[_COMMUNITY_Community 273]]
 - 1 edge to [[_COMMUNITY_Community 285]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[primformula.h]] - degree 70, connects to 13 communities
+- [[primformula.h]] - degree 70, connects to 15 communities
 - [[close_look()]] - degree 31, connects to 6 communities
 - [[rim_look()]] - degree 18, connects to 5 communities
-- [[run()_2]] - degree 17, connects to 5 communities
+- [[run()_4]] - degree 17, connects to 5 communities
 - [[finish()]] - degree 18, connects to 4 communities

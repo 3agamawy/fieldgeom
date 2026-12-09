@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 204"
+community: "Community 78"
 location: "L623"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_204
+  - community/Community_78
 ---
 
 # Ties are broken by the lower leaf index, and inside a face set by the lower face index
@@ -17,11 +17,12 @@ tags:
 **Why:** Makes the winner, the patch id and the gradient deterministic
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
-> - A ray from the point counts each passage out of the material as 1 and into it as -1. The sum says
->   how many times the surface goes around the point. At least once is inside, 0 is outside. Less than
->   0 is a pocket that is wrapped the wrong way round, and it gets no side.
+> **Trim.** Every edge of the face is followed on the surface, so it is known as a line in the
+> surface's two parameters, within a stated width. A place is inside, outside or too near to such a
+> line to tell. Seams and poles are crossed while following. "Too near to tell" never becomes a
+> guess: the place then counts for the lower bound and not for the upper one.
 
-Open in VS Code: [docs/ARCHITECTURE.md:624](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:624)
+Open in VS Code: [docs/ARCHITECTURE.md:623](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:623)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +30,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:624](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - `semantically_similar_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_204
+#graphify/rationale #graphify/INFERRED #community/Community_78

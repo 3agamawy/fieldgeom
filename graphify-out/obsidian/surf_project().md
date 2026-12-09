@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 37"
 location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_37
 ---
 
 # surf_project()
@@ -47,7 +47,7 @@ def surf_project(s, p):
 
 ## Connections
 - [[The surface point nearest to p and the surface normal there (away from the…]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[dot()_6]] - `calls` [EXTRACTED]
@@ -58,4 +58,4 @@ def surf_project(s, p):
 - [[sub()]] - `calls` [EXTRACTED]
 - [[unit()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_37

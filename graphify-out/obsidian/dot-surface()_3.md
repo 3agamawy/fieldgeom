@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 176"
-location: "L1051"
+location: "L1226"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1051](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1051)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1226](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1226)
 
 ```cpp
   void surface(std::uint32_t index) {
@@ -61,7 +61,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1051](vscode://file/C:
 - [[dot-curve()_1]] - `calls` [EXTRACTED]
 - [[dot-f64()]] - `calls` [EXTRACTED]
 - [[dot-flag()_2]] - `calls` [EXTRACTED]
-- [[dot-frame()_2]] - `calls` [EXTRACTED]
+- [[dot-frame()_1]] - `calls` [EXTRACTED]
 - [[dot-known()]] - `calls` [EXTRACTED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[dot-u32()]] - `calls` [EXTRACTED]
@@ -69,6 +69,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1051](vscode://file/C:
 - [[dot-vec()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
 - [[is_freeform()]] - `calls` [INFERRED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_176

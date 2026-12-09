@@ -1,12 +1,12 @@
 ---
-source_file: "bench/formula_gaps.cpp"
+source_file: "apps/fg/main.cpp"
 type: "code"
-community: "Community 173"
-location: "L122"
+community: "Community 225"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_225
 ---
 
 # main()
@@ -14,25 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:122)
+in [[fgmain.cpp]] · [apps/fg/main.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/main.cpp:13)
 
 ```cpp
 int main(int argc, char** argv) {
-  std::size_t count = 20000;
-  for (int i = 1; i < argc; ++i) {
-    if (std::strcmp(argv[i], "--points") == 0 && i + 1 < argc) {
-      count = static_cast<std::size_t>(std::atoll(argv[++i]));
-    } else {
-      look(argv[i], count);
-    }
-  }
-  return 0;
+#ifdef _WIN32
+  // Reports are the same bytes on every platform: no translation of line ends.
+  _setmode(_fileno(stdout), _O_BINARY);
+#endif
+  std::vector<std::string> args;
+  for (int i = 1; i < argc; ++i) args.emplace_back(argv[i]);
+  std::string out;
+  std::string err;
+  const int code = fg::cli::run(args, out, err);
+  std::fwrite(out.data(), 1, out.size(), stdout);
+  std::fwrite(err.data(), 1, err.size(), stderr);
+  return code;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
-- [[look()]] - `calls` [EXTRACTED]
+- [[fgmain.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_173
+#graphify/code #graphify/EXTRACTED #community/Community_225

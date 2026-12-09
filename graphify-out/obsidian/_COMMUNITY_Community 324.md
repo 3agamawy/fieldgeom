@@ -30,7 +30,7 @@ Where its members come from:
 - [[x_19]] - code - include/fieldgeom/brep/brick_math.h
 - [[y_14]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[y_15]] - code - include/fieldgeom/brep/brick_math.h
-- [[z_19]] - code - include/fieldgeom/brep/brick_math.h
+- [[z_18]] - code - include/fieldgeom/brep/brick_math.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,15 +42,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 86]]
 - 9 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 341]]
 - 1 edge to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 321]]
 - 1 edge to [[_COMMUNITY_Community 183]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
 - [[V3]] - degree 24, connects to 6 communities
-- [[brick_math.h]] - degree 15, connects to 4 communities
+- [[brick_math.h]] - degree 15, connects to 5 communities
 - [[FG_HD_4]] - degree 10, connects to 2 communities
 - [[Near]] - degree 6, connects to 1 community

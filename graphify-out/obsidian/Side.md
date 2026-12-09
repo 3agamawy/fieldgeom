@@ -30,10 +30,10 @@ struct Side {
 - [[Part_1]] - `references` [EXTRACTED]
 - [[a_4]] - `defines` [EXTRACTED]
 - [[after_1]] - `defines` [EXTRACTED]
-- [[b_3]] - `defines` [EXTRACTED]
+- [[b_4]] - `defines` [EXTRACTED]
 - [[band_2]] - `defines` [EXTRACTED]
-- [[before_1]] - `defines` [EXTRACTED]
+- [[before_2]] - `defines` [EXTRACTED]
 - [[freeform_trial.h]] - `contains` [EXTRACTED]
-- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_48]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_245

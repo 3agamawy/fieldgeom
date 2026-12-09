@@ -1,22 +1,24 @@
 ---
 type: community
-members: 33
+members: 45
 ---
 
 # Diagnostic Severity
 
-**Members:** 33 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
 Where its members come from:
 
-- names from outside the repository: 29
-- [[api_test.cpp|tests/api_test.cpp]]: 4
+- names from outside the repository: 33
+- [[api_test.cpp|tests/api_test.cpp]]: 12
 <!-- context:end -->
 
 ## Members
+- [[dot-TestImporter()]] - code - tests/api_test.cpp
+- [[dot-info()_2]] - code - tests/api_test.cpp
 - [[ABatchIsEvaluatedAsAJobAndThreadsChangeNothing]] - code
 - [[ADamagedFileIsReadAndSaysSo]] - code
 - [[ADamagedFileLoadsAsASceneWithoutAField]] - code
@@ -38,18 +40,28 @@ Where its members come from:
 - [[LoadingGivesTheFieldOfTheFile]] - code
 - [[Query_1]] - code
 - [[ReadsFromMemoryAsFromAFile]] - code
+- [[Seen_1]] - code - tests/api_test.cpp
 - [[SimulationsKeepTheFixtureAndTryManyVersions]] - code
 - [[StatesHaveNames]] - code
-- [[TEST()_28]] - code - tests/api_test.cpp
+- [[TEST()_26]] - code - tests/api_test.cpp
+- [[TestImporter]] - code - tests/api_test.cpp
 - [[TheClosestPointIsOnTheSurfaceAtTheDistanceTheProbeGives]] - code
 - [[TheGraphicsCardAnswersWithinTheBoundThatWasAllowed]] - code
 - [[TwoDesignsAtOnceKeepTheirOwnFormulas]] - code
+- [[atomic_1]] - code
+- [[cancelled_3]] - code - tests/api_test.cpp
 - [[data()_2]] - code - tests/api_test.cpp
+- [[finished]] - code - tests/api_test.cpp
+- [[ioImporter]] - code
+- [[promise]] - code
 - [[report_of()]] - code - tests/api_test.cpp
+- [[seen__1]] - code - tests/api_test.cpp
+- [[shared_ptr_33]] - code
 - [[some_points()]] - code - tests/api_test.cpp
-- [[string_95]] - code
-- [[uint64_t_33]] - code
-- [[vector_104]] - code
+- [[started]] - code - tests/api_test.cpp
+- [[string_97]] - code
+- [[uint64_t_35]] - code
+- [[vector_107]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,14 +71,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 137]]
 - 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 135]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 317]]
-- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 266]]
 
 ## Top bridge nodes
-- [[TEST()_28]] - degree 32, connects to 3 communities
+- [[TestImporter]] - degree 9, connects to 3 communities
+- [[TEST()_26]] - degree 32, connects to 2 communities
 - [[some_points()]] - degree 5, connects to 2 communities
 - [[report_of()]] - degree 4, connects to 2 communities
-- [[data()_2]] - degree 3, connects to 1 community
+- [[Seen_1]] - degree 8, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 36
 ---
 
 # Community 158
 
-**Members:** 35 nodes
+**Members:** 36 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,22 +32,23 @@ Where its members come from:
 - [[budget__1]] - code - src/brep/patch_ray.cpp
 - [[depth_1]] - code - src/brep/patch_ray.cpp
 - [[err__1]] - code - src/brep/patch_ray.cpp
-- [[in_2]] - code - include/fieldgeom/brep/patch.h
+- [[in_3]] - code - include/fieldgeom/brep/patch.h
 - [[kDeepest_2]] - code - src/brep/patch_ray.cpp
 - [[kMostParts_1]] - code - src/brep/patch_ray.cpp
 - [[margin_]] - code - src/brep/patch_ray.cpp
 - [[p__3]] - code - src/brep/patch_ray.cpp
+- [[ray_may_meet()]] - code - src/brep/kernel.cpp
 - [[right_]] - code - src/brep/patch_ray.cpp
 - [[s0]] - code - src/brep/patch_ray.cpp
 - [[s1]] - code - src/brep/patch_ray.cpp
-- [[side_8]] - code - include/fieldgeom/brep/patch.h
+- [[side_9]] - code - include/fieldgeom/brep/patch.h
 - [[size__2]] - code - src/brep/patch_ray.cpp
-- [[size_t_12]] - code
+- [[size_t_15]] - code
 - [[t_2]] - code - include/fieldgeom/brep/patch.h
 - [[t0_2]] - code - src/brep/patch_ray.cpp
 - [[t1_2]] - code - src/brep/patch_ray.cpp
 - [[up_]] - code - src/brep/patch_ray.cpp
-- [[vector_30]] - code
+- [[vector_32]] - code
 - [[way_]] - code - src/brep/patch_ray.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -60,15 +61,18 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 320]]
 - 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
 - [[PatchCrossing]] - degree 12, connects to 4 communities
+- [[ray_may_meet()]] - degree 5, connects to 4 communities
 - [[PatchRay]] - degree 20, connects to 3 communities
 - [[PatchFacecrossings()]] - degree 6, connects to 3 communities
 - [[dot-leaf()_3]] - degree 8, connects to 2 communities
-- [[dot-PatchRay()]] - degree 4, connects to 2 communities

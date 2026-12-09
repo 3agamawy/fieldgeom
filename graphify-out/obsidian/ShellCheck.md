@@ -49,7 +49,7 @@ struct ShellCheck {
 - [[check_shell()]] - `references` [EXTRACTED]
 - [[closed_5]] - `defines` [EXTRACTED]
 - [[edges_7]] - `defines` [EXTRACTED]
-- [[faces_14]] - `defines` [EXTRACTED]
+- [[faces_15]] - `defines` [EXTRACTED]
 - [[genus_1]] - `defines` [EXTRACTED]
 - [[incomplete_faces]] - `defines` [EXTRACTED]
 - [[int32_t_3]] - `references` [EXTRACTED]

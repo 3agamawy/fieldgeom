@@ -31,12 +31,12 @@ struct Patch {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_12]] - `defines` [EXTRACTED]
 - [[ball()]] - `references` [EXTRACTED]
-- [[function_5]] - `references` [EXTRACTED]
+- [[function_4]] - `references` [EXTRACTED]
 - [[lu]] - `defines` [EXTRACTED]
 - [[lv]] - `defines` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 - [[rect()]] - `references` [EXTRACTED]
-- [[turned()_2]] - `references` [EXTRACTED]
+- [[turned()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

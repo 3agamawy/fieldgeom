@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 241
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_5]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_13]] - code
-- [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_6]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_6]] - code
-- [[read_file()_1]] - code - tests/cli_test.cpp
-- [[scene_14]] - code - tests/cli_test.cpp
-- [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_15]] - code
-- [[string_46]] - code
-- [[unique_ptr_8]] - code
-- [[without_a_box()]] - code - tests/cli_test.cpp
+- [[dot-__init__()_6]] - code - tools/express_attrs.py
+- [[Attributes in exchange-file order supertypes first, each once, then the…]] - rationale - tools/express_attrs.py
+- [[Entity]] - code - tools/express_attrs.py
+- [[Extract entity attribute orders from EXPRESS long-form schema files. The STEP…]] - rationale - tools/express_attrs.py
+- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - concept - docs/TASKS.md
+- [[cmd_check()]] - code - tools/express_attrs.py
+- [[cmd_show()]] - code - tools/express_attrs.py
+- [[describe()]] - code - tools/express_attrs.py
+- [[express_attrs.py]] - code - tools/express_attrs.py
+- [[full_order()]] - code - tools/express_attrs.py
+- [[main()_3]] - code - tools/express_attrs.py
+- [[parse_schema()]] - code - tools/express_attrs.py
+- [[re]] - concept
+- [[strip_comments()]] - code - tools/express_attrs.py
+- [[table_full()]] - code - tools/express_attrs.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +38,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 225]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 297]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[without_a_box()]] - degree 6, connects to 2 communities
-- [[data()_1]] - degree 5, connects to 2 communities
+- [[express_attrs.py]] - degree 14, connects to 2 communities
+- [[P1.0 verify the public format sources and sample terms (entity table 135 entities, no mismatch)]] - degree 2, connects to 1 community

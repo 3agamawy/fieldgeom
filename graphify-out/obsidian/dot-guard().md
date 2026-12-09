@@ -43,7 +43,7 @@ tags:
 ## Connections
 - [[dot-refuse()]] - `calls` [EXTRACTED]
 - [[dot-routes()]] - `calls` [EXTRACTED]
-- [[Request_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[Response]] - `references` [EXTRACTED]
 - [[cookie()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]

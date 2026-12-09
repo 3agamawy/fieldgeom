@@ -57,7 +57,7 @@ struct Surface {
 - [[points_3]] - `defines` [EXTRACTED]
 - [[probed]] - `defines` [EXTRACTED]
 - [[smallest_cell]] - `defines` [EXTRACTED]
-- [[string_5]] - `references` [EXTRACTED]
+- [[string_7]] - `references` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
 - [[suspect]] - `defines` [EXTRACTED]
 - [[tolerance]] - `defines` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1156"
+location: "L1331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1156](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1156)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1331](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1331)
 
 ```cpp
 // Does the surface of a solid pass through itself? Moves away from the surface, from places on both
@@ -98,7 +98,7 @@ class CrossingSearch {
     return walk(at + off * way, where) || walk(at - off * way, where);
   }
 ```
-*… 43 more lines: [src/brep/face_set_build.cpp:1151-1273](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1151)*
+*… 43 more lines: [src/brep/face_set_build.cpp:1326-1448](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1326)*
 <!-- context:end -->
 
 ## Connections
@@ -107,7 +107,7 @@ class CrossingSearch {
 - [[dot-look()]] - `method` [EXTRACTED]
 - [[dot-walk()]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[box_]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
@@ -115,7 +115,7 @@ class CrossingSearch {
 - [[leaves_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
 - [[size_]] - `defines` [EXTRACTED]
-- [[size_t_11]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

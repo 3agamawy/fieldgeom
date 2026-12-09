@@ -33,7 +33,7 @@ Where its members come from:
 - [[TheMapFindsAStepOfATenthOfAMillimetre]] - code
 - [[Unpacked]] - code - tests/service_test.cpp
 - [[WhatWasNotReadIsSaid]] - code
-- [[bits()]] - code - tests/service_test.cpp
+- [[bits()_1]] - code - tests/service_test.cpp
 - [[data_3]] - code - tests/service_test.cpp
 - [[header_3]] - code - tests/service_test.cpp
 - [[http_]] - code - tests/service_test.cpp
@@ -41,14 +41,14 @@ Where its members come from:
 - [[parse()]] - code - tests/service_test.cpp
 - [[service_]] - code - tests/service_test.cpp
 - [[slurp()]] - code - tests/service_test.cpp
-- [[step()]] - code - tests/service_test.cpp
+- [[step()_1]] - code - tests/service_test.cpp
 - [[stl()]] - code - tests/service_test.cpp
-- [[string_83]] - code
+- [[string_84]] - code
 - [[testingTest]] - code
-- [[uint64_t_26]] - code
+- [[uint64_t_30]] - code
 - [[unique_ptr_16]] - code
 - [[unpack()_1]] - code - tests/service_test.cpp
-- [[vector_89]] - code
+- [[vector_95]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,9 +58,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 239]]
+- 10 edges to [[_COMMUNITY_Community 225]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 262]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
 - [[TEST_F()]] - degree 22, connects to 2 communities

@@ -28,5 +28,6 @@ double extent(double a, double b, double xi, double yi) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
+- [[stretch_box()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

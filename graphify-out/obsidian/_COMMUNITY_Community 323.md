@@ -27,7 +27,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
 - [[Refused_2]] - degree 4, connects to 2 communities

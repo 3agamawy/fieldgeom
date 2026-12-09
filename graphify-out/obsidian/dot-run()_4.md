@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L777"
+location: "L944"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:777](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:777)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:944](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:944)
 
 ```cpp
   void run(std::uint32_t solid_index) {
@@ -98,7 +98,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:777](vscode://file/C:/
       }
       // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
 ```
-*… 97 more lines: [src/brep/face_set_build.cpp:777-953](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:777)*
+*… 105 more lines: [src/brep/face_set_build.cpp:944-1128](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:944)*
 <!-- context:end -->
 
 ## Connections
@@ -110,14 +110,16 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:777](vscode://file/C:/
 - [[dot-inner_uses()]] - `calls` [EXTRACTED]
 - [[dot-read_loops()]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
+- [[apex_side()]] - `calls` [EXTRACTED]
 - [[face_box()]] - `calls` [EXTRACTED]
 - [[grown()]] - `calls` [EXTRACTED]
+- [[in_trim()]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
 - [[prepare()]] - `calls` [INFERRED]
 - [[prepare_sphere()]] - `calls` [EXTRACTED]
 - [[prepare_torus()]] - `calls` [EXTRACTED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

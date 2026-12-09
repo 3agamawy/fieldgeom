@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 320"
+community: "Community 322"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_322
 ---
 
 # .IVec3()
@@ -28,4 +28,4 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[world_to_frame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_322

@@ -26,6 +26,6 @@ tags:
 ## Connections
 - [[History]] - `method` [EXTRACTED]
 - [[size_t_32]] - `references` [EXTRACTED]
-- [[string_view_18]] - `references` [EXTRACTED]
+- [[string_view_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_279

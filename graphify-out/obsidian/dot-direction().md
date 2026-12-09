@@ -31,14 +31,10 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:86](vscode://file/C:/Use
 - [[Vec3]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
-- [[in_ruled()]] - `calls` [INFERRED]
-- [[in_sphere()]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[radial()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
-- [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_foot()]] - `calls` [INFERRED]
-- [[torus_to_ring()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_22

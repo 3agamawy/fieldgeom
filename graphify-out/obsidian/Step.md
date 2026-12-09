@@ -69,7 +69,7 @@ struct alignas(16) Step {
 - [[step_of()]] - `references` [EXTRACTED]
 - [[turn_4]] - `defines` [EXTRACTED]
 - [[uint16_t_1]] - `references` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 - [[upright]] - `defines` [EXTRACTED]
 - [[within()]] - `references` [EXTRACTED]
 

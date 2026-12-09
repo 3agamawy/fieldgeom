@@ -30,7 +30,7 @@ std::string plain(const std::vector<double>& list) {
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[string_47]] - `references` [EXTRACTED]
-- [[vector_57]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
+- [[vector_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

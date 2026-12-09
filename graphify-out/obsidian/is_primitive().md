@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 265"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_265
 ---
 
 # is_primitive()
@@ -23,8 +23,8 @@ bool is_primitive(compile::LeafKind k) { return static_cast<int>(k) < prim::kSha
 
 ## Connections
 - [[LeafKind]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
+- [[face_count()_1]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_265

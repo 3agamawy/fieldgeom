@@ -34,6 +34,6 @@ std::string node_text(const Graph& graph, NodeId id) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_216

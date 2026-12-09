@@ -23,11 +23,13 @@ enum class Tri : std::uint8_t { No, Yes, Maybe };
 <!-- context:end -->
 
 ## Connections
+- [[ApexSide]] - `references` [EXTRACTED]
 - [[FaceSetin_trim()]] - `references` [EXTRACTED]
 - [[FaceSetinside_by_rays()]] - `references` [EXTRACTED]
 - [[Hit]] - `references` [EXTRACTED]
 - [[Maybe]] - `case_of` [EXTRACTED]
 - [[No]] - `case_of` [EXTRACTED]
+- [[PFace]] - `references` [EXTRACTED]
 - [[PatchCrossing]] - `references` [EXTRACTED]
 - [[PatchFaceinside()]] - `references` [EXTRACTED]
 - [[Yes]] - `case_of` [EXTRACTED]

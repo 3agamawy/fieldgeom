@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 32"
+community: "Community 122"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_122
 ---
 
 # body_of()
@@ -34,8 +34,8 @@ JsonValue body_of(const Request& q) {
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[dot-surface()_6]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Request_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_122

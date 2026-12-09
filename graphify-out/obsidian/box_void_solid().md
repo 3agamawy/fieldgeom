@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Diagnostics Test Helpers"
+community: "Community 150"
 location: "L724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_150
 ---
 
 # box_void_solid()
@@ -30,7 +30,7 @@ def box_void_solid(name):
 <!-- context:end -->
 
 ## Connections
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
@@ -38,4 +38,4 @@ def box_void_solid(name):
 - [[sub()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/code #graphify/EXTRACTED #community/Community_150

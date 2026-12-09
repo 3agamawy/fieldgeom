@@ -21,6 +21,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-corners()_3]] - `references` [EXTRACTED]
 - [[dot-freeform()_1]] - `references` [EXTRACTED]
 - [[dot-read_loops()]] - `references` [EXTRACTED]
+- [[apex_side()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

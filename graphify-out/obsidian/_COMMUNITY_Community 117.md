@@ -20,7 +20,7 @@ Where its members come from:
 - [[Face_3]] - code
 - [[Model_3]] - code
 - [[Scratch_2]] - code - src/brep/check.cpp
-- [[Surface_3]] - code
+- [[Surface_4]] - code
 - [[any_same_way()]] - code - src/brep/check.cpp
 - [[brepcheck.cpp]] - code - src/brep/check.cpp
 - [[check()]] - code - src/brep/check.cpp
@@ -35,12 +35,12 @@ Where its members come from:
 - [[planar_area()]] - code - src/brep/check.cpp
 - [[point_at()_1]] - code - src/brep/check.cpp
 - [[ref()]] - code - src/brep/check.cpp
-- [[string_4]] - code
+- [[string_6]] - code
 - [[touched_edges]] - code - src/brep/check.cpp
 - [[touched_vertices]] - code - src/brep/check.cpp
 - [[turn_loops()]] - code - src/brep/check.cpp
 - [[uint32_t_8]] - code
-- [[uint8_t]] - code
+- [[uint8_t_1]] - code
 - [[uses_1]] - code - src/brep/check.cpp
 - [[valid()]] - code - src/brep/check.cpp
 - [[vector_10]] - code
@@ -54,17 +54,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 21]]
 - 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 173]]
 - 3 edges to [[_COMMUNITY_Community 320]]
 - 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 316]]
 - 2 edges to [[_COMMUNITY_Community 204]]
 - 2 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 274]]
 - 1 edge to [[_COMMUNITY_Community 190]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 30]]

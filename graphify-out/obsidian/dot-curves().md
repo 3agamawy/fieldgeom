@@ -49,7 +49,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:321](vscode://file/C:/Users/3agamawy
 - [[dot-meeting()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[grown()_3]] - `calls` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

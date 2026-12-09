@@ -73,7 +73,7 @@ void GpuEvaluator::eval(std::span<const Vec3> points, const eval::EvalOptions& o
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
-- [[Sample_7]] - `references` [EXTRACTED]
+- [[Sample_8]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[span_5]] - `references` [EXTRACTED]

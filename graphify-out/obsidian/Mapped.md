@@ -32,7 +32,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `defines` [EXTRACTED]
 - [[Readerplacement_from_mapped_item()]] - `references` [EXTRACTED]
 - [[child_group]] - `defines` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 144"
+community: "Community 67"
 location: "L1421"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_144
+  - community/Community_67
 ---
 
 # Inspection (CMM): probe contact is a sphere cast followed by the certified distance at the contact
@@ -26,7 +26,7 @@ tags:
 > contact. A deviation report is the certified distance from measured points to the design, grouped
 > by face through `PatchId`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1566](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1566)
+Open in VS Code: [docs/ARCHITECTURE.md:1577](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1577)
 <!-- context:end -->
 
 ## Connections
@@ -37,4 +37,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1566](vscode://file/C:/Users/3agamawy/fie
 - [[Q5 CMM inspection]] - `references` [INFERRED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_144
+#graphify/concept #graphify/INFERRED #community/Community_67

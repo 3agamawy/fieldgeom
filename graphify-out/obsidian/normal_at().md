@@ -2,7 +2,7 @@
 source_file: "src/brep/kernel.cpp"
 type: "code"
 community: "Community 108"
-location: "L460"
+location: "L486"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:460](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:460)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:486](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:486)
 
 ```cpp
 bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
@@ -66,7 +66,7 @@ bool normal_at(const SurfaceGeom& g, const IVec3& point, IVec3& normal) {
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[left_of()]] - `calls` [INFERRED]

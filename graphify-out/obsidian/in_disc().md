@@ -24,7 +24,7 @@ bool in_disc(double x, double y, double cx, double cy, double r) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_10]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[touching()]] - `calls` [EXTRACTED]
 

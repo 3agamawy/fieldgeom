@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 178"
-location: "L230"
+community: "Community 130"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_130
 ---
 
 # number()
@@ -14,25 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:230)
+in [[probe.cpp]] · [apps/fg/probe.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:33)
 
 ```cpp
-// With as many digits as `per` has zeros.
-std::string number(double v, double per = 1e9) {
-  const double r = std::fabs(v) < 1e6 ? std::round(v * per) / per : v;
-  char buffer[40];
-  const auto end = std::to_chars(buffer, buffer + sizeof buffer, r == 0.0 ? 0.0 : r).ptr;
-  return std::string(buffer, end);
+// A finite number that is the whole of `text`.
+bool number(std::string_view text, double& out) {
+  if (!text.empty() && text.front() == '+') text.remove_prefix(1);
+  if (text.empty()) return false;
+  const auto r = std::from_chars(text.data(), text.data() + text.size(), out);
+  return r.ec == std::errc() && r.ptr == text.data() + text.size() && std::isfinite(out);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_1]] - `calls` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[place_text()]] - `calls` [EXTRACTED]
-- [[plus()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[probe()_1]] - `calls` [EXTRACTED]
+- [[probe.cpp]] - `contains` [EXTRACTED]
+- [[read_points()]] - `calls` [EXTRACTED]
+- [[string_view_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_130

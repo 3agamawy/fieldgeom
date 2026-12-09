@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_40
 ---
 
 # kernel_test.cpp
@@ -695,7 +695,7 @@ Opening comment:
 ## Connections
 - [[Brute]] - `contains` [EXTRACTED]
 - [[Case_4]] - `contains` [EXTRACTED]
-- [[TEST()_18]] - `contains` [EXTRACTED]
+- [[TEST()_16]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_1]] - `contains` [EXTRACTED]
 - [[brute_nearest()_1]] - `contains` [EXTRACTED]
@@ -719,4 +719,4 @@ Opening comment:
 - [[sweep_of()_1]] - `contains` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_40

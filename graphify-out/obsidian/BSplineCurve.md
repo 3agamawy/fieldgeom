@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 55"
+community: "Community 70"
 location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_70
 ---
 
 # BSplineCurve
@@ -50,18 +50,18 @@ struct BSplineCurve {
 - [[low()_1]] - `references` [EXTRACTED]
 - [[one_spline_edge()]] - `references` [EXTRACTED]
 - [[parameter_of()_1]] - `references` [EXTRACTED]
-- [[point_at()_3]] - `references` [EXTRACTED]
-- [[points_16]] - `defines` [EXTRACTED]
+- [[point_at()_2]] - `references` [EXTRACTED]
+- [[points_19]] - `defines` [EXTRACTED]
 - [[quarter()]] - `references` [EXTRACTED]
 - [[random_spline()]] - `references` [EXTRACTED]
 - [[refuse()]] - `references` [EXTRACTED]
 - [[spline_at()]] - `references` [EXTRACTED]
 - [[spline_polyline()]] - `references` [EXTRACTED]
 - [[stretch()]] - `references` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 - [[uniform()]] - `references` [EXTRACTED]
 - [[usable()]] - `references` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 - [[weights_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_70

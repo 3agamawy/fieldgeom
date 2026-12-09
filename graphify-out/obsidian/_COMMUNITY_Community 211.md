@@ -38,7 +38,7 @@ Where its members come from:
 - [[spaces]] - code - include/fieldgeom/prim/formula.h
 - [[steps_2]] - code - include/fieldgeom/prim/formula.h
 - [[to_3]] - code - include/fieldgeom/prim/formula.h
-- [[uint32_t_43]] - code
+- [[uint32_t_38]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,11 +55,11 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 288]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 318]]
 
 ## Top bridge nodes
 - [[View_1]] - degree 26, connects to 5 communities
-- [[uint32_t_43]] - degree 15, connects to 5 communities
+- [[uint32_t_38]] - degree 15, connects to 5 communities
 - [[map_cell()]] - degree 10, connects to 5 communities
 - [[Near_1]] - degree 7, connects to 2 communities
 - [[Foot_1]] - degree 6, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 301"
-location: "L107"
+community: "Community 288"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_301
+  - community/Community_288
 ---
 
 # face
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:107)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:132)
 
 ```cpp
-  std::uint32_t face = 0;  // the nearest face. With kAskReference: a Why
+  float gx, gy, gz;    // the way in which the distance grows
+  std::uint32_t step;  // whose shape is nearest
+  std::uint32_t face;  // as prim/primitive.h numbers them. kPlate: see foot()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[Answer_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_301
+#graphify/code #graphify/EXTRACTED #community/Community_288

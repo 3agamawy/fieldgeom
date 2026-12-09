@@ -60,6 +60,6 @@ struct Tree {
 - [[sides()_1]] - `references` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[word_count]] - `defines` [EXTRACTED]
-- [[words_3]] - `defines` [EXTRACTED]
+- [[words_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_66

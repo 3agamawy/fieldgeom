@@ -50,7 +50,7 @@ struct P {
 - [[axial()]] - `references` [EXTRACTED]
 - [[beaten()]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
-- [[cross()]] - `references` [EXTRACTED]
+- [[cross()_1]] - `references` [EXTRACTED]
 - [[curve()]] - `references` [EXTRACTED]
 - [[dot()]] - `references` [EXTRACTED]
 - [[feet_of()]] - `references` [EXTRACTED]
@@ -63,8 +63,8 @@ struct P {
 - [[span()]] - `references` [EXTRACTED]
 - [[spread()]] - `references` [EXTRACTED]
 - [[times()]] - `references` [EXTRACTED]
-- [[x]] - `defines` [EXTRACTED]
-- [[y]] - `defines` [EXTRACTED]
-- [[z_1]] - `defines` [EXTRACTED]
+- [[x_1]] - `defines` [EXTRACTED]
+- [[y_1]] - `defines` [EXTRACTED]
+- [[z_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

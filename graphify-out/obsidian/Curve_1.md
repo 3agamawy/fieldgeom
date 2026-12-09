@@ -34,13 +34,13 @@ struct Curve {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Model]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[array_10]] - `references` [EXTRACTED]
+- [[array_9]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[frame_4]] - `defines` [EXTRACTED]
-- [[kind_16]] - `defines` [EXTRACTED]
+- [[frame_3]] - `defines` [EXTRACTED]
+- [[kind_18]] - `defines` [EXTRACTED]
 - [[params_2]] - `defines` [EXTRACTED]
 - [[source_9]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_274

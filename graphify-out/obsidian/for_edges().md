@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_data.h"
 type: "code"
 community: "Community 12"
-location: "L119"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:119)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:124](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:124)
 
 ```cpp
 // Calls `visit` with the position in f.trim of every edge that `skip` does not rule out by its

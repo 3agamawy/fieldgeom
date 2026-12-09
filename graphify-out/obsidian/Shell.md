@@ -31,7 +31,7 @@ struct Shell {
 - [[Readermissing_face()]] - `references` [EXTRACTED]
 - [[Solid]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[TEST()_10]] - `references` [EXTRACTED]
+- [[TEST()_7]] - `references` [EXTRACTED]
 - [[any_same_way()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
@@ -40,8 +40,8 @@ struct Shell {
 - [[is_void_1]] - `defines` [EXTRACTED]
 - [[source_7]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

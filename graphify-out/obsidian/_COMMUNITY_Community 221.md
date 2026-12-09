@@ -20,15 +20,15 @@ Where its members come from:
 - [[dot-range()_4]] - code - src/api/engine.cpp
 - [[DesignEvaluator]] - code - src/api/engine.cpp
 - [[EvalJobsamples()]] - code - src/api/engine.cpp
-- [[Range_6]] - code
-- [[Sample_17]] - code
+- [[Range_5]] - code
+- [[Sample_18]] - code
 - [[boxes_]] - code - src/api/engine.cpp
 - [[design_]] - code - src/api/engine.cpp
 - [[faces__3]] - code - src/api/engine.cpp
 - [[formula__1]] - code - src/api/engine.cpp
-- [[mutex_3]] - code
-- [[mutex__4]] - code - src/api/engine.cpp
-- [[span_17]] - code
+- [[mutex_2]] - code
+- [[mutex__3]] - code - src/api/engine.cpp
+- [[span_15]] - code
 - [[threads__4]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -53,4 +53,4 @@ SORT file.name ASC
 - [[dot-eval()_6]] - degree 6, connects to 2 communities
 - [[EvalJobsamples()]] - degree 4, connects to 2 communities
 - [[dot-range()_4]] - degree 5, connects to 1 community
-- [[Sample_17]] - degree 3, connects to 1 community
+- [[Sample_18]] - degree 3, connects to 1 community

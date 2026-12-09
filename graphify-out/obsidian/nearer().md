@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 277"
+community: "Community 82"
 location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_82
 ---
 
 # nearer()
@@ -28,6 +28,6 @@ FG_HD bool nearer(const Score& a, const Score& b) {
 - [[FG_HD_1]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
-- [[merge()]] - `calls` [EXTRACTED]
+- [[merge()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_82

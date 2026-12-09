@@ -27,7 +27,7 @@ void matrix(JsonWriter& j, const Transform& t) {
 
 ## Connections
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Transform_5]] - `references` [EXTRACTED]
+- [[Transform_6]] - `references` [EXTRACTED]
 - [[view.cpp]] - `contains` [EXTRACTED]
 - [[view_model_json()]] - `calls` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L561"
+location: "L728"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:561](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:561)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:728](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:728)
 
 ```cpp
   // By d.edges index: why the edge cannot be evaluated, as words that finish the sentence "an

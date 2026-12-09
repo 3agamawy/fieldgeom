@@ -1,11 +1,11 @@
 ---
 type: community
-members: 39
+members: 27
 ---
 
 # Community 72
 
-**Members:** 39 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,43 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Chosen()]] - code - src/api/engine.cpp
-- [[dot-cancelled()_4]] - code - src/api/engine.cpp
-- [[dot-draw()]] - code - src/api/engine.cpp
-- [[dot-end()]] - code - src/api/engine.cpp
-- [[dot-gpu()_1]] - code - include/fieldgeom/api/engine.h
-- [[dot-report()_1]] - code - src/api/engine.cpp
-- [[dot-run()_11]] - code - src/api/engine.cpp
-- [[dot-simple()]] - code - src/api/engine.cpp
-- [[dot-surface()_1]] - code - include/fieldgeom/api/engine.h
-- [[Chosen]] - code - src/api/engine.cpp
-- [[Exact_7]] - code - src/api/gpu_evaluator.h
-- [[Faces_15]] - code - src/api/gpu_evaluator.h
-- [[Formula_15]] - code - src/api/gpu_evaluator.h
+- [[1. A box far too large around a part with slightly sloped walls]] - document - docs/plans/VIEWER_FIXES.md
+- [[10 (F). The numbers of a picked face]] - document - docs/plans/VIEWER_FIXES.md
+- [[11. Sharing on the local network, done properly]] - document - docs/plans/VIEWER_FIXES.md
+- [[2. Outline after shows the time since the page opened]] - document - docs/plans/VIEWER_FIXES.md
+- [[3 (A). The page says what the GPU did]] - document - docs/plans/VIEWER_FIXES.md
+- [[4 (B). A part never loses the whole GPU for lack of memory]] - document - docs/plans/VIEWER_FIXES.md
+- [[5 (E). An error bound for each place, not one for the whole part]] - document - docs/plans/VIEWER_FIXES.md
+- [[6. The fingerprint covers freeform faces]] - document - docs/plans/VIEWER_FIXES.md
+- [[8 (C). Drawing measure it, a picture early, more cores, an honest bar]] - document - docs/plans/VIEWER_FIXES.md
+- [[9 (D). The points the GPU leaves to the processor]] - document - docs/plans/VIEWER_FIXES.md
+- [[Commands]] - document - docs/plans/VIEWER_FIXES.md
 - [[FormulaEvaluatoruse()]] - code - src/api/formula_evaluator.cpp
-- [[GpuKeeper_2]] - code
 - [[GpuUse]] - code - include/fieldgeom/api/engine.h
-- [[Surface_21]] - code
-- [[SurfaceJob]] - code - include/fieldgeom/api/engine.h
-- [[SurfaceJobImpl]] - code - src/api/engine.cpp
-- [[SurfaceJobgpu()]] - code - src/api/engine.cpp
-- [[SurfaceJobsurface()]] - code - src/api/engine.cpp
-- [[Way]] - code - src/api/gpu_evaluator.h
+- [[Plan the eleven fixes from the test of the web viewer]] - document - docs/plans/VIEWER_FIXES.md
+- [[Rules for the run]] - document - docs/plans/VIEWER_FIXES.md
+- [[The items]] - document - docs/plans/VIEWER_FIXES.md
+- [[The table after each item_1]] - document - docs/plans/VIEWER_FIXES.md
+- [[What to leave for the owner in the morning]] - document - docs/plans/VIEWER_FIXES.md
 - [[asking]] - code - include/fieldgeom/api/engine.h
-- [[before_4]] - code - src/api/engine.cpp
-- [[card_1]] - code - src/api/engine.cpp
 - [[device_1]] - code - include/fieldgeom/api/engine.h
-- [[evaluator_2]] - code - src/api/engine.cpp
-- [[keeper_1]] - code - src/api/engine.cpp
 - [[left_3]] - code - include/fieldgeom/api/engine.h
-- [[options_3]] - code - src/api/engine.cpp
+- [[plansVIEWER_FIXES]] - document - docs/plans/VIEWER_FIXES.md
 - [[points_20]] - code - include/fieldgeom/api/engine.h
 - [[preparing_1]] - code - include/fieldgeom/api/engine.h
-- [[scene_25]] - code - src/api/engine.cpp
-- [[surface_22]] - code - src/api/engine.cpp
-- [[threads_6]] - code - src/api/engine.cpp
-- [[uint64_t_35]] - code
-- [[use_6]] - code - src/api/engine.cpp
+- [[uint64_t_36]] - code
 - [[used_5]] - code - include/fieldgeom/api/engine.h
 - [[why_6]] - code - include/fieldgeom/api/engine.h
 
@@ -62,26 +50,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 109]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 171]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 337]]
+- 5 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 171]]
+- 2 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 259]]
 
 ## Top bridge nodes
-- [[GpuUse]] - degree 24, connects to 8 communities
-- [[SurfaceJob]] - degree 9, connects to 5 communities
-- [[Chosen]] - degree 10, connects to 3 communities
-- [[SurfaceJobImpl]] - degree 18, connects to 2 communities
-- [[dot-Chosen()]] - degree 8, connects to 2 communities
+- [[GpuUse]] - degree 26, connects to 8 communities
+- [[FormulaEvaluatoruse()]] - degree 3, connects to 2 communities
+- [[The items]] - degree 12, connects to 1 community
+- [[3 (A). The page says what the GPU did]] - degree 3, connects to 1 community
+- [[1. A box far too large around a part with slightly sloped walls]] - degree 2, connects to 1 community

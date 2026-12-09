@@ -17,8 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_3]] - `references` [EXTRACTED]
-- [[dot-size()_4]] - `references` [EXTRACTED]
-- [[FileSource]] - `references` [EXTRACTED]
+- [[FileSourceread_at()]] - `references` [EXTRACTED]
+- [[MemorySourceread_at()]] - `references` [EXTRACTED]
+- [[read_all()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_215

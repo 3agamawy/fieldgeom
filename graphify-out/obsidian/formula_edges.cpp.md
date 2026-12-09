@@ -763,7 +763,7 @@ Opening comment:
 
 ## Connections
 - [[Finder]] - `contains` [EXTRACTED]
-- [[Numbers_3]] - `imports` [EXTRACTED]
+- [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Surface_2]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]

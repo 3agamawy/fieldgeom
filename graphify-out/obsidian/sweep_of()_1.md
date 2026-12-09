@@ -1,12 +1,12 @@
 ---
 source_file: "tests/kernel_test.cpp"
 type: "code"
-community: "Community 30"
+community: "Community 94"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_94
 ---
 
 # sweep_of()
@@ -27,8 +27,8 @@ Sweep sweep_of(double span) {
 <!-- context:end -->
 
 ## Connections
-- [[Sweep_3]] - `references` [EXTRACTED]
+- [[Sweep_4]] - `references` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
 - [[make_stretch()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_94

@@ -47,6 +47,6 @@ bool FormulaEvaluator::load(std::string& why) const {
 - [[dot-view()_1]] - `calls` [INFERRED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[string_80]] - `references` [EXTRACTED]
+- [[string_77]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

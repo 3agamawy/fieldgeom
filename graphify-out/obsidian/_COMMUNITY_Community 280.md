@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 280
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,15 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Result_3]] - code
-- [[append_key()]] - code - bench/harness.cpp
-- [[append_number()]] - code - bench/harness.cpp
-- [[append_string()_1]] - code - bench/harness.cpp
-- [[int64_t_6]] - code
-- [[peak_memory_bytes()]] - code - bench/harness.cpp
-- [[string_58]] - code
-- [[to_json()_1]] - code - bench/harness.cpp
-- [[uint64_t_23]] - code
-- [[vector_72]] - code
+- [[dot-data()_1]] - code - include/fieldgeom/brep/face_set.h
+- [[Settings_1]] - code - bench/freeform_trial.cpp
+- [[check_1]] - code - bench/freeform_trial.cpp
+- [[main()_5]] - code - bench/freeform_trial.cpp
+- [[points_11]] - code - bench/freeform_trial.cpp
+- [[run()_6]] - code - bench/freeform_trial.cpp
+- [[size_t_33]] - code
+- [[string_62]] - code
+- [[timed()_1]] - code - bench/freeform_trial.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 327]]
-- 4 edges to [[_COMMUNITY_Community 262]]
-- 3 edges to [[_COMMUNITY_Community 291]]
-- 2 edges to [[_COMMUNITY_Community 268]]
-- 1 edge to [[_COMMUNITY_Community 310]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 222]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 234]]
 
 ## Top bridge nodes
-- [[to_json()_1]] - degree 12, connects to 4 communities
-- [[string_58]] - degree 6, connects to 2 communities
-- [[append_key()]] - degree 5, connects to 2 communities
-- [[append_string()_1]] - degree 5, connects to 2 communities
-- [[peak_memory_bytes()]] - degree 3, connects to 2 communities
+- [[run()_6]] - degree 9, connects to 4 communities
+- [[dot-data()_1]] - degree 4, connects to 3 communities
+- [[Settings_1]] - degree 6, connects to 2 communities
+- [[timed()_1]] - degree 4, connects to 2 communities
+- [[size_t_33]] - degree 3, connects to 1 community

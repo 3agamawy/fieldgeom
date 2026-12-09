@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 176"
-location: "L1039"
+location: "L1214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1039](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1039)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1214](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1214)
 
 ```cpp
   // The number given to an item when it was first met. True when this is that first time.
@@ -39,7 +39,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1039](vscode://file/C:
 - [[dot-u32()]] - `calls` [EXTRACTED]
 - [[dot-vertex()_1]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_176

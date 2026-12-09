@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_page.html"
 type: "concept"
-community: "Community 289"
+community: "Community 76"
 location: "L437"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_289
+  - community/Community_76
 ---
 
 # A distance is drawn only between four certified samples; a value that is not certified is the engine's guess and is drawn chequered
@@ -49,4 +49,4 @@ layout(location=2) in vec4 colour_in;
 - [[A slice has four layers distance with contour lines, nearest surface, error bound, and status (certified, bound-only, unknown)]] - `references` [EXTRACTED]
 - [[F18 the view page draws a distance only between four certified samples; elsewhere the slice is chequered, the legend counts those samples and the read-out calls the number a guess]] - `rationale_for` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_289
+#graphify/concept #graphify/EXTRACTED #community/Community_76

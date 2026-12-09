@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 153"
-location: "L1162"
+location: "L1337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1162](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1162)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1337](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1337)
 
 ```cpp
   bool found(Vec3& where) {

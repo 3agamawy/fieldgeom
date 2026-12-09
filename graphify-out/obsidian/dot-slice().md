@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 32"
+community: "Community 122"
 location: "L551"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_122
 ---
 
 # .slice()
@@ -49,12 +49,12 @@ tags:
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
-- [[Request_1]] - `references` [EXTRACTED]
+- [[Request]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[number()_6]] - `calls` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_122

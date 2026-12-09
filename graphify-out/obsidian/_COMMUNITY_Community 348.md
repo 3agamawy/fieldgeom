@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 348
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-report()_4]] - code - src/core/job.cpp
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[string_view_25]] - code
+- [[The eleven fixes from the test of the web viewer]] - document - docs/reports/VIEWER_FIXES.md
+- [[The table after each item]] - document - docs/reports/VIEWER_FIXES.md
+- [[reportsVIEWER_FIXES]] - document - docs/reports/VIEWER_FIXES.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +24,3 @@ Where its members come from:
 TABLE source_file, type FROM #community/Community_348
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 197]]
-
-## Top bridge nodes
-- [[job.cpp]] - degree 4, connects to 2 communities
-- [[NullJobContext]] - degree 4, connects to 1 community
-- [[null_job_context()]] - degree 2, connects to 1 community

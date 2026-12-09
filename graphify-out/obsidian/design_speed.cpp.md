@@ -648,7 +648,7 @@ Opening comment:
 
 ## Connections
 - [[Case_2]] - `contains` [EXTRACTED]
-- [[Clock_4]] - `contains` [EXTRACTED]
+- [[Clock_3]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]

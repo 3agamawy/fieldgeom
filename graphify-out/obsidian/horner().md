@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 108"
+community: "Community 322"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_322
 ---
 
 # horner()
@@ -32,6 +32,6 @@ Interval horner(std::span<const Interval> c, const Interval& x) {
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
 - [[roots()]] - `calls` [EXTRACTED]
-- [[span_1]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_322

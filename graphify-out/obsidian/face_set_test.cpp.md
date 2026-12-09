@@ -1,12 +1,12 @@
 ---
 source_file: "tests/face_set_test.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_91
 ---
 
 # face_set_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 1,212 lines
+File [tests/face_set_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp) · 1,458 lines
 
 Recent commits:
 
+- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
@@ -36,7 +37,7 @@ Opening comment:
 // sampled faces, a slow in-trim test by winding numbers, and counting crossings along rays.
 ```
 
-> [!abstract]- Full source (1,212 lines)
+> [!abstract]- Full source (1,458 lines)
 > ```cpp
 > // Tests for imported solids (P2 criteria 7 to 17, docs/specs/P2.md). A test never compares the
 > // code with itself: the references are the Boolean twin of each model, a brute-force search over
@@ -1249,18 +1250,265 @@ Opening comment:
 >   }
 > }
 >
+> // ------------------------------------------------------------- a box no larger than the solid
+> // A frustum of a cone whose apex lies far away, as the drafted wall of a moulded part. It is
+> // written whole (two round loops) or in two halves, each bounded by two arcs and two straight
+> // lines, as many CAD systems write it. `apex` 0: the cone runs up to its apex, with no edge there.
+> struct Frustum {
+>   Vec3 base;      // the centre of the base
+>   Vec3 axis;      // unit, from the base to the top
+>   double angle;   // half angle, radians
+>   double apex;    // from the apex to the base, mm
+>   double height;  // from the base to the top, mm. Negative: the cone ends at its apex
+>   bool halves;
+>   const char* name;
+>
+>   double r0() const { return apex * std::tan(angle); }
+>   double r1() const { return (apex + height) * std::tan(angle); }
+>   bool pointed() const { return height < 0.0; }
+>   fg::Frame3 frame(Vec3 o) const {
+>     fg::Frame3 f;
+>     f.origin = o;
+>     f.z = axis;
+>     f.x = fg::any_perpendicular(axis);
+>     f.x = f.x / fg::norm(f.x);
+>     f.y = fg::cross(f.z, f.x);
+>     return f;
+>   }
+>
+>   fg::brep::Model model() const {
+>     using namespace fg::brep;
+>     Model m;
+>     const auto index = [](const auto& v) { return static_cast<std::uint32_t>(v.size() - 1); };
+>     const auto vertex = [&](Vec3 p) {
+>       m.vertices.push_back({p, {}});
+>       return index(m.vertices);
+>     };
+>     const auto circle = [&](const fg::Frame3& f, double r) {
+>       Curve c;
+>       c.kind = CurveKind::Circle;
+>       c.frame = f;
+>       c.params[0] = r;
+>       m.curves.push_back(c);
+>       return index(m.curves);
+>     };
+>     const auto edge = [&](std::uint32_t curve, std::uint32_t a, std::uint32_t b, double t1) {
+>       Edge e;
+>       e.curve = curve;
+>       e.v0 = a;
+>       e.v1 = b;
+>       e.t1 = t1;
+>       m.edges.push_back(e);
+>       return index(m.edges);
+>     };
+>     const auto line = [&](std::uint32_t a, std::uint32_t b) {
+>       const Vec3 from = m.vertices[a].point;
+>       const Vec3 way = m.vertices[b].point - from;
+>       const double len = fg::norm(way);
+>       Curve c;
+>       c.kind = CurveKind::Line;
+>       c.frame.origin = from;
+>       c.frame.x = way / len;
+>       c.frame.y = fg::any_perpendicular(c.frame.x);
+>       c.frame.y = c.frame.y / fg::norm(c.frame.y);
+>       c.frame.z = fg::cross(c.frame.x, c.frame.y);
+>       m.curves.push_back(c);
+>       return edge(index(m.curves), a, b, len);
+>     };
+>     const auto face = [&](SurfaceKind kind, const fg::Frame3& f, std::vector<Loop> loops) {
+>       Surface s;
+>       s.kind = kind;
+>       s.frame = f;
+>       if (kind == SurfaceKind::Cone) {
+>         s.params = {pointed() ? -height * std::tan(angle) : r0(), angle, 0.0, 0.0};
+>       }
+>       m.surfaces.push_back(s);
+>       Face out;
+>       out.surface = index(m.surfaces);
+>       out.same_sense = true;
+>       out.loops = std::move(loops);
+>       m.faces.push_back(out);
+>     };
+>     constexpr double kTurn = 2.0 * 3.141592653589793;
+>     const fg::Frame3 f0 = frame(base);
+>     fg::Frame3 down = f0;  // the base faces away from the top
+>     down.z = -1.0 * axis;
+>     down.y = fg::cross(down.z, down.x);
+>     if (pointed()) {
+>       // The apex is at `base`, the round base `-height` above it, and nothing marks the apex.
+>       const fg::Frame3 f1 = frame(base - height * axis);
+>       const double r = -height * std::tan(angle);
+>       const std::uint32_t c = circle(f1, r);
+>       const std::uint32_t v = vertex(fg::to_world(f1, {r, 0.0, 0.0}));
+>       const std::uint32_t e = edge(c, v, v, kTurn);
+>       face(SurfaceKind::Cone, f1, {Loop{{{e, true}}, kNoIndex}});
+>       face(SurfaceKind::Plane, f1, {Loop{{{e, false}}, kNoIndex}});
+>     } else {
+>       const fg::Frame3 f1 = frame(base + height * axis);
+>       const std::uint32_t cb = circle(f0, r0());
+>       const std::uint32_t ct = circle(f1, r1());
+>       if (!halves) {
+>         const std::uint32_t b = vertex(fg::to_world(f0, {r0(), 0.0, 0.0}));
+>         const std::uint32_t t = vertex(fg::to_world(f1, {r1(), 0.0, 0.0}));
+>         const std::uint32_t eb = edge(cb, b, b, kTurn);
+>         const std::uint32_t et = edge(ct, t, t, kTurn);
+>         face(SurfaceKind::Cone, f0, {Loop{{{eb, false}}, kNoIndex}, Loop{{{et, true}}, kNoIndex}});
+>         face(SurfaceKind::Plane, down, {Loop{{{eb, true}}, kNoIndex}});
+>         face(SurfaceKind::Plane, f1, {Loop{{{et, false}}, kNoIndex}});
+>       } else {
+>         const std::uint32_t b0 = vertex(fg::to_world(f0, {r0(), 0.0, 0.0}));
+>         const std::uint32_t b1 = vertex(fg::to_world(f0, {-r0(), 0.0, 0.0}));
+>         const std::uint32_t t0 = vertex(fg::to_world(f1, {r1(), 0.0, 0.0}));
+>         const std::uint32_t t1 = vertex(fg::to_world(f1, {-r1(), 0.0, 0.0}));
+>         const std::uint32_t eb0 = edge(cb, b0, b1, 0.0);
+>         const std::uint32_t eb1 = edge(cb, b1, b0, 0.0);
+>         const std::uint32_t et0 = edge(ct, t0, t1, 0.0);
+>         const std::uint32_t et1 = edge(ct, t1, t0, 0.0);
+>         const std::uint32_t el0 = line(b0, t0);
+>         const std::uint32_t el1 = line(b1, t1);
+>         face(SurfaceKind::Cone, f0,
+>              {Loop{{{eb0, false}, {el1, false}, {et0, true}, {el0, true}}, kNoIndex}});
+>         face(SurfaceKind::Cone, f0,
+>              {Loop{{{eb1, false}, {el0, false}, {et1, true}, {el1, true}}, kNoIndex}});
+>         face(SurfaceKind::Plane, down, {Loop{{{eb1, true}, {eb0, true}}, kNoIndex}});
+>         face(SurfaceKind::Plane, f1, {Loop{{{et0, false}, {et1, false}}, kNoIndex}});
+>       }
+>     }
+>     Shell shell;
+>     for (std::uint32_t i = 0; i < m.faces.size(); ++i) {
+>       shell.faces.push_back(i);
+>     }
+>     shell.closed = true;
+>     Solid solid;
+>     solid.shells.push_back(shell);
+>     m.solids.push_back(solid);
+>     return m;
+>   }
+>
+>   // The box of the solid: that of its round ends, and of its apex when it has one.
+>   Box3 box() const {
+>     const auto round = [&](Vec3 c, double r) {
+>       const Vec3 half{r * std::sqrt(std::max(0.0, 1.0 - axis.x * axis.x)),
+>                       r * std::sqrt(std::max(0.0, 1.0 - axis.y * axis.y)),
+>                       r * std::sqrt(std::max(0.0, 1.0 - axis.z * axis.z))};
+>       return Box3{c - half, c + half};
+>     };
+>     if (pointed()) {
+>       return fg::hull(Box3{base, base}, round(base - height * axis, -height * std::tan(angle)));
+>     }
+>     return fg::hull(round(base, r0()), round(base + height * axis, r1()));
+>   }
+>
+>   // The signed distance, from the trapezoid that the solid turns about its axis.
+>   double distance(Vec3 p) const {
+>     const Vec3 d = p - base;
+>     double h = fg::dot(d, axis);
+>     const double rho = fg::norm(d - h * axis);
+>     double a0 = r0();
+>     double a1 = r1();
+>     double top = height;
+>     if (pointed()) {
+>       a0 = 0.0;
+>       a1 = -height * std::tan(angle);
+>       top = -height;
+>     }
+>     const auto segment = [&](double x0, double y0, double x1, double y1) {
+>       const double ex = x1 - x0;
+>       const double ey = y1 - y0;
+>       const double t =
+>           std::clamp(((rho - x0) * ex + (h - y0) * ey) / (ex * ex + ey * ey), 0.0, 1.0);
+>       return std::hypot(rho - x0 - t * ex, h - y0 - t * ey);
+>     };
+>     double off = std::min({segment(a0, 0.0, a1, top), segment(a1, top, 0.0, top)});
+>     if (a0 > 0.0) {
+>       off = std::min(off, segment(0.0, 0.0, a0, 0.0));
+>     }
+>     const bool inside = h >= 0.0 && h <= top && rho <= a0 + (a1 - a0) * h / top;
+>     return inside ? -off : off;
+>   }
+> };
+>
+> TEST(FaceSet, TheBoxOfASolidReachesNoFartherThanTheSolid) {
+>   const double degree = 3.141592653589793 / 180.0;
+>   const Vec3 tilted = Vec3{1.0, -2.0, 2.0} / 3.0;
+>   const Frustum cases[] = {
+>       {{0.0, 0.0, 0.0}, {0.0, 0.0, 1.0}, degree, 2000.0, 30.0, false, "whole, 1 degree"},
+>       {{0.0, 0.0, 0.0}, {0.0, 0.0, 1.0}, degree, 2000.0, 30.0, true, "in halves, 1 degree"},
+>       {{5.0, 3.0, -4.0}, tilted, degree, 2000.0, 30.0, false, "whole, tilted"},
+>       {{5.0, 3.0, -4.0}, tilted, degree, 2000.0, 30.0, true, "in halves, tilted"},
+>       {{-7.0, 2.0, 1.0},
+>        {0.0, -1.0, 0.0},
+>        0.5 * degree,
+>        3000.0,
+>        12.0,
+>        true,
+>        "in halves, 0.5 degree"},
+>       {{2.0, 3.0, 7.0}, tilted, 30.0 * degree, 0.0, -20.0, false, "up to its apex"}};
+>   for (const Frustum& f : cases) {
+>     const fg::brep::Model model = f.model();
+>     fg::Diagnostics diagnostics;
+>     const std::shared_ptr<const FaceSet> set = FaceSet::build(model, 0, 0.0, diagnostics);
+>     ASSERT_EQ(set->info().exact, set->info().faces) << f.name;
+>     ASSERT_TRUE(set->info().closed) << f.name;
+>     ASSERT_FALSE(set->info().inside_out) << f.name;
+>     for (const fg::Diagnostic& d : diagnostics.items()) {
+>       ADD_FAILURE() << f.name << ": " << d.code << ": " << d.message;
+>     }
+>     // What every answer on this solid states besides its own rounding.
+>     const Vec3 middle =
+>         f.pointed() ? f.base - 0.75 * f.height * f.axis : f.base + 0.5 * f.height * f.axis;
+>     const double slack = half_width(set->eval(middle).value);
+>     const Box3 want = f.box();
+>     const Box3 got = set->info().bounds;
+>     const double allowed = 1e-9 + slack;
+>     const auto along = [](Vec3 v, int k) { return k == 0 ? v.x : (k == 1 ? v.y : v.z); };
+>     double off = 0.0;
+>     for (int k = 0; k < 3; ++k) {
+>       const double lo[2] = {along(want.lo, k), along(got.lo, k)};
+>       const double hi[2] = {along(want.hi, k), along(got.hi, k)};
+>       EXPECT_LE(lo[1], lo[0]) << f.name << ": the box must hold the solid, axis " << k;
+>       EXPECT_GE(hi[1], hi[0]) << f.name << ": the box must hold the solid, axis " << k;
+>       off = std::max({off, std::fabs(lo[1] - lo[0]), std::fabs(hi[1] - hi[0])});
+>     }
+>     std::cout << "[ measured ] " << f.name << ": the box reaches " << off
+>               << " mm beyond the solid, allowed " << allowed << '\n';
+>     EXPECT_LE(off, allowed) << f.name;
+>     // The answers hold against the closed form, everywhere around the solid and near its surface.
+>     std::mt19937_64 rng(kSeed + 41);
+>     const Vec3 centre = 0.5 * (want.lo + want.hi);
+>     const double size = fg::norm(want.hi - want.lo);
+>     const int count = full_tier() ? 20000 : 2000;
+>     int failures = 0;
+>     for (int i = 0; i < count; ++i) {
+>       Vec3 p = centre + random_point(rng, 0.7 * size);
+>       if (i % 2 == 1) {
+>         p = centre + 0.5 * (p - centre);
+>       }
+>       const FaceSetSample s = set->eval(p);
+>       const double d = f.distance(p);
+>       if ((!s.lower_ok || !s.upper_ok || d < s.value.lo() - 1e-9 || d > s.value.hi() + 1e-9) &&
+>           ++failures <= 5) {
+>         ADD_FAILURE() << f.name << " at (" << p.x << ", " << p.y << ", " << p.z << "): ["
+>                       << s.value.lo() << ", " << s.value.hi() << "], the closed form says " << d;
+>       }
+>     }
+>     EXPECT_EQ(failures, 0) << f.name;
+>   }
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
 
 ## Connections
+- [[Frustum]] - `contains` [EXTRACTED]
 - [[Loaded]] - `contains` [EXTRACTED]
 - [[Star]] - `contains` [EXTRACTED]
-- [[TEST()_32]] - `contains` [EXTRACTED]
+- [[TEST()_30]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[at()_4]] - `contains` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
 - [[brep_support.h]] - `imports` [EXTRACTED]
+- [[check_3]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -1281,4 +1529,4 @@ Opening comment:
 - [[string_114]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_91

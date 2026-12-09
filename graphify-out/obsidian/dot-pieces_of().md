@@ -28,7 +28,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-edge()_4]] - `calls` [INFERRED]
 - [[dot-on_patch()]] - `calls` [EXTRACTED]
 - [[dot-patch_near()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]

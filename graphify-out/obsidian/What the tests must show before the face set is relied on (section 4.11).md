@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.8 What a result from a face set promises
-> - The gradient is the unit vector from the closest point to `p`, with the sign applied. On the
->   surface itself it is the normal used in section 4.4.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
+> **On the GPU** a freeform face is a set of boxes that says "ask the processor here". The answers are
+> the same, and they come at the processor's speed. The search itself does not run on the GPU yet.
+>
 
-Open in VS Code: [docs/ARCHITECTURE.md:553](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:553)
+Open in VS Code: [docs/ARCHITECTURE.md:657](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:657)
 <!-- context:end -->
 
 ## Connections

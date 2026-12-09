@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Diagnostics Test Helpers"
+community: "Community 37"
 location: "L775"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_37
 ---
 
 # A closed cubic B-spline curve through n points of a closed curve, with the…
@@ -34,4 +34,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[fitted_closed_spline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_37

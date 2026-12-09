@@ -47,7 +47,7 @@ struct Piece {
 - [[root_9]] - `defines` [EXTRACTED]
 - [[sense_3]] - `defines` [EXTRACTED]
 - [[spot_at()]] - `references` [EXTRACTED]
-- [[stretch_5]] - `defines` [EXTRACTED]
+- [[stretch_4]] - `defines` [EXTRACTED]
 - [[uint32_t_73]] - `references` [EXTRACTED]
 - [[uv_5]] - `defines` [EXTRACTED]
 - [[vary_1]] - `defines` [EXTRACTED]

@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L1277"
+location: "L1452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::build` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1277](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1277)
+`fg::brep::FaceSet::build` · in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1452](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1452)
 
 ```cpp
 std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t solid,
@@ -81,12 +81,12 @@ std::shared_ptr<const FaceSet> FaceSet::build(const Model& model, std::uint32_t 
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-solid()_1]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
+- [[FaceSet_4]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Model_5]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_8]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[shared_ptr_9]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

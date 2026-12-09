@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[card]] - code - src/api/gpu_evaluator.cpp
+- [[card_1]] - code - src/api/gpu_evaluator.cpp
 - [[impl__1]] - code - src/api/gpu_evaluator.h
-- [[leaf_14]] - code - src/api/gpu_evaluator.cpp
+- [[leaf_16]] - code - src/api/gpu_evaluator.cpp
 - [[mutex_7]] - code
 - [[mutex_14]] - code - src/api/gpu_evaluator.cpp
-- [[program_5]] - code - src/api/gpu_evaluator.cpp
+- [[program_6]] - code - src/api/gpu_evaluator.cpp
 - [[reference_2]] - code - src/api/gpu_evaluator.cpp
 - [[slack_5]] - code - src/api/gpu_evaluator.cpp
-- [[uint32_t_65]] - code
+- [[uint32_t_64]] - code
 - [[unique_ptr_13]] - code
-- [[use_4]] - code - src/api/gpu_evaluator.cpp
-- [[vector_82]] - code
+- [[use_5]] - code - src/api/gpu_evaluator.cpp
+- [[vector_86]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 124]]
 - 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 337]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 151"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_151
 ---
 
 # face_set_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,332 lines
+File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp) · 1,507 lines
 
 Recent commits:
 
+- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `4b9f58050` · brep: a cone face that holds its apex with nothing there reaches the apex
 - 2026-12-05 · `dd8be2a65` · brep: a face set carries the content id of its solid
-- 2026-12-05 · `e9e2cf010` · brep: a face on a B-spline surface is bounded by the surface's box
-- and 1 earlier
+- and 2 earlier
 
 Opening comment:
 
@@ -38,7 +38,7 @@ Opening comment:
 // Preparing a solid: everything a query needs that does not depend on the query point.
 ```
 
-> [!abstract]- Full source (1,332 lines)
+> [!abstract]- Full source (1,507 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -48,6 +48,7 @@ Opening comment:
 > #include <bit>
 > #include <cmath>
 > #include <cstdio>
+> #include <functional>
 > #include <map>
 > #include <string>
 > #include <string_view>
@@ -226,9 +227,15 @@ Opening comment:
 > }
 >
 > // A box that certainly contains the face. `geom`: the surface is one of the five kinds.
-> // `edge_of`: the prepared edge of every model edge that a face of the solid uses.
+> // `edge_of`: the prepared edge of every model edge that a face of the solid uses, and `edge_why`
+> // whether it could be prepared. A plane, a cylinder or a cone gets the box of its edges, as the
+> // edges run between their ends and not all along their curves: on these surfaces the normal stays
+> // the same along each straight line, so a face reaches no farther than its boundary does, except
+> // to the apex of a cone, which the caller adds. A sphere and a torus get the box of the whole
+> // surface.
 > bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uint32_t>& edge_of,
->               const Face& face, bool geom, const SurfaceGeom& g, Box3& out) {
+>               const std::vector<const char*>& edge_why, const Face& face, bool geom,
+>               const SurfaceGeom& g, Box3& out) {
 >   if (geom && (g.kind == SurfaceKind::Sphere || g.kind == SurfaceKind::Torus)) {
 >     out = box_of(g, 0.0, 0.0);
 >     return out.is_finite();
@@ -255,10 +262,17 @@ Opening comment:
 >         return false;
 >       }
 >       const std::uint32_t prepared = edge_of[ce.edge];
->       const PieceCurve* pieces = prepared != kNoIndex && d.edges[prepared].pieces != kNoIndex
->                                      ? &d.curves[d.edges[prepared].pieces]
->                                      : nullptr;
->       if (!edge_box(m, m.edges[ce.edge], pieces, b)) {
+>       if (prepared != kNoIndex && edge_why[prepared] == nullptr) {
+>         // The stretch the edge covers, not its whole curve: an edge on a long ellipse is short.
+>         const PEdge& pe = d.edges[prepared];
+>         b = pe.pieces != kNoIndex ? d.curves[pe.pieces].box : stretch_box(pe.st);
+>         const Vec3 v0 = d.vertices[pe.v0].point;
+>         const Vec3 v1 = d.vertices[pe.v1].point;
+>         b = hull(b, hull(Box3{v0, v0}, Box3{v1, v1}));
+>         if (!b.is_finite()) {
+>           return false;
+>         }
+>       } else if (!edge_box(m, m.edges[ce.edge], nullptr, b)) {
 >         return false;
 >       }
 >       add(b);
@@ -271,12 +285,14 @@ Opening comment:
 >   if (!any || !edges.is_finite()) {
 >     return false;
 >   }
+>   out = edges;
 >   if (g.kind == SurfaceKind::Plane) {
->     out = edges;  // a bounded piece of a plane lies inside the hull of its boundary
 >     return true;
 >   }
->   // Cylinder, cone: the band of the surface between the lowest and the highest boundary point.
->   // A cone face that reaches its apex with no boundary there is completed by the caller.
+>   // A cylinder or a cone also lies inside the band of its surface between the lowest and the
+>   // highest boundary point, which is the smaller box where an edge is known only by the box of its
+>   // control points. A cone face that reaches its apex with no boundary there is completed by the
+>   // caller.
 >   double z0 = kInf;
 >   double z1 = -kInf;
 >   for (int corner = 0; corner < 8; ++corner) {
@@ -287,8 +303,159 @@ Opening comment:
 >     z0 = std::min(z0, h.lo());
 >     z1 = std::max(z1, h.hi());
 >   }
->   out = box_of(g, z0, z1);
->   return out.is_finite();
+>   const Box3 band = box_of(g, z0, z1);
+>   if (band.is_finite()) {
+>     out = {{std::max(out.lo.x, band.lo.x), std::max(out.lo.y, band.lo.y),
+>             std::max(out.lo.z, band.lo.z)},
+>            {std::min(out.hi.x, band.hi.x), std::min(out.hi.y, band.hi.y),
+>             std::min(out.hi.z, band.hi.z)}};
+>   }
+>   return true;
+> }
+>
+> // Whether the apex of a cone belongs to the face, and how near the boundary comes to it.
+> //
+> // When the whole boundary lies on one side of the apex, the face lies on that half of the cone,
+> // which unrolls onto a plane with the apex at its centre. The apex then belongs to the face when
+> // the boundary goes around the axis an odd number of times, as a ruling from the apex then crosses
+> // the boundary an odd number of times. Each edge is taken as pieces whose control points lie
+> // within less than half a turn about the axis, seen from the axis: the piece then turns from its
+> // first control point to its last without passing the far side. A loop that keeps clear of the
+> // apex by much more than the gaps of the solid stays on one half of the cone, so one vertex of
+> // each loop says which half. Maybe when a piece is not so, or when the boundary comes near the
+> // apex or reaches both halves of the cone.
+> struct ApexSide {
+>   Tri in = Tri::Maybe;
+>   double clear = 0.0;  // no point of the boundary is nearer to the apex
+> };
+> ApexSide apex_side(const Model& m, const FaceSet::Data& d,
+>                    const std::vector<std::uint32_t>& edge_of,
+>                    const std::vector<const char*>& edge_why, const Face& face, const SurfaceGeom& g,
+>                    const Vec3& apex) {
+>   const Frame3& f = g.frame;
+>   double turn = 0.0;
+>   double clear = kInf;
+>   int half = 0;  // +1: every loop lies on the side of the axis's direction, -1: on the other
+>   // One piece, as its control points times their weights and the weights. A piece that turns too
+>   // far about the axis, or whose control points come near the apex, is cut in two.
+>   struct Weighted {
+>     Vec3 xyz;
+>     double w = 1.0;
+>   };
+>   const auto angle = [&](const Vec3& p) {
+>     return std::atan2(dot(p - apex, f.y), dot(p - apex, f.x));
+>   };
+>   const std::function<bool(const std::vector<Weighted>&, int)> piece =
+>       [&](const std::vector<Weighted>& control, int depth) {
+>         std::vector<Vec3> points;
+>         for (const Weighted& c : control) {
+>           points.push_back(c.xyz / c.w);
+>         }
+>         Box3 box{points[0], points[0]};
+>         double size = 0.0;
+>         for (const Vec3& p : points) {
+>           box = hull(box, Box3{p, p});
+>           size = std::max(size, norm(p));
+>         }
+>         box = grown(box, 1e-12 * (1.0 + size));  // the control points are rounded
+>         const double first = angle(points.front());
+>         double lo = 0.0;
+>         double hi = 0.0;
+>         double last = 0.0;
+>         bool fits = box_distance(box, apex) > 0.0;
+>         for (const Vec3& p : points) {
+>           const Vec3 off = p - apex;
+>           fits = fits && std::hypot(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
+>           last = std::remainder(angle(p) - first, 2.0 * kPi);
+>           lo = std::min(lo, last);
+>           hi = std::max(hi, last);
+>         }
+>         if (fits && hi - lo < kPi - 0.1) {
+>           clear = std::min(clear, box_distance(box, apex));
+>           turn += last;
+>           return true;
+>         }
+>         if (depth >= 16) {
+>           return false;
+>         }
+>         // De Casteljau at the middle, on the weighted points.
+>         std::vector<Weighted> row = control;
+>         std::vector<Weighted> left{row.front()};
+>         std::vector<Weighted> right{row.back()};
+>         for (std::size_t n = row.size(); n > 1; --n) {
+>           for (std::size_t k = 0; k + 1 < n; ++k) {
+>             row[k].xyz = 0.5 * (row[k].xyz + row[k + 1].xyz);
+>             row[k].w = 0.5 * (row[k].w + row[k + 1].w);
+>           }
+>           left.push_back(row[0]);
+>           right.push_back(row[n - 2]);
+>         }
+>         std::reverse(right.begin(), right.end());
+>         return piece(left, depth + 1) && piece(right, depth + 1);
+>       };
+>   for (const Loop& loop : face.loops) {
+>     if (loop.coedges.empty() || loop.coedges[0].edge >= m.edges.size()) {
+>       return {};  // a loop of one vertex, as at an apex
+>     }
+>     const Edge& e0 = m.edges[loop.coedges[0].edge];
+>     const std::uint32_t start = loop.coedges[0].reversed ? e0.v1 : e0.v0;
+>     if (start >= m.vertices.size()) {
+>       return {};
+>     }
+>     const double h = dot(m.vertices[start].point - apex, f.z);
+>     const int here = h > 0.0 ? 1 : (h < 0.0 ? -1 : 0);
+>     if (here == 0 || (half != 0 && here != half)) {
+>       return {};
+>     }
+>     half = here;
+>     for (const CoEdge& ce : loop.coedges) {
+>       const std::uint32_t prepared = ce.edge < m.edges.size() ? edge_of[ce.edge] : kNoIndex;
+>       if (prepared == kNoIndex || edge_why[prepared] != nullptr) {
+>         return {};
+>       }
+>       const PEdge& pe = d.edges[prepared];
+>       const bool along = m.edges[ce.edge].same_sense != ce.reversed;
+>       const double sign = along ? 1.0 : -1.0;
+>       if (pe.pieces == kNoIndex && pe.st.kind == CurveKind::Line) {
+>         const double before = turn;
+>         if (!piece({{start_of(pe.st).mid(), 1.0}, {end_of(pe.st).mid(), 1.0}}, 0)) {
+>           return {};
+>         }
+>         turn = before + sign * (turn - before);
+>         continue;
+>       }
+>       PieceCurve own;
+>       const PieceCurve* curve = &own;
+>       if (pe.pieces != kNoIndex) {
+>         curve = &d.curves[pe.pieces];
+>       } else if (add_ellipse(pe.st, own) != nullptr) {
+>         return {};
+>       }
+>       for (const Piece& p : curve->pieces) {
+>         std::vector<Weighted> control;
+>         for (std::uint32_t k = p.first; k <= p.first + p.degree; ++k) {
+>           control.push_back({curve->xyz[k].mid(), p.rational ? curve->w[k].mid() : 1.0});
+>         }
+>         const double before = turn;
+>         if (!piece(control, 0)) {
+>           return {};
+>         }
+>         turn = before + sign * (turn - before);
+>       }
+>     }
+>   }
+>   const double rounds = turn / (2.0 * kPi);
+>   const double whole = std::round(rounds);
+>   // Near the apex the two halves of the cone are this far apart for each mm from it.
+>   const double apart = std::sin(std::atan(g.k));
+>   if (!(std::fabs(rounds - whole) < 0.05) || !std::isfinite(clear) ||
+>       !(100.0 * (d.info.tolerance + 1e-9 * (1.0 + clear)) < clear * apart)) {
+>     return {};
+>   }
+>   ApexSide out;
+>   out.in = std::fmod(std::fabs(whole), 2.0) == 1.0 ? Tri::Yes : Tri::No;
+>   out.clear = 0.5 * clear;
+>   return out;
 > }
 >
 > // The way the loop travels along an edge at one of the edge's two ends, as a unit vector. The
@@ -896,7 +1063,7 @@ Opening comment:
 >         f.known.clear();
 >       }
 >       // A freeform face has its box already. One that cannot be evaluated may have a smaller one.
->       if (Box3 box; f.free == nullptr && face_box(m, d, edge_of, face, geom, f.g, box)) {
+>       if (Box3 box; f.free == nullptr && face_box(m, d, edge_of, edge_why, face, geom, f.g, box)) {
 >         f.box = box;
 >         f.boxed = true;
 >       }
@@ -906,7 +1073,9 @@ Opening comment:
 >                        std::max(std::fabs(f.box.lo.y), std::fabs(f.box.hi.y)),
 >                        std::max(std::fabs(f.box.lo.z), std::fabs(f.box.hi.z))};
 >         d.reach = std::max({d.reach, far.x, far.y, far.z});
->         f.box = grown(f.box, pad0 + 1e-9 * (1.0 + std::max({far.x, far.y, far.z})));
+>         // The gap, and the rounding of frames as in the slack below: the box is worked out on
+>         // intervals already.
+>         f.box = grown(f.box, pad0 + 64.0 * 2.3e-16 * (1.0 + std::max({far.x, far.y, far.z})));
 >         d.info.bounds = any_box ? hull(d.info.bounds, f.box) : f.box;
 >         any_box = true;
 >       }
@@ -935,9 +1104,9 @@ Opening comment:
 >     d.slack = 2.0 * d.info.tolerance + 64.0 * 2.3e-16 * (1.0 + d.reach);
 >
 >     // A cone face may run up to the apex with no boundary there: a file need not put a vertex
->     // or an edge at the apex. The band between the lowest and the highest boundary point then
->     // misses part of the face, so the box takes the apex in unless the apex is certainly
->     // outside the face. For a face that is not evaluated nothing can tell, and it is taken in.
+>     // or an edge at the apex. The box of its edges then misses part of the face, so the box
+>     // takes the apex in unless the apex is certainly outside the face. For a face that is not
+>     // evaluated nothing can tell, and it is taken in.
 >     for (std::uint32_t index = 0; index < d.faces.size(); ++index) {
 >       PFace& f = d.faces[index];
 >       if (!f.boxed || is_cone[index] == 0) {
@@ -948,11 +1117,17 @@ Opening comment:
 >         continue;
 >       }
 >       // The trim test refuses whatever lies outside the face's box, so the apex is asked about
->       // with the box that has it, and the band comes back when the answer is a certain no.
+>       // with the box that has it, and the box of the edges comes back when the answer is a
+>       // certain no.
 >       const double far = std::max({std::fabs(apex.x), std::fabs(apex.y), std::fabs(apex.z)});
+>       const ApexSide side = apex_side(m, d, edge_of, edge_why, m.faces[f.model_face], f.g, apex);
+>       if (f.exact) {
+>         f.apex = side.in;
+>         f.apex_clear = side.clear;
+>       }
 >       const Box3 band = f.box;
->       f.box = hull(f.box, grown(Box3{apex, apex}, pad0 + 1e-9 * (1.0 + far)));
->       if (f.exact && in_trim(d, f, IVec3(apex)) == Tri::No) {
+>       f.box = hull(f.box, grown(Box3{apex, apex}, pad0 + 64.0 * 2.3e-16 * (1.0 + far)));
+>       if (side.in == Tri::No || (f.exact && in_trim(d, f, IVec3(apex)) == Tri::No)) {
 >         f.box = band;
 >         continue;
 >       }
@@ -1376,6 +1551,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
+- [[ApexSide]] - `contains` [EXTRACTED]
 - [[Builder_2]] - `contains` [EXTRACTED]
 - [[CrossingSearch]] - `contains` [EXTRACTED]
 - [[Dump]] - `contains` [EXTRACTED]
@@ -1386,6 +1562,7 @@ Opening comment:
 - [[FaceSetbuild()]] - `contains` [EXTRACTED]
 - [[NearEdges]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[apex_side()]] - `contains` [EXTRACTED]
 - [[arc_between()]] - `contains` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
@@ -1394,6 +1571,7 @@ Opening comment:
 - [[edge_box()]] - `contains` [EXTRACTED]
 - [[face_box()]] - `contains` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
+- [[functional]] - `imports` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
 - [[grown()]] - `contains` [EXTRACTED]
 - [[make_stretch()]] - `contains` [EXTRACTED]
@@ -1411,4 +1589,4 @@ Opening comment:
 - [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_151

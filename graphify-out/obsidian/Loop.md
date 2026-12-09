@@ -31,8 +31,8 @@ struct Loop {
 - [[Face]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[coedges_1]] - `defines` [EXTRACTED]
-- [[uint32_t_42]] - `references` [EXTRACTED]
-- [[vector_49]] - `references` [EXTRACTED]
-- [[vertex_2]] - `defines` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_55]] - `references` [EXTRACTED]
+- [[vertex_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_21

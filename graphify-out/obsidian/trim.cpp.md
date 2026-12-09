@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp) · 555 lines
+File [src/brep/trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp) · 562 lines
 
 Recent commits:
 
+- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
 - 2026-12-06 · `1f6297236` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
@@ -39,7 +40,7 @@ Opening comment:
 // intervals, and when one cannot be decided the answer is Maybe.
 ```
 
-> [!abstract]- Full source (555 lines)
+> [!abstract]- Full source (562 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -407,6 +408,13 @@ Opening comment:
 >   path.q = q;
 >   path.o = IVec3(frame.origin);
 >   path.a = path.o;
+>   // Near the apex the side is known from when the face was prepared, if the boundary keeps clear.
+>   if (cone && f.apex != Tri::Maybe) {
+>     const Interval up = l.z + Interval(f.g.r) / Interval(f.g.k);
+>     if (sqrt(sqr(l.x) + sqr(l.y) + sqr(up)).hi() < f.apex_clear) {
+>       return f.apex;
+>     }
+>   }
 >   if (direction(l.x * IVec3(frame.x) + l.y * IVec3(frame.y), path.u)) {
 >     path.m = cross(z, path.u);
 >     for (const double way : {1.0, -1.0}) {

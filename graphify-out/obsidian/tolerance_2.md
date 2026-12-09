@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 296"
-location: "L45"
+community: "Community 264"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_264
 ---
 
 # tolerance
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:45)
+in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:35)
 
 ```cpp
-  // A clearance below -tolerance counts as cutting in.
-  float tolerance = 0.01F;
+  bool inside_out = false;  // the faces point into the material: read the other way round
+  double tolerance = 0.0;   // the largest gap measured in the solid, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Simulation]] - `defines` [EXTRACTED]
+- [[FaceSetInfo]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_264

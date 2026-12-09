@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 176"
-location: "L1143"
+location: "L1318"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1143](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1143)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1318](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1318)
 
 ```cpp
   Sha256 hash_;

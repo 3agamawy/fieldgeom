@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 16"
+community: "Community 200"
 location: "L147"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_200
 ---
 
 # P2 criterion 7: the sign equals the Boolean twin's at 100,000 points per model
@@ -41,4 +41,4 @@ Groups it belongs to:
 - [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - `references` [EXTRACTED]
 - [[P2 pass criteria (22 checks)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_200

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 329"
+community: "Community 153"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_329
+  - community/Community_153
 ---
 
 # PatchFoot
@@ -41,13 +41,13 @@ struct PatchFoot {
 - [[PatchFacenearest()]] - `references` [EXTRACTED]
 - [[PatchFacenearest_untrimmed()]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_25]] - `defines` [EXTRACTED]
-- [[hi_16]] - `defines` [EXTRACTED]
-- [[lo_17]] - `defines` [EXTRACTED]
-- [[normal_7]] - `defines` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
+- [[hi_2]] - `defines` [EXTRACTED]
+- [[lo_2]] - `defines` [EXTRACTED]
+- [[normal_1]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
-- [[side_15]] - `defines` [EXTRACTED]
-- [[u_4]] - `defines` [EXTRACTED]
-- [[v_7]] - `defines` [EXTRACTED]
+- [[side_7]] - `defines` [EXTRACTED]
+- [[u_2]] - `defines` [EXTRACTED]
+- [[v_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_329
+#graphify/code #graphify/EXTRACTED #community/Community_153

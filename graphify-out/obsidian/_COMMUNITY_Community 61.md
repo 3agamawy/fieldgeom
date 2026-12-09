@@ -23,7 +23,7 @@ Where its members come from:
 - [[edges_by_kind_1]] - code - include/fieldgeom/brep/check.h
 - [[extent_max]] - code - include/fieldgeom/brep/check.h
 - [[extent_min]] - code - include/fieldgeom/brep/check.h
-- [[faces_14]] - code - include/fieldgeom/brep/check.h
+- [[faces_15]] - code - include/fieldgeom/brep/check.h
 - [[faces_by_kind_1]] - code - include/fieldgeom/brep/check.h
 - [[genus_1]] - code - include/fieldgeom/brep/check.h
 - [[has_extent]] - code - include/fieldgeom/brep/check.h
@@ -38,11 +38,11 @@ Where its members come from:
 - [[pieces_10]] - code - include/fieldgeom/brep/check.h
 - [[shared_edges]] - code - include/fieldgeom/brep/check.h
 - [[shells_3]] - code - include/fieldgeom/brep/check.h
-- [[solids_11]] - code - include/fieldgeom/brep/check.h
+- [[solids_10]] - code - include/fieldgeom/brep/check.h
 - [[turned_loops]] - code - include/fieldgeom/brep/check.h
 - [[uint32_t_74]] - code
 - [[unmeasured_1]] - code - include/fieldgeom/brep/check.h
-- [[vector_103]] - code
+- [[vector_106]] - code
 - [[vertices_4]] - code - include/fieldgeom/brep/check.h
 
 ## Live Query (requires Dataview plugin)
@@ -53,7 +53,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 117]]
 - 1 edge to [[_COMMUNITY_Community 300]]

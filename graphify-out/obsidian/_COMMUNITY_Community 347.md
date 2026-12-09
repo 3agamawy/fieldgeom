@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 347
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Fate]] - code - include/fieldgeom/brep/brick_tree.h
-- [[count_13]] - code - include/fieldgeom/brep/brick_tree.h
-- [[error_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[side_18]] - code - include/fieldgeom/brep/brick_tree.h
-- [[split_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[words_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - rationale - docs/DECISIONS.md
+- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - rationale - docs/DECISIONS.md
+- [[Two defects found by the public files in part 2d, each fixed with a test a vertex just before a closed curve's seam read as its start, and small torus patches left unevaluated]] - concept - docs/reports/P2.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +26,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 173]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 
 ## Top bridge nodes
-- [[Fate]] - degree 8, connects to 2 communities
+- [[E13 on a torus the probes are twelve fixed places and a short step to either side of the middle of every edge; found by four public NIST files where 10 small patches stayed unevaluated]] - degree 2, connects to 1 community
+- [[E9 the parameter of a vertex on a closed B-spline curve is searched from every low point of a coarse sampling, not from the first; found by a public regression file (31 points with the wrong side)]] - degree 2, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 256
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-apply()_1]] - code - include/fieldgeom/core/ivec.h
-- [[dot-linear()]] - code - include/fieldgeom/core/ivec.h
-- [[IAffine]] - code - include/fieldgeom/core/ivec.h
-- [[Placement]] - code - include/fieldgeom/compile/program.h
-- [[back]] - code - include/fieldgeom/compile/program.h
-- [[c_3]] - code - include/fieldgeom/core/ivec.h
-- [[g_3]] - code - include/fieldgeom/compile/program.h
-- [[identity]] - code - include/fieldgeom/compile/program.h
-- [[m_2]] - code - include/fieldgeom/core/ivec.h
-- [[stretch_4]] - code - include/fieldgeom/compile/program.h
-- [[then()]] - code - include/fieldgeom/core/ivec.h
-- [[then_divide()]] - code - include/fieldgeom/core/ivec.h
-- [[to_local]] - code - include/fieldgeom/compile/program.h
-- [[world_to_frame()]] - code - include/fieldgeom/core/ivec.h
+- [[Face_21]] - code
+- [[Named]] - code - apps/fg/probe.cpp
+- [[Node_8]] - code
+- [[Part_11]] - code
+- [[face_22]] - code - apps/fg/probe.cpp
+- [[feature_1]] - code - apps/fg/probe.cpp
+- [[info_1]] - code - apps/fg/probe.cpp
+- [[node_9]] - code - apps/fg/probe.cpp
+- [[occurrence_1]] - code - apps/fg/probe.cpp
+- [[owner_2]] - code - apps/fg/probe.cpp
+- [[part_12]] - code - apps/fg/probe.cpp
+- [[surface_12]] - code - apps/fg/probe.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,18 +35,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 216]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 261]]
+- 1 edge to [[_COMMUNITY_Community 240]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[IAffine]] - degree 14, connects to 4 communities
-- [[world_to_frame()]] - degree 6, connects to 4 communities
-- [[Placement]] - degree 9, connects to 3 communities
-- [[dot-apply()_1]] - degree 5, connects to 3 communities
-- [[then()]] - degree 4, connects to 2 communities
+- [[Named]] - degree 17, connects to 5 communities

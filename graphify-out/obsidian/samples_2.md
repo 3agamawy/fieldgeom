@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "apps/fg/view.h"
 type: "code"
-community: "Community 109"
-location: "L264"
+community: "Community 199"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_199
 ---
 
 # samples
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:264)
+in [[view.h]] · [apps/fg/view.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:45)
 
 ```cpp
-  std::vector<eval::Sample> samples;
+  double at = 0.0;                    // where it cuts that axis, mm
+  query::SliceRequest request;        // the plane and its points
+  std::vector<eval::Sample> samples;  // one per point, row by row. Empty until evaluated
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Slice]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_199

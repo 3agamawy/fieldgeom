@@ -1,13 +1,6 @@
 {
   "colorGroups": [
     {
-      "query": "tag:#community/Diagnostics_Test_Helpers",
-      "color": {
-        "a": 1,
-        "rgb": 16752039
-      }
-    },
-    {
       "query": "tag:#community/Diagnostics_Counts",
       "color": {
         "a": 1,

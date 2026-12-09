@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 265"
 location: "L442"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_265
 ---
 
 # coverage()
@@ -62,10 +62,10 @@ Coverage coverage(const graph::Shape& shape, const compile::Program& program) {
 
 ## Connections
 - [[Program]] - `references` [EXTRACTED]
-- [[Shape_9]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
+- [[face_count()_1]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[nodes_under()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_265

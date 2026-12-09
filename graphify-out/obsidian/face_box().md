@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L188"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:188](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:188)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:194](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:194)
 
 ```cpp
 // A box that certainly contains the face. `geom`: the surface is one of the five kinds.
-// `edge_of`: the prepared edge of every model edge that a face of the solid uses.
+// `edge_of`: the prepared edge of every model edge that a face of the solid uses, and `edge_why`
+// whether it could be prepared. A plane, a cylinder or a cone gets the box of its edges, as the
+// edges run between their ends and not all along their curves: on these surfaces the normal stays
+// the same along each straight line, so a face reaches no farther than its boundary does, except
+// to the apex of a cone, which the caller adds. A sphere and a torus get the box of the whole
+// surface.
 bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uint32_t>& edge_of,
-              const Face& face, bool geom, const SurfaceGeom& g, Box3& out) {
+              const std::vector<const char*>& edge_why, const Face& face, bool geom,
+              const SurfaceGeom& g, Box3& out) {
   if (geom && (g.kind == SurfaceKind::Sphere || g.kind == SurfaceKind::Torus)) {
     out = box_of(g, 0.0, 0.0);
     return out.is_finite();
@@ -47,10 +53,17 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
         return false;
       }
       const std::uint32_t prepared = edge_of[ce.edge];
-      const PieceCurve* pieces = prepared != kNoIndex && d.edges[prepared].pieces != kNoIndex
-                                     ? &d.curves[d.edges[prepared].pieces]
-                                     : nullptr;
-      if (!edge_box(m, m.edges[ce.edge], pieces, b)) {
+      if (prepared != kNoIndex && edge_why[prepared] == nullptr) {
+        // The stretch the edge covers, not its whole curve: an edge on a long ellipse is short.
+        const PEdge& pe = d.edges[prepared];
+        b = pe.pieces != kNoIndex ? d.curves[pe.pieces].box : stretch_box(pe.st);
+        const Vec3 v0 = d.vertices[pe.v0].point;
+        const Vec3 v1 = d.vertices[pe.v1].point;
+        b = hull(b, hull(Box3{v0, v0}, Box3{v1, v1}));
+        if (!b.is_finite()) {
+          return false;
+        }
+      } else if (!edge_box(m, m.edges[ce.edge], nullptr, b)) {
         return false;
       }
       add(b);
@@ -63,12 +76,14 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
   if (!any || !edges.is_finite()) {
     return false;
   }
+  out = edges;
   if (g.kind == SurfaceKind::Plane) {
-    out = edges;  // a bounded piece of a plane lies inside the hull of its boundary
     return true;
   }
-  // Cylinder, cone: the band of the surface between the lowest and the highest boundary point.
-  // A cone face that reaches its apex with no boundary there is completed by the caller.
+  // A cylinder or a cone also lies inside the band of its surface between the lowest and the
+  // highest boundary point, which is the smaller box where an edge is known only by the box of its
+  // control points. A cone face that reaches its apex with no boundary there is completed by the
+  // caller.
   double z0 = kInf;
   double z1 = -kInf;
   for (int corner = 0; corner < 8; ++corner) {
@@ -79,10 +94,11 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
     z0 = std::min(z0, h.lo());
     z1 = std::max(z1, h.hi());
   }
-  out = box_of(g, z0, z1);
-  return out.is_finite();
-}
+  const Box3 band = box_of(g, z0, z1);
+  if (band.is_finite()) {
+    out = {{std::max(out.lo.x, band.lo.x), std::max(out.lo.y, band.lo.y),
 ```
+*… 6 more lines: [src/brep/face_set_build.cpp:187-272](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:187)*
 <!-- context:end -->
 
 ## Connections
@@ -95,9 +111,11 @@ bool face_box(const Model& m, const FaceSet::Data& d, const std::vector<std::uin
 - [[Face_6]] - `references` [EXTRACTED]
 - [[Model_5]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
+- [[box_of()]] - `calls` [INFERRED]
 - [[edge_box()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[stretch_box()]] - `calls` [INFERRED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

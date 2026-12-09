@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 12"
+community: "Community 322"
 location: "L67"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_12
+  - community/Community_322
 ---
 
 # width()
@@ -28,4 +28,4 @@ inline double width(const Interval& a) { return a.hi() - a.lo(); }
 - [[TEST()_9]] - `calls` [INFERRED]
 - [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_12
+#graphify/code #graphify/INFERRED #community/Community_322

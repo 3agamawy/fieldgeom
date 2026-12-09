@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 12"
-location: "L470"
+location: "L477"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:470](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:470)
+in [[trim.cpp]] · [src/brep/trim.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:477)
 
 ```cpp
 Tri torus_to_ring(const FaceSet::Data& d, const PFace& f, const IVec3& q, int ring) {
@@ -48,7 +48,6 @@ Tri torus_to_ring(const FaceSet::Data& d, const PFace& f, const IVec3& q, int ri
 <!-- context:end -->
 
 ## Connections
-- [[dot-direction()]] - `calls` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]

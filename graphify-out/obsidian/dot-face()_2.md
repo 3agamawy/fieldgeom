@@ -107,7 +107,7 @@ in [[featurecheck.cpp]] · [src/feature/check.cpp:299](vscode://file/C:/Users/3a
 - [[Checker]] - `method` [EXTRACTED]
 - [[FaceCheck]] - `references` [EXTRACTED]
 - [[Status_7]] - `references` [EXTRACTED]
-- [[face_count()]] - `calls` [EXTRACTED]
+- [[face_count()_1]] - `calls` [EXTRACTED]
 - [[face_exists()]] - `calls` [EXTRACTED]
 - [[face_text()]] - `calls` [EXTRACTED]
 - [[has_axis()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 137"
-location: "L43"
+community: "Community 141"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_141
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.h]] · [src/api/simulator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:43)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:104)
 
 ```cpp
-    Frame3 at;
+  std::function<Vec3(double)> at;                // the curve by its definition
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stands]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
+- [[TEST()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_141

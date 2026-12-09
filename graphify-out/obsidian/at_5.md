@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 141"
-location: "L104"
+community: "Community 153"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_153
 ---
 
 # at
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:104](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:104)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:82)
 
 ```cpp
-  std::function<Vec3(double)> at;                // the curve by its definition
+  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
-- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[PatchFoot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_153

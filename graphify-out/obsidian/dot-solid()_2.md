@@ -30,6 +30,6 @@ in [[service.cpp]] · [apps/service/service.cpp:118](vscode://file/C:/Users/3aga
 - [[dot-scene()_1]] - `calls` [EXTRACTED]
 - [[Model_2]] - `method` [EXTRACTED]
 - [[Scene_19]] - `references` [EXTRACTED]
-- [[shared_ptr_24]] - `references` [EXTRACTED]
+- [[shared_ptr_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

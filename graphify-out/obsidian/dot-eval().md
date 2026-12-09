@@ -117,10 +117,10 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [INFERRED]
-- [[Sample_6]] - `references` [EXTRACTED]
+- [[Sample_7]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[since()_4]] - `calls` [EXTRACTED]
-- [[span_29]] - `references` [EXTRACTED]
+- [[span_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_124

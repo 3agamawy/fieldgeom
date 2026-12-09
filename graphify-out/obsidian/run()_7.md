@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/cli.cpp"
+source_file: "src/eval/reference.cpp"
 type: "code"
-community: "Community 67"
-location: "L340"
+community: "Community 51"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_51
 ---
 
 # run()
@@ -14,43 +14,55 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:340](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:340)
+in [[reference.cpp]] · [src/eval/reference.cpp:97](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:97)
 
 ```cpp
-int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
-  if (args.empty() || args[0] == "help" || args[0] == "--help" || args[0] == "-h") {
-    out += kUsage;
-    return args.empty() ? 1 : 0;
+// Runs the tape. `leaf` gives what is known of one leaf, at a point or over a box.
+template <class LeafFn>
+void run(const Program& program, std::vector<Slot>& slots, LeafFn&& leaf) {
+  slots.resize(program.tape.size());
+  for (std::size_t i = 0; i < program.tape.size(); ++i) {
+    const Instr& in = program.tape[i];
+    switch (in.op) {
+      case Op::Leaf:
+        slots[i] = leaf(in.a);
+        break;
+      case Op::Min:
+        slots[i] = min_of(slots[in.a], slots[in.b]);
+        break;
+      case Op::Max:
+        slots[i] = max_of(slots[in.a], slots[in.b]);
+        break;
+      case Op::Neg:
+        slots[i] = neg_of(slots[in.a]);
+        break;
+      case Op::Offset:
+        slots[i] = offset_of(slots[in.a], in.c);
+        break;
+      case Op::MinRange:
+      case Op::MaxRange:
+        // Reserved: nothing emits these yet. Until then they say that nothing is known.
+        slots[i] = Slot{};
+        slots[i].f = Interval::entire();
+        break;
+    }
   }
-  if (args[0] == "version" || args[0] == "--version") {
-    const api::ApiVersion api = api::Engine::create()->version();
-    out += std::string("fieldgeom ") + version_string() + ", engine interface " +
-           std::to_string(api.major) + "." + std::to_string(api.minor) + "." +
-           std::to_string(api.patch) + "\n";
-    return 0;
-  }
-  if (args[0] == "inspect") return inspect(args, out, err);
-  if (args[0] == "view") return view(args, out, err);
-  if (args[0] == "probe") return probe(args, out, err);
-  if (args[0] == "simulate") return simulate(args, out, err);
-  if (args[0] == "features") return features(args, out, err);
-  if (args[0] == "fingerprint") return fingerprint(args, out, err);
-  err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
-  return 1;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[cli.cpp]] - `contains` [EXTRACTED]
-- [[features()]] - `calls` [INFERRED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
-- [[inspect()]] - `calls` [EXTRACTED]
-- [[probe()_1]] - `calls` [INFERRED]
-- [[simulate()_1]] - `calls` [INFERRED]
-- [[string_96]] - `references` [EXTRACTED]
-- [[vector_105]] - `references` [EXTRACTED]
-- [[version_string()]] - `calls` [INFERRED]
-- [[view()]] - `calls` [EXTRACTED]
+- [[dot-entire()]] - `calls` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[Slot_2]] - `references` [EXTRACTED]
+- [[evaluate_with()]] - `calls` [EXTRACTED]
+- [[field_range()]] - `calls` [EXTRACTED]
+- [[max_of()_1]] - `calls` [EXTRACTED]
+- [[min_of()_1]] - `calls` [EXTRACTED]
+- [[neg_of()]] - `calls` [EXTRACTED]
+- [[offset_of()]] - `calls` [EXTRACTED]
+- [[reference.cpp]] - `contains` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
+- [[witness()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_51

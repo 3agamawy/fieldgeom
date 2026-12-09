@@ -107,7 +107,7 @@ class PatchFace {
 - [[dot-PatchSolver()]] - `references` [EXTRACTED]
 - [[dot-PatchTracer()]] - `references` [EXTRACTED]
 - [[dot-add()_12]] - `references` [EXTRACTED]
-- [[dot-box()_3]] - `method` [EXTRACTED]
+- [[dot-box()_4]] - `method` [EXTRACTED]
 - [[dot-boxes()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
 - [[dot-crossings()]] - `method` [EXTRACTED]
@@ -175,8 +175,8 @@ class PatchFace {
 - [[side_nodes_]] - `defines` [EXTRACTED]
 - [[side_order_]] - `defines` [EXTRACTED]
 - [[sides_]] - `defines` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[uint8_t_9]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
+- [[uint8_t_7]] - `references` [EXTRACTED]
+- [[vector_103]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

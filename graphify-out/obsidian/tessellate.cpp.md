@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 55"
+community: "Community 173"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_173
 ---
 
 # tessellate.cpp
@@ -485,9 +485,9 @@ Recent commits:
 - [[holds_apex()]] - `contains` [EXTRACTED]
 - [[is_closed()]] - `contains` [EXTRACTED]
 - [[low()]] - `contains` [EXTRACTED]
-- [[merge()_1]] - `contains` [EXTRACTED]
+- [[merge()]] - `contains` [EXTRACTED]
 - [[parameter_of()_1]] - `contains` [EXTRACTED]
-- [[point_at()_3]] - `contains` [EXTRACTED]
+- [[point_at()_2]] - `contains` [EXTRACTED]
 - [[point_on()]] - `contains` [EXTRACTED]
 - [[reach_of()_1]] - `contains` [EXTRACTED]
 - [[spline_polyline()]] - `contains` [EXTRACTED]
@@ -496,4 +496,4 @@ Recent commits:
 - [[tessellate.h]] - `imports` [EXTRACTED]
 - [[usable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_173

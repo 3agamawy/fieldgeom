@@ -595,7 +595,7 @@ Opening comment:
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[number()_5]] - `contains` [EXTRACTED]
+- [[number()_6]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()_2]] - `contains` [EXTRACTED]

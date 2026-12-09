@@ -21,6 +21,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[Builder_2]] - `references` [EXTRACTED]
 - [[Dump]] - `references` [EXTRACTED]
 - [[FaceSetbuild()]] - `references` [EXTRACTED]
+- [[apex_side()]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
 - [[face_box()]] - `references` [EXTRACTED]
 - [[make_stretch()]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/report_test.cpp"
+source_file: "tools/race.py"
 type: "code"
-community: "Community 92"
-location: "L240"
+community: "Community 68"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_68
 ---
 
 # walk()
@@ -14,40 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[report_test.cpp]] · [tests/report_test.cpp:240](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:240)
+in [[race.py]] · [tools/race.py:63](vscode://file/C:/Users/3agamawy/fieldgeom/tools/race.py:63)
 
-```cpp
-void walk(const fg::io::ImportResult& r, std::uint32_t component, const fg::Transform& to_root,
-          Box& box) {
-  const fg::io::Component& c = r.assembly.components[component];
-  if (c.part >= 0) {
-    ++box.placed;
-    const fg::brep::Model& m = r.parts[static_cast<std::size_t>(c.part)].model;
-    std::vector<fg::Vec3> points;
-    for (const fg::brep::Edge& e : m.edges) {
-      ASSERT_TRUE(fg::brep::edge_polyline(m, e, 1e-5, points));
-    }
-    for (const fg::brep::Vertex& v : m.vertices) points.push_back(v.point);
-    for (const fg::Vec3& local : points) {
-      const fg::Vec3 p = fg::to_world(to_root, local);
-      box.min = {std::min(box.min.x, p.x), std::min(box.min.y, p.y), std::min(box.min.z, p.z)};
-      box.max = {std::max(box.max.x, p.x), std::max(box.max.y, p.y), std::max(box.max.z, p.z)};
-    }
-  }
-  for (const fg::io::Occurrence& o : c.children) {
-    walk(r, o.component, fg::compose(to_root, o.to_parent), box);
-  }
-}
+```python
+def walk(doc, make, join):
+    """The same pieces and the same cuts as in the design's formula."""
+    params = {p["id"]: p["value"] for p in doc.get("params", [])}
+    nodes = {n["id"]: n for n in doc["nodes"]}
+
+    def build(i):
+        n = nodes[i]
+        a = [params[x["param"]] if isinstance(x, dict) else x for x in n.get("args", [])]
+        shapes = [build(j) for j in n.get("inputs", [])]
+        if n["kind"] in ("union", "difference", "intersection"):
+            return join(n["kind"], shapes)
+        return make(n["kind"], a, shapes)
+    return build(doc["root"])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Box_1]] - `references` [EXTRACTED]
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_34]] - `calls` [EXTRACTED]
-- [[Transform_6]] - `references` [EXTRACTED]
-- [[report_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_83]] - `references` [EXTRACTED]
-- [[walk()_2]] - `calls` [EXTRACTED]
+- [[The same pieces and the same cuts as in the design's formula.]] - `rationale_for` [EXTRACTED]
+- [[build()_2]] - `contains` [EXTRACTED]
+- [[prep()]] - `calls` [EXTRACTED]
+- [[race.py]] - `contains` [EXTRACTED]
+- [[run()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_68

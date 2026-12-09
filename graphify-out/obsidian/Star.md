@@ -104,13 +104,13 @@ struct Star {
 ## Connections
 - [[dot-Star()]] - `method` [EXTRACTED]
 - [[dot-distance()]] - `method` [EXTRACTED]
-- [[dot-model()]] - `method` [EXTRACTED]
+- [[dot-model()_1]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[corner_2]] - `defines` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[hole_1]] - `defines` [EXTRACTED]
 - [[kHalf]] - `defines` [EXTRACTED]
 - [[kSides]] - `defines` [EXTRACTED]
-- [[vector_108]] - `references` [EXTRACTED]
+- [[vector_110]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_74

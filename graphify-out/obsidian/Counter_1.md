@@ -90,7 +90,7 @@ struct Counter {
 - [[dot-gather()]] - `method` [EXTRACTED]
 - [[dot-leaf()]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[frame_3]] - `defines` [EXTRACTED]
+- [[frame_2]] - `defines` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[reach_4]] - `defines` [EXTRACTED]
 

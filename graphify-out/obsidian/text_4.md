@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 97"
+community: "Community 18"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_18
 ---
 
 # text
@@ -26,4 +26,4 @@ in [[json_value.h]] · [include/fieldgeom/core/json_value.h:25](vscode://file/C:
 ## Connections
 - [[JsonValue]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_18

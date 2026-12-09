@@ -30,7 +30,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[away()]] - `references` [EXTRACTED]
 - [[axial()]] - `references` [EXTRACTED]
 - [[beaten()]] - `references` [EXTRACTED]
-- [[cross()]] - `references` [EXTRACTED]
+- [[cross()_1]] - `references` [EXTRACTED]
 - [[distance_error()]] - `references` [EXTRACTED]
 - [[dot()]] - `references` [EXTRACTED]
 - [[entry()]] - `references` [EXTRACTED]

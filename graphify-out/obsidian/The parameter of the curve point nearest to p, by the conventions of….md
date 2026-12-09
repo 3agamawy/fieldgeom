@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Diagnostics Test Helpers"
+community: "Community 37"
 location: "L182"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Diagnostics_Test_Helpers
+  - community/Community_37
 ---
 
 # The parameter of the curve point nearest to p, by the conventions of…
@@ -36,4 +36,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[curve_param()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Diagnostics_Test_Helpers
+#graphify/rationale #graphify/EXTRACTED #community/Community_37

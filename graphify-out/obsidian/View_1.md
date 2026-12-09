@@ -52,11 +52,11 @@ struct View {
 - [[point()]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
+- [[run()_4]] - `references` [EXTRACTED]
 - [[spaces]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 - [[step_at()]] - `references` [EXTRACTED]
 - [[steps_2]] - `defines` [EXTRACTED]
-- [[uint32_t_43]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

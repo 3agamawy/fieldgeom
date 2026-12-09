@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L638"
+location: "L805"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:638](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:638)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:805](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:805)
 
 ```cpp
   // Which uses of its edges lie inside a face and bound nothing: those of a seam, and where the
@@ -45,6 +45,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:638](vscode://file/C:/
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

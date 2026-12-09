@@ -26,10 +26,10 @@ struct Stand {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_14]] - `references` [EXTRACTED]
+- [[FaceSet_16]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Standing]] - `references` [EXTRACTED]
-- [[ask()_2]] - `references` [EXTRACTED]
+- [[ask()_3]] - `references` [EXTRACTED]
 - [[at_23]] - `defines` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[score()_1]] - `references` [EXTRACTED]

@@ -69,7 +69,7 @@ in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:129](vscode://file/C:/Us
 - [[dot-put()_2]] - `calls` [EXTRACTED]
 - [[dot-two_way()]] - `calls` [EXTRACTED]
 - [[Counter]] - `method` [EXTRACTED]
-- [[Edge_14]] - `references` [EXTRACTED]
+- [[Edge_17]] - `references` [EXTRACTED]
 - [[has_data()]] - `calls` [EXTRACTED]
 - [[is_conic()]] - `calls` [INFERRED]
 

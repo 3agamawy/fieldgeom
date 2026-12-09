@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "tests/report_test.cpp"
 type: "code"
-community: "Community 55"
-location: "L44"
+community: "Community 297"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_297
 ---
 
 # max
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:44](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:44)
+in [[report_test.cpp]] · [tests/report_test.cpp:236](vscode://file/C:/Users/3agamawy/fieldgeom/tests/report_test.cpp:236)
 
 ```cpp
-  Vec3 max;
+  fg::Vec3 max{-1e300, -1e300, -1e300};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Extent]] - `defines` [EXTRACTED]
+- [[Box_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_297

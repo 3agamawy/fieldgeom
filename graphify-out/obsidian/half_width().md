@@ -1,12 +1,12 @@
 ---
 source_file: "tests/curve_edges_test.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 34"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_34
 ---
 
 # half_width()
@@ -23,7 +23,7 @@ double half_width(const Interval& v) { return 0.5 * (v.hi() - v.lo()); }
 
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
-- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_34

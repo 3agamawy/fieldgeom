@@ -34,8 +34,8 @@ Where its members come from:
 - [[rank_]] - code - src/api/scene.cpp
 - [[resources()]] - code - src/api/scene.cpp
 - [[uint32_t_78]] - code
-- [[uint64_t_37]] - code
-- [[vector_110]] - code
+- [[uint64_t_39]] - code
+- [[vector_113]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,18 +45,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 248]]
-- 3 edges to [[_COMMUNITY_Community 150]]
+- 4 edges to [[_COMMUNITY_Community 284]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 261]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[Builder_4]] - degree 21, connects to 3 communities
-- [[Scene_27]] - degree 8, connects to 3 communities
 - [[describe()_3]] - degree 4, connects to 3 communities
+- [[Scene_27]] - degree 8, connects to 2 communities
 - [[dot-unite()]] - degree 7, connects to 2 communities
 - [[dot-at()_1]] - degree 5, connects to 1 community

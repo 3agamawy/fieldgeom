@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 10
 ---
 
 # Community 277
 
-**Members:** 15 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Score]] - code - include/fieldgeom/brep/brick_score.h
-- [[at_least]] - code - include/fieldgeom/brep/brick_score.h
-- [[ball_2]] - code - include/fieldgeom/brep/brick_score.h
-- [[bound_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[clearance]] - code - include/fieldgeom/brep/brick_score.h
-- [[face_23]] - code - include/fieldgeom/brep/brick_score.h
-- [[gouging]] - code - include/fieldgeom/brep/brick_score.h
-- [[gx]] - code - include/fieldgeom/brep/brick_score.h
-- [[gy]] - code - include/fieldgeom/brep/brick_score.h
-- [[gz]] - code - include/fieldgeom/brep/brick_score.h
-- [[merge()]] - code - include/fieldgeom/brep/brick_score.h
-- [[nearer()]] - code - include/fieldgeom/brep/brick_score.h
-- [[pose_2]] - code - include/fieldgeom/brep/brick_score.h
-- [[solid_9]] - code - include/fieldgeom/brep/brick_score.h
-- [[unsure_1]] - code - include/fieldgeom/brep/brick_score.h
+- [[dot-forget()]] - code - apps/web/src/timing.ts
+- [[dot-get()_7]] - code - apps/web/src/timing.ts
+- [[dot-mark()]] - code - apps/web/src/timing.ts
+- [[dot-opened()]] - code - apps/web/src/timing.ts
+- [[Times]] - code - apps/web/src/timing.ts
+- [[Timings]] - code - apps/web/src/timing.ts
+- [[ref_node_assert]] - concept
+- [[ref_node_test]] - concept
+- [[timing.test.ts]] - code - apps/web/test/timing.test.ts
+- [[timing.ts]] - code - apps/web/src/timing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,17 +33,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 162]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[Score]] - degree 29, connects to 9 communities
-- [[merge()]] - degree 4, connects to 2 communities
-- [[nearer()]] - degree 4, connects to 2 communities
+- [[ref_node_assert]] - degree 3, connects to 2 communities
+- [[Timings]] - degree 7, connects to 1 community
+- [[timing.ts]] - degree 4, connects to 1 community
+- [[ref_node_test]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 204"
+community: "Community 78"
 location: "L619"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_204
+  - community/Community_78
 ---
 
 # MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)
@@ -14,14 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
-> **A surface that passes through itself**, as that of a coil spring whose turns overlap, makes the rule
-> of section 4.4 call wrong sides certain. Solids with freeform faces are therefore searched when they
-> are prepared, from up to 144 places: a walk moves away from the surface without ever crossing it, so
-> in a sound solid it stays on one side. When it meets both, the solid gets the warning
-> `face_set.crossing` and is read as one body:
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
+> - **`MinRange` / `MaxRange`** take a contiguous run of leaves. An assembly is one `MinRange` over
+>   its occurrences. A stock with 500,000 moves (Phase 2) is one `MinRange` over 500,000 sweep
+>   leaves, and the cache stores, per region, the short list of indices that matter there. This is
+>   Sullivan's per-cell reference list.
 
-Open in VS Code: [docs/ARCHITECTURE.md:619](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:619)
+Open in VS Code: [docs/ARCHITECTURE.md:724](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:724)
 <!-- context:end -->
 
 ## Connections
@@ -29,4 +28,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:619](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_204
+#graphify/concept #graphify/EXTRACTED #community/Community_78

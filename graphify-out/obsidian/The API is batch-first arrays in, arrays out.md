@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 5"
+community: "Community 67"
 location: "L681"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_5
+  - community/Community_67
 ---
 
 # The API is batch-first: arrays in, arrays out
@@ -24,7 +24,7 @@ tags:
 > The API is batch-first (arrays in, arrays out) because that is the only shape that maps to a GPU,
 > to NumPy and to a network request without copies or chatter.
 
-Open in VS Code: [docs/ARCHITECTURE.md:777](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:777)
+Open in VS Code: [docs/ARCHITECTURE.md:788](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:788)
 <!-- context:end -->
 
 ## Connections
@@ -32,4 +32,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:777](vscode://file/C:/Users/3agamawy/fiel
 - [[Every scan point is an independent query, the kind of work a GPU is built for]] - `semantically_similar_to` [INFERRED]
 - [[For 1M points the copy over PCIe is a large share of GPU time, so keeping data on the GPU matters as much as the chip]] - `conceptually_related_to` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_5
+#graphify/rationale #graphify/INFERRED #community/Community_67

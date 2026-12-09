@@ -2,7 +2,7 @@
 source_file: "src/brep/kernel.cpp"
 type: "code"
 community: "Community 30"
-location: "L355"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:355](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:355)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:381](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:381)
 
 ```cpp
 bool prepare(const Surface& s, SurfaceGeom& out) {
@@ -48,9 +48,9 @@ bool prepare(const Surface& s, SurfaceGeom& out) {
 
 ## Connections
 - [[dot-run()_4]] - `calls` [INFERRED]
-- [[Surface_12]] - `references` [EXTRACTED]
+- [[Surface_14]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

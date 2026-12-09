@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L705"
+location: "L872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:705](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:705)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:872](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:872)
 
 ```cpp
   // Adds the corners of one face to the normals of its vertices.
@@ -71,6 +71,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:705](vscode://file/C:/
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

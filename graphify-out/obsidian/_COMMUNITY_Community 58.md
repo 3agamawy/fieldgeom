@@ -1,11 +1,11 @@
 ---
 type: community
-members: 34
+members: 18
 ---
 
 # Community 58
 
-**Members:** 34 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,40 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-find_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-no_faces()]] - code - include/fieldgeom/api/scene.h
 - [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - code
 - [[ANumberReadsBackToTheSameBits]] - code
 - [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - code
-- [[DESIGNS]] - document - docs/reports/DESIGNS.md
 - [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - code
-- [[Graphvalue()]] - code - src/graph/graph.cpp
-- [[How a design is answered]] - document - docs/reports/DESIGNS.md
 - [[JsonReader]] - code
-- [[Parts designed here exact distances, on the GPU]] - document - docs/reports/DESIGNS.md
 - [[ReadsEveryKindOfValue]] - code
-- [[Result_6]] - document - docs/reports/DESIGNS.md
-- [[Sample_21]] - code
 - [[SavedLoadedAndSavedAgainIsTheSameBytes]] - code
-- [[Scalar]] - code - include/fieldgeom/graph/graph.h
 - [[Shape_24]] - code
-- [[TEST()_26]] - code - tests/shape_test.cpp
+- [[TEST()_24]] - code - tests/shape_test.cpp
 - [[TextReadsBackAsItWasWritten]] - code
 - [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - code
 - [[TheStoredFilesAreTheShapesBuiltInCode]] - code
-- [[What it does not do_3]] - document - docs/reports/DESIGNS.md
 - [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - code
 - [[WhatIsNotJsonIsRefusedWithThePlace]] - code
-- [[bits()_1]] - code - tests/shape_test.cpp
 - [[block_with_hole()_2]] - code - tests/shape_test.cpp
 - [[edited()_1]] - code - tests/shape_test.cpp
-- [[one_of_everything()]] - code - tests/shape_test.cpp
-- [[points()]] - code - tests/shape_test.cpp
-- [[same_bits()_1]] - code - tests/shape_test.cpp
 - [[stored()_1]] - code - tests/shape_test.cpp
-- [[string_93]] - code
-- [[uint64_t_31]] - code
-- [[vector_99]] - code
+- [[string_95]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,23 +41,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 329]]
 - 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 299]]
 - 1 edge to [[_COMMUNITY_Community 330]]
-- 1 edge to [[_COMMUNITY_Community 219]]
-- 1 edge to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 271]]
 
 ## Top bridge nodes
-- [[Scalar]] - degree 13, connects to 9 communities
-- [[TEST()_26]] - degree 22, connects to 2 communities
+- [[TEST()_24]] - degree 22, connects to 4 communities
 - [[block_with_hole()_2]] - degree 6, connects to 2 communities
-- [[one_of_everything()]] - degree 6, connects to 2 communities
-- [[points()]] - degree 5, connects to 2 communities
+- [[edited()_1]] - degree 4, connects to 1 community
+- [[stored()_1]] - degree 3, connects to 1 community
+- [[Shape_24]] - degree 3, connects to 1 community

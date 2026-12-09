@@ -1,12 +1,12 @@
 ---
 source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 70"
+community: "Community 144"
 location: "L443"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_144
 ---
 
 # Box
@@ -65,12 +65,12 @@ struct Box {
 ## Connections
 - [[dot-Box()_1]] - `method` [EXTRACTED]
 - [[dot-with()]] - `method` [EXTRACTED]
-- [[a_8]] - `defines` [EXTRACTED]
-- [[b_8]] - `defines` [EXTRACTED]
-- [[curve_15]] - `defines` [EXTRACTED]
+- [[a_2]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
+- [[curve_4]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_99]] - `references` [EXTRACTED]
-- [[text_2]] - `defines` [EXTRACTED]
-- [[uint64_t_34]] - `references` [EXTRACTED]
+- [[string_19]] - `references` [EXTRACTED]
+- [[text_1]] - `defines` [EXTRACTED]
+- [[uint64_t_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_144

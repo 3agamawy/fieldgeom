@@ -115,7 +115,7 @@ class Counter {
 - [[dot-vector()_1]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Model_11]] - `references` [EXTRACTED]
-- [[Numbers_2]] - `references` [EXTRACTED]
+- [[Numbers_3]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[code_of()]] - `references` [EXTRACTED]
 - [[edges__2]] - `defines` [EXTRACTED]
@@ -123,6 +123,6 @@ class Counter {
 - [[reach_]] - `defines` [EXTRACTED]
 - [[seen_from()]] - `references` [EXTRACTED]
 - [[to__1]] - `defines` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

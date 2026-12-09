@@ -31,7 +31,7 @@ Model stretched(Model m, Vec3 way, double at, double by) {
 
 ## Connections
 - [[Model_13]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[TEST()_14]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]
 

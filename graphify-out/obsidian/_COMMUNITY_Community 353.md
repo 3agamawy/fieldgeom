@@ -17,7 +17,7 @@ Where its members come from:
 - [[dot-range()]] - code - src/api/formula_evaluator.h
 - [[dot-range()_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[Range_7]] - code
-- [[span_29]] - code
+- [[span_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,4 +36,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[dot-range()]] - degree 6, connects to 3 communities
 - [[dot-range()_2]] - degree 2, connects to 1 community
-- [[span_29]] - degree 2, connects to 1 community
+- [[span_26]] - degree 2, connects to 1 community

@@ -242,7 +242,7 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_2]] - `contains` [EXTRACTED]
+- [[ask()_3]] - `contains` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[check_poses()]] - `contains` [EXTRACTED]

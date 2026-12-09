@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "tests/eval_test.cpp"
 type: "code"
-community: "Community 315"
-location: "L91"
+community: "Community 35"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_35
 ---
 
 # TEST()
@@ -14,26 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
+in [[eval_test.cpp]] · [tests/eval_test.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Ray.AClickLandsOnTheSurfaceAndNeverGoesThroughAWall`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:91)
-- [`Ray.StartsInsideAndInAHollow`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:136)
-- [`Ray.AlongAFaceAndNonsense`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:152)
+- [`Eval.TheTapeAgreesWithAPlainEvaluationOfTheGraph`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:65)
+- [`Eval.WhatAResultPromisesHoldsOnRandomBooleanScenes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:85): P2 criterion 3. A result may be vague, but it may not be wrong: the surface is never nearer than a result says, a certified distance is the distance, and the sign is the sign.
+- [`Eval.DeclaredClassesAreTrue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:155): P2 criterion 4. A side that the graph declares exact is exact with no help from the witness check, and a side declared a lower bound is at least that.
+- [`Eval.ACreaseIsNotClaimedExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:195): The known case where min/max is not the distance: outside the corner of an intersection.
+- [`Eval.TheBlockWithAHole`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:224): P2 criterion 5, by hand.
+- [`Eval.UnionOfTwoSpheres`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:273)
+- [`Eval.OffsetsScaleAndComplement`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:309)
+- [`Eval.TouchingPartsReportABoundOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:355): P2 criterion 6: parts that touch tie, and a tie is never certified.
+- [`Eval.ABatchEqualsOnePointAtATimeForAnyNumberOfThreads`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:382)
+- [`Eval.RangesContainTheFieldOverABox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:410)
 <!-- context:end -->
 
 ## Connections
-- [[AClickLandsOnTheSurfaceAndNeverGoesThroughAWall]] - `references` [EXTRACTED]
-- [[AlongAFaceAndNonsense]] - `references` [EXTRACTED]
-- [[Ray_1]] - `references` [EXTRACTED]
-- [[StartsInsideAndInAHollow]] - `references` [EXTRACTED]
-- [[box()_1]] - `calls` [EXTRACTED]
-- [[formula_9]] - `calls` [EXTRACTED]
-- [[known()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
-- [[normal_4]] - `calls` [INFERRED]
-- [[ray_test.cpp]] - `contains` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[ABatchEqualsOnePointAtATimeForAnyNumberOfThreads]] - `references` [EXTRACTED]
+- [[ACreaseIsNotClaimedExact]] - `references` [EXTRACTED]
+- [[DeclaredClassesAreTrue]] - `references` [EXTRACTED]
+- [[Eval_1]] - `references` [EXTRACTED]
+- [[OffsetsScaleAndComplement]] - `references` [EXTRACTED]
+- [[RangesContainTheFieldOverABox]] - `references` [EXTRACTED]
+- [[TheBlockWithAHole]] - `references` [EXTRACTED]
+- [[TheTapeAgreesWithAPlainEvaluationOfTheGraph]] - `references` [EXTRACTED]
+- [[TouchingPartsReportABoundOnly]] - `references` [EXTRACTED]
+- [[UnionOfTwoSpheres]] - `references` [EXTRACTED]
+- [[WhatAResultPromisesHoldsOnRandomBooleanScenes]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[block_with_hole()]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
+- [[changes_sign_near()]] - `calls` [INFERRED]
+- [[eval_test.cpp]] - `contains` [EXTRACTED]
+- [[plain_field()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[random_scene()]] - `calls` [INFERRED]
+- [[surface_cloud()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_35

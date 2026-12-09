@@ -31,10 +31,10 @@ struct Block {
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[block_2]] - `defines` [EXTRACTED]
-- [[block_with_hole()_1]] - `references` [EXTRACTED]
+- [[block_with_hole()]] - `references` [EXTRACTED]
 - [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[g_2]] - `defines` [EXTRACTED]
+- [[g_3]] - `defines` [EXTRACTED]
 - [[hole]] - `defines` [EXTRACTED]
-- [[part_9]] - `defines` [EXTRACTED]
+- [[part_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

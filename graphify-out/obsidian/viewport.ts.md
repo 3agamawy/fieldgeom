@@ -433,7 +433,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[CAP]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `contains` [EXTRACTED]
 - [[Cut]] - `contains` [EXTRACTED]

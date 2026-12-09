@@ -25,10 +25,10 @@ Where its members come from:
 - [[GpuEvaluatorbatch()]] - code - src/api/gpu_evaluator.cpp
 - [[GpuEvaluatoruse()]] - code - src/api/gpu_evaluator.cpp
 - [[Impl]] - code
-- [[Range_5]] - code
-- [[Sample_6]] - code
+- [[Range_4]] - code
 - [[Sample_7]] - code
-- [[size_t_4]] - code
+- [[Sample_8]] - code
+- [[size_t_7]] - code
 - [[span_5]] - code
 - [[unique_ptr_2]] - code
 
@@ -40,7 +40,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 91]]
 - 5 edges to [[_COMMUNITY_Community 337]]
 - 2 edges to [[_COMMUNITY_Community 119]]
 - 2 edges to [[_COMMUNITY_Community 142]]
@@ -50,9 +50,9 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 148]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 353]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 290]]
 - 1 edge to [[_COMMUNITY_Community 25]]

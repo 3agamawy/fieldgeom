@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 349
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,9 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Grow]] - code - src/graph/fingerprint.cpp
-- [[Leaf_15]] - code - src/graph/fingerprint.cpp
-- [[Max]] - code - src/graph/fingerprint.cpp
-- [[Min]] - code - src/graph/fingerprint.cpp
-- [[Negate]] - code - src/graph/fingerprint.cpp
-- [[Op]] - code - src/graph/fingerprint.cpp
+- [[BrickTimes]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[kernel_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[total]] - code - include/fieldgeom/gpu/brick_engine.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 178]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[Op]] - degree 7, connects to 2 communities
+- [[BrickTimes]] - degree 4, connects to 2 communities

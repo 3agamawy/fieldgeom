@@ -24,7 +24,7 @@ tags:
 ## Connections
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchTable]] - `method` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_199

@@ -77,11 +77,11 @@ struct Scene {
 - [[occurrences_1]] - `defines` [EXTRACTED]
 - [[probe()_1]] - `references` [INFERRED]
 - [[program_4]] - `defines` [EXTRACTED]
-- [[root_3]] - `defines` [EXTRACTED]
+- [[root_5]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
 - [[solids_7]] - `defines` [EXTRACTED]
-- [[vector_59]] - `references` [EXTRACTED]
+- [[vector_71]] - `references` [EXTRACTED]
 - [[view_slices_json()]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_290

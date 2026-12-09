@@ -2,7 +2,7 @@
 source_file: "src/brep/trim.cpp"
 type: "code"
 community: "Community 12"
-location: "L531"
+location: "L538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:531](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:531)
+in [[trim.cpp]] · [src/brep/trim.cpp:538](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:538)
 
 ```cpp
 Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
@@ -46,6 +46,7 @@ Tri in_trim(const FaceSet::Data& d, const PFace& f, const IVec3& q) {
 ## Connections
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
+- [[dot-run()_4]] - `calls` [INFERRED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]

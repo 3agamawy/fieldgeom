@@ -28,7 +28,7 @@ SourceRef Reader::src(Inst i) const {
 
 ## Connections
 - [[dot-info()_3]] - `calls` [EXTRACTED]
-- [[Inst_1]] - `references` [EXTRACTED]
+- [[Inst]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]

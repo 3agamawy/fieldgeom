@@ -34,10 +34,10 @@ Where its members come from:
 - [[format]] - code - include/fieldgeom/io/importer.h
 - [[int32_t]] - code
 - [[lines]] - code - include/fieldgeom/io/importer.h
-- [[name_7]] - code - include/fieldgeom/io/importer.h
 - [[name_8]] - code - include/fieldgeom/io/importer.h
 - [[name_9]] - code - include/fieldgeom/io/importer.h
 - [[name_10]] - code - include/fieldgeom/io/importer.h
+- [[name_11]] - code - include/fieldgeom/io/importer.h
 - [[originating_system]] - code - include/fieldgeom/io/importer.h
 - [[part_5]] - code - include/fieldgeom/io/importer.h
 - [[path_3]] - code - include/fieldgeom/io/importer.h
@@ -47,12 +47,12 @@ Where its members come from:
 - [[schemas]] - code - include/fieldgeom/io/importer.h
 - [[source_2]] - code - include/fieldgeom/io/importer.h
 - [[source_3]] - code - include/fieldgeom/io/importer.h
-- [[string_9]] - code
+- [[string_13]] - code
 - [[time_stamp]] - code - include/fieldgeom/io/importer.h
 - [[to_parent]] - code - include/fieldgeom/io/importer.h
 - [[to_root]] - code - include/fieldgeom/io/importer.h
 - [[uint32_t_13]] - code
-- [[vector_18]] - code
+- [[vector_19]] - code
 - [[version_2]] - code - include/fieldgeom/io/importer.h
 
 ## Live Query (requires Dataview plugin)
@@ -63,21 +63,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 87]]
+- 7 edges to [[_COMMUNITY_Community 284]]
 - 6 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 300]]
 - 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 274]]
 - 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 266]]
-- 1 edge to [[_COMMUNITY_Community 204]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 317]]
+- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
 
 ## Top bridge nodes
-- [[Occurrence]] - degree 14, connects to 4 communities
+- [[Occurrence]] - degree 14, connects to 5 communities
 - [[Assembly]] - degree 11, connects to 4 communities
 - [[ImporterInfo]] - degree 9, connects to 4 communities
 - [[FileInfo]] - degree 17, connects to 3 communities

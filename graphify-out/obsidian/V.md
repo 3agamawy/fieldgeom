@@ -39,7 +39,7 @@ struct V {
 - [[length()_1]] - `references` [EXTRACTED]
 - [[longest()]] - `references` [EXTRACTED]
 - [[most_of()]] - `references` [EXTRACTED]
-- [[moved()_1]] - `references` [EXTRACTED]
+- [[moved()]] - `references` [EXTRACTED]
 - [[off_at()]] - `references` [EXTRACTED]
 - [[out_of()]] - `references` [EXTRACTED]
 - [[outline()]] - `references` [EXTRACTED]
@@ -50,8 +50,8 @@ struct V {
 - [[times()_3]] - `references` [EXTRACTED]
 - [[to_edge()]] - `references` [EXTRACTED]
 - [[wedge()]] - `references` [EXTRACTED]
-- [[x_7]] - `defines` [EXTRACTED]
-- [[y_6]] - `defines` [EXTRACTED]
-- [[z_7]] - `defines` [EXTRACTED]
+- [[x_8]] - `defines` [EXTRACTED]
+- [[y_7]] - `defines` [EXTRACTED]
+- [[z_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

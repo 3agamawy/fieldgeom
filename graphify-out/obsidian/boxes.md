@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 122"
-location: "L160"
+community: "Community 12"
+location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_12
 ---
 
 # boxes
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:160](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:160)
+in [[face_set_data.h]] · [src/brep/face_set_data.h:165](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:165)
 
 ```cpp
   std::vector<std::uint32_t> of_model;  // Model::faces index -> faces index, or kNoIndex
@@ -26,4 +26,4 @@ in [[face_set_data.h]] · [src/brep/face_set_data.h:160](vscode://file/C:/Users/
 ## Connections
 - [[FaceSetData]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 248
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
-- [[F4 PatchId.face of an imported solid is the index of the face in the part's model]] - rationale - docs/DECISIONS.md
-- [[PatchInfo]] - code - include/fieldgeom/api/scene.h
-- [[face_20]] - code - include/fieldgeom/api/scene.h
-- [[has_face]] - code - include/fieldgeom/api/scene.h
-- [[known_4]] - code - include/fieldgeom/api/scene.h
-- [[occurrence()]] - code - src/api/scene.cpp
-- [[part_10]] - code - include/fieldgeom/api/scene.h
-- [[path_7]] - code - include/fieldgeom/api/scene.h
-- [[path_text()]] - code - src/api/scene.cpp
-- [[root_1]] - code - include/fieldgeom/api/scene.h
-- [[solid_7]] - code - include/fieldgeom/api/scene.h
-- [[string_48]] - code
-- [[vector_59]] - code
+- [[FormulaCard]] - code - src/api/gpu_evaluator.h
+- [[GpuKeeper]] - code - src/api/gpu_evaluator.h
+- [[array_7]] - code
+- [[bricks_]] - code - src/api/gpu_evaluator.h
+- [[card__1]] - code - src/api/gpu_evaluator.h
+- [[engine_9]] - code - src/api/gpu_evaluator.h
+- [[loaded_2]] - code - src/api/gpu_evaluator.h
+- [[mutex_3]] - code
+- [[mutex_10]] - code - src/api/gpu_evaluator.h
+- [[mutex__4]] - code - src/api/gpu_evaluator.h
+- [[next_1]] - code - src/api/gpu_evaluator.h
+- [[program__2]] - code - src/api/gpu_evaluator.h
+- [[uint64_t_20]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,17 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 290]]
-- 1 edge to [[_COMMUNITY_Community 261]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 142]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 337]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[PatchInfo]] - degree 14, connects to 4 communities
-- [[string_48]] - degree 5, connects to 3 communities
-- [[path_text()]] - degree 5, connects to 2 communities
-- [[DesignFacesfailed()]] - degree 3, connects to 2 communities
-- [[occurrence()]] - degree 2, connects to 1 community
+- [[FormulaCard]] - degree 12, connects to 5 communities
+- [[GpuKeeper]] - degree 13, connects to 4 communities
+- [[mutex_3]] - degree 3, connects to 1 community

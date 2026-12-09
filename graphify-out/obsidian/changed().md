@@ -5,7 +5,7 @@ community: "Community 44"
 location: "L254"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_44
 ---
 
@@ -77,10 +77,11 @@ std::shared_ptr<const Scene> changed(const Scene& scene, std::span<const NewSize
 - [[Diagnostics]] - `references` [INFERRED]
 - [[NewSize]] - `references` [EXTRACTED]
 - [[Scene_27]] - `references` [EXTRACTED]
+- [[TEST()_30]] - `calls` [INFERRED]
 - [[make_version()]] - `calls` [INFERRED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
-- [[span_30]] - `references` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[shared_ptr_30]] - `references` [EXTRACTED]
+- [[span_27]] - `references` [EXTRACTED]
+- [[string_86]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/INFERRED #community/Community_44

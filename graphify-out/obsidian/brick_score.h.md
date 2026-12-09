@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_score.h"
 type: "code"
-community: "Community 40"
+community: "Community 91"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_91
 ---
 
 # brick_score.h
@@ -594,7 +594,7 @@ Opening comment:
 - [[is_open()]] - `contains` [EXTRACTED]
 - [[least()_2]] - `contains` [EXTRACTED]
 - [[look_closer()]] - `contains` [EXTRACTED]
-- [[merge()]] - `contains` [EXTRACTED]
+- [[merge()_1]] - `contains` [EXTRACTED]
 - [[nearer()]] - `contains` [EXTRACTED]
 - [[needs_look()]] - `contains` [EXTRACTED]
 - [[operator()]] - `contains` [EXTRACTED]
@@ -608,4 +608,4 @@ Opening comment:
 - [[turn_of()]] - `contains` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_91

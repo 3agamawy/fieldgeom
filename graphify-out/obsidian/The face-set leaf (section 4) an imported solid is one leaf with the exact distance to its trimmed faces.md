@@ -78,7 +78,7 @@ tags:
 >
 > The foot points of the five analytic surfaces have closed forms:
 >
-> *… 366 more lines in the source.*
+> *… 377 more lines in the source.*
 
 Open in VS Code: [docs/ARCHITECTURE.md:237](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:237)
 

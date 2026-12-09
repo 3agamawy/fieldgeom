@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 142"
+community: "Community 248"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_248
 ---
 
 # GpuKeeper
@@ -44,13 +44,13 @@ struct GpuKeeper {
 - [[FormulaCard]] - `references` [EXTRACTED]
 - [[Kept_1]] - `defines` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[array_5]] - `references` [EXTRACTED]
+- [[array_7]] - `references` [EXTRACTED]
 - [[bricks_]] - `defines` [EXTRACTED]
-- [[card_]] - `defines` [EXTRACTED]
+- [[card__1]] - `defines` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
-- [[mutex_1]] - `references` [EXTRACTED]
-- [[mutex__2]] - `defines` [EXTRACTED]
-- [[program__1]] - `defines` [EXTRACTED]
+- [[mutex_3]] - `references` [EXTRACTED]
+- [[mutex__4]] - `defines` [EXTRACTED]
+- [[program__2]] - `defines` [EXTRACTED]
 - [[shared_ptr_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_248

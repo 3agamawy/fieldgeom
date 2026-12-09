@@ -1,11 +1,11 @@
 ---
 type: community
-members: 52
+members: 54
 ---
 
 # Community 10
 
-**Members:** 52 nodes
+**Members:** 54 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,6 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-attr()]] - code - src/step/schema.h
 - [[dot-classify()_1]] - code - src/step/schema.h
+- [[dot-ent()]] - code - src/step/reader_impl.h
 - [[dot-find()_4]] - code - src/step/schema.h
 - [[dot-get()_5]] - code - src/step/schema.h
 - [[dot-info()_4]] - code - src/step/schema.h
@@ -31,6 +32,7 @@ Where its members come from:
 - [[None]] - code - src/step/schema.h
 - [[RawClass]] - code - src/step/schema.cpp
 - [[RawEntity]] - code - src/step/schema.cpp
+- [[Readeris()]] - code - src/step/reader.cpp
 - [[Role]] - code - src/step/schema.h
 - [[Schema]] - code - src/step/schema.h
 - [[SchemaSchema()]] - code - src/step/schema.cpp
@@ -55,13 +57,13 @@ Where its members come from:
 - [[role_2]] - code - src/step/schema.h
 - [[role_3]] - code - src/step/schema.cpp
 - [[schema.cpp]] - code - src/step/schema.cpp
-- [[string_view]] - code
 - [[string_view_1]] - code
+- [[string_view_2]] - code
 - [[supers]] - code - src/step/schema.h
 - [[supers_1]] - code - src/step/schema.cpp
 - [[table_error()]] - code - src/step/schema.cpp
 - [[uint16_t]] - code
-- [[uint64_t]] - code
+- [[uint64_t_1]] - code
 - [[unordered_map_1]] - code
 - [[vector_1]] - code
 - [[vector_2]] - code
@@ -75,18 +77,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 14]]
+- 18 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 8]]
 - 5 edges to [[_COMMUNITY_Community 284]]
-- 3 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 200]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 
 ## Top bridge nodes
-- [[schema.cpp]] - degree 16, connects to 5 communities
 - [[Schema]] - degree 19, connects to 4 communities
+- [[schema.cpp]] - degree 16, connects to 4 communities
 - [[Ent]] - degree 14, connects to 3 communities
+- [[dot-ent()]] - degree 6, connects to 3 communities
 - [[Role]] - degree 10, connects to 2 communities
-- [[dot-principal()]] - degree 3, connects to 2 communities

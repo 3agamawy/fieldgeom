@@ -14,12 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
-> | Layer | Module | Namespace | Contents | Depends on |
-> |---|---|---|---|---|
-> | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 11. Compute backends
+> ```cpp
+> namespace fg {
+> class Backend {                       // CPU reference now, CUDA in P3
+>  public:
+>   virtual std::unique_ptr<eval::Evaluator> make_evaluator(const compile::Program&) = 0;
+>   virtual std::unique_ptr<cache::SpatialIndex> make_index(IndexKind) = 0;
+>   virtual BackendInfo info() const = 0;      // name, precision, device
+>   virtual ~Backend() = default;
+> };
+> }
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:101)
+Open in VS Code: [docs/ARCHITECTURE.md:1111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1111)
 
 Groups it belongs to:
 

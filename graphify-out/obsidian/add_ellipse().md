@@ -101,6 +101,7 @@ const char* add_ellipse(const Stretch& st, PieceCurve& out) {
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[add_conic()]] - `calls` [EXTRACTED]
+- [[apex_side()]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]

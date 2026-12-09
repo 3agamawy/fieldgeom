@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "src/brep/trim.cpp"
 type: "code"
-community: "Community 103"
-location: "L24"
+community: "Community 315"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_315
 ---
 
 # Arc
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:24](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:24)
+in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:22)
 
 ```cpp
-    Arc,      // turned about z: the circle about (v0, v1) with the radius v2
+  // Arc: on a sphere. Tube and Rim: arcs on a torus, about the tube and about the axis.
+  enum class Kind : std::uint8_t { Ray, Ruling, Arc, Tube, Rim };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_4]] - `case_of` [EXTRACTED]
+- [[Kind_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_315

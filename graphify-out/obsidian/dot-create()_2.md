@@ -91,9 +91,9 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::create(std::shared_ptr<const compile
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[GpuEvaluator]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
-- [[frame_of()]] - `calls` [INFERRED]
+- [[frame_of()_1]] - `calls` [INFERRED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_25]] - `references` [EXTRACTED]
-- [[string_76]] - `references` [EXTRACTED]
+- [[shared_ptr_26]] - `references` [EXTRACTED]
+- [[string_75]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_337

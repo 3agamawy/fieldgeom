@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 336"
+community: "Community 235"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_336
+  - community/Community_235
 ---
 
 # .clear()
@@ -28,4 +28,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:240](vscode://file/C:/Users/
 - [[True where the tool is certainly more than `margin` away at every step.]] - `rationale_for` [EXTRACTED]
 - [[ndarray]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_336
+#graphify/code #graphify/EXTRACTED #community/Community_235

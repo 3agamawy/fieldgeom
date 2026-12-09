@@ -28,9 +28,9 @@ std::string plus(double v) {
 ## Connections
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[dot-write()_1]] - `calls` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
+- [[along()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[number()_3]] - `calls` [EXTRACTED]
+- [[string_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_178

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 12"
-location: "L351"
+community: "Community 151"
+location: "L518"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_151
 ---
 
 # middle_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:351](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:351)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:518](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:518)
 
 ```cpp
 // A point of an edge away from its ends: the middle of an arc of a circle, or of the middle
@@ -47,4 +47,4 @@ Vec3 middle_of(const FaceSet::Data& d, const PEdge& e) {
 - [[point_at()]] - `calls` [INFERRED]
 - [[prepare_torus_rings()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_151

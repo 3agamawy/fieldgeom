@@ -1,8 +1,8 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
 community: "Community 153"
-location: "L671"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:671](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:671)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:81)
 
 ```cpp
-    double hi;
+  double hi = std::numeric_limits<double>::infinity();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[PatchFoot]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

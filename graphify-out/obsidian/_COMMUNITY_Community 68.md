@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[The same pieces and the same cuts as in the design's formula.]] - rationale - tools/race.py
 - [[Times Open CASCADE and CadQuery on the jobs that benchengine_race.cpp times…]] - rationale - tools/race.py
-- [[build()_1]] - code - tools/race.py
+- [[build()_2]] - code - tools/race.py
 - [[cadquery]] - concept
 - [[cq_ask()]] - code - tools/race.py
 - [[cq_join()]] - code - tools/race.py
@@ -51,7 +51,7 @@ Where its members come from:
 - [[race.py]] - code - tools/race.py
 - [[run()_8]] - code - tools/race.py
 - [[struct]] - concept
-- [[walk()_1]] - code - tools/race.py
+- [[walk()_2]] - code - tools/race.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,7 +63,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 326]]
 - 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes

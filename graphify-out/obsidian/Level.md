@@ -60,7 +60,7 @@ struct Level {
 - [[place_5]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
 - [[upper_2]] - `defines` [EXTRACTED]
-- [[use_2]] - `defines` [EXTRACTED]
+- [[use_3]] - `defines` [EXTRACTED]
 - [[use0]] - `defines` [EXTRACTED]
 - [[vote_1]] - `defines` [EXTRACTED]
 - [[vote0]] - `defines` [EXTRACTED]

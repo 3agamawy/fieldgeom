@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 222
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,25 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-data()_1]] - code - include/fieldgeom/brep/face_set.h
-- [[FaceSet_9]] - code
+- [[dot-around()_1]] - code - bench/freeform_trial.cpp
+- [[dot-grow()_3]] - code - bench/freeform_trial.cpp
+- [[dot-part()]] - code - bench/freeform_trial.cpp
+- [[FaceSet_10]] - code
 - [[Foot_3]] - code - bench/freeform_trial.cpp
+- [[Part_9]] - code
 - [[Query]] - code - bench/freeform_trial.h
-- [[Settings_1]] - code - bench/freeform_trial.cpp
 - [[at_18]] - code - bench/freeform_trial.h
-- [[check_1]] - code - bench/freeform_trial.cpp
-- [[edge_10]] - code - bench/freeform_trial.h
-- [[hi_5]] - code - bench/freeform_trial.cpp
-- [[lo_5]] - code - bench/freeform_trial.cpp
-- [[main()_3]] - code - bench/freeform_trial.cpp
+- [[edge_11]] - code - bench/freeform_trial.h
+- [[hi_7]] - code - bench/freeform_trial.cpp
+- [[lo_7]] - code - bench/freeform_trial.cpp
 - [[measure()]] - code - bench/freeform_trial.cpp
 - [[nearest()_1]] - code - bench/freeform_trial.cpp
-- [[points_10]] - code - bench/freeform_trial.cpp
-- [[run()_3]] - code - bench/freeform_trial.cpp
 - [[side_11]] - code - bench/freeform_trial.cpp
-- [[size_t_23]] - code
-- [[string_41]] - code
-- [[timed()_1]] - code - bench/freeform_trial.cpp
+- [[span_16]] - code
+- [[uint32_t_42]] - code
+- [[vector_58]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,18 +40,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 284]]
-- 4 edges to [[_COMMUNITY_Community 140]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 11 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 280]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 308]]
-- 1 edge to [[_COMMUNITY_Community 234]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[measure()]] - degree 11, connects to 4 communities
-- [[run()_3]] - degree 9, connects to 3 communities
-- [[nearest()_1]] - degree 8, connects to 3 communities
 - [[Query]] - degree 7, connects to 3 communities
-- [[dot-data()_1]] - degree 4, connects to 3 communities
+- [[dot-part()]] - degree 7, connects to 3 communities
+- [[nearest()_1]] - degree 8, connects to 2 communities
+- [[dot-grow()_3]] - degree 10, connects to 1 community

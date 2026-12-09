@@ -30,7 +30,7 @@ struct Case {
 - [[Shape_7]] - `references` [EXTRACTED]
 - [[at()]] - `references` [EXTRACTED]
 - [[cases()]] - `references` [EXTRACTED]
-- [[inside()_2]] - `references` [EXTRACTED]
+- [[inside()_1]] - `references` [EXTRACTED]
 - [[k]] - `defines` [EXTRACTED]
 - [[label()]] - `references` [EXTRACTED]
 - [[patches()]] - `references` [EXTRACTED]
@@ -38,6 +38,6 @@ struct Case {
 - [[query_points()]] - `references` [EXTRACTED]
 - [[sample_surface()]] - `references` [EXTRACTED]
 - [[shape_6]] - `defines` [EXTRACTED]
-- [[size_4]] - `defines` [EXTRACTED]
+- [[size_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_184

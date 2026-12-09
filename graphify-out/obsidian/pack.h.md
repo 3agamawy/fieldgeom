@@ -119,6 +119,6 @@ Opening comment:
 - [[span_34]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[string_view_37]] - `imports` [EXTRACTED]
-- [[up()_1]] - `contains` [EXTRACTED]
+- [[up()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_284

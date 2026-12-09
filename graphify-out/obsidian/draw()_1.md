@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 259"
-location: "L137"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:137](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:137)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:138](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:138)
 
 ```text
   const draw = async () => {
@@ -26,8 +26,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:137](vscode://file/C:/Users/
       if (r && port.current) {
         port.current.setSolid(r);
         setSolid(r);
-        const at = openedAt.get(model);
-        if (at !== undefined) setTimes((t) => ({ ...t, solid: d.done! - at }));
+        setTimes(timings.mark(model, 'solid', d.done!));
         await learn();
       }
     } catch (e) {

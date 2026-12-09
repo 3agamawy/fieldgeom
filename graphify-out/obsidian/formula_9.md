@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 315"
-location: "L33"
+community: "Community 296"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_296
 ---
 
 # formula
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:33)
+in [[simulator.cpp]] · [src/api/simulator.cpp:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:34)
 
 ```cpp
-  double reach;  // a ball of this radius around the centre holds the part
-  Formula formula;
+  compile::Formula formula;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `defines` [EXTRACTED]
-- [[TEST()_20]] - `calls` [EXTRACTED]
+- [[Version_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_296

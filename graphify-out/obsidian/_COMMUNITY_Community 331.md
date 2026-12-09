@@ -15,14 +15,14 @@ Where its members come from:
 
 ## Members
 - [[Answer_2]] - code - bench/freeform_trial.h
-- [[hi_17]] - code - bench/freeform_trial.h
+- [[hi_16]] - code - bench/freeform_trial.h
 - [[int8_t]] - code
-- [[lo_18]] - code - bench/freeform_trial.h
+- [[lo_17]] - code - bench/freeform_trial.h
 - [[looks_1]] - code - bench/freeform_trial.h
 - [[open_5]] - code - bench/freeform_trial.h
 - [[side_16]] - code - bench/freeform_trial.h
 - [[uint16_t_2]] - code
-- [[uint8_t_7]] - code
+- [[uint8_t_4]] - code
 
 ## Live Query (requires Dataview plugin)
 

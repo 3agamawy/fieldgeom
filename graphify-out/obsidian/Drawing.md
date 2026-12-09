@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 107"
-location: "L13"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:13)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:14](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:14)
 
 ```text
 // What stays when another file is shown and this one comes back. A drawing goes on meanwhile.

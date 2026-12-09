@@ -35,9 +35,9 @@ struct SurfaceCloud {
 - [[cover_3]] - `defines` [EXTRACTED]
 - [[grown_2]] - `defines` [EXTRACTED]
 - [[nearest()_2]] - `references` [EXTRACTED]
-- [[points_11]] - `defines` [EXTRACTED]
+- [[points_12]] - `defines` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 - [[surface_cloud()]] - `references` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

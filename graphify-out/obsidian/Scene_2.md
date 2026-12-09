@@ -51,8 +51,8 @@ class Scene:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__del__()_1]] - `method` [EXTRACTED]
-- [[dot-__init__()_8]] - `method` [EXTRACTED]
+- [[dot-__del__()_2]] - `method` [EXTRACTED]
+- [[dot-__init__()_9]] - `method` [EXTRACTED]
 - [[dot-changed()]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `references` [EXTRACTED]
 - [[dot-load()_4]] - `references` [EXTRACTED]

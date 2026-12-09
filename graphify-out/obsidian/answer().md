@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 314"
+community: "Community 286"
 location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_286
 ---
 
 # answer()
@@ -90,10 +90,10 @@ __device__ Answer answer(const View& v, const double4& query) {
 
 ## Connections
 - [[View_2]] - `references` [EXTRACTED]
-- [[ask()_3]] - `calls` [EXTRACTED]
+- [[ask()_2]] - `calls` [EXTRACTED]
 - [[double4]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
 - [[search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_314
+#graphify/code #graphify/EXTRACTED #community/Community_286

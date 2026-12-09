@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 32"
+community: "Community 239"
 location: "L696"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_239
 ---
 
 # works
@@ -24,4 +24,4 @@ in [[service.cpp]] · [apps/service/service.cpp:696](vscode://file/C:/Users/3aga
 ## Connections
 - [[impl_]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_239

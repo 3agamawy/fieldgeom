@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 37
 ---
 
 # Community 4
 
-**Members:** 40 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,7 +15,7 @@ Where its members come from:
 
 ## Members
 - [[AXES]] - code - apps/web/src/workspace.tsx
-- [[BOUND_3]] - code - apps/web/src/look.ts
+- [[BOUND_2]] - code - apps/web/src/look.ts
 - [[CAP]] - code - apps/web/src/look.ts
 - [[Chosen_1]] - code - apps/web/src/viewport.ts
 - [[Cut]] - code - apps/web/src/viewport.ts
@@ -45,12 +45,9 @@ Where its members come from:
 - [[look.ts]] - code - apps/web/src/look.ts
 - [[mm()_1]] - code - apps/web/src/look.ts
 - [[niceStep()]] - code - apps/web/src/look.ts
-- [[openedAt]] - code - apps/web/src/workspace.tsx
 - [[plane()]] - code - apps/web/src/look.ts
 - [[point()_2]] - code - apps/web/src/look.ts
-- [[readPoint()]] - code - apps/web/src/look.ts
-- [[ref_node_assert]] - concept
-- [[ref_node_test]] - concept
+- [[timings_1]] - code - apps/web/src/workspace.tsx
 - [[unit()_6]] - code - apps/web/src/look.ts
 - [[viewport.ts]] - code - apps/web/src/viewport.ts
 - [[workspace.tsx]] - code - apps/web/src/workspace.tsx
@@ -64,15 +61,15 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 19 edges to [[_COMMUNITY_Community 107]]
+- 14 edges to [[_COMMUNITY_Community 259]]
 - 13 edges to [[_COMMUNITY_Community 98]]
-- 12 edges to [[_COMMUNITY_Community 259]]
 - 9 edges to [[_COMMUNITY_Community 252]]
+- 4 edges to [[_COMMUNITY_Community 277]]
 - 2 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[workspace.tsx]] - degree 47, connects to 5 communities
+- [[workspace.tsx]] - degree 49, connects to 6 communities
 - [[look.ts]] - degree 31, connects to 4 communities
+- [[look.test.ts]] - degree 14, connects to 4 communities
 - [[viewport.ts]] - degree 28, connects to 3 communities
-- [[look.test.ts]] - degree 14, connects to 2 communities
 - [[mm()_1]] - degree 8, connects to 2 communities

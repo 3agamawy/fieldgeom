@@ -1,12 +1,12 @@
 ---
 source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 216"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_216
+  - community/Community_40
 ---
 
 # feature/check.cpp
@@ -520,7 +520,7 @@ Opening comment:
 - [[L4 a face is looked at by sampling the field (20,000 seeded points per primitive, 72 sectors of 5 degrees); an opening narrower than 10 degrees can be missed]] - `rationale_for` [INFERRED]
 - [[L5 not checked is a state of its own and is never reported as ok]] - `rationale_for` [INFERRED]
 - [[LeafTally]] - `contains` [EXTRACTED]
-- [[Numbers_3]] - `imports` [EXTRACTED]
+- [[Numbers_2]] - `imports` [EXTRACTED]
 - [[One static library, fieldgeom, with sources grouped by module; the layering test, not separate targets, checks which module may include which]] - `references` [EXTRACTED]
 - [[Tally]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -528,7 +528,7 @@ Opening comment:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[coverage()]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
-- [[face_count()]] - `contains` [EXTRACTED]
+- [[face_count()_1]] - `contains` [EXTRACTED]
 - [[face_exists()]] - `contains` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_text()]] - `contains` [EXTRACTED]
@@ -549,4 +549,4 @@ Opening comment:
 - [[state_name()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_216
+#graphify/code #graphify/EXTRACTED #community/Community_40

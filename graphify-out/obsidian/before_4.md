@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/brep/brick_patch.h"
 type: "code"
-community: "Community 72"
-location: "L113"
+community: "Community 60"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_60
 ---
 
 # before
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:113)
+in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:45)
 
 ```cpp
-  GpuUse before;
+  float band;  // the true boundary is within this of it
+  std::uint32_t before, after;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Chosen]] - `defines` [EXTRACTED]
+- [[TrimSide]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_60

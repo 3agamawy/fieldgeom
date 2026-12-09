@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 178"
-location: "L244"
+community: "Community 177"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_177
 ---
 
 # along()
@@ -14,42 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:244](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:244)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:55)
 
 ```cpp
-// The distance along `d` from `from`: "x - 4", or "0.6*x + 0.8*z - 2". `even`: only its size
-// counts.
-std::string along(Vec3 d, Vec3 from, bool even) {
-  constexpr double kTiny = 1e-12;
-  const std::array<double, 3> c{d.x, d.y, d.z};
-  if (even) {
-    for (const double v : c) {
-      if (std::fabs(v) <= kTiny) continue;
-      if (v < 0.0) return along(-d, from, false);
-      break;
-    }
-  }
-  std::string out;
-  for (std::size_t i = 0; i < 3; ++i) {
-    if (std::fabs(c[i]) <= kTiny) continue;
-    out += out.empty() ? (c[i] < 0.0 ? "-" : "") : (c[i] < 0.0 ? " - " : " + ");
-    const std::string n = number(std::fabs(c[i]), 1e12);
-    if (n != "1") out += n + "*";
-    out += "xyz"[i];
-  }
-  return out + plus(-dot(d, from));
-}
+Vec3 along(Vec3 v) { return v / norm(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
-- [[from_axis()]] - `calls` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[number()_2]] - `calls` [EXTRACTED]
-- [[plus()]] - `calls` [EXTRACTED]
-- [[string_25]] - `references` [EXTRACTED]
+- [[arc_frame()]] - `calls` [EXTRACTED]
+- [[draw_out()]] - `calls` [EXTRACTED]
+- [[shell_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_177

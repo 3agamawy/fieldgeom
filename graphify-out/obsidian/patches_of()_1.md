@@ -29,7 +29,6 @@ brick::Patches patches_of(const brick::Tables& t) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-freeform()_1]] - `calls` [INFERRED]
 - [[Bricksview()]] - `calls` [EXTRACTED]
 - [[Patches]] - `references` [EXTRACTED]
 - [[Tables_5]] - `references` [EXTRACTED]

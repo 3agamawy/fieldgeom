@@ -28,7 +28,7 @@ Where its members come from:
 - [[devDependencies]] - code - apps/web/package.json
 - [[esbuild]] - concept - apps/web/package.json
 - [[esbuild@]] - code - apps/web/package.json
-- [[name_37]] - code - apps/web/package.json
+- [[name_38]] - code - apps/web/package.json
 - [[package.json]] - code - apps/web/package.json
 - [[packages]] - code - apps/web/build.mjs
 - [[private]] - code - apps/web/package.json

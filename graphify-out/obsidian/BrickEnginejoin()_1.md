@@ -37,7 +37,7 @@ std::unique_ptr<BrickEngine> BrickEngine::join(std::vector<std::shared_ptr<Brick
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[Place_8]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[shared_ptr_23]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
 - [[span_6]] - `references` [EXTRACTED]
 - [[string_70]] - `references` [EXTRACTED]
 - [[unique_ptr_11]] - `references` [EXTRACTED]

@@ -108,6 +108,6 @@ tags:
 - [[PatchCrossing]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchRay]] - `method` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

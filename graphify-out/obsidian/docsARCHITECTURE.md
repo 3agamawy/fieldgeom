@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,610 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,621 lines
 
 Recent commits:
 
+- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
 - 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
 - 2026-12-06 · `7f336c1ba` · docs: step 3 report, decisions and status
 - 2026-12-06 · `b1a776440` · docs: part 2d as built, its report and decisions E1 to E15
-- 2026-12-05 · `536867b9f` · docs: step 2c as built, and its part of the report
-- and 8 earlier
+- and 9 earlier
 
 ### Full text
 
@@ -406,11 +406,22 @@ fillet patch. Anything else is not guessed at. The face becomes bound-only and i
 with the base circle as its only boundary: the face runs to the tip, and no vertex or edge marks
 it. Plane, cylinder and cone faces otherwise stay within the hull of their edges, and this is the
 one exception. At the apex every straight line of the cone starts, so the in-trim test follows one
-of three fixed ones and takes the first that can be decided. The face's box takes in the apex
-unless that test says for certain that the
-apex is outside, and the box that `fg inspect` reports adds the apex when the face's loops go
-around the axis an odd number of times. The check against real files found this case (fixture
-`cone_bare_apex.stp`).
+of three fixed ones and takes the first that can be decided. The check against real files found
+this case (fixture `cone_bare_apex.stp`).
+
+**The box of a face** (`plans/VIEWER_FIXES.md`, item 1) is the box of its edges: of the stretch
+each edge covers, never of its whole curve, since a short edge on a long ellipse was found to give
+a box metres tall. A cylinder or a cone face is also cut down to the band of its surface between
+its lowest and highest boundary point. The box takes in the apex of a cone only when the apex may
+belong to the face. That is decided once, when the solid is prepared: when the boundary keeps well
+clear of the apex and lies on one half of the cone, the apex belongs to the face exactly when the
+boundary goes around the axis an odd number of times, counted on pieces of the edges that each turn
+less than half a turn about the axis. The same answer serves the in-trim test for every point of
+the surface nearer to the apex than half that clearance (fixture `cone_two_cuts.stp`, whose cut
+takes the apex away). Otherwise the apex is taken in unless the in-trim test says for certain that
+it is outside. The box is grown by the solid's gap and the rounding of frames, as the slack is
+(section 4.5), and the box that `fg inspect` reports also adds the apex when the face's loops go
+around the axis an odd number of times. Spheres and tori still get the box of the whole surface.
 
 **As built in part 2d: edges on B-spline curves, hyperbolas and parabolas** (`DECISIONS.md`, E1 to
 E12). Where a path's plane cuts such an edge is again a root of a polynomial on each Bezier piece.

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_ray.cpp"
 type: "code"
-community: "Community 284"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_40
 ---
 
 # patch_ray.cpp
@@ -342,4 +342,4 @@ Opening comment:
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_40

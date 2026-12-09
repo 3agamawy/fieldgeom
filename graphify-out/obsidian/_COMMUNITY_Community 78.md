@@ -1,11 +1,11 @@
 ---
 type: community
-members: 36
+members: 45
 ---
 
 # Community 78
 
-**Members:** 36 nodes
+**Members:** 45 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,42 +14,51 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Classifier()]] - code - src/graph/graph.cpp
-- [[dot-active_inputs()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_face_set()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-add_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-classify()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_node_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-next_param_id()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-restore()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-validate()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-value()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_node()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-with_param()]] - code - include/fieldgeom/graph/graph.h
-- [[dot-without_node()]] - code - include/fieldgeom/graph/graph.h
-- [[Graph]] - code - include/fieldgeom/graph/graph.h
-- [[Graphclassify()]] - code - src/graph/graph.cpp
-- [[Graphwithout_node()]] - code - src/graph/graph.cpp
-- [[Kind_28]] - code
-- [[NodeId]] - code - include/fieldgeom/graph/graph.h
-- [[box()_3]] - code - tests/oracle_test.cpp
-- [[box_between()]] - code - tests/brep_support.h
-- [[build()_2]] - code - tests/eval_test.cpp
-- [[combine()]] - code - tests/oracle_test.cpp
-- [[cone()]] - code - tests/oracle_test.cpp
-- [[cylinder()]] - code - tests/oracle_test.cpp
-- [[cylinder_at()]] - code - tests/brep_support.h
-- [[half_space()]] - code - tests/brep_support.h
-- [[moved()_2]] - code - tests/brep_support.h
-- [[mt19937_64_15]] - code
-- [[next_node_]] - code - include/fieldgeom/graph/graph.h
-- [[next_param_]] - code - include/fieldgeom/graph/graph.h
-- [[part_twin()]] - code - tests/assembly_test.cpp
-- [[random_design()]] - code - tests/boundary_test.cpp
-- [[shared_ptr_35]] - code
-- [[uint64_t_38]] - code
-- [[v_12]] - code - include/fieldgeom/graph/graph.h
-- [[vector_111]] - code
+- [[A1 one more real STEP file is wanted, a part with freeform surfaces]] - concept - docs/OPEN_QUESTIONS.md
+- [[A2 which CAD systems and STEP exporters do the customers use]] - concept - docs/OPEN_QUESTIONS.md
+- [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - concept - docs/OPEN_QUESTIONS.md
+- [[Assemblies a union of Transform nodes over shared FaceSet nodes; touching parts report bound-only]] - concept - docs/ARCHITECTURE.md
+- [[B2 Node.js with npm install, before P4]] - concept - docs/OPEN_QUESTIONS.md
+- [[B4 pass criteria for P3 to P6 go on without waiting while they stay within the test plan]] - concept - docs/OPEN_QUESTIONS.md
+- [[C1 where does the GPU run for customers Four options workstation, hosted, on-site server, WebGPU]] - concept - docs/OPEN_QUESTIONS.md
+- [[C3 the NanoVDB licence is Apache 2.0; nothing is built on it]] - concept - docs/OPEN_QUESTIONS.md
+- [[C5 matching faces between two exports of the same part]] - concept - docs/OPEN_QUESTIONS.md
+- [[Consumer cards run float64 at 132 to 164 speed; the H200 runs it at half speed and could run the float64 reference directly]] - rationale - docs/interactives/w09-gpu-generations.html
+- [[Decisions inside the P2 spec that the user may change sign method, B-spline edge curves, inside-out shells, contacts]] - concept - docs/specs/P2.md
+- [[Deliberately left open (section 16)]] - concept - docs/ARCHITECTURE.md
+- [[Entity groups and their treatment read, recognized for P5, unsupported, ignored by design]] - concept - docs/specs/P1.md
+- [[F15 the test on real files prints one line per folder under samples, never a line per file]] - rationale - docs/DECISIONS.md
+- [[Faces that cannot be evaluated exactly yet are kept as bound-only faces with a certified bounding volume]] - rationale - docs/ARCHITECTURE.md
+- [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - concept - docs/ARCHITECTURE.md
+- [[GATE 1 stop after P6 for the review of Phase 1]] - concept - docs/PROJECT_BRIEF.md
+- [[Hook P3 nothing above the backend interface knows the GPU technology; cache builds are cancellable jobs]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Hook P6 the census of real files and the data to match faces between two exports]] - concept - docs/PRODUCT_ROADMAP.md
+- [[Large models one mesh per part, coarse first and refined as jobs, binary transfer by content hash]] - concept - docs/ARCHITECTURE.md
+- [[Leaf-level instructions the tape is made of whole leaves, not arithmetic]] - rationale - docs/ARCHITECTURE.md
+- [[Local service plus browser UI as the default, to confirm or counter in ARCHITECTURE]] - concept - docs/archive/PROJECT_BRIEF_v2_step_first_draft.md
+- [[MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)]] - concept - docs/ARCHITECTURE.md
+- [[N12 a face that cannot be evaluated exactly yet is kept as a bound-only face with a certified bounding volume]] - rationale - docs/DECISIONS.md
+- [[N2 tape instructions are whole primitives, not arithmetic operations]] - rationale - docs/DECISIONS.md
+- [[Node.js and npm are not installed; needed for P4]] - concept - docs/ENVIRONMENT.md
+- [[Not given yet a stable face name across re-imports, and names for the pieces of a split face]] - concept - docs/ARCHITECTURE.md
+- [[One interface for every leaf leaf_eval and leaf_range]] - rationale - docs/ARCHITECTURE.md
+- [[Outline of the checks for P3 to P6 (not criteria yet)]] - concept - docs/specs/TEST_PLAN.md
+- [[P2 criterion 18 assemblies, with contacts reported as bound-only]] - concept - docs/specs/P2.md
+- [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - concept - docs/PROJECT_BRIEF.md
+- [[P6 hardening on real files]] - concept - docs/PROJECT_BRIEF.md
+- [[Platform a web application; the service runs locally in Phase 1]] - rationale - docs/PROJECT_BRIEF.md
+- [[The web application (section 13)]] - concept - docs/ARCHITECTURE.md
+- [[Ties are broken by the lower leaf index, and inside a face set by the lower face index]] - rationale - docs/ARCHITECTURE.md
+- [[Transforms are folded into leaves, so evaluation never walks a transform stack]] - concept - docs/ARCHITECTURE.md
+- [[U12 naming of faces that an edit splits or merges is done in M7]] - rationale - docs/DECISIONS.md
+- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - rationale - docs/DECISIONS.md
+- [[U6 ties on coincident and tangent surfaces are broken by index and reported as bound-only]] - rationale - docs/DECISIONS.md
+- [[U9 the platform is a web application]] - rationale - docs/DECISIONS.md
+- [[Waiting on the user GATE S1, A3, A5, real files, CAD systems, CUDA, Node.js]] - concept - docs/TASKS.md
+- [[Where customer CAD files are stored in Phase 1 nothing leaves the machine; loopback only, with a random token]] - concept - docs/ARCHITECTURE.md
+- [[Where the GPU runs for customers (not decided) workstation, hosted, customer server, WebGPU]] - concept - docs/ARCHITECTURE.md
+- [[Where the GPU runs for customers is not decided]] - concept - docs/PROJECT_BRIEF.md
+- [[docsOPEN_QUESTIONS]] - document - docs/OPEN_QUESTIONS.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,46 +68,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 33]]
-- 21 edges to [[_COMMUNITY_Community 35]]
-- 9 edges to [[_COMMUNITY_Community 219]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 240]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 5 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 178]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 254]]
-- 4 edges to [[_COMMUNITY_Community 216]]
-- 4 edges to [[_COMMUNITY_Community 320]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 230]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 261]]
-- 2 edges to [[_COMMUNITY_Community 290]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 328]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 272]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 18 edges to [[_COMMUNITY_Community 168]]
+- 13 edges to [[_COMMUNITY_Community 204]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 133]]
+- 8 edges to [[_COMMUNITY_Community 293]]
+- 8 edges to [[_COMMUNITY_Community 47]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 200]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 167]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[Graph]] - degree 100, connects to 26 communities
-- [[NodeId]] - degree 67, connects to 23 communities
-- [[cylinder_at()]] - degree 8, connects to 5 communities
-- [[moved()_2]] - degree 8, connects to 4 communities
-- [[box_between()]] - degree 7, connects to 3 communities
+- [[docsOPEN_QUESTIONS]] - degree 20, connects to 7 communities
+- [[P5 freeform faces (trimmed B-spline surfaces with certified lower bounds)]] - degree 13, connects to 6 communities
+- [[A3 should B-spline edge curves be handled before P5 Recommendation yes]] - degree 14, connects to 4 communities
+- [[P6 hardening on real files]] - degree 11, connects to 4 communities
+- [[U16 the user's own STEP files are private and secret and stay on this computer only]] - degree 7, connects to 4 communities

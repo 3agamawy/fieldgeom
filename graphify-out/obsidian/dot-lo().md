@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/interval.h"
 type: "code"
-community: "Community 12"
+community: "Community 322"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_12
+  - community/Community_322
 ---
 
 # .lo()
@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-box()_2]] - `calls` [INFERRED]
+- [[dot-box()_3]] - `calls` [INFERRED]
 - [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
 - [[dot-offer()]] - `calls` [INFERRED]
 - [[dot-one_root()]] - `calls` [INFERRED]
@@ -70,12 +70,12 @@ tags:
 - [[roots()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[side_by_nearest()]] - `calls` [INFERRED]
-- [[sign_of()]] - `calls` [INFERRED]
 - [[sign_of()_1]] - `calls` [INFERRED]
+- [[sign_of()]] - `calls` [INFERRED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_along_ring()]] - `calls` [INFERRED]
 - [[torus_to_ring()]] - `calls` [INFERRED]
 - [[width()]] - `calls` [INFERRED]
 - [[with_sign_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_12
+#graphify/code #graphify/INFERRED #community/Community_322

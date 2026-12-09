@@ -27,9 +27,9 @@ enum class Op : std::uint8_t { Leaf, Min, Max, Neg, Offset, MinRange, MaxRange }
 ## Connections
 - [[Instr]] - `references` [EXTRACTED]
 - [[Leaf_18]] - `case_of` [EXTRACTED]
-- [[Max_2]] - `case_of` [EXTRACTED]
+- [[Max_3]] - `case_of` [EXTRACTED]
 - [[MaxRange]] - `case_of` [EXTRACTED]
-- [[Min_2]] - `case_of` [EXTRACTED]
+- [[Min_3]] - `case_of` [EXTRACTED]
 - [[MinRange]] - `case_of` [EXTRACTED]
 - [[Neg]] - `case_of` [EXTRACTED]
 - [[Offset_1]] - `case_of` [EXTRACTED]

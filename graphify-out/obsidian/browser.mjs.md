@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 237 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 256 lines
 
 Recent commits:
 
@@ -30,7 +30,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (237 lines)
+> [!abstract]- Full source (256 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -248,8 +248,27 @@ Opening comment:
 >     await until(has('Made by', '#readout'));
 >     await picture('11_design');
 >
->     // Closed means gone, and a reload finds what is still open.
+>     // The times of a file count from the start of its own load, and a tab that comes back keeps them.
 >     const count = () => run(`fetch('/api/v1/state').then((r) => r.json()).then((s) => s.models.length)`);
+>     const outlineAfter = async () => Number(/Outline after ([0-9.]+) s/.exec(await times())?.[1]);
+>     await open(resolve(data, 'step/cylinder_seam.stp'));
+>     await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('Outline after')}`, 'the first of two');
+>     const first = await outlineAfter();
+>     await pause(5000);
+>     await open(resolve(data, 'step/torus.stp'));
+>     await until(`${has('torus.stp', 'aside h1')} && ${has('Outline after')}`, 'the second of two');
+>     const second = await outlineAfter();
+>     console.log('outline after', first, 's, and', second, 's for a file opened 5 s later');
+>     assert.ok(second < 5, `the second file counts from its own start: ${second} s`);
+>     await press('cylinder_seam.stp', 'nav');
+>     await until(`${has('cylinder_seam.stp', 'aside h1')} && ${has('Outline after')}`, 'the first again');
+>     assert.equal(await outlineAfter(), first, 'a tab that comes back keeps its times');
+>     for (const name of ['cylinder_seam.stp', 'torus.stp']) {
+>       await run(`document.querySelector('[aria-label="Close ${name}"]').click()`);
+>     }
+>     for (let i = 0; i < 40 && (await count()) !== 5; ++i) await pause(50);
+>
+>     // Closed means gone, and a reload finds what is still open.
 >     assert.equal(await count(), 5);
 >     await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
 >     for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);

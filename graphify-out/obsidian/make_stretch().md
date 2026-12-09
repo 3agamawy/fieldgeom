@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L26"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:26)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:27)
 
 ```cpp
 // The stretch of its curve that an edge covers, from the vertex where the parameter is lowest.

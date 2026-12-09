@@ -17,8 +17,8 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_5]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[extract()]] - `references` [EXTRACTED]
+- [[dot-Cutter()]] - `references` [EXTRACTED]
+- [[Cutter]] - `references` [EXTRACTED]
+- [[cut_at_faces()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

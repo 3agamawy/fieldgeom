@@ -15,11 +15,10 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> Where the rule cannot decide: an edge or vertex where two faces fold back onto each other, so that
-> their normals cancel. Such features are found at import and marked. For a closest point on one of
-> them the leaf uses the fallback.
+> `p` is outside when `(p - q) . normal > 0`. STEP states which faces share each edge and vertex, so
+> nothing has to be searched for or inferred.
 
-Open in VS Code: [docs/ARCHITECTURE.md:424](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:424)
+Open in VS Code: [docs/ARCHITECTURE.md:425](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:425)
 <!-- context:end -->
 
 ## Connections

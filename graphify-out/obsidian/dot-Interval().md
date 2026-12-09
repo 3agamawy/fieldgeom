@@ -23,6 +23,6 @@ tags:
 
 ## Connections
 - [[Interval]] - `method` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

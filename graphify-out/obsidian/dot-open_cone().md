@@ -33,7 +33,7 @@ in [[formula.cpp]] · [src/compile/formula.cpp:430](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-open_faces()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
-- [[Shape_13]] - `references` [EXTRACTED]
-- [[uint32_t_53]] - `references` [EXTRACTED]
+- [[Shape_12]] - `references` [EXTRACTED]
+- [[uint32_t_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

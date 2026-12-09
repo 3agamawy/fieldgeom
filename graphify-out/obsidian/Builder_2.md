@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L554"
+location: "L721"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:554](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:554)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:721](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:721)
 
 ```cpp
 struct Builder {
@@ -98,7 +98,7 @@ struct Builder {
     }
     return why;
 ```
-*… 320 more lines: [src/brep/face_set_build.cpp:554-953](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:554)*
+*… 320 more lines: [src/brep/face_set_build.cpp:721-1120](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:721)*
 <!-- context:end -->
 
 ## Connections
@@ -117,8 +117,8 @@ struct Builder {
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

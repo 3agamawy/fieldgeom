@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 293"
+community: "Community 2"
 location: "L789"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_2
 ---
 
 # Pruning rule: a child is dropped only when its lower bound exceeds the smallest upper bound
@@ -16,14 +16,15 @@ tags:
 
 **Why:** Results with culling are identical to results without, because nothing that could affect a result is removed
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.2 The witness check
-> Let `p` be the query point and let the winning leaf at `p` be `w`, with an EXACT class on the side
-> `p` is on. Let `q` be a closest point to `p` on the surface of `w`, which every leaf returns. Walk
-> from `w` up to the root. At each min node on the way, every other child must be positive at `q` by
-> more than a margin. At each max node, every other child must be negative at `q` by more than the
-> margin. The margin is the position error of `q` plus the error bounds of the sibling values.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
+> For a min node over a region, child `j` is dropped when its lower bound over the region is strictly
+> greater than the smallest upper bound among the children. For a max node, the mirror rule. A
+> dropped child can never win anywhere in the region, not even on a tie, so evaluating the pruned
+> program gives the same value, the same winner and the same patch id as evaluating the full one.
+> This is the rule in Keeter 2020 applied to leaves. Barbier 2025 arrives at the same rule from
+> values at the cell centre and confirms that the pruned tree is value-preserving.
 
-Open in VS Code: [docs/ARCHITECTURE.md:789](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:789)
+Open in VS Code: [docs/ARCHITECTURE.md:899](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:899)
 
 Groups it belongs to:
 
@@ -43,4 +44,4 @@ Groups it belongs to:
 - [[The fourteen positions that needed approval]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_293
+#graphify/rationale #graphify/EXTRACTED #community/Community_2

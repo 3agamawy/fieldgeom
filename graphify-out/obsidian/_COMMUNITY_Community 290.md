@@ -42,8 +42,8 @@ Where its members come from:
 - [[mutex__5]] - code - include/fieldgeom/api/scene.h
 - [[occurrences_1]] - code - include/fieldgeom/api/scene.h
 - [[program_4]] - code - include/fieldgeom/api/scene.h
-- [[root_3]] - code - include/fieldgeom/api/scene.h
-- [[shared_ptr_19]] - code
+- [[root_5]] - code - include/fieldgeom/api/scene.h
+- [[shared_ptr_20]] - code
 - [[solids_7]] - code - include/fieldgeom/api/scene.h
 - [[tried__1]] - code - include/fieldgeom/api/scene.h
 - [[why__1]] - code - include/fieldgeom/api/scene.h
@@ -56,28 +56,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
+- 5 edges to [[_COMMUNITY_Community 44]]
 - 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 261]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 248]]
+- 4 edges to [[_COMMUNITY_Community 261]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 84]]
 - 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 221]]
 - 1 edge to [[_COMMUNITY_Community 228]]
 - 1 edge to [[_COMMUNITY_Community 337]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[Scene]] - degree 30, connects to 10 communities
-- [[DesignFaces]] - degree 26, connects to 7 communities
+- [[Scene]] - degree 30, connects to 9 communities
+- [[DesignFaces]] - degree 26, connects to 6 communities
 - [[dot-field()_1]] - degree 10, connects to 5 communities
 - [[dot-exact()_1]] - degree 7, connects to 3 communities
 - [[Sceneno_faces()]] - degree 4, connects to 2 communities

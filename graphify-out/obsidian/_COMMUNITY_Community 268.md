@@ -14,17 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Options]] - code - bench/harness.h
-- [[ParseOutcome]] - code - bench/harness.cpp
-- [[commit]] - code - bench/harness.h
-- [[error_4]] - code - bench/harness.cpp
-- [[filter]] - code - bench/harness.h
-- [[help]] - code - bench/harness.cpp
-- [[list_2]] - code - bench/harness.h
-- [[options_2]] - code - bench/harness.cpp
-- [[out_path]] - code - bench/harness.h
-- [[parse_arguments()]] - code - bench/harness.cpp
-- [[repetitions_1]] - code - bench/harness.h
+- [[Determinism]] - code
+- [[Status_8]] - code
+- [[TEST()_13]] - code - tests/determinism_test.cpp
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[points_around()_1]] - code - tests/determinism_test.cpp
+- [[put()_1]] - code - tests/determinism_test.cpp
+- [[string_56]] - code
+- [[uint64_t_23]] - code
+- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[vector_73]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,12 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 262]]
-- 3 edges to [[_COMMUNITY_Community 327]]
-- 2 edges to [[_COMMUNITY_Community 280]]
-- 1 edge to [[_COMMUNITY_Community 251]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 250]]
 
 ## Top bridge nodes
-- [[Options]] - degree 11, connects to 4 communities
-- [[ParseOutcome]] - degree 7, connects to 2 communities
-- [[parse_arguments()]] - degree 3, connects to 2 communities
+- [[put()_1]] - degree 10, connects to 5 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()_1]] - degree 6, connects to 3 communities
+- [[TEST()_13]] - degree 5, connects to 1 community
+- [[update_wanted()]] - degree 2, connects to 1 community

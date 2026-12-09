@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 284"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_284
+  - community/Community_12
 ---
 
 # face_set_data.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 202 lines
+File [src/brep/face_set_data.h](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h) · 207 lines
 
 Recent commits:
 
+- 2026-12-09 · `f60836531` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
@@ -32,7 +33,7 @@ Opening comment:
 // What a FaceSet holds after preparation. Internal to src/brep.
 ```
 
-> [!abstract]- Full source (202 lines)
+> [!abstract]- Full source (207 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -138,6 +139,11 @@ Opening comment:
 >   // the axis, `tube` its part of the turn about the tube's centre circle.
 >   Stretch around;
 >   Stretch tube;
+>   // Cone: whether the apex belongs to the face, decided once from how often the boundary goes
+>   // around the axis, and how near the boundary comes to the apex. A point of the surface nearer
+>   // to the apex than `apex_clear` is on the apex's side.
+>   Tri apex = Tri::Maybe;
+>   double apex_clear = 0.0;
 >   Box3 box;
 >   // The hierarchy over `trim`, for a face with many edges. Empty: the edges are gone through one
 >   // by one. nodes[0] is the root, and `order` holds positions in `trim`.
@@ -249,7 +255,6 @@ Opening comment:
 - [[TrimUse]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[both()]] - `contains` [EXTRACTED]
-- [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_normal()]] - `contains` [EXTRACTED]
@@ -263,6 +268,7 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[memory_6]] - `imports` [EXTRACTED]
+- [[model_31]] - `imports` [EXTRACTED]
 - [[nearest_on()_1]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[positive()]] - `contains` [EXTRACTED]
@@ -272,4 +278,4 @@ Opening comment:
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_284
+#graphify/code #graphify/EXTRACTED #community/Community_12

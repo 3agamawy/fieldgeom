@@ -31,7 +31,7 @@ struct PatchSpot {
 - [[u_6]] - `defines` [EXTRACTED]
 - [[uu_3]] - `defines` [EXTRACTED]
 - [[uv_4]] - `defines` [EXTRACTED]
-- [[v_10]] - `defines` [EXTRACTED]
+- [[v_12]] - `defines` [EXTRACTED]
 - [[vv_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_341

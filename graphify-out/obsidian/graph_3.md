@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/graph/shape.h"
 type: "code"
-community: "Community 328"
+community: "Community 33"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_328
+  - community/Community_33
 ---
 
 # graph
@@ -24,4 +24,4 @@ in [[shape.h]] · [include/fieldgeom/graph/shape.h:60](vscode://file/C:/Users/3a
 ## Connections
 - [[Shape]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_328
+#graphify/code #graphify/EXTRACTED #community/Community_33

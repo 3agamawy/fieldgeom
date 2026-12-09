@@ -17,9 +17,9 @@ Where its members come from:
 - [[dot-create()_1]] - code - src/api/formula_evaluator.h
 - [[dot-load()_1]] - code - src/api/formula_evaluator.h
 - [[Scene_21]] - code
-- [[shared_ptr_27]] - code
+- [[shared_ptr_28]] - code
 - [[since()_4]] - code - src/api/formula_evaluator.cpp
-- [[string_80]] - code
+- [[string_77]] - code
 - [[time_point_4]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -32,13 +32,14 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 40]]
 - 2 edges to [[_COMMUNITY_Community 148]]
-- 2 edges to [[_COMMUNITY_Community 142]]
 - 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 248]]
+- 1 edge to [[_COMMUNITY_Community 142]]
 - 1 edge to [[_COMMUNITY_Community 337]]
 - 1 edge to [[_COMMUNITY_Community 247]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
+- [[dot-create()_1]] - degree 9, connects to 5 communities
 - [[dot-load()_1]] - degree 6, connects to 5 communities
-- [[dot-create()_1]] - degree 9, connects to 4 communities
 - [[since()_4]] - degree 4, connects to 2 communities

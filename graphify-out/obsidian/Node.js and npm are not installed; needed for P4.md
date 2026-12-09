@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 293"
+community: "Community 78"
 location: "L49"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_78
 ---
 
 # Node.js and npm are not installed; needed for P4
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:49](vscode://file/C:/Users/3agamawy/fieldg
 - [[P4 upload and viewer, the first client of the engine API]] - `references` [EXTRACTED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_293
+#graphify/concept #graphify/EXTRACTED #community/Community_78

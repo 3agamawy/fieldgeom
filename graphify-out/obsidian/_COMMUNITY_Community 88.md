@@ -51,7 +51,7 @@ Where its members come from:
 - [[string_106]] - code
 - [[uint16_t_3]] - code
 - [[unique_ptr_19]] - code
-- [[vector_116]] - code
+- [[vector_118]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,18 +64,18 @@ SORT file.name ASC
 - 14 edges to [[_COMMUNITY_Community 109]]
 - 8 edges to [[_COMMUNITY_Community 266]]
 - 6 edges to [[_COMMUNITY_Community 225]]
+- 6 edges to [[_COMMUNITY_Community 3]]
 - 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 204]]
-- 3 edges to [[_COMMUNITY_Community 67]]
 - 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 133]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 338]]
-- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 204]]
 
 ## Top bridge nodes
 - [[Engine_1]] - degree 36, connects to 8 communities
-- [[ImportJob]] - degree 9, connects to 5 communities
+- [[ImportJob]] - degree 9, connects to 4 communities
 - [[ImporterRegistry]] - degree 16, connects to 3 communities
 - [[Engineload_file()]] - degree 8, connects to 3 communities
 - [[Engineimport_file()]] - degree 8, connects to 2 communities

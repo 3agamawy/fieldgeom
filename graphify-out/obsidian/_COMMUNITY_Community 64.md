@@ -43,14 +43,15 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 326]]
 - 4 edges to [[_COMMUNITY_Community 235]]
 - 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 241]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[sys]] - degree 9, connects to 5 communities
+- [[sys]] - degree 9, connects to 6 communities
 - [[fetch_refs.py]] - degree 12, connects to 2 communities
 - [[main()_10]] - degree 6, connects to 2 communities
 - [[test_fieldgeom.py]] - degree 6, connects to 2 communities

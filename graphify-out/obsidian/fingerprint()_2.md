@@ -52,11 +52,11 @@ Fingerprint fingerprint(const Model& model, std::uint32_t solid) {
 - [[code_of()]] - `calls` [EXTRACTED]
 - [[equation_text()]] - `calls` [INFERRED]
 - [[in_frame()]] - `calls` [EXTRACTED]
-- [[is_exact()_1]] - `calls` [INFERRED]
+- [[is_exact()]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[pointers_of()]] - `calls` [EXTRACTED]
 - [[seams_of()]] - `calls` [EXTRACTED]
 - [[seen_from()]] - `calls` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

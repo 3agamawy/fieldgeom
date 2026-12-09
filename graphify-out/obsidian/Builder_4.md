@@ -121,7 +121,7 @@ class Builder {
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_78]] - `references` [EXTRACTED]
-- [[uint64_t_37]] - `references` [EXTRACTED]
-- [[vector_110]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
+- [[vector_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

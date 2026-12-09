@@ -2,7 +2,7 @@
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
 community: "Community 151"
-location: "L599"
+location: "L766"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:599](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:599)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:766](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:766)
 
 ```cpp
   // Reads the loops of one face. Returns why they cannot bound an exact face, or nothing.
@@ -63,8 +63,8 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:599](vscode://file/C:/
 - [[Builder_2]] - `method` [EXTRACTED]
 - [[Face_6]] - `references` [EXTRACTED]
 - [[TrimUse]] - `references` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_24]] - `references` [EXTRACTED]
+- [[string_22]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

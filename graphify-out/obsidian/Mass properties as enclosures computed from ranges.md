@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | Engagement | volume enclosure and the engaged region of the tool surface | interval subdivision of space and of the tool surface (the surface map because force models consume it, Bank 2026) | C3 |
 
-Open in VS Code: [docs/ARCHITECTURE.md:1091](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1091)
+Open in VS Code: [docs/ARCHITECTURE.md:1102](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1102)
 <!-- context:end -->
 
 ## Connections

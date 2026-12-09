@@ -41,8 +41,8 @@ struct Report {
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[references]] - `defines` [EXTRACTED]
 - [[states]] - `defines` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
-- [[vector_95]] - `references` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
+- [[vector_100]] - `references` [EXTRACTED]
 - [[write_json()]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `references` [EXTRACTED]
 

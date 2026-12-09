@@ -24,10 +24,10 @@ Where its members come from:
 - [[EdgesWithoutAClosedFormAreFitted]] - code
 - [[EveryDesignAgreesWithItsFormula]] - code
 - [[ManyDesignsAreScoredByTheirFormulas]] - code
-- [[TEST()_14]] - code - tests/boundary_test.cpp
+- [[TEST()_11]] - code - tests/boundary_test.cpp
 - [[design()]] - code - tests/boundary_test.cpp
-- [[shared_ptr_16]] - code
-- [[string_50]] - code
+- [[shared_ptr_18]] - code
+- [[string_52]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,16 +38,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 268]]
 
 ## Top bridge nodes
-- [[TEST()_14]] - degree 18, connects to 7 communities
+- [[TEST()_11]] - degree 18, connects to 7 communities
 - [[design()]] - degree 5, connects to 2 communities
-- [[string_50]] - degree 3, connects to 2 communities
+- [[string_52]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_data.h"
 type: "code"
-community: "Community 122"
-location: "L152"
+community: "Community 12"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_12
 ---
 
 # FaceSet::Data
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:152](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:152)
+`fg::brep::FaceSet::Data` · in [[face_set_data.h]] · [src/brep/face_set_data.h:157](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:157)
 
 ```cpp
 struct FaceSet::Data {
@@ -45,18 +45,18 @@ struct FaceSet::Data {
 - [[boxes]] - `defines` [EXTRACTED]
 - [[curves_1]] - `defines` [EXTRACTED]
 - [[edges_2]] - `defines` [EXTRACTED]
-- [[exact_2]] - `defines` [EXTRACTED]
+- [[exact_1]] - `defines` [EXTRACTED]
 - [[face_set_data.h]] - `contains` [EXTRACTED]
 - [[faces_3]] - `defines` [EXTRACTED]
 - [[flip]] - `defines` [EXTRACTED]
 - [[info]] - `defines` [EXTRACTED]
-- [[nodes_1]] - `defines` [EXTRACTED]
+- [[nodes]] - `defines` [EXTRACTED]
 - [[of_model]] - `defines` [EXTRACTED]
-- [[order_1]] - `defines` [EXTRACTED]
+- [[order]] - `defines` [EXTRACTED]
 - [[reach_1]] - `defines` [EXTRACTED]
 - [[slack]] - `defines` [EXTRACTED]
 - [[uint32_t_10]] - `references` [EXTRACTED]
 - [[vector_12]] - `references` [EXTRACTED]
 - [[vertices_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_12

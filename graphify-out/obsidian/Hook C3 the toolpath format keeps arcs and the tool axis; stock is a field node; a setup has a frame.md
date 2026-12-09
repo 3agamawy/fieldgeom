@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PRODUCT_ROADMAP.md"
 type: "concept"
-community: "Community 144"
+community: "Community 2"
 location: "L109"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_2
 ---
 
 # Hook C3: the toolpath format keeps arcs and the tool axis; stock is a field node; a setup has a frame
@@ -27,4 +27,4 @@ Open in VS Code: [docs/PRODUCT_ROADMAP.md:109](vscode://file/C:/Users/3agamawy/f
 - [[Controller-neutral toolpath format moves with the tool axis as a direction; arcs stay arcs]] - `semantically_similar_to` [INFERRED]
 - [[Hooks what each earlier item must leave in place so that Phase 4 is cheap]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_2

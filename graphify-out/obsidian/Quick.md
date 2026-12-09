@@ -89,7 +89,7 @@ struct Quick {
 - [[other_bits]] - `defines` [EXTRACTED]
 - [[side_12]] - `defines` [EXTRACTED]
 - [[size_t_27]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_38]] - `references` [EXTRACTED]
 - [[with_edges]] - `defines` [EXTRACTED]
 - [[wrong_1]] - `defines` [EXTRACTED]
 

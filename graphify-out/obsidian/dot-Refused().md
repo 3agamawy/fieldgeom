@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 32"
+community: "Community 122"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_122
 ---
 
 # .Refused()
@@ -34,8 +34,8 @@ in [[service.cpp]] · [apps/service/service.cpp:46](vscode://file/C:/Users/3agam
 - [[dot-solid()_2]] - `calls` [EXTRACTED]
 - [[Refused_2]] - `method` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
-- [[number()_6]] - `calls` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[number()_1]] - `calls` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_122

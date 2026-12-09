@@ -1,12 +1,12 @@
 ---
-source_file: "bench/speed_check.cpp"
+source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 162"
-location: "L350"
+community: "Community 151"
+location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_162
+  - community/Community_151
 ---
 
 # near
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[speed_check.cpp]] · [bench/speed_check.cpp:350](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:350)
+in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:451](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:451)
 
 ```cpp
-  bool near = false;  // also points near the faces
+  std::vector<Nearest> near;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings]] - `defines` [EXTRACTED]
+- [[NearEdges]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_162
+#graphify/code #graphify/EXTRACTED #community/Community_151

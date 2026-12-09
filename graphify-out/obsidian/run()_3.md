@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 222"
-location: "L518"
+community: "Community 162"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_162
 ---
 
 # run()
@@ -14,11 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:518](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:518)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:356](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:356)
 
 ```cpp
 bool run(const std::string& file, const Settings& settings) {
+  const unsigned threads = settings.threads;
   const auto engine = fg::api::Engine::create();
+  const Clock::time_point opened = Clock::now();
   const auto load = engine->load_file(file);
   const auto name = file.substr(file.find_last_of("/\\") + 1);
   if (load->wait() != fg::api::JobState::Succeeded || load->scene() == nullptr ||
@@ -26,72 +28,97 @@ bool run(const std::string& file, const Settings& settings) {
     std::printf("%s: no solid (%s)\n", name.c_str(), load->failure().c_str());
     return false;
   }
-  const std::shared_ptr<const fg::brep::FaceSet> set = load->scene()->solids[0].set;
-  std::vector<const PatchFace*> faces;
-  std::size_t leaves = 0;
-  int most = 0;
-  for (const fg::brep::PFace& f : set->data().faces) {
-    if (f.free != nullptr) {
-      faces.push_back(f.free.get());
-      leaves += f.free->leaves();
-      most = std::max(most, f.free->surface().size());
+  const double reading = since(opened);
+  const std::shared_ptr<const FaceSet> set = load->scene()->solids[0].set;
+  const fg::brep::FaceSetInfo& info = set->info();
+  std::printf("\n%s: %zu solid(s), the first has %u faces, %u of them not evaluated\n",
+              name.c_str(), load->scene()->solids.size(), info.faces, info.bound_only);
+
+  fg::brep::BrickOptions options = settings.bricks;
+  options.threads = threads;
+  if (settings.runs != 0) {
+    return simulate(set, options, settings.runs, settings.raster, threads);
+  }
+  const Clock::time_point first = Clock::now();
+  const auto tables = brick_tables(*set, options);
+  const double filling = since(first);
+  const Clock::time_point start = Clock::now();
+  const std::shared_ptr<const fg::brep::Bricks> bricks = build_bricks(set, options);
+  if (bricks == nullptr) {
+    std::printf("  the solid has no field to cut up\n");
+    return false;
+  }
+  const double took = since(start) - filling;
+  std::size_t redo_cells = 0;
+  double part_of_cube[3][brick::kLevels + 1] = {};  // by reason and level
+  for (const brick::Cell& c : bricks->cells) {
+    if (c.side == brick::kAllRedo) {
+      ++redo_cells;
+      part_of_cube[c.first][c.count] += std::ldexp(1.0, -3 * static_cast<int>(c.count));
     }
   }
-  if (faces.empty()) {
-    std::printf("%s: no freeform face\n", name.c_str());
-    return true;
-  }
-  const fg::Box3 box = set->info().bounds;
-  const Vec3 size = box.hi - box.lo;
-  std::printf("\n%s: %u faces, %zu freeform, %zu leaves, up to %d control points, %.0f mm\n",
-              name.c_str(), set->info().faces, faces.size(), leaves, most, norm(size));
-  const Clock::time_point start = Clock::now();
-  const fg::trial::Part part = fg::brep::PatchExport::part(faces, 0.5 * (box.lo + box.hi));
-  std::printf("  %zu pieces, %.1f MB, made in %.2f s on one thread\n", part.pieces.size(),
-              static_cast<double>(part.pieces.size() * sizeof(fg::trial::Piece) +
-                                  part.nodes.size() * sizeof(fg::trial::Node)) /
-                  1048576.0,
-              std::chrono::duration<double>(Clock::now() - start).count());
-  std::fflush(stdout);
-  std::mt19937_64 rng(0x5eed'0008);
-  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
-  bool good = true;
-  for (const bool near : {false, true}) {
-    std::vector<Vec3> points;
-    while (points.size() < settings.points) {
-      if (near) {
-        Vec3 at;
-        Vec3 normal;
-        const auto which = static_cast<std::size_t>(unit() * static_cast<double>(faces.size()));
-        if (fg::brep::PatchExport::place(*faces[which], unit, at, normal)) {
-          points.push_back(at + (2.0 * unit() - 1.0) * normal);
-        }
-      } else {
-        points.push_back({box.lo.x + (1.2 * unit() - 0.1) * size.x,
-                          box.lo.y + (1.2 * unit() - 0.1) * size.y,
-                          box.lo.z + (1.2 * unit() - 0.1) * size.z});
+  std::printf("  bricks: %zu cells (%zu left to the reference), %.1f MB\n", bricks->cells.size(),
+              redo_cells, bricks->bytes() / 1048576.0);
+  std::printf("    reading the file %.3f s, tables %.3f s, building on %u threads %.3f s\n",
+              reading, filling, threads, took);
+  for (const brick::Reason reason : {brick::kTooLong, brick::kTooCoarse}) {
+    for (int level = 0; level <= brick::kLevels; ++level) {
+      if (part_of_cube[reason][level] > 0.0) {
+        std::printf("    left, %s, level %d: %.4f%% of the cube\n",
+                    reason == brick::kTooLong ? "list too long" : "error too large", level,
+                    100.0 * part_of_cube[reason][level]);
       }
     }
-    std::vector<fg::trial::Query> queries(points.size());
-    timed(points.size(), [&](std::size_t i) {
-      queries[i] = {points[i], edge(set->data(), points[i])};
-    });
-    good = measure(*set, part, faces, queries, settings, near ? "near" : "around") && good;
   }
-  return good;
-}
+  std::fflush(stdout);
+  std::string why;
+  double seconds[3] = {};
+  std::unique_ptr<fg::gpu::BrickEngine> card;
+  for (double& s : seconds) {
+    card.reset();
+    card = fg::gpu::BrickEngine::build(*tables, s, why);
+  }
+  if (card == nullptr) {
+    std::printf("  no graphics card: %s\n", why.c_str());
+  } else {
+    fg::brep::Bricks there;
+    const auto same = [](const auto& a, const auto& b) {
+      return a.size() == b.size() && std::memcmp(a.data(), b.data(), a.size() * sizeof(a[0])) == 0;
+    };
+    const bool equal = card->copy(there, why) && same(bricks->grid, there.grid) &&
+                       same(bricks->nodes, there.nodes) && same(bricks->cells, there.cells) &&
+                       same(bricks->words, there.words);
+    std::sort(seconds, seconds + 3);
+    std::printf("    building on the card %.3f s (middle of 3, %.3f to %.3f), %.1fx. %s\n",
+                seconds[1], seconds[0], seconds[2], took / seconds[1],
+                equal ? "The same bits" : "DIFFERENT BITS");
+  }
+  if (settings.only_build) {
+    return true;
+  }
+
 ```
+*… 199 more lines: [bench/speed_check.cpp:356-634](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:356)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-data()_1]] - `calls` [INFERRED]
-- [[FaceSet_1]] - `references` [INFERRED]
-- [[Settings_1]] - `references` [EXTRACTED]
-- [[edge()]] - `calls` [EXTRACTED]
-- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[main()_3]] - `calls` [EXTRACTED]
-- [[measure()]] - `calls` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
-- [[timed()_1]] - `calls` [EXTRACTED]
+- [[dot-copy()]] - `calls` [INFERRED]
+- [[dot-device()]] - `calls` [INFERRED]
+- [[dot-evaluate()_1]] - `calls` [INFERRED]
+- [[Bricks]] - `references` [INFERRED]
+- [[Settings]] - `references` [EXTRACTED]
+- [[brick_tables()]] - `calls` [INFERRED]
+- [[build_bricks()]] - `calls` [INFERRED]
+- [[dump()]] - `calls` [EXTRACTED]
+- [[evaluate()_3]] - `calls` [INFERRED]
+- [[main()]] - `calls` [EXTRACTED]
+- [[make_points()]] - `calls` [EXTRACTED]
+- [[near_points()]] - `calls` [EXTRACTED]
+- [[simulate()]] - `calls` [EXTRACTED]
+- [[since()_2]] - `calls` [EXTRACTED]
+- [[speed_check.cpp]] - `contains` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
+- [[timed()]] - `calls` [EXTRACTED]
+- [[why_unsure()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_162

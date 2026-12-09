@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 107"
-location: "L23"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:23](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:23)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:24](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:24)
 
 ```text
 export const forget = (model: number) => {
   drawings.get(model)?.stop.abort();
   drawings.delete(model);
-  openedAt.delete(model);
+  timings.forget(model);
 };
 ```
 <!-- context:end -->

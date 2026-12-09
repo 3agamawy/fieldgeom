@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Trace]] - code - src/compile/formula_edges.cpp
-- [[dr]] - code - src/compile/formula_edges.cpp
-- [[dz_1]] - code - src/compile/formula_edges.cpp
-- [[r_4]] - code - src/compile/formula_edges.cpp
-- [[radius_6]] - code - src/compile/formula_edges.cpp
-- [[round_3]] - code - src/compile/formula_edges.cpp
-- [[z_17]] - code - src/compile/formula_edges.cpp
+- [[SurfacePoint]] - code - include/fieldgeom/brep/patch.h
+- [[at_24]] - code - include/fieldgeom/brep/patch.h
+- [[u_4]] - code - include/fieldgeom/brep/patch.h
+- [[uu_1]] - code - include/fieldgeom/brep/patch.h
+- [[uv_2]] - code - include/fieldgeom/brep/patch.h
+- [[v_8]] - code - include/fieldgeom/brep/patch.h
+- [[vv_1]] - code - include/fieldgeom/brep/patch.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,8 +30,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[Trace]] - degree 9, connects to 2 communities
+- [[SurfacePoint]] - degree 10, connects to 4 communities

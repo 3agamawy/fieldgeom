@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 232"
-location: "L961"
+community: "Community 235"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_232
+  - community/Community_235
 ---
 
 # .__init__()
@@ -14,30 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:961](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:961)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:166](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:166)
 
 ```python
-    def __init__(self, title, ap='AP214'):
-        self.title, self.ap = title, ap
-        self.items = []
-        self.next = 10
-        self.head = ("ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('fieldgeom test model: %s'),'2;1');\n"
-                     "FILE_NAME('%s','2026-12-03T00:00:00',('fieldgeom'),('fieldgeom'),"
-                     "'gen_step_fixtures.py 1','fieldgeom test generator','');\n"
-                     "FILE_SCHEMA(('%s'));\nENDSEC;\nDATA;\n" % (title, title, SCHEMAS[ap][0]))
-        app = self.add("APPLICATION_CONTEXT('%s')" % SCHEMAS[ap][1])
-        self.add("APPLICATION_PROTOCOL_DEFINITION(%s,#%d)" % (SCHEMAS[ap][2], app))
-        if ap == 'AP203':
-            self.pctx = self.add("MECHANICAL_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("DESIGN_CONTEXT('',#%d,'design')" % app)
-        else:
-            self.pctx = self.add("PRODUCT_CONTEXT('',#%d,'mechanical')" % app)
-            self.dctx = self.add("PRODUCT_DEFINITION_CONTEXT('part definition',#%d,'design')" % app)
+    def __init__(self, tool: Tool, places, axes=None):
+        places = _doubles(places, None, None, 3)
+        self.runs, self.steps = places.shape[:2]
+        self.tool = tool
+        turns = None
+        if axes is not None:
+            turns = _doubles(turns_to(axes), self.runs, self.steps, 4)
+        why = c.create_string_buffer(_ROOM)
+        self._handle = _lib.fg_motions(
+            tool.balls.ctypes.data,
+            len(tool.balls),
+            places.ctypes.data,
+            None if turns is None else turns.ctypes.data,
+            self.runs,
+            self.steps,
+            why,
+            _ROOM,
+        )
+        if not self._handle:
+            raise Error(_said(why))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
+- [[Motions_1]] - `method` [EXTRACTED]
+- [[Tool]] - `references` [EXTRACTED]
+- [[_doubles()]] - `calls` [EXTRACTED]
+- [[_said()]] - `calls` [EXTRACTED]
+- [[turns_to()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_232
+#graphify/code #graphify/EXTRACTED #community/Community_235

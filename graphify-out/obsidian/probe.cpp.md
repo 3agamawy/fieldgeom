@@ -384,7 +384,7 @@ Recent commits:
 - [[fstream]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
-- [[number()_1]] - `contains` [EXTRACTED]
+- [[number()_2]] - `contains` [EXTRACTED]
 - [[optional_2]] - `imports` [EXTRACTED]
 - [[probe()_1]] - `contains` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]

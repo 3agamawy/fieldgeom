@@ -14,18 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-all()_2]] - code - bench/harness.h
-- [[dot-metrics()]] - code - bench/harness.h
-- [[Benchmark]] - code - bench/harness.h
-- [[Registry]] - code - bench/harness.h
-- [[benchmarks_]] - code - bench/harness.h
-- [[body_3]] - code - bench/harness.h
-- [[function_6]] - code
-- [[is_selected()]] - code - bench/harness.cpp
-- [[name_21]] - code - bench/harness.h
-- [[run()_4]] - code - bench/harness.cpp
-- [[run_benchmarks()]] - code - bench/harness.cpp
-- [[vector_65]] - code
+- [[dot-Service()]] - code - apps/service/service.h
+- [[dot-SetUp()]] - code - tests/service_test.cpp
+- [[dot-key()_1]] - code - apps/service/service.h
+- [[dot-operator=()_6]] - code - apps/service/service.h
+- [[dot-port()]] - code - apps/service/service.h
+- [[dot-start()]] - code - apps/service/service.h
+- [[dot-url()]] - code - apps/service/service.h
+- [[dot-wait()_1]] - code - apps/service/service.h
+- [[Impl_2]] - code
+- [[Service]] - code - apps/service/service.h
+- [[thread_3]] - code - apps/service/service.cpp
+- [[unique_ptr_8]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,16 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 251]]
-- 5 edges to [[_COMMUNITY_Community 327]]
-- 4 edges to [[_COMMUNITY_Community 280]]
-- 3 edges to [[_COMMUNITY_Community 268]]
-- 3 edges to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 291]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 239]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[run_benchmarks()]] - degree 13, connects to 5 communities
-- [[run()_4]] - degree 8, connects to 4 communities
-- [[Registry]] - degree 8, connects to 2 communities
-- [[Benchmark]] - degree 8, connects to 2 communities
-- [[is_selected()]] - degree 4, connects to 2 communities
+- [[Service]] - degree 13, connects to 3 communities
+- [[dot-key()_1]] - degree 5, connects to 3 communities
+- [[dot-url()]] - degree 3, connects to 2 communities
+- [[dot-start()]] - degree 4, connects to 1 community
+- [[dot-SetUp()]] - degree 4, connects to 1 community

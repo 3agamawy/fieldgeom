@@ -24,7 +24,7 @@ std::size_t below(std::mt19937_64& rng, std::size_t n) { return n == 0 ? 0 : rng
 
 ## Connections
 - [[corrupt()]] - `calls` [EXTRACTED]
-- [[mt19937_64_9]] - `references` [EXTRACTED]
+- [[mt19937_64_10]] - `references` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `contains` [EXTRACTED]
 - [[size_t_38]] - `references` [EXTRACTED]
 

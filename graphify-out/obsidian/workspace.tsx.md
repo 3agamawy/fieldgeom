@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 404 lines
+File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 403 lines
 
 Recent commits:
 
@@ -27,7 +27,7 @@ Opening comment:
 // One model on the screen: the picture, its controls, and what the engine says about a spot.
 ```
 
-> [!abstract]- Full source (404 lines)
+> [!abstract]- Full source (403 lines)
 > ```text
 > // One model on the screen: the picture, its controls, and what the engine says about a spot.
 > import { useEffect, useMemo, useRef, useState } from 'react';
@@ -37,6 +37,7 @@ Opening comment:
 > import type { Patch, Pick, Progress, Sample, Unpacked, Vec, View } from './data.ts';
 > import { BOUND, INSIDE, LESS, MORE, OUTSIDE, RIGHT, STATUS, bound, css, mm, niceStep, plane, point, readPoint } from './look.ts';
 > import { Report, Tree } from './panels.tsx';
+> import { Timings } from './timing.ts';
 > import { Viewport } from './viewport.ts';
 > import type { Chosen, Layer } from './viewport.ts';
 >
@@ -49,12 +50,12 @@ Opening comment:
 >   watch?: (p: Progress) => void;
 > }
 > const drawings = new Map<number, Drawing>();
-> const openedAt = new Map<number, number>();
-> export const opened = (model: number, at: number) => { openedAt.set(model, at); };
+> const timings = new Timings();
+> export const opened = (model: number, at: number) => { timings.opened(model, at); };
 > export const forget = (model: number) => {
 >   drawings.get(model)?.stop.abort();
 >   drawings.delete(model);
->   openedAt.delete(model);
+>   timings.forget(model);
 > };
 >
 > function drawingOf(model: number): Drawing {
@@ -133,7 +134,7 @@ Opening comment:
 >   const [patches, setPatches] = useState<(Patch | null)[]>([null]);  // by number. 0 is none
 >   const [solid, setSolid] = useState<Unpacked | null>(null);
 >   const [drawing, setDrawing] = useState<Progress | null>(null);
->   const [times, setTimes] = useState<{ outline?: number; solid?: number }>({});
+>   const [times, setTimes] = useState(() => timings.get(model));
 >   const [chosen, setChosen] = useState<Omit<Chosen, 'patches'> & { patch?: number; node?: number }>({});
 >   const [spot, setSpot] = useState<Spot | null>(null);
 >   const [busy, setBusy] = useState(false);
@@ -174,8 +175,7 @@ Opening comment:
 >       if (r && port.current) {
 >         port.current.setSolid(r);
 >         setSolid(r);
->         const at = openedAt.get(model);
->         if (at !== undefined) setTimes((t) => ({ ...t, solid: d.done! - at }));
+>         setTimes(timings.mark(model, 'solid', d.done!));
 >         await learn();
 >       }
 >     } catch (e) {
@@ -199,8 +199,7 @@ Opening comment:
 >       if (b) port.current!.setBox(b);
 >       port.current!.setOutline(v.outline.parts, v.outline.instances);
 >       setView(v);
->       const at = openedAt.get(model);
->       if (at !== undefined) requestAnimationFrame(() => setTimes((t) => ({ ...t, outline: performance.now() - at })));
+>       requestAnimationFrame(() => { if (!gone) setTimes(timings.mark(model, 'outline', performance.now())); });
 >       if (v.field.solid) void draw();
 >     }, wrong);
 >     return () => {
@@ -438,7 +437,7 @@ Opening comment:
 
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
-- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[BOUND_2]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
 - [[INSIDE_2]] - `imports` [EXTRACTED]
@@ -458,6 +457,7 @@ Opening comment:
 - [[Scale()]] - `contains` [EXTRACTED]
 - [[Spot_1]] - `contains` [EXTRACTED]
 - [[Swatch()]] - `contains` [EXTRACTED]
+- [[Timings]] - `imports` [EXTRACTED]
 - [[Tree()_1]] - `imports` [EXTRACTED]
 - [[Unpacked_1]] - `imports` [EXTRACTED]
 - [[Vec]] - `imports` [EXTRACTED]
@@ -477,12 +477,13 @@ Opening comment:
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `imports` [EXTRACTED]
 - [[opened()]] - `contains` [EXTRACTED]
-- [[openedAt]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports_from` [EXTRACTED]
 - [[plane()]] - `imports` [EXTRACTED]
 - [[point()_2]] - `imports` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[readPoint()]] - `imports` [EXTRACTED]
+- [[timing.ts]] - `imports_from` [EXTRACTED]
+- [[timings_1]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

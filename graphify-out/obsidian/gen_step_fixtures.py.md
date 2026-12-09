@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_37
 ---
 
 # gen_step_fixtures.py
@@ -1923,7 +1923,7 @@ converting that file to millimetres.
 - [[Units_1]] - `contains` [EXTRACTED]
 - [[Writer_1]] - `contains` [EXTRACTED]
 - [[Writes the STEP test files of testsdatastep and the values the C++ tests…]] - `rationale_for` [EXTRACTED]
-- [[add()_2]] - `contains` [EXTRACTED]
+- [[add()_1]] - `contains` [EXTRACTED]
 - [[box_solid()]] - `contains` [EXTRACTED]
 - [[box_void_solid()]] - `contains` [EXTRACTED]
 - [[bracket_solid()]] - `contains` [EXTRACTED]
@@ -1983,8 +1983,8 @@ converting that file to millimetres.
 - [[unit()_4]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
-- [[write_assembly()_1]] - `contains` [EXTRACTED]
+- [[write_assembly()]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_37

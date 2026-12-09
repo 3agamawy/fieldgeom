@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 19
 ---
 
 # Community 150
 
-**Members:** 30 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,36 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-lose()]] - code - src/api/simulator.h
-- [[dot-place()]] - code - src/api/simulator.h
-- [[dot-prepare()]] - code - src/api/simulator.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-run()_1]] - code - src/api/simulator.h
-- [[dot-simulate()_1]] - code - src/api/simulator.h
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[Clock]] - code - src/api/simulator.cpp
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[Placement_2]] - code
-- [[Scene_9]] - code
-- [[Share]] - code - src/api/engine.cpp
-- [[balls()]] - code - src/api/simulator.cpp
-- [[fill()]] - code - src/api/simulator.cpp
-- [[frame_of()]] - code - src/api/simulator.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[simulator.cpp]] - code - src/api/simulator.cpp
-- [[since()_1]] - code - src/api/simulator.cpp
-- [[string_15]] - code
-- [[string_view_7]] - code
-- [[time_point_1]] - code
-- [[to_]] - code - src/api/engine.cpp
-- [[uint32_t_19]] - code
-- [[vector_23]] - code
+- [[dot-sphere()]] - code - tools/gen_step_fixtures.py
+- [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
+- [[By the conventions of brepmodel.h. A hyperbola has the parameter tanh(u  2).]] - rationale - tools/gen_step_fixtures.py
+- [[De Boor's scheme. A parameter beyond the range continues from the curve's other…]] - rationale - tools/gen_step_fixtures.py
+- [[The circle of radius r about c, level, as a closed B-spline curve with weights…]] - rationale - tools/gen_step_fixtures.py
+- [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - rationale - tools/gen_step_fixtures.py
+- [[add()_1]] - code - tools/gen_step_fixtures.py
+- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
+- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
+- [[circle_as_spline()]] - code - tools/gen_step_fixtures.py
+- [[curve_point()]] - code - tools/gen_step_fixtures.py
+- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
+- [[math]] - concept
+- [[mul()]] - code - tools/gen_step_fixtures.py
+- [[slope()]] - code - tools/gen_step_fixtures.py
+- [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_cap_solid()]] - code - tools/gen_step_fixtures.py
+- [[sphere_solid()]] - code - tools/gen_step_fixtures.py
+- [[spline_point()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,48 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 137]]
-- 6 edges to [[_COMMUNITY_Community 266]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 296]]
-- 2 edges to [[_COMMUNITY_Community 290]]
-- 2 edges to [[_COMMUNITY_Community 342]]
-- 2 edges to [[_COMMUNITY_Community 348]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 204]]
-- 1 edge to [[_COMMUNITY_Community 293]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 317]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 337]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 248]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 46 edges to [[_COMMUNITY_Community 23]]
+- 32 edges to [[_COMMUNITY_Community 37]]
+- 9 edges to [[_COMMUNITY_Community 218]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 38, connects to 19 communities
-- [[simulator.cpp]] - degree 22, connects to 6 communities
-- [[shape_scene()]] - degree 10, connects to 5 communities
-- [[dot-simulate()_1]] - degree 14, connects to 4 communities
-- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[add()_1]] - degree 21, connects to 3 communities
+- [[math]] - degree 19, connects to 3 communities
+- [[sphere_bands_solid()]] - degree 15, connects to 3 communities
+- [[sphere_cap_solid()]] - degree 14, connects to 3 communities
+- [[sphere_solid()]] - degree 12, connects to 3 communities

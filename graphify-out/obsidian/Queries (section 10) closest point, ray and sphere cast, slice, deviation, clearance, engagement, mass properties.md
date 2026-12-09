@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 144"
+community: "Community 67"
 location: "L921"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_67
 ---
 
 # Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties
@@ -14,13 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.4 Stock update and provenance (Phase 2)
-> `first_cut_move` is recorded at insertion time and cannot be derived later, because pruning drops
-> early moves that a later, deeper move has overtaken. Its meaning is conservative: the smallest move
-> index whose swept volume may reach material in the cell. The exact first-cut index at a point is a
-> query over the unpruned leaves near that point.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
+> | Layer | Module | Namespace | Contents | Depends on |
+> |---|---|---|---|---|
+> | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
 
-Open in VS Code: [docs/ARCHITECTURE.md:921](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:921)
+Open in VS Code: [docs/ARCHITECTURE.md:95](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:95)
 <!-- context:end -->
 
 ## Connections
@@ -39,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:921](vscode://file/C:/Users/3agamawy/fiel
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_144
+#graphify/concept #graphify/EXTRACTED #community/Community_67

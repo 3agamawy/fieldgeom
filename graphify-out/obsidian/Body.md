@@ -35,9 +35,9 @@ struct Body {
 - [[boundary_1]] - `defines` [EXTRACTED]
 - [[cover_1]] - `defines` [EXTRACTED]
 - [[expect_body()]] - `references` [EXTRACTED]
-- [[function_4]] - `references` [EXTRACTED]
+- [[function_3]] - `references` [EXTRACTED]
 - [[inner]] - `defines` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_41]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175
