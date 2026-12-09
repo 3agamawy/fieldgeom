@@ -45,9 +45,9 @@ struct EngineConfig {
   // The bytes the bricks of all scenes together may take (Engine::memory()). 0: learnt at the
   // start, the least of what the card has free and what this process may still take (the limit of
   // the job object it runs in, else the memory that is free), each less a margin. A scene takes at
-  // most half of what is left, so that a small one still fits after a large one. What does not fit
-  // is taken a part of the space at a time (GpuUse::groups), or left to the processor
-  // (GpuUse::needed).
+  // most what is left less a quarter of the whole, which stays for smaller files, or all that is
+  // left once no more than that quarter is. What does not fit is taken a part of the space at a
+  // time (GpuUse::groups), or left to the processor (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
 };
 

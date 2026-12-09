@@ -447,8 +447,9 @@ TEST(Engine, ACardWithLittleMemoryAnswersInGroupsWithTheSameBits) {
   EXPECT_EQ(all->gpu().groups, 1U);
   const std::uint64_t need = all->gpu().memory;
   ASSERT_GT(need, 0U);
-  // A scene takes half of what all may take (plans/P6.md, item 1): a quarter of what it needs.
-  with.gpu_memory = need / 2;
+  // A scene alone takes three quarters of what all may take (plans/P6.md, item 1): a quarter of
+  // what it needs.
+  with.gpu_memory = need / 3;
   const auto some = fg::api::Engine::create(with)->evaluate(scene, points, quick);
   ASSERT_EQ(some->wait(), JobState::Succeeded);
   ASSERT_TRUE(some->gpu().used) << some->gpu().why;
@@ -505,7 +506,7 @@ TEST(Engine, OpenFilesShareTheMemoryForBricksAndGiveItBack) {
     ASSERT_TRUE(b->gpu().used) << b->gpu().why;
     need_small = b->gpu().memory;
   }
-  // The large one does not fit whole; after it, a quarter is left for the next one.
+  // The large one does not fit whole in its three quarters; the quarter after it is for the next.
   with.gpu_memory = need_large;
   ASSERT_LT(4 * need_small, with.gpu_memory) << "the small part is not small enough for the test";
   const auto engine = fg::api::Engine::create(with);

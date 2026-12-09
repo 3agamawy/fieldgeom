@@ -502,7 +502,9 @@ MemoryUse CardBudget::use() const {
 
 std::uint64_t CardBudget::share() const {
   const MemoryUse u = use();
-  return u.used < u.allowed ? (u.allowed - u.used) / 2 : 0;
+  const std::uint64_t left = u.used < u.allowed ? u.allowed - u.used : 0;
+  const std::uint64_t kept = u.allowed / 4;
+  return left > kept ? left - kept : left;
 }
 
 void CardBudget::take(const void* who, std::uint64_t bytes) {

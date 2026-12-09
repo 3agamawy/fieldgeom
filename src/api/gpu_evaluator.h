@@ -72,7 +72,8 @@ class CardBudget {
   // `given`: EngineConfig::gpu_memory. 0: learnt now.
   explicit CardBudget(std::uint64_t given);
   MemoryUse use() const;
-  // What the next scene may take: half of what is left, so that the one after it finds room too.
+  // What the next scene may take: what is left less a quarter of the whole, kept for smaller
+  // files, or all that is left once no more than that quarter is.
   std::uint64_t share() const;
   void take(const void* who, std::uint64_t bytes);
   void give_back(const void* who);
