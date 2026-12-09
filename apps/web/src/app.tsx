@@ -4,6 +4,8 @@ import { createRoot } from 'react-dom/client';
 
 import { api, loaded } from './data.ts';
 import type { ModelState } from './data.ts';
+import { memoryLine } from './gpu.ts';
+import type { MemoryUse } from './gpu.ts';
 import { Workspace, forget, opened } from './workspace.tsx';
 
 function App() {
@@ -11,7 +13,16 @@ function App() {
   const [active, setActive] = useState<number | null>(null);
   const [error, setError] = useState('');
   const [over, setOver] = useState(false);
+  const [memory, setMemory] = useState<MemoryUse | undefined>(undefined);
   const input = useRef<HTMLInputElement>(null);
+
+  // What the bricks of the open files take of the memory they may, every two seconds.
+  useEffect(() => {
+    const look = () => api.state().then((s) => setMemory(s.memory), () => undefined);
+    look();
+    const timer = setInterval(look, 2000);
+    return () => clearInterval(timer);
+  }, []);
   const addMap = useRef<(file: File) => void>(null);
 
   const follow = useCallback(async (id: number) => {
@@ -81,6 +92,7 @@ function App() {
             </span>
           ))}
         </nav>
+        {memory && <span id="memory" className="dim" title={memory.from}>{memoryLine(memory)}</span>}
         <a href="licenses.txt" target="_blank" className="dim">Licences</a>
       </header>
       {error && <div className="error" role="alert">{error}<button onClick={() => setError('')}>OK</button></div>}

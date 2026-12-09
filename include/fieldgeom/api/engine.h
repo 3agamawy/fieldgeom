@@ -42,9 +42,20 @@ struct EngineConfig {
   // Surfaces are drawn with the graphics card, and it answers points that may be a little off
   // (EvalOptions::within_mm). Without a card, or for a field it cannot take, the processor does it.
   bool gpu = false;
-  // For tests: the bytes the card may use for the bricks of a scene. 0: what it has free, less a
-  // margin. What does not fit is taken a part of the space at a time (GpuUse::groups).
+  // The bytes the bricks of all scenes together may take (Engine::memory()). 0: learnt at the
+  // start, the least of what the card has free and what this process may still take (the limit of
+  // the job object it runs in, else the memory that is free), each less a margin. A scene takes at
+  // most half of what is left, so that a small one still fits after a large one. What does not fit
+  // is taken a part of the space at a time (GpuUse::groups), or left to the processor
+  // (GpuUse::needed).
   std::uint64_t gpu_memory = 0;
+};
+
+// The memory the engine gives to the bricks of the open scenes on the card.
+struct MemoryUse {
+  std::uint64_t allowed = 0;  // bytes, for all scenes together
+  std::uint64_t used = 0;     // what their bricks take now
+  std::string from;           // where `allowed` came from
 };
 
 // What the graphics card did for a job.
@@ -82,6 +93,9 @@ struct GpuUse {
   // once: 1 when it could. They go to the card one after the other.
   std::uint32_t groups = 0;
   std::uint64_t memory = 0;  // bytes the bricks and their tables take there, all parts together
+  // Not used because its bricks did not fit in the memory left for them: the bytes they would
+  // need at least. 0 otherwise.
+  std::uint64_t needed = 0;
 };
 
 enum class JobState : std::uint8_t { Queued, Running, Succeeded, Failed, Cancelled };
@@ -227,6 +241,12 @@ class Engine {
   // stands around the part stays ready from one to the next. Processor and graphics card give the
   // same scores.
   std::unique_ptr<SimulateJob> simulate(Simulation simulation);
+
+  // The memory for bricks, and what the scenes' bricks take of it now.
+  MemoryUse memory() const;
+  // The scene will not be asked about again: its bricks leave the card, and their memory is free
+  // for others once the jobs that still use them have ended.
+  void forget(const std::shared_ptr<const Scene>& scene);
 
  private:
   explicit Engine(const EngineConfig& config);

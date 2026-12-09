@@ -348,6 +348,52 @@ try {
       plain.removeAllListeners('exit');
       plain.kill();
     }
+
+    // With a limit for the bricks, a large file and then a small one: both on the card, the header
+    // says how much they take, and closing one gives its memory back (plans/P6.md, item 1).
+    const memoryText = () => run(`document.querySelector('#memory')?.innerText ?? ''`);
+    const usedMb = async () => Number(/memory: ([0-9.]+) MB used of/.exec(await memoryText())?.[1]);
+    const [tight, tightUrl] = await started(service, ['--web', web, '--no-open', '--gpu-memory', '11'], /(http:\S+)/, 'stdout');
+    try {
+      await send('Page.navigate', { url: tightUrl });
+      await until(has('Drop a STEP file here'));
+      await until(`/memory: 0\\.0 MB used of 11 MB allowed/.test(document.querySelector('#memory')?.innerText ?? '')`, 'the memory line');
+      await open(resolve(data, 'step/bracket.stp'));
+      await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the large solid under a limit');
+      console.log('large under 11 MB:', await gpuShares('#gpu-solid'));
+      await until(`!/memory: 0\\.0 MB/.test(document.querySelector('#memory')?.innerText ?? '')`, 'the memory it takes');
+      const large = await usedMb();
+      await open(resolve(data, 'step/box.stp'));
+      await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the small solid after it');
+      console.log('small after it:', await gpuShares('#gpu-solid'));
+      for (let i = 0; i < 60 && (await usedMb()) <= large; ++i) await pause(100);
+      const both = await usedMb();
+      assert.ok(both > large && both <= 11, `both take their memory, within the limit: ${await memoryText()}`);
+      await run(`document.querySelector('[aria-label="Close bracket.stp"]').click()`);
+      for (let i = 0; i < 60 && (await usedMb()) >= both; ++i) await pause(100);
+      const after = await usedMb();
+      assert.ok(after < both, `closing the large file gives its memory back: ${await memoryText()}`);
+      console.log(`memory: ${large} MB with the large file, ${both} MB with both, ${after} MB after closing the large`);
+      assert.deepEqual(complaints, []);
+    } finally {
+      tight.removeAllListeners('exit');
+      tight.kill();
+    }
+    // A file whose bricks cannot fit says how much they would need.
+    const [tiny, tinyUrl] = await started(service, ['--web', web, '--no-open', '--gpu-memory', '1'], /(http:\S+)/, 'stdout');
+    try {
+      await send('Page.navigate', { url: tinyUrl });
+      await until(has('Drop a STEP file here'));
+      await open(resolve(data, 'step/bracket.stp'));
+      await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the solid with too little memory');
+      const line = await run(`document.querySelector('#gpu-solid')?.innerText ?? ''`);
+      assert.match(line, /Processor only: not enough memory for its bricks, they would need at least [0-9.]+ MB/, line);
+      console.log('too little memory:', line);
+      assert.deepEqual(complaints, []);
+    } finally {
+      tiny.removeAllListeners('exit');
+      tiny.kill();
+    }
     console.log('every step worked');
   }
 } finally {

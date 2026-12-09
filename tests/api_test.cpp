@@ -447,7 +447,8 @@ TEST(Engine, ACardWithLittleMemoryAnswersInGroupsWithTheSameBits) {
   EXPECT_EQ(all->gpu().groups, 1U);
   const std::uint64_t need = all->gpu().memory;
   ASSERT_GT(need, 0U);
-  with.gpu_memory = need / 4;
+  // A scene takes half of what all may take (plans/P6.md, item 1): a quarter of what it needs.
+  with.gpu_memory = need / 2;
   const auto some = fg::api::Engine::create(with)->evaluate(scene, points, quick);
   ASSERT_EQ(some->wait(), JobState::Succeeded);
   ASSERT_TRUE(some->gpu().used) << some->gpu().why;
@@ -471,6 +472,107 @@ TEST(Engine, ACardWithLittleMemoryAnswersInGroupsWithTheSameBits) {
             << " points (all of them " << all->gpu().points - all->gpu().left
             << " with no limit), and " << different << " answers differ. " << some->gpu().why
             << "\n";
+}
+
+// The open files share the memory the engine may give to bricks (plans/P6.md, item 1). A large file
+// takes no more than leaves room for a small one, files keep their bricks while others are asked
+// about, and forgetting a file gives its memory back.
+TEST(Engine, OpenFilesShareTheMemoryForBricksAndGiveItBack) {
+  const auto plain = fg::api::Engine::create();
+  const auto load_large = plain->load_file(data("bracket.stp"));
+  const auto load_small = plain->load_file(data("box.stp"));
+  ASSERT_EQ(load_large->wait(), JobState::Succeeded);
+  ASSERT_EQ(load_small->wait(), JobState::Succeeded);
+  const auto large = load_large->scene();
+  const auto small = load_small->scene();
+  const std::vector<fg::Vec3> points{{0.0, 0.0, 0.0}, {1.0, 2.0, 3.0}, {-4.0, 5.0, 2.5}};
+  fg::eval::EvalOptions quick;
+  quick.within_mm = 1e-3;
+  fg::api::EngineConfig with;
+  with.threads = 4;
+  with.gpu = true;
+  // What each takes with no limit.
+  std::uint64_t need_large = 0;
+  std::uint64_t need_small = 0;
+  {
+    const auto alone = fg::api::Engine::create(with);
+    const auto a = alone->evaluate(large, points, quick);
+    ASSERT_EQ(a->wait(), JobState::Succeeded);
+    if (!a->gpu().used) GTEST_SKIP() << a->gpu().why;
+    need_large = a->gpu().memory;
+    const auto b = alone->evaluate(small, points, quick);
+    ASSERT_EQ(b->wait(), JobState::Succeeded);
+    ASSERT_TRUE(b->gpu().used) << b->gpu().why;
+    need_small = b->gpu().memory;
+  }
+  // The large one does not fit whole; after it, a quarter is left for the next one.
+  with.gpu_memory = need_large;
+  ASSERT_LT(4 * need_small, with.gpu_memory) << "the small part is not small enough for the test";
+  const auto engine = fg::api::Engine::create(with);
+  EXPECT_EQ(engine->memory().allowed, with.gpu_memory);
+  EXPECT_EQ(engine->memory().used, 0U);
+  const auto first = engine->evaluate(large, points, quick);
+  ASSERT_EQ(first->wait(), JobState::Succeeded);
+  ASSERT_TRUE(first->gpu().used) << first->gpu().why;
+  EXPECT_GT(first->gpu().groups, 1U);
+  const std::uint64_t after_large = engine->memory().used;
+  EXPECT_GT(after_large, 0U);
+  EXPECT_LE(after_large, with.gpu_memory);
+  const auto second = engine->evaluate(small, points, quick);
+  ASSERT_EQ(second->wait(), JobState::Succeeded);
+  EXPECT_TRUE(second->gpu().used) << second->gpu().why;
+  EXPECT_EQ(second->gpu().groups, 1U);
+  const std::uint64_t both = engine->memory().used;
+  EXPECT_GT(both, after_large);
+  EXPECT_LE(both, with.gpu_memory);
+  // The large one kept its bricks: nothing was prepared again.
+  const auto again = engine->evaluate(large, points, quick);
+  ASSERT_EQ(again->wait(), JobState::Succeeded);
+  EXPECT_TRUE(again->gpu().used) << again->gpu().why;
+  EXPECT_EQ(again->gpu().preparing, 0.0);
+  engine->forget(large);
+  const std::uint64_t after_forget = engine->memory().used;
+  EXPECT_EQ(after_forget, both - after_large);
+  engine->forget(small);
+  EXPECT_EQ(engine->memory().used, 0U);
+  std::cout << "[ measured ] allowed " << with.gpu_memory << " bytes; used after the large part "
+            << after_large << ", after the small one too " << both
+            << ", after forgetting the large " << after_forget << ", after forgetting both "
+            << engine->memory().used << "\n";
+}
+
+// A file whose bricks do not fit in what is left goes to the processor, and says how much it would
+// need (plans/P6.md, item 1).
+TEST(Engine, AFileThatDoesNotFitSaysWhatItWouldNeed) {
+  const auto plain = fg::api::Engine::create();
+  const auto load = plain->load_file(data("bracket.stp"));
+  ASSERT_EQ(load->wait(), JobState::Succeeded);
+  const std::vector<fg::Vec3> points{{0.0, 0.0, 0.0}};
+  fg::eval::EvalOptions quick;
+  quick.within_mm = 1e-3;
+  fg::api::EngineConfig with;
+  with.gpu = true;
+  with.gpu_memory = 4096;  // far too little for any part of the bricks
+  const auto engine = fg::api::Engine::create(with);
+  const auto job = engine->evaluate(load->scene(), points, quick);
+  ASSERT_EQ(job->wait(), JobState::Succeeded);
+  if (job->gpu().why.find("no graphics card") != std::string::npos) GTEST_SKIP();
+  EXPECT_FALSE(job->gpu().used);
+  EXPECT_GT(job->gpu().needed, with.gpu_memory) << job->gpu().why;
+  EXPECT_NE(job->gpu().why.find("memory"), std::string::npos) << job->gpu().why;
+  EXPECT_EQ(engine->memory().used, 0U);
+}
+
+// Without a limit given, the engine learns one: from the job object it runs in, or else from the
+// memory that is free (plans/P6.md, item 1).
+TEST(Engine, LearnsHowMuchMemoryItMayGiveToBricks) {
+  fg::api::EngineConfig with;
+  with.gpu = true;
+  const auto engine = fg::api::Engine::create(with);
+  const fg::api::MemoryUse m = engine->memory();
+  EXPECT_GT(m.allowed, 0U);
+  EXPECT_FALSE(m.from.empty());
+  std::cout << "[ measured ] allowed for bricks " << m.allowed << " bytes, from " << m.from << "\n";
 }
 
 // Every point the card leaves to the processor is counted under one reason (plans/VIEWER_FIXES.md,

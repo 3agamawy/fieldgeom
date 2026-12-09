@@ -78,12 +78,15 @@ class ServiceTest : public ::testing::Test {
     fg::service::Config config;
     config.threads = 2;
     config.most_bytes = 4 << 20;
+    configure(config);
     service_ = std::make_unique<fg::service::Service>(config);
     ASSERT_TRUE(service_->start());
     http_ = std::make_unique<httplib::Client>("127.0.0.1", service_->port());
     http_->set_default_headers({{"X-FG-Key", service_->key()}});
     http_->set_read_timeout(60);
   }
+
+  virtual void configure(fg::service::Config&) {}
 
   std::string post(const std::string& path, const std::string& body, int expect = 200) {
     const auto r = http_->Post("/api/v1" + path, body, "application/octet-stream");
@@ -471,6 +474,66 @@ TEST_F(ServiceTest, AClosedModelLeavesNothingBehind) {
   const auto r = http_->Post("/api/v1/models?name=big.stp", std::string(5 << 20, ' '), "a/b");
   if (r) EXPECT_EQ(r->status, 413);
   get("/info");
+}
+
+// The bytes the bricks of a test part take on the card, with no limit. 0: there is no card.
+std::uint64_t bricks_of(const std::string& name) {
+  fg::api::EngineConfig with;
+  with.gpu = true;
+  const auto engine = fg::api::Engine::create(with);
+  const auto load = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/" + name);
+  if (load->wait() != fg::api::JobState::Succeeded) return 0;
+  fg::eval::EvalOptions quick;
+  quick.within_mm = 1e-3;
+  const auto job = engine->evaluate(load->scene(), {{0.0, 0.0, 0.0}}, quick);
+  job->wait();
+  return job->gpu().used ? job->gpu().memory : 0;
+}
+
+// The service with the card, allowed what the bracket's bricks take whole.
+class ServiceCardTest : public ServiceTest {
+ protected:
+  void configure(fg::service::Config& config) override {
+    config.gpu = true;
+    config.gpu_memory = bricks_of("bracket.stp");
+  }
+};
+
+// The open files share the memory for bricks, the state says how much, and closing a file gives
+// its memory back (plans/P6.md, item 1).
+TEST_F(ServiceCardTest, OpenFilesShareTheMemoryAndTheStateSaysHowMuch) {
+  const auto memory = [&] {
+    const JsonValue state = parse(get("/state"));
+    const JsonValue* m = state.get("memory");
+    EXPECT_NE(m, nullptr);
+    return m == nullptr ? std::pair<std::uint64_t, std::uint64_t>{}
+                        : std::pair{m->get("used")->count, m->get("allowed")->count};
+  };
+  const auto [none, allowed] = memory();
+  if (allowed == 0) GTEST_SKIP() << "no graphics card";
+  EXPECT_EQ(none, 0U);
+  const char* cut = R"({"origin":[20,15,5],"u":[1,0,0],"v":[0,1,0],
+                        "width":60,"height":40,"nx":31,"ny":21})";
+  const std::string large = load("bracket.stp");
+  const Unpacked a = result(id_of(post("/models/" + large + "/slice", cut)));
+  EXPECT_TRUE(a.meta("gpu").get("used")->flag) << a.meta("gpu").get("why")->text;
+  EXPECT_GT(a.meta("gpu").get("groups")->count, 1U);
+  EXPECT_EQ(a.meta("gpu").get("needed")->count, 0U);
+  const std::uint64_t after_large = memory().first;
+  const std::string small = load("box.stp");
+  const Unpacked b = result(id_of(post("/models/" + small + "/slice", cut)));
+  EXPECT_TRUE(b.meta("gpu").get("used")->flag) << b.meta("gpu").get("why")->text;
+  EXPECT_EQ(b.meta("gpu").get("groups")->count, 1U);
+  const std::uint64_t both = memory().first;
+  EXPECT_GT(after_large, 0U);
+  EXPECT_GT(both, after_large);
+  EXPECT_LE(both, allowed);
+  drop("/models/" + large);
+  EXPECT_EQ(memory().first, both - after_large);
+  drop("/models/" + small);
+  EXPECT_EQ(memory().first, 0U);
+  std::cout << "[ measured ] allowed " << allowed << " bytes; used with the bracket " << after_large
+            << ", with the box too " << both << ", after closing both " << memory().first << "\n";
 }
 
 // Mark 46.

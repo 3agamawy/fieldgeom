@@ -159,6 +159,7 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
   }
   w.end_object();
   w.key("groups").count(use.groups);
+  w.key("needed").count(use.needed);  // left to the processor for memory: bytes, at least
   w.end_object();
 }
 
@@ -357,6 +358,7 @@ struct Service::Impl {
     api::EngineConfig e;
     e.threads = std::max(1U, c.threads);
     e.gpu = c.gpu;
+    e.gpu_memory = c.gpu_memory;
     engine = api::Engine::create(e);
     routes();
   }
@@ -447,6 +449,13 @@ struct Service::Impl {
       progress(work->job());
     }
     w.end_array();
+    // What the bricks of the open files take of what they may.
+    const api::MemoryUse m = engine->memory();
+    w.key("memory").begin_object(true);
+    w.key("used").count(m.used);
+    w.key("allowed").count(m.allowed);
+    w.key("from").text(m.from);
+    w.end_object();
     w.end_object();
     return w.take();
   }
@@ -480,6 +489,8 @@ struct Service::Impl {
     }
     for (const auto& work : ending) work->job().cancel();
     m->load->cancel();
+    // Its bricks leave the card. A load that did not finish has no scene.
+    if (m->load->wait() == api::JobState::Succeeded) engine->forget(m->load->scene());
   }
 
   // ------------------------------------------------------------------ questions

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
-import { gpuLine } from '../src/gpu.ts';
+import { gpuLine, memoryLine } from '../src/gpu.ts';
 
 const shares = (line: string) => /^GPU: ([0-9.]+)% of the points, processor: ([0-9.]+)%$/.exec(line)!.slice(1).map(Number);
 
@@ -23,4 +23,17 @@ test('without the graphics card the line says why', () => {
   // A reason is always given, even when the service had none.
   assert.match(gpuLine({ used: false, why: '', points: 0, left: 0 }), /^Processor only: \S/);
   assert.equal(gpuLine(undefined), '');
+});
+
+test('a file left to the processor for memory says how much it would need', () => {
+  assert.equal(gpuLine({ used: false, why: 'not enough memory for its bricks', points: 0, left: 0, needed: 3 * 2 ** 30 }),
+    'Processor only: not enough memory for its bricks, they would need at least 3072 MB');
+  assert.equal(gpuLine({ used: false, why: 'x', points: 0, left: 0, needed: 0 }), 'Processor only: x');
+});
+
+test('the memory line gives what is used of what is allowed', () => {
+  assert.equal(memoryLine({ used: 5 * 2 ** 20, allowed: 2 ** 30, from: 'given' }), 'memory: 5.0 MB used of 1024 MB allowed');
+  assert.equal(memoryLine({ used: 0, allowed: 0, from: 'the engine was started without the graphics card' }),
+    'memory: none for the GPU (the engine was started without the graphics card)');
+  assert.equal(memoryLine(undefined), '');
 });

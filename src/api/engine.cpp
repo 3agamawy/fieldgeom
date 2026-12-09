@@ -142,7 +142,7 @@ struct Chosen {
   Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
          unsigned threads, GpuUse& use) {
     if (keeper != nullptr) {
-      card = keeper->get(scene, way, threads, use.why);
+      card = keeper->get(scene, way, threads, use);
     } else {
       use.why = without;
     }
@@ -558,6 +558,19 @@ std::unique_ptr<SurfaceJob> Engine::surface(std::shared_ptr<const Scene> scene,
   job->keeper = keeper_;
   job->start("surface", [job] { return job->run(); });
   return std::unique_ptr<SurfaceJob>(new SurfaceJob(std::move(impl)));
+}
+
+MemoryUse Engine::memory() const {
+  if (keeper_ == nullptr) {
+    MemoryUse none;
+    none.from = kNoCard;
+    return none;
+  }
+  return keeper_->memory();
+}
+
+void Engine::forget(const std::shared_ptr<const Scene>& scene) {
+  if (keeper_ != nullptr && scene != nullptr) keeper_->forget(scene->program.get());
 }
 
 std::unique_ptr<SimulateJob> Engine::simulate(Simulation simulation) {

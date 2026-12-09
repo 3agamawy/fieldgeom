@@ -1,4 +1,5 @@
 // What the service answers (apps/service/service.h) and how it is asked.
+import type { MemoryUse } from './gpu.ts';
 
 export type Vec = [number, number, number];
 
@@ -11,7 +12,8 @@ export interface Progress {
 export interface ModelState extends Progress { id: number; name: string; bytes: number }
 // `pictures`: of a drawing, how many it has shown so far while it goes on.
 export interface JobStatus extends Progress { id: number; model: number; kind: string; pictures?: number }
-export interface State { models: ModelState[]; jobs: JobStatus[] }
+// `memory`: what the bricks of the open files take of what they may (gpu.ts).
+export interface State { models: ModelState[]; jobs: JobStatus[]; memory?: MemoryUse }
 
 export interface Issue {
   severity: 'info' | 'warning' | 'error' | 'fatal';

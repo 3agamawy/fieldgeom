@@ -27,6 +27,7 @@
 #pragma once
 
 #include <cstddef>
+#include <cstdint>
 #include <memory>
 #include <string>
 
@@ -38,6 +39,9 @@ struct Config {
   int port = 0;          // 0: any free one
   unsigned threads = 1;  // for the engine's jobs
   bool gpu = false;
+  // The bytes the bricks of all open files may take together. 0: learnt at the start
+  // (api::EngineConfig::gpu_memory).
+  std::uint64_t gpu_memory = 0;
   std::size_t most_bytes = std::size_t{512} << 20;  // of one file
 };
 
