@@ -1,12 +1,12 @@
 ---
 source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 267"
+community: "Community 14"
 location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_267
+  - community/Community_14
 ---
 
 # random_scene()
@@ -28,8 +28,8 @@ inline Scene random_scene(std::mt19937_64& rng, const SceneOptions& options = {}
 ## Connections
 - [[Scene_1]] - `references` [EXTRACTED]
 - [[TEST()_22]] - `calls` [INFERRED]
-- [[mt19937_64_7]] - `references` [EXTRACTED]
+- [[mt19937_64_2]] - `references` [EXTRACTED]
 - [[random_tree()]] - `calls` [EXTRACTED]
 - [[scene_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_267
+#graphify/code #graphify/EXTRACTED #community/Community_14

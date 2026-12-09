@@ -23,11 +23,11 @@ Where its members come from:
 - [[nx]] - code - include/fieldgeom/query/query.h
 - [[ny]] - code - include/fieldgeom/query/query.h
 - [[plane_2]] - code - include/fieldgeom/query/query.h
-- [[point_6]] - code - include/fieldgeom/query/query.h
+- [[point_5]] - code - include/fieldgeom/query/query.h
 - [[sample_14]] - code - include/fieldgeom/query/query.h
 - [[started_inside]] - code - include/fieldgeom/query/query.h
 - [[steps_1]] - code - include/fieldgeom/query/query.h
-- [[t_3]] - code - include/fieldgeom/query/query.h
+- [[t_2]] - code - include/fieldgeom/query/query.h
 - [[uint32_t_29]] - code
 - [[width]] - code - include/fieldgeom/query/query.h
 - [[within]] - code - include/fieldgeom/query/query.h
@@ -40,11 +40,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 175]]
+- 1 edge to [[_COMMUNITY_Community 255]]
 
 ## Top bridge nodes
 - [[RayHit]] - degree 13, connects to 3 communities

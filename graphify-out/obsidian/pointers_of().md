@@ -102,7 +102,7 @@ OwnVectors pointers_of(const Model& m, const std::vector<char>& seam) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_21]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[fingerprint()_2]] - `calls` [EXTRACTED]

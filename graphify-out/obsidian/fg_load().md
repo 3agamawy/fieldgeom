@@ -44,6 +44,6 @@ FG_OUT void* fg_load(void* engine, const char* name, const char* bytes, std::uin
 - [[ended_well()]] - `calls` [EXTRACTED]
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[uint64_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

@@ -212,7 +212,7 @@ Opening comment:
 - [[cross()_3]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[direction()]] - `contains` [EXTRACTED]
-- [[dot()_2]] - `contains` [EXTRACTED]
+- [[dot()_1]] - `contains` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]

@@ -67,7 +67,7 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:834](vscode://file/C:/
 - [[PFace]] - `references` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]
-- [[string_15]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

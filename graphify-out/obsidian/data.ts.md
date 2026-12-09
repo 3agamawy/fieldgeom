@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 187 lines
+File [apps/web/src/data.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts) · 190 lines
 
 Recent commits:
 
+- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
@@ -27,7 +28,7 @@ Opening comment:
 // What the service answers (apps/service/service.h) and how it is asked.
 ```
 
-> [!abstract]- Full source (187 lines)
+> [!abstract]- Full source (190 lines)
 > ```text
 > // What the service answers (apps/service/service.h) and how it is asked.
 >
@@ -195,10 +196,12 @@ Opening comment:
 > }
 >
 > // Follows a job, takes its result, and has the service forget it. Null: it was cancelled, here by
-> // `signal` or with its model.
+> // `signal` or with its model. With `keep` a finished job stays with the service until its model is
+> // closed, so that a reload of the page finds its result.
 > export async function finished(started: Promise<{ id: number }>, signal: AbortSignal,
->                                report?: (p: Progress) => void): Promise<Unpacked | null> {
+>                                report?: (p: Progress) => void, keep = false): Promise<Unpacked | null> {
 >   const { id } = await started;
+>   let done = false;
 >   try {
 >     for (let wait = 15; !signal.aborted; wait = Math.min(150, wait * 1.5)) {
 >       const job = (await api.state()).jobs.find((x) => x.id === id);
@@ -206,6 +209,7 @@ Opening comment:
 >       if (job.state === 'failed') throw new Error(job.failure);
 >       if (job.state === 'succeeded') {
 >         const bytes = await (await ask(`jobs/${id}/result`)).arrayBuffer();
+>         done = !signal.aborted;
 >         return signal.aborted ? null : unpack(bytes);
 >       }
 >       report?.(job);
@@ -213,7 +217,7 @@ Opening comment:
 >     }
 >     return null;
 >   } finally {
->     api.drop(id).catch(() => undefined);  // gone already, with its model
+>     if (!(keep && done)) api.drop(id).catch(() => undefined);  // gone already, with its model
 >   }
 > }
 > ```

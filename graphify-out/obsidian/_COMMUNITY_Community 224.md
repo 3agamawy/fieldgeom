@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 224
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,19 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-index()]] - code - apps/fg/view.h
-- [[dot-list()_3]] - code - apps/fg/view.h
-- [[PatchId]] - code - include/fieldgeom/eval/evaluator.h
-- [[PatchTable]] - code - apps/fg/view.h
-- [[PatchTableindex()]] - code - apps/fg/view_slices.cpp
-- [[face_15]] - code - include/fieldgeom/eval/evaluator.h
-- [[instance_3]] - code - include/fieldgeom/eval/evaluator.h
-- [[map_6]] - code
-- [[node_8]] - code - include/fieldgeom/eval/evaluator.h
-- [[tuple_1]] - code
-- [[uint32_t_43]] - code
-- [[uint32_t_44]] - code
-- [[uint64_t_17]] - code
-- [[uint64_t_18]] - code
-- [[vector_50]] - code
+- [[Edge_3]] - code - src/boundary/table.cpp
+- [[Use]] - code - src/boundary/table.cpp
+- [[array_8]] - code
+- [[c0]] - code - src/boundary/table.cpp
+- [[c1]] - code - src/boundary/table.cpp
+- [[carrier_3]] - code - src/boundary/table.cpp
+- [[curve_11]] - code - src/boundary/table.cpp
+- [[forward_1]] - code - src/boundary/table.cpp
+- [[out_6]] - code - src/boundary/table.cpp
+- [[probe_2]] - code - src/boundary/table.cpp
+- [[t0_3]] - code - src/boundary/table.cpp
+- [[t1_3]] - code - src/boundary/table.cpp
+- [[use_4]] - code - src/boundary/table.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,26 +36,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 199]]
-- 2 edges to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 194]]
-- 1 edge to [[_COMMUNITY_Community 298]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 145]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 345]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[PatchId]] - degree 19, connects to 12 communities
-- [[PatchTable]] - degree 12, connects to 3 communities
-- [[PatchTableindex()]] - degree 4, connects to 1 community
-- [[dot-list()_3]] - degree 4, connects to 1 community
-- [[vector_50]] - degree 4, connects to 1 community
+- [[Use]] - degree 9, connects to 3 communities
+- [[Edge_3]] - degree 11, connects to 2 communities

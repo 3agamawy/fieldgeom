@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[edited()]] - `references` [EXTRACTED]
-- [[load_model()]] - `references` [EXTRACTED]
+- [[Report]] - `references` [EXTRACTED]
+- [[features()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

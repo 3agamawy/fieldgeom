@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L204"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:204](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:204)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:205](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:205)
 
 ```text
   setRange(mm: number) { this.range.value = mm; this.draw(); }

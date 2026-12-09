@@ -32,17 +32,17 @@ struct Named {
 <!-- context:end -->
 
 ## Connections
-- [[Face_21]] - `references` [EXTRACTED]
+- [[Face_23]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[Node_11]] - `references` [EXTRACTED]
+- [[Node_12]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
 - [[Part_12]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[face_22]] - `defines` [EXTRACTED]
+- [[face_24]] - `defines` [EXTRACTED]
 - [[feature_1]] - `defines` [EXTRACTED]
 - [[info]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [EXTRACTED]
-- [[node_12]] - `defines` [EXTRACTED]
+- [[node_13]] - `defines` [EXTRACTED]
 - [[occurrence_1]] - `defines` [EXTRACTED]
 - [[owner_2]] - `defines` [EXTRACTED]
 - [[part_13]] - `defines` [EXTRACTED]

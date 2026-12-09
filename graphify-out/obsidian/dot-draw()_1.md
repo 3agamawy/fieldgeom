@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L369"
+location: "L382"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:369](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:369)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:382](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:382)
 
 ```text
   draw() {
@@ -23,6 +23,9 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:369](vscode://file/C:/Users/3aga
     requestAnimationFrame(() => {
       this.asked = false;
       this.renderer.render(this.scene, this.camera);
+      // For the browser test, and for anyone who asks the page where it looks from.
+      const { position, target, up, zoom } = this.getCamera();
+      this.canvas.dataset.camera = JSON.stringify({ position, target, up, zoom });
       this.cross.hidden = this.mark === null;
       if (this.mark) {
         const p = new THREE.Vector3(...this.mark).project(this.camera);
@@ -37,6 +40,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:369](vscode://file/C:/Users/3aga
 ## Connections
 - [[dot-clear()_1]] - `calls` [EXTRACTED]
 - [[dot-constructor()]] - `calls` [EXTRACTED]
+- [[dot-getCamera()]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-resize()_2]] - `calls` [EXTRACTED]
 - [[dot-setCut()]] - `calls` [EXTRACTED]

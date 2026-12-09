@@ -22,8 +22,8 @@ const char* version_string() noexcept { return FG_VERSION_STRING; }
 <!-- context:end -->
 
 ## Connections
-- [[run()_6]] - `calls` [INFERRED]
-- [[run()_4]] - `calls` [INFERRED]
+- [[run()_8]] - `calls` [INFERRED]
+- [[run()_5]] - `calls` [INFERRED]
 - [[version.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_280

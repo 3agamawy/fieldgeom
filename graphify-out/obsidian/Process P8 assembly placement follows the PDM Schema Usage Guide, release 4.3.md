@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 200"
+community: "Community 36"
 location: "L120"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_36
 ---
 
 # Process P8: assembly placement follows the PDM Schema Usage Guide, release 4.3
@@ -30,4 +30,4 @@ Open in VS Code: [docs/DECISIONS.md:132](vscode://file/C:/Users/3agamawy/fieldge
 - [[Sources for the format public EXPRESS schemas, a committee draft, the PDM usage guide, NIST and forum files]] - `references` [INFERRED]
 - [[reader_assembly.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_200
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

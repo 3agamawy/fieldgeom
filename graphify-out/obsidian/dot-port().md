@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 239"
+community: "Community 230"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_230
 ---
 
 # .port()
@@ -32,4 +32,4 @@ int Service::port() const { return impl_->port; }
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_230

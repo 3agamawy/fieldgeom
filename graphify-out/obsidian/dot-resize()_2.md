@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L358"
+location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:358](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:358)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:371](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:371)
 
 ```text
   private resize() {
@@ -36,6 +36,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:358](vscode://file/C:/Users/3aga
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
 - [[dot-look()_3]] - `calls` [EXTRACTED]
 - [[dot-radius()_1]] - `calls` [EXTRACTED]
+- [[dot-setCamera()]] - `calls` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_98

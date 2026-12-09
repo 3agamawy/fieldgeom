@@ -1,11 +1,11 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 98
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,6 +22,7 @@ Where its members come from:
 - [[dot-direction()_2]] - code - apps/web/src/viewport.ts
 - [[dot-dispose()]] - code - apps/web/src/viewport.ts
 - [[dot-draw()_1]] - code - apps/web/src/viewport.ts
+- [[dot-getCamera()]] - code - apps/web/src/viewport.ts
 - [[dot-look()_3]] - code - apps/web/src/viewport.ts
 - [[dot-material()]] - code - apps/web/src/viewport.ts
 - [[dot-onClick()]] - code - apps/web/src/viewport.ts
@@ -30,6 +31,7 @@ Where its members come from:
 - [[dot-remove()]] - code - apps/web/src/viewport.ts
 - [[dot-resize()_2]] - code - apps/web/src/viewport.ts
 - [[dot-setBox()]] - code - apps/web/src/viewport.ts
+- [[dot-setCamera()]] - code - apps/web/src/viewport.ts
 - [[dot-setColours()]] - code - apps/web/src/viewport.ts
 - [[dot-setCut()]] - code - apps/web/src/viewport.ts
 - [[dot-setLook()]] - code - apps/web/src/viewport.ts
@@ -53,13 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 44]]
+- 10 edges to [[_COMMUNITY_Community 44]]
 - 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
 - [[Vec]] - degree 11, connects to 3 communities
 - [[Unpacked_1]] - degree 7, connects to 3 communities
-- [[Viewport]] - degree 30, connects to 2 communities
+- [[Viewport]] - degree 32, connects to 2 communities
 - [[dot-paint()]] - degree 8, connects to 1 community
 - [[dot-setMap()]] - degree 8, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 35
+members: 32
 ---
 
 # Community 80
 
-**Members:** 35 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -22,7 +22,6 @@ Where its members come from:
 - [[Datum]] - code - include/fieldgeom/graph/feature.h
 - [[DatumId]] - code - include/fieldgeom/graph/feature.h
 - [[Features]] - code - include/fieldgeom/graph/feature.h
-- [[Features_8]] - code
 - [[Featuresfind_datum()]] - code - src/graph/feature.cpp
 - [[Found_2]] - code - include/fieldgeom/graph/feature.h
 - [[Missing_2]] - code - include/fieldgeom/graph/feature.h
@@ -32,7 +31,6 @@ Where its members come from:
 - [[Waiting_1]] - code - include/fieldgeom/graph/feature.h
 - [[args_2]] - code - include/fieldgeom/graph/feature.h
 - [[by_name]] - code - include/fieldgeom/graph/feature.h
-- [[count_references()]] - code - src/graph/feature.cpp
 - [[datums]] - code - include/fieldgeom/graph/feature.h
 - [[faces_16]] - code - include/fieldgeom/graph/feature.h
 - [[how]] - code - include/fieldgeom/graph/feature.h
@@ -44,10 +42,9 @@ Where its members come from:
 - [[next_datum]] - code - include/fieldgeom/graph/feature.h
 - [[next_feature]] - code - include/fieldgeom/graph/feature.h
 - [[not_found]] - code - include/fieldgeom/graph/feature.h
-- [[resolve()]] - code - src/graph/feature.cpp
-- [[uint64_t_42]] - code
+- [[uint64_t_40]] - code
 - [[v_13]] - code - include/fieldgeom/graph/feature.h
-- [[vector_113]] - code
+- [[vector_114]] - code
 - [[waiting_2]] - code - include/fieldgeom/graph/feature.h
 
 ## Live Query (requires Dataview plugin)
@@ -58,14 +55,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 6 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
 - 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 219]]
-- 3 edges to [[_COMMUNITY_Community 31]]
 - 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 13]]
@@ -73,6 +68,6 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Datum]] - degree 14, connects to 6 communities
 - [[Features]] - degree 18, connects to 5 communities
-- [[resolve()]] - degree 7, connects to 3 communities
-- [[ReferenceCount]] - degree 9, connects to 2 communities
-- [[Resolved]] - degree 7, connects to 2 communities
+- [[ReferenceCount]] - degree 9, connects to 3 communities
+- [[Resolved]] - degree 7, connects to 3 communities
+- [[DatumId]] - degree 6, connects to 2 communities

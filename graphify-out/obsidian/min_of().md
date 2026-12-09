@@ -29,7 +29,7 @@ FG_HOT float min_of(float a, float b) { return a < b ? a : b; }
 - [[distance()]] - `calls` [EXTRACTED]
 - [[foot()_1]] - `calls` [EXTRACTED]
 - [[greatest()]] - `calls` [EXTRACTED]
-- [[least()_1]] - `calls` [EXTRACTED]
+- [[least()_2]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[rim_look()]] - `calls` [EXTRACTED]
 - [[wedge()]] - `calls` [EXTRACTED]

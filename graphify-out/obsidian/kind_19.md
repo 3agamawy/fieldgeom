@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 300"
+community: "Community 320"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_320
 ---
 
 # kind
@@ -24,4 +24,4 @@ in [[curves.h]] · [src/boundary/curves.h:48](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_320

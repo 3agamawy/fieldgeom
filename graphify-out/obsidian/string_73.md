@@ -17,6 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[digest_of()]] - `references` [EXTRACTED]
+- [[Fingerprint]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_320

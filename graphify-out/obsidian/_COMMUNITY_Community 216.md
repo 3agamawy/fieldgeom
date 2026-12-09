@@ -19,8 +19,8 @@ Where its members come from:
 - [[in_gaps]] - code - tests/bricks_test.cpp
 - [[points_9]] - code - tests/bricks_test.cpp
 - [[redone]] - code - tests/bricks_test.cpp
-- [[report()]] - code - tests/bricks_test.cpp
-- [[string_35]] - code
+- [[report()_1]] - code - tests/bricks_test.cpp
+- [[string_39]] - code
 - [[unknown_3]] - code - tests/bricks_test.cpp
 - [[used_2]] - code - tests/bricks_test.cpp
 - [[worst_bound]] - code - tests/bricks_test.cpp
@@ -42,5 +42,5 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[compare()]] - degree 7, connects to 4 communities
-- [[report()]] - degree 5, connects to 3 communities
+- [[report()_1]] - degree 5, connects to 3 communities
 - [[Tally_2]] - degree 12, connects to 2 communities

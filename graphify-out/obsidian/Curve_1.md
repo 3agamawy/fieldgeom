@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 184"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_184
 ---
 
 # Curve
@@ -36,11 +36,11 @@ struct Curve {
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[array_7]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
-- [[frame_2]] - `defines` [EXTRACTED]
-- [[kind_9]] - `defines` [EXTRACTED]
+- [[frame_1]] - `defines` [EXTRACTED]
+- [[kind_10]] - `defines` [EXTRACTED]
 - [[params_1]] - `defines` [EXTRACTED]
-- [[source_3]] - `defines` [EXTRACTED]
+- [[source_6]] - `defines` [EXTRACTED]
 - [[spline]] - `defines` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_184

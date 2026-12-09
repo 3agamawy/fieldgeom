@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 6
 ---
 
 # Community 300
 
-**Members:** 12 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve]] - code - src/boundary/curves.h
-- [[a_4]] - code - src/boundary/curves.h
-- [[b_4]] - code - src/boundary/curves.h
-- [[bezier_1]] - code - src/boundary/curves.h
-- [[closed_3]] - code - src/boundary/curves.h
-- [[f_2]] - code - src/boundary/curves.h
-- [[hi_14]] - code - src/boundary/curves.h
-- [[kind_19]] - code - src/boundary/curves.h
-- [[lo_15]] - code - src/boundary/curves.h
-- [[on_1]] - code - src/boundary/curves.h
-- [[uint32_t_59]] - code
-- [[vector_77]] - code
+- [[Face_25]] - code
+- [[Model_22]] - code
+- [[Surface_20]] - code
+- [[brepmodel.cpp]] - code - src/brep/model.cpp
+- [[is_exact()]] - code - src/brep/model.cpp
+- [[is_freeform()]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,11 +29,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 243]]
+- 1 edge to [[_COMMUNITY_Community 316]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 353]]
 
 ## Top bridge nodes
-- [[Curve]] - degree 19, connects to 5 communities
+- [[is_freeform()]] - degree 9, connects to 5 communities
+- [[brepmodel.cpp]] - degree 5, connects to 3 communities
+- [[is_exact()]] - degree 7, connects to 1 community

@@ -14,12 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_22]] - code
+- [[Kind_23]] - code
 - [[Size]] - code - src/compile/compile.cpp
 - [[name_31]] - code - src/compile/compile.cpp
 - [[sizes_of()]] - code - src/compile/compile.cpp
-- [[span_26]] - code
-- [[string_view_24]] - code
+- [[span_29]] - code
+- [[string_view_23]] - code
 - [[zero_ok]] - code - src/compile/compile.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -35,4 +35,4 @@ SORT file.name ASC
 ## Top bridge nodes
 - [[Size]] - degree 5, connects to 1 community
 - [[sizes_of()]] - degree 5, connects to 1 community
-- [[string_view_24]] - degree 2, connects to 1 community
+- [[string_view_23]] - degree 2, connects to 1 community

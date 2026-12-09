@@ -50,7 +50,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[load()_2]] - `calls` [EXTRACTED]
 - [[moved()_2]] - `calls` [INFERRED]
 - [[only()]] - `calls` [EXTRACTED]
-- [[place()_3]] - `calls` [EXTRACTED]
+- [[place()_4]] - `calls` [EXTRACTED]
 - [[placed()_2]] - `calls` [EXTRACTED]
 - [[random_point()]] - `calls` [INFERRED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]

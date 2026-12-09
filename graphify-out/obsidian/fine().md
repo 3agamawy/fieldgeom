@@ -24,7 +24,7 @@ std::string fine(double v) { return number(v, 1e9); }
 ## Connections
 - [[dot-number()_2]] - `calls` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[string_47]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 - [[way()]] - `calls` [EXTRACTED]
 

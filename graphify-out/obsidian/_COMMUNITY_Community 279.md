@@ -23,13 +23,13 @@ Where its members come from:
 - [[History]] - code - include/fieldgeom/graph/history.h
 - [[Historyredo()]] - code - src/graph/history.cpp
 - [[Historyundo()]] - code - src/graph/history.cpp
-- [[Shape_16]] - code
+- [[Shape_15]] - code
 - [[labels__1]] - code - include/fieldgeom/graph/history.h
 - [[revisions_]] - code - include/fieldgeom/graph/history.h
-- [[size_t_33]] - code
-- [[string_58]] - code
-- [[string_view_18]] - code
-- [[vector_69]] - code
+- [[size_t_35]] - code
+- [[string_60]] - code
+- [[string_view_19]] - code
+- [[vector_71]] - code
 
 ## Live Query (requires Dataview plugin)
 

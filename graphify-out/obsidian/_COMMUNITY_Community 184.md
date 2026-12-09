@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 184
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[BoundsContainTheSurface]] - code
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - code
-- [[ConeTipAgainstBruteForce]] - code
-- [[FaceNumbers]] - code
-- [[GradientMatchesCentralDifferences]] - code
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - code
-- [[HandComputedValues]] - code
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - code
-- [[Prim_1]] - code
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - code
-- [[SignAgreesWithTheDefinitionOfEachShape]] - code
-- [[SizesAreChecked]] - code
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - code
-- [[TEST()_10]] - code - tests/prim_test.cpp
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - code
+- [[Curve_1]] - code - include/fieldgeom/brep/model.h
+- [[Surface]] - code - include/fieldgeom/brep/model.h
+- [[array_7]] - code
+- [[box_8]] - code - include/fieldgeom/brep/model.h
+- [[boxed_1]] - code - include/fieldgeom/brep/model.h
+- [[curve_8]] - code - include/fieldgeom/brep/model.h
+- [[frame_1]] - code - include/fieldgeom/brep/model.h
+- [[frame_2]] - code - include/fieldgeom/brep/model.h
+- [[kind_10]] - code - include/fieldgeom/brep/model.h
+- [[kind_11]] - code - include/fieldgeom/brep/model.h
+- [[params_1]] - code - include/fieldgeom/brep/model.h
+- [[params_2]] - code - include/fieldgeom/brep/model.h
+- [[source_6]] - code - include/fieldgeom/brep/model.h
+- [[source_7]] - code - include/fieldgeom/brep/model.h
+- [[spline]] - code - include/fieldgeom/brep/model.h
+- [[spline_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +39,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[TEST()_10]] - degree 22, connects to 5 communities
+- [[Surface]] - degree 16, connects to 6 communities
+- [[Curve_1]] - degree 12, connects to 5 communities

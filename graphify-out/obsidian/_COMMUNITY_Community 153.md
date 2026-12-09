@@ -33,8 +33,8 @@ Where its members come from:
 - [[PatchFacenearest_untrimmed()]] - code - src/brep/patch.cpp
 - [[PatchFoot]] - code - include/fieldgeom/brep/patch.h
 - [[PatchSolver]] - code - src/brep/patch.cpp
-- [[at_6]] - code - include/fieldgeom/brep/patch.h
-- [[at_7]] - code - src/brep/patch.cpp
+- [[at_5]] - code - include/fieldgeom/brep/patch.h
+- [[at_6]] - code - src/brep/patch.cpp
 - [[best__1]] - code - src/brep/patch.cpp
 - [[budget_]] - code - src/brep/patch.cpp
 - [[cut_1]] - code - src/brep/patch.cpp
@@ -52,7 +52,7 @@ Where its members come from:
 - [[p__1]] - code - src/brep/patch.cpp
 - [[side_7]] - code - include/fieldgeom/brep/patch.h
 - [[side_8]] - code - src/brep/patch.cpp
-- [[size__1]] - code - src/brep/patch.cpp
+- [[size_]] - code - src/brep/patch.cpp
 - [[trimmed_]] - code - src/brep/patch.cpp
 - [[u_2]] - code - include/fieldgeom/brep/patch.h
 - [[u_3]] - code - src/brep/patch.cpp
@@ -75,7 +75,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 56]]
 - 5 edges to [[_COMMUNITY_Community 190]]
 - 4 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 151]]
+- 2 edges to [[_COMMUNITY_Community 261]]
 - 1 edge to [[_COMMUNITY_Community 284]]
 - 1 edge to [[_COMMUNITY_Community 38]]
 

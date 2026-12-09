@@ -32,7 +32,7 @@ const KindRule* kind_rule(std::string_view kind) {
 - [[KindRule]] - `references` [EXTRACTED]
 - [[expect_of()]] - `calls` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_28]] - `references` [EXTRACTED]
+- [[string_view_26]] - `references` [EXTRACTED]
 - [[validate()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

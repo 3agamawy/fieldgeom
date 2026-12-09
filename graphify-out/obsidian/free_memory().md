@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/gpu/brick_engine_none.cpp"
 type: "code"
-community: "Community 193"
-location: "L924"
+community: "Community 202"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_202
 ---
 
 # free_memory()
@@ -14,22 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:924](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:924)
+in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:26)
 
-```text
-std::size_t free_memory(int device) {
-  std::size_t free = 0;
-  std::size_t total = 0;
-  if (cudaSetDevice(device) != cudaSuccess || cudaMemGetInfo(&free, &total) != cudaSuccess) {
-    return 0;
-  }
-  return free;
-}
+```cpp
+std::size_t free_memory(int) { return 0; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[size_t_16]] - `references` [EXTRACTED]
+- [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
+- [[size_t_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_202

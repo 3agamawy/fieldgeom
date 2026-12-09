@@ -30,6 +30,6 @@ std::string json_string(std::string_view value) {
 - [[append_string()]] - `calls` [EXTRACTED]
 - [[json.cpp]] - `contains` [EXTRACTED]
 - [[string_29]] - `references` [EXTRACTED]
-- [[string_view_12]] - `references` [EXTRACTED]
+- [[string_view_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_19

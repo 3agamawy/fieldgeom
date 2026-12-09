@@ -68,7 +68,7 @@ struct Stretch {
 - [[point_at()_3]] - `references` [EXTRACTED]
 - [[start_of()]] - `references` [EXTRACTED]
 - [[stretch_box()]] - `references` [EXTRACTED]
-- [[sweep_3]] - `defines` [EXTRACTED]
+- [[sweep_4]] - `defines` [EXTRACTED]
 - [[t0_7]] - `defines` [EXTRACTED]
 - [[t1_6]] - `defines` [EXTRACTED]
 

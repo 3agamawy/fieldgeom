@@ -22,7 +22,7 @@ std::string code_of(const std::string& file) { return fingerprint(model_of(file)
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_9]] - `calls` [EXTRACTED]
+- [[TEST()_7]] - `calls` [EXTRACTED]
 - [[TEST()_23]] - `calls` [INFERRED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
 - [[fingerprint_test.cpp]] - `contains` [EXTRACTED]

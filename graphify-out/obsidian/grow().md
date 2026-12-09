@@ -62,6 +62,6 @@ std::uint32_t grow(std::vector<Node>& nodes, std::vector<std::uint32_t>& order, 
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[grow()]] - `calls` [EXTRACTED]
 - [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -55,9 +55,9 @@ bool make_formula(const Program& program, Formula& out, std::string& why) {
 
 ## Connections
 - [[dot-Maker()]] - `calls` [EXTRACTED]
-- [[Formula_10]] - `references` [EXTRACTED]
+- [[Formula_9]] - `references` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[formula.cpp]] - `contains` [EXTRACTED]
-- [[string_48]] - `references` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

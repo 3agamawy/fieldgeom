@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 307 lines
+File [apps/web/test/browser.mjs](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs) · 339 lines
 
 Recent commits:
 
+- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-09 · `4d1b40515` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
@@ -33,7 +34,7 @@ Opening comment:
 //   node test/browser.mjs <fg_service> <browser> <output folder> [step file, for a timing only]
 ```
 
-> [!abstract]- Full source (307 lines)
+> [!abstract]- Full source (339 lines)
 > ```text
 > // The viewer as a person uses it: starts the service, opens the page in a real browser without a
 > // window, does everything the page offers and checks what it says. Pictures go to the output folder.
@@ -207,10 +208,36 @@ Opening comment:
 >     await press('outside too');
 >     await cutDone();
 >     await picture('6_cut_faces_outside');
+>
+>     // A tab keeps its view and its cut while another file is shown (plans/VIEWER_FIXES.md, item 7).
+>     await press('x', 'fieldset:nth-child(2)');
+>     const viewOf = async () => JSON.parse(await run(`JSON.stringify({
+>       camera: JSON.parse(document.querySelector('canvas').dataset.camera ?? 'null'),
+>       cut: [...document.querySelectorAll('fieldset:nth-child(3) button[aria-pressed="true"]')].map((b) => b.innerText),
+>       at: document.querySelector('[aria-label="Where the cut is"]').value,
+>       shows: document.querySelector('[aria-label="What the cut shows"]').value,
+>       outside: document.querySelector('fieldset:nth-child(3) input[type=checkbox]').checked,
+>       colours: [...document.querySelectorAll('fieldset:nth-child(1) input')].map((i) => i.checked) })`));
+>     await pause(300);
+>     const left = await viewOf();
+>     assert.ok(left.camera, 'the picture says where its camera is');
+>     await open(resolve(data, 'step/box.stp'));
+>     await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the box');
+>     await press('bracket.stp', 'nav');
+>     await until(`${has('bracket.stp', 'aside h1')} && ${has('solid after')}`, 'the bracket again');
+>     await cutDone();
+>     await pause(300);
+>     const back = await viewOf();
+>     // The camera to the last digits that a turn of the controls can leave.
+>     const near = (a, b) => a.every((x, i) => Math.abs(x - b[i]) <= 1e-9 * (1 + Math.abs(x)));
+>     for (const k of ['position', 'target', 'up']) assert.ok(near(back.camera[k], left.camera[k]), `the camera's ${k}: ${back.camera[k]} and ${left.camera[k]}`);
+>     assert.ok(near([back.camera.zoom], [left.camera.zoom]), 'the zoom');
+>     assert.deepEqual({ ...back, camera: 0 }, { ...left, camera: 0 }, 'the cut and the colours as they were left');
+>     await picture('6_kept');
 >     await press('off', 'fieldset:nth-child(3)');
 >
 >     // Number by number: the box is 40 by 30.5 by 12.7 mm.
->     await open(resolve(data, 'step/box.stp'));
+>     await press('box.stp', 'nav');
 >     await until(`${has('box.stp', 'aside h1')} && ${has('solid after')}`, 'the box');
 >     await until(has('40 × 30.5 × 12.7', 'aside'));
 >     await press('z', 'fieldset:nth-child(2)');
@@ -305,8 +332,14 @@ Opening comment:
 >     await run(`document.querySelector('[aria-label="Close milled_part.shape.json"]').click()`);
 >     for (let i = 0; i < 40 && (await count()) !== 4; ++i) await pause(50);
 >     assert.equal(await count(), 4);
+>     // A finished solid stays with the service while its file is open: after a reload it is shown,
+>     // not drawn again (item 7).
+>     const solids = await drawing();
+>     assert.ok(solids.length > 0, 'the service keeps the finished solids of open files');
 >     await send('Page.reload');
 >     await until(`document.querySelectorAll('.tab').length === 4`);
+>     await until(`document.querySelector('#gpu-solid') !== null`, 'the solid after a reload');
+>     assert.deepEqual((await drawing()).filter((id) => !solids.includes(id)), [], 'nothing is drawn again');
 >     assert.deepEqual(complaints, []);
 >
 >     // Started without the graphics card, the page says that the processor did it all, and why.

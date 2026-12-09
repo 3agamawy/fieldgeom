@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 230"
-location: "L43"
+community: "Community 211"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_211
 ---
 
 # centre
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:43)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:93)
 
 ```cpp
-  double radius = 0.0;  // 0: straight
-  Vec3 centre{};
+  double centre[3] = {0.0, 0.0, 0.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Side_3]] - `defines` [EXTRACTED]
+- [[View_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_211

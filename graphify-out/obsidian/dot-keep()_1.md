@@ -59,8 +59,8 @@ in [[table.cpp]] · [src/boundary/table.cpp:364](vscode://file/C:/Users/3agamawy
 - [[Builder]] - `method` [EXTRACTED]
 - [[Curve_10]] - `references` [EXTRACTED]
 - [[map_5]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
 - [[value()_1]] - `calls` [INFERRED]
-- [[vector_44]] - `references` [EXTRACTED]
+- [[vector_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

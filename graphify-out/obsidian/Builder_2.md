@@ -113,12 +113,12 @@ struct Builder {
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[F5 a cone face that holds its apex with no vertex or edge there reaches the apex]] - `rationale_for` [INFERRED]
-- [[Model_8]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[edge_of]] - `defines` [EXTRACTED]
 - [[edge_why]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_25]] - `references` [EXTRACTED]
+- [[vector_26]] - `references` [EXTRACTED]
 - [[vertex_bad]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -33,7 +33,7 @@ struct Zero {
 - [[dot-Isolator()]] - `references` [EXTRACTED]
 - [[Isolator]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[bound_3]] - `defines` [EXTRACTED]
+- [[bound_4]] - `defines` [EXTRACTED]
 - [[hi_22]] - `defines` [EXTRACTED]
 - [[isolate()]] - `references` [EXTRACTED]
 - [[lo_23]] - `defines` [EXTRACTED]

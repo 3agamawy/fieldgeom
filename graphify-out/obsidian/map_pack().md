@@ -59,10 +59,10 @@ std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
 - [[Work]] - `references` [EXTRACTED]
 - [[add_samples()]] - `calls` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
-- [[put()_1]] - `calls` [EXTRACTED]
+- [[put()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]
-- [[span_13]] - `references` [EXTRACTED]
+- [[span_14]] - `references` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

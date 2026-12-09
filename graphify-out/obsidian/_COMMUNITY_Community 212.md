@@ -1,11 +1,11 @@
 ---
 type: community
-members: 17
+members: 14
 ---
 
 # Community 212
 
-**Members:** 17 nodes
+**Members:** 14 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,23 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Engine_7]] - code
-- [[Loaded_1]] - code - tests/cli_test.cpp
-- [[Scene_12]] - code
-- [[data()_1]] - code - tests/cli_test.cpp
-- [[engine_8]] - code - tests/cli_test.cpp
-- [[fresh_folder()]] - code - tests/cli_test.cpp
-- [[json_number()]] - code - tests/cli_test.cpp
-- [[load()]] - code - tests/cli_test.cpp
-- [[load_path()]] - code - tests/cli_test.cpp
-- [[path_6]] - code
-- [[read_file()_2]] - code - tests/cli_test.cpp
-- [[scene_13]] - code - tests/cli_test.cpp
-- [[shape()_1]] - code - tests/cli_test.cpp
-- [[shared_ptr_16]] - code
-- [[string_33]] - code
-- [[unique_ptr_6]] - code
-- [[without_a_box()]] - code - tests/cli_test.cpp
+- [[KindRule]] - code - include/fieldgeom/graph/feature.h
+- [[RoleRule]] - code - include/fieldgeom/graph/feature.h
+- [[catalogue()]] - code - src/graph/feature.cpp
+- [[expect_2]] - code - include/fieldgeom/graph/feature.h
+- [[kind_12]] - code - include/fieldgeom/graph/feature.h
+- [[meaning]] - code - include/fieldgeom/graph/feature.h
+- [[meaning_1]] - code - include/fieldgeom/graph/feature.h
+- [[needs_source]] - code - include/fieldgeom/graph/feature.h
+- [[required]] - code - include/fieldgeom/graph/feature.h
+- [[role_4]] - code - include/fieldgeom/graph/feature.h
+- [[roles]] - code - include/fieldgeom/graph/feature.h
+- [[span_17]] - code
+- [[span_18]] - code
+- [[string_view_16]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,14 +37,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 225]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 275]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Fixture Part Writers]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[json_number()]] - degree 4, connects to 3 communities
-- [[load()]] - degree 6, connects to 2 communities
-- [[load_path()]] - degree 6, connects to 2 communities
-- [[without_a_box()]] - degree 6, connects to 2 communities
-- [[data()_1]] - degree 5, connects to 2 communities
+- [[KindRule]] - degree 10, connects to 2 communities
+- [[RoleRule]] - degree 8, connects to 2 communities
+- [[catalogue()]] - degree 3, connects to 1 community

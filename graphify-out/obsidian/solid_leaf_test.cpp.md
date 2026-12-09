@@ -556,7 +556,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[Pair]] - `contains` [EXTRACTED]
 - [[Solid_2]] - `contains` [EXTRACTED]
 - [[TEST()_23]] - `contains` [EXTRACTED]
@@ -574,7 +574,7 @@ Opening comment:
 - [[iostream]] - `imports` [EXTRACTED]
 - [[load()_2]] - `contains` [EXTRACTED]
 - [[only()]] - `contains` [EXTRACTED]
-- [[place()_3]] - `contains` [EXTRACTED]
+- [[place()_4]] - `contains` [EXTRACTED]
 - [[placed()_2]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]

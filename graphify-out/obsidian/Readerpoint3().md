@@ -55,7 +55,7 @@ bool Reader::point3(Inst p, const Context& c, Vec3& out) {
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-use()_6]] - `calls` [EXTRACTED]
-- [[Context_5]] - `references` [EXTRACTED]
+- [[Context_6]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]

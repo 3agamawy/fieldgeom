@@ -1,8 +1,8 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
 community: "Community 84"
-location: "L257"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:257](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:257)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:135)
 
 ```cpp
-  std::unique_ptr<io::ByteSource> source;
+  SourceRef source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LoadJobImpl]] - `defines` [EXTRACTED]
+- [[Vertex]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_84

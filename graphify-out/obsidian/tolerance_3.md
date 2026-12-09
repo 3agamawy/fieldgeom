@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 272"
-location: "L29"
+community: "Community 194"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_272
+  - community/Community_194
 ---
 
 # tolerance
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:29)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:45)
 
 ```cpp
-  // How far the drawn surface may be from the true one, mm. 0: a four-thousandth of the diagonal
-  // of the shape's box, as for the curved edges that `fg view` draws.
-  double tolerance = 0.0;
+  // A clearance below -tolerance counts as cutting in.
+  float tolerance = 0.01F;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceOptions]] - `defines` [EXTRACTED]
+- [[Simulation]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_272
+#graphify/code #graphify/EXTRACTED #community/Community_194

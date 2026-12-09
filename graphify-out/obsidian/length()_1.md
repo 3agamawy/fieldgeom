@@ -33,7 +33,7 @@ FG_HOT float length(float a, float b) { return sqrtf(a * a + b * b); }
 - [[foot_on()]] - `calls` [INFERRED]
 - [[from_afar()]] - `calls` [INFERRED]
 - [[in_space()]] - `calls` [EXTRACTED]
-- [[least()_1]] - `calls` [EXTRACTED]
+- [[least()_2]] - `calls` [EXTRACTED]
 - [[longest()]] - `calls` [EXTRACTED]
 - [[map_cell()]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]

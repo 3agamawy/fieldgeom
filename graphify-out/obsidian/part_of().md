@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 189"
+community: "Community 217"
 location: "L872"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_217
 ---
 
 # part_of()
@@ -39,6 +39,6 @@ std::int64_t part_of(const Bricks& whole, int level, const Vec3& p) {
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
-- [[int64_t_4]] - `references` [EXTRACTED]
+- [[int64_t_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_217

@@ -117,7 +117,7 @@ struct Box3 {
 - [[pipe_and_bend()]] - `references` [EXTRACTED]
 - [[placed()]] - `references` [EXTRACTED]
 - [[plane_cylinder()]] - `references` [EXTRACTED]
-- [[points_around()_1]] - `references` [EXTRACTED]
+- [[points_around()]] - `references` [EXTRACTED]
 - [[ray_may_meet()]] - `references` [EXTRACTED]
 - [[size_of()]] - `references` [EXTRACTED]
 - [[solid_points()]] - `references` [EXTRACTED]

@@ -21,13 +21,13 @@ Where its members come from:
 - [[Status_1]] - code - include/fieldgeom/eval/evaluator.h
 - [[Unknown_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[closest_1]] - code - include/fieldgeom/eval/evaluator.h
-- [[distance_1]] - code - include/fieldgeom/eval/evaluator.h
+- [[distance]] - code - include/fieldgeom/eval/evaluator.h
 - [[error_bound]] - code - include/fieldgeom/eval/evaluator.h
 - [[field_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[gradient]] - code - include/fieldgeom/eval/evaluator.h
 - [[has_closest]] - code - include/fieldgeom/eval/evaluator.h
 - [[patch_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[sample_5]] - code - include/fieldgeom/eval/evaluator.h
+- [[sample_4]] - code - include/fieldgeom/eval/evaluator.h
 - [[status_2]] - code - include/fieldgeom/eval/evaluator.h
 - [[to_string()]] - code - include/fieldgeom/eval/evaluator.h
 - [[value_1]] - code - include/fieldgeom/eval/evaluator.h
@@ -40,12 +40,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 141]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 
 ## Top bridge nodes
 - [[Detail]] - degree 11, connects to 4 communities

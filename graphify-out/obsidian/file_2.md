@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 315"
-location: "L30"
+community: "Community 262"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_262
 ---
 
 # file
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:30](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:30)
+in [[cli.cpp]] · [apps/fg/cli.cpp:100](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:100)
 
 ```cpp
-  const char* file;
+  std::string file;    // as given
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `defines` [EXTRACTED]
+- [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_262

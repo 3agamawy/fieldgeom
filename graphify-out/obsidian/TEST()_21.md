@@ -43,7 +43,7 @@ graphify keeps one node for all the test cases of a file. They are:
 - [[face_loops()]] - `calls` [INFERRED]
 - [[faces_of()]] - `calls` [EXTRACTED]
 - [[full_tier()]] - `calls` [INFERRED]
-- [[half_width()_1]] - `calls` [EXTRACTED]
+- [[half_width()]] - `calls` [EXTRACTED]
 - [[has()_2]] - `calls` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[nearest_face()]] - `calls` [INFERRED]

@@ -73,6 +73,6 @@ in [[formula.cpp]] · [src/compile/formula.cpp:302](vscode://file/C:/Users/3agam
 - [[From]] - `references` [EXTRACTED]
 - [[Plate]] - `references` [EXTRACTED]
 - [[Plates]] - `method` [EXTRACTED]
-- [[Shape_12]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

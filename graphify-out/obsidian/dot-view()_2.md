@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 238"
+community: "Community 122"
 location: "L455"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_238
+  - community/Community_122
 ---
 
 # .view()
@@ -34,4 +34,4 @@ tags:
 - [[string_7]] - `references` [EXTRACTED]
 - [[view_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_238
+#graphify/code #graphify/EXTRACTED #community/Community_122

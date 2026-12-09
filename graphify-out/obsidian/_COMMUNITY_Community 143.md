@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 23
 ---
 
 # Community 143
 
-**Members:** 29 nodes
+**Members:** 23 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,35 +14,29 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Share()]] - code - src/api/engine.cpp
-- [[dot-cancelled()]] - code - include/fieldgeom/core/job.h
-- [[dot-cancelled()_1]] - code - src/api/engine.cpp
-- [[dot-cancelled()_3]] - code - src/core/job.cpp
-- [[dot-import()_2]] - code - tests/api_test.cpp
-- [[dot-lose()]] - code - src/api/simulator.h
-- [[dot-prepare()]] - code - src/api/simulator.h
-- [[dot-report()]] - code - include/fieldgeom/core/job.h
-- [[dot-report()_4]] - code - src/core/job.cpp
-- [[dot-run()_1]] - code - src/api/simulator.h
-- [[dot-simulate()_1]] - code - src/api/simulator.h
-- [[dot-~JobContext()]] - code - include/fieldgeom/core/job.h
-- [[DesignFacesget()]] - code - src/api/scene.cpp
-- [[H9 a shape file that cannot be read loads as a scene without a field]] - rationale - docs/DECISIONS.md
-- [[JobContext]] - code - include/fieldgeom/core/job.h
-- [[NullJobContext]] - code - src/core/job.cpp
-- [[Share]] - code - src/api/engine.cpp
-- [[build_scene()]] - code - src/api/scene.cpp
-- [[from_]] - code - src/api/engine.cpp
-- [[job.cpp]] - code - src/core/job.cpp
-- [[null_job_context()]] - code - src/core/job.cpp
-- [[shape_scene()]] - code - src/api/scene.cpp
-- [[shared_ptr_7]] - code
-- [[since()_1]] - code - src/api/simulator.cpp
-- [[string_13]] - code
-- [[string_view_7]] - code
-- [[string_view_8]] - code
-- [[time_point_1]] - code
-- [[to_]] - code - src/api/engine.cpp
+- [[dot-expect_semicolon()]] - code - src/step/part21.cpp
+- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-lenient()]] - code - src/step/part21.cpp
+- [[dot-link()]] - code - src/step/part21.cpp
+- [[dot-looking_at()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
+- [[dot-operator()()_4]] - code - src/step/part21.cpp
+- [[dot-parse_enum()]] - code - src/step/part21.cpp
+- [[dot-read_keyword()]] - code - src/step/part21.cpp
+- [[dot-read_word()]] - code - src/step/part21.cpp
+- [[dot-run()]] - code - src/step/part21.cpp
+- [[dot-settle()]] - code - src/step/part21.cpp
+- [[dot-skip_section()]] - code - src/step/part21.cpp
+- [[NameEq]] - code - src/step/part21.cpp
+- [[is_digit()]] - code - src/step/part21.cpp
+- [[is_ignored()]] - code - src/step/part21.cpp
+- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_lower()]] - code - src/step/part21.cpp
+- [[is_upper()]] - code - src/step/part21.cpp
+- [[parse_exchange_file()]] - code - src/step/part21.cpp
+- [[part21.cpp]] - code - src/step/part21.cpp
+- [[string_view_9]] - code
+- [[to_upper()]] - code - src/step/part21.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,42 +46,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 266]]
-- 5 edges to [[_COMMUNITY_Community 137]]
-- 5 edges to [[_COMMUNITY_Community 232]]
-- 5 edges to [[_COMMUNITY_Community 272]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 250]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 179]]
-- 1 edge to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 274]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Diagnostic Severity]]
+- 73 edges to [[_COMMUNITY_Community 78]]
+- 21 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 319]]
+- 1 edge to [[_COMMUNITY_Community 250]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 289]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 353]]
 
 ## Top bridge nodes
-- [[JobContext]] - degree 38, connects to 16 communities
-- [[dot-simulate()_1]] - degree 14, connects to 6 communities
-- [[dot-prepare()]] - degree 12, connects to 5 communities
-- [[shape_scene()]] - degree 10, connects to 4 communities
-- [[dot-import()_2]] - degree 9, connects to 4 communities
+- [[part21.cpp]] - degree 52, connects to 11 communities
+- [[parse_exchange_file()]] - degree 8, connects to 4 communities
+- [[dot-read_word()]] - degree 12, connects to 3 communities
+- [[string_view_9]] - degree 10, connects to 3 communities
+- [[dot-lenient()]] - degree 8, connects to 3 communities

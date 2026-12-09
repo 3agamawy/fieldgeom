@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 256"
+community: "Community 176"
 location: "L1568"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_176
 ---
 
 # single_unbalanced()
@@ -39,4 +39,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1568](vscode://file/C
 - [[unbalanced_diags()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_256
+#graphify/code #graphify/EXTRACTED #community/Community_176

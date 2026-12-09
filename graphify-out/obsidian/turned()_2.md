@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 322"
-location: "L20"
+community: "Community 35"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_35
 ---
 
 # turned()
@@ -14,22 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:20)
+in [[prim_support.h]] · [tests/prim_support.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:116)
 
 ```cpp
-// A direction given in the frame, in the world.
-IVec3 turned(const Frame3& f, const IVec3& l) {
-  return l.x * IVec3(f.x) + l.y * IVec3(f.y) + l.z * IVec3(f.z);
+// The segment from (r0, z0) to (r1, z1) in the half-plane (rho, z), turned around the z axis.
+inline Patch turned(double r0, double z0, double r1, double z1) {
+  return {[=](double u, double v) {
+            const double r = r0 + u * (r1 - r0);
+            return Vec3{r * std::cos(2 * kPi * v), r * std::sin(2 * kPi * v), z0 + u * (z1 - z0)};
+          },
+          std::hypot(r1 - r0, z1 - z0), 2 * kPi * std::max(r0, r1)};
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[foot()_3]] - `calls` [EXTRACTED]
-- [[from_frame()]] - `calls` [EXTRACTED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[normal_at()]] - `calls` [EXTRACTED]
+- [[Patch]] - `references` [EXTRACTED]
+- [[patches()]] - `calls` [EXTRACTED]
+- [[prim_support.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_35

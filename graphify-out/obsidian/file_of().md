@@ -25,7 +25,7 @@ std::filesystem::path file_of(const Case& c) {
 
 ## Connections
 - [[Case_3]] - `references` [EXTRACTED]
-- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[TEST()_18]] - `calls` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
 - [[path_1]] - `references` [EXTRACTED]
 

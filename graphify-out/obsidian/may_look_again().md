@@ -28,7 +28,7 @@ FG_HD bool may_look_again(const View& view, const Answer& a) {
 - [[Answer_6]] - `references` [EXTRACTED]
 - [[FG_HD_2]] - `references` [EXTRACTED]
 - [[TEST()_25]] - `calls` [INFERRED]
-- [[View_9]] - `references` [EXTRACTED]
+- [[View_8]] - `references` [EXTRACTED]
 - [[ask()_5]] - `calls` [INFERRED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [INFERRED]

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 10
 ---
 
 # Community 256
 
-**Members:** 20 nodes
+**Members:** 10 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,16 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
-- [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
-- [[dot-close()_2]] - code - tools/gen_step_fixtures.py
-- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
-- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
-- [[Shape_3]] - code - tools/gen_step_fixtures.py
-- [[Units_1]] - code - tools/gen_step_fixtures.py
-- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
-- [[drop_context()]] - code - tools/gen_step_fixtures.py
-- [[end_patch()]] - code - tools/gen_step_fixtures.py
-- [[no_part()]] - code - tools/gen_step_fixtures.py
-- [[revolution()]] - code - tools/gen_step_fixtures.py
-- [[saved_views()]] - code - tools/gen_step_fixtures.py
-- [[single()]] - code - tools/gen_step_fixtures.py
-- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
-- [[truncate()]] - code - tools/gen_step_fixtures.py
-- [[unbalance()]] - code - tools/gen_step_fixtures.py
-- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
-- [[unknown()]] - code - tools/gen_step_fixtures.py
-- [[write_parts()]] - code - tools/gen_step_fixtures.py
+- [[BSplineSurface]] - code - include/fieldgeom/brep/model.h
+- [[alone()]] - code - tests/patch_test.cpp
+- [[by_definition()]] - code - tests/patch_test.cpp
+- [[degree_u]] - code - include/fieldgeom/brep/model.h
+- [[degree_v]] - code - include/fieldgeom/brep/model.h
+- [[knots_u]] - code - include/fieldgeom/brep/model.h
+- [[knots_v]] - code - include/fieldgeom/brep/model.h
+- [[points_11]] - code - include/fieldgeom/brep/model.h
+- [[rows]] - code - include/fieldgeom/brep/model.h
+- [[weights_1]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 176]]
-- 5 edges to [[_COMMUNITY_Community 261]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 175]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 255]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 190]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[write_parts()]] - degree 46, connects to 5 communities
-- [[single()]] - degree 9, connects to 3 communities
-- [[Shape_3]] - degree 8, connects to 1 community
-- [[single_unbalanced()]] - degree 8, connects to 1 community
-- [[Units_1]] - degree 6, connects to 1 community
+- [[BSplineSurface]] - degree 17, connects to 6 communities
+- [[by_definition()]] - degree 5, connects to 4 communities
+- [[alone()]] - degree 4, connects to 3 communities

@@ -30,7 +30,7 @@ compile::Resources resources(const Scene& scene) {
 
 ## Connections
 - [[dot-run()_6]] - `calls` [EXTRACTED]
-- [[Scene_25]] - `references` [EXTRACTED]
+- [[Scene_27]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

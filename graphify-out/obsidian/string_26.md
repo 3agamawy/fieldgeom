@@ -18,8 +18,8 @@ tags:
 
 ## Connections
 - [[check()_1]] - `references` [EXTRACTED]
-- [[fingerprint()_1]] - `references` [EXTRACTED]
-- [[shape()]] - `references` [EXTRACTED]
+- [[fingerprint()]] - `references` [EXTRACTED]
+- [[shape()_1]] - `references` [EXTRACTED]
 - [[short_number()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

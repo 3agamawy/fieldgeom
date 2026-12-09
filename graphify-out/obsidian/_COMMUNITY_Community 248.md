@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 11
 ---
 
 # Community 248
 
-**Members:** 22 nodes
+**Members:** 11 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,28 +14,17 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-__del__()]] - code - python/fieldgeom/__init__.py
-- [[dot-__del__()_1]] - code - python/fieldgeom/__init__.py
-- [[dot-__del__()_2]] - code - python/fieldgeom/__init__.py
-- [[dot-__init__()_3]] - code - python/fieldgeom/__init__.py
-- [[dot-__init__()_4]] - code - python/fieldgeom/__init__.py
-- [[dot-__init__()_5]] - code - python/fieldgeom/__init__.py
-- [[dot-changed()]] - code - python/fieldgeom/__init__.py
-- [[dot-load()_4]] - code - python/fieldgeom/__init__.py
-- [[dot-load_bytes()]] - code - python/fieldgeom/__init__.py
-- [[dot-simulate()_2]] - code - python/fieldgeom/__init__.py
-- [[A STEP file or a shape file.]] - rationale - python/fieldgeom/__init__.py
-- [[A part, a fixture or anything else that was loaded.]] - rationale - python/fieldgeom/__init__.py
-- [[Engine_2]] - code - python/fieldgeom/__init__.py
-- [[Motions_1]] - code - python/fieldgeom/__init__.py
-- [[Motions of a tool. Make them once and use them often they stay on the GPU.…]] - rationale - python/fieldgeom/__init__.py
-- [[Result_1]] - code - python/fieldgeom/__init__.py
-- [[Scene_2]] - code - python/fieldgeom/__init__.py
-- [[Scores every motion against every version of the part. around (scene, place)…]] - rationale - python/fieldgeom/__init__.py
-- [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - rationale - python/fieldgeom/__init__.py
-- [[Stays loaded, with what it has prepared, for as long as it is kept.]] - rationale - python/fieldgeom/__init__.py
-- [[The same design with other sizes.]] - rationale - python/fieldgeom/__init__.py
-- [[_said()]] - code - python/fieldgeom/__init__.py
+- [[Determinism]] - code
+- [[Status_6]] - code
+- [[TEST()_11]] - code - tests/determinism_test.cpp
+- [[TheFieldIsTheSameBitsOnEveryRunWithAnyThreadsAndFromBothCompilers]] - code
+- [[digest_of()]] - code - tests/determinism_test.cpp
+- [[points_around()]] - code - tests/determinism_test.cpp
+- [[put()_2]] - code - tests/determinism_test.cpp
+- [[string_48]] - code
+- [[uint64_t_18]] - code
+- [[update_wanted()]] - code - tests/determinism_test.cpp
+- [[vector_57]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,11 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 258]]
+- 5 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 199]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 189]]
 
 ## Top bridge nodes
-- [[Scene_2]] - degree 9, connects to 1 community
-- [[_said()]] - degree 9, connects to 1 community
-- [[Engine_2]] - degree 8, connects to 1 community
-- [[dot-simulate()_2]] - degree 7, connects to 1 community
-- [[Motions_1]] - degree 6, connects to 1 community
+- [[put()_2]] - degree 10, connects to 5 communities
+- [[digest_of()]] - degree 7, connects to 3 communities
+- [[points_around()]] - degree 6, connects to 3 communities
+- [[TEST()_11]] - degree 5, connects to 1 community
+- [[update_wanted()]] - degree 2, connects to 1 community

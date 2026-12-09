@@ -43,7 +43,7 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 95]]
 - 4 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 345]]
 
 ## Top bridge nodes
 - [[Level]] - degree 17, connects to 3 communities

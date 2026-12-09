@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L37"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:37)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:38)
 
 ```text
 export class Viewport {
@@ -98,7 +98,7 @@ export class Viewport {
       fragmentShader: CUT_GLSL + LIGHT_GLSL + HUE_GLSL + '\nout vec4 colour;\n' + fragment,
     });
 ```
-*… 284 more lines: [apps/web/src/viewport.ts:37-400](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:37)*
+*… 299 more lines: [apps/web/src/viewport.ts:38-416](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:38)*
 <!-- context:end -->
 
 ## Connections
@@ -110,6 +110,7 @@ export class Viewport {
 - [[dot-direction()_2]] - `method` [EXTRACTED]
 - [[dot-dispose()]] - `method` [EXTRACTED]
 - [[dot-draw()_1]] - `method` [EXTRACTED]
+- [[dot-getCamera()]] - `method` [EXTRACTED]
 - [[dot-look()_3]] - `method` [EXTRACTED]
 - [[dot-material()]] - `method` [EXTRACTED]
 - [[dot-onClick()]] - `method` [EXTRACTED]
@@ -118,6 +119,7 @@ export class Viewport {
 - [[dot-remove()]] - `method` [EXTRACTED]
 - [[dot-resize()_2]] - `method` [EXTRACTED]
 - [[dot-setBox()]] - `method` [EXTRACTED]
+- [[dot-setCamera()]] - `method` [EXTRACTED]
 - [[dot-setColours()]] - `method` [EXTRACTED]
 - [[dot-setCut()]] - `method` [EXTRACTED]
 - [[dot-setLook()]] - `method` [EXTRACTED]

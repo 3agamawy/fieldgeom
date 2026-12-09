@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 24"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_24
 ---
 
 # from_axis()
@@ -36,9 +36,9 @@ std::string from_axis(const Frame3& f) {
 ## Connections
 - [[dot-leaf()_1]] - `calls` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
+- [[along()_1]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[squared()]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_24

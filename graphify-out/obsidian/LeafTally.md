@@ -28,7 +28,7 @@ struct LeafTally {
 - [[dot-sampled_leaf()]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
-- [[faces_11]] - `defines` [EXTRACTED]
+- [[faces_10]] - `defines` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
 - [[sampled]] - `defines` [EXTRACTED]

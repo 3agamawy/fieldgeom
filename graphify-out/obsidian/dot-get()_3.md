@@ -56,7 +56,7 @@ std::shared_ptr<CardEvaluator> GpuKeeper::get(const std::shared_ptr<const Scene>
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[GpuKeeper]] - `method` [EXTRACTED]
-- [[Scene_19]] - `references` [EXTRACTED]
+- [[Scene_21]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_28]] - `references` [EXTRACTED]

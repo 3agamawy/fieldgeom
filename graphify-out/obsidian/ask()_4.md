@@ -1,12 +1,12 @@
 ---
 source_file: "tools/race.py"
 type: "code"
-community: "Community 311"
+community: "Community 68"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_311
+  - community/Community_68
 ---
 
 # ask()
@@ -31,8 +31,8 @@ def ask(pool, which, path, points):
 
 ## Connections
 - [[race.py]] - `contains` [EXTRACTED]
-- [[run()_8]] - `calls` [EXTRACTED]
+- [[run()_7]] - `calls` [EXTRACTED]
 - [[time]] - `calls` [EXTRACTED]
 - [[worker()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_311
+#graphify/code #graphify/EXTRACTED #community/Community_68

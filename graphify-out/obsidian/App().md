@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/app.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 287"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_287
 ---
 
 # App()
@@ -108,4 +108,4 @@ function App() {
 - [[loaded()]] - `calls` [EXTRACTED]
 - [[opened()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_287

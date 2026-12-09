@@ -34,8 +34,8 @@ in [[formula.cpp]] · [src/compile/formula.cpp:399](vscode://file/C:/Users/3agam
 - [[dot-put()]] - `calls` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[Op_5]] - `references` [EXTRACTED]
-- [[Shape_12]] - `references` [EXTRACTED]
+- [[Shape_11]] - `references` [EXTRACTED]
 - [[step_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[uint32_t_47]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_25

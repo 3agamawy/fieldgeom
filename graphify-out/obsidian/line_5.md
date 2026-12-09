@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/json_value.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 265"
-location: "L35"
+community: "Community 253"
+location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_253
 ---
 
 # line
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:35)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:504](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:504)
 
 ```cpp
-  std::uint32_t line = 0;    // from 1
+  V main;  // off an edge of a shape: the way to the one of its faces that is farther off
+  V line;  // where two planes meet that give lo: the way there, or nothing
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonError]] - `defines` [EXTRACTED]
+- [[Hint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_253

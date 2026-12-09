@@ -90,7 +90,7 @@ __device__ Answer answer(const View& v, const double4& query) {
 
 ## Connections
 - [[View_2]] - `references` [EXTRACTED]
-- [[ask()_3]] - `calls` [EXTRACTED]
+- [[ask()_2]] - `calls` [EXTRACTED]
 - [[double4]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[look()]] - `calls` [EXTRACTED]

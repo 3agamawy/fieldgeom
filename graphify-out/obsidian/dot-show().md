@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L301"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:301](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:301)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:302](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:302)
 
 ```text
   show(what: { solid: boolean; edges: boolean }) {

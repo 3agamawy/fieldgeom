@@ -1,11 +1,11 @@
 ---
 type: community
-members: 47
+members: 44
 ---
 
 # Community 48
 
-**Members:** 47 nodes
+**Members:** 44 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -32,35 +32,32 @@ Where its members come from:
 - [[TheGraphicsCardBuildsTheSameBricks]] - code
 - [[TheGraphicsCardGivesTheSameBits]] - code
 - [[TheSecondLookIsRight]] - code
-- [[any()_1]] - code - tests/fingerprint_test.cpp
-- [[any_place()_2]] - code - tests/fingerprint_test.cpp
 - [[at_29]] - code - tests/bricks_test.cpp
 - [[body_4]] - code - tests/bricks_test.cpp
 - [[bricks_3]] - code - tests/bricks_test.cpp
 - [[bricks_of()]] - code - tests/bricks_test.cpp
-- [[file_4]] - code - tests/bricks_test.cpp
+- [[file_5]] - code - tests/bricks_test.cpp
 - [[frame()]] - code - tests/bricks_test.cpp
 - [[groups()]] - code - tests/bricks_test.cpp
 - [[most_left]] - code - tests/bricks_test.cpp
 - [[motion_of()]] - code - tests/bricks_test.cpp
-- [[mt19937_64_9]] - code
 - [[name_35]] - code - tests/bricks_test.cpp
 - [[placed_7]] - code - tests/bricks_test.cpp
 - [[places]] - code - tests/bricks_test.cpp
 - [[points_15]] - code - tests/bricks_test.cpp
 - [[points_of()_1]] - code - tests/bricks_test.cpp
-- [[poses_4]] - code - tests/bricks_test.cpp
+- [[poses_3]] - code - tests/bricks_test.cpp
 - [[runs_4]] - code - tests/bricks_test.cpp
-- [[shared_ptr_33]] - code
-- [[size_t_44]] - code
+- [[shared_ptr_34]] - code
+- [[size_t_43]] - code
 - [[slack_5]] - code - tests/bricks_test.cpp
-- [[solids_9]] - code - tests/bricks_test.cpp
+- [[solids_8]] - code - tests/bricks_test.cpp
 - [[stand()]] - code - tests/bricks_test.cpp
 - [[stands_1]] - code - tests/bricks_test.cpp
 - [[tool()]] - code - tests/bricks_test.cpp
 - [[turn_7]] - code - tests/bricks_test.cpp
-- [[uint64_t_32]] - code
-- [[vector_92]] - code
+- [[uint64_t_30]] - code
+- [[vector_93]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,17 +67,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 40]]
 - 5 edges to [[_COMMUNITY_Community 217]]
+- 5 edges to [[_COMMUNITY_Community 320]]
 - 4 edges to [[_COMMUNITY_Community 216]]
 - 3 edges to [[_COMMUNITY_Community 29]]
 - 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 234]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 178]]
 - 1 edge to [[_COMMUNITY_Community 223]]
+- 1 edge to [[_COMMUNITY_Community 354]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 
 ## Top bridge nodes

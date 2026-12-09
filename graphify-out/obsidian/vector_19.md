@@ -17,7 +17,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Simulator]] - `references` [EXTRACTED]
-- [[Solid_1]] - `references` [EXTRACTED]
+- [[dot-place()]] - `references` [EXTRACTED]
+- [[dot-prepare()]] - `references` [EXTRACTED]
+- [[fill()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_137

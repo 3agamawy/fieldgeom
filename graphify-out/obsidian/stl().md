@@ -48,6 +48,6 @@ std::string stl(double step) {
 ## Connections
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[string_86]] - `references` [EXTRACTED]
+- [[string_89]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

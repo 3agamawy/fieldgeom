@@ -21,16 +21,16 @@ Where its members come from:
 - [[Piece_6]] - code
 - [[Pieces]] - code - src/brep/patch_pieces.h
 - [[all_1]] - code - src/brep/patch_pieces.h
-- [[box_13]] - code - src/brep/patch_pieces.h
+- [[box_14]] - code - src/brep/patch_pieces.h
 - [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
 - [[error_3]] - code - src/brep/patch_pieces.h
 - [[nodes_4]] - code - src/brep/patch_pieces.h
-- [[parts_3]] - code - src/brep/patch_pieces.h
+- [[parts_4]] - code - src/brep/patch_pieces.h
 - [[rest_3]] - code - src/brep/patch_pieces.h
 - [[sides_2]] - code - src/brep/patch_pieces.h
 - [[tree_1]] - code - src/brep/patch_pieces.h
 - [[tree_2]] - code - src/brep/patch_pieces.h
-- [[uint32_t_52]] - code
+- [[uint32_t_49]] - code
 - [[vector_63]] - code
 
 ## Live Query (requires Dataview plugin)

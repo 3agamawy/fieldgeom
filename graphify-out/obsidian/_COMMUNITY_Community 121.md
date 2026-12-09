@@ -1,11 +1,11 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 121
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -28,11 +28,10 @@ Where its members come from:
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
 - [[string_6]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
-- [[tolerance]] - code - include/fieldgeom/mesh/surface.h
+- [[tolerance_1]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_1]] - code - include/fieldgeom/mesh/surface.h
-- [[uint32_t_10]] - code
-- [[uint64_t_4]] - code
-- [[vector_13]] - code
+- [[uint64_t_3]] - code
+- [[vector_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,11 +41,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 224]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 272]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
-- [[Surface_1]] - degree 21, connects to 3 communities
-- [[uint32_t_10]] - degree 2, connects to 1 community
+- [[Surface_1]] - degree 21, connects to 4 communities

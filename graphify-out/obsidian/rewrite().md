@@ -103,11 +103,11 @@ void rewrite(Model& m, Face& face, As as, std::mt19937_64& rng) {
 
 ## Connections
 - [[As]] - `references` [EXTRACTED]
-- [[Face_9]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Face_10]] - `references` [EXTRACTED]
+- [[Model_10]] - `references` [EXTRACTED]
 - [[TEST_P()_1]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
-- [[mt19937_64]] - `references` [EXTRACTED]
+- [[mt19937_64_3]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[point_on()]] - `calls` [INFERRED]
 

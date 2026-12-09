@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_fingerprint_test.cpp"
+source_file: "tests/stl_test.cpp"
 type: "code"
-community: "Community 254"
-location: "L191"
+community: "Community 267"
+location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_254
+  - community/Community_267
 ---
 
 # TEST()
@@ -14,32 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:191](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
+in [[stl_test.cpp]] · [tests/stl_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`ShapeFingerprint.AMovedOrTurnedPartKeepsIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:191)
-- [`ShapeFingerprint.TheWayOfWritingDoesNotMatter`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:215)
-- [`ShapeFingerprint.EveryNumberCounts`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:233): Every number of every piece, 0.001 mm larger and smaller.
-- [`ShapeFingerprint.AMirroredPartHasAnotherOneUnlessItIsTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:258)
-- [`ShapeFingerprint.TheFormulaHasTheSurfaceOfTheEngine`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:273): The text alone against the engine: which side a point is on, also 0.001 mm from the surface, and never a longer distance than the true one.
-- [`ShapeFingerprint.WhatHasNoFormulaSaysSo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:308)
+- [`Stl.ReadsTextAndBinaryTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
+- [`Stl.RefusesWhatItIsNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:70)
+- [`Stl.CuttingTrianglesKeepsTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:91)
 <!-- context:end -->
 
 ## Connections
-- [[AMirroredPartHasAnotherOneUnlessItIsTheSamePart_1]] - `references` [EXTRACTED]
-- [[AMovedOrTurnedPartKeepsIt_1]] - `references` [EXTRACTED]
-- [[EveryNumberCounts]] - `references` [EXTRACTED]
-- [[Scalar]] - `calls` [INFERRED]
-- [[ShapeFingerprint]] - `references` [EXTRACTED]
-- [[TheFormulaHasTheSurfaceOfTheEngine]] - `references` [EXTRACTED]
-- [[TheWayOfWritingDoesNotMatter_1]] - `references` [EXTRACTED]
-- [[WhatHasNoFormulaSaysSo]] - `references` [EXTRACTED]
-- [[any_place()_1]] - `calls` [EXTRACTED]
-- [[everything()]] - `calls` [EXTRACTED]
-- [[part_of()_1]] - `calls` [EXTRACTED]
-- [[parts()]] - `calls` [EXTRACTED]
-- [[placed()_1]] - `calls` [EXTRACTED]
-- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
+- [[CuttingTrianglesKeepsTheSurface]] - `references` [EXTRACTED]
+- [[ReadsTextAndBinaryTheSame]] - `references` [EXTRACTED]
+- [[RefusesWhatItIsNot]] - `references` [EXTRACTED]
+- [[Stl]] - `references` [EXTRACTED]
+- [[area()]] - `calls` [EXTRACTED]
+- [[binary()]] - `calls` [EXTRACTED]
+- [[stl_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_254
+#graphify/code #graphify/EXTRACTED #community/Community_267

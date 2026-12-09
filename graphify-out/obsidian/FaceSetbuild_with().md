@@ -103,12 +103,12 @@ std::shared_ptr<const FaceSet> FaceSet::build_with(const Model& model, std::uint
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[FaceSet_5]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
-- [[Model_8]] - `references` [EXTRACTED]
+- [[Model_9]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[face_gap()]] - `calls` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[shared_ptr_10]] - `references` [EXTRACTED]
+- [[shared_ptr_12]] - `references` [EXTRACTED]
 - [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

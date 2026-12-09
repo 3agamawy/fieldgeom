@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 189"
+community: "Community 157"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_157
 ---
 
 # condition_variable
@@ -19,4 +19,4 @@ tags:
 ## Connections
 - [[bricks_build.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_189
+#graphify/concept #graphify/EXTRACTED #community/Community_157

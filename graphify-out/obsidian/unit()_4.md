@@ -23,7 +23,7 @@ def unit(a):
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_10]] - `calls` [EXTRACTED]
+- [[dot-__init__()_9]] - `calls` [EXTRACTED]
 - [[dot-seg()]] - `calls` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [EXTRACTED]
 - [[check_solid()]] - `calls` [EXTRACTED]

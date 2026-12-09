@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 235
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[ShortArc]] - code - include/fieldgeom/brep/bezier.h
-- [[axis_2]] - code - include/fieldgeom/brep/bezier.h
-- [[box_12]] - code - include/fieldgeom/brep/bezier.h
-- [[centre_3]] - code - include/fieldgeom/brep/bezier.h
-- [[from_2]] - code - include/fieldgeom/brep/bezier.h
-- [[off_4]] - code - include/fieldgeom/brep/bezier.h
-- [[on_stand_in()]] - code - tests/bezier_test.cpp
-- [[radius_4]] - code - include/fieldgeom/brep/bezier.h
-- [[to_3]] - code - include/fieldgeom/brep/bezier.h
-- [[turn_5]] - code - include/fieldgeom/brep/bezier.h
+- [[Binary]] - code - include/fieldgeom/step/part21.h
+- [[Derived]] - code - include/fieldgeom/step/part21.h
+- [[Enum]] - code - include/fieldgeom/step/part21.h
+- [[Integer]] - code - include/fieldgeom/step/part21.h
+- [[List_1]] - code - include/fieldgeom/step/part21.h
+- [[Omitted]] - code - include/fieldgeom/step/part21.h
+- [[Other_1]] - code - include/fieldgeom/step/part21.h
+- [[Real]] - code - include/fieldgeom/step/part21.h
+- [[Ref_1]] - code - include/fieldgeom/step/part21.h
+- [[String_112]] - code - include/fieldgeom/step/part21.h
+- [[Typed]] - code - include/fieldgeom/step/part21.h
+- [[ValueKind]] - code - include/fieldgeom/step/part21.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,13 +35,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 189]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[ShortArc]] - degree 15, connects to 6 communities
-- [[on_stand_in()]] - degree 4, connects to 2 communities
+- [[ValueKind]] - degree 13, connects to 2 communities

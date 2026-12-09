@@ -28,15 +28,15 @@ struct SceneSolid {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_10]] - `references` [EXTRACTED]
+- [[FaceSet_9]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Scene]] - `references` [EXTRACTED]
 - [[node_7]] - `defines` [EXTRACTED]
-- [[part_9]] - `defines` [EXTRACTED]
+- [[part_11]] - `defines` [EXTRACTED]
 - [[scene.h]] - `contains` [EXTRACTED]
-- [[set_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_19]] - `references` [EXTRACTED]
-- [[solid_6]] - `defines` [EXTRACTED]
-- [[uint32_t_35]] - `references` [EXTRACTED]
+- [[set_4]] - `defines` [EXTRACTED]
+- [[shared_ptr_17]] - `references` [EXTRACTED]
+- [[solid_7]] - `defines` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

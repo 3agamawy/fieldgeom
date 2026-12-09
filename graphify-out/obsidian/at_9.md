@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_trim.cpp"
+source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 155"
-location: "L119"
+community: "Community 157"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_157
 ---
 
 # at
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:119)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:305](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:305)
 
 ```cpp
-    double at[2] = {0.0, 0.0};
+    std::unordered_map<std::uint32_t, std::vector<std::size_t>> at;  // by vertex
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Sample_2]] - `defines` [EXTRACTED]
+- [[Points]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_157

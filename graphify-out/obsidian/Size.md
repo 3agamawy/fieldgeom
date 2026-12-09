@@ -29,7 +29,7 @@ struct Size {
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[name_31]] - `defines` [EXTRACTED]
 - [[sizes_of()]] - `references` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[string_view_23]] - `references` [EXTRACTED]
 - [[zero_ok]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_330

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/fingerprint.cpp"
 type: "code"
-community: "Community 40"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_87
 ---
 
 # fg/fingerprint.cpp
@@ -233,11 +233,11 @@ Recent commits:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
-- [[fingerprint()_1]] - `contains` [EXTRACTED]
+- [[fingerprint()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[shape()]] - `contains` [EXTRACTED]
+- [[shape()_1]] - `contains` [EXTRACTED]
 - [[short_number()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_87

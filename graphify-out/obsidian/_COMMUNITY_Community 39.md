@@ -17,8 +17,8 @@ Where its members come from:
 - [[Batch]] - code - include/fieldgeom/brep/brick_tree.h
 - [[OnPatch]] - code - include/fieldgeom/brep/brick_tree.h
 - [[cell_5]] - code - include/fieldgeom/brep/brick_tree.h
-- [[exact_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_27]] - code - include/fieldgeom/brep/brick_tree.h
+- [[exact_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_28]] - code - include/fieldgeom/brep/brick_tree.h
 - [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[far_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
@@ -40,7 +40,7 @@ Where its members come from:
 - [[part_16]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
-- [[parts_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[parts_7]] - code - include/fieldgeom/brep/brick_tree.h
 - [[patches_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_1]] - code - include/fieldgeom/brep/brick_tree.h

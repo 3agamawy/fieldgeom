@@ -63,22 +63,22 @@ struct EvalJob::Impl final : Job::Core {
 
 ## Connections
 - [[dot-run()_9]] - `method` [EXTRACTED]
-- [[Core_2]] - `inherits` [EXTRACTED]
+- [[Core]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
 - [[GpuUse_2]] - `references` [EXTRACTED]
-- [[Sample_16]] - `references` [EXTRACTED]
-- [[Scene_26]] - `references` [EXTRACTED]
+- [[Sample_17]] - `references` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 - [[keeper]] - `defines` [EXTRACTED]
 - [[options_1]] - `defines` [EXTRACTED]
 - [[points_2]] - `defines` [EXTRACTED]
 - [[samples_1]] - `defines` [EXTRACTED]
-- [[scene_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_35]] - `references` [EXTRACTED]
+- [[scene_4]] - `defines` [EXTRACTED]
+- [[shared_ptr]] - `references` [EXTRACTED]
 - [[threads]] - `defines` [EXTRACTED]
 - [[use_1]] - `defines` [EXTRACTED]
-- [[vector_114]] - `references` [EXTRACTED]
+- [[vector_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_109

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/viewport.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts) · 400 lines
+File [apps/web/src/viewport.ts](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts) · 416 lines
 
 Recent commits:
 
+- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
 
 Opening comment:
@@ -27,7 +28,7 @@ Opening comment:
 // engine computed and measures nothing: a click leaves here as a ray.
 ```
 
-> [!abstract]- Full source (400 lines)
+> [!abstract]- Full source (416 lines)
 > ```text
 > // The picture: the outline, the solid, a cut and a map, drawn with three.js. It draws what the
 > // engine computed and measures nothing: a click leaves here as a ray.
@@ -42,6 +43,7 @@ Opening comment:
 > export const LAYERS: Layer[] = ['distance', 'bound', 'face', 'status'];
 > export interface Cut { point: Vec; normal: Vec }  // the side the normal points to is kept
 > export interface Chosen { part?: number; face?: number; instance?: number; patches: Set<number> }
+> export interface Camera { position: number[]; target: number[]; up: number[]; zoom: number; near: number; far: number }
 >
 > const CUT_GLSL = `
 > uniform bool cutting;
@@ -385,6 +387,18 @@ Opening comment:
 >   }
 >   // The way the viewer looks, from the eye to the part.
 >   direction(): Vec { return this.camera.getWorldDirection(new THREE.Vector3()).toArray() as Vec; }
+>   // Where the camera is, to come back to it.
+>   getCamera(): Camera {
+>     const c = this.camera;
+>     return { position: c.position.toArray(), target: this.controls.target.toArray(), up: c.up.toArray(), zoom: c.zoom, near: c.near, far: c.far };
+>   }
+>   setCamera(saved: Camera) {
+>     this.camera.position.fromArray(saved.position);
+>     this.controls.target.fromArray(saved.target);
+>     this.camera.up.fromArray(saved.up);
+>     Object.assign(this.camera, { zoom: saved.zoom, near: saved.near, far: saved.far });
+>     this.resize();
+>   }
 >
 >   private resize() {
 >     const { clientWidth: w, clientHeight: h } = this.canvas.parentElement!;
@@ -403,6 +417,9 @@ Opening comment:
 >     requestAnimationFrame(() => {
 >       this.asked = false;
 >       this.renderer.render(this.scene, this.camera);
+>       // For the browser test, and for anyone who asks the page where it looks from.
+>       const { position, target, up, zoom } = this.getCamera();
+>       this.canvas.dataset.camera = JSON.stringify({ position, target, up, zoom });
 >       this.cross.hidden = this.mark === null;
 >       if (this.mark) {
 >         const p = new THREE.Vector3(...this.mark).project(this.camera);
@@ -433,8 +450,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_2]] - `imports` [EXTRACTED]
+- [[BOUND_3]] - `imports` [EXTRACTED]
 - [[CAP]] - `imports` [EXTRACTED]
+- [[Camera]] - `contains` [EXTRACTED]
 - [[Chosen_1]] - `contains` [EXTRACTED]
 - [[Cut]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `imports` [EXTRACTED]

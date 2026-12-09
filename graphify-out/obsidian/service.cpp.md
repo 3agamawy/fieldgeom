@@ -818,7 +818,7 @@ Recent commits:
 - [[optional_2]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
-- [[put()_1]] - `contains` [EXTRACTED]
+- [[put()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]

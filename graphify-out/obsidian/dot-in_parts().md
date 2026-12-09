@@ -84,7 +84,7 @@ std::shared_ptr<GpuEvaluator> GpuEvaluator::in_parts(
 - [[Program]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_28]] - `references` [EXTRACTED]
-- [[size_t_41]] - `references` [EXTRACTED]
+- [[size_t_40]] - `references` [EXTRACTED]
 - [[string_78]] - `references` [EXTRACTED]
 - [[table_bytes()]] - `calls` [EXTRACTED]
 

@@ -25,8 +25,8 @@ Where its members come from:
 - [[EveryNumberOfThePartCounts]] - code
 - [[Fingerprint_3]] - code
 - [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
-- [[Model_11]] - code
-- [[TEST()_9]] - code - tests/fingerprint_test.cpp
+- [[Model_12]] - code
+- [[TEST()_7]] - code - tests/fingerprint_test.cpp
 - [[TheEquationGivesTheDistancesOfTheEngine]] - code
 - [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter]] - code
@@ -46,16 +46,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Diagnostics Counts]]
 - 3 edges to [[_COMMUNITY_Community 316]]
-- 3 edges to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 219]]
+- 1 edge to [[_COMMUNITY_Community 354]]
 
 ## Top bridge nodes
-- [[TEST()_9]] - degree 27, connects to 7 communities
+- [[TEST()_7]] - degree 27, connects to 6 communities
 - [[code_of()]] - degree 6, connects to 3 communities
 - [[model_of()]] - degree 6, connects to 2 communities
 - [[stretched()]] - degree 4, connects to 2 communities

@@ -55,14 +55,14 @@ std::string check(const brep::Model& model, std::uint32_t solid, const brep::Fac
 
 ## Connections
 - [[dot-mid()_1]] - `calls` [INFERRED]
-- [[FaceSet_9]] - `references` [EXTRACTED]
+- [[FaceSet_8]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Fingerprint_4]] - `references` [EXTRACTED]
-- [[Model_12]] - `references` [EXTRACTED]
+- [[Model_13]] - `references` [EXTRACTED]
 - [[any_place()]] - `calls` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint()]] - `calls` [EXTRACTED]
 - [[short_number()]] - `calls` [EXTRACTED]
 - [[string_26]] - `references` [EXTRACTED]
 - [[uint32_t_31]] - `references` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/fingerprint.cpp"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 186"
-location: "L46"
+community: "Community 15"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_186
+  - community/Community_15
 ---
 
 # shape()
@@ -14,50 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[fgfingerprint.cpp]] · [apps/fg/fingerprint.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp:46)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:32)
 
 ```cpp
-// A part that was designed here.
-int shape(const api::Scene& scene, bool equation, bool checking, std::string& out) {
-  const graph::Fingerprint print = graph::fingerprint(scene.graph, scene.root);
-  out += "  " + (print.code.empty() ? std::string("(no code)") : print.code);
-  int code = print.complete ? 0 : 2;
-  if (!print.complete) out += "  INCOMPLETE: " + print.missing;
-  if (checking && print.complete) {
-    std::mt19937_64 rng(1);
-    bool same = true;
-    for (int i = 0; i < 5; ++i) {
-      const Frame3 f = any_place(rng);
-      graph::Graph moved = scene.graph;
-      const graph::NodeId at = moved.add(graph::Kind::Transform, {scene.root},
-                                         {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z,
-                                          f.y.x, f.y.y, f.y.z, f.z.x, f.z.y, f.z.z});
-      // Twice the same size, half the size again: the move goes down into every piece.
-      const graph::NodeId twice = moved.add(graph::Kind::Scale, {at}, {2.0});
-      const graph::NodeId again = moved.add(graph::Kind::Scale, {twice}, {0.5});
-      same = same && graph::fingerprint(moved, at).code == print.code &&
-             graph::fingerprint(moved, again).code == print.code;
-    }
-    out += same ? "  moves checked" : "  FAILED: another code after a move";
-    code = same ? code : 1;
-  }
-  out += "\n";
-  if (equation && !print.formula.empty()) {
-    out += "\n" + print.formula;
-    if (!print.place.empty()) out += "# The part is " + print.place + ".\n";
-    out += "\n";
-  }
-  return code;
+std::string shape(const std::string& name) {
+  return std::string(FG_TEST_DATA_DIR) + "/shape/" + name;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [INFERRED]
-- [[Scene_10]] - `references` [EXTRACTED]
-- [[any_place()]] - `calls` [EXTRACTED]
-- [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [EXTRACTED]
-- [[string_26]] - `references` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
+- [[cli_test.cpp]] - `contains` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_186
+#graphify/code #graphify/EXTRACTED #community/Community_15

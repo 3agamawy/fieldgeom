@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 4"
-location: "L318"
+location: "L334"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:318](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:318)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:334](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:334)
 
 ```text
   const seconds = (ms: number) => (ms / 1000).toFixed(ms < 10000 ? 2 : 0) + ' s';

@@ -34,7 +34,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:266](vscode://file/C:/Users/3agam
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[uint32_t_55]] - `references` [EXTRACTED]
-- [[vector_65]] - `references` [EXTRACTED]
+- [[uint32_t_51]] - `references` [EXTRACTED]
+- [[vector_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

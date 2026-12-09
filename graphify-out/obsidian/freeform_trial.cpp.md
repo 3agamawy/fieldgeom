@@ -638,9 +638,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Clock_1]] - `contains` [EXTRACTED]
+- [[Clock_4]] - `contains` [EXTRACTED]
 - [[Foot_3]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[PatchExport_1]] - `contains` [EXTRACTED]
 - [[Settings_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -656,12 +656,12 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[main()_1]] - `contains` [EXTRACTED]
 - [[measure()]] - `contains` [EXTRACTED]
-- [[nearest()]] - `contains` [EXTRACTED]
+- [[nearest()_1]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[run()_3]] - `contains` [EXTRACTED]
+- [[run()_4]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[span_34]] - `imports` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]

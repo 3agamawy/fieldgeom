@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 276"
-location: "L60"
+community: "Community 27"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_276
+  - community/Community_27
 ---
 
 # box
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:60)
+in [[compile.cpp]] · [src/compile/compile.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:136)
 
 ```cpp
-  Box3 box;
+  Box3 box = Box3::everything();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[Slot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_276
+#graphify/code #graphify/EXTRACTED #community/Community_27

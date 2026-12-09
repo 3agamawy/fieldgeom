@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_37
 ---
 
 # gen_step_fixtures.py
@@ -1953,7 +1953,7 @@ converting that file to millimetres.
 - [[frustum_solid()]] - `contains` [EXTRACTED]
 - [[hx()]] - `contains` [EXTRACTED]
 - [[inverse()_1]] - `contains` [EXTRACTED]
-- [[main()_12]] - `contains` [EXTRACTED]
+- [[main()_11]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `contains` [EXTRACTED]
 - [[math]] - `imports` [EXTRACTED]
 - [[mul()]] - `contains` [EXTRACTED]
@@ -1983,8 +1983,8 @@ converting that file to millimetres.
 - [[unit()_4]] - `contains` [EXTRACTED]
 - [[vec3()]] - `contains` [EXTRACTED]
 - [[wedge_solid()]] - `contains` [EXTRACTED]
-- [[write_assembly()_1]] - `contains` [EXTRACTED]
+- [[write_assembly()]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 - [[write_spline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_37

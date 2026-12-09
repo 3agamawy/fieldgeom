@@ -143,6 +143,6 @@ Recent commits:
 - [[source.h]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
 - [[string_view_37]] - `imports` [EXTRACTED]
-- [[text_of()_3]] - `contains` [EXTRACTED]
+- [[text_of()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

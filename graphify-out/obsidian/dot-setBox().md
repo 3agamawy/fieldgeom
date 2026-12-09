@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L343"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:343](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:343)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:344](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:344)
 
 ```text
   setBox(box: [Vec, Vec]) { this.box = box; this.look([1, -1.4, 0.9]); }

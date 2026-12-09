@@ -148,7 +148,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[BOUND_2]] - `contains` [EXTRACTED]
+- [[BOUND_3]] - `contains` [EXTRACTED]
 - [[Branch]] - `contains` [EXTRACTED]
 - [[CAP]] - `contains` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]

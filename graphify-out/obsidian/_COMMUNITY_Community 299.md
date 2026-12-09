@@ -1,11 +1,11 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 299
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,11 +14,12 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - rationale - docs/DECISIONS.md
-- [[F13 slices in fg view 5 planes per axis by default, 81 samples on the longer side, reaching 15% beyond the model]] - rationale - docs/DECISIONS.md
-- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - concept - apps/fg/view_page.html
-- [[The read-out under the pointer point, distance, error bound, status, and the part and face or the graph node that is nearest]] - concept - apps/fg/view_page.html
-- [[plan_slices()]] - code - apps/fg/view_slices.cpp
+- [[ScoreReport]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[asked_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[open_4]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[size_t_37]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +29,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 290]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[plan_slices()]] - degree 6, connects to 3 communities
-- [[Slices cuts through the field, evaluated by the engine when the page was written; every value is the engine's own number with all its bits, and the page only colours them]] - degree 5, connects to 2 communities
-- [[F12 what fg probe prints value, side, error bound, status, gradient, the name of the surface, the closest point]] - degree 2, connects to 1 community
+- [[ScoreReport]] - degree 7, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 272
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Builder()_1]] - code - src/mesh/surface.cpp
-- [[dot-Cutter()]] - code - src/mesh/faces.cpp
-- [[dot-Field()]] - code - src/mesh/surface.cpp
-- [[dot-batch()_2]] - code - include/fieldgeom/eval/evaluator.h
-- [[dot-~Evaluator()]] - code - include/fieldgeom/eval/evaluator.h
-- [[Evaluator]] - code - include/fieldgeom/eval/evaluator.h
-- [[Surface_15]] - code
+- [[dot-centre()]] - code - src/mesh/surface.cpp
+- [[dot-check_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-find_crossings()]] - code - src/mesh/surface.cpp
+- [[dot-grow()_1]] - code - src/mesh/surface.cpp
+- [[dot-locate()_1]] - code - src/mesh/surface.cpp
+- [[dot-look()_1]] - code - src/mesh/surface.cpp
+- [[dot-make_triangles()]] - code - src/mesh/surface.cpp
+- [[dot-place()_1]] - code - src/mesh/surface.cpp
+- [[dot-place_corners()]] - code - src/mesh/surface.cpp
+- [[dot-run()_5]] - code - src/mesh/surface.cpp
+- [[dot-split()]] - code - src/mesh/surface.cpp
+- [[dot-step()]] - code - src/mesh/surface.cpp
+- [[dot-write()_2]] - code - src/mesh/surface.cpp
 - [[Surface_16]] - code
-- [[SurfaceOptions]] - code - include/fieldgeom/mesh/surface.h
-- [[cut_at_faces()]] - code - src/mesh/faces.cpp
-- [[extract()]] - code - src/mesh/surface.cpp
-- [[max_cells]] - code - include/fieldgeom/mesh/surface.h
-- [[size_t_31]] - code
-- [[tolerance_3]] - code - include/fieldgeom/mesh/surface.h
+- [[int64_t_5]] - code
+- [[meet()]] - code - src/mesh/surface.cpp
+- [[size_6]] - code - src/mesh/surface.cpp
+- [[uint32_t_52]] - code
+- [[unit()_2]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,27 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 143]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 179]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 145]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 263]]
-- 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 327]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 151]]
+- 15 edges to [[_COMMUNITY_Community 179]]
+- 6 edges to [[_COMMUNITY_Community 263]]
+- 4 edges to [[_COMMUNITY_Community 320]]
+- 2 edges to [[_COMMUNITY_Community 298]]
+- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 345]]
+- 1 edge to [[_COMMUNITY_Community 145]]
 
 ## Top bridge nodes
-- [[Evaluator]] - degree 19, connects to 11 communities
-- [[SurfaceOptions]] - degree 9, connects to 5 communities
-- [[extract()]] - degree 9, connects to 4 communities
-- [[dot-Builder()_1]] - degree 6, connects to 3 communities
-- [[cut_at_faces()]] - degree 6, connects to 2 communities
+- [[uint32_t_52]] - degree 12, connects to 5 communities
+- [[meet()]] - degree 5, connects to 4 communities
+- [[dot-grow()_1]] - degree 8, connects to 2 communities
+- [[dot-place_corners()]] - degree 7, connects to 2 communities
+- [[dot-split()]] - degree 6, connects to 2 communities

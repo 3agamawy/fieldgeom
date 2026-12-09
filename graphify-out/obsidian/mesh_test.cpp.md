@@ -339,9 +339,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Drawn]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[TEST()_24]] - `contains` [EXTRACTED]
 - [[Triangle]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]

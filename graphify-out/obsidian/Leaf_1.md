@@ -29,12 +29,12 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[box_8]] - `defines` [EXTRACTED]
+- [[box_9]] - `defines` [EXTRACTED]
 - [[cut_3]] - `defines` [EXTRACTED]
-- [[first_4]] - `defines` [EXTRACTED]
+- [[first_3]] - `defines` [EXTRACTED]
 - [[u0_1]] - `defines` [EXTRACTED]
 - [[u1_1]] - `defines` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 - [[v0_4]] - `defines` [EXTRACTED]
 - [[v1_4]] - `defines` [EXTRACTED]
 

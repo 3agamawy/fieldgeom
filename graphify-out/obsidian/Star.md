@@ -111,6 +111,6 @@ struct Star {
 - [[hole]] - `defines` [EXTRACTED]
 - [[kHalf]] - `defines` [EXTRACTED]
 - [[kSides]] - `defines` [EXTRACTED]
-- [[vector_8]] - `references` [EXTRACTED]
+- [[vector_9]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_115

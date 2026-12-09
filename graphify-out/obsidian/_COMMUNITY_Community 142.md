@@ -19,25 +19,25 @@ Where its members come from:
 - [[DesignBricks]] - code - src/api/gpu_evaluator.h
 - [[FormulaCard]] - code - src/api/gpu_evaluator.h
 - [[GpuKeeper]] - code - src/api/gpu_evaluator.h
-- [[Scene_6]] - code
+- [[Scene_10]] - code
 - [[array_5]] - code
 - [[bricks_]] - code - src/api/gpu_evaluator.h
 - [[card_]] - code - src/api/gpu_evaluator.h
-- [[engine_5]] - code - src/api/gpu_evaluator.h
+- [[engine_4]] - code - src/api/gpu_evaluator.h
 - [[loaded_2]] - code - src/api/gpu_evaluator.h
 - [[memory_]] - code - src/api/gpu_evaluator.h
 - [[memory__1]] - code - src/api/gpu_evaluator.h
 - [[mutex_1]] - code
-- [[mutex_10]] - code - src/api/gpu_evaluator.h
+- [[mutex_9]] - code - src/api/gpu_evaluator.h
 - [[mutex__1]] - code - src/api/gpu_evaluator.h
 - [[mutex__2]] - code - src/api/gpu_evaluator.h
-- [[next_1]] - code - src/api/gpu_evaluator.h
+- [[next]] - code - src/api/gpu_evaluator.h
 - [[program__1]] - code - src/api/gpu_evaluator.h
 - [[scene_]] - code - src/api/gpu_evaluator.h
-- [[shared_ptr_6]] - code
+- [[shared_ptr_8]] - code
 - [[threads__1]] - code - src/api/gpu_evaluator.h
 - [[tried_]] - code - src/api/gpu_evaluator.h
-- [[uint64_t_7]] - code
+- [[uint64_t_5]] - code
 - [[why_]] - code - src/api/gpu_evaluator.h
 
 ## Live Query (requires Dataview plugin)
@@ -49,7 +49,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 327]]
-- 3 edges to [[_COMMUNITY_Community 310]]
+- 3 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 337]]
 - 2 edges to [[_COMMUNITY_Community 148]]
@@ -61,4 +61,4 @@ SORT file.name ASC
 - [[DesignBricks]] - degree 19, connects to 6 communities
 - [[GpuKeeper]] - degree 16, connects to 4 communities
 - [[FormulaCard]] - degree 12, connects to 4 communities
-- [[shared_ptr_6]] - degree 5, connects to 1 community
+- [[shared_ptr_8]] - degree 5, connects to 1 community

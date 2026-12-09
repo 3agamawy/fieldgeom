@@ -80,11 +80,11 @@ Frame3 own_frame(const OwnVectors& own,
 - [[OwnVectors]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[fingerprint()_2]] - `calls` [INFERRED]
-- [[fingerprint()]] - `calls` [INFERRED]
-- [[function_2]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[function]] - `references` [EXTRACTED]
 - [[own_frame.cpp]] - `contains` [EXTRACTED]
 - [[smallest_group()]] - `calls` [EXTRACTED]
 - [[steps()]] - `calls` [EXTRACTED]
-- [[uint64_t_12]] - `references` [EXTRACTED]
+- [[uint64_t_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_154

@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 0"
+community: "Community 143"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_143
 ---
 
 # .intern()
@@ -26,7 +26,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:192](vscode://file/C:/Users/3agamawy/f
 - [[dot-read_keyword()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_view]] - `references` [EXTRACTED]
-- [[uint32_t]] - `references` [EXTRACTED]
+- [[string_view_9]] - `references` [EXTRACTED]
+- [[uint32_t_78]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_143

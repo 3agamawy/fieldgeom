@@ -17,11 +17,11 @@ Where its members come from:
 - [[Edge]] - code - include/fieldgeom/prim/formula_edges.h
 - [[EdgeKind]] - code - include/fieldgeom/prim/formula_edges.h
 - [[FG_HOT_1]] - code
-- [[Point_5]] - code
-- [[at_12]] - code - include/fieldgeom/prim/formula_edges.h
+- [[Point_4]] - code
+- [[at_11]] - code - include/fieldgeom/prim/formula_edges.h
 - [[axis_1]] - code - include/fieldgeom/prim/formula_edges.h
 - [[cos]] - code - include/fieldgeom/prim/formula_edges.h
-- [[dot()_3]] - code - include/fieldgeom/prim/formula_edges.h
+- [[dot()_2]] - code - include/fieldgeom/prim/formula_edges.h
 - [[edge_at()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[edge_off()]] - code - include/fieldgeom/prim/formula_edges.h
 - [[face_7]] - code - include/fieldgeom/prim/formula_edges.h
@@ -32,8 +32,8 @@ Where its members come from:
 - [[kArc]] - code - include/fieldgeom/prim/formula_edges.h
 - [[kLine]] - code - include/fieldgeom/prim/formula_edges.h
 - [[kSpace]] - code - include/fieldgeom/prim/formula_edges.h
-- [[kind_8]] - code - include/fieldgeom/prim/formula_edges.h
-- [[other_1]] - code - include/fieldgeom/prim/formula_edges.h
+- [[kind_9]] - code - include/fieldgeom/prim/formula_edges.h
+- [[other]] - code - include/fieldgeom/prim/formula_edges.h
 - [[pad]] - code - include/fieldgeom/prim/formula_edges.h
 - [[radius_2]] - code - include/fieldgeom/prim/formula_edges.h
 - [[rest_1]] - code - include/fieldgeom/prim/formula_edges.h

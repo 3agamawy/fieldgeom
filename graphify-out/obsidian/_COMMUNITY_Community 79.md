@@ -35,9 +35,9 @@ Where its members come from:
 - [[memo_]] - code - src/graph/graph.cpp
 - [[no_promise()]] - code - src/graph/graph.cpp
 - [[outside_1]] - code - include/fieldgeom/core/distance_class.h
-- [[size_t_52]] - code
-- [[to_string()_4]] - code - include/fieldgeom/core/distance_class.h
-- [[uint64_t_40]] - code
+- [[size_t_51]] - code
+- [[to_string()_3]] - code - include/fieldgeom/core/distance_class.h
+- [[uint64_t_38]] - code
 - [[weaker()]] - code - include/fieldgeom/core/distance_class.h
 
 ## Live Query (requires Dataview plugin)
@@ -48,16 +48,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 219]]
+- 12 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 219]]
+- 2 edges to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 114]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[distance_class.h]] - degree 8, connects to 3 communities
 - [[DistanceClass]] - degree 16, connects to 2 communities
-- [[Classifier]] - degree 13, connects to 2 communities
-- [[dot-of()]] - degree 7, connects to 2 communities
+- [[distance_class.h]] - degree 8, connects to 2 communities
+- [[Classifier]] - degree 13, connects to 1 community
 - [[DistanceKind]] - degree 10, connects to 1 community
+- [[dot-rule()]] - degree 10, connects to 1 community

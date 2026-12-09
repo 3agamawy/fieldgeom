@@ -32,6 +32,6 @@ tags:
 - [[Readeredge()]] - `calls` [EXTRACTED]
 - [[Readersurface()]] - `calls` [EXTRACTED]
 - [[Readervertex()]] - `calls` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_67]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

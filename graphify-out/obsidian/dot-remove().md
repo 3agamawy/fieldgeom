@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L97"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:97](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:97)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:98](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:98)
 
 ```text
   private remove(x: THREE.Mesh | THREE.LineSegments | null) {

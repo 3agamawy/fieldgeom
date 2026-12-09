@@ -43,7 +43,7 @@ double roundness(const Carrier& c, const Vec3& p) {
 - [[follow()_1]] - `calls` [EXTRACTED]
 - [[followed()]] - `calls` [EXTRACTED]
 - [[ring()]] - `calls` [EXTRACTED]
-- [[to_local]] - `calls` [INFERRED]
+- [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

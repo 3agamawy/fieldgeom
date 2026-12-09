@@ -19,7 +19,7 @@ Where its members come from:
 - [[edges]] - code - src/io/report.cpp
 - [[edges_by_kind]] - code - src/io/report.cpp
 - [[edges_not_measured]] - code - src/io/report.cpp
-- [[faces_2]] - code - src/io/report.cpp
+- [[faces_1]] - code - src/io/report.cpp
 - [[faces_beyond_edges]] - code - src/io/report.cpp
 - [[faces_by_kind]] - code - src/io/report.cpp
 - [[faces_not_exact]] - code - src/io/report.cpp
@@ -27,7 +27,7 @@ Where its members come from:
 - [[open_shells]] - code - src/io/report.cpp
 - [[shells]] - code - src/io/report.cpp
 - [[solids_1]] - code - src/io/report.cpp
-- [[uint64_t_2]] - code
+- [[uint64_t_1]] - code
 - [[unmeasured]] - code - src/io/report.cpp
 - [[vertices]] - code - src/io/report.cpp
 
@@ -43,4 +43,4 @@ SORT file.name ASC
 
 ## Top bridge nodes
 - [[Totals]] - degree 18, connects to 1 community
-- [[uint64_t_2]] - degree 2, connects to 1 community
+- [[uint64_t_1]] - degree 2, connects to 1 community

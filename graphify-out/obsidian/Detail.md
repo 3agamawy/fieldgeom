@@ -36,12 +36,12 @@ struct Detail {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Sample_1]] - `references` [EXTRACTED]
 - [[closest_1]] - `defines` [EXTRACTED]
-- [[distance_1]] - `defines` [EXTRACTED]
+- [[distance]] - `defines` [EXTRACTED]
 - [[evaluate()_4]] - `references` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[evaluator.h]] - `contains` [EXTRACTED]
 - [[field_2]] - `defines` [EXTRACTED]
 - [[has_closest]] - `defines` [EXTRACTED]
-- [[sample_5]] - `defines` [EXTRACTED]
+- [[sample_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_118

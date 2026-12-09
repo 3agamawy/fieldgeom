@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 267
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SceneOptions]] - code - tests/scene_support.h
-- [[complements]] - code - tests/scene_support.h
-- [[mt19937_64_7]] - code
-- [[offsets]] - code - tests/scene_support.h
-- [[planes]] - code - tests/scene_support.h
-- [[random_frame()_1]] - code - tests/scene_support.h
-- [[random_part()]] - code - tests/scene_support.h
-- [[random_scene()]] - code - tests/scene_support.h
-- [[random_tree()]] - code - tests/scene_support.h
-- [[scales]] - code - tests/scene_support.h
+- [[CuttingTrianglesKeepsTheSurface]] - code
+- [[ReadsTextAndBinaryTheSame]] - code
+- [[RefusesWhatItIsNot]] - code
+- [[Stl]] - code
+- [[TEST()_15]] - code - tests/stl_test.cpp
+- [[area()]] - code - tests/stl_test.cpp
+- [[binary()]] - code - tests/stl_test.cpp
+- [[string_54]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +31,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 219]]
-- 5 edges to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 271]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 345]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 255]]
 
 ## Top bridge nodes
-- [[random_part()]] - degree 10, connects to 4 communities
-- [[random_tree()]] - degree 10, connects to 3 communities
-- [[random_frame()_1]] - degree 6, connects to 3 communities
-- [[random_scene()]] - degree 5, connects to 3 communities
-- [[SceneOptions]] - degree 7, connects to 1 community
+- [[area()]] - degree 4, connects to 3 communities
+- [[binary()]] - degree 4, connects to 2 communities
+- [[TEST()_15]] - degree 7, connects to 1 community

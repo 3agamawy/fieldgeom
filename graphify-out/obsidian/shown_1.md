@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "src/feature/check.cpp"
 type: "code"
-community: "Community 325"
-location: "L49"
+community: "Community 265"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_265
 ---
 
 # shown
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:49)
+in [[featurecheck.cpp]] · [src/feature/check.cpp:63](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:63)
 
 ```cpp
-  mutable std::size_t shown = 0;  // the part on the card. `parts`: none
+  std::uint32_t shown = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_265

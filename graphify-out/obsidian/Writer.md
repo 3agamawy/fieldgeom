@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 24"
 location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_24
 ---
 
 # Writer
@@ -108,7 +108,7 @@ struct Writer {
 - [[dot-write()_1]] - `method` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[no_cone]] - `defines` [EXTRACTED]
-- [[out_3]] - `defines` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[out_7]] - `defines` [EXTRACTED]
+- [[string_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_24

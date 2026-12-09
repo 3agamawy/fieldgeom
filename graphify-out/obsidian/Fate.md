@@ -29,7 +29,7 @@ struct Fate {
 - [[Batch]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[count_13]] - `defines` [EXTRACTED]
-- [[error_6]] - `defines` [EXTRACTED]
+- [[error_5]] - `defines` [EXTRACTED]
 - [[side_18]] - `defines` [EXTRACTED]
 - [[split_1]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]

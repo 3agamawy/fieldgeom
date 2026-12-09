@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 87"
+community: "Community 236"
 location: "L214"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_87
+  - community/Community_236
 ---
 
 # E12: the test on real files reports two widest bounds: of all certified points, and of those whose side is known too
@@ -25,4 +25,4 @@ Open in VS Code: [docs/DECISIONS.md:214](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[real_files_test.cpp]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_87
+#graphify/rationale #graphify/INFERRED #community/Community_236

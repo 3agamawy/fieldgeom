@@ -30,7 +30,7 @@ Where its members come from:
 - [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
 - [[dot-up()]] - code - src/brep/patch_pieces.cpp
 - [[Cubic_1]] - code - src/brep/patch_pieces.cpp
-- [[Leaf_11]] - code
+- [[Leaf_13]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
 - [[Range_3]] - code - src/brep/patch_pieces.cpp
 - [[Stretch2]] - code - src/brep/patch_pieces.cpp
@@ -39,7 +39,7 @@ Where its members come from:
 - [[at_v_]] - code - src/brep/patch_pieces.cpp
 - [[boxes__1]] - code - src/brep/patch_pieces.cpp
 - [[budget__2]] - code - src/brep/patch_pieces.cpp
-- [[c_4]] - code - src/brep/patch_pieces.cpp
+- [[c_5]] - code - src/brep/patch_pieces.cpp
 - [[control_]] - code - src/brep/patch_pieces.cpp
 - [[errors_]] - code - src/brep/patch_pieces.cpp
 - [[first__1]] - code - src/brep/patch_pieces.cpp
@@ -66,18 +66,18 @@ Where its members come from:
 - [[raise_v_]] - code - src/brep/patch_pieces.cpp
 - [[root_]] - code - src/brep/patch_pieces.cpp
 - [[sense__1]] - code - src/brep/patch_pieces.cpp
-- [[size__3]] - code - src/brep/patch_pieces.cpp
+- [[size__2]] - code - src/brep/patch_pieces.cpp
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
-- [[size_t_27]] - code
+- [[size_t_31]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
-- [[span_20]] - code
+- [[span_22]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
-- [[u0_2]] - code - src/brep/patch_pieces.cpp
+- [[u0_3]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
-- [[uint32_t_51]] - code
+- [[uint32_t_48]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
-- [[v0_6]] - code - src/brep/patch_pieces.cpp
-- [[v1_6]] - code - src/brep/patch_pieces.cpp
+- [[v0_5]] - code - src/brep/patch_pieces.cpp
+- [[v1_5]] - code - src/brep/patch_pieces.cpp
 - [[vector_62]] - code
 - [[with]] - code - src/brep/patch_pieces.cpp
 

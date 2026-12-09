@@ -61,6 +61,6 @@ inline Interval sqrt(const Interval& a) {
 - [[sqrt()]] - `calls` [EXTRACTED]
 - [[stretch_box()]] - `calls` [INFERRED]
 - [[torus_value()]] - `calls` [INFERRED]
-- [[up()_1]] - `calls` [EXTRACTED]
+- [[up()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_322

@@ -1,12 +1,12 @@
 ---
-source_file: "src/graph/fingerprint.cpp"
+source_file: "src/prim/primitive.cpp"
 type: "code"
-community: "Community 169"
-location: "L230"
+community: "Community 22"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_22
 ---
 
 # number()
@@ -14,25 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:230](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:230)
+in [[primitive.cpp]] · [src/prim/primitive.cpp:197](vscode://file/C:/Users/3agamawy/fieldgeom/src/prim/primitive.cpp:197)
 
 ```cpp
-// With as many digits as `per` has zeros.
-std::string number(double v, double per = 1e9) {
-  const double r = std::fabs(v) < 1e6 ? std::round(v * per) / per : v;
+std::string number(double x) {
   char buffer[40];
-  const auto end = std::to_chars(buffer, buffer + sizeof buffer, r == 0.0 ? 0.0 : r).ptr;
-  return std::string(buffer, end);
+  std::snprintf(buffer, sizeof buffer, "%.17g", x);
+  return buffer;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_1]] - `calls` [EXTRACTED]
-- [[along()]] - `calls` [EXTRACTED]
-- [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[place_text()]] - `calls` [EXTRACTED]
-- [[plus()]] - `calls` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
+- [[check()_2]] - `calls` [EXTRACTED]
+- [[primitive.cpp]] - `contains` [EXTRACTED]
+- [[size_error()]] - `calls` [EXTRACTED]
+- [[string_41]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_22

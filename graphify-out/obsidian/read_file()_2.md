@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 212"
+community: "Community 15"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_212
+  - community/Community_15
 ---
 
 # read_file()
@@ -27,10 +27,10 @@ std::string read_file(const fs::path& path) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_4]] - `calls` [EXTRACTED]
+- [[TEST()_3]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_6]] - `references` [EXTRACTED]
-- [[string_33]] - `references` [EXTRACTED]
+- [[path_5]] - `references` [EXTRACTED]
+- [[string_16]] - `references` [EXTRACTED]
 - [[without_a_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_212
+#graphify/code #graphify/EXTRACTED #community/Community_15

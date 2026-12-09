@@ -33,6 +33,6 @@ FG_HOT std::uint32_t first_bit(std::uint64_t bits) {
 ## Connections
 - [[FG_HOT]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[uint64_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

@@ -802,7 +802,7 @@ Opening comment:
 
 ## Connections
 - [[Group_2]] - `contains` [EXTRACTED]
-- [[Memory_6]] - `imports` [EXTRACTED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[Motion]] - `contains` [EXTRACTED]
 - [[Standing]] - `contains` [EXTRACTED]
 - [[TEST()_25]] - `contains` [EXTRACTED]
@@ -826,7 +826,7 @@ Opening comment:
 - [[motion_of()]] - `contains` [EXTRACTED]
 - [[points_of()_1]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[report()]] - `contains` [EXTRACTED]
+- [[report()_1]] - `contains` [EXTRACTED]
 - [[stand()]] - `contains` [EXTRACTED]
 - [[string_114]] - `imports` [EXTRACTED]
 - [[thread_5]] - `imports` [EXTRACTED]

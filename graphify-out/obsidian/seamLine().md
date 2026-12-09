@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 252"
+community: "Community 107"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_107
 ---
 
 # seamLine()
@@ -29,9 +29,9 @@ export function seamLine(s: Seam, part?: string): string {
 <!-- context:end -->
 
 ## Connections
-- [[Report()_1]] - `calls` [EXTRACTED]
+- [[Report()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_107

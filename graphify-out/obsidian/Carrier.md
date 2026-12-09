@@ -44,7 +44,7 @@ struct Carrier {
 - [[follow()_1]] - `references` [EXTRACTED]
 - [[followed()]] - `references` [EXTRACTED]
 - [[k_6]] - `defines` [EXTRACTED]
-- [[kind_24]] - `defines` [EXTRACTED]
+- [[kind_25]] - `defines` [EXTRACTED]
 - [[meet()_1]] - `references` [EXTRACTED]
 - [[normal()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]

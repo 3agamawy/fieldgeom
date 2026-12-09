@@ -32,9 +32,9 @@ Where its members come from:
 - [[side_5]] - code - src/mesh/elements.h
 - [[size_t_1]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
-- [[uint32_t_1]] - code
+- [[uint32_t]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_4]] - code
+- [[vector_5]] - code
 
 ## Live Query (requires Dataview plugin)
 

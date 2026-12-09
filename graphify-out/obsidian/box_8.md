@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 188"
-location: "L143"
+community: "Community 184"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_188
+  - community/Community_184
 ---
 
 # box
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:143](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:143)
+in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:95)
 
 ```cpp
-    bool cut = true;  // the face's boundary passes through it
-    Box3 box;
+  Box3 box;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf_1]] - `defines` [EXTRACTED]
+- [[Surface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_188
+#graphify/code #graphify/EXTRACTED #community/Community_184

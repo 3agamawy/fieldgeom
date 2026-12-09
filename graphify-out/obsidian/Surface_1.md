@@ -60,10 +60,10 @@ struct Surface {
 - [[string_6]] - `references` [EXTRACTED]
 - [[surface.h]] - `contains` [EXTRACTED]
 - [[suspect]] - `defines` [EXTRACTED]
-- [[tolerance]] - `defines` [EXTRACTED]
+- [[tolerance_1]] - `defines` [EXTRACTED]
 - [[triangles_1]] - `defines` [EXTRACTED]
-- [[uint32_t_10]] - `references` [EXTRACTED]
-- [[uint64_t_4]] - `references` [EXTRACTED]
-- [[vector_13]] - `references` [EXTRACTED]
+- [[uint32_t_17]] - `references` [EXTRACTED]
+- [[uint64_t_3]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_121

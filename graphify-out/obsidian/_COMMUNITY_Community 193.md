@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 193
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -34,15 +34,13 @@ Where its members come from:
 - [[dot-~OnCard()]] - code - src/gpu/brick_engine.cu
 - [[Array]] - code - src/gpu/brick_engine.cu
 - [[OnCard]] - code - src/gpu/brick_engine.cu
-- [[free_memory()]] - code - src/gpu/brick_engine.cu
 - [[in_portions]] - code - src/gpu/brick_engine.cu
 - [[kKept]] - code - src/gpu/brick_engine.cu
 - [[kUsedUp]] - code - src/gpu/brick_engine.cu
 - [[kept__1]] - code - src/gpu/brick_engine.cu
 - [[multimap]] - code
-- [[pinned()]] - code - src/gpu/brick_engine.cu
 - [[run__1]] - code - src/gpu/brick_engine.cu
-- [[size_t_16]] - code
+- [[size_t_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,13 +50,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 131]]
-- 6 edges to [[_COMMUNITY_Community 287]]
+- 28 edges to [[_COMMUNITY_Community 131]]
 - 5 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
 - [[OnCard]] - degree 28, connects to 3 communities
-- [[size_t_16]] - degree 22, connects to 3 communities
+- [[size_t_18]] - degree 22, connects to 3 communities
 - [[Array]] - degree 13, connects to 2 communities
 - [[dot-Engine()]] - degree 3, connects to 2 communities
 - [[dot-take()_4]] - degree 9, connects to 1 community

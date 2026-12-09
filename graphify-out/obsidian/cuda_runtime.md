@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 287"
+community: "Community 286"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_287
+  - community/Community_286
 ---
 
 # cuda_runtime
@@ -20,4 +20,4 @@ tags:
 - [[brick_engine.cu]] - `imports` [EXTRACTED]
 - [[freeform_trial.cu]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_287
+#graphify/concept #graphify/EXTRACTED #community/Community_286

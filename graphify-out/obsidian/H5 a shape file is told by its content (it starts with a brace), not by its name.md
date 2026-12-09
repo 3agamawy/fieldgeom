@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 18"
+community: "Community 266"
 location: "L172"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_18
+  - community/Community_266
 ---
 
 # H5: a shape file is told by its content (it starts with a brace), not by its name
@@ -38,4 +38,4 @@ Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldge
 - [[Engineload()]] - `rationale_for` [INFERRED]
 - [[looks_like_shape()]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_18
+#graphify/rationale #graphify/INFERRED #community/Community_266

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/panels.tsx"
 type: "code"
-community: "Community 252"
+community: "Community 107"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_107
 ---
 
 # Choice
@@ -24,4 +24,4 @@ type Choice = { part?: number; face?: number; instance?: number; patch?: number;
 ## Connections
 - [[panels.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_107

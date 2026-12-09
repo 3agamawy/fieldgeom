@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 252"
+community: "Community 107"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_107
 ---
 
 # Issue
@@ -31,4 +31,4 @@ export interface Issue {
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_107

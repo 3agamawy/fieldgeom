@@ -18,8 +18,8 @@ Where its members come from:
 - [[Loose]] - code - src/brep/face_set_data.h
 - [[Node_1]] - code - src/brep/face_set_data.h
 - [[PVertex]] - code - src/brep/face_set_data.h
-- [[box_20]] - code - src/brep/face_set_data.h
 - [[box_21]] - code - src/brep/face_set_data.h
+- [[box_22]] - code - src/brep/face_set_data.h
 - [[boxes]] - code - src/brep/face_set_data.h
 - [[child_9]] - code - src/brep/face_set_data.h
 - [[count_18]] - code - src/brep/face_set_data.h
@@ -40,7 +40,7 @@ Where its members come from:
 - [[point_13]] - code - src/brep/face_set_data.h
 - [[reach_5]] - code - src/brep/face_set_data.h
 - [[slack_7]] - code - src/brep/face_set_data.h
-- [[uint32_t_83]] - code
+- [[uint32_t_82]] - code
 - [[vertices_4]] - code - src/brep/face_set_data.h
 
 ## Live Query (requires Dataview plugin)
@@ -55,7 +55,7 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 264]]
+- 1 edge to [[_COMMUNITY_Community 218]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 322]]
@@ -64,5 +64,5 @@ SORT file.name ASC
 - [[FaceSetData]] - degree 23, connects to 4 communities
 - [[Node_1]] - degree 9, connects to 3 communities
 - [[PVertex]] - degree 7, connects to 3 communities
-- [[uint32_t_83]] - degree 6, connects to 2 communities
+- [[uint32_t_82]] - degree 6, connects to 2 communities
 - [[Loose]] - degree 6, connects to 1 community

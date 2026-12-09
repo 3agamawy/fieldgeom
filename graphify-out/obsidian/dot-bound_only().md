@@ -31,6 +31,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:826](vscode://file/C:/
 - [[F1 a bound-only face is kept as one box; a B-spline surface's numbers are not validated before P5]] - `rationale_for` [INFERRED]
 - [[Face_6]] - `references` [EXTRACTED]
 - [[ref()_1]] - `calls` [EXTRACTED]
-- [[string_15]] - `references` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

@@ -33,7 +33,7 @@ in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fie
 - [[dot-add()_13]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_7]] - `defines` [EXTRACTED]
+- [[at_6]] - `defines` [EXTRACTED]
 - [[hi_3]] - `defines` [EXTRACTED]
 - [[lo_3]] - `defines` [EXTRACTED]
 - [[normal_1]] - `defines` [EXTRACTED]

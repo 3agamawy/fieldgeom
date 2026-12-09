@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 151"
+community: "Community 17"
 location: "L125"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_151
+  - community/Community_17
 ---
 
 # .in_trim()
@@ -29,4 +29,4 @@ tags:
 - [[follow_ray()]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_151
+#graphify/code #graphify/INFERRED #community/Community_17

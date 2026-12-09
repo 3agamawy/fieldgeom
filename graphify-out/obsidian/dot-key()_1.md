@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/service.h"
 type: "code"
-community: "Community 239"
+community: "Community 230"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_230
 ---
 
 # .key()
@@ -34,4 +34,4 @@ const std::string& Service::key() const { return impl_->key; }
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[string_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_230

@@ -33,10 +33,10 @@ struct Crossing {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[array_10]] - `references` [EXTRACTED]
 - [[cells_4]] - `defines` [EXTRACTED]
-- [[n_5]] - `defines` [EXTRACTED]
+- [[n_6]] - `defines` [EXTRACTED]
 - [[p_4]] - `defines` [EXTRACTED]
 - [[patch_8]] - `defines` [EXTRACTED]
 - [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[uint32_t_52]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_298

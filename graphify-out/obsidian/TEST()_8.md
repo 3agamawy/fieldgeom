@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 177"
-location: "L303"
+community: "Community 189"
+location: "L172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_189
 ---
 
 # TEST()
@@ -14,37 +14,39 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:172)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Shell.ASolidThatTouchesItselfAlongAnEdgeIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:303)
-- [`Shell.ASlitInsideAFaceBoundsNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:335): The line where the two touch may end inside a face. That face then has it as a loop of its own, there and back, which bounds nothing.
-- [`Shell.ACornerWrittenTwiceIsOneCorner`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:371): Where a solid touches itself a file may write one corner twice, as two vertices at one place. The loops then go from the one to the other. It is the same solid.
-- [`Shell.AnEdgeWhoseUsesDoNotPairUpIsStillRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:422): Four uses that do not pair up, or three, are no touching surface: something is wrong there.
-- [`Shell.ALoopThatRunsAgainstAllItsNeighboursIsTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:467): A loop on a ring or a ball bounds two pieces of it, and only its direction says which of them is the face. When every face around it says the other direction, they are believed.
-- [`Shell.ALoopOnAPlaneOrACylinderIsNeverTurned`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:506): On a plane, a cylinder or a cone only one side of a loop is a face. A loop there that disagrees with its neighbours says that something else is wrong, and nothing is changed.
-- [`Shell.ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:530): Where the faces on both sides of the disagreement could be the wrong one, nobody can tell.
+- [`Boundary.EveryDesignAgreesWithItsFormula`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:172)
+- [`Boundary.APocketDrawnInPiecesBecomesOneShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:191): Pockets that are drawn as boxes, cylinders, rings and balls become one shape in the formula, in whatever direction they go, and its answers are those of the table. With one piece a little off they stay as they are drawn, and are right too.
+- [`Boundary.ManyDesignsAreScoredByTheirFormulas`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:328): Designs on the GPU by their formulas alone, many at once, with a solid beside them whose bricks were made before: the GPU gives the bits of the processor, and the true least clearance of every motion is where its score says.
+- [`Boundary.AChangedSizeGivesTheSameTableAsStartingOver`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:521): A design with one size changed, again and again: with what is remembered from the version before, and on several threads, the table is the one that a fresh start gives, to the last bit.
+- [`Boundary.EdgesWithoutAClosedFormAreFitted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:580): Edges that are no line, circle or ellipse: two holes of different size that cross, a hole beside a ball, and a wall that cuts a ring.
+- [`Boundary.ADesignGivesTheDistancesOfItsStepVersion`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:603): The pass mark of the item: no wrong answer against the STEP version of the same part, which Open CASCADE wrote, and a distance within 0.001 mm at 99% of the points or more.
+- [`Boundary.ATableOfARandomDesignIsRight`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:693): A design may be refused, but a table that is given must be right.
+- [`Boundary.AFaceThatCannotBeEvaluatedLeavesTheRest`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:782): Number 332 of them has a face that cannot be evaluated. The table is kept, and near that face the engine says no less than the formula does. The picture has no hole there.
+- [`Boundary.ADesignWithoutATableSaysWhy`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:833)
 <!-- context:end -->
 
 ## Connections
-- [[ACornerWrittenTwiceIsOneCorner]] - `references` [EXTRACTED]
-- [[ALoopBetweenLoopsThatCouldAllTurnIsLeftAlone]] - `references` [EXTRACTED]
-- [[ALoopOnAPlaneOrACylinderIsNeverTurned]] - `references` [EXTRACTED]
-- [[ALoopThatRunsAgainstAllItsNeighboursIsTurned]] - `references` [EXTRACTED]
-- [[ASlitInsideAFaceBoundsNothing]] - `references` [EXTRACTED]
-- [[ASolidThatTouchesItselfAlongAnEdgeIsRead]] - `references` [EXTRACTED]
-- [[AnEdgeWhoseUsesDoNotPairUpIsStillRefused]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[draw_out()]] - `calls` [EXTRACTED]
-- [[drawn_out()]] - `calls` [EXTRACTED]
-- [[expect_distance()]] - `calls` [EXTRACTED]
-- [[import_step()]] - `calls` [INFERRED]
-- [[in_box()]] - `calls` [EXTRACTED]
-- [[in_disc()]] - `calls` [EXTRACTED]
-- [[same()]] - `calls` [EXTRACTED]
-- [[shell_test.cpp]] - `contains` [EXTRACTED]
-- [[touching()]] - `calls` [EXTRACTED]
-- [[turn()]] - `calls` [EXTRACTED]
+- [[dot-plate()]] - `calls` [INFERRED]
+- [[AChangedSizeGivesTheSameTableAsStartingOver]] - `references` [EXTRACTED]
+- [[ADesignGivesTheDistancesOfItsStepVersion]] - `references` [EXTRACTED]
+- [[ADesignWithoutATableSaysWhy]] - `references` [EXTRACTED]
+- [[AFaceThatCannotBeEvaluatedLeavesTheRest]] - `references` [EXTRACTED]
+- [[APocketDrawnInPiecesBecomesOneShape]] - `references` [EXTRACTED]
+- [[ATableOfARandomDesignIsRight]] - `references` [EXTRACTED]
+- [[Boundary_1]] - `references` [EXTRACTED]
+- [[EdgesWithoutAClosedFormAreFitted]] - `references` [EXTRACTED]
+- [[EveryDesignAgreesWithItsFormula]] - `references` [EXTRACTED]
+- [[ManyDesignsAreScoredByTheirFormulas]] - `references` [EXTRACTED]
+- [[agrees_with_its_formula()]] - `calls` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[boundary_test.cpp]] - `contains` [EXTRACTED]
+- [[design()]] - `calls` [EXTRACTED]
+- [[points_around()_1]] - `calls` [EXTRACTED]
+- [[put()_2]] - `calls` [INFERRED]
+- [[random_design()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_189

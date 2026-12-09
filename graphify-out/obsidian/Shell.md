@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 21"
+community: "Community 117"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_117
 ---
 
 # Shell
@@ -31,17 +31,17 @@ struct Shell {
 - [[Readermissing_face()]] - `references` [EXTRACTED]
 - [[Solid]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `references` [EXTRACTED]
 - [[any_same_way()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed_1]] - `defines` [EXTRACTED]
-- [[faces_7]] - `defines` [EXTRACTED]
-- [[is_void_1]] - `defines` [EXTRACTED]
-- [[source_6]] - `defines` [EXTRACTED]
+- [[closed]] - `defines` [EXTRACTED]
+- [[faces_2]] - `defines` [EXTRACTED]
+- [[is_void]] - `defines` [EXTRACTED]
+- [[source_3]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
-- [[uint32_t_38]] - `references` [EXTRACTED]
-- [[vector_46]] - `references` [EXTRACTED]
+- [[uint32_t_39]] - `references` [EXTRACTED]
+- [[vector_50]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_117

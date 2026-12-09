@@ -1,11 +1,11 @@
 ---
 type: community
-members: 40
+members: 35
 ---
 
 # Community 29
 
-**Members:** 40 nodes
+**Members:** 35 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -21,38 +21,33 @@ Where its members come from:
 - [[Open]] - code - include/fieldgeom/brep/brick_score.h
 - [[Placed_5]] - code
 - [[Poses_2]] - code
-- [[Poses_3]] - code
-- [[ScoreReport]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[Stand]] - code - include/fieldgeom/brep/brick_score.h
 - [[View_15]] - code
-- [[asked_1]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[at_23]] - code - include/fieldgeom/brep/brick_score.h
+- [[ask()_3]] - code - src/brep/bricks_score.cpp
+- [[at_24]] - code - include/fieldgeom/brep/brick_score.h
+- [[bricks_score.cpp]] - code - src/brep/bricks_score.cpp
 - [[check_poses()]] - code - src/brep/bricks_score.cpp
 - [[floor_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[gouging]] - code - include/fieldgeom/brep/brick_score.h
+- [[gouging_1]] - code - include/fieldgeom/brep/brick_score.h
 - [[on_threads()]] - code - src/brep/bricks_score.cpp
-- [[open_4]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[pose_2]] - code - include/fieldgeom/brep/brick_score.h
-- [[radius_5]] - code - include/fieldgeom/brep/brick_score.h
+- [[radius_6]] - code - include/fieldgeom/brep/brick_score.h
 - [[reach_of()]] - code - include/fieldgeom/brep/brick_score.h
 - [[score()]] - code - src/brep/bricks_score.cpp
 - [[score()_1]] - code - src/gpu/score.cpp
-- [[seconds_1]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[set_6]] - code - include/fieldgeom/brep/brick_score.h
 - [[settle()_1]] - code - src/brep/bricks_score.cpp
-- [[settling]] - code - include/fieldgeom/gpu/brick_engine.h
-- [[size_t_34]] - code
-- [[size_t_35]] - code
-- [[span_22]] - code
-- [[span_23]] - code
+- [[size_t_36]] - code
 - [[span_24]] - code
-- [[string_62]] - code
-- [[string_63]] - code
-- [[unsure_1]] - code - include/fieldgeom/brep/brick_score.h
-- [[vector_71]] - code
-- [[vector_72]] - code
-- [[x_16]] - code - include/fieldgeom/brep/brick_score.h
-- [[y_11]] - code - include/fieldgeom/brep/brick_score.h
+- [[span_25]] - code
+- [[span_26]] - code
+- [[string_64]] - code
+- [[string_65]] - code
+- [[unsure_2]] - code - include/fieldgeom/brep/brick_score.h
+- [[vector_74]] - code
+- [[vector_75]] - code
+- [[x_15]] - code - include/fieldgeom/brep/brick_score.h
+- [[y_10]] - code - include/fieldgeom/brep/brick_score.h
 - [[z_13]] - code - include/fieldgeom/brep/brick_score.h
 
 ## Live Query (requires Dataview plugin)
@@ -63,24 +58,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 111]]
-- 6 edges to [[_COMMUNITY_Community 310]]
+- 14 edges to [[_COMMUNITY_Community 111]]
 - 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 22]]
 - 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 146]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 194]]
 - 2 edges to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 187]]
-- 1 edge to [[_COMMUNITY_Community 259]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 299]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 - 1 edge to [[_COMMUNITY_Community 217]]
-- 1 edge to [[_COMMUNITY_Community 162]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Ball]] - degree 29, connects to 11 communities
-- [[Open]] - degree 12, connects to 6 communities
-- [[Stand]] - degree 9, connects to 4 communities
+- [[Ball]] - degree 29, connects to 9 communities
+- [[Open]] - degree 12, connects to 4 communities
+- [[bricks_score.cpp]] - degree 10, connects to 4 communities
 - [[score()]] - degree 16, connects to 3 communities
-- [[settle()_1]] - degree 13, connects to 2 communities
+- [[ask()_3]] - degree 10, connects to 3 communities

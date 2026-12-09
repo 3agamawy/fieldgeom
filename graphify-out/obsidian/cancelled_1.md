@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 274"
-location: "L47"
+community: "Community 187"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_274
+  - community/Community_187
 ---
 
 # cancelled
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:47)
+in [[importer.h]] · [include/fieldgeom/io/importer.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:122)
 
 ```cpp
-  std::atomic<bool> cancelled{false};
+  bool cancelled = false;  // the job was cancelled: the result is incomplete and must not be used
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen_1]] - `defines` [EXTRACTED]
+- [[ImportResult]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_274
+#graphify/code #graphify/EXTRACTED #community/Community_187

@@ -18,8 +18,8 @@ Where its members come from:
 - [[apex_2]] - code - include/fieldgeom/brep/kernel.h
 - [[distance_5]] - code - include/fieldgeom/brep/kernel.h
 - [[normal_4]] - code - include/fieldgeom/brep/kernel.h
-- [[point_9]] - code - include/fieldgeom/brep/kernel.h
-- [[side_14]] - code - include/fieldgeom/brep/kernel.h
+- [[point_8]] - code - include/fieldgeom/brep/kernel.h
+- [[side_15]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)
 

@@ -26,8 +26,8 @@ Where its members come from:
 - [[Impl]] - code
 - [[Range_4]] - code
 - [[Sample_7]] - code
-- [[span_4]] - code
-- [[unique_ptr_1]] - code
+- [[span_5]] - code
+- [[unique_ptr_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,7 +37,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 310]]
+- 5 edges to [[_COMMUNITY_Community 225]]
 - 4 edges to [[_COMMUNITY_Community 337]]
 - 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 325]]

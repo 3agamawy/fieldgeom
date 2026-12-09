@@ -40,11 +40,11 @@ std::vector<Vec3> near_points(const fg::brep::Bricks& bricks, const fg::Box3& bo
 - [[Box3]] - `references` [EXTRACTED]
 - [[Bricks]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [INFERRED]
+- [[evaluate()_3]] - `calls` [INFERRED]
 - [[make_points()]] - `calls` [EXTRACTED]
-- [[run()_1]] - `calls` [EXTRACTED]
-- [[size_t_12]] - `references` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[vector_33]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

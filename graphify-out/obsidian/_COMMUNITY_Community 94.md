@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 94
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,29 +17,23 @@ Where its members come from:
 - [[BSpline]] - code - include/fieldgeom/brep/model.h
 - [[BSpline_1]] - code - include/fieldgeom/brep/model.h
 - [[Circle]] - code - include/fieldgeom/brep/model.h
-- [[Cone_2]] - code - include/fieldgeom/brep/model.h
+- [[Cone_3]] - code - include/fieldgeom/brep/model.h
 - [[CurveKind]] - code - include/fieldgeom/brep/model.h
-- [[Cylinder_2]] - code - include/fieldgeom/brep/model.h
+- [[Cylinder_3]] - code - include/fieldgeom/brep/model.h
 - [[Ellipse]] - code - include/fieldgeom/brep/model.h
 - [[Extrusion]] - code - include/fieldgeom/brep/model.h
-- [[Face_38]] - code
 - [[Hyperbola]] - code - include/fieldgeom/brep/model.h
 - [[Line_7]] - code - include/fieldgeom/brep/model.h
-- [[Model_30]] - code
 - [[Parabola]] - code - include/fieldgeom/brep/model.h
-- [[Plane_5]] - code - include/fieldgeom/brep/model.h
+- [[Plane_6]] - code - include/fieldgeom/brep/model.h
 - [[Revolution]] - code - include/fieldgeom/brep/model.h
-- [[Sphere_2]] - code - include/fieldgeom/brep/model.h
-- [[Surface_26]] - code
+- [[Sphere_3]] - code - include/fieldgeom/brep/model.h
 - [[SurfaceKind]] - code - include/fieldgeom/brep/model.h
-- [[Torus_2]] - code - include/fieldgeom/brep/model.h
+- [[Torus_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_3]] - code - include/fieldgeom/brep/model.h
 - [[Unsupported_4]] - code - include/fieldgeom/brep/model.h
-- [[brepmodel.cpp]] - code - src/brep/model.cpp
 - [[has_frame()]] - code - tests/reader_test.cpp
-- [[is_exact()]] - code - include/fieldgeom/brep/model.h
-- [[is_exact()_1]] - code - src/brep/model.cpp
-- [[is_freeform()]] - code - src/brep/model.cpp
+- [[is_exact()_1]] - code - include/fieldgeom/brep/model.h
 - [[to_string()_5]] - code - src/brep/model.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -50,24 +44,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 87]]
 - 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 284]]
 - 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 300]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 320]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 243]]
-- 1 edge to [[_COMMUNITY_Community 316]]
-- 1 edge to [[_COMMUNITY_Community 353]]
+- 1 edge to [[_COMMUNITY_Community 300]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
 - [[CurveKind]] - degree 19, connects to 8 communities
 - [[SurfaceKind]] - degree 18, connects to 5 communities
-- [[is_freeform()]] - degree 9, connects to 5 communities
-- [[brepmodel.cpp]] - degree 5, connects to 2 communities
 - [[has_frame()]] - degree 4, connects to 2 communities
+- [[is_exact()_1]] - degree 3, connects to 1 community
+- [[to_string()_5]] - degree 3, connects to 1 community

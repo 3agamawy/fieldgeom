@@ -26,7 +26,7 @@ def _doubles(values, *shape) -> np.ndarray:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_8]] - `calls` [EXTRACTED]
+- [[dot-__init__()_5]] - `calls` [EXTRACTED]
 - [[dot-distances()]] - `calls` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ndarray]] - `references` [EXTRACTED]

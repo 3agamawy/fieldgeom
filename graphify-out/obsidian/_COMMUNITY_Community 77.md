@@ -25,7 +25,7 @@ Where its members come from:
 - [[dot-usable()]] - code - src/api/scene.cpp
 - [[Builder_4]] - code - src/api/scene.cpp
 - [[F8 what an assembly gets wrong is reported, not dropped in silence]] - rationale - docs/DECISIONS.md
-- [[Scene_25]] - code
+- [[Scene_27]] - code
 - [[add_capped()]] - code - src/api/scene.cpp
 - [[describe()_3]] - code - src/api/scene.cpp
 - [[part_nodes_]] - code - src/api/scene.cpp
@@ -33,9 +33,9 @@ Where its members come from:
 - [[placed__1]] - code - src/api/scene.cpp
 - [[rank_]] - code - src/api/scene.cpp
 - [[resources()]] - code - src/api/scene.cpp
-- [[uint32_t_80]] - code
-- [[uint64_t_39]] - code
-- [[vector_112]] - code
+- [[uint32_t_77]] - code
+- [[uint64_t_37]] - code
+- [[vector_113]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,18 +45,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 143]]
-- 4 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 196]]
+- 4 edges to [[_COMMUNITY_Community 345]]
+- 3 edges to [[_COMMUNITY_Community 137]]
 - 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 296]]
-- 2 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 232]]
-- 1 edge to [[_COMMUNITY_Community 224]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 199]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
 - [[Builder_4]] - degree 21, connects to 3 communities
-- [[Scene_25]] - degree 8, connects to 3 communities
 - [[describe()_3]] - degree 4, connects to 3 communities
+- [[Scene_27]] - degree 8, connects to 2 communities
 - [[dot-unite()]] - degree 7, connects to 2 communities
 - [[dot-at()_1]] - degree 5, connects to 1 community

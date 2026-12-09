@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Step]] - code - include/fieldgeom/prim/formula.h
-- [[at_16]] - code - include/fieldgeom/prim/formula.h
+- [[at_17]] - code - include/fieldgeom/prim/formula.h
 - [[flip]] - code - include/fieldgeom/prim/formula.h
 - [[into()]] - code - include/fieldgeom/prim/formula.h
 - [[k_1]] - code - include/fieldgeom/prim/formula.h
 - [[near_of()_1]] - code - include/fieldgeom/prim/formula.h
-- [[off_3]] - code - include/fieldgeom/prim/formula.h
+- [[off_4]] - code - include/fieldgeom/prim/formula.h
 - [[off_at()]] - code - include/fieldgeom/prim/formula.h
 - [[op_3]] - code - include/fieldgeom/prim/formula.h
 - [[open_3]] - code - include/fieldgeom/prim/formula.h
@@ -28,9 +28,9 @@ Where its members come from:
 - [[read()]] - code - include/fieldgeom/prim/formula.h
 - [[rest_2]] - code - include/fieldgeom/prim/formula.h
 - [[round]] - code - include/fieldgeom/prim/formula.h
-- [[shape_9]] - code - include/fieldgeom/prim/formula.h
-- [[size_5]] - code - include/fieldgeom/prim/formula.h
-- [[turn_3]] - code - include/fieldgeom/prim/formula.h
+- [[shape_8]] - code - include/fieldgeom/prim/formula.h
+- [[size_4]] - code - include/fieldgeom/prim/formula.h
+- [[turn_4]] - code - include/fieldgeom/prim/formula.h
 - [[uint16_t_1]] - code
 - [[upright]] - code - include/fieldgeom/prim/formula.h
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 300"
+community: "Community 320"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_320
 ---
 
 # Curve
@@ -46,17 +46,17 @@ struct Curve {
 - [[CurveKind]] - `references` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[a_4]] - `defines` [EXTRACTED]
-- [[b_4]] - `defines` [EXTRACTED]
+- [[a_5]] - `defines` [EXTRACTED]
+- [[b_5]] - `defines` [EXTRACTED]
 - [[bezier_1]] - `defines` [EXTRACTED]
 - [[closed_3]] - `defines` [EXTRACTED]
 - [[curves.h]] - `contains` [EXTRACTED]
 - [[f_2]] - `defines` [EXTRACTED]
-- [[hi_14]] - `defines` [EXTRACTED]
+- [[hi_17]] - `defines` [EXTRACTED]
 - [[kind_19]] - `defines` [EXTRACTED]
-- [[lo_15]] - `defines` [EXTRACTED]
+- [[lo_18]] - `defines` [EXTRACTED]
 - [[on_1]] - `defines` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
-- [[vector_77]] - `references` [EXTRACTED]
+- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_320

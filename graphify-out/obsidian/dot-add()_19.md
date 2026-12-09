@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L105"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:105](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:105)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:106](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:106)
 
 ```text
   private add<T extends THREE.Object3D>(x: T): T {

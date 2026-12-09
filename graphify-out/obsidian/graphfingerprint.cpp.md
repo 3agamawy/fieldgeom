@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 169"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_169
+  - community/Community_24
 ---
 
 # graph/fingerprint.cpp
@@ -470,7 +470,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_12]] - `imports` [EXTRACTED]
 - [[Builder_3]] - `contains` [EXTRACTED]
 - [[Counter_1]] - `contains` [EXTRACTED]
 - [[Numbers_1]] - `contains` [EXTRACTED]
@@ -478,25 +478,25 @@ Opening comment:
 - [[Term]] - `contains` [EXTRACTED]
 - [[Writer]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[along()]] - `contains` [EXTRACTED]
+- [[along()_1]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[collect()]] - `contains` [EXTRACTED]
-- [[fingerprint()]] - `contains` [EXTRACTED]
-- [[frame_of()_1]] - `contains` [EXTRACTED]
+- [[fingerprint()_1]] - `contains` [EXTRACTED]
+- [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[from_axis()]] - `contains` [EXTRACTED]
 - [[graphfingerprint.h]] - `imports` [EXTRACTED]
-- [[inside()_3]] - `contains` [EXTRACTED]
+- [[inside()_2]] - `contains` [EXTRACTED]
 - [[most()_1]] - `contains` [EXTRACTED]
-- [[number()_3]] - `contains` [EXTRACTED]
+- [[number()_4]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[place_text()]] - `contains` [EXTRACTED]
 - [[plus()]] - `contains` [EXTRACTED]
 - [[points_of()]] - `contains` [EXTRACTED]
 - [[squared()]] - `contains` [EXTRACTED]
 - [[steps()_1]] - `contains` [EXTRACTED]
-- [[turned()_1]] - `contains` [EXTRACTED]
+- [[turned()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vector_122]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_169
+#graphify/code #graphify/EXTRACTED #community/Community_24

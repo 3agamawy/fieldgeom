@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 222"
-location: "L518"
+community: "Community 163"
+location: "L724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_222
+  - community/Community_163
 ---
 
 # run()
@@ -14,84 +14,62 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cpp]] · [bench/freeform_trial.cpp:518](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:518)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:724](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:724)
 
 ```cpp
-bool run(const std::string& file, const Settings& settings) {
-  const auto engine = fg::api::Engine::create();
-  const auto load = engine->load_file(file);
-  const auto name = file.substr(file.find_last_of("/\\") + 1);
-  if (load->wait() != fg::api::JobState::Succeeded || load->scene() == nullptr ||
-      load->scene()->solids.empty()) {
-    std::printf("%s: no solid (%s)\n", name.c_str(), load->failure().c_str());
-    return false;
-  }
-  const std::shared_ptr<const fg::brep::FaceSet> set = load->scene()->solids[0].set;
-  std::vector<const PatchFace*> faces;
-  std::size_t leaves = 0;
-  int most = 0;
-  for (const fg::brep::PFace& f : set->data().faces) {
-    if (f.free != nullptr) {
-      faces.push_back(f.free.get());
-      leaves += f.free->leaves();
-      most = std::max(most, f.free->surface().size());
+// Runs the steps at one point, for a Slot or a Hint.
+template <class T>
+FG_HOT void run(const View& v, const Point& p, const Active& active, T& now) {
+  T waiting[kDepth];
+  int depth = 0;
+  bool first = true;
+  std::uint64_t todo = active.run;
+  for (std::uint32_t i = 0; v.count > kMostActive ? i < v.count : todo != 0U; ++i) {
+    if (v.count <= kMostActive) {
+      i = first_bit(todo);
+      todo &= todo - 1U;
     }
-  }
-  if (faces.empty()) {
-    std::printf("%s: no freeform face\n", name.c_str());
-    return true;
-  }
-  const fg::Box3 box = set->info().bounds;
-  const Vec3 size = box.hi - box.lo;
-  std::printf("\n%s: %u faces, %zu freeform, %zu leaves, up to %d control points, %.0f mm\n",
-              name.c_str(), set->info().faces, faces.size(), leaves, most, norm(size));
-  const Clock::time_point start = Clock::now();
-  const fg::trial::Part part = fg::brep::PatchExport::part(faces, 0.5 * (box.lo + box.hi));
-  std::printf("  %zu pieces, %.1f MB, made in %.2f s on one thread\n", part.pieces.size(),
-              static_cast<double>(part.pieces.size() * sizeof(fg::trial::Piece) +
-                                  part.nodes.size() * sizeof(fg::trial::Node)) /
-                  1048576.0,
-              std::chrono::duration<double>(Clock::now() - start).count());
-  std::fflush(stdout);
-  std::mt19937_64 rng(0x5eed'0008);
-  const auto unit = [&rng] { return static_cast<double>(rng() >> 11) * 0x1.0p-53; };
-  bool good = true;
-  for (const bool near : {false, true}) {
-    std::vector<Vec3> points;
-    while (points.size() < settings.points) {
-      if (near) {
-        Vec3 at;
-        Vec3 normal;
-        const auto which = static_cast<std::size_t>(unit() * static_cast<double>(faces.size()));
-        if (fg::brep::PatchExport::place(*faces[which], unit, at, normal)) {
-          points.push_back(at + (2.0 * unit() - 1.0) * normal);
+    const Step s = step_at(v, i);
+    T b;
+    if (s.op <= kMaxLeaf) {
+      read(b, s, i, p);
+      if (s.op == kLoad || (i < kMostActive && ((active.load >> i) & 1U) != 0U)) {
+        if (!first) {
+          waiting[depth++] = now;
         }
-      } else {
-        points.push_back({box.lo.x + (1.2 * unit() - 0.1) * size.x,
-                          box.lo.y + (1.2 * unit() - 0.1) * size.y,
-                          box.lo.z + (1.2 * unit() - 0.1) * size.z});
+        first = false;
+        now = b;
+        continue;
       }
+    } else if (s.op == kOffset) {
+      now = grown(now, s.k[0], s.k[1]);
+      continue;
+    } else {
+      b = now;
+      now = waiting[--depth];
     }
-    std::vector<fg::trial::Query> queries(points.size());
-    timed(points.size(), [&](std::size_t i) {
-      queries[i] = {points[i], edge(set->data(), points[i])};
-    });
-    good = measure(*set, part, faces, queries, settings, near ? "near" : "around") && good;
+    now = s.op == kMinLeaf || s.op == kMinTop ? least(now, b) : greatest(now, b);
   }
-  return good;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-data()_1]] - `calls` [INFERRED]
-- [[FaceSet_1]] - `references` [INFERRED]
-- [[Settings_1]] - `references` [EXTRACTED]
-- [[edge()]] - `calls` [EXTRACTED]
-- [[freeform_trial.cpp]] - `contains` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
-- [[measure()]] - `calls` [EXTRACTED]
-- [[string_38]] - `references` [EXTRACTED]
-- [[timed()_1]] - `calls` [EXTRACTED]
+- [[Active]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
+- [[Point]] - `references` [EXTRACTED]
+- [[View_1]] - `references` [EXTRACTED]
+- [[all_steps()]] - `calls` [EXTRACTED]
+- [[close_look()]] - `calls` [EXTRACTED]
+- [[evaluate()_1]] - `calls` [EXTRACTED]
+- [[finish()]] - `calls` [EXTRACTED]
+- [[greatest()]] - `calls` [EXTRACTED]
+- [[grown()_2]] - `calls` [EXTRACTED]
+- [[least()_2]] - `calls` [EXTRACTED]
+- [[primformula.h]] - `contains` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
+- [[rim_look()]] - `calls` [EXTRACTED]
+- [[run()_3]] - `calls` [EXTRACTED]
+- [[step_at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_222
+#graphify/code #graphify/EXTRACTED #community/Community_163

@@ -41,7 +41,7 @@ struct PatchFoot {
 - [[PatchFacenearest()]] - `references` [EXTRACTED]
 - [[PatchFacenearest_untrimmed()]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[at_6]] - `defines` [EXTRACTED]
+- [[at_5]] - `defines` [EXTRACTED]
 - [[hi_2]] - `defines` [EXTRACTED]
 - [[lo_2]] - `defines` [EXTRACTED]
 - [[normal]] - `defines` [EXTRACTED]

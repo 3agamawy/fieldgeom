@@ -17,8 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Foot_2]] - `references` [EXTRACTED]
-- [[face_name()]] - `references` [EXTRACTED]
-- [[offer_cap()]] - `references` [EXTRACTED]
+- [[dot-add_leaf()]] - `references` [EXTRACTED]
+- [[dot-see()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

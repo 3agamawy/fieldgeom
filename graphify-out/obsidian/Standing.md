@@ -40,10 +40,10 @@ struct Standing {
 - [[placed_7]] - `defines` [EXTRACTED]
 - [[places]] - `defines` [EXTRACTED]
 - [[points_15]] - `defines` [EXTRACTED]
-- [[shared_ptr_33]] - `references` [EXTRACTED]
+- [[shared_ptr_34]] - `references` [EXTRACTED]
 - [[slack_5]] - `defines` [EXTRACTED]
 - [[stand()]] - `references` [EXTRACTED]
 - [[stands_1]] - `defines` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[vector_93]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

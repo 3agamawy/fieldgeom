@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 12
 ---
 
 # Community 232
 
-**Members:** 31 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,37 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-asked()]] - code - include/fieldgeom/api/scene.h
-- [[dot-exact()_1]] - code - include/fieldgeom/api/scene.h
-- [[dot-failed()]] - code - include/fieldgeom/api/scene.h
-- [[dot-get()_2]] - code - include/fieldgeom/api/scene.h
-- [[dot-memory()]] - code - include/fieldgeom/api/scene.h
-- [[dot-place()]] - code - src/api/simulator.h
-- [[dot-threads()]] - code - include/fieldgeom/api/scene.h
-- [[dot-whole()]] - code - include/fieldgeom/api/scene.h
-- [[DesignFaces]] - code - include/fieldgeom/api/scene.h
-- [[DesignFacesasked()]] - code - src/api/scene.cpp
-- [[DesignFacesfailed()]] - code - src/api/scene.cpp
-- [[DesignFaceswhole()]] - code - src/api/scene.cpp
-- [[Memory_1]] - code - include/fieldgeom/api/scene.h
-- [[NewSize]] - code - include/fieldgeom/api/scene.h
-- [[Placement_2]] - code
-- [[Scene_14]] - code
-- [[changed()]] - code - src/api/scene.cpp
-- [[design__1]] - code - include/fieldgeom/api/scene.h
-- [[frame_of()]] - code - src/api/simulator.cpp
-- [[made_]] - code - include/fieldgeom/api/scene.h
-- [[mutex_4]] - code
-- [[mutex__5]] - code - include/fieldgeom/api/scene.h
-- [[name_18]] - code - include/fieldgeom/api/scene.h
-- [[shared_ptr_19]] - code
-- [[span_18]] - code
-- [[string_41]] - code
-- [[string_42]] - code
-- [[tried__1]] - code - include/fieldgeom/api/scene.h
-- [[uint32_t_46]] - code
-- [[value_2]] - code - include/fieldgeom/api/scene.h
-- [[why__1]] - code - include/fieldgeom/api/scene.h
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - concept - docs/specs/P2.md
+- [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - concept - docs/ARCHITECTURE.md
+- [[Features_4]] - code
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - rationale - docs/DECISIONS.md
+- [[Part 2b is done a shape can be written as a file without STEP; fg probe and fg view take a shape file]] - concept - docs/TASKS.md
+- [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - concept - docs/specs/P2.md
+- [[Part 2b fields without STEP, the shape file; 321 of 321 tests pass on both compilers]] - concept - docs/reports/P2.md
+- [[Serialization one canonical JSON document that always produces the same bytes]] - concept - docs/ARCHITECTURE.md
+- [[Shape]] - code - include/fieldgeom/graph/shape.h
+- [[features_5]] - code - include/fieldgeom/graph/shape.h
+- [[graph_2]] - code - include/fieldgeom/graph/shape.h
+- [[root_3]] - code - include/fieldgeom/graph/shape.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,30 +35,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 196]]
-- 5 edges to [[_COMMUNITY_Community 143]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 310]]
-- 3 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 221]]
-- 1 edge to [[_COMMUNITY_Community 228]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 296]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[changed()]] - degree 13, connects to 7 communities
-- [[DesignFaces]] - degree 26, connects to 6 communities
-- [[dot-place()]] - degree 13, connects to 5 communities
-- [[dot-exact()_1]] - degree 7, connects to 4 communities
-- [[frame_of()]] - degree 5, connects to 3 communities
+- [[Serialization one canonical JSON document that always produces the same bytes]] - degree 6, connects to 3 communities
+- [[Added to step 2 on 2026-12-05 part 2a (slimmed P2 with slices), 2b (fields without STEP), 2c (the feature layer)]] - degree 4, connects to 3 communities
+- [[Shape]] - degree 9, connects to 2 communities
+- [[H1 a shape file is the graph's own JSON in one fixed form; the same shape always gives the same bytes]] - degree 3, connects to 1 community

@@ -30,7 +30,7 @@ struct FaceFrom {
 - [[dot-origin()]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[face_39]] - `defines` [EXTRACTED]
+- [[face_38]] - `defines` [EXTRACTED]
 - [[instance_4]] - `defines` [EXTRACTED]
 - [[named()]] - `references` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]

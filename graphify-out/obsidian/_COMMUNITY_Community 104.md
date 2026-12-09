@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 21
 ---
 
 # Community 104
 
-**Members:** 29 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,15 +17,8 @@ Where its members come from:
 - [[dot-Corners()_1]] - code - src/io/stl.cpp
 - [[dot-add()_5]] - code - src/io/stl.cpp
 - [[Corners_1]] - code - src/io/stl.cpp
-- [[CuttingTrianglesKeepsTheSurface]] - code
-- [[ReadsTextAndBinaryTheSame]] - code
-- [[RefusesWhatItIsNot]] - code
-- [[Stl]] - code
-- [[TEST()]] - code - tests/stl_test.cpp
 - [[TriangleMesh]] - code - include/fieldgeom/io/stl.h
-- [[area()]] - code - tests/stl_test.cpp
 - [[array_3]] - code
-- [[binary()]] - code - tests/stl_test.cpp
 - [[finite()]] - code - src/io/stl.cpp
 - [[map]] - code
 - [[points_1]] - code - include/fieldgeom/io/stl.h
@@ -35,14 +28,13 @@ Where its members come from:
 - [[refine()]] - code - src/io/stl.cpp
 - [[seen_]] - code - src/io/stl.cpp
 - [[size_t_2]] - code
-- [[string_1]] - code
-- [[string_2]] - code
-- [[string_view_3]] - code
+- [[string]] - code
+- [[string_view_2]] - code
 - [[triangle()]] - code - src/io/stl.cpp
 - [[triangles]] - code - include/fieldgeom/io/stl.h
+- [[uint32_t_1]] - code
 - [[uint32_t_2]] - code
-- [[uint32_t_3]] - code
-- [[vector_5]] - code
+- [[vector_6]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,15 +44,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Community 345]]
 - 4 edges to [[_COMMUNITY_Community 320]]
-- 4 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 267]]
 - 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 175]]
 
 ## Top bridge nodes
-- [[TriangleMesh]] - degree 16, connects to 3 communities
+- [[TriangleMesh]] - degree 16, connects to 4 communities
 - [[triangle()]] - degree 6, connects to 2 communities
-- [[area()]] - degree 4, connects to 2 communities
 - [[finite()]] - degree 3, connects to 2 communities
 - [[Corners_1]] - degree 9, connects to 1 community
+- [[read_binary()]] - degree 8, connects to 1 community

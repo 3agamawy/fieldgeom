@@ -1,12 +1,12 @@
 ---
-source_file: "docs/reports/SIMULATE.md"
+source_file: "docs/reports/FINGERPRINT.md"
 type: "document"
-community: "Community 133"
-location: "L68"
+community: "Community 229"
+location: "L96"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_229
 ---
 
 # What it does not do
@@ -14,22 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[SIMULATE|docs/reports/SIMULATE.md]] › Small changes with a fixture, and simulations an AI can call
+> [!quote] [[FINGERPRINT_6|docs/reports/FINGERPRINT.md]] › The fingerprint of a part
 > **What it does not do**
 >
-> - **Only the given places are looked at**, not the way between them. Keep them closer together than
->   the clearance that matters.
-> - **A tool is made of balls.** The ball nose is exact and the shank is good to 0.1 mm, which is taken
->   off the clearance. The holder is taken up to 1.5 mm too large, so it can be reported as too close
->   when it is not, never the other way round. Flat end mills are not possible yet.
-> - **The stock is not simulated.** The tool is held against the finished part and the fixture.
-> - **The fixture has no versions in one call.** A changed fixture is prepared again.
-> - Not tried on several GPUs at once on a real machine.
+> - The same shape with its faces cut up in another way gets another code. Two CAD systems may do
+>   that: not tried, for want of one part saved by two of them.
+> - Rounding can always put a number on the other side of a step. The table above is a measured
+>   share, on small parts, and no promise.
+> - A change inside a face that has no equation is not seen. That is what `PART` in the code says.
+> - A STEP file with several solids gives one for each, and none for how they stand to each other.
+> - A STEP file does not give one formula yet, only the list of its faces, edges and corners.
+> - The equation is checked with the engine's own code, which gets nothing but the text.
 
-Open in VS Code: [docs/reports/SIMULATE.md:68](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/SIMULATE.md:68)
+Open in VS Code: [docs/reports/FINGERPRINT.md:96](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/FINGERPRINT.md:96)
 <!-- context:end -->
 
 ## Connections
-- [[Small changes with a fixture, and simulations an AI can call]] - `contains` [EXTRACTED]
+- [[The fingerprint of a part]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_133
+#graphify/document #graphify/EXTRACTED #community/Community_229

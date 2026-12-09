@@ -36,8 +36,8 @@ struct TrimNode {
 - [[child_6]] - `defines` [EXTRACTED]
 - [[count_11]] - `defines` [EXTRACTED]
 - [[first_10]] - `defines` [EXTRACTED]
-- [[hi_17]] - `defines` [EXTRACTED]
-- [[lo_18]] - `defines` [EXTRACTED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[hi_18]] - `defines` [EXTRACTED]
+- [[lo_19]] - `defines` [EXTRACTED]
+- [[uint32_t_71]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_323

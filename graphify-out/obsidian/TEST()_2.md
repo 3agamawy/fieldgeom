@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "tests/prim_test.cpp"
 type: "code"
-community: "Community 128"
-location: "L484"
+community: "Community 14"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_14
 ---
 
 # TEST()
@@ -14,37 +14,47 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:484)
+in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`GeneratedFile.ReadsAsWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:449)
-- [`Reader.UnitVariantsAreTheSamePart`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:484): Criterion 4: the same part written in other units is the same part, within the rounding of the conversion.
-- [`Reader.ABSplineSurfaceIsReadWithTheBoxOfItsControlPoints`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:555)
-- [`Reader.ARationalBSplineSurfaceIsReadWithItsWeights`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:622)
-- [`Reader.ABSplineSurfaceOfTooHighADegreeKeepsOnlyItsBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:639)
-- [`Reader.SweptSurfacesAreReadWithTheirCurveAndWay`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:661)
-- [`Reader.ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:686): Whatever keeps the box from being known is said, and then there is no box: a face without one leaves nothing to say about its solid, which is better than a box that might not hold it.
-- [`Reader.AFileThatRepeatsOneFaceHitsTheWorkLimit`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:722)
-- [`Reader.TheImporterRecognizesStepAndRefusesWhatIsTooLarge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:745)
+- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
+- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
+- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
+- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
+- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
+- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
+- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
+- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
+- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
+- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
+- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
+- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
 <!-- context:end -->
 
 ## Connections
-- [[ABSplineSurfaceIsReadWithTheBoxOfItsControlPoints]] - `references` [EXTRACTED]
-- [[ABSplineSurfaceOfTooHighADegreeKeepsOnlyItsBox]] - `references` [EXTRACTED]
-- [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - `references` [EXTRACTED]
-- [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - `references` [EXTRACTED]
-- [[ARationalBSplineSurfaceIsReadWithItsWeights]] - `references` [EXTRACTED]
-- [[Diagnostics]] - `references` [INFERRED]
-- [[Reader_2]] - `references` [EXTRACTED]
-- [[SweptSurfacesAreReadWithTheirCurveAndWay]] - `references` [EXTRACTED]
-- [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - `references` [EXTRACTED]
-- [[UnitVariantsAreTheSamePart]] - `references` [EXTRACTED]
-- [[expect_accounting()]] - `calls` [EXTRACTED]
-- [[import()]] - `calls` [EXTRACTED]
-- [[read_file()]] - `calls` [EXTRACTED]
-- [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[spline_surface()]] - `calls` [EXTRACTED]
-- [[with_spline_surface()]] - `calls` [EXTRACTED]
+- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
+- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
+- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
+- [[FaceNumbers]] - `references` [EXTRACTED]
+- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
+- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
+- [[HandComputedValues]] - `references` [EXTRACTED]
+- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
+- [[Prim_1]] - `references` [EXTRACTED]
+- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
+- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
+- [[SizesAreChecked]] - `references` [EXTRACTED]
+- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
+- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[f]] - `calls` [INFERRED]
+- [[label()]] - `calls` [INFERRED]
+- [[prim_test.cpp]] - `contains` [EXTRACTED]
+- [[query_points()]] - `calls` [INFERRED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[sample_surface()]] - `calls` [INFERRED]
+- [[width()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_14

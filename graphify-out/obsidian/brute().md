@@ -1,12 +1,12 @@
 ---
 source_file: "tests/patch_test.cpp"
 type: "code"
-community: "Community 175"
+community: "Community 354"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_354
 ---
 
 # brute()
@@ -60,11 +60,11 @@ double brute(const PatchSurface& s, const std::vector<Vec3>& grid, int n, const 
 
 ## Connections
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `calls` [EXTRACTED]
-- [[TEST()_5]] - `calls` [INFERRED]
+- [[TEST()_13]] - `calls` [EXTRACTED]
+- [[TEST()_4]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[point_at()_3]] - `calls` [INFERRED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_88]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_354

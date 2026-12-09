@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 200"
+community: "Community 36"
 location: "L116"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_200
+  - community/Community_36
 ---
 
 # Process P4: sample CAD files from outside our generator stay in samples/, which git ignores
@@ -28,4 +28,4 @@ Open in VS Code: [docs/DECISIONS.md:116](vscode://file/C:/Users/3agamawy/fieldge
 - [[U16 the user's own STEP files are private and secret and stay on this computer only]] - `conceptually_related_to` [INFERRED]
 - [[Verify the licence of sample STEP files and keep them out of git]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_200
+#graphify/rationale #graphify/EXTRACTED #community/Community_36

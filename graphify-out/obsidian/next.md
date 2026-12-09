@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 122"
-location: "L725"
+community: "Community 142"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_142
 ---
 
 # next
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:725](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:725)
+in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:84)
 
 ```cpp
-  std::unique_ptr<api::Engine> engine;  // outlives its jobs
-  std::mutex mutex;                     // for the two lists
   std::uint64_t next = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl_]] - `defines` [EXTRACTED]
+- [[FormulaCard]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_142

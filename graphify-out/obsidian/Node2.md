@@ -33,9 +33,9 @@ tags:
 - [[band]] - `defines` [EXTRACTED]
 - [[child]] - `defines` [EXTRACTED]
 - [[count_5]] - `defines` [EXTRACTED]
-- [[first_5]] - `defines` [EXTRACTED]
+- [[first_4]] - `defines` [EXTRACTED]
 - [[hi_5]] - `defines` [EXTRACTED]
 - [[lo_5]] - `defines` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

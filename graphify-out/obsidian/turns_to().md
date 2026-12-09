@@ -28,7 +28,7 @@ def turns_to(axes) -> np.ndarray:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_8]] - `calls` [EXTRACTED]
+- [[dot-__init__()_5]] - `calls` [EXTRACTED]
 - [[The quaternions that turn the tool's axis from +z to these directions.]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ndarray]] - `references` [EXTRACTED]

@@ -24,21 +24,21 @@ Where its members come from:
 - [[band]] - code - include/fieldgeom/brep/patch.h
 - [[band_1]] - code - include/fieldgeom/brep/patch.h
 - [[before_1]] - code - include/fieldgeom/brep/patch.h
-- [[box_8]] - code - include/fieldgeom/brep/patch.h
 - [[box_9]] - code - include/fieldgeom/brep/patch.h
+- [[box_10]] - code - include/fieldgeom/brep/patch.h
 - [[child]] - code - include/fieldgeom/brep/patch.h
 - [[child_1]] - code - include/fieldgeom/brep/patch.h
 - [[count_5]] - code - include/fieldgeom/brep/patch.h
 - [[count_6]] - code - include/fieldgeom/brep/patch.h
 - [[cut_3]] - code - include/fieldgeom/brep/patch.h
+- [[first_3]] - code - include/fieldgeom/brep/patch.h
 - [[first_4]] - code - include/fieldgeom/brep/patch.h
 - [[first_5]] - code - include/fieldgeom/brep/patch.h
-- [[first_6]] - code - include/fieldgeom/brep/patch.h
 - [[hi_5]] - code - include/fieldgeom/brep/patch.h
 - [[lo_5]] - code - include/fieldgeom/brep/patch.h
 - [[u0_1]] - code - include/fieldgeom/brep/patch.h
 - [[u1_1]] - code - include/fieldgeom/brep/patch.h
-- [[uint32_t_33]] - code
+- [[uint32_t_32]] - code
 - [[v0_4]] - code - include/fieldgeom/brep/patch.h
 - [[v1_4]] - code - include/fieldgeom/brep/patch.h
 
@@ -58,4 +58,4 @@ SORT file.name ASC
 - [[Node_3]] - degree 7, connects to 2 communities
 - [[Node2]] - degree 8, connects to 1 community
 - [[Side_1]] - degree 7, connects to 1 community
-- [[uint32_t_33]] - degree 5, connects to 1 community
+- [[uint32_t_32]] - degree 5, connects to 1 community

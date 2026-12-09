@@ -35,7 +35,7 @@ struct Record {
 - [[dot-type_name()]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
 - [[count_2]] - `defines` [EXTRACTED]
-- [[first_1]] - `defines` [EXTRACTED]
+- [[first]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[type_1]] - `defines` [EXTRACTED]
 - [[uint32_t_19]] - `references` [EXTRACTED]

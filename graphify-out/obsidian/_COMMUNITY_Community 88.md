@@ -1,11 +1,11 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 88
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,38 +14,37 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_1]] - code - include/fieldgeom/api/engine.h
 - [[dot-create()]] - code - include/fieldgeom/api/engine.h
 - [[dot-evaluate()]] - code - include/fieldgeom/api/engine.h
 - [[dot-fail()_5]] - code - src/api/engine.cpp
-- [[dot-find()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import()]] - code - include/fieldgeom/api/engine.h
 - [[dot-import_file()]] - code - include/fieldgeom/api/engine.h
-- [[dot-importers()]] - code - include/fieldgeom/api/engine.h
-- [[dot-list()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load()]] - code - include/fieldgeom/api/engine.h
 - [[dot-load_file()]] - code - include/fieldgeom/api/engine.h
 - [[dot-result()]] - code - include/fieldgeom/api/engine.h
 - [[dot-simulate()]] - code - include/fieldgeom/api/engine.h
 - [[dot-surface()]] - code - include/fieldgeom/api/engine.h
 - [[Engine_1]] - code - include/fieldgeom/api/engine.h
+- [[EngineEngine()]] - code - src/api/engine.cpp
 - [[Engineimport_file()]] - code - src/api/engine.cpp
 - [[Engineload_file()]] - code - src/api/engine.cpp
+- [[EngineConfig]] - code - include/fieldgeom/api/engine.h
 - [[GpuKeeper_1]] - code - include/fieldgeom/api/engine.h
 - [[ImportJob]] - code - include/fieldgeom/api/engine.h
 - [[ImportJobresult()]] - code - src/api/engine.cpp
-- [[ImporterRegistry]] - code - include/fieldgeom/api/engine.h
-- [[Jobfailure()]] - code - src/api/engine.cpp
+- [[ImportOptions]] - code - include/fieldgeom/io/importer.h
 - [[P1.10 engine facade, importer registry, import as a job]] - concept - docs/TASKS.md
 - [[Simulator_1]] - code - include/fieldgeom/api/engine.h
 - [[config_]] - code - include/fieldgeom/api/engine.h
-- [[importers_]] - code - include/fieldgeom/api/engine.h
+- [[gpu_1]] - code - include/fieldgeom/api/engine.h
+- [[gpu_memory]] - code - include/fieldgeom/api/engine.h
 - [[keeper_]] - code - include/fieldgeom/api/engine.h
+- [[max_bytes_1]] - code - include/fieldgeom/io/importer.h
 - [[shared_ptr_36]] - code
 - [[simulator_]] - code - include/fieldgeom/api/engine.h
-- [[string_106]] - code
-- [[unique_ptr_19]] - code
-- [[vector_116]] - code
+- [[string_105]] - code
+- [[threads_7]] - code - include/fieldgeom/api/engine.h
+- [[uint64_t_43]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,25 +54,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 84]]
-- 8 edges to [[_COMMUNITY_Community 266]]
-- 5 edges to [[_COMMUNITY_Community 310]]
-- 4 edges to [[_COMMUNITY_Community 83]]
+- 15 edges to [[_COMMUNITY_Community 109]]
+- 7 edges to [[_COMMUNITY_Community 266]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 225]]
 - 3 edges to [[_COMMUNITY_Community 3]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 342]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 197]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 331]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 276]]
 - 1 edge to [[_COMMUNITY_Community 199]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 290]]
 
 ## Top bridge nodes
-- [[Engine_1]] - degree 36, connects to 12 communities
+- [[Engine_1]] - degree 36, connects to 8 communities
+- [[ImportOptions]] - degree 11, connects to 6 communities
 - [[ImportJob]] - degree 9, connects to 5 communities
-- [[ImporterRegistry]] - degree 16, connects to 3 communities
-- [[Engineload_file()]] - degree 8, connects to 3 communities
-- [[Engineimport_file()]] - degree 8, connects to 2 communities
+- [[EngineConfig]] - degree 8, connects to 2 communities
+- [[string_105]] - degree 5, connects to 2 communities

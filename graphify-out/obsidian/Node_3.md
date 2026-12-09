@@ -29,10 +29,10 @@ tags:
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `contains` [EXTRACTED]
-- [[box_9]] - `defines` [EXTRACTED]
+- [[box_10]] - `defines` [EXTRACTED]
 - [[child_1]] - `defines` [EXTRACTED]
 - [[count_6]] - `defines` [EXTRACTED]
-- [[first_6]] - `defines` [EXTRACTED]
-- [[uint32_t_33]] - `references` [EXTRACTED]
+- [[first_5]] - `defines` [EXTRACTED]
+- [[uint32_t_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_188

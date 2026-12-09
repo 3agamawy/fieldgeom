@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 411 lines
+File [apps/web/src/workspace.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx) · 427 lines
 
 Recent commits:
 
+- 2026-12-09 · `4a9ede1cf` · Tabs keep their view, and finished solids survive a reload (viewer fixes, item 7)
 - 2026-12-09 · `03a66193a` · Say on the page what the GPU did, and why not
 - 2026-12-09 · `d390b05ae` · Count a file's times from its own load, once
 - 2026-12-08 · `e046cb527` · web: a drawing goes on while another file is shown
@@ -29,7 +30,7 @@ Opening comment:
 // One model on the screen: the picture, its controls, and what the engine says about a spot.
 ```
 
-> [!abstract]- Full source (411 lines)
+> [!abstract]- Full source (427 lines)
 > ```text
 > // One model on the screen: the picture, its controls, and what the engine says about a spot.
 > import { useEffect, useMemo, useRef, useState } from 'react';
@@ -43,7 +44,7 @@ Opening comment:
 > import { Report, Tree } from './panels.tsx';
 > import { Timings } from './timing.ts';
 > import { Viewport } from './viewport.ts';
-> import type { Chosen, Layer } from './viewport.ts';
+> import type { Camera, Chosen, Layer } from './viewport.ts';
 >
 > // What stays when another file is shown and this one comes back. A drawing goes on meanwhile.
 > interface Drawing {
@@ -54,25 +55,33 @@ Opening comment:
 >   watch?: (p: Progress) => void;
 > }
 > const drawings = new Map<number, Drawing>();
+> // And what the tab looked like: the camera, the cut and the colours.
+> interface Kept {
+>   camera?: Camera; axis: number | null; share: number; flip: number; layer: Layer | 'none'; outside: boolean;
+>   byFace: boolean; showSolid: boolean; showEdges: boolean;
+> }
+> const kept = new Map<number, Kept>();
 > const timings = new Timings();
 > export const opened = (model: number, at: number) => { timings.opened(model, at); };
 > export const forget = (model: number) => {
 >   drawings.get(model)?.stop.abort();
 >   drawings.delete(model);
+>   kept.delete(model);
 >   timings.forget(model);
 > };
 >
 > function drawingOf(model: number): Drawing {
 >   const there = drawings.get(model);
 >   if (there) return there;
->   // After a reload the service may still be at it.
+>   // After a reload the service may still be at it, or have the finished solid: it keeps it while
+>   // the file is open.
 >   const job = async () =>
 >     (await api.state()).jobs.find((j) => j.model === model && j.kind === 'surface' && j.state !== 'failed' && j.state !== 'cancelled')
 >     ?? api.surface(model);
 >   const stop = new AbortController();
 >   const d: Drawing = {
 >     stop, progress: { state: 'running', stage: 'starting', fraction: 0, failure: '' },
->     solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }).then(
+>     solid: finished(job(), stop.signal, (p) => { d.progress = p; d.watch?.(p); }, true).then(
 >       (r) => { d.done = performance.now(); return r; }),
 >   };
 >   drawings.set(model, d);
@@ -142,14 +151,17 @@ Opening comment:
 >   const [chosen, setChosen] = useState<Omit<Chosen, 'patches'> & { patch?: number; node?: number }>({});
 >   const [spot, setSpot] = useState<Spot | null>(null);
 >   const [busy, setBusy] = useState(false);
->   const [byFace, setByFace] = useState(true);
->   const [showSolid, setShowSolid] = useState(true);
->   const [showEdges, setShowEdges] = useState(true);
->   const [axis, setAxis] = useState<number | null>(null);
->   const [share, setShare] = useState(0.5);  // where the cut is, from 0 to 1 along its axis
->   const [flip, setFlip] = useState(1);
->   const [layer, setLayer] = useState<Layer | 'none'>('distance');
->   const [outside, setOutside] = useState(false);
+>   const [was] = useState(() => kept.get(model));  // as the tab was left
+>   const [byFace, setByFace] = useState(was?.byFace ?? true);
+>   const [showSolid, setShowSolid] = useState(was?.showSolid ?? true);
+>   const [showEdges, setShowEdges] = useState(was?.showEdges ?? true);
+>   const [axis, setAxis] = useState<number | null>(was?.axis ?? null);
+>   const [share, setShare] = useState(was?.share ?? 0.5);  // where the cut is, from 0 to 1 along its axis
+>   const [flip, setFlip] = useState(was?.flip ?? 1);
+>   const [layer, setLayer] = useState<Layer | 'none'>(was?.layer ?? 'distance');
+>   const [outside, setOutside] = useState(was?.outside ?? false);
+>   const now = useRef<Kept>(null);
+>   now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges };
 >   const [cutting, setCutting] = useState(false);
 >   const [map, setMap] = useState<Unpacked | null>(null);
 >   const [mapping, setMapping] = useState<Progress | null>(null);
@@ -191,6 +203,7 @@ Opening comment:
 >
 >   useEffect(() => {
 >     let gone = false;
+>     let framed = false;
 >     try {
 >       port.current = new Viewport(canvas.current!, cross.current!);
 >     } catch (e) {
@@ -201,6 +214,8 @@ Opening comment:
 >       if (gone) return;
 >       const b = v.field.box ?? (v.report.summary.box_mm ? [v.report.summary.box_mm.min, v.report.summary.box_mm.max] as [Vec, Vec] : null);
 >       if (b) port.current!.setBox(b);
+>       if (was?.camera) port.current!.setCamera(was.camera);
+>       framed = true;
 >       port.current!.setOutline(v.outline.parts, v.outline.instances);
 >       setView(v);
 >       requestAnimationFrame(() => { if (!gone) setTimes(timings.mark(model, 'outline', performance.now())); });
@@ -210,6 +225,8 @@ Opening comment:
 >       gone = true;
 >       const d = drawings.get(model);
 >       if (d) d.watch = undefined;
+>       // The camera only once it looked at the part.
+>       if (now.current) kept.set(model, { ...now.current, camera: framed ? port.current?.getCamera() : was?.camera });
 >       stopMap.current?.abort();
 >       port.current?.dispose();
 >       port.current = null;
@@ -447,11 +464,13 @@ Opening comment:
 
 ## Connections
 - [[AXES]] - `contains` [EXTRACTED]
-- [[BOUND_2]] - `imports` [EXTRACTED]
+- [[BOUND_3]] - `imports` [EXTRACTED]
+- [[Camera]] - `imports` [EXTRACTED]
 - [[Chosen_1]] - `imports` [EXTRACTED]
 - [[Drawing]] - `contains` [EXTRACTED]
 - [[GpuUse_1]] - `imports` [EXTRACTED]
 - [[INSIDE_2]] - `imports` [EXTRACTED]
+- [[Kept_2]] - `contains` [EXTRACTED]
 - [[LAYER_NAMES]] - `contains` [EXTRACTED]
 - [[LESS_1]] - `imports` [EXTRACTED]
 - [[Layer]] - `imports` [EXTRACTED]
@@ -462,7 +481,7 @@ Opening comment:
 - [[Progress]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `imports` [EXTRACTED]
 - [[Readout()_1]] - `contains` [EXTRACTED]
-- [[Report()_1]] - `imports` [EXTRACTED]
+- [[Report()]] - `imports` [EXTRACTED]
 - [[STATUS_10]] - `imports` [EXTRACTED]
 - [[Sample_3]] - `imports` [EXTRACTED]
 - [[Scale()]] - `contains` [EXTRACTED]
@@ -486,6 +505,7 @@ Opening comment:
 - [[forget()]] - `contains` [EXTRACTED]
 - [[gpu.ts]] - `imports_from` [EXTRACTED]
 - [[gpuLine()]] - `imports` [EXTRACTED]
+- [[kept_5]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[niceStep()]] - `imports` [EXTRACTED]

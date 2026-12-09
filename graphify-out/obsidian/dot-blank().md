@@ -39,7 +39,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:409](vscode://file/C:
 - [[dot-line()_1]] - `calls` [EXTRACTED]
 - [[dot-meet_somehow()]] - `calls` [EXTRACTED]
 - [[dot-point()]] - `calls` [EXTRACTED]
-- [[Edge_12]] - `references` [EXTRACTED]
+- [[Edge_13]] - `references` [EXTRACTED]
 - [[EdgeKind]] - `references` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_2]] - `references` [EXTRACTED]

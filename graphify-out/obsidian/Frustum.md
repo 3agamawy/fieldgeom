@@ -110,13 +110,13 @@ struct Frustum {
 - [[dot-r0()]] - `method` [EXTRACTED]
 - [[dot-r1()]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[angle_1]] - `defines` [EXTRACTED]
+- [[angle_2]] - `defines` [EXTRACTED]
 - [[apex_1]] - `defines` [EXTRACTED]
-- [[axis_3]] - `defines` [EXTRACTED]
+- [[axis_4]] - `defines` [EXTRACTED]
 - [[base]] - `defines` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[halves_1]] - `defines` [EXTRACTED]
 - [[height_1]] - `defines` [EXTRACTED]
-- [[name_22]] - `defines` [EXTRACTED]
+- [[name_23]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_242

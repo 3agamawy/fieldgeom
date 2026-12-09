@@ -28,11 +28,11 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 
 ## Connections
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_33]] - `calls` [INFERRED]
 - [[TEST()_21]] - `calls` [INFERRED]
-- [[TEST()_1]] - `calls` [INFERRED]
-- [[TEST()_9]] - `calls` [INFERRED]
-- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_7]] - `calls` [INFERRED]
+- [[TEST()_6]] - `calls` [INFERRED]
 - [[TEST()_23]] - `calls` [INFERRED]
 - [[TEST_P()_1]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
@@ -42,7 +42,7 @@ inline fg::io::ImportResult import_step(const std::string& name) {
 - [[make_case()]] - `calls` [INFERRED]
 - [[model_of()]] - `calls` [INFERRED]
 - [[scene_of()]] - `calls` [INFERRED]
-- [[string_84]] - `references` [EXTRACTED]
+- [[string_87]] - `references` [EXTRACTED]
 - [[tower()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Diagnostics_Counts

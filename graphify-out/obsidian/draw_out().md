@@ -1,12 +1,12 @@
 ---
 source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 230"
+community: "Community 177"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_230
+  - community/Community_177
 ---
 
 # draw_out()
@@ -102,13 +102,13 @@ std::uint32_t draw_out(Model& m, const Profile& profile, double z0, double z1) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_10]] - `references` [EXTRACTED]
+- [[Model_11]] - `references` [EXTRACTED]
 - [[Profile]] - `references` [EXTRACTED]
-- [[TEST()_8]] - `calls` [EXTRACTED]
-- [[along()_1]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
+- [[along()]] - `calls` [EXTRACTED]
 - [[arc_frame()]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_230
+#graphify/code #graphify/EXTRACTED #community/Community_177

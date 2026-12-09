@@ -27,7 +27,7 @@ struct Point {  // the sum of the two, from the centre
 - [[V]] - `references` [EXTRACTED]
 - [[active_in()]] - `references` [EXTRACTED]
 - [[close_look()]] - `references` [EXTRACTED]
-- [[evaluate()_2]] - `references` [EXTRACTED]
+- [[evaluate()_1]] - `references` [EXTRACTED]
 - [[finish()]] - `references` [EXTRACTED]
 - [[hi_4]] - `defines` [EXTRACTED]
 - [[in_space()]] - `references` [EXTRACTED]
@@ -38,7 +38,7 @@ struct Point {  // the sum of the two, from the centre
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()]] - `references` [EXTRACTED]
 - [[rim_look()]] - `references` [EXTRACTED]
-- [[run()_2]] - `references` [EXTRACTED]
+- [[run()_3]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_163

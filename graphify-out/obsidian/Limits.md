@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP4.md"
 type: "document"
-community: "Community 133"
+community: "Community 47"
 location: "L49"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_47
 ---
 
 # Limits
@@ -32,6 +32,6 @@ Open in VS Code: [docs/reports/STEP4.md:49](vscode://file/C:/Users/3agamawy/fiel
 <!-- context:end -->
 
 ## Connections
-- [[Step 4 the GPU speed check]] - `contains` [EXTRACTED]
+- [[Step 4 the GPU speed check_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_133
+#graphify/document #graphify/EXTRACTED #community/Community_47

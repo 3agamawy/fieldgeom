@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 211"
+community: "Community 21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_21
 ---
 
 # uint32_t
@@ -17,20 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Answer_1]] - `references` [EXTRACTED]
-- [[Foot_1]] - `references` [EXTRACTED]
-- [[Near_1]] - `references` [EXTRACTED]
-- [[Plain]] - `references` [EXTRACTED]
-- [[Slot]] - `references` [EXTRACTED]
-- [[Step]] - `references` [EXTRACTED]
-- [[View_1]] - `references` [EXTRACTED]
-- [[beside()]] - `references` [EXTRACTED]
-- [[beyond()]] - `references` [EXTRACTED]
-- [[in_space()]] - `references` [EXTRACTED]
-- [[map_cell()]] - `references` [EXTRACTED]
-- [[map_end()]] - `references` [EXTRACTED]
-- [[read()]] - `references` [EXTRACTED]
-- [[step_at()]] - `references` [EXTRACTED]
-- [[within()]] - `references` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[BSplineSurface]] - `references` [EXTRACTED]
+- [[CoEdge]] - `references` [EXTRACTED]
+- [[Curve_1]] - `references` [EXTRACTED]
+- [[Edge_1]] - `references` [EXTRACTED]
+- [[Face]] - `references` [EXTRACTED]
+- [[Loop]] - `references` [EXTRACTED]
+- [[Shell]] - `references` [EXTRACTED]
+- [[Surface]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_21

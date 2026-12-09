@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "apps/service/service.h"
 type: "code"
-community: "Community 122"
-location: "L722"
+community: "Community 239"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_239
 ---
 
 # port
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:722](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:722)
+in [[service.h]] · [apps/service/service.h:35](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:35)
 
 ```cpp
-  int port = 0;
+  std::string web;       // folder with the page. Empty: none
+  int port = 0;          // 0: any free one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl_]] - `defines` [EXTRACTED]
+- [[Config]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_239

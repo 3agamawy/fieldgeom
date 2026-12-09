@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 256"
+community: "Community 176"
 location: "L1286"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_256
+  - community/Community_176
 ---
 
 # A product with a shape: its representation and what is placed in it.
@@ -24,4 +24,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[Shape_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_256
+#graphify/rationale #graphify/EXTRACTED #community/Community_176

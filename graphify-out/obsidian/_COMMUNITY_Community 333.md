@@ -15,14 +15,14 @@ Where its members come from:
 
 ## Members
 - [[Both methods, 2026-12-08]] - document - docs/reports/FORMULA.md
-- [[FORMULA_14]] - document - docs/reports/FORMULA.md
+- [[FORMULA_12]] - document - docs/reports/FORMULA.md
 - [[How it works]] - document - docs/reports/FORMULA.md
 - [[Simulated toolpaths]] - document - docs/reports/FORMULA.md
 - [[Single distances]] - document - docs/reports/FORMULA.md
 - [[The formula of a design on the GPU]] - document - docs/reports/FORMULA.md
 - [[The last 1%, 2026-12-08]] - document - docs/reports/FORMULA.md
 - [[The same test on an RTX 5070]] - document - docs/reports/FORMULA.md
-- [[What it does not do_2]] - document - docs/reports/FORMULA.md
+- [[What it does not do_1]] - document - docs/reports/FORMULA.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,7 +32,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[FORMULA_14]] - degree 2, connects to 1 community
+- [[FORMULA_12]] - degree 2, connects to 1 community

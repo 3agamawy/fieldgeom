@@ -1,12 +1,12 @@
 ---
 source_file: "docs/plans/VIEWER_FIXES.md"
 type: "document"
-community: "Community 72"
+community: "Community 197"
 location: "L69"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_197
 ---
 
 # The items
@@ -95,4 +95,4 @@ Open in VS Code: [docs/plans/VIEWER_FIXES.md:69](vscode://file/C:/Users/3agamawy
 - [[9 (D). The points the GPU leaves to the processor]] - `contains` [EXTRACTED]
 - [[Plan the eleven fixes from the test of the web viewer]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_72
+#graphify/document #graphify/EXTRACTED #community/Community_197

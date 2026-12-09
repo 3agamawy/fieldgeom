@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 7
 ---
 
 # Community 276
 
-**Members:** 14 nodes
+**Members:** 7 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Loaded]] - code - tests/face_set_test.cpp
-- [[at()_1]] - code - tests/face_set_test.cpp
-- [[box_15]] - code - tests/face_set_test.cpp
-- [[cloud_1]] - code - tests/face_set_test.cpp
-- [[diagnostics_3]] - code - tests/face_set_test.cpp
-- [[file_1]] - code - tests/face_set_test.cpp
-- [[model_16]] - code - tests/face_set_test.cpp
-- [[program_5]] - code - tests/face_set_test.cpp
-- [[result_2]] - code - tests/face_set_test.cpp
-- [[set_5]] - code - tests/face_set_test.cpp
-- [[shared_ptr_24]] - code
-- [[string_56]] - code
-- [[tolerance_4]] - code - tests/face_set_test.cpp
-- [[twin_1]] - code - tests/face_set_test.cpp
+- [[Engine_10]] - code
+- [[Model_17]] - code
+- [[edited()]] - code - apps/fg/model.cpp
+- [[load_model()]] - code - apps/fg/model.cpp
+- [[string_58]] - code
+- [[text_of()_2]] - code - apps/fg/model.cpp
+- [[vector_70]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,16 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 186]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[Loaded]] - degree 24, connects to 8 communities
-- [[at()_1]] - degree 5, connects to 3 communities
+- [[load_model()]] - degree 12, connects to 7 communities
+- [[edited()]] - degree 7, connects to 3 communities
+- [[text_of()_2]] - degree 3, connects to 1 community

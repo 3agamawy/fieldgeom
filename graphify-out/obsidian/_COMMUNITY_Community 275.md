@@ -1,11 +1,11 @@
 ---
 type: community
-members: 12
+members: 8
 ---
 
 # Community 275
 
-**Members:** 12 nodes
+**Members:** 8 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,18 +14,14 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Ran]] - code - tests/cli_test.cpp
-- [[code_4]] - code - tests/cli_test.cpp
-- [[count()]] - code - tests/cli_test.cpp
-- [[err_4]] - code - tests/cli_test.cpp
-- [[next_text()]] - code - tests/cli_test.cpp
-- [[number_at()]] - code - tests/cli_test.cpp
-- [[out_7]] - code - tests/cli_test.cpp
-- [[run()_5]] - code - tests/cli_test.cpp
-- [[size_t_32]] - code
-- [[string_view_17]] - code
-- [[unbase64()]] - code - tests/cli_test.cpp
-- [[vector_68]] - code
+- [[Edge_1]] - code - include/fieldgeom/brep/model.h
+- [[curve_13]] - code - include/fieldgeom/brep/model.h
+- [[same_sense_2]] - code - include/fieldgeom/brep/model.h
+- [[source_10]] - code - include/fieldgeom/brep/model.h
+- [[t0_4]] - code - include/fieldgeom/brep/model.h
+- [[t1_4]] - code - include/fieldgeom/brep/model.h
+- [[v0_6]] - code - include/fieldgeom/brep/model.h
+- [[v1_6]] - code - include/fieldgeom/brep/model.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,14 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 284]]
 
 ## Top bridge nodes
-- [[count()]] - degree 5, connects to 3 communities
-- [[run()_5]] - degree 5, connects to 3 communities
-- [[Ran]] - degree 6, connects to 2 communities
-- [[next_text()]] - degree 4, connects to 2 communities
-- [[number_at()]] - degree 4, connects to 2 communities
+- [[Edge_1]] - degree 11, connects to 3 communities

@@ -55,7 +55,7 @@ struct View {
 - [[slack_1]] - `defines` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
+- [[uint32_t_81]] - `references` [EXTRACTED]
 - [[words]] - `defines` [EXTRACTED]
 - [[x_12]] - `defines` [EXTRACTED]
 - [[y_8]] - `defines` [EXTRACTED]

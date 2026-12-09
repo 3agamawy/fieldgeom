@@ -119,7 +119,7 @@ class Counter {
 - [[dot-vector()_1]] - `method` [EXTRACTED]
 - [[dot-weights()]] - `method` [EXTRACTED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[Numbers_3]] - `references` [EXTRACTED]
 - [[brepfingerprint.cpp]] - `contains` [EXTRACTED]
 - [[code_of()_1]] - `references` [EXTRACTED]

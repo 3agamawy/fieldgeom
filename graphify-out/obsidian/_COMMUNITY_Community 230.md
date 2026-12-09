@@ -1,11 +1,11 @@
 ---
 type: community
-members: 18
+members: 12
 ---
 
 # Community 230
 
-**Members:** 18 nodes
+**Members:** 12 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,24 +14,18 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Profile]] - code - tests/shell_test.cpp
-- [[Side_3]] - code - tests/shell_test.cpp
-- [[along()_1]] - code - tests/shell_test.cpp
-- [[arc_frame()]] - code - tests/shell_test.cpp
-- [[centre_2]] - code - tests/shell_test.cpp
-- [[corners_2]] - code - tests/shell_test.cpp
-- [[draw_out()]] - code - tests/shell_test.cpp
-- [[drawn_out()]] - code - tests/shell_test.cpp
-- [[from_1]] - code - tests/shell_test.cpp
-- [[in_plane()_1]] - code - tests/shell_test.cpp
-- [[inside_1]] - code - tests/shell_test.cpp
-- [[left_2]] - code - tests/shell_test.cpp
-- [[radius_3]] - code - tests/shell_test.cpp
-- [[regions]] - code - tests/shell_test.cpp
-- [[sides]] - code - tests/shell_test.cpp
-- [[sweep_of()]] - code - tests/shell_test.cpp
-- [[to_2]] - code - tests/shell_test.cpp
-- [[uint32_t_45]] - code
+- [[dot-Service()]] - code - apps/service/service.h
+- [[dot-SetUp()]] - code - tests/service_test.cpp
+- [[dot-key()_1]] - code - apps/service/service.h
+- [[dot-operator=()_6]] - code - apps/service/service.h
+- [[dot-port()]] - code - apps/service/service.h
+- [[dot-start()]] - code - apps/service/service.h
+- [[dot-url()]] - code - apps/service/service.h
+- [[dot-wait()_1]] - code - apps/service/service.h
+- [[Impl_2]] - code
+- [[Service]] - code - apps/service/service.h
+- [[thread_3]] - code - apps/service/service.cpp
+- [[unique_ptr_9]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,14 +35,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 177]]
-- 4 edges to [[_COMMUNITY_Community 320]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 6 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 239]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[Profile]] - degree 16, connects to 3 communities
-- [[drawn_out()]] - degree 5, connects to 3 communities
-- [[Side_3]] - degree 11, connects to 2 communities
-- [[arc_frame()]] - degree 8, connects to 2 communities
-- [[draw_out()]] - degree 8, connects to 2 communities
+- [[Service]] - degree 13, connects to 3 communities
+- [[dot-key()_1]] - degree 5, connects to 3 communities
+- [[dot-url()]] - degree 3, connects to 2 communities
+- [[dot-start()]] - degree 4, connects to 1 community
+- [[dot-SetUp()]] - degree 4, connects to 1 community

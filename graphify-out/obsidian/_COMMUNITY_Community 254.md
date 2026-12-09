@@ -19,18 +19,18 @@ Where its members come from:
 - [[EveryNumberCounts]] - code
 - [[Part_4]] - code - tests/shape_fingerprint_test.cpp
 - [[ShapeFingerprint]] - code
-- [[TEST()_15]] - code - tests/shape_fingerprint_test.cpp
+- [[TEST()_12]] - code - tests/shape_fingerprint_test.cpp
 - [[TheFormulaHasTheSurfaceOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter_1]] - code
 - [[WhatHasNoFormulaSaysSo]] - code
 - [[everything()]] - code - tests/shape_fingerprint_test.cpp
-- [[graph_4]] - code - tests/shape_fingerprint_test.cpp
+- [[graph_3]] - code - tests/shape_fingerprint_test.cpp
 - [[pair_6]] - code
 - [[part_of()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[parts()]] - code - tests/shape_fingerprint_test.cpp
 - [[placed()_1]] - code - tests/shape_fingerprint_test.cpp
 - [[root_5]] - code - tests/shape_fingerprint_test.cpp
-- [[vector_59]] - code
+- [[vector_61]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,13 +41,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 219]]
-- 2 edges to [[_COMMUNITY_Community 187]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 320]]
 - 2 edges to [[_COMMUNITY_Community 268]]
-- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[TEST()_15]] - degree 14, connects to 3 communities
+- [[TEST()_12]] - degree 14, connects to 3 communities
 - [[placed()_1]] - degree 5, connects to 3 communities
 - [[Part_4]] - degree 8, connects to 2 communities
 - [[parts()]] - degree 8, connects to 2 communities

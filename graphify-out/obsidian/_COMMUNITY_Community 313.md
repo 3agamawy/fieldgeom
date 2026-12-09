@@ -15,9 +15,9 @@ Where its members come from:
 
 ## Members
 - [[Arc]] - code - include/fieldgeom/brep/tessellate.h
-- [[a_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[b_5]] - code - include/fieldgeom/brep/tessellate.h
-- [[frame_6]] - code - include/fieldgeom/brep/tessellate.h
+- [[a_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[b_4]] - code - include/fieldgeom/brep/tessellate.h
+- [[frame_5]] - code - include/fieldgeom/brep/tessellate.h
 - [[t0_6]] - code - include/fieldgeom/brep/tessellate.h
 - [[t1_5]] - code - include/fieldgeom/brep/tessellate.h
 
@@ -30,7 +30,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 187]]
+- 1 edge to [[_COMMUNITY_Community 320]]
 
 ## Top bridge nodes
 - [[Arc]] - degree 7, connects to 2 communities

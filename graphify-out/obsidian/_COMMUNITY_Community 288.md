@@ -15,12 +15,12 @@ Where its members come from:
 
 ## Members
 - [[Answer_1]] - code - include/fieldgeom/prim/formula.h
-- [[face_20]] - code - include/fieldgeom/prim/formula.h
-- [[gx]] - code - include/fieldgeom/prim/formula.h
-- [[gy]] - code - include/fieldgeom/prim/formula.h
-- [[gz]] - code - include/fieldgeom/prim/formula.h
-- [[hi_13]] - code - include/fieldgeom/prim/formula.h
-- [[lo_14]] - code - include/fieldgeom/prim/formula.h
+- [[face_22]] - code - include/fieldgeom/prim/formula.h
+- [[gx_1]] - code - include/fieldgeom/prim/formula.h
+- [[gy_1]] - code - include/fieldgeom/prim/formula.h
+- [[gz_1]] - code - include/fieldgeom/prim/formula.h
+- [[hi_15]] - code - include/fieldgeom/prim/formula.h
+- [[lo_16]] - code - include/fieldgeom/prim/formula.h
 - [[state_6]] - code - include/fieldgeom/prim/formula.h
 - [[step_5]] - code - include/fieldgeom/prim/formula.h
 
