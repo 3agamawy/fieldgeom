@@ -513,4 +513,81 @@ TEST_F(ServiceTest, OnlyItsOwnPageMayAsk) {
   EXPECT_NE(second.key(), service_->key());
 }
 
+// Item 11 of docs/plans/VIEWER_FIXES.md. Without --listen: this computer only, as before (mark 46).
+// 127.0.0.2 stands for an address on the network: Windows answers on all of 127.x.x.x.
+TEST_F(ServiceTest, WithoutAnAddressOnlyThisComputerIsServed) {
+  const std::string port = std::to_string(service_->port());
+  EXPECT_EQ(service_->url(), "http://127.0.0.1:" + port + "/?key=" + service_->key());
+  const std::string banner = service_->banner();
+  EXPECT_NE(banner.find(service_->url()), std::string::npos);
+  EXPECT_EQ(banner.find("Everyone with the link"), std::string::npos);
+  const auto r = http_->Get("/api/v1/state", httplib::Headers{{"Host", "127.0.0.2:" + port}});
+  ASSERT_TRUE(r);
+  EXPECT_EQ(r->status, 403);
+  httplib::Client away("127.0.0.2", service_->port());
+  away.set_connection_timeout(2);
+  const bool answered =
+      static_cast<bool>(away.Get("/api/v1/info", httplib::Headers{{"X-FG-Key", service_->key()}}));
+  EXPECT_FALSE(answered);
+}
+
+// With --listen: that address, with the key, from a page of that address; nothing else.
+TEST(ServiceListen, AnAddressToListenOnIsServedWithTheKeyOnly) {
+  fg::service::Config config;
+  config.listen = "127.0.0.2";
+  fg::service::Service service(config);
+  ASSERT_TRUE(service.start());
+  const std::string port = std::to_string(service.port());
+  const std::string there = "127.0.0.2:" + port;
+  const std::string key = service.key();
+  EXPECT_EQ(service.url(), "http://" + there + "/?key=" + key);
+  // The link to send, and one line that says what it shows.
+  const std::string banner = service.banner();
+  EXPECT_NE(banner.find(service.url()), std::string::npos);
+  EXPECT_NE(banner.find("Everyone with the link sees every open file.\n"), std::string::npos);
+  httplib::Client client("127.0.0.2", service.port());
+  const auto status = [&](const httplib::Headers& headers, const char* path = "/api/v1/state") {
+    const auto r = client.Get(path, headers);
+    return r ? r->status : -1;
+  };
+  EXPECT_EQ(status({{"X-FG-Key", key}}), 200);
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Origin", "http://" + there}}), 200);
+  EXPECT_EQ(status({{"Cookie", "fg_key_" + port + "=" + key}}), 200);
+  const auto first = client.Get("/?key=" + key);
+  ASSERT_TRUE(first);
+  EXPECT_EQ(first->status, 303);
+  // Without the key.
+  EXPECT_EQ(status({}), 403);
+  EXPECT_EQ(status({}, "/"), 403);
+  EXPECT_EQ(status({{"X-FG-Key", "wrong"}}), 403);
+  EXPECT_EQ(status({}, "/?key=wrong"), 403);
+  // With another Host.
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Host", "example.com:" + port}}), 403);
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Host", "127.0.0.3:" + port}}), 403);
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Host", "127.0.0.2"}}), 403);
+  // From another Origin.
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Origin", "http://example.com"}}), 403);
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Origin", "http://127.0.0.1:" + port}}), 403);
+  EXPECT_EQ(status({{"X-FG-Key", key}, {"Origin", "null"}}), 403);
+  // Bound to that address only: nothing answers on this port at 127.0.0.1.
+  httplib::Client here("127.0.0.1", service.port());
+  here.set_connection_timeout(2);
+  const bool answered =
+      static_cast<bool>(here.Get("/api/v1/info", httplib::Headers{{"X-FG-Key", key}}));
+  EXPECT_FALSE(answered);
+}
+
+// Every address at once would answer on every network, and no Host could be checked.
+TEST(ServiceListen, EveryAddressAtOnceIsNotTaken) {
+  for (const char* any : {"0.0.0.0", "::", "[::]", "fe80::1"}) {
+    EXPECT_FALSE(fg::service::listen_problem(any).empty()) << any;
+    fg::service::Config config;
+    config.listen = any;
+    fg::service::Service service(config);
+    EXPECT_FALSE(service.start()) << any;
+  }
+  EXPECT_EQ(fg::service::listen_problem("192.168.1.20"), "");
+  EXPECT_EQ(fg::service::listen_problem("127.0.0.2"), "");
+}
+
 }  // namespace

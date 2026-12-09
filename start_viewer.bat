@@ -1,5 +1,7 @@
 @echo off
 rem The web viewer: double-click. How to build it and what to try: docs\RUNBOOK.md
+rem Options go through to the service. For the others on the network:
+rem   start_viewer.bat --listen 192.168.1.20 --port 8765   (this computer's address there)
 setlocal
 cd /d "%~dp0"
 set "EXE=build\default\apps\fg_service.exe"

@@ -1,10 +1,12 @@
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 //
 // The engine behind the web viewer (docs/specs/P4.md, docs/ARCHITECTURE.md section 12.6): a small
-// HTTP server around one engine, on this computer only. Models are kept in memory. Nothing is
-// written to disk and nothing is sent anywhere.
+// HTTP server around one engine, on this computer only unless it is given an address on the network
+// to listen on (Config::listen, `--listen`). Models are kept in memory. Nothing is written to disk
+// and nothing is sent anywhere.
 //
-// Who may ask: whoever holds the key made at this start, from a page this server gave out.
+// Who may ask: whoever holds the key made at this start, from a page this server gave out, sent to
+// 127.0.0.1, localhost or the address it listens on. Never every address at once (0.0.0.0).
 //
 //   GET    /?key=K                        hands the key to the browser, then shows the page
 //   GET    /api/v1/info
@@ -32,6 +34,7 @@ namespace fg::service {
 
 struct Config {
   std::string web;       // folder with the page. Empty: none
+  std::string listen;    // the address others reach this computer at. Empty: this computer only
   int port = 0;          // 0: any free one
   unsigned threads = 1;  // for the engine's jobs
   bool gpu = false;
@@ -52,10 +55,14 @@ class Service {
   int port() const;
   const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
   std::string url() const;         // for the browser, with the key
+  std::string banner() const;      // what to print at the start: the link, and who sees what
 
  private:
   struct Impl;
   std::unique_ptr<Impl> impl_;
 };
+
+// Why the service cannot listen on this address; empty when it can.
+std::string listen_problem(const std::string& address);
 
 }  // namespace fg::service

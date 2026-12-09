@@ -23,8 +23,10 @@
 namespace {
 
 constexpr const char* kUsage =
-    "fg_service [--port N] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
-    "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n";
+    "fg_service [--port N] [--listen ADDRESS] [--threads N] [--web DIR] [--no-gpu] [--no-open]\n"
+    "  Starts the web viewer on this computer and opens the browser. Ctrl+C ends it.\n"
+    "  --listen ADDRESS: also for the others on the network, at this computer's address there\n"
+    "  (such as 192.168.1.20). They need the link with its key (docs/RUNBOOK.md).\n";
 
 void open_browser(const std::string& url) {
 #ifdef _WIN32
@@ -48,6 +50,8 @@ int main(int argc, char** argv) {
     const bool more = i + 1 < argc;
     if (arg == "--port" && more) {
       config.port = std::atoi(argv[++i]);
+    } else if (arg == "--listen" && more) {
+      config.listen = argv[++i];
     } else if (arg == "--threads" && more) {
       config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
     } else if (arg == "--web" && more) {
@@ -70,12 +74,26 @@ int main(int argc, char** argv) {
                  config.web.c_str());
     return 1;
   }
+  if (!config.listen.empty()) {
+    const std::string problem = fg::service::listen_problem(config.listen);
+    if (!problem.empty()) {
+      std::fprintf(stderr, "fg_service: --listen %s: %s\n", config.listen.c_str(), problem.c_str());
+      return 1;
+    }
+  }
   fg::service::Service service(config);
   if (!service.start()) {
-    std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+    if (config.listen.empty()) {
+      std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+    } else {
+      std::fprintf(stderr,
+                   "fg_service: cannot listen at %s port %d: the port is taken, or the address is "
+                   "not one of this computer's\n",
+                   config.listen.c_str(), config.port);
+    }
     return 1;
   }
-  std::printf("The viewer runs at\n  %s\nClose this window to end it.\n", service.url().c_str());
+  std::fputs(service.banner().c_str(), stdout);
   std::fflush(stdout);
   if (open) open_browser(service.url());
   service.wait();

@@ -372,7 +372,8 @@ struct Service::Impl {
   bool guard(const Request& q, Response& r) const {
     const std::string at = ":" + std::to_string(port);
     const std::string host = q.get_header_value("Host");
-    if (host != "127.0.0.1" + at && host != "localhost" + at) return refuse(r);
+    const bool there = !config.listen.empty() && host == config.listen + at;  // --listen
+    if (host != "127.0.0.1" + at && host != "localhost" + at && !there) return refuse(r);
     if (q.has_header("Origin") && q.get_header_value("Origin") != "http://" + host) {
       return refuse(r);
     }
@@ -781,6 +782,9 @@ struct Service::Impl {
     models.clear();
   }
 
+  // Where it listens: 127.0.0.1, this computer only, unless it was given an address (--listen).
+  std::string address() const { return config.listen.empty() ? "127.0.0.1" : config.listen; }
+
   Config config;
   std::string key;
   int port = 0;
@@ -798,9 +802,10 @@ Service::~Service() { stop(); }
 
 bool Service::start() {
   Impl& s = *impl_;
+  if (!listen_problem(s.config.listen).empty()) return false;  // never every address at once
   if (s.config.port == 0) {
-    s.port = s.server.bind_to_any_port("127.0.0.1");
-  } else if (s.server.bind_to_port("127.0.0.1", s.config.port)) {
+    s.port = s.server.bind_to_any_port(s.address());
+  } else if (s.server.bind_to_port(s.address(), s.config.port)) {
     s.port = s.config.port;
   }
   if (s.port <= 0) return false;
@@ -815,7 +820,28 @@ void Service::stop() { impl_->stop(); }
 int Service::port() const { return impl_->port; }
 const std::string& Service::key() const { return impl_->key; }
 std::string Service::url() const {
-  return "http://127.0.0.1:" + std::to_string(impl_->port) + "/?key=" + impl_->key;
+  return "http://" + impl_->address() + ":" + std::to_string(impl_->port) + "/?key=" + impl_->key;
+}
+std::string Service::banner() const {
+  std::string out = "The viewer runs at\n  " + url() + "\n";
+  if (!impl_->config.listen.empty()) {
+    out +=
+        "Send this link to the others on the network. Everyone with the link sees every open "
+        "file.\n";
+  }
+  return out + "Close this window to end it.\n";
+}
+
+std::string listen_problem(const std::string& address) {
+  if (address == "0.0.0.0" || address == "::" || address == "[::]") {
+    return address +
+           " would answer on every network of this computer: give the address the others "
+           "type, such as 192.168.1.20";
+  }
+  if (address.find(':') != std::string::npos) {
+    return "give an IPv4 address or the name of this computer, such as 192.168.1.20";
+  }
+  return "";
 }
 
 }  // namespace fg::service
